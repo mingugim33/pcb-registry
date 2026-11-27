@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCB 업체 공시함</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&family=Noto+Sans+KR:wght@400;600;800&display=swap">
+<style>
+/* VOICE work: a personal disclosure registry, dense and calm like a newspaper data desk
+   IDEA the DART-style company register, re-cut as a world board of PCB makers by country and trade
+   PICTURE a country x segment matrix where every company is a chip you can open
+   COLOUR pale pink ground, ink, teal for FPCB, claret for materials, ink-grey for rigid boards
+   TYPE Libre Franklin 800 for titles and figures + Noto Sans KR for Korean text
+   LAYOUT title and search across the top, the matrix full width beneath, list table under; detail view replaces both */
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--card:light-dark(#fff6f3,#271d19);--ink:light-dark(#1a1817,#f4ebe7);--mute:light-dark(#5e5350,#b9a9a3);--rule:light-dark(#e8c4ba,#3d2e29);--fp:light-dark(#0d7680,#4fc3cc);--ma:light-dark(#990f3d,#ff7aa2);--rg:light-dark(#4a4442,#c9bdb8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR","Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:800 clamp(32px,5vw,48px)/1.05 "Libre Franklin","Noto Sans KR",sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font:800 22px/1.2 "Libre Franklin","Noto Sans KR",sans-serif;margin:0 0 10px;letter-spacing:-.01em}
+h3{font-size:16px;margin:22px 0 6px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:20px 32px;align-items:end}
+.lede{color:var(--mute);margin:8px 0 0;max-width:60ch}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+input,textarea{font:16px/1.4 inherit;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;width:100%}
+input:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--fp);outline-offset:2px}
+button{font:600 14px/1 inherit;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.matrix{display:grid;grid-template-columns:7em repeat(3,minmax(0,1fr));border-top:3px solid var(--ink);margin-top:22px}
+.matrix>div{border-bottom:1px solid var(--rule);padding:10px 8px}
+.mh{font:800 14px/1.2 "Libre Franklin","Noto Sans KR",sans-serif;display:flex;justify-content:space-between;gap:6px}
+.mh i{font-style:normal;font-weight:400;color:var(--mute)}
+.rowh{font-weight:600;font-size:15px}
+.rowh small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:4px 10px;border-radius:6px;font-size:14px;text-decoration:none;border:1px solid transparent;color:#fff}
+.chip.fpcb{background:var(--fp)}.chip.material{background:var(--ma)}.chip.rigid{background:var(--rg);color:var(--bg)}
+.chip.dim{opacity:.22}
+.chip .dot{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.9}
+.chip:hover{filter:brightness(1.1)}
+.key{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;color:var(--mute);font-size:13px}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--mute);font-size:13px;border-bottom:2px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--rule);padding:9px 10px;vertical-align:top}
+td.n{white-space:nowrap}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--card)}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;border:1px solid var(--rule);white-space:nowrap}
+.tag.on{border-color:var(--fp);color:var(--fp)}
+.note{color:var(--mute);font-size:13px}
+.empty{padding:28px;border:1px dashed var(--rule);border-radius:10px;color:var(--mute)}
+.back{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;font-size:14px;color:var(--mute);margin-bottom:14px}
+.dhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start;border-bottom:3px solid var(--ink);padding-bottom:16px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:14px}
+.links a.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;margin-top:20px}
+.facts{display:grid;grid-template-columns:8em minmax(0,1fr);border-top:1px solid var(--rule)}
+.facts dt,.facts dd{margin:0;padding:8px 0;border-bottom:1px solid var(--rule)}
+.facts dt{color:var(--mute);font-size:14px}
+.prof ul,.prof ol{padding-left:1.2em;margin:6px 0}
+.prof li{margin:4px 0}
+.side{background:var(--card);border-radius:12px;padding:18px;align-self:start;position:sticky;top:16px}
+.side textarea{min-height:180px;resize:vertical}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:10px;flex-wrap:wrap}
+.star{font-size:20px;min-width:44px}
+.status{font-size:13px;color:var(--mute)}
+@media(max-width:860px){.top,.grid2{grid-template-columns:minmax(0,1fr)}.side{position:static}}
+@media(max-width:600px){.matrix{grid-template-columns:minmax(0,1fr)}.matrix .mh.hdr{display:none}.matrix>div.cell::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute);margin-bottom:4px}.matrix>div.rowh{border-bottom:0;padding-bottom:0;padding-top:16px}table{font-size:13px}.hide-s{display:none}.dhead{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:6.5em minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.chip{transition:opacity .2s,filter .15s}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<button id="gear" aria-label="설정" style="position:fixed;top:12px;right:12px;z-index:5;min-width:44px">⚙</button>
+<div id="set" hidden style="position:fixed;inset:0;z-index:10;background:color-mix(in srgb,var(--ink) 45%,transparent);display:grid;place-items:center;padding:16px">
+<div style="background:var(--bg);border-radius:12px;padding:20px;max-width:460px;width:100%">
+<h2>이 기기에서 편집하기</h2>
+<p class="note">메모와 관심 표시를 저장하려면 GitHub 토큰이 필요해요. 토큰은 이 기기 브라우저에만 저장돼요. 노트북과 아이패드에서 각각 한 번씩 넣어주세요.</p>
+<label for="tok" class="note">GitHub 토큰 (pcb-registry 저장소 Contents 읽기·쓰기)</label>
+<input id="tok" type="password" autocomplete="off" placeholder="github_pat_로 시작하는 값">
+<p class="note" id="setMsg"></p>
+<div class="row"><button id="setClose">닫기</button><button id="setSave" aria-pressed="true">저장</button></div>
+</div></div>
+<main id="app">
+<section class="band"><div class="wrap"><h1>PCB 업체 공시함</h1><p class="lede">불러오는 중이에요…</p></div></section>
+</main>
+<script>
+{
+const SEG={fpcb:"FPCB",material:"소재",rigid:"경성 PCB·기판"};
+const SEGS=["fpcb","material","rigid"];
+const REG=[["KR","한국","DART·KRX"],["TW","대만","MOPS"],["CN","중국·홍콩","CNINFO·HKEX"],["JP","일본","EDINET"],["WEST","미국·유럽","SEC 등"]];
+const CTRY={KR:"한국",TW:"대만",CN:"중국",HK:"홍콩",JP:"일본",US:"미국",AT:"오스트리아"};
+const region=c=>c==="HK"?"CN":(c==="US"||c==="AT")?"WEST":c;
+const DISC={KR:["DART 전자공시","https://dart.fss.or.kr/"],TW:["대만 MOPS 공시","https://mops.twse.com.tw/"],CN:["CNINFO 공시","https://www.cninfo.com.cn/"],HK:["HKEX 공시","https://www.hkexnews.hk/"],JP:["EDINET 공시","https://disclosure2.edinet-fsa.go.jp/"],US:["SEC EDGAR","https://www.sec.gov/edgar/search/"],AT:["빈 증권거래소","https://www.wienerborse.at/"]};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>typeof u==="string"&&/^https:\/\//.test(u)?u:"";
+const S={list:[],loaded:false,err:"",q:"",seg:"all",star:false,uid:null,notes:{},db:null};
+const app=document.getElementById("app");
+
+function chip(c){
+  const hit=match(c);
+  return `<a class="chip ${esc(c.segment)}${hit?"":" dim"}" href="#c-${esc(c.id)}">${c.profile?'<span class="dot" title="프로필 있음"></span>':""}${S.notes[c.id]?.star?"★ ":""}${esc(c.name)}</a>`;
+}
+function match(c){
+  if(S.seg!=="all"&&c.segment!==S.seg)return false;
+  if(S.star&&!S.notes[c.id]?.star)return false;
+  const q=S.q.trim().toLowerCase();
+  if(!q)return true;
+  return [c.name,c.nameEn,c.products,c.ticker,CTRY[c.country]].some(v=>String(v||"").toLowerCase().includes(q));
+}
+function home(){
+  const L=S.list;
+  const nProf=L.filter(c=>c.profile).length;
+  let m=`<div class="mh hdr"></div>`+SEGS.map(s=>`<div class="mh hdr">${SEG[s]} <i>${L.filter(c=>c.segment===s).length}곳</i></div>`).join("");
+  for(const [code,label,src] of REG){
+    const rows=L.filter(c=>region(c.country)===code);
+    m+=`<div class="rowh">${label}<small>${rows.length}곳 · ${src}</small></div>`;
+    m+=SEGS.map(s=>`<div class="cell" data-l="${SEG[s]}"><div class="chips">${rows.filter(c=>c.segment===s).map(chip).join("")||'<span class="note">–</span>'}</div></div>`).join("");
+  }
+  const shown=L.filter(match);
+  const body=!S.loaded?`<div class="empty">${S.err?esc(S.err):"업체 목록을 불러오는 중이에요."}</div>`:
+   !L.length?`<div class="empty">아직 등록된 업체가 없어요.</div>`:
+   `<div class="matrix">${m}</div>
+   <div class="key"><span style="--c:var(--fp)">FPCB</span><span style="--c:var(--ma)">소재 (FCCL·PI·동박·CCL)</span><span style="--c:var(--rg)">경성 PCB·패키지 기판</span><span>● 표시 = 상세 프로필 있음 (${nProf}곳)</span></div>`;
+  const tbl=shown.length?`<div class="scroll"><table><thead><tr><th>업체</th><th>국가</th><th>분야</th><th class="hide-s">주력 제품</th><th>상장</th><th>프로필</th></tr></thead><tbody>${
+    shown.map(c=>`<tr data-id="${esc(c.id)}"><td><b>${S.notes[c.id]?.star?"★ ":""}${esc(c.name)}</b><br><span class="note">${esc(c.nameEn)}</span></td><td class="n">${esc(CTRY[c.country]||c.country)}</td><td class="n">${esc(SEG[c.segment]||"")}</td><td class="hide-s">${esc(c.products)}</td><td class="n">${esc(c.exchange)}${c.ticker?"<br>"+esc(c.ticker):""}</td><td>${c.profile?'<span class="tag on">있음</span>':'<span class="tag">대기</span>'}</td></tr>`).join("")
+  }</tbody></table></div>`:`<div class="empty">조건에 맞는 업체가 없어요.</div>`;
+  app.innerHTML=`<section class="band"><div class="wrap">
+   <div class="top"><div><h1>PCB 업체 공시함</h1><p class="lede">디스플레이 FPCB 조달에 필요한 글로벌 PCB 업체 ${L.length}곳을 나라와 분야로 정리했어요. 업체를 누르면 공시·주가 바로가기, 프로필, 내 메모가 열려요.</p></div>
+   <div><input id="q" type="search" placeholder="업체명, 제품, 종목코드 검색" value="${esc(S.q)}" aria-label="업체 검색">
+   <div class="tools" style="margin-top:8px">${[["all","전체"],...SEGS.map(s=>[s,SEG[s]])].map(([k,v])=>`<button data-seg="${k}" aria-pressed="${S.seg===k}">${v}</button>`).join("")}<button id="star" aria-pressed="${S.star}">★ 관심</button></div></div></div>
+   ${body}</div></section>
+   <section class="band" style="padding-top:0"><div class="wrap"><h2>전체 목록 <span class="note">${shown.length}곳</span></h2>${S.loaded&&L.length?tbl:""}
+   <p class="note" style="margin-top:14px">기본 정보는 공개 자료 기준 참고용이에요. 종목코드와 수치는 각 나라 공시 사이트에서 확인해주세요. 상세 프로필은 매일 아침 "글로벌 PCB 업체 프로필" 메일과 함께 채워져요. 프로필 갱신은 반영까지 몇 분 걸릴 수 있어요.</p></div></section>`;
+  const q=document.getElementById("q");
+  q.addEventListener("input",()=>{S.q=q.value;const pos=q.selectionStart;render();const n=document.getElementById("q");n.focus();n.setSelectionRange(pos,pos);});
+  app.querySelectorAll("[data-seg]").forEach(b=>b.addEventListener("click",()=>{S.seg=b.dataset.seg;render();}));
+  document.getElementById("star").addEventListener("click",()=>{S.star=!S.star;render();});
+  app.querySelectorAll("tbody tr").forEach(r=>r.addEventListener("click",()=>{location.hash="c-"+r.dataset.id;}));
+}
+function links(c){
+  const out=[];
+  const d=DISC[c.country];if(d)out.push(`<a href="${d[1]}">${d[0]}</a>`);
+  if(c.country==="KR"&&/^\d{6}$/.test(c.ticker||""))out.push(`<a class="alt" href="https://finance.naver.com/item/main.naver?code=${esc(c.ticker)}">네이버 증권</a>`);
+  else if(c.yahoo)out.push(`<a class="alt" href="https://finance.yahoo.com/quote/${encodeURIComponent(c.yahoo)}">Yahoo 주가</a>`);
+  out.push(`<a class="alt" href="https://news.google.com/search?q=${encodeURIComponent(c.newsQuery||c.name)}&hl=ko&gl=KR&ceid=KR:ko">최신 뉴스</a>`);
+  if(safe(c.homepage))out.push(`<a class="alt" href="${esc(c.homepage)}">홈페이지</a>`);
+  return out.join("");
+}
+function list(a){return Array.isArray(a)&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+function profile(p){
+  if(!p)return `<div class="empty" style="margin-top:8px">아직 상세 프로필이 없어요. 매일 아침 업체 프로필 메일이 나갈 때 순서대로 채워져요. 먼저 보고 싶으면 Claude에게 "이 업체 프로필 채워줘"라고 말해주세요.</div>`;
+  const sec=(t,b)=>b?`<h3>${t}</h3>${b}`:"";
+  return `<div class="prof">
+   ${p.summary?`<p style="font-size:17px">${esc(p.summary)}</p>`:""}
+   ${Array.isArray(p.facts)&&p.facts.length?`<dl class="facts">${p.facts.map(f=>`<dt>${esc(f.k)}</dt><dd>${esc(f.v)}</dd>`).join("")}</dl>`:""}
+   ${sec("무엇을 만드나",list(p.make))}${sec("누구에게 파나",list(p.sell))}${sec("최근 실적과 흐름",list(p.results))}
+   ${sec("최근 뉴스",Array.isArray(p.news)&&p.news.length?`<ul>${p.news.map(n=>`<li>${safe(n.url)?`<a href="${esc(n.url)}">${esc(n.title)}</a>`:esc(n.title)} <span class="note">${esc(n.src)} · ${esc(n.date)}</span>${n.text?`<br>${esc(n.text)}`:""}</li>`).join("")}</ul>`:"")}
+   ${sec("디스플레이 FPCB와의 관계",p.relation?`<p>${esc(p.relation)}</p>`:"")}
+   ${sec("조달 담당 체크포인트",Array.isArray(p.checks)&&p.checks.length?`<ol>${p.checks.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`:"")}
+   ${sec("출처",Array.isArray(p.sources)&&p.sources.length?`<ul class="note">${p.sources.map(s=>`<li>${safe(s.url)?`<a href="${esc(s.url)}">${esc(s.title)}</a>`:esc(s.title)}</li>`).join("")}</ul>`:"")}
+   <p class="note">프로필 갱신일 ${esc(p.updated||"–")} · 공개 기사·공시·증권사 자료 요약이며 전망치는 회사 공식 가이던스가 아니에요.</p></div>`;
+}
+function detail(id){
+  const c=S.list.find(x=>x.id===id);
+  if(!c){app.innerHTML=`<section class="band"><div class="wrap"><a class="back" href="#">← 전체 업체</a><div class="empty">${S.loaded?"이 업체를 찾을 수 없어요.":"불러오는 중이에요."}</div></div></section>`;return;}
+  const n=S.notes[id]||{};
+  app.innerHTML=`<section class="band"><div class="wrap">
+   <a class="back" href="#">← 전체 업체</a>
+   <div class="dhead"><div><h1>${esc(c.name)}</h1><p class="lede">${esc(c.nameEn)} · ${esc(CTRY[c.country]||c.country)}${c.hq?" "+esc(c.hq):""} · ${esc(SEG[c.segment]||"")}</p><div class="links">${links(c)}</div></div>
+   <span class="chip ${esc(c.segment)}">${esc(SEG[c.segment]||"")}</span></div>
+   <div class="grid2"><div>
+    <dl class="facts" style="margin-top:6px"><dt>주력 제품</dt><dd>${esc(c.products)}</dd><dt>상장</dt><dd>${esc(c.exchange||"–")}${c.ticker?" · "+esc(c.ticker):""}</dd>${c.note?`<dt>참고</dt><dd>${esc(c.note)}</dd>`:""}</dl>
+    <h2 style="margin-top:28px">상세 프로필</h2>${profile(c.profile)}
+   </div>
+   <aside class="side"><div class="row" style="margin-top:0"><h2 style="margin:0">내 메모</h2><button class="star" id="st" aria-pressed="${!!n.star}" aria-label="관심 업체">${n.star?"★":"☆"}</button></div>
+    <p class="note">미팅 내용, 견적, 담당자 정보 등을 적어두세요. 저장소에 함께 저장돼요.</p>
+    <textarea id="memo" aria-label="내 메모" placeholder="예) 12/3 미팅: 4분기 폴더블 물량으로 라인 여유 적음. 내년 1분기 단가 협의 예정.">${esc(n.text||"")}</textarea>
+    <div class="row"><span class="status" id="ms">${n.updated?"저장됨 "+esc(n.updated):tok()?"":"이 기기에서 저장하려면 오른쪽 위 ⚙ 설정에서 토큰을 넣어주세요."}</span><button id="save">메모 저장</button></div>
+   </aside></div></div></section>`;
+  document.getElementById("save").addEventListener("click",()=>saveNote(id,{text:document.getElementById("memo").value}));
+  document.getElementById("st").addEventListener("click",()=>saveNote(id,{star:!(S.notes[id]?.star)}));
+}
+let saving=false;
+const GH={owner:"mingugim33",repo:"pcb-registry",path:"data/notes.json"};
+const tok=()=>{try{return localStorage.getItem("ghToken")||""}catch(e){return ""}};
+const b64=s=>btoa(unescape(encodeURIComponent(s)));
+const unb64=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,""))));
+async function ghGet(){
+  const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.path}?ts=${Date.now()}`,{headers:{Authorization:"Bearer "+tok(),Accept:"application/vnd.github+json"}});
+  if(!r.ok)throw new Error("get "+r.status);
+  const j=await r.json();return {sha:j.sha,data:JSON.parse(unb64(j.content)||"{}")};
+}
+async function saveNote(id,patch){
+  if(!tok()){openSettings();return;}
+  if(saving)return;
+  saving=true;const ms=document.getElementById("ms");if(ms)ms.textContent="저장 중…";
+  const d=new Date(),stamp=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")} ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`;
+  try{
+    for(let t=0;t<2;t++){
+      const cur=await ghGet();
+      const prev=cur.data[id]||{};
+      cur.data[id]={text:prev.text||"",star:!!prev.star,...patch,updated:stamp};
+      const r=await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/contents/${GH.path}`,{method:"PUT",headers:{Authorization:"Bearer "+tok(),Accept:"application/vnd.github+json"},body:JSON.stringify({message:"메모 수정: "+id,content:b64(JSON.stringify(cur.data,null,1)),sha:cur.sha})});
+      if(r.ok){S.notes=cur.data;break;}
+      if(r.status!==409||t===1)throw new Error("put "+r.status);
+    }
+    if(location.hash==="#c-"+id){const t=document.getElementById("memo")?.value;detail(id);if(patch.star!==undefined&&t!==undefined)document.getElementById("memo").value=t;}
+  }catch(e){const m=document.getElementById("ms");if(m)m.textContent="저장하지 못했어요. 설정의 토큰을 확인해주세요.";}
+  saving=false;
+}
+function openSettings(){
+  const dlg=document.getElementById("set");document.getElementById("tok").value=tok();dlg.hidden=false;document.getElementById("tok").focus();
+}
+function render(){
+  const h=location.hash.replace(/^#/,"");
+  if(h.startsWith("c-"))detail(h.slice(2));else home();
+}
+window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);});
+render();
+(async()=>{
+  const ts=Date.now();
+  try{
+    const r=await fetch("data/companies.json?ts="+ts);
+    if(!r.ok)throw 0;
+    S.list=(await r.json()).sort((a,b)=>(a.order??999)-(b.order??999));
+  }catch(e){S.err="업체 목록을 불러오지 못했어요.";}
+  try{
+    if(tok()){S.notes=(await ghGet()).data;}
+    else{const r=await fetch("data/notes.json?ts="+ts);if(r.ok)S.notes=await r.json();}
+  }catch(e){}
+  S.loaded=true;S.uid=1;render();
+})();
+document.getElementById("gear").addEventListener("click",openSettings);
+document.getElementById("setClose").addEventListener("click",()=>{document.getElementById("set").hidden=true;});
+document.getElementById("setSave").addEventListener("click",async()=>{
+  const v=document.getElementById("tok").value.trim();
+  try{v?localStorage.setItem("ghToken",v):localStorage.removeItem("ghToken");}catch(e){}
+  const st=document.getElementById("setMsg");
+  if(!v){st.textContent="토큰을 지웠어요. 이 기기에서는 보기만 할 수 있어요.";return;}
+  st.textContent="확인 중…";
+  try{S.notes=(await ghGet()).data;st.textContent="연결됐어요. 이 기기에서 메모를 저장할 수 있어요.";render();}
+  catch(e){st.textContent="연결하지 못했어요. 토큰 권한(Contents 읽기·쓰기)을 확인해주세요.";}
+});
+}
+</script>
+</body>
+</html>
