@@ -1,0 +1,117 @@
+{
+ "updated": "2026-11-29",
+ "summary": "오스트리아 레오벤에 본사를 둔 빈 증시 상장(ATS) 회사로, AI·서버 프로세서용 IC 기판과 고급 HDI·mSAP PCB를 만들어요. 2026/27 회계연도 상반기(4~9월)에 흑자로 돌아섰고, AMD·마벨과 손잡고 말레이시아 쿨림 증설을 키우고 있어요.",
+ "facts": [
+  {
+   "k": "설립",
+   "v": "1987년 (본사 오스트리아 레오벤)"
+  },
+  {
+   "k": "최근 실적",
+   "v": "2026/27 회계연도 상반기(2026년 4~9월) 매출 12억 유로, EBITDA 4.09억 유로, 순이익 1.66억 유로 (유로)"
+  },
+  {
+   "k": "생산거점",
+   "v": "오스트리아 레오벤·페링, 중국 상하이·충칭, 인도 난잔구드, 말레이시아 쿨림 (한국 안산 공장은 2025년 1월 매각)"
+  }
+ ],
+ "make": [
+  "충칭과 쿨림에서 고성능 CPU·GPU·AI 프로세서용 IC 기판을 만들어요",
+  "상하이에서는 스마트폰·노트북·자동차용 HDI와 mSAP(미세회로) PCB를 대량으로 만들어요",
+  "레오벤은 고급 다층·HDI 기판, 서버용 임베디드 전원 기판, IC 기판 코어를 만들고 새 공장도 짓고 있어요",
+  "페링 공장은 자동차·산업용으로 연성·경연성·고주파·IMS 기판도 만들어요"
+ ],
+ "sell": [
+  "AMD는 데이터센터 프로세서용 IC 기판 고객이고, 2026년 6월 쿨림 증설의 바탕이 된 계약 상대로 공개됐어요",
+  "2026년 9월 마벨(Marvell)과 AI·클라우드용 첨단 IC 기판 공급 협력을 넓혔다고 발표했어요",
+  "쿨림 증설에는 이름을 밝히지 않은 '선도 기술 기업' 한 곳도 참여해요",
+  "애플 공급업체 목록(2015·2016년)에 이름이 올랐던 이력이 있어요"
+ ],
+ "results": [
+  "2026/27 상반기 매출 12억 유로(전년 대비 +45%), EBITDA 4.09억 유로(이익률 33.2%), 순이익 1.66억 유로로 지난해 적자(-0.63억 유로)에서 흑자로 바뀌었어요",
+  "2분기(7~9월)만 보면 매출 6.82억 유로로 분기 최대이고, 순이익은 1.25억 유로예요",
+  "가동률 상승과 신규 설비 램프업, 제품 구성·가격 개선이 실적을 끌어올렸어요",
+  "연간 전망(환율 제외 매출 +45~55%, EBITDA 이익률 32~37%, 설비투자 10억~12억 유로)을 그대로 유지했어요"
+ ],
+ "news": [
+  {
+   "title": "2분기 사상 최대 실적, 연간 전망 유지",
+   "src": "AT&S 보도자료(EQS)",
+   "date": "2026-11-05",
+   "url": "https://live.deutsche-boerse.com/news/EQS-News-AT-S-reports-record-second-quarter-results-and-fully-confirms-full-year-guidance-a4ccfcd4-af2a-47f9-a2b6-18c633282cfb",
+   "text": "분기 매출 6.82억 유로로 최대이고, 상반기 순이익이 흑자로 돌아섰어요."
+  },
+  {
+   "title": "2022년 하이브리드 채권 조기 상환 발표",
+   "src": "AT&S 보도자료",
+   "date": "2026-10-08",
+   "url": "https://www.placera.se/pressmeddelanden/at-s-announces-early-redemption-of-2022-hybrid-bond-20261008",
+   "text": "3.5억 유로 채권을 10월 22일 갚고, 이자가 절반 정도인 새 전환형 채권으로 바꿨어요."
+  },
+  {
+   "title": "마벨과 AI용 IC 기판 협력 확대",
+   "src": "Evertiq",
+   "date": "2026-09-24",
+   "url": "https://evertiq.com/news/2026-09-24-ats-expands-agreement-with-marvell-technology-for-ai-infrastructure",
+   "text": "칩렛 구조가 늘면서 더 크고 층수가 많은 기판이 필요해져 쿨림 생산능력을 함께 늘려요."
+  },
+  {
+   "title": "1분기 흑자 전환, 연간 전망 유지",
+   "src": "AT&S 보도자료",
+   "date": "2026-08-04",
+   "url": "https://ats.net/en/ir-news/ats-delivers-a-strong-first-quarter-and-reaffirms-full-year-guidance/",
+   "text": "매출 5.49억 유로, 순이익 0.41억 유로로 전년 적자에서 벗어났어요."
+  },
+  {
+   "title": "쿨림에 최대 20억 유로 증설, 전망 상향",
+   "src": "AT&S 보도자료",
+   "date": "2026-06-15",
+   "url": "https://ats.net/en/press/ats-expands-kulim-site-to-support-long-term-customer-demand-and-deepen-strategic-technology-partnerships/",
+   "text": "AMD 등과의 계약을 바탕으로 2공장 설비와 IC 기판 코어 신공장을 짓고, 연간 전망을 크게 올렸어요."
+  }
+ ],
+ "relation": "AT&S는 IC 기판과 경성 HDI·mSAP 기판이 중심이라 디스플레이 FPCB는 주력이 아니고, 삼성디스플레이에 FPCB를 공급한다는 공개 자료도 없어요. 오스트리아 페링 공장이 연성·경연성 기판을 만들지만 자동차·산업용이에요. 한국 안산 공장(AT&S 코리아)은 2025년 1월 이탈리아 SOMACIS에 팔아서 지금은 국내 생산거점이 없어요.",
+ "checks": [
+  "페링 공장의 연성·경연성 기판 기술(층수, 최소 선폭, 굴곡 신뢰성)이 디스플레이용 사양을 맞출 수 있는지, 소량 샘플 대응이 되는지",
+  "AI용 IC 기판 증설에 투자가 몰리는 동안 상하이 HDI·mSAP 라인의 모바일·디스플레이 주변 기판 물량은 어떻게 배분되는지",
+  "유리섬유 등 핵심 소재 공급이 빠듯하다고 밝혔는데, 원자재 부족 시 납기·가격 조정 원칙은 무엇인지"
+ ],
+ "sources": [
+  {
+   "title": "AT&S 보도자료(EQS), 2분기·상반기 실적 (2026-11-05)",
+   "url": "https://live.deutsche-boerse.com/news/EQS-News-AT-S-reports-record-second-quarter-results-and-fully-confirms-full-year-guidance-a4ccfcd4-af2a-47f9-a2b6-18c633282cfb"
+  },
+  {
+   "title": "I-Connect007, 2분기 실적 (2026-11)",
+   "url": "https://iconnect007.com/article/152292/ats-reports-record-q2-results-reaffirms-fy202627-guidance/152289/pcb"
+  },
+  {
+   "title": "AT&S, 1분기 실적 (2026-08-04)",
+   "url": "https://ats.net/en/ir-news/ats-delivers-a-strong-first-quarter-and-reaffirms-full-year-guidance/"
+  },
+  {
+   "title": "AT&S, 쿨림 증설 (2026-06-15)",
+   "url": "https://ats.net/en/press/ats-expands-kulim-site-to-support-long-term-customer-demand-and-deepen-strategic-technology-partnerships/"
+  },
+  {
+   "title": "Evertiq, 마벨 협력 확대 (2026-09-24)",
+   "url": "https://evertiq.com/news/2026-09-24-ats-expands-agreement-with-marvell-technology-for-ai-infrastructure"
+  },
+  {
+   "title": "AT&S, 하이브리드 채권 조기 상환 (2026-10-08)",
+   "url": "https://www.placera.se/pressmeddelanden/at-s-announces-early-redemption-of-2022-hybrid-bond-20261008"
+  },
+  {
+   "title": "AT&S, 전 세계 사업장",
+   "url": "https://ats.net/en/company/ats-worldwide/"
+  },
+  {
+   "title": "AT&S, 안산 공장 매각 완료 (2025-01-31)",
+   "url": "https://ats.net/en/ir-news/ats-completes-the-sale-of-the-plant-in-ansan-korea/"
+  },
+  {
+   "title": "Wikipedia, AT&S (설립 연도·고객 이력)",
+   "url": "https://en.wikipedia.org/wiki/AT%26S"
+  }
+ ]
+}

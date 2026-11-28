@@ -1,0 +1,125 @@
+{
+ "updated": "2026-11-29",
+ "summary": "일본 기후현 오가키에 본사를 둔 도쿄증권거래소 상장(4062) 회사로, AI 서버·CPU용 IC 패키지 기판(FC-BGA)이 주력이에요. 2026년 4~9월 상반기에 이익이 크게 늘어 연간 전망을 두 번 올렸고, 엔비디아가 오노 공장 증설에 선급금을 대기로 했어요.",
+ "facts": [
+  {
+   "k": "설립",
+   "v": "1912년 이비가와전력으로 시작, 1982년 지금 이름으로 변경 (본사 일본 기후현 오가키시)"
+  },
+  {
+   "k": "최근 실적",
+   "v": "2027년 3월기 상반기(2026년 4~9월) 매출 2,625억 엔, 영업이익 601억 엔 (연결, 엔화)"
+  },
+  {
+   "k": "생산거점",
+   "v": "일본 기후현 오가키·오가키중앙·아오야기·가와마(河間)·오노 등 전자 사업장, 해외 말레이시아 페낭·필리핀 생산법인, 세라믹 부문은 헝가리·프랑스 등"
+  }
+ ],
+ "make": [
+  "전자 부문: PC·서버·AI 가속기용 IC 패키지 기판(FC-BGA)을 만들고, 일반 인쇄배선판(PWB)도 해요",
+  "세라믹 부문: 디젤 자동차 배기가스 필터(DPF), 촉매 담체 고정용 매트, 고온 단열재, 특수 흑연 제품을 만들어요",
+  "AI 서버용 고성능 기판 수요에 맞춰 2026~2028년도 3년간 전자 부문에 약 5,000억 엔 투자를 승인했어요",
+  "디스플레이용 FPCB(연성기판)는 제품군에 없어요"
+ ],
+ "sell": [
+  "엔비디아가 2026년 10월 발표에서 이비덴 오노 공장에 수십억 달러 규모 생산능력 예약 선급금을 준다고 밝혀서, 공식적으로 확인된 핵심 고객이에요",
+  "인텔은 오랫동안 주요 고객으로 알려져 있어요(공개 자료 기준)",
+  "회사는 AI·범용 서버용 기판과 스위치 IC용 기판 수요가 계속 좋을 거라고 설명했어요",
+  "세라믹 부문은 유럽 등 자동차 업체에 배기가스 부품을 공급해요"
+ ],
+ "results": [
+  "상반기(2026년 4~9월) 매출 2,625억 엔(전년 대비 +34%), 영업이익 601억 엔(+85%), 순이익 386억 엔(+75%)이에요",
+  "2분기(7~9월)만 보면 매출 1,393억 엔(+42%), 영업이익 332억 엔(약 2.2배)으로 영업이익률이 23.9%까지 올라갔어요",
+  "연간 전망은 매출 5,650억 엔, 영업이익 1,330억 엔, 순이익 890억 엔으로 8월에 이어 10월에 다시 올렸어요",
+  "AI 서버용 고부가 기판 주문 증가와 엔화 약세가 실적 개선 이유로 보도됐어요"
+ ],
+ "news": [
+  {
+   "title": "상반기 실적 발표, 순이익 전망 올해 두 번째 상향",
+   "src": "로이터(뉴스위크 재팬 게재)",
+   "date": "2026-10-29",
+   "url": "https://www.newsweekjapan.jp/articles/-/338461",
+   "text": "AI 서버용 기판 주문이 늘어 연간 순이익 전망을 840억 엔에서 890억 엔으로 올렸어요."
+  },
+  {
+   "title": "고기능 IC 패키지 기판에 약 1,510억 엔 설비투자",
+   "src": "가부탄(이비덴 공시 인용)",
+   "date": "2026-10-29",
+   "url": "https://s.kabutan.jp/news/n202610290993/",
+   "text": "가와마 공장 Cell6와 해외 공장에 투자하고, 2029년도부터 단계적으로 양산할 계획이에요."
+  },
+  {
+   "title": "엔비디아, 오노 공장 증설에 생산능력 예약 선급금",
+   "src": "I-Connect007(엔비디아 발표)",
+   "date": "2026-10-21",
+   "url": "https://iconnect007.com/article/152086/nvidia-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout/152083/smt",
+   "text": "오노 공장 능력을 지금의 3배로 늘리는 계획이고, 늘어난 물량은 2028년 1분기부터 올라와요."
+  },
+  {
+   "title": "1분기 호실적에 연간 경상이익 전망 41% 상향",
+   "src": "가부탄",
+   "date": "2026-08-04",
+   "url": "https://s.kabutan.jp/news/k202608040082/",
+   "text": "4~6월 매출 1,232억 엔(+26%), 영업이익 269억 엔(+52%)을 냈고 1대2 주식분할도 진행했어요."
+  },
+  {
+   "title": "전자 부문 약 5,000억 엔 투자 승인",
+   "src": "I-Connect007",
+   "date": "2026-02-27",
+   "url": "https://iconnect007.com/article/148977/ibiden-approves-500-billion-electronics-investment-expands-ic-substrate-capacity-at-ono-plant/148974/flex",
+   "text": "2026~2028년도에 걸쳐 오노 공장(Cell8) 중심으로 고성능 서버용 기판 생산을 늘려요."
+  }
+ ],
+ "relation": "이비덴은 반도체 패키지 기판 전문 업체라 디스플레이 FPCB를 만들지 않고, 삼성디스플레이 FPCB 공급사로 알려진 자료도 없어요. 다만 AI 기판 증설로 동박·드릴·도금 설비 같은 기판 공통 자재와 장비 수요를 빨아들이는 큰손이라, FPCB 협력사의 원자재 수급을 볼 때 참고하면 좋아요.",
+ "checks": [
+  "AI 서버 기판 증설(오노·가와마)로 동박·약품·레이저 드릴 같은 공통 자재와 장비를 대량 확보하면서, FPCB 업체들이 쓰는 자재의 납기나 가격에 영향이 생기고 있는지",
+  "일반 인쇄배선판(PWB) 사업 규모와 방향은 어떤지, 디스플레이나 모바일용 기판으로 다시 넓힐 계획이 있는지",
+  "엔비디아 선급금처럼 고객이 생산능력을 미리 예약하는 방식이 업계에 퍼지면, 우리도 핵심 기판 물량을 장기계약으로 묶어야 할지"
+ ],
+ "sources": [
+  {
+   "title": "가부탄, 이비덴 상반기 실적·연간 전망 (2026-10-29)",
+   "url": "https://s.kabutan.jp/news/k202610290068/"
+  },
+  {
+   "title": "가부탄, 실적·배당 상향과 설비투자 (2026-10-29)",
+   "url": "https://s.kabutan.jp/news/n202610290993/"
+  },
+  {
+   "title": "뉴스위크 재팬(로이터), 순이익 전망 상향·엔비디아 선급금 (2026-10-29)",
+   "url": "https://www.newsweekjapan.jp/articles/-/338461"
+  },
+  {
+   "title": "FourWeekMBA, 1,510억 엔 투자 정리 (2026-10)",
+   "url": "https://fourweekmba.com/ai-ibiden-plans-151-billion-yen-investment-above-annual-profit/"
+  },
+  {
+   "title": "I-Connect007, 엔비디아 공급망 증설 발표 (2026-10-21)",
+   "url": "https://iconnect007.com/article/152086/nvidia-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout/152083/smt"
+  },
+  {
+   "title": "가부탄, 1분기 실적·전망 상향 (2026-08-04)",
+   "url": "https://s.kabutan.jp/news/k202608040082/"
+  },
+  {
+   "title": "I-Connect007, 5,000억 엔 투자 승인 (2026-02-27)",
+   "url": "https://iconnect007.com/article/148977/ibiden-approves-500-billion-electronics-investment-expands-ic-substrate-capacity-at-ono-plant/148974/flex"
+  },
+  {
+   "title": "Semi-Connect, 이비덴 국내 공장 목록",
+   "url": "https://semi-connect.net/ibiden-factory-list/"
+  },
+  {
+   "title": "I-Connect007, 동남아 생산법인 재생에너지 전환 (2022-09-28)",
+   "url": "https://iconnect007.com/article/133535/ibiden-group-switches-to-100-renewables-in-southeast-asia/133538/flex"
+  },
+  {
+   "title": "Stock Analysis, 이비덴 회사 개요",
+   "url": "https://stockanalysis.com/quote/otc/IBIDF/company"
+  },
+  {
+   "title": "Wikipedia, Ibiden",
+   "url": "https://en.wikipedia.org/wiki/Ibiden"
+  }
+ ]
+}
