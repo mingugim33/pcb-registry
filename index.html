@@ -102,8 +102,8 @@ pre.pic{background:var(--card);border-radius:10px;padding:14px;font-size:13px;li
 <div id="set" hidden style="position:fixed;inset:0;z-index:10;background:color-mix(in srgb,var(--ink) 45%,transparent);display:grid;place-items:center;padding:16px">
 <div style="background:var(--bg);border-radius:12px;padding:20px;max-width:460px;width:100%">
 <h2>이 기기에서 편집하기</h2>
-<p class="note">메모와 관심 표시를 저장하려면 GitHub 토큰이 필요해요. 토큰은 이 기기 브라우저에만 저장돼요. 노트북과 아이패드에서 각각 한 번씩 넣어주세요.</p>
-<label for="tok" class="note">GitHub 토큰 (pcb-registry 저장소 Contents 읽기·쓰기)</label>
+<p class="note">내 메모와 관심(★)은 비공개 저장소에 있어서, 토큰을 넣은 기기에서만 보이고 저장돼요. 토큰은 이 기기 브라우저에만 저장돼요. 노트북과 아이패드에서 각각 한 번씩 넣어주세요.</p>
+<label for="tok" class="note">GitHub 토큰 (pcb-registry-notes 저장소 Contents 읽기·쓰기)</label>
 <input id="tok" type="password" autocomplete="off" placeholder="github_pat_로 시작하는 값">
 <p class="note" id="setMsg"></p>
 <div class="row"><button id="setClose">닫기</button><button id="setSave" aria-pressed="true">저장</button></div>
@@ -155,14 +155,14 @@ function home(){
   app.innerHTML=`<section class="band"><div class="wrap">${nav("c")}
    <div class="top"><div><h1>PCB 업체 공시함</h1><p class="lede">디스플레이 FPCB 조달에 필요한 글로벌 PCB 업체 ${L.length}곳을 나라와 분야로 정리했어요. 업체를 누르면 공시·주가 바로가기, 프로필, 내 메모가 열려요.</p></div>
    <div><input id="q" type="search" placeholder="업체명, 제품, 종목코드 검색" value="${esc(S.q)}" aria-label="업체 검색">
-   <div class="tools" style="margin-top:8px">${[["all","전체"],...SEGS.map(s=>[s,SEG[s]])].map(([k,v])=>`<button data-seg="${k}" aria-pressed="${S.seg===k}">${v}</button>`).join("")}<button id="star" aria-pressed="${S.star}">★ 관심</button></div></div></div>
+   <div class="tools" style="margin-top:8px">${[["all","전체"],...SEGS.map(s=>[s,SEG[s]])].map(([k,v])=>`<button data-seg="${k}" aria-pressed="${S.seg===k}">${v}</button>`).join("")}${tok()?`<button id="star" aria-pressed="${S.star}">★ 관심</button>`:""}</div></div></div>
    ${body}</div></section>
    <section class="band" style="padding-top:0"><div class="wrap"><h2>전체 목록 <span class="note">${shown.length}곳</span></h2>${S.loaded&&L.length?tbl:""}
    <p class="note" style="margin-top:14px">기본 정보는 공개 자료 기준 참고용이에요. 종목코드와 수치는 각 나라 공시 사이트에서 확인해주세요. 상세 프로필은 36곳 모두 매일 새벽 자동으로 갱신돼요.</p></div></section>`;
   const q=document.getElementById("q");
   q.addEventListener("input",()=>{S.q=q.value;const pos=q.selectionStart;render();const n=document.getElementById("q");n.focus();n.setSelectionRange(pos,pos);});
   app.querySelectorAll("[data-seg]").forEach(b=>b.addEventListener("click",()=>{S.seg=b.dataset.seg;render();}));
-  document.getElementById("star").addEventListener("click",()=>{S.star=!S.star;render();});
+  document.getElementById("star")?.addEventListener("click",()=>{S.star=!S.star;render();});
   app.querySelectorAll("tbody tr").forEach(r=>r.addEventListener("click",()=>{location.hash="c-"+r.dataset.id;}));
 }
 function links(c){
@@ -200,16 +200,18 @@ function detail(id){
     <dl class="facts" style="margin-top:6px"><dt>주력 제품</dt><dd>${esc(c.products)}</dd><dt>상장</dt><dd>${esc(c.exchange||"–")}${c.ticker?" · "+esc(c.ticker):""}</dd>${c.note?`<dt>참고</dt><dd>${esc(c.note)}</dd>`:""}</dl>
     <h2 style="margin-top:28px">상세 프로필</h2>${profile(c.profile)}${related(c.id)}
    </div>
-   <aside class="side"><div class="row" style="margin-top:0"><h2 style="margin:0">내 메모</h2><button class="star" id="st" aria-pressed="${!!n.star}" aria-label="관심 업체">${n.star?"★":"☆"}</button></div>
-    <p class="note">미팅 내용, 견적, 담당자 정보 등을 적어두세요. 저장소에 함께 저장돼요.</p>
+   <aside class="side">${tok()?`<div class="row" style="margin-top:0"><h2 style="margin:0">내 메모</h2><button class="star" id="st" aria-pressed="${!!n.star}" aria-label="관심 업체">${n.star?"★":"☆"}</button></div>
+    <p class="note">미팅 내용, 견적, 담당자 정보 등을 적어두세요. 비공개 저장소에 저장돼요.</p>
     <textarea id="memo" aria-label="내 메모" placeholder="예) 12/3 미팅: 4분기 폴더블 물량으로 라인 여유 적음. 내년 1분기 단가 협의 예정.">${esc(n.text||"")}</textarea>
-    <div class="row"><span class="status" id="ms">${n.updated?"저장됨 "+esc(n.updated):tok()?"":"이 기기에서 저장하려면 오른쪽 위 ⚙ 설정에서 토큰을 넣어주세요."}</span><button id="save">메모 저장</button></div>
+    <div class="row"><span class="status" id="ms">${n.updated?"저장됨 "+esc(n.updated):""}</span><button id="save">메모 저장</button></div>`:`<h2 style="margin:0 0 6px">내 메모</h2><p class="note">메모와 관심(★)은 토큰을 넣은 기기에서만 보여요.</p><button id="unlock">⚙ 토큰 넣기</button>`}
    </aside></div></div></section>`;
-  document.getElementById("save").addEventListener("click",()=>saveNote(id,{text:document.getElementById("memo").value}));
-  document.getElementById("st").addEventListener("click",()=>saveNote(id,{star:!(S.notes[id]?.star)}));
+  if(tok()){
+    document.getElementById("save").addEventListener("click",()=>saveNote(id,{text:document.getElementById("memo").value}));
+    document.getElementById("st").addEventListener("click",()=>saveNote(id,{star:!(S.notes[id]?.star)}));
+  }else document.getElementById("unlock").addEventListener("click",openSettings);
 }
 let saving=false;
-const GH={owner:"mingugim33",repo:"pcb-registry",path:"data/notes.json"};
+const GH={owner:"mingugim33",repo:"pcb-registry-notes",path:"notes.json"};
 const tok=()=>{try{return localStorage.getItem("ghToken")||""}catch(e){return ""}};
 const b64=s=>btoa(unescape(encodeURIComponent(s)));
 const unb64=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,""))));
@@ -315,7 +317,6 @@ render();
   for(const [k,f] of [["briefs","briefings"],["lessons","lessons"]]){try{const r=await fetch("data/"+f+".json?ts="+ts);if(r.ok)S[k]=await r.json();}catch(e){}}
   try{
     if(tok()){S.notes=(await ghGet()).data;}
-    else{const r=await fetch("data/notes.json?ts="+ts);if(r.ok)S.notes=await r.json();}
   }catch(e){}
   S.loaded=true;S.uid=1;render();
 })();
@@ -325,10 +326,10 @@ document.getElementById("setSave").addEventListener("click",async()=>{
   const v=document.getElementById("tok").value.trim();
   try{v?localStorage.setItem("ghToken",v):localStorage.removeItem("ghToken");}catch(e){}
   const st=document.getElementById("setMsg");
-  if(!v){st.textContent="토큰을 지웠어요. 이 기기에서는 보기만 할 수 있어요.";return;}
+  if(!v){S.notes={};S.star=false;st.textContent="토큰을 지웠어요. 이 기기에서는 메모가 보이지 않아요.";render();return;}
   st.textContent="확인 중…";
   try{S.notes=(await ghGet()).data;st.textContent="연결됐어요. 이 기기에서 메모를 저장할 수 있어요.";render();}
-  catch(e){st.textContent="연결하지 못했어요. 토큰 권한(Contents 읽기·쓰기)을 확인해주세요.";}
+  catch(e){st.textContent="연결하지 못했어요. 토큰에 pcb-registry-notes 저장소 Contents 읽기·쓰기 권한이 있는지 확인해주세요.";}
 });
 }
 </script>
