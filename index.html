@@ -274,7 +274,7 @@ function lessons(){
   PART.forEach(([st,nm],i)=>{const en=(PART[i+1]?.[0]??41);html+=`<h2 style="margin-top:22px">${nm}</h2><div class="cards">`;
     for(let n=st;n<en;n++){const l=have.get(n);html+=`<a class="card${l?"":" off"}" href="#lesson-${n}"><span class="d">#${n}${l?"":" · 예정"}</span><h3>${esc(l?.topic||CUR[n-1])}</h3>${l?`<span class="note">${esc(l.analogy)}</span>`:""}</a>`;}
     html+=`</div>`;});
-  app.innerHTML=`<section class="band"><div class="wrap">${nav("l")}<h1>PCB 쉬운 상식</h1><p class="lede">평일 아침 07:13 메일로 받는 상식 40개를 순서대로 모아요. 지금 ${S.lessons.length}개를 배웠어요.</p>${html}</div></section>`;
+  app.innerHTML=`<section class="band"><div class="wrap">${nav("l")}<h1>PCB 쉬운 상식</h1><p class="lede">PCB 조달에 꼭 필요한 상식 40개를 순서대로 모았어요. 평일 아침 07:13 메일로도 하나씩 와요.</p>${html}</div></section>`;
 }
 function lesson(n){
   const l=S.lessons.find(x=>x.no===n);
@@ -288,6 +288,7 @@ function lesson(n){
   ${(l.terms||[]).length?`<h2 style="margin-top:24px">회사에서는 이렇게 말해요</h2><dl class="facts">${l.terms.map(t=>`<dt>${esc(t.k)}</dt><dd>${esc(t.v)}</dd>`).join("")}</dl>`:""}
   ${l.why?`<h2 style="margin-top:24px">조달 담당에게 왜 중요할까</h2><p>${esc(l.why)}</p>`:""}
   ${q.q?`<h2 style="margin-top:24px">퀴즈</h2><p>${esc(q.q)}</p><div class="opts">${(q.options||[]).map((o,i)=>`<button data-i="${i}">${["①","②","③","④","⑤"][i]||""} ${esc(o)}</button>`).join("")}</div><p id="qa" class="note" hidden>${esc(q.explain||"")}</p>`:""}
+  ${(l.sources||[]).length?`<h3>출처</h3><ul class="note">${l.sources.map(x=>`<li>${link(x.title,x.url)}</li>`).join("")}</ul>`:""}
   <div class="row" style="margin-top:28px">${prev?`<a class="back" href="#lesson-${prev.no}">← #${prev.no} ${esc(prev.topic)}</a>`:"<span></span>"}${next?`<a class="back" href="#lesson-${next.no}">#${next.no} ${esc(next.topic)} →</a>`:`<span class="note">다음: #${n+1} ${esc(CUR[n]||"")}</span>`}</div>
   </div></section>`;
   app.querySelectorAll(".opts button").forEach(b=>b.addEventListener("click",()=>{app.querySelectorAll(".opts button").forEach(x=>{const i=+x.dataset.i;if(i===q.answer)x.classList.add("ok");else if(x===b)x.classList.add("no");});document.getElementById("qa").hidden=false;}));
