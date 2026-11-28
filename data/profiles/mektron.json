@@ -1,0 +1,103 @@
+{
+ "updated": "2026-11-29",
+ "summary": "1969년 NOK의 FPCB 자회사로 출발한 일본 대표 FPCB 업체예요. 2024년 7월 사명을 메크텍(MEKTEC)으로 바꿨고, 스마트폰·HDD·자동차 배터리용 FPCB를 만들어요. 2026년 10월부터는 지주회사 NOK Group 아래에 있어요.",
+ "facts": [
+  {
+   "k": "설립",
+   "v": "1969년 (NOK의 FPCB 제조 자회사 '일본메크트론'으로 출발, 2024년 7월 1일 메크텍 주식회사로 사명 변경)"
+  },
+  {
+   "k": "최근 실적",
+   "v": "비상장이라 모회사 실적으로 대신해요. NOK 2027년 3월기 상반기(2026년 4~9월) 연결 매출 3,772억엔(+5.0%), 영업이익 182억엔(+15.6%). 메크텍이 속한 전자부품 부문은 영업적자(상반기 부문 수치 미확인, 1분기 4~6월은 매출 811억엔, 영업손실 22억엔)"
+  },
+  {
+   "k": "생산거점",
+   "v": "일본(이바라키현 우시쿠 공장) 등 국내외 거점. 해외 거점 국가는 공식 자료로 확인해주세요(구인 정보 등에 베트남·태국 법인명이 보여요, 추정)"
+  }
+ ],
+ "make": [
+  "단면·양면·다층 FPCB, 부품 실장 FPCB, 고속 전송용 FPCB",
+  "스마트폰 등 모바일 기기, HDD 헤드 부품, 폴더블폰, 전기차 배터리, 웨어러블·로봇용 FPCB",
+  "의료기기용 FPCB 등 새 용도를 대학·정부 기관과 함께 개발 중이라고 소개했어요"
+ ],
+ "sell": [
+  "NOK 1분기 설명에 따르면 스마트폰, 자동차 배터리, HDD 용도에서 판매가 늘었어요",
+  "개별 고객사 이름은 이번에 확인한 공개 출처에 나오지 않았어요"
+ ],
+ "results": [
+  "NOK 2027년 3월기 상반기(2026년 4~9월) 연결 매출 3,772억엔(+5.0%), 영업이익 182억엔(+15.6%). 씰(Seal) 사업 성장이 전자부품 부문 적자를 메웠다는 설명이에요",
+  "전자부품 부문 1분기(2026년 4~6월) 매출 811억엔(+11.2%), 영업손실 22억엔으로 적자 폭이 커졌어요(전년 동기 1억엔 손실). 인건비 등 고정비 증가와 아시아 생산국 통화 강세가 원인이에요",
+  "참고로 전년 상반기(2025년 4~9월) 전자부품 부문은 매출 1,625억엔(-17.7%), 영업이익 21억엔(-66.5%)이었어요",
+  "NOK Group의 2027년 3월기 전체 전망은 매출 8,446억엔, 영업이익 423억엔(이글공업 통합 반영)이에요"
+ ],
+ "news": [
+  {
+   "title": "NOK 상반기 실적, 씰 사업이 전자부품 적자 상쇄",
+   "src": "Quartr",
+   "date": "2026-11",
+   "url": "https://quartr.com/events/nok-corporation-7240-q2-2027_F4TwX6ze",
+   "text": "상반기 매출·영업이익은 늘었지만 메크텍이 속한 전자부품 부문은 영업적자였어요."
+  },
+  {
+   "title": "NOK와 이글공업 경영통합, 지주회사 'NOK Group' 출범",
+   "src": "교도통신 PR와이어",
+   "date": "2026-10-01",
+   "url": "https://kyodonewsprwire.jp/release/202610017096",
+   "text": "공동 주식이전으로 지주회사가 생겼고, 메크텍은 그룹 5개 핵심 회사 중 하나로 들어갔어요."
+  },
+  {
+   "title": "NOK 1분기 전자부품 매출 증가에도 적자 확대",
+   "src": "European Rubber Journal",
+   "date": "2026-08-27",
+   "url": "https://www.european-rubber-journal.com/article/2099609/nok-results-lifted-by-strong-sealing-business",
+   "text": "스마트폰·배터리·HDD 물량은 늘었지만 고정비와 통화 영향으로 손실이 커졌어요."
+  },
+  {
+   "title": "메크텍, 도쿄 미나토구에 새 본사 개설",
+   "src": "교도통신 PR와이어",
+   "date": "2026-05-21",
+   "url": "https://kyodonewsprwire.jp/release/202605219451",
+   "text": "우시쿠 공장 등에 흩어진 본사 기능을 도쿄 니시신바시 새 사무소로 모았어요."
+  }
+ ],
+ "relation": "스마트폰용 FPCB 분야의 오래된 일본 대형 업체로, 국내 FPCB 업계에서도 글로벌 경쟁사로 꼽혀요. 삼성디스플레이와의 거래 관계는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
+ "checks": [
+  "전자부품 부문 적자가 이어지는 가운데 NOK Group 통합 후 FPCB 사업 구조조정이나 거점 재편 계획이 있는지",
+  "우리 물량을 맡을 생산 거점이 어디이고, 현지 통화 강세에 따른 단가 인상 요청 가능성은 어떤지",
+  "사명 변경(일본메크트론→메크텍)과 지주회사 전환에 맞춰 계약 주체·인증 서류가 정리됐는지"
+ ],
+ "sources": [
+  {
+   "title": "Quartr, NOK 2027년 3월기 2분기 실적 요약",
+   "url": "https://quartr.com/events/nok-corporation-7240-q2-2027_F4TwX6ze"
+  },
+  {
+   "title": "European Rubber Journal, NOK 1분기 실적 (2026-08-27)",
+   "url": "https://www.european-rubber-journal.com/article/2099609/nok-results-lifted-by-strong-sealing-business"
+  },
+  {
+   "title": "European Rubber Journal, NOK 전년 상반기 실적 (2025-11-26)",
+   "url": "https://www.european-rubber-journal.com/article/2098389/nok-earnings-fall-on-weaker-sales-seal-business-remains-bright-spot"
+  },
+  {
+   "title": "교도통신 PR와이어, NOK Group 설립 (2026-10-01)",
+   "url": "https://kyodonewsprwire.jp/release/202610017096"
+  },
+  {
+   "title": "JPX 공시, NOK Group 설립 및 상장 (2026-10-01)",
+   "url": "https://www2.jpx.co.jp/disc/641A0/140120260930542594.pdf"
+  },
+  {
+   "title": "교도통신 PR와이어, 메크텍 새 본사 (2026-05-21)",
+   "url": "https://kyodonewsprwire.jp/release/202605219451"
+  },
+  {
+   "title": "Metoree, 메크텍 회사·제품 정보",
+   "url": "https://us.metoree.com/companies/3928/"
+  },
+  {
+   "title": "ANI(Lokmat Times), 메크텍 FPC 용도 소개 (2025-12-25)",
+   "url": "https://www.lokmattimes.com/international/japan-mektec-strengthens-global-production-network-through-nok-group-collaboration"
+  }
+ ]
+}

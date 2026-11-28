@@ -1,0 +1,94 @@
+{
+ "updated": "2026-11-29",
+ "summary": "자동차 와이어 하네스 세계 대형사이자 광통신·전선 업체로, 전자 부문에서 스마트폰 등에 쓰이는 FPC를 만들어요. 2026년 상반기 FPC 수요 호조로 전자 부문 이익이 크게 늘었어요.",
+ "facts": [
+  {
+   "k": "설립",
+   "v": "1897년 창업 (본사 오사카), 도쿄증권거래소 프라임 5802"
+  },
+  {
+   "k": "최근 실적",
+   "v": "2027년 3월기 상반기(2026년 4~9월) 연결 매출 2조 7,600억엔(+16.5%), 영업이익 2,196억엔(+43.5%). FPC가 속한 전자 부문 매출 1,996억엔(+18.3%), 영업이익 286억엔(+58.9%)"
+  },
+  {
+   "k": "생산거점",
+   "v": "일본과 해외 다수. FPC는 자회사 스미토모전공프린트서킷이 개발·생산(구체 공장 위치는 공식 자료로 확인해주세요)"
+  }
+ ],
+ "make": [
+  "자동차: 와이어 하네스 등 차량 배선(매출의 절반 이상)",
+  "정보통신: 데이터센터용 광배선·광디바이스, 광섬유",
+  "전자: FPC(코일용·고주파용·파인피치), 고주파용 불소수지 FPC '플루오로서킷', FFC(스미카드), 고속 케이블(Thunderbolt 5 등), 화합물 반도체 기판(GaAs, InP)",
+  "환경에너지(전력 케이블 등), 산업소재(초경공구 등) 사업도 해요"
+ ],
+ "sell": [
+  "상반기 실적 자료에서 전자 부문 성장 이유로 '주요 고객의 견조한 FPC 수요'를 꼽았어요(고객사 이름은 미공개)",
+  "자동차 부문은 완성차 업체에 와이어 하네스를 공급해요",
+  "광통신 제품은 북미 대형 데이터센터 수요가 커요"
+ ],
+ "results": [
+  "2027년 3월기 상반기(2026년 4~9월) 연결 매출 2조 7,600억엔(+16.5%), 영업이익 2,196억엔(+43.5%), 순이익 1,594억엔(+62.7%)으로 상반기 기준 사상 최대예요",
+  "전자 부문 매출 1,996억엔(+18.3%), 영업이익 286억엔(+58.9%), 영업이익률 약 14%. FPC 수요 호조 덕분이에요",
+  "정보통신 부문 영업이익 612억엔(약 2.8배), 자동차 부문은 구리 등 원자재 비용 탓에 영업이익 537억엔(-17.7%)",
+  "연간 전망을 매출 5조 7,500억엔, 영업이익 5,000억엔으로 올렸어요"
+ ],
+ "news": [
+  {
+   "title": "electronica 2026에 FPC·Thunderbolt 5 케이블 출품",
+   "src": "스미토모전기 보도자료",
+   "date": "2026-11-04",
+   "url": "https://sumitomoelectric.com/press/2026/11/prs051",
+   "text": "독일 뮌헨 전시회에 코일용·고주파용·파인피치 FPC를 선보였어요."
+  },
+  {
+   "title": "상반기 순이익 63% 증가, 연간 전망 상향",
+   "src": "Gyokai Digest",
+   "date": "2026-10-30",
+   "url": "https://www.gyokaidigest.com/en/companies/sumitomo-electric/report/2027-Q2",
+   "text": "FPC 수요 호조로 전자 부문이 크게 성장했고, 광통신이 이익을 끌었어요."
+  },
+  {
+   "title": "3년간 설비투자 1조엔, 데이터센터용 광통신 제품 증산",
+   "src": "닛칸공업신문(뉴스위치)",
+   "date": "2026-05-14",
+   "url": "https://newswitch.jp/p/49176",
+   "text": "2029년 3월기까지 중기계획에서 정보통신 분야에 투자를 집중한다고 밝혔어요."
+  }
+ ],
+ "relation": "일본의 주요 FPC 업체 중 하나로, 국내 FPCB 업계에서도 글로벌 경쟁사로 꼽혀요. 다만 회사 전체에서 전자 부문 비중은 매출의 약 7% 수준이에요. 삼성디스플레이와의 거래 관계는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
+ "checks": [
+  "주요 고객 FPC 수요가 강한 상황에서 우리 물량에 쓸 생산 능력(캐파)을 확보할 수 있는지",
+  "구리 등 원자재 가격 상승분이 FPC 단가에 전가될 가능성과 적용 시점",
+  "고주파·파인피치 FPC 기술이 디스플레이 모듈 요구 사양(초박형, 미세 피치)에 맞는지와 생산 공장 위치"
+ ],
+ "sources": [
+  {
+   "title": "Gyokai Digest, 2027년 3월기 2분기 실적 (2026-10-30)",
+   "url": "https://www.gyokaidigest.com/en/companies/sumitomo-electric/report/2027-Q2"
+  },
+  {
+   "title": "Newsquawk, 상반기 매출·순이익 헤드라인",
+   "url": "https://www.newsquawk.com/headlines/sumitomo-electric-5802-jt-h1-jpy-net-1594bln-exp-979bln-yy-rev-276tln-prev-237tln-yy"
+  },
+  {
+   "title": "Investing.com, 전년 상반기 실적 (2025-10-31)",
+   "url": "https://ng.investing.com/news/earnings/sumitomo-electric-raises-outlook-after-strong-first-half-results-93CH-2178047"
+  },
+  {
+   "title": "스미토모전기 보도자료, electronica 2026 (2026-11-04)",
+   "url": "https://sumitomoelectric.com/press/2026/11/prs051"
+  },
+  {
+   "title": "스미토모전기, 일렉트로닉스 사업 소개",
+   "url": "https://sumitomoelectric.com/jp/electronics"
+  },
+  {
+   "title": "뉴스위치, 중기계획 설비투자 1조엔 (2026-05-14)",
+   "url": "https://newswitch.jp/p/49176"
+  },
+  {
+   "title": "I-Connect007, 불소수지 FPC 양산 (2020-09-07)",
+   "url": "https://iconnect007.com/article/124364/sumitomo-electric-mass-producing-fluororesinbased-flexible-printed-circuits/124367/pcb"
+  }
+ ]
+}
