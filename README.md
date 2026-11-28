@@ -2,7 +2,8 @@
 
 디스플레이 FPCB 조달용 글로벌 PCB 업체 정보 사이트 (GitHub Pages).
 
-- `data/companies.json`: 업체 기본 정보와 상세 프로필 (매일 아침 예약 작업이 프로필을 추가)
+- `data/companies.json`: 업체 기본 정보
+- `data/profiles/<업체 id>.json`: 업체별 상세 프로필 (매일 새벽 예약 작업 3개가 36곳 전부 갱신)
 - `data/notes.json`: 내 메모와 관심(★) 표시 (사이트에서 토큰으로 저장)
 - `index.html`: 사이트 화면
 

@@ -158,7 +158,7 @@ function home(){
    <div class="tools" style="margin-top:8px">${[["all","전체"],...SEGS.map(s=>[s,SEG[s]])].map(([k,v])=>`<button data-seg="${k}" aria-pressed="${S.seg===k}">${v}</button>`).join("")}<button id="star" aria-pressed="${S.star}">★ 관심</button></div></div></div>
    ${body}</div></section>
    <section class="band" style="padding-top:0"><div class="wrap"><h2>전체 목록 <span class="note">${shown.length}곳</span></h2>${S.loaded&&L.length?tbl:""}
-   <p class="note" style="margin-top:14px">기본 정보는 공개 자료 기준 참고용이에요. 종목코드와 수치는 각 나라 공시 사이트에서 확인해주세요. 상세 프로필은 매일 아침 "글로벌 PCB 업체 프로필" 메일과 함께 채워져요. 프로필 갱신은 반영까지 몇 분 걸릴 수 있어요.</p></div></section>`;
+   <p class="note" style="margin-top:14px">기본 정보는 공개 자료 기준 참고용이에요. 종목코드와 수치는 각 나라 공시 사이트에서 확인해주세요. 상세 프로필은 36곳 모두 매일 새벽 자동으로 갱신돼요.</p></div></section>`;
   const q=document.getElementById("q");
   q.addEventListener("input",()=>{S.q=q.value;const pos=q.selectionStart;render();const n=document.getElementById("q");n.focus();n.setSelectionRange(pos,pos);});
   app.querySelectorAll("[data-seg]").forEach(b=>b.addEventListener("click",()=>{S.seg=b.dataset.seg;render();}));
@@ -176,7 +176,7 @@ function links(c){
 }
 function list(a){return Array.isArray(a)&&a.length?`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
 function profile(p){
-  if(!p)return `<div class="empty" style="margin-top:8px">아직 상세 프로필이 없어요. 매일 아침 업체 프로필 메일이 나갈 때 순서대로 채워져요. 먼저 보고 싶으면 Claude에게 "이 업체 프로필 채워줘"라고 말해주세요.</div>`;
+  if(!p)return `<div class="empty" style="margin-top:8px">아직 상세 프로필이 없어요. 매일 새벽 자동 갱신 때 채워져요.</div>`;
   const sec=(t,b)=>b?`<h3>${t}</h3>${b}`:"";
   return `<div class="prof">
    ${p.summary?`<p style="font-size:17px">${esc(p.summary)}</p>`:""}
@@ -310,6 +310,7 @@ render();
     const r=await fetch("data/companies.json?ts="+ts);
     if(!r.ok)throw 0;
     S.list=(await r.json()).sort((a,b)=>(a.order??999)-(b.order??999));
+    await Promise.all(S.list.map(c=>fetch("data/profiles/"+encodeURIComponent(c.id)+".json?ts="+ts).then(x=>x.ok?x.json():null).then(p=>{if(p)c.profile=p;}).catch(()=>{})));
   }catch(e){S.err="업체 목록을 불러오지 못했어요.";}
   for(const [k,f] of [["briefs","briefings"],["lessons","lessons"]]){try{const r=await fetch("data/"+f+".json?ts="+ts);if(r.ok)S[k]=await r.json();}catch(e){}}
   try{
