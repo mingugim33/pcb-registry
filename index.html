@@ -75,6 +75,25 @@ tbody tr:hover{background:var(--card)}
 @media(max-width:860px){.top,.grid2{grid-template-columns:minmax(0,1fr)}.side{position:static}}
 @media(max-width:600px){.matrix{grid-template-columns:minmax(0,1fr)}.matrix .mh.hdr{display:none}.matrix>div.cell::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute);margin-bottom:4px}.matrix>div.rowh{border-bottom:0;padding-bottom:0;padding-top:16px}table{font-size:13px}.hide-s{display:none}.dhead{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:6.5em minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){.chip{transition:opacity .2s,filter .15s}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 18px;padding-right:96px}
+.tabs a{min-height:40px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--rule);background:var(--card)}
+.tabs a[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px}
+.card:hover{border-color:var(--ink)}
+.card .d{font:800 14px/1 "Libre Franklin",sans-serif;color:var(--fp)}
+.card h3{margin:8px 0 6px;font-size:17px;line-height:1.35}
+.card.off{opacity:.5;pointer-events:none}
+.top3{background:var(--card);border-left:4px solid var(--ma);border-radius:8px;padding:12px 16px 12px 36px;margin:14px 0}
+.item{border-top:1px solid var(--rule);padding:12px 0}
+.item b a{text-decoration-thickness:1px}
+.view{display:block;margin-top:4px;font-size:15px}
+.big1{font-size:clamp(19px,2.4vw,23px);font-weight:600;background:var(--card);border-radius:12px;padding:16px 18px;margin:14px 0}
+pre.pic{background:var(--card);border-radius:10px;padding:14px;font-size:13px;line-height:1.5}
+.opts{display:grid;gap:8px;margin:10px 0}
+.opts button{justify-content:flex-start;text-align:left;border-radius:10px;min-height:44px;font-weight:400;font-size:15px}
+.opts button.ok{background:var(--fp);color:#fff;border-color:var(--fp)}
+.opts button.no{background:var(--ma);color:#fff;border-color:var(--ma)}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -102,7 +121,7 @@ const region=c=>c==="HK"?"CN":(c==="US"||c==="AT")?"WEST":c;
 const DISC={KR:["DART 전자공시","https://dart.fss.or.kr/"],TW:["대만 MOPS 공시","https://mops.twse.com.tw/"],CN:["CNINFO 공시","https://www.cninfo.com.cn/"],HK:["HKEX 공시","https://www.hkexnews.hk/"],JP:["EDINET 공시","https://disclosure2.edinet-fsa.go.jp/"],US:["SEC EDGAR","https://www.sec.gov/edgar/search/"],AT:["빈 증권거래소","https://www.wienerborse.at/"]};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>typeof u==="string"&&/^https:\/\//.test(u)?u:"";
-const S={list:[],loaded:false,err:"",q:"",seg:"all",star:false,uid:null,notes:{},db:null};
+const S={briefs:[],lessons:[],bq:"",list:[],loaded:false,err:"",q:"",seg:"all",star:false,uid:null,notes:{},db:null};
 const app=document.getElementById("app");
 
 function chip(c){
@@ -133,7 +152,7 @@ function home(){
   const tbl=shown.length?`<div class="scroll"><table><thead><tr><th>업체</th><th>국가</th><th>분야</th><th class="hide-s">주력 제품</th><th>상장</th><th>프로필</th></tr></thead><tbody>${
     shown.map(c=>`<tr data-id="${esc(c.id)}"><td><b>${S.notes[c.id]?.star?"★ ":""}${esc(c.name)}</b><br><span class="note">${esc(c.nameEn)}</span></td><td class="n">${esc(CTRY[c.country]||c.country)}</td><td class="n">${esc(SEG[c.segment]||"")}</td><td class="hide-s">${esc(c.products)}</td><td class="n">${esc(c.exchange)}${c.ticker?"<br>"+esc(c.ticker):""}</td><td>${c.profile?'<span class="tag on">있음</span>':'<span class="tag">대기</span>'}</td></tr>`).join("")
   }</tbody></table></div>`:`<div class="empty">조건에 맞는 업체가 없어요.</div>`;
-  app.innerHTML=`<section class="band"><div class="wrap">
+  app.innerHTML=`<section class="band"><div class="wrap">${nav("c")}
    <div class="top"><div><h1>PCB 업체 공시함</h1><p class="lede">디스플레이 FPCB 조달에 필요한 글로벌 PCB 업체 ${L.length}곳을 나라와 분야로 정리했어요. 업체를 누르면 공시·주가 바로가기, 프로필, 내 메모가 열려요.</p></div>
    <div><input id="q" type="search" placeholder="업체명, 제품, 종목코드 검색" value="${esc(S.q)}" aria-label="업체 검색">
    <div class="tools" style="margin-top:8px">${[["all","전체"],...SEGS.map(s=>[s,SEG[s]])].map(([k,v])=>`<button data-seg="${k}" aria-pressed="${S.seg===k}">${v}</button>`).join("")}<button id="star" aria-pressed="${S.star}">★ 관심</button></div></div></div>
@@ -174,12 +193,12 @@ function detail(id){
   if(!c){app.innerHTML=`<section class="band"><div class="wrap"><a class="back" href="#">← 전체 업체</a><div class="empty">${S.loaded?"이 업체를 찾을 수 없어요.":"불러오는 중이에요."}</div></div></section>`;return;}
   const n=S.notes[id]||{};
   app.innerHTML=`<section class="band"><div class="wrap">
-   <a class="back" href="#">← 전체 업체</a>
+   ${nav("c")}<a class="back" href="#">← 전체 업체</a>
    <div class="dhead"><div><h1>${esc(c.name)}</h1><p class="lede">${esc(c.nameEn)} · ${esc(CTRY[c.country]||c.country)}${c.hq?" "+esc(c.hq):""} · ${esc(SEG[c.segment]||"")}</p><div class="links">${links(c)}</div></div>
    <span class="chip ${esc(c.segment)}">${esc(SEG[c.segment]||"")}</span></div>
    <div class="grid2"><div>
     <dl class="facts" style="margin-top:6px"><dt>주력 제품</dt><dd>${esc(c.products)}</dd><dt>상장</dt><dd>${esc(c.exchange||"–")}${c.ticker?" · "+esc(c.ticker):""}</dd>${c.note?`<dt>참고</dt><dd>${esc(c.note)}</dd>`:""}</dl>
-    <h2 style="margin-top:28px">상세 프로필</h2>${profile(c.profile)}
+    <h2 style="margin-top:28px">상세 프로필</h2>${profile(c.profile)}${related(c.id)}
    </div>
    <aside class="side"><div class="row" style="margin-top:0"><h2 style="margin:0">내 메모</h2><button class="star" id="st" aria-pressed="${!!n.star}" aria-label="관심 업체">${n.star?"★":"☆"}</button></div>
     <p class="note">미팅 내용, 견적, 담당자 정보 등을 적어두세요. 저장소에 함께 저장돼요.</p>
@@ -220,9 +239,67 @@ async function saveNote(id,patch){
 function openSettings(){
   const dlg=document.getElementById("set");document.getElementById("tok").value=tok();dlg.hidden=false;document.getElementById("tok").focus();
 }
+
+const CUR=["PCB가 뭘까","FPCB는 왜 휘어질까","경성·연성·경연성(RFPCB) 차이","층(레이어)이 많다는 건 무슨 뜻","비아(Via): 층과 층을 잇는 엘리베이터","동박과 회로 패턴","디스플레이 안에서 FPCB가 하는 일","커넥터와 B2B","FCCL","폴리이미드(PI) 필름","커버레이와 PSR","스티프너","금도금(ENIG)은 왜 할까","ACF와 본딩","EMI 차폐 필름","수동부품(MLCC, 저항)과 SMT 실장","DDI와 PMIC","노광·현상·에칭","드릴과 레이저 가공","적층(라미네이션)","수율이란","대표 불량(단선, 단락, 들뜸)","신뢰성 시험(굴곡, 고온고습)","4M 변경점 관리","AOI와 전기검사","PCB 단가는 어떻게 정해질까","취수(Array)와 원장","원자재 연동제(금·구리)","리드타임","멀티 소싱","NRE·금형비","북투빌(Book-to-Bill)","재고와 결품","세계 PCB 시장은 얼마나 클까","나라별 PCB 강자","FPCB 대표 업체들","소재 업체들(FCCL·동박·PI)","폴더블폰이 FPCB를 바꾼 방법","AI 서버가 PCB 업계를 흔드는 이유","PCB 공급 부족은 왜 생길까"];
+const PART=[[1,"기초"],[9,"부품·소재"],[18,"공정·품질"],[26,"구매·원가"],[34,"업계·업체"]];
+function nav(cur){return `<nav class="tabs" aria-label="메뉴"><a href="#" ${cur==="c"?'aria-current="page"':""}>업체</a><a href="#briefings" ${cur==="b"?'aria-current="page"':""}>브리핑 ${S.briefs.length?`<span class="note">&nbsp;${S.briefs.length}</span>`:""}</a><a href="#lessons" ${cur==="l"?'aria-current="page"':""}>상식 ${S.lessons.length?`<span class="note">&nbsp;${S.lessons.length}/40</span>`:""}</a></nav>`;}
+const link=(t,u)=>safe(u)?`<a href="${esc(u)}">${esc(t)}</a>`:esc(t);
+function related(id){
+  const hits=[];for(const b of S.briefs)for(const sec of b.sections||[])for(const it of sec.items||[])if((it.companies||[]).includes(id))hits.push({b,it});
+  if(!hits.length)return "";
+  return `<h2 style="margin-top:28px">브리핑에 나온 소식</h2>${hits.slice(0,10).map(({b,it})=>`<div class="item"><b>${link(it.title,it.url)}</b> <span class="note">${esc(it.src)} · ${esc(it.date)}</span><br>${esc(it.summary)} <a class="note" href="#brief-${esc(b.date)}">${esc(b.date)} 브리핑 →</a></div>`).join("")}`;
+}
+function briefings(){
+  const L=[...S.briefs].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  app.innerHTML=`<section class="band"><div class="wrap">${nav("b")}<h1>PCB·디스플레이 브리핑</h1><p class="lede">평일 아침 08:20 메일로 받는 업계 브리핑을 날짜별로 모았어요.</p>
+  <input id="bq" type="search" placeholder="브리핑 검색 (업체명, 키워드)" value="${esc(S.bq)}" aria-label="브리핑 검색" style="margin:16px 0">
+  ${L.length?`<div class="cards">${L.filter(b=>!S.bq||JSON.stringify(b).toLowerCase().includes(S.bq.toLowerCase())).map(b=>`<a class="card" href="#brief-${esc(b.date)}"><span class="d">${esc(b.date)}${b.sample?" · 샘플":""}</span><h3>${esc(b.title)}</h3><span class="note">${esc((b.top3||[])[0]||"")}</span></a>`).join("")}</div>`:`<div class="empty">아직 저장된 브리핑이 없어요. 평일 아침마다 하나씩 쌓여요.</div>`}
+  </div></section>`;
+  const q=document.getElementById("bq");q.addEventListener("input",()=>{S.bq=q.value;const p=q.selectionStart;briefings();const n=document.getElementById("bq");n.focus();n.setSelectionRange(p,p);});
+}
+function brief(d){
+  const b=S.briefs.find(x=>x.date===d);
+  if(!b){app.innerHTML=`<section class="band"><div class="wrap">${nav("b")}<a class="back" href="#briefings">← 브리핑 목록</a><div class="empty">${S.loaded?"이 날짜의 브리핑이 없어요.":"불러오는 중이에요."}</div></div></section>`;return;}
+  const cname=id=>S.list.find(c=>c.id===id)?.name||id;
+  app.innerHTML=`<section class="band"><div class="wrap">${nav("b")}<a class="back" href="#briefings">← 브리핑 목록</a>
+  <h1>${esc(b.title)}</h1><p class="lede">${esc(b.date)} 브리핑${b.sample?" (샘플)":""}</p>
+  <ol class="top3">${(b.top3||[]).map(t=>`<li>${esc(t)}</li>`).join("")}</ol>
+  ${(b.sections||[]).map(sec=>`<h2 style="margin-top:26px">${esc(sec.name)}</h2>${(sec.items||[]).length?sec.items.map(it=>`<div class="item"><b>${link(it.title,it.url)}</b> <span class="note">${esc(it.src)} · ${esc(it.date)}</span><br>${esc(it.summary)}${it.view?`<span class="view"><b>조달 관점</b> ${esc(it.view)}</span>`:""}${(it.companies||[]).length?`<div class="chips" style="margin-top:6px">${it.companies.map(id=>`<a class="chip ${esc(S.list.find(c=>c.id===id)?.segment||"rigid")}" href="#c-${esc(id)}">${esc(cname(id))}</a>`).join("")}</div>`:""}</div>`).join(""):`<p class="note">특이사항 없음</p>`}`).join("")}
+  ${b.term?`<h2 style="margin-top:26px">오늘의 용어: ${esc(b.term.name)}</h2><p>${esc(b.term.text)}</p>`:""}
+  </div></section>`;
+}
+function lessons(){
+  const have=new Map(S.lessons.map(l=>[l.no,l]));
+  let html="";
+  PART.forEach(([st,nm],i)=>{const en=(PART[i+1]?.[0]??41);html+=`<h2 style="margin-top:22px">${nm}</h2><div class="cards">`;
+    for(let n=st;n<en;n++){const l=have.get(n);html+=`<a class="card${l?"":" off"}" href="#lesson-${n}"><span class="d">#${n}${l?"":" · 예정"}</span><h3>${esc(l?.topic||CUR[n-1])}</h3>${l?`<span class="note">${esc(l.analogy)}</span>`:""}</a>`;}
+    html+=`</div>`;});
+  app.innerHTML=`<section class="band"><div class="wrap">${nav("l")}<h1>PCB 쉬운 상식</h1><p class="lede">평일 아침 07:13 메일로 받는 상식 40개를 순서대로 모아요. 지금 ${S.lessons.length}개를 배웠어요.</p>${html}</div></section>`;
+}
+function lesson(n){
+  const l=S.lessons.find(x=>x.no===n);
+  if(!l){app.innerHTML=`<section class="band"><div class="wrap">${nav("l")}<a class="back" href="#lessons">← 상식 목록</a><div class="empty">${S.loaded?"아직 배우지 않은 주제예요.":"불러오는 중이에요."}</div></div></section>`;return;}
+  const q=l.quiz||{};const prev=S.lessons.find(x=>x.no===n-1),next=S.lessons.find(x=>x.no===n+1);
+  app.innerHTML=`<section class="band"><div class="wrap" style="max-width:820px">${nav("l")}<a class="back" href="#lessons">← 상식 목록</a>
+  <p class="note" style="margin:0">#${l.no} · ${esc(l.date||"")}</p><h1>${esc(l.topic)}</h1><p class="lede">${esc(l.analogy)}</p>
+  <p class="big1">${esc(l.one)}</p>
+  <h2 style="margin-top:24px">쉽게 풀어보기</h2>${(l.easy||[]).map(t=>`<p>${esc(t)}</p>`).join("")}
+  ${l.picture?`<h2 style="margin-top:24px">그림으로 보기</h2><pre class="pic">${esc(l.picture)}</pre>`:""}
+  ${(l.terms||[]).length?`<h2 style="margin-top:24px">회사에서는 이렇게 말해요</h2><dl class="facts">${l.terms.map(t=>`<dt>${esc(t.k)}</dt><dd>${esc(t.v)}</dd>`).join("")}</dl>`:""}
+  ${l.why?`<h2 style="margin-top:24px">조달 담당에게 왜 중요할까</h2><p>${esc(l.why)}</p>`:""}
+  ${q.q?`<h2 style="margin-top:24px">퀴즈</h2><p>${esc(q.q)}</p><div class="opts">${(q.options||[]).map((o,i)=>`<button data-i="${i}">${["①","②","③","④","⑤"][i]||""} ${esc(o)}</button>`).join("")}</div><p id="qa" class="note" hidden>${esc(q.explain||"")}</p>`:""}
+  <div class="row" style="margin-top:28px">${prev?`<a class="back" href="#lesson-${prev.no}">← #${prev.no} ${esc(prev.topic)}</a>`:"<span></span>"}${next?`<a class="back" href="#lesson-${next.no}">#${next.no} ${esc(next.topic)} →</a>`:`<span class="note">다음: #${n+1} ${esc(CUR[n]||"")}</span>`}</div>
+  </div></section>`;
+  app.querySelectorAll(".opts button").forEach(b=>b.addEventListener("click",()=>{app.querySelectorAll(".opts button").forEach(x=>{const i=+x.dataset.i;if(i===q.answer)x.classList.add("ok");else if(x===b)x.classList.add("no");});document.getElementById("qa").hidden=false;}));
+}
 function render(){
   const h=location.hash.replace(/^#/,"");
-  if(h.startsWith("c-"))detail(h.slice(2));else home();
+  if(h.startsWith("c-"))detail(h.slice(2));
+  else if(h==="briefings")briefings();
+  else if(h.startsWith("brief-"))brief(h.slice(6));
+  else if(h==="lessons")lessons();
+  else if(h.startsWith("lesson-"))lesson(+h.slice(7));
+  else home();
 }
 window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);});
 render();
@@ -233,6 +310,7 @@ render();
     if(!r.ok)throw 0;
     S.list=(await r.json()).sort((a,b)=>(a.order??999)-(b.order??999));
   }catch(e){S.err="업체 목록을 불러오지 못했어요.";}
+  for(const [k,f] of [["briefs","briefings"],["lessons","lessons"]]){try{const r=await fetch("data/"+f+".json?ts="+ts);if(r.ok)S[k]=await r.json();}catch(e){}}
   try{
     if(tok()){S.notes=(await ghGet()).data;}
     else{const r=await fetch("data/notes.json?ts="+ts);if(r.ok)S.notes=await r.json();}

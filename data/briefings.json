@@ -1,0 +1,19 @@
+[
+{"date":"2026-11-28","title":"PCB 공급 부족 경보, 2028년까지 이어질 수도","sample":true,
+ "top3":["글로벌 PCB 공급 부족 경보: 업계 단체가 AI 수요 때문에 PCB 생산능력과 소재(유리섬유, 수지, 동박)가 부족하고, 2028년 중반까지 해소가 어렵다고 경고했어요.","구리 가격 급락 후 진정: 11월 중순 7개월 만의 최저까지 떨어졌다가 하락세가 멈췄어요. 중국 현물 프리미엄은 사상 최고 수준이에요.","스마트폰 OLED 패널 시장 축소: 올해 출하량과 매출이 모두 줄 전망이지만, 삼성디스플레이는 폴더블 성장으로 1위를 지킬 것으로 보여요."],
+ "sections":[
+  {"name":"FPCB·PCB 업체 동향","items":[
+   {"title":"인터플렉스·뉴프렉스, 전장용 FPCB 출하 호조","src":"한국경제","date":"2026-10-16","url":"https://www.hankyung.com/article/202610166853i","summary":"삼성전기 협력사들의 주가 강세를 다룬 기사예요. 인터플렉스와 뉴프렉스는 차량용 FPCB 출하가 늘면서 주가가 올랐어요.","view":"FPCB 업체들의 생산 여력이 전장 쪽으로 쏠리면 모바일 디스플레이용 물량 배정과 단가 협상력에 영향이 생길 수 있어요.","companies":["interflex","newflex"]},
+   {"title":"Zhen Ding, TPCA 포럼에서 AI 중심 고급 PCB 경쟁 구도 발표","src":"I-Connect007","date":"2026-10-22","url":"","summary":"세계 최대 PCB 업체 중 하나인 Zhen Ding이 TPCA Show 트렌드 포럼에서 AI 수요 중심의 고급 PCB 경쟁 구도를 발표했어요.","view":"대형 업체일수록 AI 서버용 고부가 제품에 설비를 우선 배정하는 흐름이라, 모바일 FPCB 쪽 투자 우선순위를 협력사 미팅에서 확인해볼 만해요.","companies":["zdt"]}]},
+  {"name":"기관·시장 보고서","items":[
+   {"title":"Global Electronics Association, PCB 공급망 부족 산업 경보 발령","src":"Global Electronics Association","date":"2026-11-19","url":"https://www.electronics.org/news-release/global-electronics-association-growing-shortages-across-pcb-supply-chain-threaten-next","summary":"PCB 공급 부족이 2021년 반도체 대란에 맞먹을 수 있다고 경고했어요. AI가 생산능력을 흡수하고 유리섬유·수지·동박 부족이 증설을 막고 있어, 2028년 중반 이전 해소가 어렵다는 전망이에요. 가장 큰 위험은 가격보다 공급 가능성이라고 봤어요.","view":"주요 협력사의 FCCL·동박 재고와 소재 조달처, 멀티 소싱 비율을 점검할 시점이에요.","companies":[]},
+   {"title":"Omdia, 디스플레이 부품 가격 인상 견적 확산 (PCB +8~10%)","src":"Omdia","date":"2026-10","url":"https://omdia.tech.informa.com/blogs/2026/oct/lcd-tv-open-cell-cash-cost-increase-by-more-than-7percent-in-2026-and-continue-to-rise-in-2027","summary":"2026년 2분기부터 부품 업체들이 소재·부품 가격 인상 견적을 내고 있고, PCB 견적 인상률은 8~10% 수준이라고 정리했어요.","view":"협력사가 단가 인상을 요청하면 이 수준과 비교할 수 있는 외부 근거로 쓸 수 있어요.","companies":[]},
+   {"title":"북미 PCB 9월 주문 급증, 북투빌 1.77","src":"Global Electronics Association","date":"2026-10","url":"https://www.electronics.org/news-release/north-american-pcb-orders-surge-september-shipments-fall-64-year-over-year","summary":"9월 북미 PCB 출하는 전년보다 6.4% 줄었지만 주문이 크게 늘어 북투빌 비율이 1.77을 기록했어요.","view":"주문이 출하를 크게 앞서면 업계 전반의 리드타임이 길어지는 신호예요.","companies":[]}]},
+  {"name":"원자재·시세","items":[
+   {"title":"구리 가격 7개월 만의 최저, 이후 하락세 진정","src":"산업일보","date":"2026-11-19","url":"https://kidd.co.kr/news/248198","summary":"투기성 매도와 달러 강세로 구리가 급락했다가 다음 날 하락세가 진정됐어요. 중국 재고는 3년 만의 최저, 수입 프리미엄은 사상 최고 수준이에요.","view":"국제 시세는 내렸지만 실물 수급은 빠듯해요. 연동제 반영 여부와 동박 공급사의 인상 요구를 둘 다 지켜봐야 해요.","companies":[]}]},
+  {"name":"디스플레이 패널·공급망","items":[
+   {"title":"스마트폰 OLED 패널 출하·매출 동반 감소 전망","src":"CEO스코어데일리 (카운터포인트 인용)","date":"2026-11-11","url":"https://ceoscoredaily.com/page/view/2026111116392435146","summary":"올해 글로벌 스마트폰 OLED 패널 출하량이 7% 넘게 줄고 매출도 5% 이상 감소할 전망이에요. 삼성디스플레이는 폴더블 성장으로 1위를 유지할 전망이에요.","view":"폴더블 비중이 늘면 FPCB 평균 단가와 협력사별 물량 배분이 달라져요.","companies":[]},
+   {"title":"삼성디스플레이, 내년 플래그십 비중 확대와 IT 8.6세대 램프업","src":"지디넷코리아","date":"2026-10-29","url":"https://zdnet.co.kr/view?no=20261029133947","summary":"3분기 실적 발표에서 폴더블을 포함한 플래그십 패널 비중 확대와 IT용 8.6세대 OLED 라인 램프업 계획을 밝혔어요.","view":"IT용 모듈 FPCB 신규 개발과 협력사 선정 과제가 생길 가능성이 커요.","companies":[]}]}
+ ],
+ "term":{"name":"북투빌(Book-to-Bill)","text":"일정 기간 받은 주문(Book)을 실제 출하(Bill)로 나눈 값이에요. 1보다 크면 수요가 강하고 리드타임이 길어질 가능성이 커요."}}
+]
