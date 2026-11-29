@@ -370,7 +370,7 @@ function chatView(){
   ${has?`<div class="opt"><span>모델: ${esc(mdl())}</span>${tok()?`<label><input type="checkbox" id="useMemo" ${C.memo?"checked":""}> 내 메모도 참고</label>`:""}<button id="clr" style="min-height:32px">대화 지우기</button></div>
   <div class="chat" id="log">${C.hist.length?"":`<div class="sugg">${SUGG.map(q=>`<button data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>`}${C.hist.map(m=>m.role==="user"?`<div class="msg u">${esc(m.content)}</div>`:`<div class="msg a">${md(m.content)}</div>`).join("")}</div>
   <form class="ask" id="askf"><textarea id="q" placeholder="예) 젠딩이랑 비에이치 비교해줘" aria-label="질문"></textarea><button type="submit" aria-pressed="true" ${C.busy?"disabled":""}>보내기</button></form>`
-  :`<div class="empty" style="margin-top:16px">챗봇을 쓰려면 ⚙ 설정에 Anthropic API 키를 넣어주세요. 키는 console.anthropic.com에서 만들 수 있고, 이 기기 브라우저에만 저장돼요.<div style="margin-top:12px"><button id="openSet">⚙ 설정 열기</button></div></div>`}
+  :`<div class="empty" style="margin-top:16px"><b>결제 없이 쓰는 챗봇은 claude.ai에 있어요.</b> 같은 업체·브리핑·상식 데이터로, 내 Claude 구독 사용량으로 답해요. (claude.ai 로그인 필요)<div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btnlink" href="https://claude.ai/artifact/NHVYBojkGxijnuqpgjJ9cd" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none">공시함 챗봇 열기 ↗</a><button id="openSet">API 키로 여기서 쓰기</button></div></div>`}
   </div></section>`;
   if(!has){document.getElementById("openSet").addEventListener("click",openSettings);return;}
   const f=document.getElementById("askf"),qa=document.getElementById("q");
