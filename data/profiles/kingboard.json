@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "summary": "홍콩 상장(0148) 지주회사로, 자회사 킹보드 라미네이트(1888)를 통해 세계 최대급 CCL·동박·유리섬유 사업을 하고, PCB·화학·부동산 사업도 함께 해요. AI 수요로 CCL 가격이 계속 오르면서 2026년 상반기 적층판 부문 매출이 55% 늘었어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "홍콩 관탕 오피스 빌딩을 27억 홍콩달러에 매입, 보충 공시",
+   "src": "SCMP·HKEX 공시",
+   "date": "2026-11-27",
+   "url": "https://www.scmp.com/business/banking-finance/article/3375688/china-resources-dropped-exclusive-talks-kingboard-buys-distressed-tower-sources",
+   "text": "킹보드 홀딩스가 11월 13일 발표한 홍콩 관탕 지역 오피스 빌딩(Greenview NEO) 매입 건(27억 홍콩달러)에 대해 11월 27일 매도자 측 재무 정보를 담은 보충 공시를 냈습니다. 경쟁 입찰자였던 중국 국유기업 화룬보다 높은 값을 써서 낙찰받았다고 SCMP가 보도했습니다. PCB·적층판 본업과 무관한 부동산 투자이므로, 조달 관점에서는 자금이 본업 외로 쓰이는 흐름 정도로 참고하면 됩니다."
+  },
+  {
    "title": "얇은 유리섬유 CCL·PP 15% 인상, 올해 8번째",
    "src": "퉁화순(同花顺)",
    "date": "2026-10-14",
@@ -61,13 +68,6 @@
    "date": "2026-06-17",
    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0617/2026061700295.pdf",
    "text": "약 117.7억 홍콩달러를 마련해 다층·HDI PCB 증설 등에 쓰기로 했고, 지분은 약 61.7%로 낮아졌어요."
-  },
-  {
-   "title": "킹보드 라미네이트 지분 약 4.15% 블록딜",
-   "src": "The Standard",
-   "date": "2026-03-18",
-   "url": "https://www.thestandard.com.hk/finance/article/326999/Kingboard-to-raise-272b-from-87pc-discounted-sale-of-Kingboard-Laminates-shares",
-   "text": "약 27.2억 홍콩달러를 운영자금으로 확보했어요."
   }
  ],
  "relation": "킹보드는 리지드 CCL·동박·유리섬유를 만드는 회사라 디스플레이 FPCB용 FCCL 공급사로 확인되지는 않아요. 다만 RFPCB의 리지드 부분이나 PCB 업계 전반의 원가를 좌우하는 'CCL 가격의 기준점' 같은 회사여서, 협력사가 원가 인상을 요청할 때 근거를 확인하는 지표로 쓰기 좋아요.",
@@ -108,6 +108,10 @@
   {
    "title": "Wikipedia, Kingboard Holdings",
    "url": "https://en.wikipedia.org/wiki/Kingboard_Holdings"
+  },
+  {
+   "title": "SCMP - Kingboard buys distressed tower (2026-11)",
+   "url": "https://www.scmp.com/business/banking-finance/article/3375688/china-resources-dropped-exclusive-talks-kingboard-buys-distressed-tower-sources"
   }
  ]
 }
