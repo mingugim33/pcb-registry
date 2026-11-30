@@ -1,0 +1,26 @@
+name: 시세 과거 데이터 갱신
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 22 * * 0"   # 매주 월요일 07:17 (한국)
+  push:
+    paths: ["tools/history/backfill.py", ".github/workflows/history.yml"]
+permissions:
+  contents: write
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install openpyxl
+      - run: python tools/history/backfill.py data/history
+      - name: 커밋
+        run: |
+          git config user.name "history-bot"
+          git config user.email "history-bot@users.noreply.github.com"
+          git add data/history/monthly.json data/history/fx_daily.json
+          git diff --cached --quiet && exit 0
+          git commit -m "시세 과거 데이터 갱신: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
