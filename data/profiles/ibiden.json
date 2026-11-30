@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "summary": "일본 기후현 오가키에 본사를 둔 도쿄증권거래소 상장(4062) 회사로, AI 서버·CPU용 IC 패키지 기판(FC-BGA)이 주력이에요. 2026년 4~9월 상반기에 이익이 크게 늘어 연간 전망을 두 번 올렸고, 엔비디아가 오노 공장 증설에 선급금을 대기로 했어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "닛케이 \"기후현 오노정에 기판 공장 4동, 총 2조 엔 규모 검토\" 보도",
+   "src": "Nikkei Asia",
+   "date": "2026-11-30",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity",
+   "text": "닛케이는 이비덴이 오노정과 부지 기본 협약을 맺고 2030년 이후 IC 패키지 기판 건물 최대 4동(공사비 약 2조 엔)을 지을 수 있다고 보도했어요. 회사 공식 공시로는 아직 확인되지 않은 보도 단계 내용이고, 이 소식에 주가가 크게 올랐어요."
+  },
+  {
    "title": "상반기 실적 발표, 순이익 전망 올해 두 번째 상향",
    "src": "로이터(뉴스위크 재팬 게재)",
    "date": "2026-10-29",
@@ -61,13 +68,6 @@
    "date": "2026-08-04",
    "url": "https://s.kabutan.jp/news/k202608040082/",
    "text": "4~6월 매출 1,232억 엔(+26%), 영업이익 269억 엔(+52%)을 냈고 1대2 주식분할도 진행했어요."
-  },
-  {
-   "title": "전자 부문 약 5,000억 엔 투자 승인",
-   "src": "I-Connect007",
-   "date": "2026-02-27",
-   "url": "https://iconnect007.com/article/148977/ibiden-approves-500-billion-electronics-investment-expands-ic-substrate-capacity-at-ono-plant/148974/flex",
-   "text": "2026~2028년도에 걸쳐 오노 공장(Cell8) 중심으로 고성능 서버용 기판 생산을 늘려요."
   }
  ],
  "relation": "이비덴은 반도체 패키지 기판 전문 업체라 디스플레이 FPCB를 만들지 않고, 삼성디스플레이 FPCB 공급사로 알려진 자료도 없어요. 다만 AI 기판 증설로 동박·드릴·도금 설비 같은 기판 공통 자재와 장비 수요를 빨아들이는 큰손이라, FPCB 협력사의 원자재 수급을 볼 때 참고하면 좋아요.",
@@ -120,6 +120,10 @@
   {
    "title": "Wikipedia, Ibiden",
    "url": "https://en.wikipedia.org/wiki/Ibiden"
+  },
+  {
+   "title": "Ibiden ¥2T substrate plan (Nikkei 보도 정리)",
+   "url": "https://explainx.ai/blog/ibiden-2-trillion-yen-ai-chip-substrate-gifu-2030-november-2026"
   }
  ]
 }
