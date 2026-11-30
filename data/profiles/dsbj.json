@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "summary": "쑤저우의 정밀 금속 업체로 출발해 MFLEX(FPCB)와 Multek(경성 PCB)을 인수하며 세계 3위권 PCB 그룹이 됐어요. 2025년 Source Photonics 인수 후 AI 광모듈이 새 성장축이 됐어요.",
  "facts": [
   {
@@ -40,6 +40,13 @@
  ],
  "news": [
   {
+   "title": "홍콩 주가 장중 10% 넘게 상승, 3.2T 이상 광모듈 개발 진행 밝혀",
+   "src": "財聞(caiwennews)",
+   "date": "2026-11-30",
+   "url": "https://www.caiwennews.com/article/1724807.shtml",
+   "text": "11월 30일 둥산정밀의 홍콩 상장 주식이 장중 10% 넘게 올라 100홍콩달러 안팎에서 거래됐어요. 회사는 투자자 소통 플랫폼에서 3.2T 이상 고속 광모듈을 개발하고 있다고 밝혔어요. FPCB 본업보다는 AI 데이터센터용 광통신 사업에 대한 기대가 주가에 반영된 것으로 보여요(추정)."
+  },
+  {
    "title": "1~9월 매출 450억 위안 돌파, 3분기 순이익 401% 증가",
    "src": "펑황왕(ifeng)",
    "date": "2026-10-30",
@@ -66,13 +73,6 @@
    "date": "2026-10",
    "url": "https://www.scmp.com/business/companies/article/3371948/dongshan-precision-retail-ipo-undersubscribed-hong-kong-mega-listing-flops",
    "text": "대형 공모였지만 개인 청약이 저조했고, 일부 기관이 주문을 거둬들였다는 보도예요."
-  },
-  {
-   "title": "2026년 상반기 매출 278억 위안, 순이익 최대 290% 증가",
-   "src": "신랑재경(Sina)",
-   "date": "2026-09-12",
-   "url": "https://finance.sina.cn/2026-09-12/detail-inirntfs8847939.d.html?vt=4",
-   "text": "전자회로 45%, 정밀부품 24%, 광모듈 19%, 디스플레이 모듈 10%로 사업 구성이 바뀌었어요."
   }
  ],
  "relation": "MFLEX를 통해 스마트폰용 FPCB 대량 공급 경험이 있는 세계 대형 PCB 그룹이에요(2025년 매출 기준 세계 PCB 3위, 점유율 4.2%). 다만 최근 투자와 성장이 광모듈·AI 서버 PCB에 몰리고 있어 디스플레이 FPCB의 우선순위는 상대적으로 낮아질 수 있어요(추정). 삼성디스플레이와의 거래 여부는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
@@ -117,6 +117,10 @@
   {
    "title": "同花顺, 2025년 실적 속보 (2026-04-07)",
    "url": "https://stock.10jqka.com.cn/20260407/c675804339.shtml"
+  },
+  {
+   "title": "홍콩 주가 장중 10% 넘게 상승, 3.2T 이상 광모듈 개발 진행 밝혀",
+   "url": "https://www.caiwennews.com/article/1724807.shtml"
   }
  ]
 }
