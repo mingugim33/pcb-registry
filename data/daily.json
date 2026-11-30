@@ -1,1 +1,472 @@
-{"date":"2026-11-30","updated":"2026-11-30 20:30","note":"내일(12/1) 아침부터 매일 채워집니다.","weather":[],"markets":[],"news":[]}
+{
+ "date": "2026-12-01",
+ "updated": "2026-12-01 06:45",
+ "weather": [
+  {
+   "place": "기흥",
+   "today": "구름 많다 차차 맑음, 5~13°C(수원 기준), 강수 없음",
+   "tomorrow": "구름 많다 흐려짐, 저녁 경기서부 빗방울 가능",
+   "dust": "좋음~보통(수도권 일시 나쁨)"
+  },
+  {
+   "place": "천안",
+   "today": "구름 많다 차차 맑음, 새벽 빗방울, 8~15°C(대전 기준)",
+   "tomorrow": "흐려짐, 저녁 충남서부 빗방울 가능",
+   "dust": "좋음~보통(충청권 일시 나쁨)"
+  },
+  {
+   "place": "아산",
+   "today": "구름 많다 차차 맑음, 새벽 빗방울, 8~15°C(대전 기준)",
+   "tomorrow": "흐려짐, 저녁 충남서부 빗방울 가능",
+   "dust": "좋음~보통(충청권 일시 나쁨)"
+  }
+ ],
+ "markets": [
+  {
+   "name": "원/달러",
+   "value": "1,324.8원",
+   "change": "-0.98%",
+   "asof": "11/30 15:30"
+  },
+  {
+   "name": "원/100엔",
+   "value": "829.56원",
+   "change": "",
+   "asof": "11/30 15:30 매매기준율"
+  },
+  {
+   "name": "원/위안",
+   "value": "199.11원",
+   "change": "",
+   "asof": "11/30 15:30 매매기준율"
+  },
+  {
+   "name": "원/대만달러",
+   "value": "40.64원",
+   "change": "-0.32%",
+   "asof": "11/27 기준"
+  },
+  {
+   "name": "원/1000동",
+   "value": "51.90원",
+   "change": "-0.19%",
+   "asof": "11/27 기준"
+  },
+  {
+   "name": "코스피",
+   "value": "5,221.17",
+   "change": "+6.21%",
+   "asof": "11/30 종가"
+  },
+  {
+   "name": "코스닥",
+   "value": "736.55",
+   "change": "+3.89%",
+   "asof": "11/30 종가"
+  },
+  {
+   "name": "나스닥",
+   "value": "24,479",
+   "change": "+1.5%",
+   "asof": "11/30 종가(미국)"
+  },
+  {
+   "name": "구리(LME)",
+   "value": "12,311.5달러/톤",
+   "change": "+2.90%",
+   "asof": "11/27 현물 정산가"
+  },
+  {
+   "name": "주석(LME)",
+   "value": "40,275달러/톤",
+   "change": "+4.81%",
+   "asof": "11/27 현물 정산가"
+  },
+  {
+   "name": "금",
+   "value": "3,657.55달러/온스",
+   "change": "-0.40%",
+   "asof": "11/30 런던 픽싱"
+  },
+  {
+   "name": "은",
+   "value": "43.94달러/온스",
+   "change": "+1.05%",
+   "asof": "11/30 장중"
+  },
+  {
+   "name": "WTI",
+   "value": "82.40달러/배럴",
+   "change": "-0.82%",
+   "asof": "11/30 정산가"
+  },
+  {
+   "name": "SCFI",
+   "value": "3,569.54",
+   "change": "+1.88%",
+   "asof": "11/27 발표"
+  },
+  {
+   "name": "TV 패널 55형(오픈셀)",
+   "value": "123달러, 보합",
+   "change": "0.0%",
+   "asof": "11/20 TrendForce"
+  },
+  {
+   "name": "모니터 패널 27형",
+   "value": "63.6달러, 보합",
+   "change": "0.0%",
+   "asof": "11/20 TrendForce"
+  },
+  {
+   "name": "노트북 패널 14형",
+   "value": "26.7달러, 보합",
+   "change": "0.0%",
+   "asof": "11/20 TrendForce"
+  }
+ ],
+ "holidays": [
+  {
+   "country": "KR",
+   "date": "2026-12-25",
+   "name": "성탄절"
+  },
+  {
+   "country": "CN",
+   "date": "2027-01-01",
+   "name": "원단(신정) 연휴"
+  },
+  {
+   "country": "JP",
+   "date": "2027-01-01",
+   "name": "신정"
+  },
+  {
+   "country": "KR",
+   "date": "2027-01-01",
+   "name": "신정"
+  },
+  {
+   "country": "TW",
+   "date": "2027-01-01",
+   "name": "원단(신정) 연휴"
+  },
+  {
+   "country": "VN",
+   "date": "2027-01-01",
+   "name": "신정"
+  },
+  {
+   "country": "CN",
+   "date": "2027-01-02",
+   "name": "원단(신정) 연휴"
+  },
+  {
+   "country": "TW",
+   "date": "2027-01-02",
+   "name": "원단(신정) 연휴"
+  },
+  {
+   "country": "CN",
+   "date": "2027-01-03",
+   "name": "원단(신정) 연휴"
+  },
+  {
+   "country": "TW",
+   "date": "2027-01-03",
+   "name": "원단(신정) 연휴"
+  },
+  {
+   "country": "JP",
+   "date": "2027-01-11",
+   "name": "성인의 날"
+  },
+  {
+   "country": "CN",
+   "date": "2027-01-31",
+   "name": "조정 근무일(출근)"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-04",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "VN",
+   "date": "2027-02-04",
+   "name": "뗏(설) 연휴(공공부문 기준)"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-05",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-05",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "VN",
+   "date": "2027-02-05",
+   "name": "뗏(설) 연휴(공공부문 기준)"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-06",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "KR",
+   "date": "2027-02-06",
+   "name": "설날 연휴"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-06",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "VN",
+   "date": "2027-02-06",
+   "name": "뗏(설) 연휴(공공부문 기준)"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-07",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "KR",
+   "date": "2027-02-07",
+   "name": "설날"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-07",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "VN",
+   "date": "2027-02-07",
+   "name": "뗏(설) 연휴(공공부문 기준)"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-08",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "KR",
+   "date": "2027-02-08",
+   "name": "설날 연휴"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-08",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "VN",
+   "date": "2027-02-08",
+   "name": "뗏(설) 연휴(공공부문 기준)"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-09",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "KR",
+   "date": "2027-02-09",
+   "name": "대체공휴일(설날)"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-09",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "VN",
+   "date": "2027-02-09",
+   "name": "뗏(설) 연휴(공공부문 기준)"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-10",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-10",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "VN",
+   "date": "2027-02-10",
+   "name": "뗏(설) 연휴(공공부문 기준)"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-11",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "JP",
+   "date": "2027-02-11",
+   "name": "건국기념일"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-12",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-13",
+   "name": "춘절 연휴"
+  },
+  {
+   "country": "CN",
+   "date": "2027-02-14",
+   "name": "조정 근무일(출근)"
+  },
+  {
+   "country": "JP",
+   "date": "2027-02-23",
+   "name": "천황 탄생일"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-27",
+   "name": "228 평화기념일 연휴"
+  },
+  {
+   "country": "TW",
+   "date": "2027-02-28",
+   "name": "228 평화기념일 연휴"
+  },
+  {
+   "country": "KR",
+   "date": "2027-03-01",
+   "name": "삼일절"
+  },
+  {
+   "country": "TW",
+   "date": "2027-03-01",
+   "name": "228 평화기념일 연휴"
+  },
+  {
+   "country": "JP",
+   "date": "2027-03-22",
+   "name": "춘분의 날(대체)"
+  }
+ ],
+ "alerts": [],
+ "news": [
+  {
+   "cat": "경제",
+   "title": "코스피 6.21% 급등, 5,221 마감",
+   "summary": "외국인이 3조원 넘게 순매수하고 증시안정펀드 가동 기대가 겹치며 코스피가 305포인트 올랐다. 장중 매수 사이드카가 발동됐고 코스닥도 3.89% 상승했다.",
+   "src": "파이낸셜뉴스",
+   "date": "11/30",
+   "url": "https://www.fnnews.com/news/202611301604406485"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "美 반도체지수 반등에 삼성·하이닉스 강세",
+   "summary": "전 거래일 필라델피아 반도체지수가 4.7% 오른 영향으로 장 초반 삼성전자 3%대, SK하이닉스 7%대 상승했다. 종가 기준 SK하이닉스는 11% 넘게 올랐다.",
+   "src": "뉴스1",
+   "date": "11/30",
+   "url": "https://www.news1.kr/finance/market-exr/6369983"
+  },
+  {
+   "cat": "경제",
+   "title": "10월 생산·소비·투자 동반 감소",
+   "summary": "10월 전산업생산 2.1%, 소매판매 4.2%, 설비투자 0.9%가 각각 줄었다. 반도체 생산은 7.4%, 자동차는 5.3% 감소했다.",
+   "src": "MTN",
+   "date": "11/30",
+   "url": "https://news.mtn.co.kr/article/2026113010182934144"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "中 BOE, 비전옥스 인수 추진 보도",
+   "summary": "BOE가 비전옥스 인수를 추진하면 AMOLED 출하 점유율 합계가 32%로 삼성디스플레이(36%)를 바짝 뒤쫓게 된다. 비전옥스는 구속력 있는 계약은 없다고 밝혔다.",
+   "src": "뉴스핌",
+   "date": "11/30",
+   "url": "https://www.newspim.com/news/view/20261130000902"
+  },
+  {
+   "cat": "통상·규제",
+   "title": "美 \"AI칩 中 유출 확인 시 통제 강화\"",
+   "summary": "케빈 해싯 미 국가경제위원장은 첨단 AI 칩이 중국으로 흘러가거나 원격 사용된 사실이 확인되면 수출 통제를 강화하겠다고 말했다. 차세대 칩 판매도 엄격히 심사할 방침이다.",
+   "src": "AI타임스",
+   "date": "11/30",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217927"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "TSMC 주가 4%↑, 파운드리 점유율 75%",
+   "summary": "카운터포인트리서치 집계에서 TSMC의 3분기 순수 파운드리 점유율이 75%로 올랐다. 12월 4일 애리조나 공장 확장 기공식에 트럼프 대통령 참석이 예상된다.",
+   "src": "GuruFocus(TradingView)",
+   "date": "11/30",
+   "url": "https://www.tradingview.com/news/gurufocus:ad45da78c094b:0-tsmc-stocks-climb-4-19-as-foundry-share-hits-75-before-trump-s-arizona-visit/"
+  },
+  {
+   "cat": "경제",
+   "title": "뉴욕증시 상승 마감, 나스닥 1.5%↑",
+   "summary": "11월 마지막 거래일 나스닥은 1.5% 오른 24,479, S&P500은 0.7% 올랐다. 나스닥은 11월 한 달간 3.8% 하락했다.",
+   "src": "Kiplinger",
+   "date": "11/30",
+   "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"
+  },
+  {
+   "cat": "국제",
+   "title": "中 11월 제조업 PMI 49.4",
+   "summary": "중국 공식 제조업 PMI가 49.4로 0.1포인트 올랐지만 기준선 50을 밑돌았다. 생산지수는 50.5로 확장 국면에 복귀했다.",
+   "src": "CGTN",
+   "date": "11/30",
+   "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html"
+  },
+  {
+   "cat": "물류",
+   "title": "SCFI 5주 만에 반등, 부산발 운임은 하락",
+   "summary": "상하이컨테이너운임지수(SCFI)가 3,569.54로 전주보다 1.88% 올랐다. 부산발 KCCI는 4,303으로 2.8% 내려 3주 연속 하락했다.",
+   "src": "데일리안",
+   "date": "11/30",
+   "url": "https://www.dailian.co.kr/news/view/1721574/%EB%B6%80%EC%82%B0%EB%B0%9C-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EC%9A%B4%EC%9E%84%EC%A7%80%EC%88%98-3%EC%A3%BC-%EC%97%B0%EC%86%8D-2026"
+  },
+  {
+   "cat": "국제",
+   "title": "WTI 82.40달러, 6월 이후 첫 월간 하락",
+   "summary": "WTI 선물이 0.82% 내린 배럴당 82.40달러에 마감해 11월 월간 하락을 기록했다. OPEC+는 2027년 생산 정책 결정을 미뤘다.",
+   "src": "investingLive",
+   "date": "11/30",
+   "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-82-40-sellers-lean-against-the-100-bar-ma-on-the-4-hour-chart/"
+  },
+  {
+   "cat": "산업·IT",
+   "title": "앤트로픽 주가 10% 넘게 급등",
+   "summary": "AI 관련주 반등 속에 앤트로픽 주가가 장중 10% 넘게 올라 공모가(83달러)를 다시 크게 웃돌았다.",
+   "src": "Motley Fool",
+   "date": "11/30",
+   "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"
+  },
+  {
+   "cat": "경제",
+   "title": "비트코인 6만 달러 회복 실패",
+   "summary": "비트코인이 5만9천 달러대에 머물며 11월 한 달간 약 23% 하락했다. 공포·탐욕 지수는 9로 '극단적 공포' 구간이다.",
+   "src": "이데일리",
+   "date": "11/30",
+   "url": "https://en.edaily.co.kr/news/eda202611305032/"
+  },
+  {
+   "cat": "사회",
+   "title": "이번 주 11월 물가·가계금융조사 발표",
+   "summary": "정부는 2일 11월 소비자물가동향, 3일 가계금융복지조사 결과를 발표한다. 3일에는 첫 '12·3 국민주권의 날' 기념식이 열린다.",
+   "src": "이투데이",
+   "date": "11/29",
+   "url": "https://www.etoday.co.kr/news/view/2654253"
+  }
+ ]
+}
