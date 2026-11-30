@@ -84,6 +84,7 @@ tbody tr:hover{background:var(--card)}
 .card .d{font:800 14px/1 "Libre Franklin",sans-serif;color:var(--fp)}
 .card h3{margin:8px 0 6px;font-size:17px;line-height:1.35}
 .card.off{opacity:.5;pointer-events:none}
+.ind{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}.ind th,.ind td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--rule);vertical-align:top}.ind th{font-size:12px;color:var(--mute);font-weight:600}
 .top3{background:var(--card);border-left:4px solid var(--ma);border-radius:8px;padding:12px 16px 12px 36px;margin:14px 0}
 .item{border-top:1px solid var(--rule);padding:12px 0}
 .item b a{text-decoration-thickness:1px}
@@ -287,6 +288,7 @@ function brief(d){
   app.innerHTML=`<section class="band"><div class="wrap">${nav("b")}<a class="back" href="#briefings">← 브리핑 목록</a>
   <h1>${esc(b.title)}</h1><p class="lede">${esc(b.date)} 브리핑${b.sample?" (샘플)":""}</p>
   <ol class="top3">${(b.top3||[]).map(t=>`<li>${esc(t)}</li>`).join("")}</ol>
+  ${(b.indicators||[]).length?`<h2 style="margin-top:26px">단가 영향 지표</h2><div style="overflow-x:auto"><table class="ind"><thead><tr><th>지표</th><th>오늘</th><th>1주 전</th><th>변화</th><th>기준일·출처</th></tr></thead><tbody>${b.indicators.map(x=>{const up=/^\+/.test(String(x.change||"")),dn=/^[-−]/.test(String(x.change||""));return `<tr><td><b>${esc(x.name)}</b>${x.unit?`<br><span class="note">${esc(x.unit)}</span>`:""}</td><td>${esc(x.value??"-")}</td><td>${esc(x.prev??"-")}</td><td style="color:${up?"var(--ma)":dn?"var(--fp)":"inherit"};font-weight:600">${esc(x.change??"-")}</td><td class="note">${esc(x.asof||"")} ${x.url?link(x.src||"출처",x.url):esc(x.src||"")}</td></tr>`}).join("")}</tbody></table></div>${b.priceView?`<span class="view"><b>단가 관점</b> ${esc(b.priceView)}</span>`:""}`:""}
   ${(b.sections||[]).map(sec=>`<h2 style="margin-top:26px">${esc(sec.name)}</h2>${(sec.items||[]).length?sec.items.map(it=>`<div class="item"><b>${link(it.title,it.url)}</b> <span class="note">${esc(it.src)} · ${esc(it.date)}</span><br>${esc(it.summary)}${it.view?`<span class="view"><b>조달 관점</b> ${esc(it.view)}</span>`:""}${(it.companies||[]).length?`<div class="chips" style="margin-top:6px">${it.companies.map(id=>`<a class="chip ${esc(S.list.find(c=>c.id===id)?.segment||"rigid")}" href="#c-${esc(id)}">${esc(cname(id))}</a>`).join("")}</div>`:""}</div>`).join(""):`<p class="note">특이사항 없음</p>`}`).join("")}
   ${b.term?`<h2 style="margin-top:26px">오늘의 용어: ${esc(b.term.name)}</h2><p>${esc(b.term.text)}</p>`:""}
   </div></section>`;
