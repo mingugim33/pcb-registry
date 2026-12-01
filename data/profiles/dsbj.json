@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "summary": "쑤저우의 정밀 금속 업체로 출발해 MFLEX(FPCB)와 Multek(경성 PCB)을 인수하며 세계 3위권 PCB 그룹이 됐어요. 2025년 Source Photonics 인수 후 AI 광모듈이 새 성장축이 됐어요.",
  "facts": [
   {
@@ -47,6 +47,13 @@
    "text": "11월 30일 둥산정밀의 홍콩 상장 주식이 장중 10% 넘게 올라 100홍콩달러 안팎에서 거래됐어요. 회사는 투자자 소통 플랫폼에서 3.2T 이상 고속 광모듈을 개발하고 있다고 밝혔어요. FPCB 본업보다는 AI 데이터센터용 광통신 사업에 대한 기대가 주가에 반영된 것으로 보여요(추정)."
   },
   {
+   "title": "SSD 컨트롤러 업체 장쑤화춘 지분 73% 인수",
+   "src": "優分析(UAnalyze)·LEDinside",
+   "date": "2026-11-06",
+   "url": "https://uanalyze.com.tw/articles/7134658605",
+   "text": "SSD 컨트롤러 칩·모듈 업체 장쑤화춘전자 지분 약 73.4%를 최대 5.81억 위안에 사들인다고 공시했어요. 이 중 약 1.45억 위안은 양산·데이터센터 고객 인증 등 조건을 채워야 지급돼요. PCB·광모듈에 이어 AI 데이터센터 저장장치까지 넓히는 행보로, FPCB 본업과는 거리가 있어요."
+  },
+  {
    "title": "1~9월 매출 450억 위안 돌파, 3분기 순이익 401% 증가",
    "src": "펑황왕(ifeng)",
    "date": "2026-10-30",
@@ -66,13 +73,6 @@
    "date": "2026-10-27",
    "url": "https://technode.com/2026/10/27/dongshan-precision-acquisition-led-ai-bet-hong-kong/",
    "text": "MFLEX·Multek·Source Photonics로 이어진 인수 이력과 고객 집중, 금융비용 증가 같은 위험을 정리했어요."
-  },
-  {
-   "title": "홍콩 공모 개인 청약 미달",
-   "src": "SCMP",
-   "date": "2026-10",
-   "url": "https://www.scmp.com/business/companies/article/3371948/dongshan-precision-retail-ipo-undersubscribed-hong-kong-mega-listing-flops",
-   "text": "대형 공모였지만 개인 청약이 저조했고, 일부 기관이 주문을 거둬들였다는 보도예요."
   }
  ],
  "relation": "MFLEX를 통해 스마트폰용 FPCB 대량 공급 경험이 있는 세계 대형 PCB 그룹이에요(2025년 매출 기준 세계 PCB 3위, 점유율 4.2%). 다만 최근 투자와 성장이 광모듈·AI 서버 PCB에 몰리고 있어 디스플레이 FPCB의 우선순위는 상대적으로 낮아질 수 있어요(추정). 삼성디스플레이와의 거래 여부는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
@@ -121,6 +121,10 @@
   {
    "title": "홍콩 주가 장중 10% 넘게 상승, 3.2T 이상 광모듈 개발 진행 밝혀",
    "url": "https://www.caiwennews.com/article/1724807.shtml"
+  },
+  {
+   "title": "UAnalyze - 둥산정밀 SSD 컨트롤러 업체 인수 (2026-11-06)",
+   "url": "https://uanalyze.com.tw/articles/7134658605"
   }
  ]
 }
