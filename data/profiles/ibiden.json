@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "summary": "일본 기후현 오가키에 본사를 둔 도쿄증권거래소 상장(4062) 회사로, AI 서버·CPU용 IC 패키지 기판(FC-BGA)이 주력이에요. 2026년 4~9월 상반기에 이익이 크게 늘어 연간 전망을 두 번 올렸고, 엔비디아가 오노 공장 증설에 선급금을 대기로 했어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "이사회, 오노 공장 GPU용 기판 증설에 약 1,715억 엔 투자 결의",
+   "src": "MarketScreener(S&P Capital IQ)",
+   "date": "2026-11-30",
+   "url": "https://www.marketscreener.com/news/ibiden-co-ltd-announces-capital-investment-to-increase-production-capacity-for-high-performance-i-ce7851dede8bf521",
+   "text": "11월 30일 이사회에서 오노 공장 Cell8 건물에 GPU용 고성능 IC 패키지 기판 생산능력을 늘리는 약 1,715억 엔 투자를 결의했어요. 2030 회계연도부터 순차 양산할 계획이고, 올해 실적 영향은 크지 않다고 밝혔어요. 같은 날 자사주 매입(발행주식의 최대 1.5%)도 발표해 다음 날 주가가 약 8% 올랐다는 보도가 있어요. 앞서 보도된 '4동·2조 엔' 계획은 아직 회사 공식 수치로 확인되지 않았어요."
+  },
+  {
    "title": "닛케이 \"기후현 오노정에 기판 공장 4동, 총 2조 엔 규모 검토\" 보도",
    "src": "Nikkei Asia",
    "date": "2026-11-30",
@@ -61,13 +68,6 @@
    "date": "2026-10-21",
    "url": "https://iconnect007.com/article/152086/nvidia-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout/152083/smt",
    "text": "오노 공장 능력을 지금의 3배로 늘리는 계획이고, 늘어난 물량은 2028년 1분기부터 올라와요."
-  },
-  {
-   "title": "1분기 호실적에 연간 경상이익 전망 41% 상향",
-   "src": "가부탄",
-   "date": "2026-08-04",
-   "url": "https://s.kabutan.jp/news/k202608040082/",
-   "text": "4~6월 매출 1,232억 엔(+26%), 영업이익 269억 엔(+52%)을 냈고 1대2 주식분할도 진행했어요."
   }
  ],
  "relation": "이비덴은 반도체 패키지 기판 전문 업체라 디스플레이 FPCB를 만들지 않고, 삼성디스플레이 FPCB 공급사로 알려진 자료도 없어요. 다만 AI 기판 증설로 동박·드릴·도금 설비 같은 기판 공통 자재와 장비 수요를 빨아들이는 큰손이라, FPCB 협력사의 원자재 수급을 볼 때 참고하면 좋아요.",
@@ -124,6 +124,10 @@
   {
    "title": "Ibiden ¥2T substrate plan (Nikkei 보도 정리)",
    "url": "https://explainx.ai/blog/ibiden-2-trillion-yen-ai-chip-substrate-gifu-2030-november-2026"
+  },
+  {
+   "title": "Ibiden 오노 공장 GPU 기판 설비투자 결의 (MarketScreener)",
+   "url": "https://www.marketscreener.com/news/ibiden-co-ltd-announces-capital-investment-to-increase-production-capacity-for-high-performance-i-ce7851dede8bf521"
   }
  ]
 }
