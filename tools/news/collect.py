@@ -91,7 +91,7 @@ def parse_feed(xml_bytes: bytes) -> list[dict]:
 def classify(title: str, desc: str, feed: dict, keywords: list[str]) -> str:
     if feed.get("keep_all"):
         return "업무"
-    if feed.get("cat") in {"증권", "공시"}:
+    if feed.get("cat") in {"증권", "공시", "스포츠"}:
         return feed["cat"]  # 증권·공시는 업무 키워드가 있어도 자기 분류 유지
     haystack = f"{title} {desc}".casefold()
     if any(word.casefold() in haystack for word in keywords):

@@ -58,6 +58,12 @@
    "cat": "연예"
   },
   {
+   "id": "hk_sports",
+   "name": "한국경제 스포츠",
+   "url": "https://www.hankyung.com/feed/sports",
+   "cat": "스포츠"
+  },
+  {
    "id": "hk_finance",
    "name": "한국경제 증권",
    "url": "https://www.hankyung.com/feed/finance",
