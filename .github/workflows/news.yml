@@ -2,9 +2,10 @@ name: 뉴스 수집 (1시간마다)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 * * * *"   # 매시 23분 (정각 혼잡 회피)
+    - cron: "7 * * * *"    # 매시 7분 (정각 혼잡 회피)
   push:
-    paths: ["tools/news/**", ".github/workflows/news.yml"]
+    paths: ["tools/news/**", ".github/workflows/news.yml", "data/daily.json", "data/briefings.json", "data/profiles/**"]
+    # 예약 실행이 늦거나 빠질 때를 대비해, 아침 예약 작업이 저장소에 반영될 때도 수집
 permissions:
   contents: write
 concurrency:
