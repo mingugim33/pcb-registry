@@ -89,10 +89,25 @@ def parse_feed(xml_bytes: bytes) -> list[dict]:
 def classify(title: str, desc: str, feed: dict, keywords: list[str]) -> str:
     if feed.get("keep_all"):
         return "업무"
+    if feed.get("cat") in {"증권", "공시"}:
+        return feed["cat"]  # 증권·공시는 업무 키워드가 있어도 자기 분류 유지
     haystack = f"{title} {desc}".casefold()
     if any(word.casefold() in haystack for word in keywords):
         return "업무"
     return feed.get("cat") or "일반"
+
+
+def tag_item(title: str, desc: str, feed: dict, tag_rules: dict) -> list[str]:
+    haystack = f"{title} {desc}".casefold()
+    tags = [name for name, words in tag_rules.items() if any(w.casefold() in haystack for w in words)]
+    if feed.get("cat") == "공시" and "공시" not in tags:
+        tags.append("공시")
+    return tags
+
+
+def included(title: str, feed: dict) -> bool:
+    words = feed.get("include")
+    return not words or any(w in title for w in words)
 
 
 def item_id(url: str) -> str:
@@ -121,6 +136,7 @@ def collect(root: Path, fetcher=fetch, now: datetime | None = None) -> dict:
     now = now or now_kst()
     config = load_json(root / "tools/news/feeds.json", {})
     keywords = config.get("business_keywords", [])
+    tag_rules = config.get("tags", {})
     news_dir = root / "data/news"
     feed_path = news_dir / "feed.json"
     existing = {item["id"]: item for item in load_json(feed_path, {}).get("items", []) if "id" in item}
@@ -141,6 +157,8 @@ def collect(root: Path, fetcher=fetch, now: datetime | None = None) -> dict:
             continue
         added = 0
         for entry in entries:
+            if not included(entry["title"], feed):
+                continue
             when = entry["date"] or now
             if when > now + timedelta(hours=1):
                 when = now
@@ -150,6 +168,7 @@ def collect(root: Path, fetcher=fetch, now: datetime | None = None) -> dict:
             item = {
                 "id": uid,
                 "cat": classify(entry["title"], entry["desc"], feed, keywords),
+                "tags": tag_item(entry["title"], entry["desc"], feed, tag_rules),
                 "title": entry["title"],
                 "desc": entry["desc"],
                 "src": feed["name"],
