@@ -1,0 +1,23 @@
+{
+ "note": "1시간마다 수집하는 RSS 목록. keep_all=true는 업무 전문지라 전부 '업무'로 분류. cat은 업무 키워드가 없을 때의 기본 분류.",
+ "feeds": [
+  {"id": "thelec", "name": "디일렉", "url": "https://www.thelec.kr/rss/allArticle.xml", "cat": "업무", "keep_all": true},
+  {"id": "oledinfo", "name": "OLED-Info", "url": "https://www.oled-info.com/rss.xml", "cat": "업무", "keep_all": true},
+  {"id": "etnews", "name": "전자신문", "url": "https://rss.etnews.com/Section901.xml", "cat": "일반"},
+  {"id": "zdnet", "name": "ZDNet Korea", "url": "https://zdnet.co.kr/feed/", "cat": "IT"},
+  {"id": "hk_it", "name": "한국경제 IT·과학", "url": "https://www.hankyung.com/feed/it", "cat": "IT"},
+  {"id": "hk_economy", "name": "한국경제 경제", "url": "https://www.hankyung.com/feed/economy", "cat": "경제"},
+  {"id": "hk_international", "name": "한국경제 국제", "url": "https://www.hankyung.com/feed/international", "cat": "국제"},
+  {"id": "hk_society", "name": "한국경제 사회", "url": "https://www.hankyung.com/feed/society", "cat": "사회"},
+  {"id": "hk_entertainment", "name": "한국경제 연예", "url": "https://www.hankyung.com/feed/entertainment", "cat": "연예"}
+ ],
+ "business_keywords": [
+  "디스플레이", "OLED", "올레드", "LCD", "패널", "마이크로LED", "QD-OLED", "폴더블",
+  "반도체", "파운드리", "메모리", "DDI", "TCON", "PMIC",
+  "PCB", "FPCB", "RFPCB", "연성회로", "인쇄회로", "기판", "FCCL", "동박", "폴리이미드", "MLCC", "커넥터", "전자부품", "부품 공급", "소재 기업",
+  "구리", "금값", "원자재", "환율", "원/달러", "관세", "수출규제", "수출 규제", "공급망", "물류", "해상운임", "항만",
+  "삼성디스플레이", "LG디스플레이", "BOE", "CSOT", "티엔마", "비에이치", "인터플렉스", "영풍전자", "뉴프렉스",
+  "삼성전기", "LG이노텍", "대덕전자", "이수페타시스", "Zhen Ding", "젠딩", "Mektron", "메크트론",
+  "애플", "아이폰", "갤럭시", "display", "semiconductor", "panel", "PCB"
+ ]
+}
