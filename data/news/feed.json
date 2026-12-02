@@ -1,7 +1,153 @@
 {
- "updated": "2026-12-02 22:27",
- "count": 761,
+ "updated": "2026-12-02 23:15",
+ "count": 779,
  "items": [
+  {
+   "id": "8371e5a93d1e",
+   "cat": "업무",
+   "tags": [],
+   "title": "AP Systems starts operating an OLED module equipment plant in Vietnam, close to Samsung Display's module lines",
+   "desc": "Korea-based AP Systems announced that it has completed a new OLED back-end (module) equipment plant in Bac Ninh province…",
+   "src": "OLED-Info",
+   "date": "2026-12-02 23:00",
+   "url": "https://www.oled-info.com/ap-systems-starts-operating-oled-module-equipment-plant-vietnam-close-samsung"
+  },
+  {
+   "id": "f2912249de8b",
+   "cat": "사회",
+   "tags": [],
+   "title": "한밤중 \"퀵 배달이요\"…여성 집 침입·폭행한 30대 '마약 양성'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-02 22:52",
+   "url": "https://www.hankyung.com/article/2026120258097"
+  },
+  {
+   "id": "f5ff218f98a9",
+   "cat": "업무",
+   "tags": [],
+   "title": "엔비디아, 스페이스X와 우주 데이터센터 만든다",
+   "desc": "엔비디아가 스페이스X와 우주 궤도에 인공지능(AI) 데이터센터를 구축한다. 위성이 수집한 데이터를 지상으로 모두 내려보낸 뒤 처리하는 대신, 우주에서 바로 AI 연산을 수행하는 것이 목표다.엔비디아는 2일 '엔비디아…",
+   "src": "디일렉",
+   "date": "2026-12-02 22:51",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66244"
+  },
+  {
+   "id": "67f91e7daad9",
+   "cat": "업무",
+   "tags": [],
+   "title": "엔비디아, 세레브라스와 AI 추론 시스템 개발",
+   "desc": "엔비디아가 세레브라스와 인공지능(AI) 에이전트용 추론 시스템을 개발한다. 프롬프트 처리와 토큰 생성을 각각 다른 시스템이 맡는 분리형 추론 방식이다.엔비디아는 세레브라스와 자사 가속 컴퓨팅, 추론 소프트웨어 다이나…",
+   "src": "디일렉",
+   "date": "2026-12-02 22:51",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66280"
+  },
+  {
+   "id": "c29fb073664c",
+   "cat": "사회",
+   "tags": [],
+   "title": "'삼성 기술 유출 연루' 로펌 대표변호사 구속…\"증거인멸 염려\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-02 22:51",
+   "url": "https://www.hankyung.com/article/2026120258037"
+  },
+  {
+   "id": "87a7c221af7a",
+   "cat": "업무",
+   "tags": [],
+   "title": "'삼성 자회사 반도체 기술유출 가담' 대형 로펌 대표 변호사 구속",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-02 22:47",
+   "url": "https://www.hankyung.com/article/202612025800i"
+  },
+  {
+   "id": "d4e365fbd46c",
+   "cat": "국제",
+   "tags": [],
+   "title": "이란군 \"석유 터미널까지 공격할 것\"…중동 전역 보복 경고",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-02 22:36",
+   "url": "https://www.hankyung.com/article/2026120257997"
+  },
+  {
+   "id": "0e510376af05",
+   "cat": "경제",
+   "tags": [],
+   "title": "채소·과일값 떨어지자…지난달 소비자물가 2.7%",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-02 22:34",
+   "url": "https://www.hankyung.com/article/202612023648i"
+  },
+  {
+   "id": "45b26e2bb26d",
+   "cat": "일반",
+   "tags": [],
+   "title": "10년 전 실종된 美여성 4명, 한 집에서 모두 유골로…집주인 사망 후 드러난 비밀",
+   "desc": "미국 미시간주의 한 주택에서 약 10년 전 실종된 여성 4명의 유골이 발견돼 지역사회가 충격에 빠졌다. 경찰은 여성 4명 모두 타살된 것으로 판단했으며 해당 주택의 전 소유주는 이미 2년 전 사망한 것으로 파악됐다.…",
+   "src": "전자신문",
+   "date": "2026-12-02 22:30",
+   "url": "https://www.etnews.com/20261202000436"
+  },
+  {
+   "id": "dd2b4fd55e28",
+   "cat": "IT",
+   "tags": [],
+   "title": "초미세먼지 환경기준 2030년부터 15→12㎍/㎥로 강화",
+   "desc": "[지디넷코리아]2030년부터 초미세먼지 환경기준이 현행 15㎍/㎥에서 12㎍/㎥로 강화된다.기후에너지환경부는 국민 건강보호를 강화하기 위해 이같은 내용을 담은 ‘환경정책기본법 시행령’ 일부개정령안을 3일부터 1월 1…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-02 22:29",
+   "url": "https://zdnet.co.kr/view/?no=20261202222953"
+  },
+  {
+   "id": "c35c907a6120",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "마벨 7%·인텔 3% 개장 전 거래 하락…월가 “반도체주 약세장 진입” [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-02 22:26",
+   "url": "https://www.hankyung.com/article/202612025797i"
+  },
+  {
+   "id": "74a74513444a",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"증거없다\"던 젠슨 황, 결국 중국 AI칩 밀반출 인정",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-02 22:05",
+   "url": "https://www.hankyung.com/article/202612025777i"
+  },
+  {
+   "id": "eadf0fbea8ea",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "도로공사, 경일대와 ‘미래 모빌리티 인재 양성 및 지역발전’ 맞손",
+   "desc": "[지디넷코리아]한국도로공사(사장 유정훈)는 2일 경일대학교와 ‘미래 모빌리티 및 지역사회 발전을 위한 산학협력 업무협약’을 체결했다.도로공사와 경일대는 각기 보유한 인적·물적 자원과 전문성을 결합해 협력 체계를 구축…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-02 22:04",
+   "url": "https://zdnet.co.kr/view/?no=20261202220427"
+  },
+  {
+   "id": "c24463347106",
+   "cat": "증권",
+   "tags": [],
+   "title": "기술주 대안으로 떠오른 암젠…웰스파고, 추가 상승 전망[월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 22:03",
+   "url": "https://www.hankyung.com/article/202612025786i"
+  },
   {
    "id": "d239b9afb995",
    "cat": "국제",
@@ -13,6 +159,26 @@
    "url": "https://www.hankyung.com/article/2026120257797"
   },
   {
+   "id": "eba64d582d81",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"맛은 진화하는 것\"…미쉐린 2스타 만난 닷사이 사케 [현장+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-02 22:00",
+   "url": "https://www.hankyung.com/article/202612023601g"
+  },
+  {
+   "id": "86d5a1e0bb67",
+   "cat": "증권",
+   "tags": [],
+   "title": "이번엔 절대 안 팔겠다는 개미들…\"태원이형 말이 맞았다\" [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 22:00",
+   "url": "https://www.hankyung.com/article/2026120251666"
+  },
+  {
    "id": "80fa9dbc277c",
    "cat": "IT",
    "tags": [],
@@ -21,6 +187,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-02 21:54",
    "url": "https://zdnet.co.kr/view/?no=20261202215423"
+  },
+  {
+   "id": "2a5a07da17b5",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 세계인이 반한 서울…외국인 관광객 역대 최다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-02 21:52",
+   "url": "https://www.hankyung.com/article/202612025775i"
   },
   {
    "id": "790800a67ace",
@@ -35,6 +211,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261202094648"
   },
   {
+   "id": "fe2f2985027e",
+   "cat": "증권",
+   "tags": [],
+   "title": "'주가 누르기 방지법' 국회 통과…PBR 0.8배 미만 상장사 겨냥",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 21:45",
+   "url": "https://www.hankyung.com/article/2026120257737"
+  },
+  {
    "id": "afd7998719c5",
    "cat": "국제",
    "tags": [],
@@ -43,6 +229,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-02 21:39",
    "url": "https://www.hankyung.com/article/2026120257537"
+  },
+  {
+   "id": "a2346c2c5133",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "반도체발 AI 네트워크주 충격…아스테라랩스 10% 급락 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 21:39",
+   "url": "https://www.hankyung.com/article/202612025763i"
   },
   {
    "id": "edaef27d7f5a",
@@ -7430,16 +7628,6 @@
    "src": "한국경제 연예",
    "date": "2026-11-26 03:16",
    "url": "https://www.hankyung.com/article/202611260757H"
-  },
-  {
-   "id": "c8686f8b5e8c",
-   "cat": "업무",
-   "title": "Counterpoint: an 8.6-Gen line cuts the cost of an 11.1\" iPad Pro OLED panel by 39% compared to a 6-Gen line",
-   "desc": "Counterpoint Research released its latest IT Display Cost Report, which analyzes the manufacturing costs of OLED and LCD…",
-   "src": "OLED-Info",
-   "date": "2026-11-25 23:00",
-   "url": "https://www.oled-info.com/counterpoint-86-gen-line-cuts-cost-ipad-pro-oled-panel-39-compared-6-gen-line",
-   "tags": []
   }
  ]
 }
