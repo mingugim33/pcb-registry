@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "count": 614,
+ "count": 664,
  "items": [
   {
    "id": "6073290a8eec",
@@ -318,6 +318,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 18:52",
    "url": "https://www.hankyung.com/article/2026120255001"
+  },
+  {
+   "id": "36b06200a8c5",
+   "cat": "증권",
+   "tags": [],
+   "title": "'서울 아파트 1채' 버크셔 주식…B주·소수점 활용하면 1000원에 산다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 18:52",
+   "url": "https://www.hankyung.com/article/2026120256507"
   },
   {
    "id": "dd2ffec836f0",
@@ -786,6 +796,16 @@
    "url": "https://www.hankyung.com/article/2026120255251"
   },
   {
+   "id": "de24d26e3262",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"투자업의 기업화 이끈 거인…AI 시대에도 그의 철학은 유효\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 18:11",
+   "url": "https://www.hankyung.com/article/2026120254611"
+  },
+  {
    "id": "780d5b84c6b8",
    "cat": "IT",
    "title": "[인사] 국토교통부",
@@ -811,6 +831,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-02 18:10",
    "url": "https://www.hankyung.com/article/2026120255361"
+  },
+  {
+   "id": "79b654810fd2",
+   "cat": "증권",
+   "tags": [],
+   "title": "기부 약속한 207조 주식, 벅셔 지배구조 변수로",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 18:10",
+   "url": "https://www.hankyung.com/article/2026120254621"
   },
   {
    "id": "83031a82d9e1",
@@ -1066,6 +1096,16 @@
    "url": "https://www.hankyung.com/article/2026120255227"
   },
   {
+   "id": "c847cd9c2667",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"좋은 기업을 싸게 사서 오래 보유\"…11살 때 얻은 교훈, 평생 지켰다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:51",
+   "url": "https://www.hankyung.com/article/2026120254571"
+  },
+  {
    "id": "4d32756940f8",
    "cat": "공시",
    "tags": [
@@ -1090,6 +1130,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261202000406"
   },
   {
+   "id": "a2be1ca95e53",
+   "cat": "증권",
+   "tags": [],
+   "title": "다올證 품는 유진證…시너지 놓고 계산 분주",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:48",
+   "url": "https://www.hankyung.com/article/2026120255071"
+  },
+  {
    "id": "b5079d550973",
    "cat": "업무",
    "title": "마벨, 내년 주문형 반도체 매출 두 배 성장 전망",
@@ -1097,6 +1147,16 @@
    "src": "디일렉",
    "date": "2026-12-02 17:46",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66238"
+  },
+  {
+   "id": "fd46af9c4554",
+   "cat": "증권",
+   "tags": [],
+   "title": "인텔 이어 엔비디아도 美 정부가 주주 될까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:46",
+   "url": "https://www.hankyung.com/article/2026120254301"
   },
   {
    "id": "17cef4581a4e",
@@ -1115,6 +1175,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 17:45",
    "url": "https://www.hankyung.com/article/2026120254321"
+  },
+  {
+   "id": "73a8ab91cdc5",
+   "cat": "증권",
+   "tags": [],
+   "title": "넷플릭스 반토막 날 때…주가 40% 뛴 월트디즈니",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:44",
+   "url": "https://www.hankyung.com/article/2026120254331"
   },
   {
    "id": "6534c01a0a1d",
@@ -1138,6 +1208,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261202000407"
   },
   {
+   "id": "bb8239790354",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피 '6.7조' 담은 이유 있었네…외국인 돌변에 '깜짝 전망'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:43",
+   "url": "https://www.hankyung.com/article/2026120254281"
+  },
+  {
    "id": "3b34bbe9ad81",
    "cat": "경제",
    "title": "\"일당 계속 올려주고 한국인만 쓴다\"…새벽 5시에도 전쟁터",
@@ -1147,6 +1227,28 @@
    "url": "https://www.hankyung.com/article/2026120253801"
   },
   {
+   "id": "526effb9f661",
+   "cat": "증권",
+   "tags": [
+    "공시"
+   ],
+   "title": "임원 지분 매입 공시 규정 위반 의심 사례 줄이어…금융당국 방관 이유는",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:41",
+   "url": "https://www.hankyung.com/article/2026120244266"
+  },
+  {
+   "id": "acaf91f48fb0",
+   "cat": "증권",
+   "tags": [],
+   "title": "'안전자산에 돈 묻어두더니'…일주일 새 '1조' 뭉칫돈 몰린 곳",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:41",
+   "url": "https://www.hankyung.com/article/2026120254211"
+  },
+  {
    "id": "68ba8067d666",
    "cat": "사회",
    "title": "서정민 법무차관 취임…\"공소청 업무 적체 매우 심각\"",
@@ -1154,6 +1256,36 @@
    "src": "한국경제 사회",
    "date": "2026-12-02 17:40",
    "url": "https://www.hankyung.com/article/2026120252667"
+  },
+  {
+   "id": "33ac535d9189",
+   "cat": "증권",
+   "tags": [],
+   "title": "고배당주된 삼전닉스, 자금 더 몰릴 듯",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:40",
+   "url": "https://www.hankyung.com/article/2026120254231"
+  },
+  {
+   "id": "1b9c728f1220",
+   "cat": "증권",
+   "tags": [],
+   "title": "증안펀드관리위원장에 강면욱 前 국민연금CIO",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:39",
+   "url": "https://www.hankyung.com/article/2026120254201"
+  },
+  {
+   "id": "536c70f7fc08",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"배터리주 상승 연료는 로봇·美 ESS\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:39",
+   "url": "https://www.hankyung.com/article/2026120254221"
   },
   {
    "id": "4e769914cd76",
@@ -1433,6 +1565,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-02 17:22",
    "url": "https://www.hankyung.com/article/202612025322H"
+  },
+  {
+   "id": "21711df52a88",
+   "cat": "증권",
+   "tags": [],
+   "title": "'美 메모리 대장' 담고 월분배…국내 유일 마이크론 커버드콜 나온다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 17:22",
+   "url": "https://www.hankyung.com/article/202612025176i"
   },
   {
    "id": "11098a0f6955",
@@ -1894,6 +2036,16 @@
    "url": "https://www.hankyung.com/article/202612025185i"
   },
   {
+   "id": "c6ff304ce7ae",
+   "cat": "증권",
+   "tags": [],
+   "title": "'고수익 기법' 믿었다가 날벼락…'시세 조종' 실상 드러났다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:44",
+   "url": "https://www.hankyung.com/article/2026120251467"
+  },
+  {
    "id": "cbadb0d95d99",
    "cat": "IT",
    "title": "박세준 티오리 대표 \"AI 공격 비용 하락, 이젠 모두가 표적\"",
@@ -1928,6 +2080,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-02 16:35",
    "url": "https://zdnet.co.kr/view/?no=20261202163405"
+  },
+  {
+   "id": "4306c9cddbc3",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "일주일 새 61% 급등...미래에셋생명 '미스터리'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:34",
+   "url": "https://www.hankyung.com/article/202612024839i"
+  },
+  {
+   "id": "86344af2f193",
+   "cat": "증권",
+   "tags": [],
+   "title": "투자자 예탁금 90조 육박하는데…신용잔고는 10거래일째 감소",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:33",
+   "url": "https://www.hankyung.com/article/2026120251357"
   },
   {
    "id": "e70303f1e43e",
@@ -1975,6 +2149,48 @@
    "url": "https://zdnet.co.kr/view/?no=20261202163043"
   },
   {
+   "id": "ed565b3a4ee1",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마감시황] 돌아오는 외국인, 5거래일 연속 매수...로봇·보안주는 차익실현",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:29",
+   "url": "https://www.hankyung.com/article/202612025170i"
+  },
+  {
+   "id": "f9afda32df79",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 2일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:29",
+   "url": "https://www.hankyung.com/article/202612025114i"
+  },
+  {
+   "id": "d1f00d3ac660",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "올해 코스피 80조 가까이 사들인 기타법인…순매수액 '역대 최대'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:29",
+   "url": "https://www.hankyung.com/article/2026120251337"
+  },
+  {
+   "id": "a4d09c2f1921",
+   "cat": "증권",
+   "tags": [],
+   "title": "바닥 다진 코스피, 5일 연속 상승…\"지난 주부터 삼전닉스 다시 매수\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:27",
+   "url": "https://www.hankyung.com/article/202612024671i"
+  },
+  {
    "id": "98ca03e0ff3d",
    "cat": "일반",
    "title": "삼성화재 위탁업체 메타엠 해킹…고객 18명 휴대전화번호 유출",
@@ -2000,6 +2216,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 16:22",
    "url": "https://www.hankyung.com/article/202612025109g"
+  },
+  {
+   "id": "4003e566a54c",
+   "cat": "증권",
+   "tags": [],
+   "title": "안덕수 국세청장 \"부동산·자본시장 탈세에 엄정 대응\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:20",
+   "url": "https://www.hankyung.com/article/202612024910i"
   },
   {
    "id": "579c1c8a57df",
@@ -2038,6 +2264,18 @@
    "url": "https://www.hankyung.com/article/202612025046i"
   },
   {
+   "id": "0cb3ea9ddc0c",
+   "cat": "증권",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "버핏이 남긴 207조 주식…벅셔해서웨이의 향방은? [워런 버핏 별세]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:12",
+   "url": "https://www.hankyung.com/article/202612025058i"
+  },
+  {
    "id": "860928df1b4f",
    "cat": "IT",
    "title": "코웨이, '2026 대한민국 하이스트 브랜드' 3개 부문 1위",
@@ -2054,6 +2292,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 16:11",
    "url": "https://www.hankyung.com/article/202612024976g"
+  },
+  {
+   "id": "775c5fc2ff40",
+   "cat": "증권",
+   "tags": [],
+   "title": "美전문가 91% \"내년 최하위 신용등급서 채무불이행 비율↑\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:11",
+   "url": "https://www.hankyung.com/article/2026120250087"
   },
   {
    "id": "3e2fd2d4eabd",
@@ -2119,6 +2367,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261202154844"
   },
   {
+   "id": "1c91a48bd1ee",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"배당이 은행 뺨치네\"…삼전·닉스로 돈 더 쏠리나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:07",
+   "url": "https://www.hankyung.com/article/202612024810i"
+  },
+  {
    "id": "68dd26f6d913",
    "cat": "사회",
    "title": "[속보] 법무부, 박상용 검사에 10일 검사징계위 출석 통보",
@@ -2135,6 +2393,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 16:05",
    "url": "https://www.hankyung.com/article/202612025086i"
+  },
+  {
+   "id": "b59f79389dd0",
+   "cat": "증권",
+   "tags": [],
+   "title": "살아나는 위험자산 선호…국내 주식형 펀드 자금 유입 1위",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 16:04",
+   "url": "https://www.hankyung.com/article/202612024516i"
   },
   {
    "id": "831100717273",
@@ -2191,6 +2459,16 @@
    "url": "https://www.hankyung.com/article/202612024489i"
   },
   {
+   "id": "e78773aea1ec",
+   "cat": "증권",
+   "tags": [],
+   "title": "글로벌 점유율 반토막 난 2차전지...증권가가 꼽은 반등 재료는",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 15:55",
+   "url": "https://www.hankyung.com/article/202612024617i"
+  },
+  {
    "id": "5ebefa9acac9",
    "cat": "업무",
    "title": "아마존 첫 오픈웨이트 AI 모델 '에르고' 공개…중국산 대체재 부상",
@@ -2227,6 +2505,16 @@
    "url": "https://www.etnews.com/20261202000434"
   },
   {
+   "id": "8a763fd1d4a1",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 1%대 상승해 5300선 마감…외국인 5일째 사들였다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 15:45",
+   "url": "https://www.hankyung.com/article/2026120249946"
+  },
+  {
    "id": "d49ec5a6846a",
    "cat": "업무",
    "title": "2대 주주 텐센트가 롤 모델?... 크래프톤, 10년 전 전략 판박이 '눈길'",
@@ -2234,6 +2522,16 @@
    "src": "디일렉",
    "date": "2026-12-02 15:43",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66237"
+  },
+  {
+   "id": "92a5b272da91",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"에어컨 회사 아니었어?\"…'데이터센터 필수품' 뜨더니 불기둥",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 15:36",
+   "url": "https://www.hankyung.com/article/202612024890i"
   },
   {
    "id": "3a18b20e2cf7",
@@ -2272,6 +2570,16 @@
    "url": "https://www.hankyung.com/article/202612024948i"
   },
   {
+   "id": "3a630d0aeb6e",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"역대 최대 규모\"…스페이스X, SPV 통해 402억달러 GPU 담보 증권 발행 추진",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 15:26",
+   "url": "https://www.hankyung.com/article/202612024580i"
+  },
+  {
    "id": "af23199b69e6",
    "cat": "일반",
    "title": "한동훈, 국민의힘 제명 무효 소송…효력정지 가처분도 신청",
@@ -2290,6 +2598,16 @@
    "url": "https://www.hankyung.com/article/2026120249367"
   },
   {
+   "id": "5cf1ad76be43",
+   "cat": "증권",
+   "tags": [],
+   "title": "블랙록, 7주 만에 美주식 다시 '비중확대'…AI 도입 주목",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 15:21",
+   "url": "https://www.hankyung.com/article/2026120248197"
+  },
+  {
    "id": "6d3150a3d77c",
    "cat": "IT",
    "title": "\"인사 담당자들 덕에 대박\"…신규 계약 3배 뛴 美기업",
@@ -2299,6 +2617,16 @@
    "url": "https://www.hankyung.com/article/202612024873g"
   },
   {
+   "id": "a9b11146200f",
+   "cat": "증권",
+   "tags": [],
+   "title": "'이번엔 개미 꼬시기 아니겠지'…코스피 9300 전망에 두근두근 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 15:19",
+   "url": "https://www.hankyung.com/article/2026120248576"
+  },
+  {
    "id": "ddee903f0227",
    "cat": "경제",
    "title": "\"샐러드는 비싸고 배도 안 차\"…강남역에 신개념 식당 떴다 [현장+]",
@@ -2306,6 +2634,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 15:17",
    "url": "https://www.hankyung.com/article/202612023973g"
+  },
+  {
+   "id": "01ffbf448c3c",
+   "cat": "증권",
+   "tags": [],
+   "title": "적자 사업이 효자로…디즈니, 넷플릭스 시총 턱밑 추격",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 15:16",
+   "url": "https://www.hankyung.com/article/202612024611i"
   },
   {
    "id": "e9c81406c903",
@@ -2389,6 +2727,26 @@
    "url": "https://www.hankyung.com/article/202612024814g"
   },
   {
+   "id": "3af5986c87b4",
+   "cat": "증권",
+   "tags": [],
+   "title": "이례적이었던 코스피 '반토막' 조정…\"12월은 반등 본격화\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 14:59",
+   "url": "https://www.hankyung.com/article/202612024103i"
+  },
+  {
+   "id": "17424e628ce3",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 14:58",
+   "url": "https://www.hankyung.com/article/2026120246916"
+  },
+  {
    "id": "e78826bb63da",
    "cat": "IT",
    "title": "워크데이, AI 신규 계약 3배로 늘어…연간 구독 매출 전망 상향",
@@ -2432,6 +2790,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-02 14:52",
    "url": "https://zdnet.co.kr/view/?no=20261202144909"
+  },
+  {
+   "id": "9f194527d54e",
+   "cat": "증권",
+   "tags": [],
+   "title": "4배 커진 토큰화 자산 시장…'블록체인 금융' 선점 본격화",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 14:50",
+   "url": "https://www.hankyung.com/article/202612024633i"
   },
   {
    "id": "cdc67921878a",
@@ -2515,6 +2883,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261202143954"
   },
   {
+   "id": "08d776ab7b0b",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오후시황] 엔비디아 칩 유출 인정, 中 배터리 약세 여파...코스피 다시 5300대로",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 14:40",
+   "url": "https://www.hankyung.com/article/202612024642i"
+  },
+  {
+   "id": "192589c925d5",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"버핏의 위대함은 수익률이 아니다\"…투자 대가들이 말하는 버핏의 유산",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 14:39",
+   "url": "https://www.hankyung.com/article/202612024674i"
+  },
+  {
    "id": "2fde04b8aa03",
    "cat": "사회",
    "title": "재벌가 증여세 부과 늑장부린 세무서 직원…감사원, 징계요구",
@@ -2558,6 +2948,16 @@
    "src": "디일렉",
    "date": "2026-12-02 14:29",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66205"
+  },
+  {
+   "id": "8b93f1d446f7",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"해외서 쉽게 구한다길래\"…감기약 500정 직구한 대학생 '날벼락'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 14:28",
+   "url": "https://www.hankyung.com/article/202612024647i"
   },
   {
    "id": "5944cc4182e7",
@@ -2893,6 +3293,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261202132525"
   },
   {
+   "id": "40cd841477ce",
+   "cat": "증권",
+   "tags": [],
+   "title": "국민연금의 고민, 의사결정의 시간에도 가격이 있다 [조윤남의 사이클투자]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 13:18",
+   "url": "https://www.hankyung.com/article/202611308473i"
+  },
+  {
    "id": "1951298b5321",
    "cat": "IT",
    "title": "라인게임즈, 신작 '엠버 앤 블레이드' 사전구매 시작",
@@ -2900,6 +3310,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-02 13:15",
    "url": "https://zdnet.co.kr/view/?no=20261202130655"
+  },
+  {
+   "id": "f30e3e686feb",
+   "cat": "증권",
+   "tags": [],
+   "title": "'40조원' 증안펀드 가동되면 어떤 업종이 뜰까…증권사들의 판단은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 13:15",
+   "url": "https://www.hankyung.com/article/202612023831i"
   },
   {
    "id": "ec24da3b34f4",
@@ -3055,6 +3475,16 @@
    "url": "https://www.hankyung.com/article/202612024335i"
   },
   {
+   "id": "2dd4a73b2a10",
+   "cat": "증권",
+   "tags": [],
+   "title": "서학 초고수, 美 반도체 랠리에 레버리지 매수·인버스 매도",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 12:12",
+   "url": "https://www.hankyung.com/article/202612024337i"
+  },
+  {
    "id": "9281c6c0f85b",
    "cat": "IT",
    "title": "상하이 콩코디아 국제학교 생명공학 학생들, 졸업생들과 함께 세계 엑스포에 참가",
@@ -3152,6 +3582,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-02 11:39",
    "url": "https://zdnet.co.kr/view/?no=20261202113905"
+  },
+  {
+   "id": "fbb94385dfa1",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 거품론에도 질주하는 전선株…美 인프라 투자 확대 기대",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 11:38",
+   "url": "https://www.hankyung.com/article/202612024299i"
   },
   {
    "id": "77ae42c03f4f",
@@ -3289,6 +3729,18 @@
    "url": "https://www.hankyung.com/article/202612024014i"
   },
   {
+   "id": "82d7c8696fc5",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"빚 갚기용\"…엘앤에프, 2000억 CB 발행에 장중 8%대 급락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 11:02",
+   "url": "https://www.hankyung.com/article/2026120241456"
+  },
+  {
    "id": "c2f5506353d7",
    "cat": "경제",
    "title": "60년간 누적 수익률 610만%…'오마하의 현인' 워런 버핏 별세[박신영의 플러스 라이브]",
@@ -3343,6 +3795,16 @@
    "url": "https://www.hankyung.com/article/202612023984i"
   },
   {
+   "id": "701c29e5c7c6",
+   "cat": "증권",
+   "tags": [],
+   "title": "초고수들, 삼전닉스 엇갈린 선택…삼성전자 '팔자', SK하이닉스 '사자'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 10:55",
+   "url": "https://www.hankyung.com/article/202612024087i"
+  },
+  {
    "id": "d2360445f6b6",
    "cat": "업무",
    "title": "선익시스템, 대한민국코스닥대상 금융위원장상 수상",
@@ -3368,6 +3830,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-02 10:48",
    "url": "https://www.hankyung.com/article/202612023671i"
+  },
+  {
+   "id": "96c6b2373a18",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "가온전선·산일전기 두자릿수 급등, 왜?…\"美 인허가 빗장 풀린다\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 10:48",
+   "url": "https://www.hankyung.com/article/202612023861i"
   },
   {
    "id": "fe4615311bfa",
@@ -3487,6 +3961,28 @@
    "url": "https://www.hankyung.com/article/202612023670H"
   },
   {
+   "id": "67f83e0c1ecf",
+   "cat": "증권",
+   "tags": [],
+   "title": "일주일 새 29%나 올랐는데…아직도 갈 길 멀다는 '이 종목' [종목+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 10:27",
+   "url": "https://www.hankyung.com/article/2026120239786"
+  },
+  {
+   "id": "5774607e18ca",
+   "cat": "증권",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "애플·아멕스·코카콜라… 국내 '버핏 ETF'에는 뭐 들었나 [워런 버핏 별세]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 10:24",
+   "url": "https://www.hankyung.com/article/202612023960i"
+  },
+  {
    "id": "e886e05980b9",
    "cat": "국제",
    "title": "'앨리스 황' 가족 회사 털자…'엔비디아 칩' 서버 쏟아졌다",
@@ -3595,6 +4091,18 @@
    "url": "https://www.hankyung.com/article/202612023688i"
   },
   {
+   "id": "4a925656ca2a",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "빛과전자, 美 광통신주 따라 13%대 '급등'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 09:39",
+   "url": "https://www.hankyung.com/article/2026120237686"
+  },
+  {
    "id": "b8c85baae130",
    "cat": "연예",
    "title": "나홍진 '호프', 넷플릭스서 본다…9일 공개",
@@ -3611,6 +4119,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-02 09:35",
    "url": "https://www.hankyung.com/article/2026120236457"
+  },
+  {
+   "id": "7e2e6e69e9e4",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[개장시황] 코스피 장 초반 5400선 회복…반도체·전력주 강세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-02 09:35",
+   "url": "https://www.hankyung.com/article/202612023511i"
   },
   {
    "id": "dfcdfb4f2a8f",
