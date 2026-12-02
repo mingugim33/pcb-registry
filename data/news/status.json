@@ -2,58 +2,58 @@
  "feeds": {
   "thelec": {
    "name": "디일렉",
-   "last_ok_at": "2026-12-02 14:11",
+   "last_ok_at": "2026-12-02 15:05",
    "last_count": 50,
-   "last_added": 50
+   "last_added": 7
   },
   "oledinfo": {
    "name": "OLED-Info",
-   "last_ok_at": "2026-12-02 14:11",
+   "last_ok_at": "2026-12-02 15:05",
    "last_count": 30,
-   "last_added": 10
+   "last_added": 0
   },
   "etnews": {
    "name": "전자신문",
-   "last_ok_at": "2026-12-02 14:11",
-   "last_count": 30,
-   "last_added": 30
+   "last_ok_at": "2026-12-02 15:05",
+   "last_count": 29,
+   "last_added": 2
   },
   "zdnet": {
    "name": "ZDNet Korea",
-   "last_ok_at": "2026-12-02 14:11",
+   "last_ok_at": "2026-12-02 15:05",
    "last_count": 30,
-   "last_added": 30
+   "last_added": 16
   },
   "hk_it": {
    "name": "한국경제 IT·과학",
-   "last_ok_at": "2026-12-02 14:11",
+   "last_ok_at": "2026-12-02 15:05",
    "last_count": 50,
-   "last_added": 50
+   "last_added": 0
   },
   "hk_economy": {
    "name": "한국경제 경제",
-   "last_ok_at": "2026-12-02 14:11",
+   "last_ok_at": "2026-12-02 15:05",
    "last_count": 50,
-   "last_added": 50
+   "last_added": 3
   },
   "hk_international": {
    "name": "한국경제 국제",
-   "last_ok_at": "2026-12-02 14:11",
+   "last_ok_at": "2026-12-02 15:05",
    "last_count": 50,
-   "last_added": 50
+   "last_added": 1
   },
   "hk_society": {
    "name": "한국경제 사회",
-   "last_ok_at": "2026-12-02 14:11",
+   "last_ok_at": "2026-12-02 15:05",
    "last_count": 50,
-   "last_added": 50
+   "last_added": 0
   },
   "hk_entertainment": {
    "name": "한국경제 연예",
-   "last_ok_at": "2026-12-02 14:11",
+   "last_ok_at": "2026-12-02 15:05",
    "last_count": 50,
-   "last_added": 50
+   "last_added": 0
   }
  },
- "updated": "2026-12-02 14:11"
+ "updated": "2026-12-02 15:05"
 }
