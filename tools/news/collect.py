@@ -13,6 +13,8 @@ import html
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -116,8 +118,16 @@ def item_id(url: str) -> str:
 
 def fetch(url: str) -> bytes:
     request = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
-    with urllib.request.urlopen(request, timeout=20) as response:
-        return response.read(5_000_000)
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(request, timeout=20) as response:
+                return response.read(5_000_000)
+        except urllib.error.HTTPError as exc:
+            if attempt == 0 and exc.code in (429, 500, 502, 503, 504):
+                time.sleep(10)
+                continue
+            raise
+    raise RuntimeError("unreachable")
 
 
 def load_json(path: Path, default):
@@ -145,14 +155,17 @@ def collect(root: Path, fetcher=fetch, now: datetime | None = None) -> dict:
     previous_ids = sorted(existing)
     errors = 0
 
-    for feed in config.get("feeds", []):
+    for index, feed in enumerate(config.get("feeds", [])):
+        if index and fetcher is fetch:
+            time.sleep(2)  # 같은 사이트에 연달아 요청하지 않도록 간격
         record = status["feeds"].setdefault(feed["id"], {})
         record["name"] = feed["name"]
         try:
             entries = parse_feed(fetcher(feed["url"]))
         except Exception as exc:  # 피드 하나가 실패해도 나머지는 계속
-            record.update({"last_error": f"{type(exc).__name__}", "last_error_at": now.strftime("%Y-%m-%d %H:%M")})
-            print(f"[실패] {feed['id']}: {type(exc).__name__}")
+            code = getattr(exc, "code", "")
+            record.update({"last_error": f"{type(exc).__name__} {code}".strip(), "last_error_at": now.strftime("%Y-%m-%d %H:%M")})
+            print(f"[실패] {feed['id']}: {type(exc).__name__} {code}")
             errors += 1
             continue
         added = 0
