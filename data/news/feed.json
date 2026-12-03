@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-04 07:45",
- "count": 1724,
+ "updated": "2026-12-04 08:00",
+ "count": 1732,
  "items": [
+  {
+   "id": "74dd4b9139df",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인터뷰] \"고객상담 AI, 비용 절감 넘어 고객 만족도 높여야\"",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] \"고객을 희생시키면서 효율성을 높이는 것이 아니라 고객을 위해 효율성을 높이는 것이 중요합니다. 이제는 인공지능(AI)을 활용해 낮은 비용으로도 뛰어난 고객 경험을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 07:59",
+   "url": "https://zdnet.co.kr/view/?no=20261204075745"
+  },
+  {
+   "id": "8c82b03c145c",
+   "cat": "사회",
+   "tags": [],
+   "title": "'불 안 나면 논다' 악플에…현직 소방관 \"꿀 맞다, 같이 하자\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 07:50",
+   "url": "https://www.hankyung.com/article/2026120486927"
+  },
+  {
+   "id": "ab570943d083",
+   "cat": "업무",
+   "tags": [],
+   "title": "한화 방산 3사, 재외 공관장 초청 글로벌 전략 대화 개최",
+   "desc": "한화에어로스페이스, 한화시스템, 한화오션은 3일 서울 장교동 한화빌딩에서 재외 공관장 50명을 대상으로 글로벌 방산 전략 대화를 개최했다고 밝혔다. 해당 행사는 국내 방산 산업에 대한 재외 공관장들의 이해를 높이고…",
+   "src": "디일렉",
+   "date": "2026-12-04 07:46",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66351"
+  },
   {
    "id": "15f2029a0b89",
    "cat": "공시",
@@ -25,6 +55,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 07:33",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mSVA4S3M4UEFCb1NVYkFDaXNLdWdhQTFiQ1RmcVdsckV1ZFNkSE5Qa3c2S05oRGJHY2VFY0JpaWZaOXJzWFZURjNGRnBaWmdxME5tRTFfNzdHenZFbGd0X2d0bk9ITlBUaUpWQUdKTkVXVXh6?oc=5"
+  },
+  {
+   "id": "b4acebf58240",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인터뷰] AWS \"AI가 데이터 슈퍼유저 됐다…기존 분석 방식 바꿀 때\"",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] \"인공지능(AI) 에이전트는 사람보다 10~100배 많은 데이터 조회 요청을 생성합니다. AI가 데이터의 새로운 슈퍼유저가 되는 상황에서 지금이 데이터 분석 인프라를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 07:33",
+   "url": "https://zdnet.co.kr/view/?no=20261204072820"
   },
   {
    "id": "9b60499e56ed",
@@ -59,6 +99,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 07:30",
    "url": "https://www.hankyung.com/article/202612038266i"
+  },
+  {
+   "id": "a407cf5f2fbe",
+   "cat": "사회",
+   "tags": [],
+   "title": "법원장 46명 오늘 한자리에…사법부 옥죄기 공동 대응 나설까",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 07:24",
+   "url": "https://www.hankyung.com/article/202612048677H"
   },
   {
    "id": "2f2240ba1ac6",
@@ -101,6 +151,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 07:06",
    "url": "https://zdnet.co.kr/view/?no=20261204070514"
+  },
+  {
+   "id": "dbd90232f750",
+   "cat": "국제",
+   "tags": [],
+   "title": "'오다 주웠다'…리설주, 김정은이 건넨 빨간색 쇼핑백에 '활짝'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 07:01",
+   "url": "https://www.hankyung.com/article/2026120486477"
   },
   {
    "id": "a6460215af34",
@@ -194,7 +254,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "젠슨 황 \"앨리스 황과 올초까지 성관계…사랑한 사이 아냐\"",
+   "title": "젠슨 황 \"앨리스 황과 올해 초까지 성관계…사랑하지 않았다\"",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-04 06:14",
@@ -8805,8 +8865,8 @@
    "id": "7eea3c01d842",
    "cat": "업무",
    "tags": [],
-   "title": "中 핵심광물 수출제한 시한폭탄 또 가동…반도체 또 비상 - www.dt.co.kr",
-   "desc": "中 핵심광물 수출제한 시한폭탄 또 가동…반도체 또 비상 www.dt.co.kr",
+   "title": "中 핵심광물 수출제한 시한폭탄 또 가동… 반도체 또 비상 - www.dt.co.kr",
+   "desc": "中 핵심광물 수출제한 시한폭탄 또 가동… 반도체 또 비상 www.dt.co.kr",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-03 06:00",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QMURxdTdiQ1RfN0wxTjJVVnJZRUNWdGk2dVlxbHhWZDdER0QxLUwzQkpYN1NNZExPR01fUGo1RlZxU20xbzV3MjhFTmJZUQ?oc=5"
@@ -9625,6 +9685,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-02 20:00",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TY1A5YnpXVXQ1RkpHQWpib29VSWtDWkFYTzJwX1oxUHRfLU9mRlh2VGN0Y1hlSkJBdFJ5OEY2NXdJUjdIa0VqdVJYR2lhWldxOHY3TnNuYjLSAVRBVV95cUxPS1hFSk9iekpxcUEzQUlBN3Brb1RjZTd4cmlFNFBobmZMUXhkNnJjWTV1bmJUZG9Ga0p6eEltUUFOcjlXVnU1Mk5zUUdVS1FXZUdYTGU?oc=5"
+  },
+  {
+   "id": "791f9a5ccd21",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“中 수출 규제 지속 땐 日 경제 비상사태” - 세계일보",
+   "desc": "“中 수출 규제 지속 땐 日 경제 비상사태” 세계일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 20:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwdGF5VnE0bm9OSXpCQTA3Z3p3YVhMQm9EZ3pvYldIZi1weGVIMG13ekFRaDNzVzZTYzg5TnhqS2RLZXd1T212d25rUjhFWUdfNERGUnN5ZkR3N2YxZnQ5NHRxS2N1SERCLWxN0gFUQVVfeXFMT0tYRUpPYnpKcXFBM0FJQTdwa29UY2U3eHJpRTRQaG5mTFF4ZDZyY1k1dW5iVGRvRmtKenhJbVFBTnI5V1Z1NTJOc1FHVUtRV2VHWExl?oc=5"
   },
   {
    "id": "84c19e7b8c3f",
@@ -12596,6 +12668,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-02 15:38",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Q1QtYjY5Y1hRLU8zTlhSRG80NjdqbGlTV1hkSGNwTzd4VzJTMy1GWXQ2cnFrV1N5Qm41S3RmU0pQZ2E3WWpsQlpSTW5kc2hxdVhYMmVvUWg1NzJVbTA2YzV6ajduVE120gFuQVVfeXFMTTBDSTBGOVZLdVNueTRDZEV2T3ZTdVdNVGFKbzdmaGRlRk9WS0xrdEZFZkdfOWRjWmU5RXZ3MFNCVzBVeGs0UDBXMm9NSWFMam05dXpLbkt4ZTBHX2VVZTJIR05WZkZyV3hDcW5CeHc?oc=5"
+  },
+  {
+   "id": "4a49ede6de2c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'버핏 별세' 침묵 트럼프, 관세비판 뒤끝?…자기자랑만 올렸다 - 머니투데이",
+   "desc": "'버핏 별세' 침묵 트럼프, 관세비판 뒤끝?…자기자랑만 올렸다 머니투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 15:38",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wQ0kwRjlWS3VTbnk0Q2RFdk92U3VXTVRhSm83ZmhkZUZPVktMa3RGRWZHXzlkY1plOUV2dzBTQlcwVXhrNFAwVzJvTUlhTGptOXV6S25LeGUwR19lVWUySEdOVmZGcld4Q3FuQnh30gFuQVVfeXFMTTBDSTBGOVZLdVNueTRDZEV2T3ZTdVdNVGFKbzdmaGRlRk9WS0xrdEZFZkdfOWRjWmU5RXZ3MFNCVzBVeGs0UDBXMm9NSWFMam05dXpLbkt4ZTBHX2VVZTJIR05WZkZyV3hDcW5CeHc?oc=5"
   },
   {
    "id": "92a5b272da91",
