@@ -70,6 +70,12 @@
    "cat": "증권"
   },
   {
+   "id": "gnews_trade",
+   "name": "통상·관세 (구글 뉴스 모음)",
+   "url": "https://news.google.com/rss/search?q=%28%EA%B4%80%EC%84%B8+OR+%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C+OR+%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C+OR+%EB%B0%98%EB%8D%A4%ED%95%91+OR+%EB%AC%B4%EC%97%AD%ED%98%91%EC%83%81%29+%28%EC%A4%91%EA%B5%AD+OR+%EB%8C%80%EB%A7%8C+OR+%EB%B2%A0%ED%8A%B8%EB%82%A8+OR+%EB%AF%B8%EA%B5%AD%29+when%3A2d&hl=ko&gl=KR&ceid=KR%3Ako",
+   "cat": "국제"
+  },
+  {
    "id": "dart",
    "name": "DART 공시",
    "url": "https://dart.fss.or.kr/api/todayRSS.xml",
@@ -279,6 +285,25 @@
   ],
   "공시": [
    "공시"
+  ],
+  "통상·관세": [
+   "관세",
+   "수출통제",
+   "수출 통제",
+   "수출규제",
+   "수출 규제",
+   "반덤핑",
+   "상계관세",
+   "무역협상",
+   "무역 협상",
+   "무역분쟁",
+   "통상",
+   "FTA",
+   "원산지",
+   "제재",
+   "엔티티 리스트",
+   "232조",
+   "301조"
   ]
  }
 }
