@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-04 08:25",
- "count": 1739,
+ "updated": "2026-12-04 08:30",
+ "count": 1746,
  "items": [
+  {
+   "id": "2a6145110ad4",
+   "cat": "IT",
+   "tags": [],
+   "title": "가온아이, 공공 전자문서 통합관리 공로로 KISA 원장상 수상",
+   "desc": "[지디넷코리아]가온아이가 공공기관 전자문서 생산부터 유통, 보존까지 전 과정을 디지털화하고 인공지능(AI)으로 활용할 수 있는 데이터 기반을 마련한 공로를 인정받았다.가온아이는 전자문서·전자서명 컨퍼런스에서 '202…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20261203175149"
+  },
+  {
+   "id": "46ea1ad0f566",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 데이터센터, 핵심은 전력·냉각…디지털 트윈 통합 관리",
+   "desc": "[지디넷코리아]올해로 인공지능(AI)이 세상에 등장한 지 70년이 됐습니다. 디지털 세상에서 인류의 지식과 정보를 언어로 학습한 생성형 AI가 이제 물리 세상을 체험하기 위해 나올 채비를 마쳤습니다. 이름하여 피지컬…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:24",
+   "url": "https://zdnet.co.kr/view/?no=20261203170801"
+  },
+  {
+   "id": "b3389265bb1b",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] AI가 암호의 약점을 찾았대요, 내 정보는 안전할까요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 최근 AI가 암호의 약점을 찾아냈다는 소식에 \"내 정보는 괜찮을까?\" 하고 걱정하신 분들 많으실 텐데요. 2026년 12월 초 미국 백악관 ONCD, NSA, CIS…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:20",
+   "url": "https://zdnet.co.kr/view/?no=20261203102938"
+  },
   {
    "id": "f50926b96e68",
    "cat": "경제",
@@ -21,6 +51,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-04 08:03",
    "url": "https://www.hankyung.com/article/202612048738i"
+  },
+  {
+   "id": "33278a6ebe21",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"나이 탓일까\"...키가 점점 작아지는 이유",
+   "desc": "[지디넷코리아]나이가 들수록 키가 작아지고 등이 굽는 것은 자연스러운 노화 현상이다. 하지만 키가 일정 수준 이상 급격히 줄어든다면 뼈와 근육 건강에 적신호가 켜졌다는 신호일 수 있다.최근 더컨버세이션 외신에 따르면…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261203230628"
+  },
+  {
+   "id": "844f196ff7a7",
+   "cat": "IT",
+   "tags": [],
+   "title": "구자균 뚝심에 수주잔고 7조원…LS일렉, 블룸에너지로 성장 탄력",
+   "desc": "[지디넷코리아]구자균 LS일렉트릭 회장이 10년 넘게 추진해온 북미 시장 공략이 인공지능(AI) 데이터센터 분야 수주 확대로 이어지고 있다. 전력기기 인증과 공급 실적을 쌓아온 데 이어, 데이터센터용 연료전지 발전기…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261203163754"
   },
   {
    "id": "74dd4b9139df",
@@ -378,8 +428,8 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "美 민주·공화 양당 모두 젠슨 황 압박… \"진술 신뢰성 없다\"",
-   "desc": "[지디넷코리아]3일(현지시간) 오전 10시부터 미국 상원 은행위원회가 진행한 젠슨 황 엔비디아 CEO 공개청문회에서 민주·공화 양당 의원들은 서로 다른 쟁점을 앞세워 황 CEO를 압박했다.민주당 의원들은 젠슨 황 C…",
+   "title": "美 민주·공화 양당 모두 젠슨 황 압박…\"진술 신뢰성 없다\"",
+   "desc": "[지디넷코리아]3일(현지시간) 오전 10시부터 미국 상원 은행위원회가 진행한 젠슨 황 엔비디아 최고경영자(CEO) 공개청문회에서 민주·공화 양당 의원들은 서로 다른 쟁점을 앞세워 황 CEO를 압박했다.민주당 의원들은…",
    "src": "ZDNet Korea",
    "date": "2026-12-04 05:51",
    "url": "https://zdnet.co.kr/view/?no=20261204054829"
@@ -14086,6 +14136,18 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tTTNRcVlLeHFrTmF5WDZ0c3ctdlZ2cGpkN0JocHJHOUZTaHNENUZoSG52R01QOXBKQlF4aC1tR2hEb3NLUHM5UzBpZUZ1YVVyU1BIS1ZDRUtwa0k0TGtCMdIBeEFVX3lxTE9OcFFCbV9oc196R2s1THBMOFdGZWRJTnk0dk52S21WTXVnWTZzUXNkYmNwbEFaNXlmWExNV3owTnBjOENoRlc4ekZZS3BZZlNDem9mZmZtNEZuU2dVcjRwN2MtM3ZCbFZzaTRHbmZJdEFnV2Y2ZnFOMg?oc=5"
   },
   {
+   "id": "b291f565814a",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 CFO \"수출 통제에도 매출 성장 차질 없어\" - 뉴시스",
+   "desc": "엔비디아 CFO \"수출 통제에도 매출 성장 차질 없어\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 11:47",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OcFFCbV9oc196R2s1THBMOFdGZWRJTnk0dk52S21WTXVnWTZzUXNkYmNwbEFaNXlmWExNV3owTnBjOENoRlc4ekZZS3BZZlNDem9mZmZtNEZuU2dVcjRwN2MtM3ZCbFZzaTRHbmZJdEFnV2Y2ZnFOMtIBeEFVX3lxTE9OcFFCbV9oc196R2s1THBMOFdGZWRJTnk0dk52S21WTXVnWTZzUXNkYmNwbEFaNXlmWExNV3owTnBjOENoRlc4ekZZS3BZZlNDem9mZmZtNEZuU2dVcjRwN2MtM3ZCbFZzaTRHbmZJdEFnV2Y2ZnFOMg?oc=5"
+  },
+  {
    "id": "3d321886c659",
    "cat": "IT",
    "title": "김승주 교수 \"한국, 자산·데이터·위협모델링 기초 부실…미국 2002년 수준\"",
@@ -14549,6 +14611,18 @@
    "date": "2026-12-02 10:45",
    "url": "https://www.etnews.com/20261201000366",
    "tags": []
+  },
+  {
+   "id": "19f7e709d7e5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 한중일 겨냥 관세 압박… \"미국 내 생산 아니면 엄청난 관세 내야\" - 중앙이코노미뉴스",
+   "desc": "트럼프, 한중일 겨냥 관세 압박… \"미국 내 생산 아니면 엄청난 관세 내야\" 중앙이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 10:45",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tbW5iZVVSTmMzdk00Tjhza1IzRGtvaUE1cEdOOE5Da2VuMndtUUs2VTVURVEtNE1SU0E2WUFUQVBoOURUcjhISFdEcWNwcUlBM0w1X3lNZy1mdmlMcVNoWHR0dVFmdEEtS3VzUVZHOVBxZw?oc=5"
   },
   {
    "id": "bb2b61f01658",
