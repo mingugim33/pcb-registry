@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "홍콩 상장(0148) 지주회사로, 자회사 킹보드 라미네이트(1888)를 통해 세계 최대급 CCL·동박·유리섬유 사업을 하고, PCB·화학·부동산 사업도 함께 해요. AI 수요로 CCL 가격이 계속 오르면서 2026년 상반기 적층판 부문 매출이 55% 늘었어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "씨티, 자회사 킹보드 라미네이트 목표주가 96→53홍콩달러 하향",
+   "src": "格隆汇",
+   "date": "2026-12-03",
+   "url": "https://www.sohu.com/a/1109759745_122014422",
+   "text": "두꺼운 유리섬유 천 가격 상승폭이 8~11월 매달 미터당 1.5~1.6위안에서 12월 1.0위안으로 줄어 가격 주기가 정점에 가깝다고 봤어요. 다만 고급 동박과 AI용 CCL 덕분에 이익은 계속 늘 것으로 전망했어요(증권사 의견)."
+  },
+  {
    "title": "홍콩 관탕 오피스 빌딩을 27억 홍콩달러에 매입, 보충 공시",
    "src": "SCMP·HKEX 공시",
    "date": "2026-11-27",
@@ -61,20 +68,13 @@
    "date": "2026-07-31",
    "url": "https://www.thestandard.com.hk/finance/article/338739/Kingboard-Laminates-flags-200pc-H1-2026-profit-surge-parent-Kingboard-rises-4pc-despite-investment-loss",
    "text": "원재료 부족과 가격 상승, 수직계열화 효과로 이익이 크게 늘 거라고 예고했어요."
-  },
-  {
-   "title": "킹보드 라미네이트 지분 4.92% 매각, PCB 투자에 사용",
-   "src": "HKEX 공시",
-   "date": "2026-06-17",
-   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0617/2026061700295.pdf",
-   "text": "약 117.7억 홍콩달러를 마련해 다층·HDI PCB 증설 등에 쓰기로 했고, 지분은 약 61.7%로 낮아졌어요."
   }
  ],
- "relation": "킹보드는 리지드 CCL·동박·유리섬유를 만드는 회사라 디스플레이 FPCB용 FCCL 공급사로 확인되지는 않아요. 다만 RFPCB의 리지드 부분이나 PCB 업계 전반의 원가를 좌우하는 'CCL 가격의 기준점' 같은 회사여서, 협력사가 원가 인상을 요청할 때 근거를 확인하는 지표로 쓰기 좋아요.",
+ "relation": "범용 FR-4·CEM CCL, 동박, 유리섬유를 함께 만드는 세계 최대급 공급사라, TV·모니터 소스 PCB와 T-con을 만드는 협력사의 원자재 단가를 사실상 좌우해요. 2025~2026년 여러 차례 가격을 올려 패널 PCB 단가 협상 때 꼭 보는 기준점이에요.",
  "checks": [
-  "협력사가 CCL·프리프레그 가격 인상을 요청할 때, 킹보드 인상 시점·폭(예: 2026년 10월 얇은 직물 제품 15%)과 실제로 맞는지",
-  "디스플레이 RFPCB 협력사가 쓰는 리지드 CCL·동박 중 킹보드 계열 비중이 얼마이고, 공급 부족 시 대체 소재가 승인돼 있는지",
-  "킹보드 홀딩스와 1888 지분 구조 변화, 동박·유리섬유 증설(2027년 가동 예정분)이 내년 공급 여유에 어떤 영향을 주는지"
+  "협력사가 쓰는 킹보드 FR-4·CEM 계열 제품의 12월 공급가와 추가 인상 통보가 있는지",
+  "두꺼운 유리섬유 천 가격 상승 둔화가 범용 CCL 가격 안정으로 이어질지, 협상 근거로 쓸 수 있는지",
+  "동박·유리섬유·CCL 자체 생산 구조가 공급 차질 때 협력사 물량 확보에 실제로 도움이 되는지"
  ],
  "sources": [
   {
@@ -113,5 +113,19 @@
    "title": "SCMP - Kingboard buys distressed tower (2026-11)",
    "url": "https://www.scmp.com/business/banking-finance/article/3375688/china-resources-dropped-exclusive-talks-kingboard-buys-distressed-tower-sources"
   }
- ]
+ ],
+ "largeIt": {
+  "level": "중간",
+  "reason": "2025년 연차보고서에서 PCB 부문의 강점 분야로 자동차·통신·소비자 전자를 꼽고, 그룹이 FR-4·CEM 계열 CCL과 동박·유리섬유를 만들어요. 다만 TV·모니터·노트북 패널용이라는 문구는 확인하지 못했어요.",
+  "sources": [
+   {
+    "title": "Kingboard Holdings Annual Report 2025 (HKEX)",
+    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0422/2026042201135.pdf"
+   },
+   {
+    "title": "Kingboard CCL 가격 인상 이력 (AIVON)",
+    "url": "https://www.aivon.com/blog/industry-insights/kingboard-announces-10th-ccl-price-increase-as-pcb-material-costs-continue-rising/"
+   }
+  ]
+ }
 }

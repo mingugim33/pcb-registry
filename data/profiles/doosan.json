@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "두산㈜(코스피 000150) 안에 있는 사업부문으로, PCB의 핵심 원자재인 CCL(동박적층판)을 만들고 김제 공장에서 FCCL(연성 동박적층판)도 생산해요. AI 가속기·광모듈용 CCL 덕분에 2026년 3분기 매출 8,020억 원으로 분기 최대를 기록했어요.",
  "facts": [
   {
@@ -70,11 +70,11 @@
    "text": "국내 광모듈용 CCL 라인 확대와 중국 창수 신공장 건설에 2028년까지 나눠 투자해요."
   }
  ],
- "relation": "두산 전자BG는 김제 공장에서 FPCB의 핵심 원자재인 FCCL을 만들기 때문에 디스플레이 FPCB 공급망과 연결될 수 있는 국내 업체예요. 다만 삼성디스플레이 FPCB에 두산 FCCL이 쓰인다는 공개 자료는 확인하지 못했고, 매출 대부분은 AI 서버·광모듈용 리지드 CCL에서 나와요. FPCB 협력사의 FCCL 국산화·이원화 후보로 보면 좋아요.",
+ "relation": "국내 CCL·FCCL 공급사라 IT OLED용 FPCB나 노트북·태블릿 HDI 소재의 국산 대체 후보가 될 수 있어요. 다만 지금 생산능력은 AI 데이터센터용 고부가 제품이 거의 다 쓰고 있어 디스플레이용 범용 소재는 우선순위가 밀릴 가능성이 커요.",
  "checks": [
-  "김제 FCCL의 양산 규모와 디스플레이용 사양(얇은 PI·무접착형, 굴곡 신뢰성) 대응 여부, 국내 FPCB 업체 인증 이력이 있는지",
-  "AI용 CCL 장기공급계약이 늘어나는 가운데 FCCL 같은 비주력 제품의 생산능력과 납기가 밀리지 않는지",
-  "일본·대만산 FCCL 대비 가격·품질 차이, 그리고 협력사가 이원화 소재로 승인받는 데 걸리는 기간은 얼마인지"
+  "김제 FCCL을 IT OLED(노트북·태블릿) 패널용 FPCB에 적용한 이력이 있거나 인증을 진행할 수 있는지",
+  "2027년 이후 증설분(김제·중국 창수 등)을 디스플레이용 범용 CCL·FCCL에 배정할 수 있는지",
+  "AI용 고부가 제품 가격 상승이 국내 협력사가 사는 범용 CCL 가격에도 번질지"
  ],
  "sources": [
   {
@@ -129,5 +129,23 @@
    "title": "MTN: 두산, CCL 투자 확대 본격화…3년간 1조7094억원",
    "url": "https://news.mtn.co.kr/article/2026112315224092115"
   }
- ]
+ ],
+ "largeIt": {
+  "level": "중간",
+  "reason": "CCL과 FCCL을 만드는 국내 소재 업체지만, 김제 FCCL 공장은 폴더블·웨어러블용으로 보도됐고 주력은 AI 가속기·반도체 패키지용 고부가 CCL이에요. TV·모니터·노트북·태블릿 패널 PCB용 공급은 공개 자료에서 확인되지 않았어요.",
+  "sources": [
+   {
+    "title": "Doosan begins flex laminate production at new plant in Korea (PCD&F, 2025-06-10)",
+    "url": "https://pcdandf.com/pcdesign/index.php/editorial/menu-news/fab-news/18769-doosan-begins-flex-laminate-production-at-new-plant-in-korea"
+   },
+   {
+    "title": "두산 LCP 공동개발 (파이낸셜뉴스, 2023-04-03)",
+    "url": "https://www.fnnews.com/news/202304030958479060"
+   },
+   {
+    "title": "두산 전자BG 성장 (허프포스트코리아, 2026-11-12)",
+    "url": "https://www.huffingtonpost.kr/article/262029"
+   }
+  ]
+ }
 }

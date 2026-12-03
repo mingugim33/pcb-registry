@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "미국 나스닥 상장(TTMI) PCB 회사로, 데이터센터·네트워크용 고다층 기판과 항공우주·방산용 PCB·RF 부품을 만들어요. 2026년 3분기 매출이 12억 달러로 분기 최대였고, 유럽 PCB 업체 인수와 아시아 증설을 이어가고 있어요.",
  "facts": [
   {
@@ -70,11 +70,11 @@
    "text": "미국 국방 예산 3천만 달러가 들어간 방산용 Ultra-HDI·첨단 패키징 공장이에요."
   }
  ],
- "relation": "TTM은 연성·경연성 PCB도 만들지만 주로 방산·의료·산업용이고, 디스플레이 FPCB를 삼성디스플레이에 공급한다는 공개 자료는 없어요. 스마트폰·소비자용 HDI·경연성 기판을 만들던 중국 모바일 사업부(공장 4곳)는 2020년 AKM Meadville 쪽에 5.5억 달러에 팔았어요. 디스플레이 FPCB 공급사라기보다 AI·방산 기판 업황을 보는 참고 기업이에요.",
+ "relation": "방산·데이터센터 중심 회사라 대형·IT 패널 PCB 공급사로서 관련성은 낮아요. AI 서버용 증설 규모가 커서 업계 생산능력과 소재 수급을 볼 때 참고하는 정도예요.",
  "checks": [
-  "연성·경연성 PCB 라인이 어느 공장에 있고, 디스플레이·모바일용 소량 주문도 받을 수 있는지",
-  "중국과 말레이시아 페낭 생산 비중은 어떻게 되고, 미국 관세·원산지 요구에 맞춰 생산지를 고를 수 있는지",
-  "AI용 증설로 일반 고객 납기가 길어지지 않는지, 리드타임과 가격 조정 정책은 어떤지"
+  "중국·말레이시아 공장에 소비자·IT 기기용 리지드·HDI 라인이 남아 있고 디스플레이 고객 실적이 있는지",
+  "아시아 AI 인프라 증설이 같은 지역 CCL·동박 수요를 끌어당겨 패널 PCB 협력사 원가에 영향을 주는지",
+  "11월 조직 개편 뒤 상업용 사업의 영업 창구가 어디로 바뀌었는지"
  ],
  "sources": [
   {
@@ -117,5 +117,19 @@
    "title": "Nasdaq, 모바일 사업부 매각 발표 (2020-01-22)",
    "url": "https://www.nasdaq.com/press-release/ttm-technologies-inc.-to-sell-four-china-manufacturing-plants-comprising-its-mobility"
   }
- ]
+ ],
+ "largeIt": {
+  "level": "낮음",
+  "reason": "회사 소개 자료에 나온 시장은 방산·항공·의료·자동차·산업·통신·데이터센터이고 디스플레이·노트북·태블릿은 없어요. 소비자 기기용 기판을 만들던 중국 모바일 사업부는 2020년에 팔았어요.",
+  "sources": [
+   {
+    "title": "TTM Leaflet 2025",
+    "url": "https://www.ttm.com/sites/default/files/documents/TTM_Leaflet2025_EN.pdf"
+   },
+   {
+    "title": "TTM Press Releases",
+    "url": "https://investors.ttm.com/news-events/press-releases"
+   }
+  ]
+ }
 }
