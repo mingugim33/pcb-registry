@@ -1,7 +1,81 @@
 {
- "updated": "2026-12-04 04:00",
- "count": 1651,
+ "updated": "2026-12-04 05:00",
+ "count": 1664,
  "items": [
+  {
+   "id": "930842eafa30",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "아마존 '에르고', 공개 직후 허깅페이스 인기 AI 모델 1위 올라",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존의 자체 인공지능(AI) 모델 '에르고(Ergo)'가 공개 직후 글로벌 AI 개발자 플랫폼 허깅페이스의 인기 모델 순위 정상에 올랐다.중국 기업들이 강세를 보이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 04:50",
+   "url": "https://zdnet.co.kr/view/?no=20261204044913"
+  },
+  {
+   "id": "de4937654669",
+   "cat": "업무",
+   "tags": [],
+   "title": "AWS \"AI 확산 속 소프트웨어 공급망 침해 사고 3배 늘어\"",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 인공지능(AI)이 기업 업무 생산성을 높이는 동시에 사이버 공격의 새로운 표적이 되고 있다.에이미 허조그 아마존웹서비스(AWS) 최고정보보안책임자(CISO)는 3일(…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 04:24",
+   "url": "https://zdnet.co.kr/view/?no=20261204042328"
+  },
+  {
+   "id": "aca9aad8dff2",
+   "cat": "IT",
+   "tags": [],
+   "title": "비 오픈 아트, 동아시아 신진 예술가 경연 심사위원단 발표",
+   "desc": "[지디넷코리아]루가노, 스위스, 2026년 12월 4일 /PRNewswire/ -- 엘레나 바투리나(Elena Baturina)가 설립한 인도주의 싱크탱크 비 오픈(BE OPEN)이 운영하는 온라인 갤러리 비 오픈…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 04:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204041014"
+  },
+  {
+   "id": "9b6e21324b04",
+   "cat": "IT",
+   "tags": [],
+   "title": "위알론, GITEX 글로벌 2026에서 AI 에이전트와 AI 기반 플릿 관리 솔루션 시연",
+   "desc": "[지디넷코리아]위알론은 엑스포 시티 두바이에서 텔레매틱스 서비스 업체가 기존에 사용하던 AI 도구에 위알론 데이터를 연결하는 방법과 내장 AI 에이전트가 반복적인 설정 업무를 대신 처리하는 과정을 시연한다. 빌뉴스,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 04:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204041003"
+  },
+  {
+   "id": "17e60e0b3715",
+   "cat": "IT",
+   "tags": [],
+   "title": "인간 뇌에서 해법 찾았다…AWS가 재설계한 AI 데이터센터 네트워크",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인간 뇌 신경망에서 착안한 데이터센터 네트워크 기술을 개발했다.인공지능(AI) 에이전트 간 데이터 교환이 늘어나는 데 대응해 네트워크 연결…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 04:04",
+   "url": "https://zdnet.co.kr/view/?no=20261204040314"
+  },
+  {
+   "id": "4d27c7eda51a",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "로봇·자율주행 AI 모델 하나로…오디세이, '월드 모델' 공개",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 인공지능(AI) 스타트업 오디세이가 로봇팔부터 휴머노이드, 자율주행차까지 단일 AI 모델로 제어할 수 있는 기술을 선보인다.아마존웹서비스(AWS) 자체 AI 반도체를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 03:52",
+   "url": "https://zdnet.co.kr/view/?no=20261204035152"
+  },
+  {
+   "id": "f6acb635c948",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI가 설계하는 AI 반도체…AWS '트레이니움' 최적화 속도",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 자체 인공지능(AI) 반도체 개발에 AI 에이전트를 활용한다.수개월이 걸리던 반도체 회로 최적화 작업을 일주일 이내로 단축하고 에너지 효율까…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 03:39",
+   "url": "https://zdnet.co.kr/view/?no=20261204033834"
+  },
   {
    "id": "d2128ac4c00e",
    "cat": "업무",
@@ -15,6 +89,18 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DUWtjNGhEVjlxNHpuaElkWmRFQVNtem5yTllRbkRfNDZXWWJwNXkwajZfUzR6cWpidWZKNnNYUGVFTGFzRjFPRENkb3BxR0htLVctVS12VUlPTExuNDhPLXlXSzRzLWNZaF9LM1B2TXJjWUk4?oc=5"
   },
   {
+   "id": "22bc4303cd52",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美국무부 \"비민감 무기기술 韓수출규제 완화 내달 시행 기대\" - 연합뉴스",
+   "desc": "美국무부 \"비민감 무기기술 韓수출규제 완화 내달 시행 기대\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 03:29",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SbFVJdGNBZXRHcl83eVc4MVFQWHYxV3V5SWgtMEUzV1NqOTZPYm9EdGRPekRkYzNvd0wzSFpaR2d2bUxJUmtqNC02Q3EzVWlqQTZNTC1WR1hKRDTSAWBBVV95cUxQQkJYSDNqQmJ4RzBoUFIxTmNuSWF5bFdzYXVRZ0JvWmNRakVzd1pxZ0xOcVZESlhyMmdFeWhvZl9YbnhTaEVhN1dZNW5mdTZMckdJYl92YzBSRFhLX2xGM0E?oc=5"
+  },
+  {
    "id": "9883740f1bf9",
    "cat": "국제",
    "tags": [
@@ -25,6 +111,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-04 03:14",
    "url": "https://www.hankyung.com/article/202612048571i"
+  },
+  {
+   "id": "c908c4e785e0",
+   "cat": "IT",
+   "tags": [],
+   "title": "퀀티넘, 실시간 GPU로 내결함성 양자 연산 첫 시연",
+   "desc": "[지디넷코리아] 퀀티넘이 새 논문에서 실시간 GPU 디코딩으로 유도되는 양자 업계 최초 범용 내결함성 논리 연산을 상세히 설명했다. 오류 정정에 필요한 판단이 자사 Helios 컴퓨터에서 진행 중인 연산에 반영할 수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 03:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204031004"
+  },
+  {
+   "id": "f82992174bd0",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 데이터센터 짓는 방식 바꾼다…AWS, 모듈화·로봇 승부수",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인공지능(AI) 인프라 수요에 대응하고자 데이터센터 구축 방식을 바꾸고 있다.건설과 설비 제작을 동시에 진행하고 로봇을 서버 제조 공정에 투…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 02:46",
+   "url": "https://zdnet.co.kr/view/?no=20261204024247"
   },
   {
    "id": "5254148f5d9d",
@@ -77,6 +183,16 @@
    "url": "https://www.hankyung.com/article/202612048566i"
   },
   {
+   "id": "8bcd88cbecb3",
+   "cat": "IT",
+   "tags": [],
+   "title": "셀레브라이트, IT 및 비즈니스 운영 총괄에 스텔라 루샤 선임",
+   "desc": "[지디넷코리아] 신임 전략 및 운영 부문 수석부사장, 검증된 기술 전문성을 바탕으로 셀레브라이트가 AI 네이티브 기업으로 성장하는 데 기여 버지니아주 타이슨스코너 및 이스라엘 페타티크바, 2026년 12월 4일 /P…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 01:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204011004"
+  },
+  {
    "id": "293179c75439",
    "cat": "업무",
    "tags": [],
@@ -105,6 +221,28 @@
    "src": "한국경제 사회",
    "date": "2026-12-04 00:44",
    "url": "https://www.hankyung.com/article/2026120385201"
+  },
+  {
+   "id": "f2500a333119",
+   "cat": "IT",
+   "tags": [],
+   "title": "C 스페이스® 기조연설에 테이크투 인터랙티브 스트라우스 젤닉 회장 겸 CEO와 게임 업계 기업가 제프 키글리 출연",
+   "desc": "[지디넷코리아] 기술과 문화를 재편하는 게임 산업이 전환점을 맞은 가운데 CES가 새로운 게임 분야 기조연설 마련 알링턴, 버지니아 , 2026년 12월 3일 /PRNewswire/ -- CES®를 소유하고 주최하는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 00:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204001003"
+  },
+  {
+   "id": "f8ab2be7d35c",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "엘리자베스 워런 \"엔비디아 등 거대 IT기업 분할 검토해야\"",
+   "desc": "[지디넷코리아]3일(현지시간) 젠슨 황 엔비디아 CEO의 미 상원 은행위원회 공개청문회를 앞두고 엘리자베스 워런 민주당 상원의원이 \"엔비디아를 비롯한 거대 IT 기업을 분할하는 방안이 해답일 수 있다\"고 발언했다.A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-03 23:59",
+   "url": "https://zdnet.co.kr/view/?no=20261203235801"
   },
   {
    "id": "8af7d2080825",
