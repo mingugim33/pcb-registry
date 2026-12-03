@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 1656,
+ "count": 1660,
  "items": [
+  {
+   "id": "9b60499e56ed",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)신한지주 - 주요사항보고서(상각형조건부자본증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 07:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000500"
+  },
+  {
+   "id": "6e375db497c4",
+   "cat": "IT",
+   "tags": [],
+   "title": "경남 김해, 서울 서초 등 8곳 2026년 스마트도시 ‘인증’",
+   "desc": "[지디넷코리아]국토교통부는 경남 김해시·경기 고양시(대도시), 경남 양산시·대구 달서구·경기 오산시·서울 강동구·서초구·도봉구(중소도시) 등 8곳을 2026년 스마트도시로 신규 인증했다고 밝혔다.스마트도시 인증은 지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 07:20",
+   "url": "https://zdnet.co.kr/view/?no=20261204072009"
+  },
+  {
+   "id": "9190fa688923",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "美 은행위, 엔비디아 이사회·행정부로 조사 확대 추진",
+   "desc": "[지디넷코리아]엔비디아 GPU의 중국 우회 수출 의혹을 둘러싼 미국 의회의 조사는 이달을 시작으로 앞으로 수개월간 이어질 전망이다.젠슨 황 엔비디아 CEO가 1일과 3일(현지시간) 양일에 걸쳐 비공개 증언과 공개청문…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 07:06",
+   "url": "https://zdnet.co.kr/view/?no=20261204070514"
+  },
   {
    "id": "65a6c25e76be",
    "cat": "업무",
@@ -14758,6 +14792,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 07:57",
    "url": "https://www.hankyung.com/article/202612023282i"
+  },
+  {
+   "id": "f564a8d5b61e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"관세 없인 美 웃음거리…한중일서 생산시 엄청난 관세\" - 글로벌경제신문",
+   "desc": "트럼프 \"관세 없인 美 웃음거리…한중일서 생산시 엄청난 관세\" 글로벌경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 07:56",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5taTBvRW9aTktTNG5QTkc5dHlKTHA1cDJUQmlrSENPUVJEdjJYVERyVXd5a2dkaWFNUGtaMmdPMGxiQk5pVzA4TmVFeWJXYmZudFRIT3Ayakp4dmNHaE44M3ZXLUtoZEhiV01oRkk3SkfSAXBBVV95cUxObWkwb0VvWk5LUzRuUE5HOXR5SkxwNXAyVEJpa0hDT1FSRHYyWFREclV3eWtnZGlhTVBrWjJnTzBsYkJOaVcwOE5lRXliV2JmbnRUSE9wMmpKeHZjR2hOODN2Vy1LaGRIYldNaEZJN0pH?oc=5"
   },
   {
    "id": "a21ea3e6ddc0",
