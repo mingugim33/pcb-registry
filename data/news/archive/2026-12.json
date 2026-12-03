@@ -1,7 +1,31 @@
 {
  "month": "2026-12",
- "count": 1660,
+ "count": 1676,
  "items": [
+  {
+   "id": "15f2029a0b89",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화에어로스페이스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 07:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800005"
+  },
+  {
+   "id": "b3d409f628fa",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'탈 엔비디아' 가속과 수출통제 봉쇄 충돌…AI 칩 공급망 3대 분기점 - 파이낸셜포스트",
+   "desc": "'탈 엔비디아' 가속과 수출통제 봉쇄 충돌…AI 칩 공급망 3대 분기점 파이낸셜포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 07:33",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mSVA4S3M4UEFCb1NVYkFDaXNLdWdhQTFiQ1RmcVdsckV1ZFNkSE5Qa3c2S05oRGJHY2VFY0JpaWZaOXJzWFZURjNGRnBaWmdxME5tRTFfNzdHenZFbGd0X2d0bk9ITlBUaUpWQUdKTkVXVXh6?oc=5"
+  },
   {
    "id": "9b60499e56ed",
    "cat": "공시",
@@ -15,6 +39,38 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000500"
   },
   {
+   "id": "1ff0db510e1b",
+   "cat": "증권",
+   "tags": [],
+   "title": "'李 대표 정책' 지역화폐 예산 폭풍 증액…주가 '무더기' 불기둥",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 07:30",
+   "url": "https://www.hankyung.com/article/202612038237i"
+  },
+  {
+   "id": "04ed1f3c1bf1",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "LG씨엔에스 하루 만에 20% 급등…양자컴퓨팅·앤트로픽 타고 기대감 '쑥'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 07:30",
+   "url": "https://www.hankyung.com/article/202612038266i"
+  },
+  {
+   "id": "2f2240ba1ac6",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"HD현대중공업, 상선 부문 수주목표 초과 달성…본업 순항 중\"-대신",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 07:22",
+   "url": "https://www.hankyung.com/article/2026120486826"
+  },
+  {
    "id": "6e375db497c4",
    "cat": "IT",
    "tags": [],
@@ -23,6 +79,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 07:20",
    "url": "https://zdnet.co.kr/view/?no=20261204072009"
+  },
+  {
+   "id": "2139e6c7a00a",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 07:20",
+   "url": "https://www.hankyung.com/article/2026120486686"
   },
   {
    "id": "9190fa688923",
@@ -35,6 +101,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 07:06",
    "url": "https://zdnet.co.kr/view/?no=20261204070514"
+  },
+  {
+   "id": "a6460215af34",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"코스피 빠질만큼 빠져…진짜 랠리는 내년 하반기에 올 것\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 07:00",
+   "url": "https://www.hankyung.com/article/202611197819i"
+  },
+  {
+   "id": "fc2b58d38cd2",
+   "cat": "증권",
+   "tags": [],
+   "title": "SK하이닉스 바닥 쳤나…컨센서스 변화 살펴보니",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 07:00",
+   "url": "https://www.hankyung.com/article/202612038012i"
   },
   {
    "id": "65a6c25e76be",
@@ -343,6 +429,19 @@
    "src": "한국경제 국제",
    "date": "2026-12-04 03:14",
    "url": "https://www.hankyung.com/article/202612048571i"
+  },
+  {
+   "id": "1bb8f37bd018",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "엔비디아 주가 전망, 젠슨황 청문회와 중국 반도체 수출 규제 5가지 변수 확인하세요 > 뉴스 - 진해신문",
+   "desc": "엔비디아 주가 전망, 젠슨황 청문회와 중국 반도체 수출 규제 5가지 변수 확인하세요 > 뉴스 진해신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 03:13",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PSklZdHF1R25XQ0N5U24zVDJPeEZpNXZERGN1QTU1TnVzVEt6TUVwcTBpNE8xZ0U3aVd1VHlLS18zazdiMTZuRGkzQ04wY1R5MlFvSkc1WGI0MjdXZVVfcWlVX1dqOFlBQkF0VWFOS09IbW9PcWcyMjZlLTk?oc=5"
   },
   {
    "id": "c908c4e785e0",
@@ -8780,6 +8879,18 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUb25MRFhFVWVjYlUxa1dWT05SdDFxd0ozVV9NQlNHa09taVFOdENKZFNWZTBnNjd2UU83WFloR0ZxMzdMVVBWQUwwT3N5NURkYUJNc3lPNi0?oc=5"
   },
   {
+   "id": "808bbf95d845",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "러트닉 미 상무장관, 17일 상원서 수출통제 의혹 증언 - شبكة تواصل الإخبارية",
+   "desc": "러트닉 미 상무장관, 17일 상원서 수출통제 의혹 증언 شبكة تواصل الإخبارية",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-03 04:09",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11VUZab09LMGYwVHdsc0lQbHM0aHNZbWVKTExiRHVWaGRuTm1vbHlpZ3diZmlqYks2NnFVdWhiT1BHajlSMXF5MndmWnVyTFNXR21F?oc=5"
+  },
+  {
    "id": "1bfdaa077755",
    "cat": "IT",
    "tags": [],
@@ -8866,6 +8977,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-03 02:25",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LSlRLT3prQjlkbGxteXFCWnpuclBEbEZNNHVSczlJdmZNdVlxVEdyV3RFRU1Ta0NCbFdTZjFtTkgxd3RBTTZpYkNtTlhKR1Nzd1ROTTA1c2pyVFhqWF9UZtIBZkFVX3lxTE9zd1VkQ0N1aXJUODB2SkdRZUxLS3hnQUN6ek1rZ1ZPR2JOd1NoaGVqVERORXk1TE1GS1pJcnZ3MGJDTDhNVFlqQWgzV0JLTnl2UVFTc3hYT0NZSUlpeVBablFRRjZMdw?oc=5"
+  },
+  {
+   "id": "5d24d64ca558",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 제안, 항공 화물 압박 가중될 듯 - IndexBox",
+   "desc": "미국 관세 제안, 항공 화물 압박 가중될 듯 IndexBox",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-03 02:00",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGY2UEVTVHZkT2oxN2Y2TEM4UDl6WmRoVzhDQUtFRk1MWERsS0Z6WHBBNzl2OW5FOXBONEJNZXhCQjVFbXVveEZhOEFHblRSRjdsMkV5Wi02ZjdjRkpFendvVFRGeGJoMXZoZzhTSjhmcmwxU1pWM1cweVppbjN1MnVJV1dVenU2S0sycGVCUzNTdw?oc=5"
   },
   {
    "id": "cdd3808c481c",
@@ -11931,6 +12054,18 @@
    "url": "https://www.hankyung.com/article/202612025046i"
   },
   {
+   "id": "2d46eaa789c1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "싱가포르 총리 “관세 낮추려 국가 정책 타협 없다” : 국제 - 재경일보",
+   "desc": "싱가포르 총리 “관세 낮추려 국가 정책 타협 없다” : 국제 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 16:13",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kcWFFOWxIOUpHQmgyZTlmZmVVd004d1dYMi15eFJBTW1TSk1JeVRUQWE0MmJqc0ZYWkZQbHNpQU9jX1VTZmRZcFA1MA?oc=5"
+  },
+  {
    "id": "0cb3ea9ddc0c",
    "cat": "증권",
    "tags": [
@@ -13421,6 +13556,16 @@
    "url": "https://www.hankyung.com/article/202612024337i"
   },
   {
+   "id": "8715816dbbd6",
+   "cat": "국제",
+   "tags": [],
+   "title": "중국 수출 제한 조치로 인해 삼성전자(KOSE:A005930) 주가가 공정가치보다 낮을 수 있다 - Simply Wall St",
+   "desc": "중국 수출 제한 조치로 인해 삼성전자(KOSE:A005930) 주가가 공정가치보다 낮을 수 있다 Simply Wall St",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 12:12",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVklBajRfV2k4bUtKRzc2MFh0OThjRnpMMGpXQXFSMEVibmduc3JmbXBRYTh1QVE5T2JVLThPSXFXSHhvckRIYXIzcFFodmNFYThWZUNpNzhJbWJ6ZkNONk5nRHVNR2hMTnBUVVlzLWdsYjgzU3hGX0trVUpVczRfZTA2QlV0Z0paX3A4WmlKUDNaMFpUZDJvR1JSbEtUZ0RmVzBR0gGoAUFVX3lxTE1YZkFMT21Ua09qakV5TFRHaldpalprbkFwZmN2dVdidzc2Q3IyWHRBX2tyQXB6b2tFUUh4NzF2OV9hV0w0Yi10RkI4WklJTUt0YjVOMGhhU1c0dHRUOFVyR1NvUzVvN2dwQ3dUcnlaTmxGRmVGNklwWHlhcWFvd1BnLTQyRVMxOG9MemNxdnlEY21xSjNnUVNwRUQtcXkxMUZFSWhRQXNNRg?oc=5"
+  },
+  {
    "id": "9281c6c0f85b",
    "cat": "IT",
    "title": "상하이 콩코디아 국제학교 생명공학 학생들, 졸업생들과 함께 세계 엑스포에 참가",
@@ -13512,6 +13657,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-02 11:51",
    "url": "https://www.hankyung.com/article/2026120241817"
+  },
+  {
+   "id": "61ede1d50f7e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[세계家] 도널드 트럼프 미국 대통령 ㉛ㅣ 관세·AI 패권 강조…중동 외교와 언론 소송 공방도 - CBC뉴스",
+   "desc": "[세계家] 도널드 트럼프 미국 대통령 ㉛ㅣ 관세·AI 패권 강조…중동 외교와 언론 소송 공방도 CBC뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 11:50",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QLWpsOGc4d0l3eXhaV3BPUDNWU3h0X1ZaQ0FSV1p1eDJNdjNlR1NiSS0tOURkc0kwdU9LTHFsVFpxZUd1X3Q1MUZOT1BaazBuZjRETm9DbFpkN1l3Y1Z5eU1hMzJTdTNi?oc=5"
   },
   {
    "id": "3d321886c659",
@@ -13747,6 +13904,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-02 11:00",
    "url": "https://www.hankyung.com/article/202612023943i"
+  },
+  {
+   "id": "c12f5776555e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 美에 공장 지으라더니 또 관세 압박…한국에 뭘 더 원하나 [핫이슈] - 나우뉴스",
+   "desc": "트럼프, 美에 공장 지으라더니 또 관세 압박…한국에 뭘 더 원하나 [핫이슈] 나우뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 11:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjOVhZQkxXOG1uTzN5ZTcydXVEeDB6ZVNQV0tjeVZPR3FEWTNvRTN2RU9aZkF6a3RTdndkLTlMYmNFTzJSX0tnTmFrb0p6S09EbVBxaTdMR1R3OUM2QklXZU55V0ZjTU1RR2ZPMWN1a3Q?oc=5"
   },
   {
    "id": "f9466b2284e9",
@@ -14762,6 +14931,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-02 08:00",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VR1cxbndyb3BBd1JfTk9aM0h6aG5ZbDdLZTBFR0dhcGkyX2Vwa3RyTEViejNrX00xNUdqeTFZSTkyN1pIdXdYS0RMQU82SW0zTUczOWVOQVUzYS1vSUdyTNIBYEFVX3lxTE1VR1cxbndyb3BBd1JfTk9aM0h6aG5ZbDdLZTBFR0dhcGkyX2Vwa3RyTEViejNrX00xNUdqeTFZSTkyN1pIdXdYS0RMQU82SW0zTUczOWVOQVUzYS1vSUdyTA?oc=5"
+  },
+  {
+   "id": "6d29a3b6dea9",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 CFO \"경영혼란·수출통제 강화에도 성장세 안 꺾여\" - 매일경제 마켓",
+   "desc": "엔비디아 CFO \"경영혼란·수출통제 강화에도 성장세 안 꺾여\" 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 08:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kWlpuWmthRzhJT0pPcGZYOGhVa2M2VGZIMk9HNlBCQnJZaGJDQnFpM09EYmE3S19iMkU0bWZaSVlzWU5GNWJBR251c1ZNWk1LZFE?oc=5"
   },
   {
    "id": "2cafe206deef",
