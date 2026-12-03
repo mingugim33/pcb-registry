@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "매출 기준 세계 최대 PCB 업체로, FPCB가 가장 큰 사업이에요. 최근에는 AI 서버·광모듈용 기판과 IC 기판 쪽으로 투자를 크게 늘리고 있어요.",
  "facts": [
   {
@@ -34,6 +34,13 @@
  ],
  "news": [
   {
+   "title": "경제일보 '광모듈 사업 겨냥해 증설' 보도",
+   "src": "MoneyDJ(경제일보 제목 전재)·CMoney",
+   "date": "2026-12-02",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=dce27140-6ea7-4d00-ab65-bf5b6ac35b4f",
+   "text": "12월 2일 경제일보가 젠딩테크가 광모듈용 기판 사업을 키우려고 생산능력을 늘린다고 보도했어요(본문은 확인하지 못하고 제목만 봤어요). 같은 날 CMoney 정리 기사에 따르면 회사는 2027년 세계 최대 고급 광모듈 기판 업체가 되는 것을 목표로 mSAP 증설을 서두르고 있어요. 디스플레이·노트북용 기판 얘기는 없어요."
+  },
+  {
    "title": "타오위안 글로벌 신본부 '젠딩 타임 빌딩' 상량식",
    "src": "경제일보(UDN)",
    "date": "2026-12-01",
@@ -60,20 +67,31 @@
    "date": "2026-11-10",
    "url": "https://iconnect007.com/article/152327/zhen-ding-reports-record-3q26-revenue-and-gross-margin/152324/flex",
    "text": "서버·광모듈·IC 기판 매출이 1~9월에 이미 2025년 연간 수준을 넘어 전년 대비 152% 늘었어요."
-  },
-  {
-   "title": "10월 매출 272억 대만달러, 월간 최대",
-   "src": "TechNews 財經",
-   "date": "2026-11-05",
-   "url": "https://finance.technews.tw/2026/11/05/zdt-4958-202610-financial-report/",
-   "text": "전년 같은 달보다 40% 늘었고, 1~10월 누적도 25% 가까이 증가했어요."
   }
  ],
- "relation": "세계 최대 PCB 업체이자 FPCB 매출이 가장 큰 회사로, 스마트폰용 FPCB 시장에서 상위권이에요(애플 공급 보도). 다만 투자와 성장의 중심이 AI 서버·광모듈·IC 기판으로 옮겨가고 있고, 디스플레이 FPCB 물량이나 삼성디스플레이와의 거래 관계는 공개 출처에서 확인되지 않아 사내 자료로 확인해주세요.",
+ "relation": "세계 최대 PCB 업체로 FPCB가 주력이고, 2021년 애플 미니LED 맥북 프로용 백라이트 기판을 공급한 이력이 보도된 적이 있어 IT 디스플레이용 기판 경험이 있어요. 다만 최근 투자는 AI 서버·광모듈·IC 기판에 몰려 있어 디스플레이용 물량의 우선순위는 낮아질 수 있어요(추정). 삼성디스플레이와의 실제 거래 여부는 사내 자료로 확인해주세요.",
+ "largeIt": {
+  "level": "높음",
+  "reason": "2021년 DigiTimes 보도(MacRumors 인용)에서 젠딩테크가 미니LED 맥북 프로 공급망에 들어가 백라이트 기판 출하를 늘린다고 나와, 노트북 디스플레이용 기판 공급이 확인돼요. 현재도 같은 제품을 공급하는지와 대만·한국 패널사 공급 여부는 확인되지 않았어요.",
+  "sources": [
+   {
+    "title": "MacRumors: Apple's Mini-LED Suppliers to Ramp up Shipments for Redesigned MacBook Pro (DigiTimes 인용, 2021-07-01)",
+    "url": "https://www.macrumors.com/2021/07/01/mini-led-suppliers-ramp-up-new-macbook-pro/"
+   },
+   {
+    "title": "MacRumors: Apple Gains Supplier of Super-Thin Circuit Boards for Mini LED iPads and MacBooks (2020-07-23)",
+    "url": "https://www.macrumors.com/2020/07/23/apple-gains-mini-led-supplier-ipads-macbooks/"
+   },
+   {
+    "title": "I-Connect007(DigiTimes): FPCB Makers See Mini LED, COF as New Niche Application Segments (2019-06-20)",
+    "url": "https://iconnect007.com/article/117926/fpcb-makers-see-mini-led-cof-as-new-niche-application-segments/117929/pcb"
+   }
+  ]
+ },
  "checks": [
-  "투자가 AI 서버·IC 기판에 집중되는 상황에서 디스플레이용 FPCB 라인·인력 배정이 줄어들 계획은 없는지",
-  "회장이 언급한 소재·장비 부족(동박, 유리섬유, 레이저 장비)이 FPCB 납기와 단가에 어떤 영향을 주는지, 단가 인상 요청 시점은 언제인지",
-  "중국·태국·대만 중 우리 물량을 어느 공장에서 생산하는지, 태국 이전 시 재인증 일정과 관세 영향은 어떤지"
+  "미니LED 백라이트 기판(노트북·태블릿용) 라인을 지금도 운영하는지, 애플 외 패널사·세트사에 공급할 여력이 있는지",
+  "AI 서버·광모듈용 mSAP 증설이 IT 디스플레이용 FPCB·HDI 생산능력과 납기에 영향을 주지 않는지(공장·라인 분리 여부)",
+  "IT OLED용 FPCB를 만드는 공장 위치(중국 화이안·선전 등)와 한국 고객 대응 조직이 있는지"
  ],
  "sources": [
   {
@@ -111,6 +129,26 @@
   {
    "title": "경제일보(UDN) - 젠딩 신본부 상량식 (2026-12-01)",
    "url": "https://udn.com/news/story/7252/9913635"
+  },
+  {
+   "title": "MoneyDJ: 臻鼎-KY擴產 衝刺光模組業務(經濟日報, 2026-12-02)",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=dce27140-6ea7-4d00-ab65-bf5b6ac35b4f"
+  },
+  {
+   "title": "CMoney: 臻鼎-KY衝刺光模組業務 (2026-12-02)",
+   "url": "https://www.cmoney.tw/notes/note-detail.aspx?nid=1302117"
+  },
+  {
+   "title": "MacRumors: Apple's Mini-LED Suppliers to Ramp up Shipments for Redesigned MacBook Pro (DigiTimes 인용, 2021-07-01)",
+   "url": "https://www.macrumors.com/2021/07/01/mini-led-suppliers-ramp-up-new-macbook-pro/"
+  },
+  {
+   "title": "MacRumors: Apple Gains Supplier of Super-Thin Circuit Boards for Mini LED iPads and MacBooks (2020-07-23)",
+   "url": "https://www.macrumors.com/2020/07/23/apple-gains-mini-led-supplier-ipads-macbooks/"
+  },
+  {
+   "title": "I-Connect007(DigiTimes): FPCB Makers See Mini LED, COF as New Niche Application Segments (2019-06-20)",
+   "url": "https://iconnect007.com/article/117926/fpcb-makers-see-mini-led-cof-as-new-niche-application-segments/117929/pcb"
   }
  ]
 }

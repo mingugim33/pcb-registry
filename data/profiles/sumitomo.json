@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "자동차 와이어 하네스 세계 대형사이자 광통신·전선 업체로, 전자 부문에서 스마트폰 등에 쓰이는 FPC를 만들어요. 2026년 상반기 FPC 수요 호조로 전자 부문 이익이 크게 늘었어요.",
  "facts": [
   {
@@ -34,6 +34,13 @@
  ],
  "news": [
   {
+   "title": "로봇 전시회 'RoboNext 2026'에 FFC·고굴곡 케이블 출품",
+   "src": "스미토모전기 보도자료",
+   "date": "2026-11-30",
+   "url": "https://sumitomoelectric.com/jp/press/2026/11/prs140",
+   "text": "12월 2~4일 오사카 전시회에 로봇용 배선 제품을 내놨어요. 얇고 가벼운 다심 FFC, 고굴곡 케이블, 4K 카메라용 광케이블(AOC) 등이고 FPC는 포함되지 않았어요. 디스플레이와 직접 관련된 내용은 아니에요."
+  },
+  {
    "title": "electronica 2026에 FPC·Thunderbolt 5 케이블 출품",
    "src": "스미토모전기 보도자료",
    "date": "2026-11-04",
@@ -55,11 +62,29 @@
    "text": "2029년 3월기까지 중기계획에서 정보통신 분야에 투자를 집중한다고 밝혔어요."
   }
  ],
- "relation": "일본의 주요 FPC 업체 중 하나로, 국내 FPCB 업계에서도 글로벌 경쟁사로 꼽혀요. 다만 회사 전체에서 전자 부문 비중은 매출의 약 7% 수준이에요. 삼성디스플레이와의 거래 관계는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
+ "relation": "FPC와 FFC(스미카드)를 함께 만드는 일본 업체로, 회사 제품 자료에 액정 TV·노트북/태블릿 PC용 평판 배선 부품과 노트북 메인보드~LCD 사이 케이블 어셈블리가 용도로 나와요. 다만 FPC 자체는 휴대 단말·차량·게임기 중심으로 소개돼 있고, 패널용 FPC 공급은 확인되지 않았어요. 삼성디스플레이와의 실제 거래 여부는 사내 자료로 확인해주세요.",
+ "largeIt": {
+  "level": "중간",
+  "reason": "제품 자료에서 '플랫 컴포넌트'의 용도로 액정 TV·노트북/태블릿 PC를, 케이블 어셈블리 용도로 노트북 메인보드~LCD 배선을 들었고, 미국 법인은 극세 동축 케이블을 평판 디스플레이·노트북용으로 소개해요. 하지만 이건 세트 쪽 배선재이고, FPC는 휴대 단말·차량·게임기용, FFC(스미카드)는 전자기기 고밀도 배선·차량 디스플레이용으로만 나와 있어 TV·IT 패널용 FPC/FFC 공급은 확인되지 않았어요.",
+  "sources": [
+   {
+    "title": "스미토모전기, 일렉트로닉스 관련 제품 자료(PDF)",
+    "url": "https://sei.co.jp/products/electronics/pdf/related_products.pdf"
+   },
+   {
+    "title": "스미토모전기, 일렉트로닉스 제품 페이지",
+    "url": "https://sumitomoelectric.com/jp/products/electronics"
+   },
+   {
+    "title": "Sumitomo Electric U.S.A., 일렉트로닉스 제품",
+    "url": "https://global-sei.com/usa/seusa/electronics/"
+   }
+  ]
+ },
  "checks": [
-  "주요 고객 FPC 수요가 강한 상황에서 우리 물량에 쓸 생산 능력(캐파)을 확보할 수 있는지",
-  "구리 등 원자재 가격 상승분이 FPC 단가에 전가될 가능성과 적용 시점",
-  "고주파·파인피치 FPC 기술이 디스플레이 모듈 요구 사양(초박형, 미세 피치)에 맞는지와 생산 공장 위치"
+  "액정 TV·노트북/태블릿용으로 소개한 플랫 컴포넌트·FFC가 패널 내부(소스 PCB~T-con 연결 등)에도 쓰일 수 있는지, 대형 패널용 FFC 길이·핀 수·피치 사양이 되는지",
+  "FPC 고객 수요가 강한 상황에서 IT OLED 패널용 FPC를 새로 받을 캐파와 생산 거점(스미토모전공프린트서킷 공장 위치)",
+  "FFC가 차량용 위주로 안내되고 있는데, 민생용(디스플레이) FFC를 계속 공급하는지와 구리 가격 상승분의 단가 반영 방식"
  ],
  "sources": [
   {
@@ -89,6 +114,26 @@
   {
    "title": "I-Connect007, 불소수지 FPC 양산 (2020-09-07)",
    "url": "https://iconnect007.com/article/124364/sumitomo-electric-mass-producing-fluororesinbased-flexible-printed-circuits/124367/pcb"
+  },
+  {
+   "title": "스미토모전기 보도자료, RoboNext 2026 출품 (2026-11-30)",
+   "url": "https://sumitomoelectric.com/jp/press/2026/11/prs140"
+  },
+  {
+   "title": "스미토모전기, 일렉트로닉스 관련 제품 자료(PDF)",
+   "url": "https://sei.co.jp/products/electronics/pdf/related_products.pdf"
+  },
+  {
+   "title": "스미토모전기, 일렉트로닉스 제품 페이지",
+   "url": "https://sumitomoelectric.com/jp/products/electronics"
+  },
+  {
+   "title": "Sumitomo Electric U.S.A., 일렉트로닉스 제품",
+   "url": "https://global-sei.com/usa/seusa/electronics/"
+  },
+  {
+   "title": "스미토모전기, 기기 내 고속 배선재 선택 가이드(PDF, 2020)",
+   "url": "https://sei.co.jp/products/electronics/pdf/selection_guideline.pdf"
   }
  ]
 }

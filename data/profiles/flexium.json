@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "가오슝에 본사를 둔 대만 FPCB 업체로, 애플 LCP 안테나 FPCB로 잘 알려져 있어요. 적자 속에서 AI 서버 고속전송·액체냉각용 FPCB와 스마트 안경으로 고객을 넓히는 중이에요.",
  "facts": [
   {
@@ -70,11 +70,29 @@
    "text": "AI 서버 전송용 제품이 2분기부터 출하돼 매출 비중 10%를 넘기고, 스마트 안경 매출은 몇 배로 늘 것으로 봤어요."
   }
  ],
- "relation": "애플 의존도가 매우 높은 대만 FPCB 업체로, 안테나·모듈용 FPCB가 강점이에요. 회사 사업 설명에 디스플레이 용도가 포함돼 있지만 디스플레이 FPCB 매출 규모나 삼성디스플레이와의 거래 관계는 공개 출처에서 확인되지 않아 사내 자료로 확인해주세요.",
+ "relation": "애플 의존도가 높은 대만 FPCB 업체로, 태블릿·노트북용 매출이 절반을 넘고 iPad·맥북 LED 백라이트 모듈용 FPCB를 오래 공급해왔다는 보도가 있어요. IT 디스플레이용 FPCB 경험은 있지만 삼성디스플레이와의 거래 관계는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
+ "largeIt": {
+  "level": "높음",
+  "reason": "2019년 DigiTimes 보도에서 플렉시움이 iPad·맥북의 LED 백라이트 모듈용 FPCB를 오래 공급해왔다고 나오고, 2025년 3분기 매출의 58%가 태블릿·노트북 등 컴퓨터 용도였어요. 다만 백라이트 공급 보도가 오래돼 지금도 같은 제품을 공급하는지는 확인이 필요해요.",
+  "sources": [
+   {
+    "title": "I-Connect007(DigiTimes): Flexible Board Makers See Potential in Mini LED Backlighting (2019-10-03)",
+    "url": "https://iconnect007.com/article/119845/flexible-board-makers-see-potential-in-mini-led-backlighting/119848/pcb"
+   },
+   {
+    "title": "TechNews: 台郡轉型再出發，聚焦 AI、手機和汽車 (2025-11-06)",
+    "url": "https://technews.tw/2025/11/06/pcb-ai-mobile-ev/"
+   },
+   {
+    "title": "I-Connect007(DigiTimes): FPCB Makers See Mini LED, COF as New Niche Application Segments (2019-06-20)",
+    "url": "https://iconnect007.com/article/117926/fpcb-makers-see-mini-led-cof-as-new-niche-application-segments/117929/pcb"
+   }
+  ]
+ },
  "checks": [
-  "연속 적자 상황에서 2027년 흑자 전환 계획이 지연될 경우 공급 안정성(설비 유지, 인력)에 문제가 없는지",
-  "애플 비중 축소와 AI 서버 전환 과정에서 디스플레이용 FPCB 기술·라인이 계속 우선순위에 있는지",
-  "중국 생산능력을 고부가 제품으로 전환하는 과정에서 우리 물량의 생산지나 공정이 바뀌는지, 변경 통보(PCN) 절차는 어떤지"
+  "태블릿·노트북용 매출(2025년 3분기 58%) 가운데 디스플레이 백라이트·패널 연결용 FPCB가 얼마나 되는지, 애플 외 고객에게도 공급 가능한지",
+  "적자 지속과 AI 서버·PTFE 쪽 투자 확대가 IT 디스플레이용 FPCB의 생산능력·가격 정책에 어떤 영향을 주는지",
+  "IT OLED용 FPCB 생산 공장(대만 가오슝·중국)과 한국 고객 대응 인력, 품질 인증 현황"
  ],
  "sources": [
   {
@@ -116,6 +134,18 @@
   {
    "title": "증권가 '10월 매출 전월 대비 8% 감소, 소비자 전자 수요 약세'",
    "url": "https://wantrich.chinatimes.com/news/20261129900002-420101"
+  },
+  {
+   "title": "I-Connect007(DigiTimes): Flexible Board Makers See Potential in Mini LED Backlighting (2019-10-03)",
+   "url": "https://iconnect007.com/article/119845/flexible-board-makers-see-potential-in-mini-led-backlighting/119848/pcb"
+  },
+  {
+   "title": "TechNews: 台郡轉型再出發，聚焦 AI、手機和汽車 (2025-11-06)",
+   "url": "https://technews.tw/2025/11/06/pcb-ai-mobile-ev/"
+  },
+  {
+   "title": "I-Connect007(DigiTimes): FPCB Makers See Mini LED, COF as New Niche Application Segments (2019-06-20)",
+   "url": "https://iconnect007.com/article/117926/fpcb-makers-see-mini-led-cof-as-new-niche-application-segments/117929/pcb"
   }
  ]
 }

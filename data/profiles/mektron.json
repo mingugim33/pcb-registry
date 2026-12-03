@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "1969년 NOK의 FPCB 자회사로 출발한 일본 대표 FPCB 업체예요. 2024년 7월 사명을 메크텍(MEKTEC)으로 바꿨고, 스마트폰·HDD·자동차 배터리용 FPCB를 만들어요. 2026년 10월부터는 지주회사 NOK Group 아래에 있어요.",
  "facts": [
   {
@@ -60,11 +60,29 @@
    "text": "우시쿠 공장 등에 흩어진 본사 기능을 도쿄 니시신바시 새 사무소로 모았어요."
   }
  ],
- "relation": "스마트폰용 FPCB 분야의 오래된 일본 대형 업체로, 국내 FPCB 업계에서도 글로벌 경쟁사로 꼽혀요. 삼성디스플레이와의 거래 관계는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
+ "relation": "스마트폰·HDD·전기차 배터리용 FPCB가 주력인 일본 대형 FPCB 업체예요. 공식 소개 기사와 유럽 법인 자료에는 노트북·태블릿·TV·모니터 패널용 FPC 이야기가 없어서, 대형/IT 디스플레이 조달 관점에서는 직접 관련이 크지 않아 보여요. 삼성디스플레이와의 실제 거래 여부는 사내 자료로 확인해주세요.",
+ "largeIt": {
+  "level": "낮음",
+  "reason": "공개 자료에 나오는 FPC 용도는 스마트폰·폴더블폰, HDD 헤드, 전기차 배터리, 의료기기, 고속 전송(5G·데이터센터·USB4)과 유럽 법인의 차량용 디스플레이 연결 정도예요. 노트북·태블릿·TV·모니터 패널용 공급은 확인되지 않았어요.",
+  "sources": [
+   {
+    "title": "ANI(Asianet Newsable), 메크텍 FPC 용도 소개 (2025-12-25)",
+    "url": "https://newsable.asianetnews.com/amp/world/mektecs-fpc-tech-powers-digital-devices-and-health-machines-articleshow-6trhyou"
+   },
+   {
+    "title": "Mektec Group Europe 회사 소개 자료 (2020)",
+    "url": "https://www.drivingvisionnews.com/wp-content/uploads/2020/11/Mektec-Group-Europe-Presentation.pdf"
+   },
+   {
+    "title": "I-Connect007, 일본메크트론 고속 전송용 FPC (2020-10-22)",
+    "url": "https://iconnect007.com/article/124994/nippon-mektron-develops-fpc-for-highspeed-transmission-applications/124997/flex"
+   }
+  ]
+ },
  "checks": [
-  "전자부품 부문 적자가 이어지는 가운데 NOK Group 통합 후 FPCB 사업 구조조정이나 거점 재편 계획이 있는지",
-  "우리 물량을 맡을 생산 거점이 어디이고, 현지 통화 강세에 따른 단가 인상 요청 가능성은 어떤지",
-  "사명 변경(일본메크트론→메크텍)과 지주회사 전환에 맞춰 계약 주체·인증 서류가 정리됐는지"
+  "노트북·태블릿 패널(eDP 연결부, IT OLED 모듈)용 FPC 양산 실적이 있는지, 있다면 어느 거점에서 만들었는지",
+  "스마트폰용으로 쓰는 고속 전송 FPC(MPI·LCP) 기술을 IT OLED 패널 FPCB 사양(미세 피치, 다층, 굴곡 내구성)에 그대로 쓸 수 있는지",
+  "전자부품 부문 적자 속에서 NOK Group이 IT 디스플레이 같은 새 용도로 FPC 사업을 넓힐 계획이 있는지, 아니면 모바일·차량 중심으로 줄일지"
  ],
  "sources": [
   {
@@ -98,6 +116,18 @@
   {
    "title": "ANI(Lokmat Times), 메크텍 FPC 용도 소개 (2025-12-25)",
    "url": "https://www.lokmattimes.com/international/japan-mektec-strengthens-global-production-network-through-nok-group-collaboration"
+  },
+  {
+   "title": "ANI(Asianet Newsable), 메크텍 FPC 용도 소개 (2025-12-25)",
+   "url": "https://newsable.asianetnews.com/amp/world/mektecs-fpc-tech-powers-digital-devices-and-health-machines-articleshow-6trhyou"
+  },
+  {
+   "title": "Mektec Group Europe 회사 소개 자료 (2020)",
+   "url": "https://www.drivingvisionnews.com/wp-content/uploads/2020/11/Mektec-Group-Europe-Presentation.pdf"
+  },
+  {
+   "title": "I-Connect007, 일본메크트론 고속 전송용 FPC (2020-10-22)",
+   "url": "https://iconnect007.com/article/124994/nippon-mektron-develops-fpc-for-highspeed-transmission-applications/124997/flex"
   }
  ]
 }

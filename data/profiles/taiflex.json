@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "FPCB의 기초 원자재인 FCCL(연성 동박적층판)과 커버레이를 만드는 대만 업체예요. 2026년 전자종이 업체 E Ink(元太)가 경영에 참여하며 AI 서버용 PTFE 고속 소재로 영역을 넓히고 있어요.",
  "facts": [
   {
@@ -38,6 +38,13 @@
  ],
  "news": [
   {
+   "title": "실적설명회: PTFE 생산능력 내년 1분기 완비, 2028년 양산 목표",
+   "src": "工商時報",
+   "date": "2026-11-28",
+   "url": "https://www.ctee.com.tw/news/20261128700157-430502",
+   "text": "11월 27일 설명회에서 AI 서버용 유리섬유 없는 PTFE 동박적층판 생산설비가 2027년 1분기 초 모두 갖춰진다고 밝혔어요. 2027년 고객 검증·소량 시험생산을 거쳐 2028년 본격 양산하고 공급 점유율 50% 이상을 노린다고 해요. 휴머노이드 로봇·저궤도 위성용 소재도 주요 고객 인증을 통과했다고 전했어요."
+  },
+  {
    "title": "증권가 '10월 매출 전월 대비 5.6% 감소, 재고 조정 영향'",
    "src": "旺得富理財網(중국시보 계열)",
    "date": "2026-11-29",
@@ -64,20 +71,31 @@
    "date": "2026-11-05",
    "url": "https://uanalyze.com.tw/articles/6209658474",
    "text": "생산 수요가 둔화됐고, 회사는 연간 매출이 전년에 못 미칠 수 있다고 봐요."
-  },
-  {
-   "title": "1~9월 순이익 6.15억 대만달러, 79.9% 증가",
-   "src": "優分析",
-   "date": "2026-10-28",
-   "url": "https://uanalyze.com.tw/articles/1504057905",
-   "text": "매출은 줄었지만 고급 제품 비중과 태국 공장 수율 개선으로 이익률이 크게 좋아졌어요."
   }
  ],
- "relation": "FPCB 업체들이 쓰는 FCCL·커버레이를 공급하는 원자재 업체라, 디스플레이 FPCB의 원가와 공급 안정성에 간접적으로 영향을 줘요. 동박·PI 등 상류 원가 상승분을 판가에 전가하려 협상 중이고 2026년엔 수익성 위주로 주문을 골라 받고 있어, FPCB 협력사의 원자재 단가 인상 요청 근거가 될 수 있어요. 앞으로 AI 서버용 PTFE 소재로 무게가 옮겨갈 가능성도 있어요(추정). 우리 FPCB 협력사들이 타이플렉스 소재를 쓰는지, 삼성디스플레이와의 관계는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
+ "relation": "FPCB 업체가 쓰는 FCCL·커버레이를 만드는 소재 업체로, 2026년 11월 설명회에서 FCCL 매출의 90% 이상이 소비자 전자이고 주로 디스플레이·카메라 모듈에 쓰인다고 했어요. 따라서 디스플레이 FPCB 원가·공급에 간접적으로 영향을 줘요. 우리 FPCB 협력사들이 타이플렉스 소재를 쓰는지는 사내 자료로 확인해주세요.",
+ "largeIt": {
+  "level": "중간",
+  "reason": "FCCL이 주로 디스플레이·카메라 모듈용으로 쓰이고(2026년 11월 설명회 정리), 노트북도 용도로 꼽히며, 2019년엔 미니LED 기판용 커버레이로 진출했다는 보도가 있어요. 하지만 대형·IT 패널용 FPCB에 쓰인다는 구체적 공급 사실은 공개 출처로 확인되지 않았어요.",
+  "sources": [
+   {
+    "title": "富果: 台虹法說會重點內容備忘錄 (2026-11-27, AI 요약)",
+    "url": "https://blog.fugle.tw/post/earnings-call-8039-2026-11-27"
+   },
+   {
+    "title": "Money錢 (2026-03-11) 台虹 FCCL 응용분야",
+    "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/213066/"
+   },
+   {
+    "title": "I-Connect007(DigiTimes): FPCB Makers See Mini LED, COF as New Niche Application Segments (2019-06-20)",
+    "url": "https://iconnect007.com/article/117926/fpcb-makers-see-mini-led-cof-as-new-niche-application-segments/117929/pcb"
+   }
+  ]
+ },
  "checks": [
-  "우리 FPCB 협력사들의 FCCL·커버레이 조달처 중 타이플렉스 비중과 대체 공급사(승인된 2차 소재) 확보 여부",
-  "타이플렉스의 판가 인상 협상이 FPCB 협력사 단가 인상 요청으로 이어질 때 원자재 연동 기준과 반영 시점",
-  "E Ink 경영 참여와 AI 소재 확대 이후 디스플레이용 미세 회로 FCCL의 개발·생산 우선순위가 유지되는지"
+  "우리 IT OLED·노트북 패널용 FPCB 협력사들이 타이플렉스 FCCL·커버레이를 쓰는 비중이 얼마인지, 대체 소재(국내·일본)는 인증돼 있는지",
+  "수익성 위주로 주문을 골라 받는 정책과 판가 인상이 디스플레이용 FCCL 단가·납기에 어떤 영향을 줄지",
+  "PTFE(AI 서버용) 투자가 늘면서 디스플레이용 FCCL 생산능력·개발 인력이 줄지 않는지, 미니LED 기판용 커버레이를 지금도 공급하는지"
  ],
  "sources": [
   {
@@ -119,6 +137,26 @@
   {
    "title": "증권가 '10월 매출 전월 대비 5.6% 감소, 재고 조정 영향'",
    "url": "https://wantrich.chinatimes.com/news/20261129900002-420101"
+  },
+  {
+   "title": "工商時報: 台虹PTFE產能 明年Q1到位 (2026-11-28)",
+   "url": "https://www.ctee.com.tw/news/20261128700157-430502"
+  },
+  {
+   "title": "富果: 台虹法說會重點內容備忘錄 (2026-11-27)",
+   "url": "https://blog.fugle.tw/post/earnings-call-8039-2026-11-27"
+  },
+  {
+   "title": "CMoney: 台虹(8039)亮燈漲停 (2026-11-30)",
+   "url": "https://www.cmoney.tw/notes/note-detail.aspx?nid=1301019"
+  },
+  {
+   "title": "Money錢: 台虹 (2026-03-11)",
+   "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/213066/"
+  },
+  {
+   "title": "I-Connect007(DigiTimes): FPCB Makers See Mini LED, COF as New Niche Application Segments (2019-06-20)",
+   "url": "https://iconnect007.com/article/117926/fpcb-makers-see-mini-led-cof-as-new-niche-application-segments/117929/pcb"
   }
  ]
 }

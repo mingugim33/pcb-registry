@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "summary": "1885년 창업한 일본 전선 대기업으로, 광섬유·광케이블과 함께 태국에서 스마트폰용 FPC를 대량 생산해요. 요즘은 데이터센터용 광통신 제품이 실적을 끌고 있고, FPC가 속한 전자 부문은 주춤해요.",
  "facts": [
   {
@@ -70,11 +70,25 @@
    "text": "후지쿠라는 정보통신 이익 21% 증가를 예상하면서도 원자재 수급 부담을 감안해 보수적으로 잡았다고 해요."
   }
  ],
- "relation": "태국에 대규모 FPC 생산 거점을 가진 일본 주요 FPC 업체예요. 다만 회사 이익의 중심이 광통신으로 옮겨가 FPC 사업 비중은 줄고 있어요. 삼성디스플레이와의 거래 관계는 공개 출처로 확인되지 않아 사내 자료로 확인해주세요.",
+ "relation": "태국에 대규모 FPC 공장을 가진 일본 주요 FPC 업체로, 회사 설명 자료에 FPC 용도로 PC·태블릿·스마트폰이 함께 나와요. 다만 노트북·태블릿 '패널'용인지는 공개 자료로 확인되지 않았고, 회사 이익의 중심은 광통신으로 옮겨갔어요. 삼성디스플레이와의 실제 거래 여부는 사내 자료로 확인해주세요.",
+ "largeIt": {
+  "level": "중간",
+  "reason": "2025년 2월 태국 투자청(BOI) 행사 발표 자료에서 FPC를 정보단말용으로 분류하고 용도로 PC·태블릿·스마트폰을 들었어요. 다만 디스플레이 패널용 FPC 공급은 확인되지 않았어요.",
+  "sources": [
+   {
+    "title": "태국 BOI, 후지쿠라 발표 자료 (2025-02-20)",
+    "url": "https://www.boi.go.th/upload/content/20250220_Fujikura Presentation.pdf"
+   },
+   {
+    "title": "Fujikura Electronics Thailand, FPC·SMT 제품 소개",
+    "url": "https://fetlweb.azurewebsites.net/product-5.php?i=3"
+   }
+  ]
+ },
  "checks": [
-  "광통신 중심으로 투자가 몰리는 가운데 FPC(전자 부문) 설비·개발 투자가 계속 유지되는지",
-  "태국 바트화 강세와 원가 상승이 FPC 단가에 어떻게 반영될지, 연동 기준은 무엇인지",
-  "태국 4개 공장 중 우리 품목을 맡는 공장과 대체 생산 가능 공장, 재해·물류 리스크 대비책"
+  "PC·태블릿용 FPC가 노트북·태블릿 패널(eDP·터치·IT OLED 모듈) 쪽에도 공급되는지, 해당 품목의 생산 공장(태국 4개 공장 중)은 어디인지",
+  "FPC 부품 실장(SMT)까지 한 번에 맡아 IT OLED용 FPCA 형태로 납품할 수 있는지와 그 캐파",
+  "전자(FPC) 부문 이익이 줄고 투자가 광통신에 몰리는 상황에서 IT 디스플레이용 FPC를 중장기로 계속 공급할 의지와 바트화 강세에 따른 단가 정책"
  ],
  "sources": [
   {
@@ -112,6 +126,18 @@
   {
    "title": "마네 겐다이 - 후지쿠라 주가와 AI 특수 분석 (2026-11-30)",
    "url": "https://gendai.media/articles/-/173357"
+  },
+  {
+   "title": "태국 BOI, 후지쿠라 발표 자료 (2025-02-20)",
+   "url": "https://www.boi.go.th/upload/content/20250220_Fujikura Presentation.pdf"
+  },
+  {
+   "title": "Fujikura Electronics Thailand, FPC·SMT 제품 소개",
+   "url": "https://fetlweb.azurewebsites.net/product-5.php?i=3"
+  },
+  {
+   "title": "뉴스위치, 후지쿠라·Proxima Fusion 초전도선 협력 (2026-11-05)",
+   "url": "https://newswitch.jp/p/50710"
   }
  ]
 }
