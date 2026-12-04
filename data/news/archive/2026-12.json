@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 2013,
+ "count": 2030,
  "items": [
+  {
+   "id": "99946cfd33cd",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)스피어 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 15:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900414"
+  },
+  {
+   "id": "242f62439ee6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)안트로젠 - 투자판단관련주요경영사항(임상시험계획변경승인) (이영양성 수포성 표피박리증(DEB) 치료제의 미국 FDA 2상 임상시험계획 변경승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 15:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900405"
+  },
+  {
+   "id": "791415fc4dc9",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황, 진짜 다시 사임되나…中공산당과 비공개 합의 인정",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 15:03",
+   "url": "https://www.hankyung.com/article/2026120400447"
+  },
   {
    "id": "256eeacc326c",
    "cat": "공시",
@@ -37,6 +73,28 @@
    "src": "DART 공시",
    "date": "2026-12-04 14:55",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800397"
+  },
+  {
+   "id": "456436537cf7",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피도 매도 사이드카 발동…장중 고점 대비 7.61% 급락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 14:55",
+   "url": "https://www.hankyung.com/article/2026120400456"
+  },
+  {
+   "id": "0acb4e1ed1eb",
+   "cat": "증권",
+   "tags": [],
+   "title": "WSJ \"오픈AI 매출 두 달째 제자리...4분기 내부 목표 20% 미달\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 14:55",
+   "url": "https://www.hankyung.com/article/202612049983i"
   },
   {
    "id": "0d0a8f6239a2",
@@ -101,6 +159,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261204144107"
   },
   {
+   "id": "562f7ce17028",
+   "cat": "일반",
+   "tags": [],
+   "title": "[속보] 코스피·코스닥 동반 매도 사이드카 발동…4~5%대 하락",
+   "desc": "4일 코스피와 코스닥 지수가 장중 전 거래일 대비 4~5%대 하락한 가운데 유가증권시장과 코스닥시장에서 모두 매도 사이드카가 발동됐다. 이에 따라 두 시장의 프로그램 매도호가 효력이 각각 5분간 정지됐다.",
+   "src": "전자신문",
+   "date": "2026-12-04 14:48",
+   "url": "https://www.etnews.com/20261204000256"
+  },
+  {
    "id": "2b9954062ce3",
    "cat": "IT",
    "tags": [],
@@ -131,6 +199,30 @@
    "url": "https://zdnet.co.kr/view/?no=20261204144203"
   },
   {
+   "id": "2316b144bf95",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 14:46",
+   "url": "https://www.hankyung.com/article/2026120400207"
+  },
+  {
+   "id": "cb272465c5ad",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 14:46",
+   "url": "https://www.hankyung.com/article/2026120400176"
+  },
+  {
    "id": "3791f771159f",
    "cat": "IT",
    "tags": [],
@@ -139,6 +231,38 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 14:45",
    "url": "https://zdnet.co.kr/view/?no=20261204144531"
+  },
+  {
+   "id": "1a6cf2b1d290",
+   "cat": "일반",
+   "tags": [],
+   "title": "“와따 멋집니데이”…日 훗카이도서 도랑 빠진 차량 빼낸 한국 아저씨들 정체가",
+   "desc": "일본 홋카이도의 한 관광지에서 도랑에 빠져 움직이지 못하던 차량을 한국인 관광객들이 힘을 합쳐 구해내는 모습이 공개돼 화제다. 4일 소셜미디어(SNS) 스레드에 따르면 지난 3일 '비에이 흰수염폭포 실시간'이라는 제…",
+   "src": "전자신문",
+   "date": "2026-12-04 14:45",
+   "url": "https://www.etnews.com/20261204000254"
+  },
+  {
+   "id": "68e7a83cfc1d",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스닥 급락에 매도 사이드카 발동…코스피도 4.7% 하락",
+   "desc": "코스닥 지수가 장중 5% 넘게 하락하며 코스닥시장에 매도 사이드카가 발동됐다. 코스피도 장중 하락 전환해 낙폭을 4%대로 키웠다. 한국거래소에 따르면 코스닥에서는 매도 사이드카가 발동되며 4일 14시 13분 프로그램…",
+   "src": "전자신문",
+   "date": "2026-12-04 14:45",
+   "url": "https://www.etnews.com/20261204000252"
+  },
+  {
+   "id": "273cf181acd7",
+   "cat": "일반",
+   "tags": [],
+   "title": "한준호 후보자, 학력 기재 오류 재차 사과…신문배달 경력 해명",
+   "desc": "한준호 행정안전부 장관 후보자가 학력 기재 오류에 재차 사과하고 과거 인터뷰에서 밝힌 경력을 둘러싼 의혹을 해명했다. 4일 한준호 후보자 인사청문회 준비단은 입장문을 내고 “인사청문을 준비하는 과정에서 후보자의 학력…",
+   "src": "전자신문",
+   "date": "2026-12-04 14:42",
+   "url": "https://www.etnews.com/20261204000251"
   },
   {
    "id": "1d7dc3132915",
@@ -179,6 +303,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-04 14:36",
    "url": "https://www.hankyung.com/article/2026120499097"
+  },
+  {
+   "id": "e361d5dffba5",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오후시황] '오픈AI 쇼크'에 코스피 3%대 급락…삼전닉스 오전 상승분 반납",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 14:36",
+   "url": "https://www.hankyung.com/article/202612049934i"
   },
   {
    "id": "dd5c510db756",
@@ -223,6 +359,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 14:32",
    "url": "https://zdnet.co.kr/view/?no=20261204143215"
+  },
+  {
+   "id": "23b22cacc3e4",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI발 암호 위협에 긴장한 주요국…양자내성암호 전환 촉구",
+   "desc": "미국을 시작으로 주요국이 잇따라 양자내성암호(PQC) 전환을 서두르라고 권고하고 있다. 인공지능(AI) 발전으로 기존 암호의 약점이 예상보다 빨리 드러날 수 있다는 경각심에서다. 보안업계에 따르면 지난 2일(현지시간…",
+   "src": "전자신문",
+   "date": "2026-12-04 14:31",
+   "url": "https://www.etnews.com/20261204000244"
   },
   {
    "id": "840fa90335ba",
@@ -279,6 +425,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261204142545"
   },
   {
+   "id": "1f097fb4bb43",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스닥 매도 사이드카 발동…코스피도 5300선 위태",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 14:24",
+   "url": "https://www.hankyung.com/article/2026120499306"
+  },
+  {
    "id": "6363b9b64b2b",
    "cat": "IT",
    "tags": [],
@@ -333,6 +489,18 @@
    "url": "https://www.hankyung.com/article/202612049180g"
   },
   {
+   "id": "3f90c6159b27",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 코스닥 4.8% 급락…매도 사이드카 발동",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 14:16",
+   "url": "https://www.hankyung.com/article/2026120498977"
+  },
+  {
    "id": "585681f62d46",
    "cat": "공시",
    "tags": [
@@ -373,6 +541,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-04 14:13",
    "url": "https://www.hankyung.com/article/2026120498867"
+  },
+  {
+   "id": "379b2f8431d3",
+   "cat": "증권",
+   "tags": [],
+   "title": "[단독] 센트로이드, 테일러메이드 3.8조에 판다 … F&F가 인수하나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 14:13",
+   "url": "https://www.hankyung.com/article/202612049875i"
   },
   {
    "id": "b8d5ed012780",
@@ -515,6 +693,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 13:52",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFaUhEcTV2MzY2dVlzNGlUTVBPRThYaXlSc0RTUkprd1FOZjVVOGVVT1d6WTEzNnFERkpNcFVyZVgtOHgwWDlnZE94WXZhWkY2NWZ0blFxdGNOdktvaFV3MkNIV09oaFpNMDFIaA?oc=5"
+  },
+  {
+   "id": "69e724319894",
+   "cat": "업무",
+   "tags": [],
+   "title": "미 의회, 엔비디아 대중국 반도체 유출 추궁…민주·공화 초당적 압박 - 패트론타임스",
+   "desc": "미 의회, 엔비디아 대중국 반도체 유출 추궁…민주·공화 초당적 압박 패트론타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 13:52",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MdnA4ZGRTeTBQejFBYXRJalRFLUFKaHljRWd0MjB0ZTJYSkJTUS1WMExqMURNbmJuLWF2UGxHZzdBWFRidElFZW9BbUp6cy1XMDdV?oc=5"
   },
   {
    "id": "e8b536ddb415",
