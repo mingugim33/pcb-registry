@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-04 17:15",
- "count": 2228,
+ "updated": "2026-12-04 17:30",
+ "count": 2245,
  "items": [
+  {
+   "id": "c63f65f89655",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이치엠씨제7호스팩 - 기타시장안내(관리종목지정우려종목)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 17:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900828"
+  },
+  {
+   "id": "ab6eadd04c27",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)육일씨엔에쓰 - 주요사항보고서(소송등의제기)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 17:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000631"
+  },
+  {
+   "id": "efda2e17a25b",
+   "cat": "IT",
+   "tags": [],
+   "title": "초이락컨텐츠컴퍼니, ‘반짝반짝 마미두’ 7일 SBS TV 첫 방송",
+   "desc": "[지디넷코리아]초이락컨텐츠컴퍼니의 새 글로벌 IP '반짝반짝 마미두'가 이달 7일 낮 12시 45분 SBS TV에서 첫 방송된다.4일 회사에 따르면, 반짝반짝 마미두는 별자리를 모티브로 편당 11분, 총 24화로 제…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 17:23",
+   "url": "https://zdnet.co.kr/view/?no=20261204172307"
+  },
+  {
+   "id": "bdf5db936f1d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코아스 - 투자유의안내 (관리종목지정 우려 예고)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800785"
+  },
+  {
+   "id": "efe81cf28085",
+   "cat": "업무",
+   "tags": [],
+   "title": "파이오링크, 700만불 수출의 탑 수상...日성장 주효",
+   "desc": "파이오링크가 제63회 무역의 날 기념식에서 '700만불 수출의 탑'을 수상했다고 4일 밝혔다. 2023년 '500만불 수출의 탑'을 받은 이후 3년 만의 성과다.이번 수출 실적은 일본 시장에서의 성장이 상당 부분 기…",
+   "src": "디일렉",
+   "date": "2026-12-04 17:15",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66407"
+  },
+  {
+   "id": "0547e120e973",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버 ‘애드부스트 쇼핑’, 전환 매출 125%↑",
+   "desc": "[지디넷코리아]네이버의 AI 기반 쇼핑 특화 광고 솔루션 '애드부스트 쇼핑'이 집행 초기 광고 전환 매출을 약 125% 높이는 등 쇼핑 사업자의 매출 성장과 비용 효율 개선에 실질적인 효과를 냈다.4일 회사에 따르면…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 17:15",
+   "url": "https://zdnet.co.kr/view/?no=20261204171506"
+  },
   {
    "id": "ca8b5690204d",
    "cat": "공시",
@@ -13,6 +79,26 @@
    "src": "DART 공시",
    "date": "2026-12-04 17:14",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000600"
+  },
+  {
+   "id": "3c0ac491f20e",
+   "cat": "IT",
+   "tags": [],
+   "title": "기술의 GAC, 세계를 잇다: 2026 글로벌 인공지능 제조전자 박람회서 세계적 수준의 GAC 스마트 제조 품질 선보여",
+   "desc": "[지디넷코리아]마카오 2026년 12월 4일 /PRNewswire/ -- 12월 3일 마카오 코타이 엑스포(Cotai Expo)에서 2026 글로벌 인공지능 제조전자 박람회(AIE 2026)가 개막했다. GAC 인터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 17:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204171002"
+  },
+  {
+   "id": "2eb5a12dac28",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"실적 파티 끝났다\"…3분기 증권사 순익 전분기 대비 60% 급감",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:09",
+   "url": "https://www.hankyung.com/article/202612040228i"
   },
   {
    "id": "195f0a176ee5",
@@ -27,6 +113,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900758"
   },
   {
+   "id": "6a91ffaa7c33",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성증권, 정보유출 고객에 인당 3만원 지급",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:06",
+   "url": "https://www.hankyung.com/article/2026120404606"
+  },
+  {
    "id": "76d512071353",
    "cat": "공시",
    "tags": [
@@ -39,11 +135,21 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900746"
   },
   {
+   "id": "21befb764924",
+   "cat": "업무",
+   "tags": [],
+   "title": "메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재",
+   "desc": "[지디넷코리아]메타가 스마트워치 개발 계획을 재개했다. 인공지능(AI) 에이전트 '뮤즈'를 중심으로 하드웨어 전략을 재편하면서 애플 아이폰과 유사한 형태의 기기 개발 가능성도 열어둬 주목된다.맥루머스 등 외신은 3일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 17:02",
+   "url": "https://zdnet.co.kr/view/?no=20261204090751"
+  },
+  {
    "id": "713963f31433",
    "cat": "업무",
    "tags": [],
-   "title": "인텔 'EMIB-T', 내년 양산 본격화...메모리 빅3와 검증 완료",
-   "desc": "[지디넷코리아]인텔이 대면적 AI 반도체를 위한 최첨단 패키징 'EMIB-T'의 첫 고객사 설계를 마치고, 내년 본격적인 양산에 나선다. 삼성전자·SK하이닉스·마이크론 등 메모리 3사와의 고대역폭메모리(HBM) 검증…",
+   "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
+   "desc": "[지디넷코리아]인텔이 대면적 인공지능(AI) 반도체를 위한 최첨단 패키징 'EMIB-T'의 첫 고객사 설계를 마치고, 내년 본격적인 양산에 나선다. 삼성전자·SK하이닉스·마이크론 등 메모리 3사와의 고대역폭메모리(H…",
    "src": "ZDNet Korea",
    "date": "2026-12-04 17:00",
    "url": "https://zdnet.co.kr/view/?no=20261204143035"
@@ -83,6 +189,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 16:56",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800719"
+  },
+  {
+   "id": "a3a5fff95ca4",
+   "cat": "증권",
+   "tags": [],
+   "title": "'암호 공포'에 오픈AI 쇼크까지…돌변한 외국인, 1.4조 팔아치웠다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 16:56",
+   "url": "https://www.hankyung.com/article/202612040207i"
   },
   {
    "id": "5f80c291015d",
@@ -397,11 +513,33 @@
    "url": "https://zdnet.co.kr/view/?no=20261204150218"
   },
   {
+   "id": "007009c60452",
+   "cat": "증권",
+   "tags": [],
+   "title": "반등 땐 1등, 성적표는 꼴찌…AI 반도체 ETF에 무슨 일이",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 16:31",
+   "url": "https://www.hankyung.com/article/202612040290i"
+  },
+  {
+   "id": "18f28e9d4331",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 16:31",
+   "url": "https://www.hankyung.com/article/202612040346i"
+  },
+  {
    "id": "4aa079c023f5",
    "cat": "IT",
    "tags": [],
    "title": "서비스 4주년에도 식지 않은 팬심…'승리의여신: 니케' 부스 인산인해",
-   "desc": "[지디넷코리아]서비스 4주년을 맞은 '승리의 여신: 니케'를 향한 팬들의 애정은 여전했다. 개막 첫날부터 부스 주변은 관람객들로 가득 찼다. 게임 속 캐릭터와 기념사진을 찍고 무대 위에 올라 미니게임 대결을 펼치는…",
+   "desc": "[지디넷코리아]서비스 4주년을 맞은 '승리의 여신: 니케'를 향한 팬들의 애정은 여전했다. 개막 첫날부터 부스를 찾는 관람객들의 발길이 이어졌다. 게임 속 캐릭터와 기념사진을 찍고 무대 위에 올라 미니게임 대결을 펼…",
    "src": "ZDNet Korea",
    "date": "2026-12-04 16:30",
    "url": "https://zdnet.co.kr/view/?no=20261204162706"
@@ -461,6 +599,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800643"
   },
   {
+   "id": "3dbe8c85d98e",
+   "cat": "증권",
+   "tags": [],
+   "title": "하나증권은 왜 '옛 라이벌' 한투증권에서 리테일 수장 데려왔나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 16:28",
+   "url": "https://www.hankyung.com/article/202612040150i"
+  },
+  {
    "id": "138925bc2988",
    "cat": "경제",
    "tags": [],
@@ -469,6 +617,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-04 16:27",
    "url": "https://www.hankyung.com/article/202612049790i"
+  },
+  {
+   "id": "5b7f10092026",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 4일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 16:27",
+   "url": "https://www.hankyung.com/article/202612040345i"
   },
   {
    "id": "0084a45f9212",
@@ -720,7 +878,7 @@
    "id": "0e5bfd921bb7",
    "cat": "IT",
    "tags": [],
-   "title": "정부, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동",
+   "title": "국가AI전략위, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동",
    "desc": "[지디넷코리아]정부가 인공지능(AI) 확산에 따른 청년 고용불안에 대응하기 위해 AI 전환(AX) 사업을 현장 일경험과 취업·창업 기회로 연결하는 방안을 추진한다.국가인공지능전략위원회는 4일 '청년 도약 태스크포스(…",
    "src": "ZDNet Korea",
    "date": "2026-12-04 16:00",
@@ -3780,6 +3938,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261204100709"
   },
   {
+   "id": "8a30b98414c4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 추가관세 카드 만지작…봉제공장 긴장 - 국제섬유신문",
+   "desc": "美 추가관세 카드 만지작…봉제공장 긴장 국제섬유신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 10:07",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kUTN4bVB4NGVfd2I1NnRuOVQ4NVRTNXgteTVoTTRpVllqNExqenozTVZsR3hzZ0gzYlVKX2ExdEtObFFoMlNxeDBDWUdhS1p0Zk1yY1FVdXB0eUdjNS1mREV2WXFEMms?oc=5"
+  },
+  {
    "id": "f5dd4ba0d0d5",
    "cat": "IT",
    "tags": [
@@ -4772,8 +4942,10 @@
   {
    "id": "b84396436c78",
    "cat": "증권",
-   "tags": [],
-   "title": "[마켓라이브] \"오픈AI 성장 둔화\" 보도에…코스피, 장중 고점 대비 5% 하락",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[마켓라이브] 오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-04 08:28",
@@ -14311,6 +14483,18 @@
    "src": "OLED-Info",
    "date": "2026-12-03 00:13",
    "url": "https://www.oled-info.com/meta-muse-charm"
+  },
+  {
+   "id": "e2ef6a93930f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "태국, 수입 관세 인센티브 제도 6년 연장. - Vietnam.vn",
+   "desc": "태국, 수입 관세 인센티브 제도 6년 연장. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-03 00:13",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbzZMdk9jTTliOUpqd2VmXy1VOGJCdjlsQnk2U1NibjByTlZlQnJudWZ5dnRlZHo3Skh6amVmcm9QMER1dWIyeGhUczlZb0Jtc0xVc2swelg0Y2lBX05Td1N2SC1mbjZZVlBCY1hhNTZ1ZUhrRTZRUlVsd2NVcnlwOQ?oc=5"
   },
   {
    "id": "3d891508c9ff",
