@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 2061,
+ "count": 2076,
  "items": [
+  {
+   "id": "2f2ff6ebffe8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)애드바이오텍 - [기재정정]주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 15:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000355"
+  },
+  {
+   "id": "463544dd2040",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 보안위협에 5만달러선까지 추락한 비트코인",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 15:38",
+   "url": "https://www.hankyung.com/article/202612040217i"
+  },
+  {
+   "id": "4a9695729dcb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국첨단솔루션 - 주요사항보고서(영업정지)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000330"
+  },
   {
    "id": "79ca507f8e3e",
    "cat": "IT",
@@ -21,6 +55,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 15:29",
    "url": "https://zdnet.co.kr/view/?no=20261204152929"
+  },
+  {
+   "id": "64de482d94f9",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 법원 '평양 무인기' 윤석열·김용현·여인형에 \"공동정범\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 15:29",
+   "url": "https://www.hankyung.com/article/2026120401837"
   },
   {
    "id": "8619d6e0b283",
@@ -43,6 +87,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261204145704"
   },
   {
+   "id": "7849af1add3b",
+   "cat": "일반",
+   "tags": [],
+   "title": "삼성팬 홍준표 “더블A 수준에 300억 넘게? 상식적이냐”…떠난 구자욱 직격",
+   "desc": "홍준표 전 대구시장이 삼성 라이온즈를 떠나 SSG 랜더스와 역대 최고액 자유계약선수(FA) 계약을 맺은 구자욱을 공개적으로 비판했다. 308억원에 달하는 계약 규모에 의문을 제기하는 한편, 삼성과 작별하는 방식에도…",
+   "src": "전자신문",
+   "date": "2026-12-04 15:24",
+   "url": "https://www.etnews.com/20261204000289"
+  },
+  {
+   "id": "2b58003279c3",
+   "cat": "일반",
+   "tags": [],
+   "title": "정청래 “최민희 2년 징계면 김민석은 20년”…與 계파 갈등 재점화",
+   "desc": "더불어민주당 친청(친정청래)계가 최민희 최고위원에 대한 중징계를 문제 삼으며 김민석 대표와 친명(친이재명)계 당권파를 향한 공세를 이어갔다. 정청래 전 대표도 최 최고위원 징계를 비판하며 김 대표를 겨냥하는 등 당내…",
+   "src": "전자신문",
+   "date": "2026-12-04 15:24",
+   "url": "https://www.etnews.com/20261204000288"
+  },
+  {
    "id": "cfeca02f9271",
    "cat": "IT",
    "tags": [],
@@ -51,6 +115,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 15:23",
    "url": "https://zdnet.co.kr/view/?no=20261204151804"
+  },
+  {
+   "id": "fd4075927184",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 윤석열 '일반이적' 2심도 \"무인기, 계엄상황 조성하려 실행\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 15:23",
+   "url": "https://www.hankyung.com/article/2026120401687"
+  },
+  {
+   "id": "7769af36e805",
+   "cat": "경제",
+   "tags": [],
+   "title": "CJ 인사 발표, 신임 경영리더 중 여성 11명…1980년대생이 54%",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 15:22",
+   "url": "https://www.hankyung.com/article/202612040121g"
   },
   {
    "id": "2af25f6771f6",
@@ -73,6 +157,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 15:20",
    "url": "https://zdnet.co.kr/view/?no=20261204152050"
+  },
+  {
+   "id": "cdcdba25d7fb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 중국 겨냥 반도체 수출통제 3법 묶는다 : 국제 - 재경일보",
+   "desc": "미 의회, 중국 겨냥 반도체 수출통제 3법 묶는다 : 국제 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 15:20",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zZzJlRTdHWVlGOVdGQkNTdmVyVG5zcUx6NE05T0RHckNFUWZtT19ZclZReTRHSmMtZDg5RTcwWUo3dW52Q2taWFVLMA?oc=5"
   },
   {
    "id": "db2e0577d094",
@@ -225,6 +321,16 @@
    "url": "https://www.hankyung.com/article/202612049882i"
   },
   {
+   "id": "cac62e096d70",
+   "cat": "일반",
+   "tags": [],
+   "title": "KT, 임원 25% 줄이고 직급 간소화…7개 부문 체제로 개편",
+   "desc": "KT가 임원 규모를 25% 줄이고 직급 체계를 손질하며 조직 운영 효율성과 세대교체에 속도를 낸다. 조직도 기존 5개 부문 체제에서 7개 부문으로 확대 개편한다. KT는 4일 이같은 내용의 2027년 조직개편 및 임…",
+   "src": "전자신문",
+   "date": "2026-12-04 15:06",
+   "url": "https://www.etnews.com/20261204000272"
+  },
+  {
    "id": "01ba6357a147",
    "cat": "IT",
    "tags": [],
@@ -243,6 +349,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 15:04",
    "url": "https://zdnet.co.kr/view/?no=20261204150423"
+  },
+  {
+   "id": "9e0f12818345",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼전닉스 뒤쫓더니 어느새…中 반도체의 '무서운 질주' [테크로그]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 15:04",
+   "url": "https://www.hankyung.com/article/202612049753g"
   },
   {
    "id": "791415fc4dc9",
@@ -321,6 +437,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261204145951"
   },
   {
+   "id": "48854e70a8df",
+   "cat": "사회",
+   "tags": [],
+   "title": "국회 울려 퍼진 \"이 미친 세상에\"…첫 '국민주권의 날' [영상]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 14:59",
+   "url": "https://www.hankyung.com/article/202612040001H"
+  },
+  {
    "id": "06c942a15e7a",
    "cat": "IT",
    "tags": [],
@@ -365,6 +491,16 @@
    "url": "https://www.hankyung.com/article/202612049983i"
   },
   {
+   "id": "e7685d64a6ae",
+   "cat": "경제",
+   "tags": [],
+   "title": "대한항공, 美글로벌 트래블러 선정 '2026 올해의 항공사'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 14:55",
+   "url": "https://www.hankyung.com/article/202612049975g"
+  },
+  {
    "id": "0d0a8f6239a2",
    "cat": "국제",
    "tags": [
@@ -375,6 +511,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-04 14:54",
    "url": "https://www.hankyung.com/article/202612040027i"
+  },
+  {
+   "id": "72704dbf8204",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] '리폼 분쟁' 판결 또 뒤집혔다…法, 루이비통 손 들어준 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 14:54",
+   "url": "https://www.hankyung.com/article/202612049813g"
   },
   {
    "id": "81d9941a8b96",
@@ -551,6 +697,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-04 14:39",
    "url": "https://www.hankyung.com/article/202612049987i"
+  },
+  {
+   "id": "7bffdc30878f",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"노란 차 타고 퇴근하고 싶어요\"…젊은 직장인 열광한 이유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 14:39",
+   "url": "https://www.hankyung.com/article/202612049938H"
   },
   {
    "id": "ef151b04174a",
