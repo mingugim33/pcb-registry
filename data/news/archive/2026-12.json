@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 1714,
+ "count": 1725,
  "items": [
+  {
+   "id": "e0fba2d4f430",
+   "cat": "IT",
+   "tags": [],
+   "title": "전액 국비 지원에 대기업 채용 연계까지…연말 교육생 모집 총정리",
+   "desc": "[지디넷코리아]진학사 캐치가 12월 첫째 주를 맞아 넥스트러너스·다쏘시스템코리아·윈스테크넷·케이비에스미디어·서울대학교산학협력단·앤시스코리아·NHN클라우드·한화로보틱스·SK쉴더스 등 9개 기업·기관의 교육생 모집 일정…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:48",
+   "url": "https://zdnet.co.kr/view/?no=20261204084806"
+  },
   {
    "id": "51ca42d4fbaa",
    "cat": "증권",
@@ -11,6 +21,26 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 08:35",
    "url": "https://www.hankyung.com/article/202612048761i"
+  },
+  {
+   "id": "4b5f19536278",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"아이폰20 프로, 티타늄 프레임 채택…3D 프린팅 활용\"",
+   "desc": "[지디넷코리아]애플이 내년 가을 출시할 것으로 예상되는 20주년 기념 아이폰 ‘아이폰20 프로’(가칭)에 티타늄 소재를 다시 적용할 가능성이 제기됐다.IT매체 맥루머스는 3일(현지시간) 유명 IT 팁스터 픽스드포커스…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:35",
+   "url": "https://zdnet.co.kr/view/?no=20261204081255"
+  },
+  {
+   "id": "ba76a63531f7",
+   "cat": "사회",
+   "tags": [],
+   "title": "'부산병' 무섭네…이대로 가면 '역대급 기록' 쓴다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 08:35",
+   "url": "https://www.hankyung.com/article/202612048825H"
   },
   {
    "id": "6de05c08f07d",
@@ -55,6 +85,36 @@
    "url": "https://www.hankyung.com/article/202612038533i"
   },
   {
+   "id": "0061fdb5250e",
+   "cat": "IT",
+   "tags": [],
+   "title": "스펙보다 강력한 '키워드'와 'AI'의 만남…숨은 인재 찾아내는 소싱의 진화",
+   "desc": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관련 최신 트렌드와 인사이트를 전달합니다.[편집자 주]지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20261203183638"
+  },
+  {
+   "id": "e8be9b830950",
+   "cat": "IT",
+   "tags": [],
+   "title": "한 회사 된 HD건설기계, 노조는 갈라섰다…일시금 차별 논란도",
+   "desc": "[지디넷코리아]올해 초 통합 출범한 HD건설기계가 합병 이후 첫 임금 및 단체협약(임단협) 교섭에서 진통을 겪고 있다. 기존 HD현대건설기계와 HD현대인프라코어의 근로조건을 일원화하는 과정에서 사업장별 이해관계가 엇…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20261202171621"
+  },
+  {
+   "id": "66eeb6abd841",
+   "cat": "국제",
+   "tags": [],
+   "title": "SSD에 밀렸던 HDD의 부활…AI 데이터센터가 살렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 08:29",
+   "url": "https://www.hankyung.com/article/202612048828i"
+  },
+  {
    "id": "b84396436c78",
    "cat": "증권",
    "tags": [],
@@ -95,6 +155,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 08:24",
    "url": "https://zdnet.co.kr/view/?no=20261203170801"
+  },
+  {
+   "id": "ed72ea234185",
+   "cat": "국제",
+   "tags": [],
+   "title": "日사립대 46% 정원 미달…부실 대학에 '신입생 모집 중단' 권고",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 08:22",
+   "url": "https://www.hankyung.com/article/202612048813i"
   },
   {
    "id": "621857fb9d94",
@@ -195,6 +265,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 07:59",
    "url": "https://zdnet.co.kr/view/?no=20261204075745"
+  },
+  {
+   "id": "5c950b9550e2",
+   "cat": "사회",
+   "tags": [],
+   "title": "'일본보다 싸다고?'…이번엔 '마라자로' 사겠다고 난리",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 07:59",
+   "url": "https://www.hankyung.com/article/202612048707H"
   },
   {
    "id": "8c82b03c145c",
@@ -9415,6 +9495,18 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0ZsdU5ZdXFHMzcyZ3lLaUxfXzc0NnZpSGJhT0hUc0JYNG5hRGpyRnRhWXJjeUFUNTJhT3UyaHc2N0VZSEZhUkthenJhQlAxNmpjc2tDOTJSaFBPWmVhUjlvZUdfd1VkeGFGbS1LV2RxeW9GbGZldThlS04ya00zUE1aUE8?oc=5"
   },
   {
+   "id": "1b28cbe5051e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[단독]포스코·현대제철, 美 열연강판 반덤핑·상계관세 재심…효성·CJ제일제당도 명단에 - 토요경제",
+   "desc": "[단독]포스코·현대제철, 美 열연강판 반덤핑·상계관세 재심…효성·CJ제일제당도 명단에 토요경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 23:50",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwVmMxS2c4cEJRMnRqcmNUeGFUTHl5SmNZZXFMaHJMRWFkTmxHUTloU1djaFBqTDdsbENHaFdROU1tWkM4NFRCc3gzNDJNWC1GZFpmR3V5TUVEZ3BDTXNScdIBb0FVX3lxTFAzRS00SnpYRDVyRkQzUk1zMTZ6Vzd2QzhpeXdmYXV3N2g0aEtlS183WHVxYzdzSXBSVlB3S2d1UkhkenJmVzZzT3RETjZFVXdDWUR2REJhWTVmdHlfSXdwUHFOdmdyb2k2eGZ0VVV2SQ?oc=5"
+  },
+  {
    "id": "cde6fa7f6af6",
    "cat": "IT",
    "tags": [],
@@ -9907,6 +9999,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-02 20:10",
    "url": "https://zdnet.co.kr/view/?no=20261202201002"
+  },
+  {
+   "id": "a077c361f538",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 휴머노이드 로봇 수출 통제 강화. - Vietnam.vn",
+   "desc": "중국, 휴머노이드 로봇 수출 통제 강화. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 20:10",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05MEQ5OEVtYWhSVDloQ2Rpbk14SU9uU0RCMGFuc3JMc091VXVGdjRURzh6Y3paVE9YdHY4SFRFbGwzekNOVElHUG5fUkE4U2RnSkM0SUI4RGtHWU9mZ3dWT2xoM3ZoS3RsSExsNHdSVWZWQkFxcWlCc1k2azRVdw?oc=5"
   },
   {
    "id": "d960d3730db1",
@@ -13142,6 +13246,18 @@
    "src": "디일렉",
    "date": "2026-12-02 14:44",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66233"
+  },
+  {
+   "id": "e45e50795e70",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "구조조정 와중에 美 관세 변수까지…국내 석화업계, 中 공급과잉 심화 우려 - 더퍼블릭",
+   "desc": "구조조정 와중에 美 관세 변수까지…국내 석화업계, 中 공급과잉 심화 우려 더퍼블릭",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 14:44",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aTUFNdkNWeHBxYWVCNlJtUnZDMDcxYVk5cGZFZDJodUNGQ2tZWVdITm90OERaaW5jMUZFcHM2VWQzVDFHSUl4S0YxcDZncTN5UjJvR3ZWYlU1M1VuU3JOQy12blZ2eUgxNVBuOVU2Y9IBb0FVX3lxTE1aTUFNdkNWeHBxYWVCNlJtUnZDMDcxYVk5cGZFZDJodUNGQ2tZWVdITm90OERaaW5jMUZFcHM2VWQzVDFHSUl4S0YxcDZncTN5UjJvR3ZWYlU1M1VuU3JOQy12blZ2eUgxNVBuOVU2Yw?oc=5"
   },
   {
    "id": "1a7816564938",
