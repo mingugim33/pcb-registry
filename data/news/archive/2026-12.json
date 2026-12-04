@@ -1,7 +1,47 @@
 {
  "month": "2026-12",
- "count": 1824,
+ "count": 1832,
  "items": [
+  {
+   "id": "6aeacfa36f8e",
+   "cat": "국제",
+   "tags": [],
+   "title": "총기 난사에 엄마는 떠났지만…35주 아기 '기적의 출생'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 10:35",
+   "url": "https://www.hankyung.com/article/2026120493497"
+  },
+  {
+   "id": "8b03c3611e4d",
+   "cat": "업무",
+   "tags": [],
+   "title": "“한국보다 5배 싸”…日 대마도 몰려가더니, '스시자로' 결국",
+   "desc": "저렴한 가격에 당뇨·비만치료제 '마운자로'를 구입하려는 한국인들이 일본 대마도(쓰시마섬)으로 몰려들면서 현지 물류업계가 잇따라 서비스 중단에 나섰다. 냉장 택배가 한꺼번에 몰려 신선식품 보관에 차질이 빚어지는가 하면…",
+   "src": "전자신문",
+   "date": "2026-12-04 10:32",
+   "url": "https://www.etnews.com/20261204000096"
+  },
+  {
+   "id": "10f6e8ccfd9e",
+   "cat": "일반",
+   "tags": [],
+   "title": "40표 차로 갈린 美 선거, 알고 보니 2567표 누락…당선자 바뀌나",
+   "desc": "미국 오하이오주 하원의원 선거에서 사전투표 2567표가 개표 집계에 포함되지 않은 사실이 재검표 준비 과정에서 밝혀졌다. 이로 인해 공화당 후보의 승리로 발표됐던 선거 결과가 민주당 후보의 승리로 뒤집힐 가능성이 커…",
+   "src": "전자신문",
+   "date": "2026-12-04 10:31",
+   "url": "https://www.etnews.com/20261204000095"
+  },
+  {
+   "id": "adb0b89f2046",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "골프존그룹, 임직원 550명 참여 겨울철 나눔 봉사",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-04 10:31",
+   "url": "https://www.hankyung.com/article/202612049398i"
+  },
   {
    "id": "d882778e8ee3",
    "cat": "IT",
@@ -11,6 +51,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 10:25",
    "url": "https://zdnet.co.kr/view/?no=20261204102257"
+  },
+  {
+   "id": "87cccf2b0bf3",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "체육공단, '코리아 VC 어워즈 2026' 중소벤처기업부 장관상 수상",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-04 10:25",
+   "url": "https://www.hankyung.com/article/202612049352i"
   },
   {
    "id": "23e045611f40",
@@ -23,6 +73,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 10:24",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900141"
+  },
+  {
+   "id": "6fcd61e091ea",
+   "cat": "경제",
+   "tags": [],
+   "title": "레깅스 하나에 10만원 '운동복계 에르메스'가 무료 요가수업 하는 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 10:23",
+   "url": "https://www.hankyung.com/article/202612048836g"
   },
   {
    "id": "5411e87e22af",
@@ -403,6 +463,18 @@
    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOYV80MjlLWkxvRnJnRU5rdFF2dGhpa3NHLVZqdkxRbWpxeGpmdmtHbjNHWXVvaThHR0MtbGJkMERCSDJkYU9qalVsV1k0bmtwRDdaV1h3UWtXUXdDanNkMVRWYUhHUV9DWFMwc2hNTE5tdnZkTVdwb2plenliVlhsRmdVc0g0WEFkTXoxQ2ItWUE2Q3JZMUljdHBkZTJWbm05eGE1WnpiUFJwd3FYWDFBb3VuNFJjVTE1em1IVlZMSFd2Ukl3Rld0Z3NfYXh6OVRnLUFGanF6cGpKNDBQci1neUMzMGdiNUs0UFlhZ016UGRaLUFYcHJJUnV6eE9IVkppeW00S01YNFJId3hDNUdJNVlBNHF2T2I0QVlkdUYxVUl3THktYXd2VzJ6enp0R0QwNXhRTDl1NC13ejdpNmJkTDFzVlV3UHMwbU5wRThlX0xDRU5NcUdqWlRYcjA3dHRydmQtXzFvLU93YmV0Ymg5bXVGOUplZw?oc=5"
   },
   {
+   "id": "eb874d21a841",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "NYT “트럼프, 젠슨황 지지 철회 가능성 시사”",
+   "desc": "도널드 트럼프 미국 대통령이 3일(현지시간) 젠슨 황 엔비디아 최고경영자(CEO) 지지를 바꿀 수 있다고 시사해 주목된다. 미국 뉴욕타임스(NYT)에 따르면, 트럼프 대통령은 황 CEO의 미 연방 상원 은행위원회의…",
+   "src": "전자신문",
+   "date": "2026-12-04 09:40",
+   "url": "https://www.etnews.com/20261204000050"
+  },
+  {
    "id": "617d9c3e79c1",
    "cat": "업무",
    "tags": [],
@@ -511,6 +583,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 09:33",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtMk1QTS1pN0l1ZGt1NW5sYUpDTlRlNzgzdzVDWHV2c3JnRVRkVnZhaWdsa09TUnc4THhHbXprd3VaUnBZbTh2bm9mbEp1RnhyRVZF?oc=5"
+  },
+  {
+   "id": "480b47404464",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 美 반도체주 강세에 장 초반 5600 돌파",
+   "desc": "코스피가 장 초반 5600선을 돌파하며 7거래일 연속 상승을 시도하고 있다. 4일 한국거래소에 따르면 이날 코스피는 전장 대비 1.83% 상승한 5619.51에 장을 시작했다. 코스닥은 0.35% 오른 758.77에…",
+   "src": "전자신문",
+   "date": "2026-12-04 09:33",
+   "url": "https://www.etnews.com/20261204000044"
   },
   {
    "id": "998d9ed6b701",
