@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-04 14:00",
- "count": 2012,
+ "updated": "2026-12-04 14:15",
+ "count": 2018,
  "items": [
+  {
+   "id": "585681f62d46",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 14:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800331"
+  },
+  {
+   "id": "b8d5ed012780",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)극동유화 - 유상증자또는주식관련사채등의발행결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 14:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800333"
+  },
+  {
+   "id": "aec6334b16f9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL이앤씨 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 14:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800323"
+  },
+  {
+   "id": "b5d0ab33d013",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)NC - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 14:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800319"
+  },
   {
    "id": "d7377dbfdf38",
    "cat": "업무",
@@ -33,6 +81,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 13:57",
    "url": "https://zdnet.co.kr/view/?no=20261204135731"
+  },
+  {
+   "id": "e4d9412904e8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 관세전쟁 재점화 임박…한국 산업 이중고 우려 - 스페셜경제",
+   "desc": "미중 관세전쟁 재점화 임박…한국 산업 이중고 우려 스페셜경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 13:52",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFaUhEcTV2MzY2dVlzNGlUTVBPRThYaXlSc0RTUkprd1FOZjVVOGVVT1d6WTEzNnFERkpNcFVyZVgtOHgwWDlnZE94WXZhWkY2NWZ0blFxdGNOdktvaFV3MkNIV09oaFpNMDFIaA?oc=5"
   },
   {
    "id": "e8b536ddb415",
@@ -67,6 +127,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 13:45",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800293"
+  },
+  {
+   "id": "7052bcd4dd32",
+   "cat": "IT",
+   "tags": [],
+   "title": "파미셀, 3000만달러 수출의 탑 수상…김현수 대표 석탑산업훈장",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 13:43",
+   "url": "https://www.hankyung.com/article/202612049772i"
   },
   {
    "id": "96b4e11437ad",
@@ -255,7 +325,7 @@
    "cat": "일반",
    "tags": [],
    "title": "친한계 '인용 200% 확신'에…박정훈 “한동훈 가처분, 조용히 지켜볼 때”",
-   "desc": "친한(친한동훈)계 박정훈 국민의힘 의원은 4일 한동훈 무소속 의원의 제명 효력정지 가처분을 두고 “결과를 섣불리 예측하기보다는 재판부의 판단을 존중하겠다는 자세로 조용히 지켜보는 것이 필요한 시점”이라고 밝혔다. 같…",
+   "desc": "친한(친한동훈)계 박정훈 국민의힘 의원은 4일 한동훈 무소속 의원의 제명 효력정지 가처분을 두고 “결과를 섣불리 예측하기보다는 재판부의 판단을 존중하겠다는 자세로 조용히 지켜보는 것이 필요한 시점”이라고 밝혔다. 박…",
    "src": "전자신문",
    "date": "2026-12-04 13:11",
    "url": "https://www.etnews.com/20261204000183"
@@ -468,6 +538,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-04 12:24",
    "url": "https://www.hankyung.com/article/2026120496767"
+  },
+  {
+   "id": "4930214986fc",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI 메모리가 끌어올린 수출 1조달러…삼성전자 첫 '2000억불 탑'",
+   "desc": "인공지능(AI) 메모리 수요를 등에 업고 사상 처음 연간 수출 1조달러를 넘어선 뒤 맞은 첫 무역의 날, 정부가 '제품을 잘 파는 나라'를 넘어 '세계와 함께 성장하는 나라'로 무역 전략을 바꾸겠다고 밝혔다. 반도체…",
+   "src": "전자신문",
+   "date": "2026-12-04 12:16",
+   "url": "https://www.etnews.com/20261204000169"
   },
   {
    "id": "6b7eacc199d4",
@@ -20865,16 +20945,6 @@
    "src": "한국경제 스포츠",
    "date": "2026-11-27 17:11",
    "url": "https://www.hankyung.com/article/202611275142i"
-  },
-  {
-   "id": "abfd76e3e585",
-   "cat": "연예",
-   "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-11-27 14:00",
-   "url": "https://www.hankyung.com/article/202611274651H",
-   "tags": []
   }
  ]
 }
