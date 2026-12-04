@@ -90,6 +90,56 @@ try:
 except Exception as e:
     log.append(f"세계은행 실패: {e}")
 
+# 4) 코스피·코스닥 일별 종가 (2016년~) — 네이버 차트 → 실패 시 야후 파이낸스
+IDX_START = "2016-01-01"
+
+def naver_index(symbol):
+    xml = get(f"https://fchart.stock.naver.com/sise.nhn?symbol={symbol}&timeframe=day&count=3500&requestType=0", True).decode("euc-kr", "replace")
+    out = {}
+    for d in re.findall(r'data="([^"]+)"', xml):
+        p = d.split("|")
+        if len(p) >= 5 and re.fullmatch(r"\d{8}", p[0]):
+            out[f"{p[0][:4]}-{p[0][4:6]}-{p[0][6:8]}"] = round(float(p[4]), 2)
+    return out
+
+def yahoo_index(ticker):
+    p1 = int(dt.datetime(2016, 1, 1).timestamp())
+    p2 = int(dt.datetime.utcnow().timestamp()) + 86400
+    j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(ticker)}?period1={p1}&period2={p2}&interval=1d"))
+    r = j["chart"]["result"][0]
+    off = r["meta"].get("gmtoffset", 32400)
+    out = {}
+    for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]):
+        if c is not None:
+            out[dt.datetime.utcfromtimestamp(t + off).strftime("%Y-%m-%d")] = round(float(c), 2)
+    return out
+
+idx = {}
+for key, nsym, ysym, name in [("kospi", "KOSPI", "^KS11", "코스피"), ("kosdaq", "KOSDAQ", "^KQ11", "코스닥")]:
+    s, src = {}, ""
+    for fn, arg, label in [(naver_index, nsym, "네이버"), (yahoo_index, ysym, "야후")]:
+        try:
+            s = {d: v for d, v in fn(arg).items() if d >= IDX_START}
+            if len(s) > 1000:
+                src = label
+                break
+            log.append(f"{name} {label}: 데이터 부족({len(s)}일)")
+        except Exception as e:
+            log.append(f"{name} {label} 실패: {e}")
+    if not src:
+        continue
+    for d, v in s.items():
+        idx.setdefault(d, {})[key] = v
+    acc = {}
+    for d, v in s.items():
+        acc.setdefault(d[:7], []).append(v)
+    monthly["series"][key] = {"name": name, "unit": "pt", "data": {m: round(sum(v) / len(v), 2) for m, v in acc.items()}}
+    monthly["sources"][key] = f"{src} 일별 종가의 월평균"
+    log.append(f"{name}: {len(s)}일 ({src}, {min(s)}~{max(s)})")
+if idx:
+    (OUT / "index_daily.json").write_text(json.dumps({"note": "코스피·코스닥 일별 종가(pt). 2016년부터.", "source": "네이버 금융 차트(실패 시 야후 파이낸스)",
+        "updated": dt.datetime.utcnow().strftime("%Y-%m-%d"), "data": dict(sorted(idx.items()))}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
 monthly["updated"] = dt.datetime.utcnow().strftime("%Y-%m-%d")
 (OUT / "monthly.json").write_text(json.dumps(monthly, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print("\n".join(log))

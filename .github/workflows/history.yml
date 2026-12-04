@@ -2,7 +2,7 @@ name: 시세 과거 데이터 갱신
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 22 * * 0"   # 매주 월요일 07:17 (한국)
+    - cron: "17 22 * * 0-4"   # 평일 07:17 (한국), 브리핑 메일 전에 갱신
   push:
     paths: ["tools/history/backfill.py", ".github/workflows/history.yml"]
 permissions:
@@ -21,6 +21,7 @@ jobs:
           git config user.name "history-bot"
           git config user.email "history-bot@users.noreply.github.com"
           git add data/history/monthly.json data/history/fx_daily.json
+          [ -f data/history/index_daily.json ] && git add data/history/index_daily.json
           git diff --cached --quiet && exit 0
           git commit -m "시세 과거 데이터 갱신: $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

@@ -110,6 +110,15 @@ pre.pic{background:var(--card);border-radius:10px;padding:14px;font-size:13px;li
 .opt{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mute)}
 .opt label{display:inline-flex;gap:6px;align-items:center;min-height:32px}
 [hidden]{display:none!important}
+.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px;margin-top:8px}
+.mkc{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 16px 10px}
+.mkc .v{font:800 30px/1.1 "Libre Franklin",sans-serif;letter-spacing:-.01em}
+.mkc .up{color:light-dark(#c62828,#ff8a80)}.mkc .dn{color:light-dark(#1565c0,#82b1ff)}
+.mkc svg{width:100%;height:auto;display:block;margin-top:8px;touch-action:pan-y}
+.mkc .stat{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute);margin-top:6px}
+.rng{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 4px}
+.rng button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:600 14px inherit;cursor:pointer}
+.rng button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 </style>
 </head>
 <body>
@@ -266,7 +275,7 @@ function openSettings(){
 
 const CUR=["PCB가 뭘까","FPCB는 왜 휘어질까","경성·연성·경연성(RFPCB) 차이","층(레이어)이 많다는 건 무슨 뜻","비아(Via): 층과 층을 잇는 엘리베이터","동박과 회로 패턴","디스플레이 안에서 FPCB가 하는 일","커넥터와 B2B","FCCL","폴리이미드(PI) 필름","커버레이와 PSR","스티프너","금도금(ENIG)은 왜 할까","ACF와 본딩","EMI 차폐 필름","수동부품(MLCC, 저항)과 SMT 실장","DDI와 PMIC","노광·현상·에칭","드릴과 레이저 가공","적층(라미네이션)","수율이란","대표 불량(단선, 단락, 들뜸)","신뢰성 시험(굴곡, 고온고습)","4M 변경점 관리","AOI와 전기검사","PCB 단가는 어떻게 정해질까","취수(Array)와 원장","원자재 연동제(금·구리)","리드타임","멀티 소싱","NRE·금형비","북투빌(Book-to-Bill)","재고와 결품","세계 PCB 시장은 얼마나 클까","나라별 PCB 강자","FPCB 대표 업체들","소재 업체들(FCCL·동박·PI)","폴더블폰이 FPCB를 바꾼 방법","AI 서버가 PCB 업계를 흔드는 이유","PCB 공급 부족은 왜 생길까"];
 const PART=[[1,"기초"],[9,"부품·소재"],[18,"공정·품질"],[26,"구매·원가"],[34,"업계·업체"]];
-function nav(cur){return `<nav class="tabs" aria-label="메뉴"><a href="#" ${cur==="c"?'aria-current="page"':""}>업체</a><a href="#briefings" ${cur==="b"?'aria-current="page"':""}>브리핑 ${S.briefs.length?`<span class="note">&nbsp;${S.briefs.length}</span>`:""}</a><a href="#lessons" ${cur==="l"?'aria-current="page"':""}>상식 ${S.lessons.length?`<span class="note">&nbsp;${S.lessons.length}/40</span>`:""}</a><a href="#chat" ${cur==="q"?'aria-current="page"':""}>챗봇</a></nav>`;}
+function nav(cur){return `<nav class="tabs" aria-label="메뉴"><a href="#" ${cur==="c"?'aria-current="page"':""}>업체</a><a href="#briefings" ${cur==="b"?'aria-current="page"':""}>브리핑 ${S.briefs.length?`<span class="note">&nbsp;${S.briefs.length}</span>`:""}</a><a href="#market" ${cur==="m"?'aria-current="page"':""}>시세</a><a href="#lessons" ${cur==="l"?'aria-current="page"':""}>상식 ${S.lessons.length?`<span class="note">&nbsp;${S.lessons.length}/40</span>`:""}</a><a href="#chat" ${cur==="q"?'aria-current="page"':""}>챗봇</a></nav>`;}
 const link=(t,u)=>safe(u)?`<a href="${esc(u)}">${esc(t)}</a>`:esc(t);
 function related(id){
   const hits=[];for(const b of S.briefs)for(const sec of b.sections||[])for(const it of sec.items||[])if((it.companies||[]).includes(id))hits.push({b,it});
@@ -409,6 +418,59 @@ async function send(q){
   }
   C.busy=false;if(location.hash==="#chat")chatView();
 }
+const MK={data:null,err:"",range:10};
+async function loadMarket(){
+  if(MK.data||MK.err)return;
+  const ts=Date.now(),d={};
+  try{const r=await fetch("data/history/index_daily.json?ts="+ts);if(r.ok){const j=await r.json();Object.assign(d,j.data||{});MK.updated=j.updated;}}catch(e){}
+  try{const r=await fetch("data/history/daily.json?ts="+ts);if(r.ok){const j=await r.json();const prev=k=>{const t=new Date(k+"T00:00:00Z");do{t.setUTCDate(t.getUTCDate()-1);}while([0,6].includes(t.getUTCDay()));return t.toISOString().slice(0,10);};for(const [k0,v] of Object.entries(j.data||{})){const k=prev(k0),o={};if(v.kospi)o.kospi=v.kospi;if(v.kosdaq)o.kosdaq=v.kosdaq;if(Object.keys(o).length)d[k]={...(d[k]||{}),...o};}}}catch(e){}
+  if(Object.keys(d).length<30)MK.err="지수 과거 데이터를 아직 받는 중이에요. 평일 아침 7시 무렵 자동으로 채워져요.";
+  MK.data=Object.keys(d).sort().map(k=>({d:k,...d[k]}));
+}
+const fmt=v=>v.toLocaleString("ko-KR",{maximumFractionDigits:2,minimumFractionDigits:2});
+function mkChart(key,name){
+  const all=MK.data.filter(x=>x[key]!=null);if(!all.length)return `<div class="mkc"><h2>${name}</h2><div class="empty">데이터 없음</div></div>`;
+  const last=all[all.length-1],from=new Date(last.d);from.setFullYear(from.getFullYear()-MK.range);
+  const fs=from.toISOString().slice(0,10),pts=all.filter(x=>x.d>=fs);
+  const vs=pts.map(x=>x[key]),mn=Math.min(...vs),mx=Math.max(...vs),W=640,H=240,P=6;
+  const X=i=>P+i*(W-2*P)/Math.max(1,pts.length-1),Y=v=>P+(H-2*P)*(1-(v-mn)/((mx-mn)||1));
+  const path=pts.map((x,i)=>(i?"L":"M")+X(i).toFixed(1)+" "+Y(x[key]).toFixed(1)).join("");
+  const ch=(last[key]-pts[0][key])/pts[0][key]*100,cls=ch>=0?"up":"dn";
+  const iMx=vs.indexOf(mx),iMn=vs.indexOf(mn);
+  const yrs=[];let py="";pts.forEach((x,i)=>{const y=x.d.slice(0,4);if(y!==py){if(py&&(MK.range>1||true))yrs.push([i,y]);py=y;}});
+  const step=Math.ceil(yrs.length/6)||1;
+  return `<div class="mkc" data-k="${key}"><h2 style="margin:0 0 4px">${name}</h2>
+  <div class="v">${fmt(last[key])}</div><div class="note">${esc(last.d)} 종가 · <span class="${cls}"><b>${ch>=0?"+":""}${ch.toFixed(1)}%</b></span> (${MK.range}년 전 대비)</div>
+  <svg viewBox="0 0 ${W} ${H+26}" role="img" aria-label="${name} ${MK.range}년 추이">
+  ${yrs.filter((_,j)=>j%step===0).map(([i,y])=>`<line x1="${X(i)}" x2="${X(i)}" y1="${P}" y2="${H}" stroke="var(--rule)" stroke-width="1"/><text x="${X(i)+4}" y="${H+20}" font-size="17" fill="var(--mute)">${y}</text>`).join("")}
+  <path d="${path} L${X(pts.length-1)} ${H} L${X(0)} ${H}Z" fill="var(--ma)" opacity=".08"/>
+  <path d="${path}" fill="none" stroke="var(--ma)" stroke-width="1.8" stroke-linejoin="round"/>
+  <line class="hx" y1="${P}" y2="${H}" stroke="var(--ink)" stroke-width="1" opacity="0"/><circle class="hd" r="4" fill="var(--ma)" opacity="0"/>
+  <text class="ht" y="22" font-size="20" font-weight="600" fill="var(--ink)"></text>
+  <rect class="hit" x="0" y="0" width="${W}" height="${H}" fill="transparent"/></svg>
+  <div class="stat"><span>최고 ${fmt(mx)} (${pts[iMx].d})</span><span>최저 ${fmt(mn)} (${pts[iMn].d})</span></div></div>`;
+}
+async function market(){
+  app.innerHTML=`<section class="band"><div class="wrap">${nav("m")}<h1>시세</h1><p class="lede">코스피·코스닥 일별 종가 추이예요. 평일 아침 7시쯤 자동으로 갱신돼요.</p><div id="mkb"><div class="empty">불러오는 중이에요.</div></div></div></section>`;
+  await loadMarket();if(location.hash!=="#market")return;
+  const b=document.getElementById("mkb");
+  if(MK.err){b.innerHTML=`<div class="empty">${esc(MK.err)}</div>`;return;}
+  b.innerHTML=`<div class="rng" role="group" aria-label="기간">${[1,3,5,10].map(n=>`<button type="button" data-r="${n}" aria-pressed="${MK.range===n}">${n}년</button>`).join("")}</div>
+  <div class="mk">${mkChart("kospi","코스피")}${mkChart("kosdaq","코스닥")}</div><p class="note" style="margin-top:10px">출처: 네이버 금융 차트(일별 종가) · 최근 며칠은 아침 요약 시세로 보완</p>`;
+  b.querySelectorAll(".rng button").forEach(x=>x.addEventListener("click",()=>{MK.range=+x.dataset.r;market();}));
+  b.querySelectorAll(".mkc[data-k]").forEach(card=>{
+    const key=card.dataset.k,svg=card.querySelector("svg"),last=MK.data.filter(x=>x[key]!=null).slice(-1)[0];
+    const from=new Date(last.d);from.setFullYear(from.getFullYear()-MK.range);const pts=MK.data.filter(x=>x[key]!=null&&x.d>=from.toISOString().slice(0,10));
+    const vs=pts.map(x=>x[key]),mn=Math.min(...vs),mx=Math.max(...vs),W=640,H=240,P=6;
+    const hx=svg.querySelector(".hx"),hd=svg.querySelector(".hd"),ht=svg.querySelector(".ht");
+    const mv=e=>{const r=svg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W,i=Math.max(0,Math.min(pts.length-1,Math.round((x-P)/(W-2*P)*(pts.length-1))));
+      const px=P+i*(W-2*P)/Math.max(1,pts.length-1),py=P+(H-2*P)*(1-(vs[i]-mn)/((mx-mn)||1));
+      hx.setAttribute("x1",px);hx.setAttribute("x2",px);hx.setAttribute("opacity",".35");hd.setAttribute("cx",px);hd.setAttribute("cy",py);hd.setAttribute("opacity","1");
+      ht.textContent=pts[i].d+"  "+fmt(vs[i]);ht.setAttribute("x",px>W/2?px-8:px+8);ht.setAttribute("text-anchor",px>W/2?"end":"start");};
+    const out=()=>{hx.setAttribute("opacity","0");hd.setAttribute("opacity","0");ht.textContent="";};
+    svg.querySelector(".hit").addEventListener("pointermove",mv);svg.querySelector(".hit").addEventListener("pointerleave",out);
+  });
+}
 function render(){
   const h=location.hash.replace(/^#/,"");
   if(h.startsWith("c-"))detail(h.slice(2));
@@ -417,6 +479,7 @@ function render(){
   else if(h==="lessons")lessons();
   else if(h.startsWith("lesson-"))lesson(+h.slice(7));
   else if(h==="chat")chatView();
+  else if(h==="market")market();
   else home();
 }
 window.addEventListener("hashchange",()=>{render();window.scrollTo(0,0);});
