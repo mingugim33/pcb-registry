@@ -1,7 +1,49 @@
 {
  "month": "2026-12",
- "count": 1984,
+ "count": 1996,
  "items": [
+  {
+   "id": "ef151b04174a",
+   "cat": "업무",
+   "tags": [],
+   "title": "라이드플럭스, E2E 자율주행 국가 핵심과제 주관기관 선정",
+   "desc": "자율주행 AI 소프트웨어 기업 라이드플럭스가 과학기술정보통신부·전남광주통합특별시·정보통신산업진흥원(NIPA)·인공지능산업융합사업단(AICA) 등이 공동 추진하는 'AX실증밸리조성(R&D)' 사업의 자율주행 핵심과제인…",
+   "src": "디일렉",
+   "date": "2026-12-04 14:38",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66381"
+  },
+  {
+   "id": "c716ead4fd8c",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 '법 앞에 평등' 넥타이 꺼냈다…\"법원 전례없는 도전 직면\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 14:36",
+   "url": "https://www.hankyung.com/article/2026120499097"
+  },
+  {
+   "id": "7880af6f7c40",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)원포유 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 14:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000247"
+  },
+  {
+   "id": "f2ee9320c157",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국, 태양전지·모듈 최저수입가격제 시행…한국산도 대상 - 포커스타임즈",
+   "desc": "미국, 태양전지·모듈 최저수입가격제 시행…한국산도 대상 포커스타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uRFBwb0VneHdZYk9heXltYXlnRXllY3Rtdm1fWFFIMmV3ZDA0WHg3ckt6Z1RHcV8zc2hYQnVjdWlyXzRBcm5LRDc5X2w0VEhvb0x6cWJwREU?oc=5"
+  },
   {
    "id": "840fa90335ba",
    "cat": "IT",
@@ -67,6 +109,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261204135048"
   },
   {
+   "id": "3180c7ad3ad3",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "뤼튼, IPO 주관사단에 모간스탠리 합류…해외 투자자 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 14:20",
+   "url": "https://www.hankyung.com/article/202612049911i"
+  },
+  {
+   "id": "7867cab44af3",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 \"어떠한 시련 속에서도 본연의 사명 다해야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 14:20",
+   "url": "https://www.hankyung.com/article/202612049860i"
+  },
+  {
    "id": "c65aa1b94963",
    "cat": "업무",
    "tags": [
@@ -77,6 +141,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 14:17",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41M05GT3IxTGxRQXA2TEFheWFOMDA4cEd5YmhaNFhCdlViX0hZOE5hOUk3dkU3SGNTLWxYaV8zZ3QxNVJnbkZuX3JoeW9qWHhtQUhhRElRaGxBZi1KT0J3MTdfTDF3TlZybTluOVJtSjltMFF0Qk1zdU5pWEo?oc=5"
+  },
+  {
+   "id": "6d9209076f64",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"그냥 마운자로 맞을래요\" 돌변하자…직격탄 맞은 업계 [이슈+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 14:16",
+   "url": "https://www.hankyung.com/article/202612049180g"
   },
   {
    "id": "585681f62d46",
@@ -91,6 +165,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800331"
   },
   {
+   "id": "c7fdf872c130",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 조희대 \"법원 중심 잃으면 법치주의 흔들려…시련에도 사명 다해야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 14:15",
+   "url": "https://www.hankyung.com/article/2026120498907"
+  },
+  {
    "id": "fff75fb816a2",
    "cat": "IT",
    "tags": [],
@@ -99,6 +183,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 14:14",
    "url": "https://zdnet.co.kr/view/?no=20261204105507"
+  },
+  {
+   "id": "113acee2d17c",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 조희대 \"법원 전례없는 변화·도전 직면\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 14:13",
+   "url": "https://www.hankyung.com/article/2026120498867"
   },
   {
    "id": "b8d5ed012780",
@@ -131,6 +225,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 14:10",
    "url": "https://zdnet.co.kr/view/?no=20261204141002"
+  },
+  {
+   "id": "505468fd5002",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "수출 6배 뛰었다…삼성 손잡은 '이곳' 대박 났다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 14:10",
+   "url": "https://www.hankyung.com/article/202612049877i"
   },
   {
    "id": "aec6334b16f9",
@@ -175,6 +281,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 14:08",
    "url": "https://zdnet.co.kr/view/?no=20261204140828"
+  },
+  {
+   "id": "6c299de64fc8",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 전국 법원장 회의 시작…'조희대 탄핵 규탄' 입장 낼까",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 14:05",
+   "url": "https://www.hankyung.com/article/2026120498527"
   },
   {
    "id": "d7377dbfdf38",
@@ -273,6 +389,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 13:40",
    "url": "https://www.hankyung.com/article/2026120497796"
+  },
+  {
+   "id": "f0ecff0ae41a",
+   "cat": "사회",
+   "tags": [],
+   "title": "日 관광지서 \"하나! 둘!\" 외친 한국인들…환호 쏟아진 이유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 13:40",
+   "url": "https://www.hankyung.com/article/2026120497407"
   },
   {
    "id": "df1ce51a025a",
