@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-04 13:30",
- "count": 1989,
+ "updated": "2026-12-04 13:45",
+ "count": 2002,
  "items": [
+  {
+   "id": "e7899778f5f1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동아지질 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 13:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800293"
+  },
+  {
+   "id": "5c9753f75612",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 13:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800252"
+  },
+  {
+   "id": "b75d69271f57",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 13:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800250"
+  },
+  {
+   "id": "404a03cb6ffa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)씨티알모빌리티 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 13:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000185"
+  },
   {
    "id": "adee737f78b5",
    "cat": "공시",
@@ -13,6 +61,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 13:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900268"
+  },
+  {
+   "id": "2f7d3603c8f2",
+   "cat": "경제",
+   "tags": [],
+   "title": "농업보험, 농가 생존을 넘어 식량안보의 핵심으로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 13:28",
+   "url": "https://www.hankyung.com/article/202612024779i"
   },
   {
    "id": "739fdb42fd0e",
@@ -55,6 +113,58 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 13:22",
    "url": "https://zdnet.co.kr/view/?no=20261204132218"
+  },
+  {
+   "id": "fb46747a3ebe",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "“암호 교체 서둘러라” 경고에…팔로알토·센티넬원 급등 [오기자의 미주ㅊㅊ]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 13:21",
+   "url": "https://www.hankyung.com/article/202612049720i"
+  },
+  {
+   "id": "98668f9e1319",
+   "cat": "경제",
+   "tags": [],
+   "title": "인터넷 암호 바꾸면 누가 돈 벌까…방화벽부터 서버 칩까지 [오기자의 미주ㅊㅊ+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 13:21",
+   "url": "https://www.hankyung.com/article/202612049729i"
+  },
+  {
+   "id": "d53a62c9fbfb",
+   "cat": "일반",
+   "tags": [],
+   "title": "“피임약 먹으면 불임” 돈 받고 가짜뉴스 퍼뜨렸다…美 업체에 고용된 10대들",
+   "desc": "미국의 한 업체가 10대 인플루언서들에게 돈을 주고 경구피임약에 관한 허위 정보를 사회관계망서비스(SNS)에 유포하도록 한 사실이 드러났다. 의료 전문가들은 온라인상에서 확산하는 피임 관련 가짜뉴스가 영국의 청소년…",
+   "src": "전자신문",
+   "date": "2026-12-04 13:15",
+   "url": "https://www.etnews.com/20261203000186"
+  },
+  {
+   "id": "ba052632995f",
+   "cat": "경제",
+   "tags": [],
+   "title": "가축 도축 없이 햄 만든다…세상에 없던 돼지고기 등장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 13:14",
+   "url": "https://www.hankyung.com/article/202612049641i"
+  },
+  {
+   "id": "8a0e6b3a7a34",
+   "cat": "일반",
+   "tags": [],
+   "title": "친한계 '인용 200% 확신'에…박정훈 “한동훈 가처분, 조용히 지켜볼 때”",
+   "desc": "친한(친한동훈)계 박정훈 국민의힘 의원은 4일 한동훈 무소속 의원의 제명 효력정지 가처분을 두고 “결과를 섣불리 예측하기보다는 재판부의 판단을 존중하겠다는 자세로 조용히 지켜보는 것이 필요한 시점”이라고 밝혔다. 같…",
+   "src": "전자신문",
+   "date": "2026-12-04 13:11",
+   "url": "https://www.etnews.com/20261204000183"
   },
   {
    "id": "48820bf5c5c4",
@@ -211,6 +321,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261204110907"
   },
   {
+   "id": "672bb8c42bd2",
+   "cat": "사회",
+   "tags": [],
+   "title": "국립고궁박물관, '만국박람회 세계 앞에 선 조선과 대한제국' 특별전",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 12:35",
+   "url": "https://www.hankyung.com/article/202612049691i"
+  },
+  {
    "id": "5a4d0bb230e6",
    "cat": "국제",
    "tags": [
@@ -224,10 +344,20 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fWVFKdERWV2U0UWFmQUtvV2k4WlZTUHpMM09PSWVuY0hoNGdpdFZuWnMxMTdid1FReHRjRWxTdmo5MVZuN25XdTAwb0gtYjBfX25Ra1VIMEZ3cGdWR3lRM0JLVU5GZEVaMTUtWkh3?oc=5"
   },
   {
+   "id": "3040d291c9f8",
+   "cat": "업무",
+   "tags": [],
+   "title": "지상 360㎞에 반도체·신약 실험실…中, 민간 우주정거장 선점 나서 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 12:29",
+   "url": "https://www.hankyung.com/article/202612049687i"
+  },
+  {
    "id": "07a3325d151f",
    "cat": "사회",
    "tags": [],
-   "title": "시 보내고 원망까지…세종 흉기난동범, 2년간 49회 스토킹",
+   "title": "\"애초에 마음 주게 행동 말았어야지\"…세종 흉기난동범 '소름'",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-04 12:24",
@@ -385,7 +515,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "젠슨 황은 퇴장해야 한다[이번주 WSJ]",
+   "title": "젠슨 황은 퇴장해야 한다 [이번주 WSJ]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-04 11:42",
@@ -459,7 +589,7 @@
    "id": "fe8d79c7e4e6",
    "cat": "국제",
    "tags": [],
-   "title": "5300만원짜리가 260만원에…페북 장터에 뜬 황당 매물",
+   "title": "\"260만원 벌려다 벌금 3억 낼 판\"…페북 장터에 뜬 황당 매물",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-04 11:35",
@@ -557,7 +687,7 @@
    "id": "e7a376479fae",
    "cat": "국제",
    "tags": [],
-   "title": "미국의 대규모 부의 이동[이번주 WSJ]",
+   "title": "미국의 대규모 부의 이동 [이번주 WSJ]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-04 11:27",
@@ -601,7 +731,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "워런 버핏은 나를 투자자로 만들었다[이번주 WSJ]",
+   "title": "워런 버핏은 나를 투자자로 만들었다 [이번주 WSJ]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-04 11:20",
@@ -10997,6 +11127,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-03 08:17",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSWN6Y0VtSWoxNXFuY3hrN3JRcldGdkUxMkRqOFB3RFhxTHNHWFRWbU1nZG9DWGNvc2xPOWxMaFNQZDlDOHRjaXBzel9makdheUg1RDIwaG9Ed3NORWJxYTNKck5odEZ4NHZfZ3hiTDAzTHJyejFrTHFPMWZuaDUyRg?oc=5"
+  },
+  {
+   "id": "337c65adaf92",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "캐나다 \"트럼프 車관세 50% 진지하게 본다\"…G20 담판 주목 - 마켓인",
+   "desc": "캐나다 \"트럼프 車관세 50% 진지하게 본다\"…G20 담판 주목 마켓인",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-03 08:17",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qTDBHUHNTWnhySWlITkVKZTB0aVJiUURCZVZObW1pR2pVdFBDODJyd2FLZmt3OUlxN2lwVWs4UHhoSWd5YkwwZVhiVllPNFBwcFh4ODlqVG5lZHlERy1YcVk0SW40YXg1aEs5SWZSLWtsWG8?oc=5"
   },
   {
    "id": "7ee254f285c5",
