@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 1794,
+ "count": 1800,
  "items": [
+  {
+   "id": "a1c10d063d54",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 법원, 서울버스 기사 1명당 평균 2776만원 추가 지급 판결",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 10:11",
+   "url": "https://www.hankyung.com/article/2026120493057"
+  },
+  {
+   "id": "8b2d6a4e4cfb",
+   "cat": "사회",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[속보] 서울버스 통상임금 '월 209시간' 인정…주휴수당 청구는 기각",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 10:00",
+   "url": "https://www.hankyung.com/article/202612049255i"
+  },
   {
    "id": "19b349e0bf36",
    "cat": "IT",
@@ -95,6 +117,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261204092551"
   },
   {
+   "id": "295664e0db16",
+   "cat": "사회",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[속보] 서울버스 통상임금 첫 판결…기사들 일부 승소",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 09:49",
+   "url": "https://www.hankyung.com/article/2026120491977"
+  },
+  {
    "id": "3d00df08087b",
    "cat": "IT",
    "tags": [],
@@ -115,6 +149,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261204094605"
   },
   {
+   "id": "683128365b2e",
+   "cat": "사회",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[속보] 서울버스 통상임금 '209시간' 인정…주휴수당 청구는 기각",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 09:44",
+   "url": "https://www.hankyung.com/article/2026120491757"
+  },
+  {
    "id": "433e5ca0a4fb",
    "cat": "공시",
    "tags": [
@@ -125,6 +171,18 @@
    "src": "DART 공시",
    "date": "2026-12-04 09:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800112"
+  },
+  {
+   "id": "6fe5038bb52d",
+   "cat": "사회",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[속보] 서울버스 통상임금 첫 판결…우신버스 기사들 일부 승소",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 09:41",
+   "url": "https://www.hankyung.com/article/2026120491627"
   },
   {
    "id": "42387da08c95",
@@ -295,6 +353,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 09:21",
    "url": "https://www.hankyung.com/article/2026120490466"
+  },
+  {
+   "id": "67938bfc5826",
+   "cat": "사회",
+   "tags": [],
+   "title": "BTS 진, 생일 맞아 기부 또 기부…\"뜻깊은 일에 동참하고파\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 09:20",
+   "url": "https://www.hankyung.com/article/2026120489667"
   },
   {
    "id": "99e256a3f776",
