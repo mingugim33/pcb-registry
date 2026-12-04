@@ -1,7 +1,49 @@
 {
  "month": "2026-12",
- "count": 1926,
+ "count": 1935,
  "items": [
+  {
+   "id": "d79e996876af",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)아센디오 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 13:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800247"
+  },
+  {
+   "id": "022b330c6db9",
+   "cat": "업무",
+   "tags": [],
+   "title": "남형기 LG이노텍 사업담당, 무역의 날 산업포장 수훈",
+   "desc": "LG이노텍은 남형기 LG이노텍 모빌리티솔루션사업부 CS(Connectivity Solution)사업담당이 한국무역협회 주최 제63회 무역의 날 기념식에서 산업포장을 수상했다고 4일 밝혔다.무역의 날 기념식은 한국무역…",
+   "src": "디일렉",
+   "date": "2026-12-04 13:03",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66358"
+  },
+  {
+   "id": "df8d9e93a223",
+   "cat": "업무",
+   "tags": [],
+   "title": "강태욱 LG디스플레이 상무, '무역의 날' 철탑산업훈장",
+   "desc": "LG디스플레이 강태욱 상무가 프리미엄 디스플레이 수출 확대에 기여한 공로로 철탑산업훈장을 받았다.LG디스플레이는 강 상무가 4일 서울 코엑스에서 열린 '제63회 무역의 날' 기념식에서 철탑산업훈장을 수훈했다고 밝혔다…",
+   "src": "디일렉",
+   "date": "2026-12-04 13:03",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66364"
+  },
+  {
+   "id": "b4d8b6536448",
+   "cat": "업무",
+   "tags": [],
+   "title": "시높시스, 엔비디아 AI로 칩 검증 토큰 효율 11배 향상",
+   "desc": "시높시스가 엔비디아와 인공지능(AI)을 활용한 반도체 설계·검증과 시뮬레이션 기술 협력을 확대하고 있다. 엔비디아 '네모트론' 모델을 사후 학습해 칩 검증 작업에 적용한 결과 프런티어 모델 대비 토큰 효율을 11배…",
+   "src": "디일렉",
+   "date": "2026-12-04 13:02",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66357"
+  },
   {
    "id": "52528ede5e14",
    "cat": "업무",
@@ -11,6 +53,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 13:00",
    "url": "https://zdnet.co.kr/view/?no=20261204083135"
+  },
+  {
+   "id": "ab4fad974fe6",
+   "cat": "업무",
+   "tags": [],
+   "title": "신도기연, '30년 업력' 최영대 부사장과 이재환 전무 영입",
+   "desc": "신도기연이 디스플레이 장비 사업 경쟁력 강화와 신성장 사업 확대를 위한 전문 인력을 영입했다.신도기연은 한국디스플레이산업협회 전무 출신 최영대 부사장과 삼성전자 상무 출신 이재환 전무를 선임했다고 4일 밝혔다. 회사…",
+   "src": "디일렉",
+   "date": "2026-12-04 13:00",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66356"
+  },
+  {
+   "id": "9e151b635cfb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "바커케미칼코리아, 산학연과 첨단산업 연구개발 협력 강화",
+   "desc": "바커케미칼코리아가 정부와 국내 산학연 기관과의 기술협력을 활성화하고 첨단산업 분야의 연구개발 협력을 강화한다고 4일 밝혔다.바커케미칼코리아는 지난 2일 산업통상부, 한국산업기술기획평가원(KEIT), 외국기업협회, 과…",
+   "src": "디일렉",
+   "date": "2026-12-04 13:00",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66355"
   },
   {
    "id": "e2cbe2c521b2",
@@ -117,6 +181,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 12:11",
    "url": "https://zdnet.co.kr/view/?no=20261204101055"
+  },
+  {
+   "id": "01e0be7d7614",
+   "cat": "IT",
+   "tags": [],
+   "title": "美 박물관에 잠들었던 조선 의장기…'롤' 게임사가 되살렸다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 12:10",
+   "url": "https://www.hankyung.com/article/202612049677i"
   },
   {
    "id": "53c9862b0e74",
@@ -2813,6 +2887,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 05:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40OFpsOG9iWDBlT1BzLWw0R0hwUGdfeHM1VUxnUE9KMW5MTkJHS29VMkZfUmRNVTVBZC0xcUhiZk1hUDZhOE9hYzdHNzRPUkNlR1NPeDFFU0pSWlU0eWpVd1JpUW1wRXFEY3c?oc=5"
+  },
+  {
+   "id": "11cee81b0905",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[이슈] 반덤핑관세 물어도 국산보다 저렴한 중국산…석도강판업계 울리는 한 자릿수 관세율 - 철강금속신문",
+   "desc": "[이슈] 반덤핑관세 물어도 국산보다 저렴한 중국산…석도강판업계 울리는 한 자릿수 관세율 철강금속신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 05:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTURaV1Y0dUhCVlU3cF9BdzBOTkcyTzNTdEJxQ1RTNUI4UXhudkdUeGtudXg0MEFuSVBwLTJqTWFmZTI5V2VsWExxdlFqX3ZHb2wtV1BUUlM5ckhzNUdNS2JaN05uYkY1?oc=5"
   },
   {
    "id": "930842eafa30",
@@ -7258,6 +7344,19 @@
    "src": "DART 공시",
    "date": "2026-12-03 14:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000213"
+  },
+  {
+   "id": "e550b70eb5ae",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "젠슨 황, 수출규제 책임자로 법무총괄 지목…美 의회 증언 대조 - 서울이코노미뉴스",
+   "desc": "젠슨 황, 수출규제 책임자로 법무총괄 지목…美 의회 증언 대조 서울이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-03 14:31",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iel8wVTZheWw1d0szMEw4eENiTUVETlZ3cURreTJFZWo4UlVWN0hQaVh5OUo0S0pmVTBZZjd5MGpOaFZoaGdtNkxIZDRwa2FzbGljNV9ILU5GUmVOVlRybnAyNVhQTkxER1FmUWl3?oc=5"
   },
   {
    "id": "6be989f3914c",
