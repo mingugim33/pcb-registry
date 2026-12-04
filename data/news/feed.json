@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-04 23:15",
- "count": 2384,
+ "updated": "2026-12-04 23:30",
+ "count": 2383,
  "items": [
+  {
+   "id": "1ff3e53f33fc",
+   "cat": "IT",
+   "tags": [],
+   "title": "EY 설문조사: 연결된 AI 에이전트 통제 체인을 갖춘 조직에서 비용 절감과 성장 재투자 보고 가능성 높아",
+   "desc": "[지디넷코리아] 조사 대상 조직 10곳 중 4곳 이상(41%)이 AI 에이전트에 중대한 비즈니스 의사결정 또는 승인 허용 거의 모든 조직(99%)이 지난 1년간 개입이나 시정 조치가 필요한 AI 에이전트 문제 또는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 23:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204231003"
+  },
   {
    "id": "d47d0b910a18",
    "cat": "일반",
@@ -23,6 +33,16 @@
    "src": "디일렉",
    "date": "2026-12-04 22:37",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66369"
+  },
+  {
+   "id": "b8831681ae9b",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] 美 11월 고용 6000명 줄었다…'예상치 크게 하회'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 22:35",
+   "url": "https://www.hankyung.com/article/2026120408737"
   },
   {
    "id": "25c6c8ca64ec",
@@ -24798,36 +24818,6 @@
    "src": "한국경제 연예",
    "date": "2026-11-28 15:01",
    "url": "https://www.hankyung.com/article/2026112860637",
-   "tags": []
-  },
-  {
-   "id": "6e3183978787",
-   "cat": "연예",
-   "title": "HK직캠|조인성-음문석, '멋짐 뽐내며 등장'",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-11-27 23:19",
-   "url": "https://www.hankyung.com/article/202611275679H",
-   "tags": []
-  },
-  {
-   "id": "9ced98e80e92",
-   "cat": "연예",
-   "title": "HK직캠|조이현, '감탄을 부르는 우아한 자태'",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-11-27 23:17",
-   "url": "https://www.hankyung.com/article/202611275678H",
-   "tags": []
-  },
-  {
-   "id": "645bd9385fd2",
-   "cat": "연예",
-   "title": "HK직캠|전미도, '단아한 미모에 눈길'",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-11-27 23:15",
-   "url": "https://www.hankyung.com/article/202611275677H",
    "tags": []
   }
  ]
