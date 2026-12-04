@@ -1,7 +1,79 @@
 {
  "month": "2026-12",
- "count": 2200,
+ "count": 2227,
  "items": [
+  {
+   "id": "ba68436ee4d1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KB제29호스팩 - 기타시장안내(관리종목지정우려종목)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900848"
+  },
+  {
+   "id": "de338e6794ad",
+   "cat": "경제",
+   "tags": [],
+   "title": "1억弗에서 1조弗까지 62년…삼전닉스 '수출 금자탑' 세웠다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:42",
+   "url": "https://www.hankyung.com/article/2026120406071"
+  },
+  {
+   "id": "184120f86374",
+   "cat": "경제",
+   "tags": [],
+   "title": "SK온, 中 창저우 법인 매각…옌청공장서 배터리 생산 집중",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:38",
+   "url": "https://www.hankyung.com/article/2026120405791"
+  },
+  {
+   "id": "1f29fc313ce7",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"뱅크 사라지고 뱅킹만 남을 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:38",
+   "url": "https://www.hankyung.com/article/2026120405801"
+  },
+  {
+   "id": "7b72ad09e334",
+   "cat": "경제",
+   "tags": [],
+   "title": "한화시스템, 초소형 군집위성 개발한다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:38",
+   "url": "https://www.hankyung.com/article/2026120405811"
+  },
+  {
+   "id": "195cbfca41fd",
+   "cat": "경제",
+   "tags": [],
+   "title": "모셔널, 美서 무인 로보택시 상용서비스",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:37",
+   "url": "https://www.hankyung.com/article/2026120405781"
+  },
+  {
+   "id": "5fe5f0be682a",
+   "cat": "경제",
+   "tags": [],
+   "title": "SK해운, 사명 변경…'K-LNG'로 새출발",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:37",
+   "url": "https://www.hankyung.com/article/2026120405751"
+  },
   {
    "id": "c63f65f89655",
    "cat": "공시",
@@ -15,6 +87,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900828"
   },
   {
+   "id": "1ff3e9188d26",
+   "cat": "업무",
+   "tags": [],
+   "title": "숲, 버추얼 스트리머 IP 키운다…내년 오디션 프로그램도 고려",
+   "desc": "스트리밍 플랫폼 숲(SOOP)이 버추얼 스트리머 사업을 확대한다. 신규 스트리머를 발굴하는 오디션 프로그램부터 게임 제작 참여까지 전방위 지원이다. 일부 스트리머의 이탈과 활동 감소로 플랫폼 매출이 줄어든 가운데 숲…",
+   "src": "디일렉",
+   "date": "2026-12-04 17:31",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66406"
+  },
+  {
+   "id": "72985c465fce",
+   "cat": "경제",
+   "tags": [],
+   "title": "한·캐나다 합작 영화 '자국작품' 인정…K콘텐츠 북미 판로 확대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:31",
+   "url": "https://www.hankyung.com/article/202612040377i"
+  },
+  {
+   "id": "226cc47ca9a6",
+   "cat": "IT",
+   "tags": [],
+   "title": "토스 vs 네이버, 얼굴결제 이어 뉴스도 '격돌'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 17:29",
+   "url": "https://www.hankyung.com/article/2026120405261"
+  },
+  {
    "id": "ab6eadd04c27",
    "cat": "공시",
    "tags": [
@@ -25,6 +127,109 @@
    "src": "DART 공시",
    "date": "2026-12-04 17:28",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000631"
+  },
+  {
+   "id": "5f6febaa5607",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT, 임원 규모 25% 감축…AX사업본부는 확대 재편",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 17:28",
+   "url": "https://www.hankyung.com/article/2026120405271"
+  },
+  {
+   "id": "557b245698b3",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"서브컬처 팬 잡아라\"…게임사들, AGF 총출동",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 17:28",
+   "url": "https://www.hankyung.com/article/2026120405251"
+  },
+  {
+   "id": "29eb5cf213fc",
+   "cat": "IT",
+   "tags": [],
+   "title": "구글, '제미나이 4 라이브' 공개",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 17:27",
+   "url": "https://www.hankyung.com/article/2026120405231"
+  },
+  {
+   "id": "a534042c0c57",
+   "cat": "IT",
+   "tags": [],
+   "title": "'자율주행 AI' 라이드플럭스, 380억 국가 R&D 과제 총괄",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 17:27",
+   "url": "https://www.hankyung.com/article/2026120405241"
+  },
+  {
+   "id": "bae16f18ee0a",
+   "cat": "경제",
+   "tags": [],
+   "title": "비대면진료 코앞인데…해킹 공격 손놓은 정부",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:27",
+   "url": "https://www.hankyung.com/article/2026120405081"
+  },
+  {
+   "id": "d3af8e678eca",
+   "cat": "경제",
+   "tags": [],
+   "title": "K뷰티 열풍에…수출길 뚫는 유통사도 급성장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:26",
+   "url": "https://www.hankyung.com/article/2026120404871"
+  },
+  {
+   "id": "0c1dc4143b5e",
+   "cat": "경제",
+   "tags": [],
+   "title": "도축 없이 고기 만드는 배양육…대상·롯데·서울대, 국산화 성공",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:26",
+   "url": "https://www.hankyung.com/article/2026120404791"
+  },
+  {
+   "id": "bba11c49872b",
+   "cat": "국제",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "엔비디아 CEO 젠슨 황, 수출통제·보안 질문에 모른다 반복…미 의회 비판 고조 - 앱스토리",
+   "desc": "엔비디아 CEO 젠슨 황, 수출통제·보안 질문에 모른다 반복…미 의회 비판 고조 앱스토리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 17:26",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56LTdsWmR2RWMxVFEwSmNaWGpualFaQ2lIblNia2JWcDBESmVsS3ZIdllUZ3UwZnZjSDBXcWR2YnNRYXNBRHlvVEQ2dHlQbFk?oc=5"
+  },
+  {
+   "id": "e50b40c1be67",
+   "cat": "경제",
+   "tags": [],
+   "title": "매달 새 팝업 여는 이마트24, 이번엔 닌텐도스위치 '피크민'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:25",
+   "url": "https://www.hankyung.com/article/2026120404861"
+  },
+  {
+   "id": "357d61662ad9",
+   "cat": "경제",
+   "tags": [],
+   "title": "쿠팡이츠, 3년 만에 배달비 인상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:24",
+   "url": "https://www.hankyung.com/article/2026120404841"
   },
   {
    "id": "efda2e17a25b",
@@ -47,6 +252,26 @@
    "src": "DART 공시",
    "date": "2026-12-04 17:23",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800785"
+  },
+  {
+   "id": "490df0f5e121",
+   "cat": "IT",
+   "tags": [],
+   "title": "휴젤 관계사 아크로스, '5000만불 수출의 탑' 수상",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 17:22",
+   "url": "https://www.hankyung.com/article/202612040499i"
+  },
+  {
+   "id": "8f770d2d577c",
+   "cat": "경제",
+   "tags": [],
+   "title": "전세계 억만장자 3천명 돌파…부를 싹쓸이한 '이곳'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:19",
+   "url": "https://www.hankyung.com/article/2026120404377"
   },
   {
    "id": "efe81cf28085",
@@ -89,6 +314,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 17:10",
    "url": "https://zdnet.co.kr/view/?no=20261204171002"
+  },
+  {
+   "id": "38afe1b6aab8",
+   "cat": "경제",
+   "tags": [],
+   "title": "비대면진료 3주 앞인데…규제 완화 목소리만 높고 보안은 '깜깜'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:10",
+   "url": "https://www.hankyung.com/article/202612040242i"
   },
   {
    "id": "2eb5a12dac28",
@@ -247,6 +482,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 16:53",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000567"
+  },
+  {
+   "id": "152555fc46d4",
+   "cat": "경제",
+   "tags": [],
+   "title": "인터엑스, 공장 전체를 AI로 묶는다…자율제조 플랫폼 앞세워 코스닥 상장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 16:53",
+   "url": "https://www.hankyung.com/article/202612040406i"
   },
   {
    "id": "6e7644465d31",
@@ -2256,6 +2501,16 @@
    "url": "https://www.hankyung.com/article/202612049875i"
   },
   {
+   "id": "28b40dc5d745",
+   "cat": "일반",
+   "tags": [],
+   "title": "당정, 청년고용·창업지원 확대…“실패해도 재도전하는 생태계 조성”",
+   "desc": "더불어민주당과 정부가 청년 일자리 지원을 고용 중심에서 창업까지 확대하고, 실패하더라도 재도전할 수 있는 창업 생태계 조성에 나선다. 민간 채용 연계 인턴십과 청년 인재 양성 프로그램을 확대하고 정책 대출 등 금융…",
+   "src": "전자신문",
+   "date": "2026-12-04 14:12",
+   "url": "https://www.etnews.com/20261204000223"
+  },
+  {
    "id": "b8d5ed012780",
    "cat": "공시",
    "tags": [
@@ -3698,6 +3953,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-04 10:42",
    "url": "https://www.hankyung.com/article/202612049404g"
+  },
+  {
+   "id": "7581748db653",
+   "cat": "일반",
+   "tags": [],
+   "title": "모셔널, 美 라스베이거스서 로보택시 상업 운행 개시",
+   "desc": "현대차그룹의 자율주행 합작법인 모셔널(Motional)이 미국 라스베이거스에서 완전 무인 자율주행 로보택시 상용 서비스를 시작했다. 모셔널은 2일(현지시간) 승차 공유업체 우버와 현대차 아이오닉 5 기반 로보택시 서…",
+   "src": "전자신문",
+   "date": "2026-12-04 10:42",
+   "url": "https://www.etnews.com/20261204000111"
   },
   {
    "id": "35459d3e96c6",
@@ -11399,6 +11664,18 @@
    "src": "DART 공시",
    "date": "2026-12-03 11:43",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203800227"
+  },
+  {
+   "id": "96fa8c34fa76",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[단독] 한화큐셀·OCI홀딩스, 美 관세 면제 구체화…북미 사업확대 기회 잡나 - 토요경제",
+   "desc": "[단독] 한화큐셀·OCI홀딩스, 美 관세 면제 구체화…북미 사업확대 기회 잡나 토요경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-03 11:43",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yakdSMGxfRGZTWjZjcW5oaHZKWmo4eDExX2owTWl5SF9uR0FoZm0tYjhUNUU2UEd4SXN4NFhtd1kwOWotaHNLTEpoMmFQcXdxOXFWTElXck94akpEVTdjUtIBb0FVX3lxTFBlMVZkYUltUThzLWZpTFlKX0R5T0lleGtENnFXSElWWVkwaDJ4Rk5KSTlxelhfYTU4UzZZY2pxYnNicXlCN2RQYTJlLVlQeVJEQUIzTTY0SWRnRmd2WVFJU0J3eHdycUI4bHdrWElRWQ?oc=5"
   },
   {
    "id": "64d0b7d2bcf9",
