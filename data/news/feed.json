@@ -1,7 +1,77 @@
 {
- "updated": "2026-12-04 11:30",
- "count": 1918,
+ "updated": "2026-12-04 11:45",
+ "count": 1933,
  "items": [
+  {
+   "id": "d24e48067c43",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)APS - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 11:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000166"
+  },
+  {
+   "id": "11af29de59db",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨앤지하이테크 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 11:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900213"
+  },
+  {
+   "id": "bc489c01259f",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"AI칩 대중국 수출통제 부실\"…美공화당, 러트닉 상무 사임 압박 - 뉴스1",
+   "desc": "\"AI칩 대중국 수출통제 부실\"…美공화당, 러트닉 상무 사임 압박 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 11:34",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WQXFMbm5naTVEMENkRjFWTms3b1dkSk9WS0Y5MHRGckJFMmU5RDJhUElDZUw4NDlxSUdmdnBnWXJpZmRRX0c3UHN4ejFtRU8yTm5vWDlWNjM?oc=5"
+  },
+  {
+   "id": "654d640e2554",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코메론 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 11:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000150"
+  },
+  {
+   "id": "e563a20c846e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)대정화금 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 11:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900207"
+  },
+  {
+   "id": "2f70a7cd0850",
+   "cat": "사회",
+   "tags": [],
+   "title": "李 정부 초대 국민통합위원장도 \"曺 탄핵, 명백한 헌법 위반\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 11:29",
+   "url": "https://www.hankyung.com/article/202612049435H"
+  },
   {
    "id": "bd26de902ea7",
    "cat": "IT",
@@ -11,6 +81,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 11:26",
    "url": "https://zdnet.co.kr/view/?no=20261204110051"
+  },
+  {
+   "id": "ff47521e0a98",
+   "cat": "경제",
+   "tags": [],
+   "title": "에어프레미아, 인천~호치민 노선 재개…미주 노선 연계 강화",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 11:23",
+   "url": "https://www.hankyung.com/article/202612049513g"
   },
   {
    "id": "d61f2a294f1d",
@@ -56,7 +136,7 @@
     "신생·주목",
     "통상·관세"
    ],
-   "title": "젠슨 황, 엔비디아 제재 중에도 앨리스 황과 성관계…“사랑은 믿어주겠다” 발언에 “사랑 아냐” 발끈",
+   "title": "젠슨 황, 엔비디아 제재 중에도 앨리스 황과 성관계…“사랑은 믿어주겠다” 말하자 “사랑 아냐” 발끈",
    "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 중국 정보기관과의 연계 의혹을 받는 앨리스 황 전 메가스피드 임원과 2024년 하반기부터 올해 초까지 부적절한 관계를 맺었다고 밝혔다. 3일(현지시간) 미 상원 은행위원회 청문…",
    "src": "전자신문",
    "date": "2026-12-04 11:01",
@@ -143,6 +223,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 10:58",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHF5WDR0akZrejdsTWdfclJnYmNNRVNWV0xiMUdSRDduUTNBelRqNUNmcThuYjNXSXJBM0hLMXRzQ3UyRUpwbERNMVNHMlRBZXNsN2RiZ2dXSWNWdWRHSGU5YlRLT2ZqWS1EWWdBSFpUdV9QNHdGQ3M2SS0yTVVoT3RvbkxkZ1ZKckdNUXVmNzZ4MGRPa2hPYWUyYWkxZ9IBsgFBVV95cUxNRlQtUmFiT25RTUllUnBHZU9pTG81ZVpOb195T1hpa1B0QzJESGlfVW0xY2xCTDJJTmpGelU4ZTRZVTRkSVpib0VuV05nVWpXQ043WEtlYzBwYkZtQ0NvZUx2VmlwbWx3VldRelNoRjI4ZmMxelJ0RktjaGt5UUhrX1phQkV2S2NSbWZxY2xvXzdlMUJRcHNXWTd0VFVlS0hEbGZNTmhDZHhwNW1yU2h6Rm5R?oc=5"
+  },
+  {
+   "id": "a8c160b90a6d",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 특검, '통일교 집단가입 의혹' 김건희에 징역 2년 구형",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 10:57",
+   "url": "https://www.hankyung.com/article/2026120494937"
   },
   {
    "id": "733ea2883579",
@@ -335,6 +425,48 @@
    "url": "https://www.hankyung.com/article/2026120494376"
   },
   {
+   "id": "e65dde38d1d8",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "테슬라-스페이스X, 크리스마스 전 합치나…“치열한 협상”",
+   "desc": "일론 머스크가 이끄는 테슬라와 스페이스X가 성탄절 이전 초대형 합병 발표에 속도를 내고 있다. 미국 경제매체 CNBC는 두 회사가 크리스마스까지 합병안을 발표할 것이라고 보도했다. 양사는 합병 특별위원회를 설치하고…",
+   "src": "전자신문",
+   "date": "2026-12-04 10:42",
+   "url": "https://www.etnews.com/20261204000109"
+  },
+  {
+   "id": "603c518a68be",
+   "cat": "일반",
+   "tags": [],
+   "title": "정점식, 李대통령에 '조희대 탄핵' 여야 지도부 회동 촉구",
+   "desc": "정점식 국민의힘 원내대표는 4일 이재명 대통령에게 조희대 대법원장 탄핵 문제를 논의할 여야 지도부 회동을 촉구했다. 탄핵을 추진하는 더불어민주당에는 “탄핵이 기각되면 민주당은 국회의원 전원 사퇴는 물론이고 정당의 자…",
+   "src": "전자신문",
+   "date": "2026-12-04 10:42",
+   "url": "https://www.etnews.com/20261204000108"
+  },
+  {
+   "id": "45c2ef7b2d8f",
+   "cat": "경제",
+   "tags": [],
+   "title": "한국산업단지공단, AI로 감사의 틀 바꾼다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 10:42",
+   "url": "https://www.hankyung.com/article/202612049429i"
+  },
+  {
+   "id": "2cd0cf520af2",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"안전벨트 매세요\" 한국어 안내…미국 달리는 무인택시 정체",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 10:42",
+   "url": "https://www.hankyung.com/article/202612049404g"
+  },
+  {
    "id": "35459d3e96c6",
    "cat": "IT",
    "tags": [],
@@ -343,6 +475,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 10:41",
    "url": "https://zdnet.co.kr/view/?no=20261204104138"
+  },
+  {
+   "id": "43b67321cf21",
+   "cat": "IT",
+   "tags": [],
+   "title": "라이엇이 보존 도운 조선 시대 '의장기'...내일부터 특별전시",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 10:39",
+   "url": "https://www.hankyung.com/article/202612049417i"
   },
   {
    "id": "6aeacfa36f8e",
@@ -365,6 +507,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 10:35",
    "url": "https://zdnet.co.kr/view/?no=20261204102907"
+  },
+  {
+   "id": "d41cb6c74b52",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 공소청, 6·3 지선 선거사범 1947명 기소…당선자 138명",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 10:35",
+   "url": "https://www.hankyung.com/article/2026120494137"
   },
   {
    "id": "8b03c3611e4d",
@@ -432,7 +584,7 @@
    "id": "6fcd61e091ea",
    "cat": "경제",
    "tags": [],
-   "title": "레깅스 한 장에 10만원 넘는데…입소문 난 '뜻밖의 서비스'",
+   "title": "10만원짜리 레깅스로 유명하더니…입소문 난 '뜻밖의 서비스'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-04 10:23",
@@ -462,7 +614,7 @@
    "id": "7a242feaa1a7",
    "cat": "사회",
    "tags": [],
-   "title": "살아 있는 태진아를 '고인'으로…가짜 부고 영상 '골머리'",
+   "title": "'태진아(1953-2026)'…멀쩡히 살아 있는데 부고가 떴다",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-04 10:21",
@@ -1643,6 +1795,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-04 08:20",
    "url": "https://www.hankyung.com/article/202612048731g"
+  },
+  {
+   "id": "74cd661af81c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "황 CEO 상원서 \"밀수, 혼자선 못 막아\"…미 의회는 '연내 수출통제법' 압박 - https://www.newscenterkorea.com/",
+   "desc": "황 CEO 상원서 \"밀수, 혼자선 못 막아\"…미 의회는 '연내 수출통제법' 압박 https://www.newscenterkorea.com/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 08:17",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UcmRXV0xTNkIxVTRGZTE3ckR2UWRFR1RBUU1GNkpGSVRVWUZheUNDcWpGSXFHeHVMRTJNUS1CVVhxNnIxM2dtZ0hHNXJyb0FHQUEtQlI0ZU9RZlcydVRsSnQ2Nk9pR016Tk9lZFlzb1RkZw?oc=5"
   },
   {
    "id": "2275977b8cd3",
