@@ -1,7 +1,119 @@
 {
  "month": "2026-12",
- "count": 1778,
+ "count": 1794,
  "items": [
+  {
+   "id": "19b349e0bf36",
+   "cat": "IT",
+   "tags": [],
+   "title": "[김혁준의 침해대응] 운이 나빴다고...사이버보안 과학화해야",
+   "desc": "[지디넷코리아]아프리카 초원에서 사자에게 쫓기던 초식동물 무리를 떠올려 보자. 무리 중 한 마리가 붙잡힌다. 나머지는 안전한 거리까지 달아난 뒤 걸음을 멈추고 쓰러진 동료를 바라본다. 그 시선은 무심하다. 슬픔보다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:57",
+   "url": "https://zdnet.co.kr/view/?no=20261204095718"
+  },
+  {
+   "id": "0fda682cfb6a",
+   "cat": "IT",
+   "tags": [],
+   "title": "세라젬, '컴플라이언스 경영' 선포…윤리·준법경영 체계 가동",
+   "desc": "[지디넷코리아]세라젬이 기업 활동 전반에 윤리·준법 의식을 뿌리내리기 위해 컴플라이언스 경영 체계를 공식 출범했다. 내부 통제 시스템을 정비하고 국제표준 인증까지 확보해 글로벌 수준의 투명한 경영 환경을 구축한다는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:57",
+   "url": "https://zdnet.co.kr/view/?no=20261204095301"
+  },
+  {
+   "id": "4296ddf36d8f",
+   "cat": "IT",
+   "tags": [],
+   "title": "바디프랜드, '반값 릴레이' 프로모션…최대 84% 할인",
+   "desc": "[지디넷코리아]바디프랜드가 연말연시를 맞아 헬스케어로봇과 의료기기, 모션베드, 정수기, 건강기능식품 등 주요 품목을 대폭 할인하는 대규모 고객 감사 행사를 연다. 제품별 기본 할인에 선납금 및 제휴카드 혜택을 결합해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:55",
+   "url": "https://zdnet.co.kr/view/?no=20261204094226"
+  },
+  {
+   "id": "717df6cb5469",
+   "cat": "IT",
+   "tags": [],
+   "title": "서울 도심 마라톤 6개 폐지 논란…\"주말 보장\" vs \"달릴 권리\"",
+   "desc": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 평소 운동 삼아 달리기를 즐기시는 분들이라면 조금 아쉬운 소식이, 주말마다 도심 정체에 시달렸던 시민들이라면 반가운 소식이 들려왔습니다. 서울시가 주말마다 반복되는 마…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:55",
+   "url": "https://zdnet.co.kr/view/?no=20261204093808"
+  },
+  {
+   "id": "eb30d32af3a1",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 해킹 확산에 보안업체 몸값도 껑충…유럽서 40억달러 유니콘 탄생",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 09:55",
+   "url": "https://www.hankyung.com/article/202612048739i"
+  },
+  {
+   "id": "2912d5a02dbd",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "외신 \"금융위기 이후 가장 적대적 청문회\"...젠슨 황 위상 '흔들'",
+   "desc": "[지디넷코리아]블룸버그 통신은 3일(현지시간) 열린 젠슨 황 엔비디아 최고경영자(CEO)의 미국 상원 은행위원회 공개 청문회를 2008년 금융위기 이후 가장 적대적인 청문회 중 하나로 평가했다.블룸버그는 이번 청문회…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:53",
+   "url": "https://zdnet.co.kr/view/?no=20261204094109"
+  },
+  {
+   "id": "8c6b5d12a4e6",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"스윙스와 놀 솔로 모여라\"…지마켓, MZ세대 대상 파티 개최",
+   "desc": "[지디넷코리아]지마켓은 스윙스와 함께 솔로들을 위한 파티 '지마켓 X 스윙스 솔로 파티'를 열고 참가자를 모집한다고 4일 밝혔다.지마켓은 오는 23일 오후 8시 서울 강남구 소재 PIECES에서 행사를 개최한다. 크…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:52",
+   "url": "https://zdnet.co.kr/view/?no=20261204093310"
+  },
+  {
+   "id": "ede47f20e81f",
+   "cat": "IT",
+   "tags": [],
+   "title": "실내 자전거 20분 탔더니…기억력 담당하는 뇌 영역에 변화",
+   "desc": "[지디넷코리아]짧은 시간의 운동만으로도 학습과 기억을 담당하는 뇌 영역의 신경 활동이 활발해질 수 있다는 연구 결과가 나왔다. 실내 자전거를 20분간 탄 뒤 뇌의 해마에서 기억 형성과 관련된 전기 신호가 증가하는 현…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:52",
+   "url": "https://zdnet.co.kr/view/?no=20261204091102"
+  },
+  {
+   "id": "b34d232283de",
+   "cat": "IT",
+   "tags": [],
+   "title": "화성 20년 누빈 NASA 탐사선…눈길 끈 3대 사진은 [여기는 화성]",
+   "desc": "[지디넷코리아]미국 항공우주국(NASA)의 화성정찰궤도선(MRO)이 관측 임무를 시작한 지 20주년을 맞았다.과학매체 라이브사이언스는 2006년 11월 화성 관측을 시작한 MRO가 20년간 10만 장이 넘는 사진을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:52",
+   "url": "https://zdnet.co.kr/view/?no=20261204092551"
+  },
+  {
+   "id": "3d00df08087b",
+   "cat": "IT",
+   "tags": [],
+   "title": "허쉬, 빌트 브랜즈 3.7조원에 인수",
+   "desc": "[지디넷코리아]허쉬가 단백질바 제조업체 빌트 브랜즈를 28억 달러(약 3조 6867억원)에 현금 인수하기로 합의했다.3일(현지시간) 블룸버그 등 외신에 따르면 커크 태너 허쉬 최고경영자(CEO)는 성명을 통해 “소비…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:46",
+   "url": "https://zdnet.co.kr/view/?no=20261204091122"
+  },
+  {
+   "id": "5b0abf9049c7",
+   "cat": "IT",
+   "tags": [],
+   "title": "팀스파르타, ‘KDT AI 캠퍼스’ 첫해 모집 목표 초과 달성…내년 지방 진출",
+   "desc": "[지디넷코리아]팀스파르타가 고용노동부의 'K-디지털 트레이닝(KDT) AI 캠퍼스' 사업 참여 첫해 모집 목표를 초과 달성하며 내년 지방 교육 거점 신설에 나선다.4일 회사에 따르면, 팀스파르타 AI 캠퍼스는 지난…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:46",
+   "url": "https://zdnet.co.kr/view/?no=20261204094605"
+  },
   {
    "id": "433e5ca0a4fb",
    "cat": "공시",
@@ -27,6 +139,16 @@
    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOYV80MjlLWkxvRnJnRU5rdFF2dGhpa3NHLVZqdkxRbWpxeGpmdmtHbjNHWXVvaThHR0MtbGJkMERCSDJkYU9qalVsV1k0bmtwRDdaV1h3UWtXUXdDanNkMVRWYUhHUV9DWFMwc2hNTE5tdnZkTVdwb2plenliVlhsRmdVc0g0WEFkTXoxQ2ItWUE2Q3JZMUljdHBkZTJWbm05eGE1WnpiUFJwd3FYWDFBb3VuNFJjVTE1em1IVlZMSFd2Ukl3Rld0Z3NfYXh6OVRnLUFGanF6cGpKNDBQci1neUMzMGdiNUs0UFlhZ016UGRaLUFYcHJJUnV6eE9IVkppeW00S01YNFJId3hDNUdJNVlBNHF2T2I0QVlkdUYxVUl3THktYXd2VzJ6enp0R0QwNXhRTDl1NC13ejdpNmJkTDFzVlV3UHMwbU5wRThlX0xDRU5NcUdqWlRYcjA3dHRydmQtXzFvLU93YmV0Ymg5bXVGOUplZw?oc=5"
   },
   {
+   "id": "617d9c3e79c1",
+   "cat": "업무",
+   "tags": [],
+   "title": "엔비디아 안보 논란…쿠다 장벽 허무는 빅테크",
+   "desc": "[지디넷코리아]엔비디아를 둘러싼 미국 국가안보 논란으로 특정 반도체에 의존하지 않는 인공지능(AI) 인프라 구축 전략이 다시 부각되고 있다. 글로벌 AI 기업은 반도체 공급망을 다변화하고 다양한 반도체에서 AI 서비…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:39",
+   "url": "https://zdnet.co.kr/view/?no=20261204092842"
+  },
+  {
    "id": "e337f5549131",
    "cat": "증권",
    "tags": [
@@ -37,6 +159,52 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 09:38",
    "url": "https://www.hankyung.com/article/202612049049i"
+  },
+  {
+   "id": "a8ff29c2315e",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "앤트로픽 상장 하루 만에 900억원 세수 확보…뉴욕시 'AI 특수'",
+   "desc": "[지디넷코리아]미국 뉴욕시가 앤트로픽 기업공개(IPO) 하루 만에 임직원 주식 보상에 따른 개인소득세로 6000만 달러(약 900억원) 이상을 확보했다.인공지능(AI) 산업 성장이 금융·부동산 시장 활성화에 이어 지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:38",
+   "url": "https://zdnet.co.kr/view/?no=20261204082548"
+  },
+  {
+   "id": "8a1a7695b6f5",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "오픈AI, 머스크와 다시 손잡았다…AI 모델 공급 중단 철회",
+   "desc": "[지디넷코리아]오픈AI가 일론 머스크 측 인공지능(AI) 코딩 서비스에 모델 공급을 중단하려던 방침을 뒤집었다. 기존 모델 공급을 유지하는 데 그치지 않고 고성능 AI 모델 이용 범위도 넓히기로 했다.2일(현지시간)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:38",
+   "url": "https://zdnet.co.kr/view/?no=20261204081942"
+  },
+  {
+   "id": "ddcb249ee3d8",
+   "cat": "IT",
+   "tags": [],
+   "title": "국방 기술 개발 10년서 2년으로…성남·판교가 이끈다",
+   "desc": "[지디넷코리아]성남·판교에 밀집한 인공지능(AI) 기업과 군이 국방 기술 개발 혁신에 나선다. 민간 기업과 군이 기술 개발과 실증을 함께 진행해 기존 10~15년 걸리던 개발 기간을 1년 6개월~2년으로 단축한다는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:38",
+   "url": "https://zdnet.co.kr/view/?no=20261203163905"
+  },
+  {
+   "id": "5b85cfbc71a5",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[K-국방 AX] 젠슨 황 사퇴와 복귀…AI 패권 향한 미·중의 보이지 않는 전쟁",
+   "desc": "[지디넷코리아]21세기 글로벌 패권 경쟁의 중심에 인공지능(AI)이 있다. 과거 강대국들이 석유와 에너지 자원을 확보하기 위해 경쟁했다면 오늘날에는 첨단 반도체와 데이터, 글로벌 공급망의 주도권을 놓고 경쟁하고 있다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 09:38",
+   "url": "https://zdnet.co.kr/view/?no=20261203122917"
   },
   {
    "id": "e73c4dd99ceb",
