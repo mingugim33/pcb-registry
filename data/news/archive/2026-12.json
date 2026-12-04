@@ -1,7 +1,127 @@
 {
  "month": "2026-12",
- "count": 2132,
+ "count": 2151,
  "items": [
+  {
+   "id": "5c4e8aeb970d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)엘에스일렉트릭 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800711"
+  },
+  {
+   "id": "a731171bbffa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KS인더스트리 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000538"
+  },
+  {
+   "id": "ec0c7ba2b73d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)메디콕스 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000532"
+  },
+  {
+   "id": "19e8b5c4662a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)압타바이오 - [기재정정]투자판단관련주요경영사항(임상시험계획승인신청등결정) (ABF101의 미국 FDA 제1상 임상시험계획(IND)승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900705"
+  },
+  {
+   "id": "03c212e07cee",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)LS - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800666"
+  },
+  {
+   "id": "a1a66123484f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)애드바이오텍 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000470"
+  },
+  {
+   "id": "e95ba6d4234b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)솔브레인홀딩스 - 합병등종료보고서 (합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000526"
+  },
+  {
+   "id": "7c24d3a8b184",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑셈 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900684"
+  },
+  {
+   "id": "f3a3e5726349",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)압타바이오 - 투자판단관련주요경영사항(임상시험계획승인신청) (ABF101의 국내 1상 임상시험계획 승인신청(IND))",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900536"
+  },
+  {
+   "id": "81f197cf6200",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코윈로보틱스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900662"
+  },
   {
    "id": "4aa079c023f5",
    "cat": "IT",
@@ -11,6 +131,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 16:30",
    "url": "https://zdnet.co.kr/view/?no=20261204162706"
+  },
+  {
+   "id": "b94194c6cf2b",
+   "cat": "일반",
+   "tags": [],
+   "title": "'항암 효과' 말 믿고 살구씨 먹었다가…英 20대 남성, 청산 중독으로 사망, 왜?",
+   "desc": "건강에 좋다는 말을 믿고 생살구씨를 섭취한 영국 20대 남성이 청산(시안화물) 중독으로 사망했다. 사회관계망서비스(SNS)를 중심으로 살구씨에 항암 효과가 있다는 검증되지 않은 정보가 확산하면서 전문가들의 우려가 커…",
+   "src": "전자신문",
+   "date": "2026-12-04 16:30",
+   "url": "https://www.etnews.com/20261204000298"
+  },
+  {
+   "id": "e7ec68b0e0ae",
+   "cat": "일반",
+   "tags": [],
+   "title": "간호사 내보내고 진료실 문 잠갔다…美 난임 전문의에 여성 13명 집단소송",
+   "desc": "미국 뉴욕에서 약 40년간 난임 환자들을 진료해 온 유명 전문의가 20여년에 걸쳐 여성 환자들을 성추행했다는 의혹에 휩싸였다. 피해를 주장하는 여성들은 해당 의사가 의료인으로서의 지위와 지역사회 내 인맥을 이용해 오…",
+   "src": "전자신문",
+   "date": "2026-12-04 16:30",
+   "url": "https://www.etnews.com/20261204000297"
   },
   {
    "id": "a75953f5ae38",
@@ -47,6 +187,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800643"
   },
   {
+   "id": "138925bc2988",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 쿠팡이츠 3년 만에 배달비 인상…'무료배달 출혈경쟁' 막 내리나",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 16:27",
+   "url": "https://www.hankyung.com/article/202612049790i"
+  },
+  {
+   "id": "0084a45f9212",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"폭염·폭우·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 16:25",
+   "url": "https://www.hankyung.com/article/202612049912i"
+  },
+  {
    "id": "6a65faf69d28",
    "cat": "IT",
    "tags": [],
@@ -55,6 +215,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 16:23",
    "url": "https://zdnet.co.kr/view/?no=20261204162346"
+  },
+  {
+   "id": "a7a251908cea",
+   "cat": "업무",
+   "tags": [],
+   "title": "50년 전 韓경제 무시하던 日…자국 언론도 “이제 파트너로 받아들일 각오해야”",
+   "desc": "한국 경제가 성장하면서 한일 관계의 무게추가 달라지고 있다는 일본 언론의 분석이 나왔다. 한국이 1인당 국내총생산(GDP)에서 일본을 앞선 데 이어 반도체와 인공지능(AI), 원전 등 주요 산업에서도 경쟁력을 키우면…",
+   "src": "전자신문",
+   "date": "2026-12-04 16:23",
+   "url": "https://www.etnews.com/20261204000310"
   },
   {
    "id": "189fa8777e04",
@@ -77,6 +247,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 16:21",
    "url": "https://zdnet.co.kr/view/?no=20261204162158"
+  },
+  {
+   "id": "07cc2c778680",
+   "cat": "일반",
+   "tags": [],
+   "title": "박윤영호 KT, 8개월만 조직쇄신…AX 사업 실행력에 방점",
+   "desc": "박윤영 KT 대표가 취임 후 두번째 정기인사에서 대규모 조직 쇄신에 나섰다. 5개로 줄였던 부문을 7개로 늘리고 주요 부문·본부장을 대거 교체했다. 출범 초기 인적 쇄신에 이어 인공지능 전환(AX) 사업에서 실질적…",
+   "src": "전자신문",
+   "date": "2026-12-04 16:20",
+   "url": "https://www.etnews.com/20261204000309"
   },
   {
    "id": "4b605abffe0f",
@@ -191,6 +371,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900569"
   },
   {
+   "id": "e2b9e37016cc",
+   "cat": "업무",
+   "tags": [],
+   "title": "테크인사이츠 \"내년도 첨단 패키징 공급 부족...PLP 2029년 이후 양산\"",
+   "desc": "인공지능(AI) 반도체 첨단 패키징 공급 부족이 내년에도 이어질 것이라는 전망이 나왔다.패키지가 커지면서 웨이퍼 한 장에서 생산할 수 있는 수가 줄고 있기 때문이다. 대안으로 차세대 기술인 '패널레벨패키징'(PLP)…",
+   "src": "디일렉",
+   "date": "2026-12-04 16:08",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66378"
+  },
+  {
    "id": "8957399bfdd3",
    "cat": "공시",
    "tags": [
@@ -221,6 +411,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 16:03",
    "url": "https://zdnet.co.kr/view/?no=20261204160244"
+  },
+  {
+   "id": "12fc4ffbe1f7",
+   "cat": "경제",
+   "tags": [],
+   "title": "이경수 코스맥스 회장, 금탑산업훈장…K뷰티 수출 확대 공로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 16:02",
+   "url": "https://www.hankyung.com/article/202612040266i"
   },
   {
    "id": "0e5bfd921bb7",
@@ -11517,6 +11717,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-03 10:22",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWEt2ejFua1UxNjJ6Y3hxdHBlS0JYU2o4Q1JCeHhqLUdRcTRzVk5Db01jd0oyYmJHYUFEd2gxREZoYk45aVhSTTBUV0JoM3NqZHpRSXBEU3ZldjBNWWhDdjFkYndCa05vNXdDOEVYZ3ljLVVod0RzN2o5bDhvYWdZQg?oc=5"
+  },
+  {
+   "id": "c1d523af7da6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "캐나다, 스텔란티스 공장 매각 철회 협상…트럼프 '관세 50%' 위협 - 마켓인",
+   "desc": "캐나다, 스텔란티스 공장 매각 철회 협상…트럼프 '관세 50%' 위협 마켓인",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-03 10:22",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UZVJsdmY5a2JYNHdJVDVtZWRic0lzMWJVNnBzd3g0b3ZWMTdLWTlzQW5hc3VQQV8ybWE4RGpHa3F4NmZuTWh2VkpoQmFEdExWLWIxR01FQzFZQlJZUVlTdHpzek0waElkOVhfSHZ0RllMSFk?oc=5"
   },
   {
    "id": "5ef2a7976c85",
