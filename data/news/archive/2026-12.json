@@ -1,7 +1,37 @@
 {
  "month": "2026-12",
- "count": 2384,
+ "count": 2389,
  "items": [
+  {
+   "id": "ffc2a2fca74c",
+   "cat": "연예",
+   "tags": [],
+   "title": "박명수 \"커닝해서 대학 간 연예인 몇 명 안다…이야기하면 끝\"",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-05 07:58",
+   "url": "https://www.hankyung.com/article/2026120510137"
+  },
+  {
+   "id": "3eeb5cfee7d9",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI에이전트 시대 열린다...정부·업계, 협력 방안 논의",
+   "desc": "[지디넷코리아]정부가 AI 에이전트 산업 혁신을 촉진하고 이용자 보호를 강화하기 위해 협의체 운영에 나선다. 주요 기업과 안전한 기술 연동과 자율협력 방안을 구체화할 계획이다.과학기술정보통신부는 한국인터넷기업협회와…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-05 07:57",
+   "url": "https://zdnet.co.kr/view/?no=20261204142058"
+  },
+  {
+   "id": "27c055c4de62",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"지우개 가져오지 마세요\"…변호사시험 앞두고 당황한 이유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-05 07:16",
+   "url": "https://www.hankyung.com/article/2026120509907"
+  },
   {
    "id": "c6b7c970c519",
    "cat": "업무",
@@ -13,6 +43,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 07:10",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wc240b1FxYm5RZEpXYU5DZWRIMGpzdGxfWV9TT21rUTZsSWoxS1Y5SkFQZVBVdjJpdXBsdEViUlNHSEpkSUZhU3laR2xKVUZYTmd0VllNNjRCNGNsREE?oc=5"
+  },
+  {
+   "id": "bb736a57eea6",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-05 07:08",
+   "url": "https://www.hankyung.com/article/2026120509717"
   },
   {
    "id": "cca0c783bf54",
@@ -33,6 +75,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-05 07:00",
    "url": "https://www.hankyung.com/article/2026120401656"
+  },
+  {
+   "id": "a2dab55c2fc3",
+   "cat": "증권",
+   "tags": [],
+   "title": "“방어·회복 대비 자산으로 분할 접근하라”는 이유",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-05 07:00",
+   "url": "https://www.hankyung.com/article/202612040274i"
   },
   {
    "id": "e5d435f93c50",
