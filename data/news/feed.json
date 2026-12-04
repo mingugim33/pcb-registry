@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-04 18:15",
- "count": 2294,
+ "updated": "2026-12-04 18:30",
+ "count": 2311,
  "items": [
+  {
+   "id": "208a53435259",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서울전자통신 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 18:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000597"
+  },
+  {
+   "id": "f48fd89323cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서울전자통신 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 18:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000594"
+  },
+  {
+   "id": "1a6a697b6504",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서울전자통신 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 18:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000571"
+  },
+  {
+   "id": "25091720c376",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"AIDC 세액공제, 반도체 수준으로 높여야\"",
+   "desc": "[지디넷코리아]AI 데이터센터(AIDC) 구축 경쟁이 본격화하는 가운데 한국이 투자를 유치하려면 세액공제율을 반도체 수준으로 높이고, 코로케이션 AIDC에도 지원을 확대해야 한다는 주장이 나왔다. 대규모 AIDC에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 18:12",
+   "url": "https://zdnet.co.kr/view/?no=20261204172653"
+  },
+  {
+   "id": "f75e3be41064",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT 'AX' 사업조직 전면 개편...\"필사즉생 필생즉사\"",
+   "desc": "[지디넷코리아]KT가 AX 사업을 이끄는 지휘부를 새 인물로 바꿨다. AX사업부문장에는 기업 고객 영업 현장을 지휘해 온 김원태 부사장, AX 기술 연구개발을 맡는 AX미래기술원장에는 최정규 전무를 발탁했다.AX 조…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 18:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204175818"
+  },
+  {
+   "id": "8718d19fa68c",
+   "cat": "IT",
+   "tags": [],
+   "title": "국경 간 혁신을 중심으로 개최된 SFF 2026에서 에피션트와 업계 선구자들 교류 이어가",
+   "desc": "[지디넷코리아] 두바이, 아랍에미리트, 2026년 12월 4일 /PRNewswire/ -- 에피션트(EFICYENT)가 2026년 11월 18일부터 20일까지 싱가포르에서 열린 싱가포르 핀테크 페스티벌(Singapo…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 18:10",
+   "url": "https://zdnet.co.kr/view/?no=20261204181004"
+  },
+  {
+   "id": "c3c1fbcae3e4",
+   "cat": "증권",
+   "tags": [],
+   "title": "연말 쇼핑 시즌 시작…증권사들 \"쇼피파이·BGF리테일 주목\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 18:06",
+   "url": "https://www.hankyung.com/article/202612040654i"
+  },
+  {
+   "id": "0c43c137ab4b",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"이번엔 진짜 반등인 줄\"…삼전닉스 급락에 개미들 '멘붕' [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 18:03",
+   "url": "https://www.hankyung.com/article/2026120406586"
+  },
   {
    "id": "1164c2c7a723",
    "cat": "공시",
@@ -13,6 +101,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 18:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000652"
+  },
+  {
+   "id": "217805b3881e",
+   "cat": "증권",
+   "tags": [],
+   "title": "양자암호로 바꾸면 누가 돈 벌까 [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 18:00",
+   "url": "https://www.hankyung.com/article/2026120405421"
   },
   {
    "id": "7069d7b6fcf3",
@@ -123,6 +221,28 @@
    "url": "https://www.hankyung.com/article/2026120405731"
   },
   {
+   "id": "bb3497d09c12",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:44",
+   "url": "https://www.hankyung.com/article/2026120406487"
+  },
+  {
+   "id": "ff3912ba2619",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "한동안 잠잠하더니 35% 급등…요즘 다시 뜨는 '이 종목'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:44",
+   "url": "https://www.hankyung.com/article/2026120405881"
+  },
+  {
    "id": "ba68436ee4d1",
    "cat": "공시",
    "tags": [
@@ -135,6 +255,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900848"
   },
   {
+   "id": "6490d221b37e",
+   "cat": "증권",
+   "tags": [],
+   "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:43",
+   "url": "https://www.hankyung.com/article/2026120405841"
+  },
+  {
    "id": "de338e6794ad",
    "cat": "경제",
    "tags": [],
@@ -145,6 +275,26 @@
    "url": "https://www.hankyung.com/article/2026120406071"
   },
   {
+   "id": "cee1c1327bdb",
+   "cat": "증권",
+   "tags": [],
+   "title": "하나證이 '옛 라이벌' 출신을 대표로 낙점한 까닭",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:41",
+   "url": "https://www.hankyung.com/article/2026120405861"
+  },
+  {
+   "id": "15b86c9f5d48",
+   "cat": "증권",
+   "tags": [],
+   "title": "전기차 세액공제 호재, 현대차·기아 재평가 기대",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:41",
+   "url": "https://www.hankyung.com/article/2026120405891"
+  },
+  {
    "id": "b2366289a26c",
    "cat": "IT",
    "tags": [],
@@ -153,6 +303,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 17:40",
    "url": "https://zdnet.co.kr/view/?no=20261204172600"
+  },
+  {
+   "id": "c5c18845f14e",
+   "cat": "증권",
+   "tags": [],
+   "title": "NH證, 인도 초이스증권 지분투자 완료",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:40",
+   "url": "https://www.hankyung.com/article/2026120405831"
+  },
+  {
+   "id": "356bd07c63ab",
+   "cat": "증권",
+   "tags": [],
+   "title": "[단독] 3.8조에 팔리는 테일러메이드…F&F가 사나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:39",
+   "url": "https://www.hankyung.com/article/2026120405741"
   },
   {
    "id": "184120f86374",
@@ -337,6 +507,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-04 17:28",
    "url": "https://www.hankyung.com/article/2026120405031"
+  },
+  {
+   "id": "8b7b68aa6460",
+   "cat": "증권",
+   "tags": [],
+   "title": "NH투자증권, 인도 초이스증권에 1250억 투자 마무리",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 17:28",
+   "url": "https://www.hankyung.com/article/2026120405366"
   },
   {
    "id": "29eb5cf213fc",
