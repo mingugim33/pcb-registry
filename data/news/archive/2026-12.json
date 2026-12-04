@@ -1,7 +1,65 @@
 {
  "month": "2026-12",
- "count": 2100,
+ "count": 2113,
  "items": [
+  {
+   "id": "5f1775883437",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)티에스아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900585"
+  },
+  {
+   "id": "de8a8603d8ff",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'핵심광물 랠리' 다시 시작하나…조용히 주가 급등한 '이 종목'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 16:10",
+   "url": "https://www.hankyung.com/article/202612037616i"
+  },
+  {
+   "id": "72ef37d8452d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)M83 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900569"
+  },
+  {
+   "id": "8957399bfdd3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에코글로우 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000414"
+  },
+  {
+   "id": "974d017c87e1",
+   "cat": "업무",
+   "tags": [],
+   "title": "엔비디아 기밀 탈취 랜섬웨어 또 등장",
+   "desc": "랜섬웨어 조직 'Inc 랜섬웨어(Inc Ransomware)가 엔비디아 내부 데이터 약 650GB 분량을 탈취했다고 주장했다. 지난달 '더 젠틀맨(The Gentlemen)'이라는 랜섬웨어 조직이 데이터 탈취에 따른…",
+   "src": "디일렉",
+   "date": "2026-12-04 16:03",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66397"
+  },
   {
    "id": "0e5bfd921bb7",
    "cat": "IT",
@@ -37,6 +95,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000402"
   },
   {
+   "id": "962c22aef81e",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"아이오닉5 4000만원대 가능\"…현대차 반등 기대감 '쑥'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 15:58",
+   "url": "https://www.hankyung.com/article/202612040063i"
+  },
+  {
    "id": "82b3d2f9e31f",
    "cat": "공시",
    "tags": [
@@ -59,6 +127,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 15:54",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000412"
+  },
+  {
+   "id": "25ae62a7787b",
+   "cat": "증권",
+   "tags": [],
+   "title": "다시 주목받는 부품주…삼성전기·대덕전자·심텍 '반등 기대'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 15:53",
+   "url": "https://www.hankyung.com/article/202612040170i"
   },
   {
    "id": "022b788c7692",
@@ -89,6 +167,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 15:50",
    "url": "https://zdnet.co.kr/view/?no=20261204154659"
+  },
+  {
+   "id": "e345ca56b4b8",
+   "cat": "일반",
+   "tags": [],
+   "title": "“엄마!” 울며 경찰관 때린 어린 딸…美 여성 체포 영상에 “이게 맞나?” 갑론을박",
+   "desc": "미국 콜로라도주에서 불법 주차 차량을 견인하는 과정에서 경찰관이 20대 여성을 제압하자 어린 소녀가 울면서 이를 막아서는 영상이 공개돼 논란이 일고 있다. 어린아이 앞에서 여성을 물리적으로 제압한 경찰관을 향한 비판…",
+   "src": "전자신문",
+   "date": "2026-12-04 15:50",
+   "url": "https://www.etnews.com/20261204000132"
+  },
+  {
+   "id": "4fe3857a86a2",
+   "cat": "증권",
+   "tags": [],
+   "title": "오픈AI 악재에…3% 올랐다가 5% 빠졌다가 '롤러코스피'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 15:50",
+   "url": "https://www.hankyung.com/article/2026120402506"
   },
   {
    "id": "9b298834b09c",
@@ -253,6 +351,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 15:35",
    "url": "https://zdnet.co.kr/view/?no=20261204152729"
+  },
+  {
+   "id": "fc750ef812dc",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 외국인 1.3조 던졌다…코스피 5% 급락 '검은 금요일'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 15:35",
+   "url": "https://www.hankyung.com/article/2026120401906"
   },
   {
    "id": "4a9695729dcb",
@@ -1854,6 +1964,19 @@
    "src": "한국경제 사회",
    "date": "2026-12-04 12:24",
    "url": "https://www.hankyung.com/article/2026120496767"
+  },
+  {
+   "id": "c13a4bff893f",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "중국 희토류 수출 통제에 공급망 다변화… 고려아연·티플랙스 '기세등등' - 핀포인트뉴스",
+   "desc": "중국 희토류 수출 통제에 공급망 다변화… 고려아연·티플랙스 '기세등등' 핀포인트뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 12:19",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6cDVMUENmanBiQXhETm9LS3ZTOVR3eGVFQlBpLWlOZVFJVlQ2RkozVlZORU9aVENrU3RIeHBpSmk0WGRpY2ZvQVZITnhxU3YxNHVvWEt6SlJ0M0RRdVR1V0luZXVrTk1yNERPVG00RHQ4Ni1tUWlz0gF3QVVfeXFMUHpwNUxQQ2ZqcGJBeEROb0tLdlM5VHd4ZUVCUGktaU5lUUlWVDZGSjNWVk5FT1pUQ2tTdEh4cGlKaTRYZGljZm9BVkhOeHFTdjE0dW9YS3pKUnQzRFF1VHVXSW5ldWtOTXI0RE9UbTREdDg2LW1RaXM?oc=5"
   },
   {
    "id": "4930214986fc",
@@ -14496,6 +14619,18 @@
    "url": "https://www.hankyung.com/article/2026120255977"
   },
   {
+   "id": "ab9d993d553b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 대통령은 국내 생산 증진에 대한 자신의 의지를 강조하며 관세 정책을 옹호했다. - Vietnam.vn",
+   "desc": "트럼프 대통령은 국내 생산 증진에 대한 자신의 의지를 강조하며 관세 정책을 옹호했다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 18:37",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnhBZEoyLWR1MHZHeVZub1BmMXdsQjVFOGpvRjFtRGlpOF9GZm80d0NBdlR2YWExV3o4Q0ctcF9MeDNVWmZFbmRYYXZtczNCN3dpM2dwZTBDUEFhVzNoMjJUdE1Qcl9fM0w2c0NHMXE3YzBkOXN5NjdBVXV0dEpWVXM4RTZBRmN5TW5oeXUtMWpZODI2OTV1SDZoU3ZmTE40dHpQYS1mNTFSeE9ma2Rn?oc=5"
+  },
+  {
    "id": "12063931a96d",
    "cat": "경제",
    "title": "덩치는 큰데 기름값은 아낀다…미국인들 사로잡은 한국車",
@@ -14762,6 +14897,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 18:21",
    "url": "https://www.hankyung.com/article/2026120255417"
+  },
+  {
+   "id": "f0816d9e01ac",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 수출통제, 국내 부품사엔 기회…감속기 등 핵심기술 국산화 시급 [2026 미래 로봇 리더스 포럼] - 파이낸셜뉴스",
+   "desc": "中 수출통제, 국내 부품사엔 기회…감속기 등 핵심기술 국산화 시급 [2026 미래 로봇 리더스 포럼] 파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 18:21",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaQTNfcTNCem1hZVFlLVVTUjlLdVlTWDNwbXpreUlBSkloLVZrZk91OFZyOEd4U1BFQ1NtR2VOb3BNdzBibnNxVkllUTBqUHVRdko2WG5UVEpxdw?oc=5"
   },
   {
    "id": "7210127893fb",
