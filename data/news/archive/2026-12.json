@@ -1,7 +1,30 @@
 {
  "month": "2026-12",
- "count": 1912,
+ "count": 1919,
  "items": [
+  {
+   "id": "5a4d0bb230e6",
+   "cat": "국제",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "[이슈] '중국 스파이 스캔들' 젠슨 황 미 상원 공개 청문회 출석…여야 초당적 맹공 속 수출통제 구멍 시인 - 폴리뉴스 Polinews",
+   "desc": "[이슈] '중국 스파이 스캔들' 젠슨 황 미 상원 공개 청문회 출석…여야 초당적 맹공 속 수출통제 구멍 시인 폴리뉴스 Polinews",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 12:31",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fWVFKdERWV2U0UWFmQUtvV2k4WlZTUHpMM09PSWVuY0hoNGdpdFZuWnMxMTdid1FReHRjRWxTdmo5MVZuN25XdTAwb0gtYjBfX25Ra1VIMEZ3cGdWR3lRM0JLVU5GZEVaMTUtWkh3?oc=5"
+  },
+  {
+   "id": "07a3325d151f",
+   "cat": "사회",
+   "tags": [],
+   "title": "시 보내고 원망까지…세종 흉기난동범, 2년간 49회 스토킹",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 12:24",
+   "url": "https://www.hankyung.com/article/2026120496767"
+  },
   {
    "id": "6b7eacc199d4",
    "cat": "업무",
@@ -87,6 +110,16 @@
    "src": "디일렉",
    "date": "2026-12-04 11:48",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66365"
+  },
+  {
+   "id": "5904745426cf",
+   "cat": "경제",
+   "tags": [],
+   "title": "판매가 1900만원부터, 80년 숙성…최고급 위스키 한자리에",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 11:46",
+   "url": "https://www.hankyung.com/article/202612049611g"
   },
   {
    "id": "2300d6d8caca",
@@ -183,6 +216,16 @@
    "url": "https://www.hankyung.com/article/202612049605i"
   },
   {
+   "id": "af5a3167a050",
+   "cat": "경제",
+   "tags": [],
+   "title": "AI發 보안 공포에 비트코인 '패닉셀'…7000만원 선도 위협",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 11:36",
+   "url": "https://www.hankyung.com/article/202612049431i"
+  },
+  {
    "id": "11af29de59db",
    "cat": "공시",
    "tags": [
@@ -203,6 +246,28 @@
    "src": "한국경제 국제",
    "date": "2026-12-04 11:35",
    "url": "https://www.hankyung.com/article/2026120495287"
+  },
+  {
+   "id": "c9045f285d9f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 국무부 \"민감도 낮은 무기기술 韓 수출 규제 완화, 내달 시행 기대\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 11:35",
+   "url": "https://www.hankyung.com/article/202612049600i"
+  },
+  {
+   "id": "b128aa151375",
+   "cat": "사회",
+   "tags": [],
+   "title": "'루이비통 리폼 소송' 또 뒤집혔다…전문업자 \"대법원 가겠다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 11:35",
+   "url": "https://www.hankyung.com/article/202612049273g"
   },
   {
    "id": "bc489c01259f",
@@ -249,6 +314,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 11:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900207"
+  },
+  {
+   "id": "7d5703ae98f5",
+   "cat": "경제",
+   "tags": [],
+   "title": "20억 모은 40대 사업가…해외주식에 5억, 나머지 어디에?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 11:30",
+   "url": "https://www.hankyung.com/article/202612049297i"
   },
   {
    "id": "2f70a7cd0850",
