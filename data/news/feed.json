@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-04 09:00",
- "count": 1773,
+ "updated": "2026-12-04 09:15",
+ "count": 1782,
  "items": [
+  {
+   "id": "ada5c4fe7ce2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)두산퓨얼셀 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 09:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800082"
+  },
+  {
+   "id": "9034e1eb358c",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"콩코드처럼 될 줄 알았다\"…노광 주도권은 왜 ASML로 갔나 [도쿄나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 09:02",
+   "url": "https://www.hankyung.com/article/202612048898i"
+  },
+  {
+   "id": "eec20a8fd6e6",
+   "cat": "사회",
+   "tags": [],
+   "title": "입시판 '쩐의 전쟁'에 개미들 '들썩'…학생 줄어도 돈 번다 [입시 새판짜기]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 09:00",
+   "url": "https://www.hankyung.com/article/2026120365837"
+  },
   {
    "id": "e0fba2d4f430",
    "cat": "IT",
@@ -11,6 +43,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 08:48",
    "url": "https://zdnet.co.kr/view/?no=20261204084806"
+  },
+  {
+   "id": "3e55a20f125e",
+   "cat": "일반",
+   "tags": [],
+   "title": "삭발에 흰 죄수복, 손발엔 족쇄…갱단원 563명 집단재판 나선 엘살바도르",
+   "desc": "강력한 갱단 소탕 정책을 펼치고 있는 중미 엘살바도르에서 갱단 조직원으로 지목된 563명에 대한 집단재판이 시작됐다. 살인과 테러 등 각종 범죄 혐의를 받는 피고인들은 손과 발에 수갑과 족쇄를 찬 채 교도소에서 화상…",
+   "src": "전자신문",
+   "date": "2026-12-04 08:45",
+   "url": "https://www.etnews.com/20261203000322"
   },
   {
    "id": "51ca42d4fbaa",
@@ -215,6 +257,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-04 08:03",
    "url": "https://www.hankyung.com/article/202612048738i"
+  },
+  {
+   "id": "7d607b912515",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "이란이 산 중국 위성에 엔비디아 AI칩…수출통제 허점 논란 : 국제 - 재경일보",
+   "desc": "이란이 산 중국 위성에 엔비디아 AI칩…수출통제 허점 논란 : 국제 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 08:02",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zUUNfa0JVdGx3RUVrMmJrRHpGUDdTczJTNWJUVGx6dHlDOFJGVjZ6TG9uaXRIb2tLaHAtQ25sWDB0bUZPaFZRM0k3NA?oc=5"
   },
   {
    "id": "33278a6ebe21",
@@ -659,6 +713,16 @@
    "url": "https://www.hankyung.com/article/202612037928g"
   },
   {
+   "id": "90a11fcfeec1",
+   "cat": "업무",
+   "tags": [],
+   "title": "롯데하이마트, 10년 만에 '모바일 대전' 연다…갤럭시 S26 최대 26만원 혜택",
+   "desc": "롯데하이마트가 연말을 맞아 스마트폰 대규모 할인 행사에 나선다. 최신 플래그십부터 보급형 모델까지 가격 혜택을 확대하고 중고폰 보상판매를 결합해 모바일 수요 잡기에 나섰다. 롯데하이마트는 이 달 말까지 전국 매장에서…",
+   "src": "전자신문",
+   "date": "2026-12-04 06:00",
+   "url": "https://www.etnews.com/20261203000425"
+  },
+  {
    "id": "e5e3a57c0b90",
    "cat": "IT",
    "tags": [
@@ -918,6 +982,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 01:10",
    "url": "https://zdnet.co.kr/view/?no=20261204011004"
+  },
+  {
+   "id": "d43f656c46d5",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황, 상원 청문회서 “칩 밀수 사실 인정”…동남아 매출 자료도 제출키로",
+   "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 미국 상원 은행위원회 공개 청문회에서 엔비디아 칩이 탑재된 컴퓨터가 밀수되고 있다는 사실을 인정했다. 싱가포르와 태국 등 동남아시아 지역의 매출 및 칩 출하 내역 전체를 위원회…",
+   "src": "전자신문",
+   "date": "2026-12-04 00:57",
+   "url": "https://www.etnews.com/20261204000004"
   },
   {
    "id": "293179c75439",
@@ -12354,6 +12430,18 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zSVplUG1iZUJRX3MyY1B0eEhJdGs3LVBCc216eWcyYWRqWlBQUlN0Rm1XNFZ0WDgzLVg3NGRnQjF3SVdMUWVOc3BzNDB1ZU5NNy1kTFVWTGZRcDVBdG1QOEZTb2ZYSVhDRFFqQ2RB0gFyQVVfeXFMT0ZYUWJEWW1jNDRIUXpnTUVKQ3lzUjJudjNsemNjWm5nc1BZaDhVNjlfbFhXOXJEVnAwZ0hESklUc0R4R2VWWXRJMnF0S3JJRFhuUmZmWndQVEUtZ0R0S1lFWDlyVkM0OUU4ZVdjb0VxbjZR?oc=5"
   },
   {
+   "id": "34d8ae9f5c7a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 한국산 PPS 반덤핑 관세 5년 연장…최고 46.8% 부과 - 잡포스트",
+   "desc": "중국, 한국산 PPS 반덤핑 관세 5년 연장…최고 46.8% 부과 잡포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 16:49",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GWFFiRFltYzQ0SFF6Z01FSkN5c1IybnYzbHpjY1puZ3NQWWg4VTY5X2xYVzlyRFZwMGdIREpJVHNEeEdlVll0STJxdEtySURYblJmZlp3UFRFLWdEdEtZRVg5clZDNDlFOGVXY29FcW42UdIBckFVX3lxTE9GWFFiRFltYzQ0SFF6Z01FSkN5c1IybnYzbHpjY1puZ3NQWWg4VTY5X2xYVzlyRFZwMGdIREpJVHNEeEdlVll0STJxdEtySURYblJmZlp3UFRFLWdEdEtZRVg5clZDNDlFOGVXY29FcW42UQ?oc=5"
+  },
+  {
    "id": "d2cdd866ddfc",
    "cat": "IT",
    "title": "같은 ‘흑백요리사’ 봐도 광고는 다르다...넷플릭스의 K브랜드 전략",
@@ -14624,6 +14712,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-02 11:06",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYnlSbG12dmNfREEwOUcycnJFS0o5bzBObzVwSm9sVkJpNWdvUi1MQmIyaEZtbzhpYm1sZUpkQ0ZRUlNHNTdOUEdodkNRUDVpVXNtSTV5cUs4aXhHNXhkVw?oc=5"
+  },
+  {
+   "id": "0fe540c8bc7e",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황, 의회 청문회서 기밀 유출 의혹 전면 부인, 루비오 \"조사 전면 협조 약속\" 🔍 - 뉴닉",
+   "desc": "젠슨 황, 의회 청문회서 기밀 유출 의혹 전면 부인, 루비오 \"조사 전면 협조 약속\" 🔍 뉴닉",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-02 11:06",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51RXBqRlIxRm0xUExMREdQdmNSWlQ0THlXamQtdjdPRTNHOUV0UlNNa3BuNEEwQ0Y5MUc1WkRNWHZUY1VYSlFZNDV1WFlETUhORHlr?oc=5"
   },
   {
    "id": "9c3dddb2e937",
