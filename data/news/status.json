@@ -2,19 +2,19 @@
  "feeds": {
   "thelec": {
    "name": "디일렉",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
    "last_added": 0
   },
   "oledinfo": {
    "name": "OLED-Info",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 30,
    "last_added": 0
   },
   "etnews": {
    "name": "전자신문",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 30,
    "last_added": 0,
    "last_error": "URLError",
@@ -22,13 +22,13 @@
   },
   "zdnet": {
    "name": "ZDNet Korea",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 30,
-   "last_added": 0
+   "last_added": 3
   },
   "hk_it": {
    "name": "한국경제 IT·과학",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
    "last_added": 0,
    "last_error": "HTTPError 403",
@@ -36,15 +36,15 @@
   },
   "hk_economy": {
    "name": "한국경제 경제",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
-   "last_added": 1,
+   "last_added": 0,
    "last_error": "HTTPError 403",
    "last_error_at": "2026-12-04 13:00"
   },
   "hk_international": {
    "name": "한국경제 국제",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
    "last_added": 0,
    "last_error": "HTTPError 403",
@@ -52,15 +52,15 @@
   },
   "hk_society": {
    "name": "한국경제 사회",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
-   "last_added": 2,
+   "last_added": 1,
    "last_error": "HTTPError 403",
    "last_error_at": "2026-12-04 13:00"
   },
   "hk_entertainment": {
    "name": "한국경제 연예",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
    "last_added": 0,
    "last_error": "HTTPError 403",
@@ -70,13 +70,13 @@
    "name": "한국경제 증권",
    "last_error": "HTTPError 403",
    "last_error_at": "2026-12-04 13:00",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
-   "last_added": 0
+   "last_added": 1
   },
   "dart": {
    "name": "DART 공시",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
    "last_added": 0,
    "last_error": "URLError",
@@ -84,7 +84,7 @@
   },
   "hk_sports": {
    "name": "한국경제 스포츠",
-   "last_ok_at": "2026-12-04 20:15",
+   "last_ok_at": "2026-12-04 20:30",
    "last_count": 50,
    "last_added": 0,
    "last_error": "HTTPError 403",
@@ -92,12 +92,12 @@
   },
   "gnews_trade": {
    "name": "통상·관세 (구글 뉴스 모음)",
-   "last_ok_at": "2026-12-04 20:15",
-   "last_count": 100,
+   "last_ok_at": "2026-12-04 20:30",
+   "last_count": 80,
    "last_added": 0,
    "last_error": "HTTPError 503",
    "last_error_at": "2026-12-04 17:00"
   }
  },
- "updated": "2026-12-04 20:15"
+ "updated": "2026-12-04 20:30"
 }
