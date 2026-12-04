@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-04 18:45",
- "count": 2317,
+ "updated": "2026-12-04 19:00",
+ "count": 2332,
  "items": [
+  {
+   "id": "2b21d9533205",
+   "cat": "IT",
+   "tags": [],
+   "title": "인크로스 \"디지털 마케팅, AI가 추천하고 크리에이터가 확신 준다\"",
+   "desc": "[지디넷코리아]AI가 상품을 추천하고 크리에이터가 구매 확신을 더하는 디지털 마케팅 흐름이 확산할 것이라는 분석이 나왔다.인크로스는 디지털 마케팅 트렌드 2027 보고서를 발표했다고 4일 밝혔다.보고서는 2027년…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 18:53",
+   "url": "https://zdnet.co.kr/view/?no=20261204183831"
+  },
+  {
+   "id": "4fdc52f63dd8",
+   "cat": "IT",
+   "tags": [],
+   "title": "‘취사병 전설이 되다’, AACA 코미디 부문 대상 수상",
+   "desc": "[지디넷코리아]CJ ENM은 아시아아카데미크리에이티브 어워즈(AACA)에서 티빙 오리지널 '취사병 전설이 되다'가 베스트 코미디 부문 그랜드 위너로 선정됐다고 4일 밝혔다.지난 3일(현지시간) 싱가포르에서 열린 AA…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 18:53",
+   "url": "https://zdnet.co.kr/view/?no=20261204185123"
+  },
+  {
+   "id": "452353e22c27",
+   "cat": "IT",
+   "tags": [],
+   "title": "연말 극장 나들이 늘었다...티맵 영화관 방문 2년 연속 40%대↑",
+   "desc": "[지디넷코리아]연말 극장 방문이 큰 폭으로 늘어난 가운데 가족 외식과 키즈카페에도 수요가 몰렸다.티맵모빌리티는 2024년과 지난해 11·12월 주행 데이터를 분석한 결과, 지난해 12월 극장 방문 주행 건수는 11월…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 18:53",
+   "url": "https://zdnet.co.kr/view/?no=20261204182524"
+  },
+  {
+   "id": "f91c68052bd0",
+   "cat": "IT",
+   "tags": [],
+   "title": "CJ제일제당, 사업재편 5개월 만에 리더십 교체…글로벌·수익성에 힘",
+   "desc": "[지디넷코리아]CJ그룹이 주요 계열사 최고경영자(CEO)를 대부분 유임시킨 가운데 핵심 계열사인 CJ제일제당의 사업부문 대표 2명을 교체했다. 지난 7월 CJ제일제당의 사업구조를 3개 부문으로 재편한 지 5개월 만이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 18:51",
+   "url": "https://zdnet.co.kr/view/?no=20261204181805"
+  },
   {
    "id": "208a53435259",
    "cat": "공시",
@@ -69,6 +109,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261204181004"
   },
   {
+   "id": "51762faafaf5",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"젠슨 황, 나라 팔아넘겨\" 美 의원들 난타",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 18:08",
+   "url": "https://www.hankyung.com/article/2026120405711"
+  },
+  {
+   "id": "21bbb38d71fd",
+   "cat": "국제",
+   "tags": [],
+   "title": "'친기업' 대선주자 떠오르자…佛 국채금리, 3개월내 최저",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 18:07",
+   "url": "https://www.hankyung.com/article/2026120405691"
+  },
+  {
    "id": "c3c1fbcae3e4",
    "cat": "증권",
    "tags": [],
@@ -77,6 +139,28 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 18:06",
    "url": "https://www.hankyung.com/article/202612040654i"
+  },
+  {
+   "id": "d9dc971e0553",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "中 민간 스타트업 우주 실험실 띄웠다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 18:06",
+   "url": "https://www.hankyung.com/article/2026120405721"
+  },
+  {
+   "id": "c74a66368aad",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 사람인줄…핫도그 기다리는 휴머노이드",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 18:05",
+   "url": "https://www.hankyung.com/article/2026120405701"
   },
   {
    "id": "5509db4daed7",
@@ -131,6 +215,16 @@
    "url": "https://www.hankyung.com/article/2026120406031"
   },
   {
+   "id": "b35ecf17bf91",
+   "cat": "국제",
+   "tags": [],
+   "title": "암호 낡으면…멀쩡한 공장설비·통신망도 '깡통'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 18:01",
+   "url": "https://www.hankyung.com/article/2026120406021"
+  },
+  {
    "id": "1164c2c7a723",
    "cat": "공시",
    "tags": [
@@ -177,6 +271,16 @@
    "url": "https://www.etnews.com/20261204000330"
   },
   {
+   "id": "4bd2915ede10",
+   "cat": "경제",
+   "tags": [],
+   "title": "구두 닦고 화장실 청소하던 남자…'3조 기업' 일군 인생 역전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:59",
+   "url": "https://www.hankyung.com/article/2026120406161"
+  },
+  {
    "id": "ad9fe8b8bd0c",
    "cat": "IT",
    "tags": [],
@@ -185,6 +289,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 17:58",
    "url": "https://zdnet.co.kr/view/?no=20261204175854"
+  },
+  {
+   "id": "508f2a77cce3",
+   "cat": "경제",
+   "tags": [],
+   "title": "진에어·에어부산, 어린이 환자 위문행사",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:58",
+   "url": "https://www.hankyung.com/article/2026120406171"
+  },
+  {
+   "id": "568d530bca09",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 농업·농촌 스토리텔링 콘텐츠 공모전 시상식",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-04 17:58",
+   "url": "https://www.hankyung.com/article/2026120406191"
   },
   {
    "id": "099b55e12dcb",
@@ -241,6 +365,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000645"
   },
   {
+   "id": "c5c376edec5d",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"AI로 아낀 돈 다 쓸 판\"…글로벌 기업들 '초비상' 걸린 이유",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 17:53",
+   "url": "https://www.hankyung.com/article/2026120406011"
+  },
+  {
    "id": "49e1fc032cee",
    "cat": "IT",
    "tags": [],
@@ -249,6 +383,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-04 17:52",
    "url": "https://www.hankyung.com/article/2026120406231"
+  },
+  {
+   "id": "cc09fa5e8987",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI가 단숨에 암호 무력화…빅테크·코인 덮친 '보안쇼크'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-04 17:50",
+   "url": "https://www.hankyung.com/article/2026120406331"
   },
   {
    "id": "16969879862b",
@@ -499,8 +643,10 @@
   {
    "id": "373a4e8d8fb0",
    "cat": "국제",
-   "tags": [],
-   "title": "\"이렇게까지 폭격하는 경우 없었다\" AI 황제 '난타'한 3시간 [이상은의 워싱턴나우]",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"이렇게까지 폭격하는 경우 없었다\"…3시간 난타 당한 젠슨 황 [이상은의 워싱턴나우]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-04 17:29",
@@ -622,7 +768,7 @@
    "id": "d3af8e678eca",
    "cat": "경제",
    "tags": [],
-   "title": "K뷰티 열풍에…수출길 뚫는 유통사도 급성장",
+   "title": "전 세계 'K뷰티' 열광하더니…'잭팟'터진 뜻밖의 기업들",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-04 17:26",
@@ -1893,6 +2039,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 15:43",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4SXZYbmc2b0tnTjE5Q2hzRG5rTTVLaXZUN2p6cXpPZ2VxMXBRN0pUekVhT0NRZThWM2I5WjVQdTFweXZHZ3lLYTBMOEo3Wlp3bUNN?oc=5"
+  },
+  {
+   "id": "7ce3ed753675",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "오늘(12월 4일) 로부스타 커피 가격은 공급 전망 악화로 하락세를 보이고 있으며, 인도는 미국과의 관세 협상에서 유리한 조건을 얻고자 노력하고 있습니다. - Vietnam.vn",
+   "desc": "오늘(12월 4일) 로부스타 커피 가격은 공급 전망 악화로 하락세를 보이고 있으며, 인도는 미국과의 관세 협상에서 유리한 조건을 얻고자 노력하고 있습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 15:42",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZzVtZGREREhhdjRfVzVDZHdtSFBnaUpiNm8teEdkMl9kYnVrMmJpRjNLUXpOLWphcy1EM1VYQ2piMlFFY3pnZ2JOckZYLWt5ZktnMTNva2tNeHlfMDQzVGpqbnJNYVJ0dnd6RHh4Ukw5Nm9pQmVnelZxWDV6UWZ0S3NCV0lpSjZRcWN1OWxWZEdXcXo4dDR5c3NVekZLYV8zN1l0WDR0M1MzZmtMUXBoU2lCSVg3cEpCZnFlaVB5OXhENHBQR1U4SEVXQ1NXaUVEZUlZVXlLcWJWQ3RsTkEwZG5qTkxoZ09weVVtU1NDTmQ5WTVDaFRFYQ?oc=5"
   },
   {
    "id": "2f2098e502ee",
