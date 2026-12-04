@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 2151,
+ "count": 2162,
  "items": [
+  {
+   "id": "ce10ee46d686",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미래에셋비전스팩5호 - 기타시장안내(관리종목지정우려종목)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-04 16:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900724"
+  },
   {
    "id": "5c4e8aeb970d",
    "cat": "공시",
@@ -63,6 +75,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800666"
   },
   {
+   "id": "5998c84c6d22",
+   "cat": "사회",
+   "tags": [],
+   "title": "AI 도입했더니 업무량 더 늘어…“부의 불평등도 심화될 것”",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 16:40",
+   "url": "https://www.hankyung.com/article/202612040378i"
+  },
+  {
    "id": "a1a66123484f",
    "cat": "공시",
    "tags": [
@@ -73,6 +95,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 16:39",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000470"
+  },
+  {
+   "id": "47dc70452173",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"이게 창작입니까\"…'머무르 1위' 뒤 국회로 간 저작권 논쟁",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 16:39",
+   "url": "https://www.hankyung.com/article/202612049771H"
   },
   {
    "id": "e95ba6d4234b",
@@ -121,6 +153,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 16:34",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900662"
+  },
+  {
+   "id": "559de5b21b4f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '세종 중학교 흉기피습' 피의자, 신상 공개 결정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 16:34",
+   "url": "https://www.hankyung.com/article/2026120403807"
   },
   {
    "id": "4aa079c023f5",
@@ -337,6 +379,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261204161325"
   },
   {
+   "id": "0cc37ac90cbe",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '통일교인 국힘 입당' 김건희 내년 1월 22일 1심 선고",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 16:11",
+   "url": "https://www.hankyung.com/article/2026120403227"
+  },
+  {
    "id": "de8a8603d8ff",
    "cat": "증권",
    "tags": [
@@ -357,6 +409,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 16:10",
    "url": "https://zdnet.co.kr/view/?no=20261204155457"
+  },
+  {
+   "id": "85e793d3344c",
+   "cat": "사회",
+   "tags": [],
+   "title": "로고 장식 덧붙인 명품 리폼…루이비통, 환송심서 일부 승소",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 16:10",
+   "url": "https://www.hankyung.com/article/202612040286i"
   },
   {
    "id": "72ef37d8452d",
@@ -443,6 +505,16 @@
    "url": "https://www.hankyung.com/article/202612040229g"
   },
   {
+   "id": "ddd6e6519a9f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 전국법원장회의서 '사법권 독립' 관련 논의키로",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 15:59",
+   "url": "https://www.hankyung.com/article/2026120402847"
+  },
+  {
    "id": "20f51489e617",
    "cat": "공시",
    "tags": [
@@ -489,6 +561,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000419"
   },
   {
+   "id": "726097b03548",
+   "cat": "사회",
+   "tags": [],
+   "title": "'308억'에 '슥자욱'됐다…홍준표, 구자욱에 쓴소리",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 15:55",
+   "url": "https://www.hankyung.com/article/202612040235H"
+  },
+  {
    "id": "52e0e888bd78",
    "cat": "공시",
    "tags": [
@@ -509,6 +591,26 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 15:53",
    "url": "https://www.hankyung.com/article/202612040170i"
+  },
+  {
+   "id": "642ad88db225",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '평양 무인기' 김용현 2심 징역 23년·여인형 10년",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 15:53",
+   "url": "https://www.hankyung.com/article/2026120402657"
+  },
+  {
+   "id": "161b5fe99224",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '평양 무인기 작전' 윤석열, 2심서 징역 23년으로 감형",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 15:53",
+   "url": "https://www.hankyung.com/article/2026120402627"
   },
   {
    "id": "022b788c7692",
@@ -559,6 +661,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 15:50",
    "url": "https://www.hankyung.com/article/2026120402506"
+  },
+  {
+   "id": "86dd13e1b7da",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 전국 법원장 회의 참석하는 조희대 대법원장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-04 15:50",
+   "url": "https://www.hankyung.com/article/202612040236i"
   },
   {
    "id": "9b298834b09c",
