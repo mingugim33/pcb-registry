@@ -1,7 +1,110 @@
 {
- "updated": "2026-12-04 11:45",
- "count": 1933,
+ "updated": "2026-12-04 12:00",
+ "count": 1951,
  "items": [
+  {
+   "id": "38e157b8255f",
+   "cat": "IT",
+   "tags": [],
+   "title": "IBM, AI로 스토리지 관리 부담 90% 줄인다…랜섬웨어 60초 내 탐지",
+   "desc": "[지디넷코리아]IBM이 인공지능(AI) 에이전트를 활용해 기업 스토리지 운영 자동화와 보안 강화에 나선다. 자연어 명령으로 스토리지 관리 부담을 최대 90% 줄이고 드라이브 자체에서 랜섬웨어 이상 징후를 60초 이내…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 11:51",
+   "url": "https://zdnet.co.kr/view/?no=20261204114935"
+  },
+  {
+   "id": "a7ad118edaec",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "미중 '관세 휴전' 만료 한 달여 앞…韓, 희토류·中 저가공세 이중고 우려 - 뉴시스",
+   "desc": "미중 '관세 휴전' 만료 한 달여 앞…韓, 희토류·中 저가공세 이중고 우려 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 11:51",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hSGpfbzZkaml6dlpoMmhZbnFGYzNoVE4zSkJ4NnBGOFF4Yy1MRVYtTjRQaUtEQlNDa0NJY2FaWWs5TEs4VThwSDRVUU9nS2N1SzBPbG1LWVQ0V2lfR3QyRdIBeEFVX3lxTFBUblczMXN6eVlmb0J5VmYxU1lyTExrVWZDME1LWnlvRFRfQ2g1Mmk4ekJSNEM2cmVJbTJGMWlwM0h2WnBNcTRZcVA3QmM4UU0yNFdtWl82Z1N6elU3TGxRSlh4cXpfYUYxdkhVSEdXTTF3bFpCMUVIaw?oc=5"
+  },
+  {
+   "id": "9fe86108dea0",
+   "cat": "업무",
+   "tags": [],
+   "title": "신보코리아, 삼성SDI 혁신기술 경진대회 최우수상 수상",
+   "desc": "배터리 장비 업체 신보코리아가 삼성SDI 혁신기술 경진대회에서 배터리 조립공정용 일체형 스태킹(Stacking) 기술로 최우수상을 수상했다.신보코리아는 삼성SDI가 주최한 'S-NOVA(New Opportunitie…",
+   "src": "디일렉",
+   "date": "2026-12-04 11:48",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66354"
+  },
+  {
+   "id": "815af493b088",
+   "cat": "업무",
+   "tags": [],
+   "title": "KT&G, 인천공항 면세점에 니코틴 파우치 '루프' 출시",
+   "desc": "KT&G가 니코틴 파우치 제품을 국내 면세점에 처음 선보인다.KT&G는 인천공항 면세점 8개 매장에 니코틴 파우치 브랜드 '루프(LOOP)' 제품 3종을 출시한다고 4일 밝혔다.루프는 지난해 12월 KT&G가 미국…",
+   "src": "디일렉",
+   "date": "2026-12-04 11:48",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66363"
+  },
+  {
+   "id": "c7e4d8f48c58",
+   "cat": "업무",
+   "tags": [],
+   "title": "LS일렉트릭, 무역의 날 '10억불 수출탑' 수상",
+   "desc": "LS일렉트릭이 북미 전력 인프라 시장을 중심으로 해외 사업을 확대하며 통산 여섯 번째 수출탑을 받았다.LS일렉트릭은 4일 서울 삼성동 코엑스에서 열린 한국무역협회 주관 '제63회 무역의 날' 행사에서 '10억불 수출…",
+   "src": "디일렉",
+   "date": "2026-12-04 11:48",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66365"
+  },
+  {
+   "id": "2300d6d8caca",
+   "cat": "IT",
+   "tags": [],
+   "title": "전 NSA 국장, AI발 RSA 붕괴설 반박",
+   "desc": "[지디넷코리아]미국 국가안보국(NSA)이 양자컴퓨터로도 풀기 어려운 양자내성암호(PQC) 전환을 서두르라고 권고한 뒤 RSA 붕괴설이 번지자, 롭 조이스 전 NSA 사이버보안국장이 이런 추측을 반박했다.조이스는 3일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 11:43",
+   "url": "https://zdnet.co.kr/view/?no=20261204112614"
+  },
+  {
+   "id": "a9e329d68a35",
+   "cat": "IT",
+   "tags": [],
+   "title": "OTT모아, 10일까지 이용권 결제 페이백",
+   "desc": "[지디넷코리아]OTT 모아는 웹에서 월간 이용권을 결제한 회원에게 페이백을 제공한다고 4일 밝혔다.이용권 종류에 따라 베이직 3000원, 스탠다드 5000원, 프리미엄 1만원을 돌려준다. 오는 10일까지 열리는 이벤…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 11:42",
+   "url": "https://zdnet.co.kr/view/?no=20261204095412"
+  },
+  {
+   "id": "e0235b854cef",
+   "cat": "IT",
+   "tags": [],
+   "title": "[애널리스트가 만난 CEO]지니너스, 유전체 분석 넘어 신약 표적 발굴로… “글로벌 제약사 6곳과 표적 기술이전 논의 중”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 11:42",
+   "url": "https://www.hankyung.com/article/202611308722i"
+  },
+  {
+   "id": "a34c4c4165ae",
+   "cat": "증권",
+   "tags": [],
+   "title": "[오전시황] 코스피 2%대 상승… SK하이닉스 시총 1000조 탈환",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 11:42",
+   "url": "https://www.hankyung.com/article/202612049614i"
+  },
+  {
+   "id": "38de90880635",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY① OVERVIEW]'대체'에서 '표준'으로 부상… 신약개발 문법 바꾼 NAMs",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 11:40",
+   "url": "https://www.hankyung.com/article/202611308276i"
+  },
   {
    "id": "d24e48067c43",
    "cat": "공시",
@@ -13,6 +116,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 11:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000166"
+  },
+  {
+   "id": "fd70ad581a3c",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY]신약개발의 새 패러다임 여는 NAMs, 동물 희생 줄이고 임상 성공률 높인다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 11:38",
+   "url": "https://www.hankyung.com/article/202611308037i"
   },
   {
    "id": "11af29de59db",
@@ -49,6 +162,16 @@
    "src": "DART 공시",
    "date": "2026-12-04 11:34",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000150"
+  },
+  {
+   "id": "0cd49d5239cb",
+   "cat": "업무",
+   "tags": [],
+   "title": "이와이엘, 인도 양자보안 시장 진출…\"공급 준비중\"",
+   "desc": "[지디넷코리아]양자보안 반도체 기업 이와이엘(EYL, 대표 정부석)은 인도 아라브글로벌그룹(Aarav Global Group, 회장 Nitin Tiwari)과 인도 양자보안 시장 공동 진출 협역을 위한 전략적 협약을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-04 11:33",
+   "url": "https://zdnet.co.kr/view/?no=20261204113303"
   },
   {
    "id": "e563a20c846e",
@@ -103,6 +226,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 11:22",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yd1kzS3VXMkVJeVdlMnJrTmhNS1Byb0hjb0RMekZFam1qY1JCYTlxdnNPVWNDYnJVWnVDSkpsUmFTU1BQcl9JZEFteVFRYUxIU2tmSnpET09MQdIBWEFVX3lxTE1VRU1fVXF0Skx5RGVjVVFFQU5raDUxYTI4NmNmNHBUNkh4cVF5Y1VJU2I5SGpfVkViRXgwcHNUM0hBa0wwMmFnT2I5Wkc5VzM3NTZVMmsta3M?oc=5"
+  },
+  {
+   "id": "fd71c2f29d9e",
+   "cat": "IT",
+   "tags": [],
+   "title": "KRX, 오늘 LoL팀 로스터 공개할 듯...'해루스바듀'가 유력 [이주현의 로그인 e스포츠]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-04 11:10",
+   "url": "https://www.hankyung.com/article/202612049430i"
   },
   {
    "id": "f4c63ab270f7",
@@ -225,6 +358,18 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHF5WDR0akZrejdsTWdfclJnYmNNRVNWV0xiMUdSRDduUTNBelRqNUNmcThuYjNXSXJBM0hLMXRzQ3UyRUpwbERNMVNHMlRBZXNsN2RiZ2dXSWNWdWRHSGU5YlRLT2ZqWS1EWWdBSFpUdV9QNHdGQ3M2SS0yTVVoT3RvbkxkZ1ZKckdNUXVmNzZ4MGRPa2hPYWUyYWkxZ9IBsgFBVV95cUxNRlQtUmFiT25RTUllUnBHZU9pTG81ZVpOb195T1hpa1B0QzJESGlfVW0xY2xCTDJJTmpGelU4ZTRZVTRkSVpib0VuV05nVWpXQ043WEtlYzBwYkZtQ0NvZUx2VmlwbWx3VldRelNoRjI4ZmMxelJ0RktjaGt5UUhrX1phQkV2S2NSbWZxY2xvXzdlMUJRcHNXWTd0VFVlS0hEbGZNTmhDZHhwNW1yU2h6Rm5R?oc=5"
   },
   {
+   "id": "a5149a86df54",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "초고수들, 삼전닉스 급등에…하루 만에 매수 선두로 태세 바꿔",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 10:58",
+   "url": "https://www.hankyung.com/article/202612049335i"
+  },
+  {
    "id": "a8c160b90a6d",
    "cat": "사회",
    "tags": [],
@@ -243,6 +388,16 @@
    "src": "디일렉",
    "date": "2026-12-04 10:56",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66359"
+  },
+  {
+   "id": "a7558e7e60e0",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 외국인 매수에 2%대 상승…SK하이닉스 5%대↑",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 10:56",
+   "url": "https://www.hankyung.com/article/2026120494806"
   },
   {
    "id": "fc996ac415fb",
@@ -285,6 +440,18 @@
    "src": "DART 공시",
    "date": "2026-12-04 10:55",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000138"
+  },
+  {
+   "id": "4819bd847353",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "인도는 미국과의 무역 협상에서 관세 우위를 확보하려 한다. - Vietnam.vn",
+   "desc": "인도는 미국과의 무역 협상에서 관세 우위를 확보하려 한다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 10:55",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHNlODlaa2Z4bE83UjdFMVlSaS0tZC1LSmJrMXJYNHVZYXNEdEdVUC1wTmhhVXY2bW5RTWtWbVdwY0FqNG5XU3M3dkdUMm9SbTlFWnl1YjFxempLTWJzekRaZ2ctUms1My1DQmV2UXFkelJIaXpXbnB4SkdESVhLVnlrMUZDSjI0OTZHTDI4M2xVb1hPekE?oc=5"
   },
   {
    "id": "e8fb35cd010d",
@@ -349,6 +516,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-04 10:52",
    "url": "https://www.hankyung.com/article/202612049456i"
+  },
+  {
+   "id": "bd5e8fd8f070",
+   "cat": "증권",
+   "tags": [],
+   "title": "한화시스템, 3350억 규모 SAR 군집위성 개발 본계약",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-04 10:52",
+   "url": "https://www.hankyung.com/article/2026120494576"
   },
   {
    "id": "ba69bf29e2ac",
@@ -480,7 +657,7 @@
    "id": "43b67321cf21",
    "cat": "IT",
    "tags": [],
-   "title": "라이엇이 보존 도운 조선 시대 '의장기'...내일부터 특별전시",
+   "title": "라이엇이 보존 도운 조선 시대 '의장기'…내일부터 특별전시",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-04 10:39",
@@ -589,6 +766,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-04 10:23",
    "url": "https://www.hankyung.com/article/202612048836g"
+  },
+  {
+   "id": "45f5de46c3fb",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"이란, 엔비디아 칩 쓰인 中위성으로 美기지 촬영\"…젠슨황 \"조사하겠다\" - 뉴시스",
+   "desc": "\"이란, 엔비디아 칩 쓰인 中위성으로 美기지 촬영\"…젠슨황 \"조사하겠다\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 10:23",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01TzBlemlRcFF3RlVaWS1WUnM3aEVrUTJPemx6Xy0xdjY5bVRNRktQZEUzaUt2b0VfRXdfMHkwd2RPTGx0QXhUOHdMNURWZE1JQUdfVV82QnBKbDNIb01kbWlLS1Bvczl2SUUxeGtQYVBTaGlEUWlQd9IBeEFVX3lxTE01TzBlemlRcFF3RlVaWS1WUnM3aEVrUTJPemx6Xy0xdjY5bVRNRktQZEUzaUt2b0VfRXdfMHkwd2RPTGx0QXhUOHdMNURWZE1JQUdfVV82QnBKbDNIb01kbWlLS1Bvczl2SUUxeGtQYVBTaGlEUWlQdw?oc=5"
   },
   {
    "id": "5411e87e22af",
@@ -784,7 +973,7 @@
    "id": "2e7bc43e25ac",
    "cat": "증권",
    "tags": [],
-   "title": "“AI 인프라에서 '돈 버는 곳'으로”…2027년 주도주 대해부 [빈난새의 빈틈없이 마켓]",
+   "title": "중국이 안 판다고?…'한국엔 기회' 2027년 주도주는 '이것' [빈난새의 빈틈없이 마켓]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-04 10:00",
@@ -1685,10 +1874,8 @@
   {
    "id": "b84396436c78",
    "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[마켓라이브]코스피 7거래일째 상승 시도...양자보안 테마 급부상에 엑스게이트 또 '상한가'",
+   "tags": [],
+   "title": "[마켓라이브]코스피 2%대 상승… SK하이닉스 시총 1000조 탈환",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-04 08:28",
