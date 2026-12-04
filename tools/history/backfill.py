@@ -119,7 +119,9 @@ for key, nsym, ysym, name in [("kospi", "KOSPI", "^KS11", "코스피"), ("kosdaq
     s, src = {}, ""
     for fn, arg, label in [(naver_index, nsym, "네이버"), (yahoo_index, ysym, "야후")]:
         try:
-            s = {d: v for d, v in fn(arg).items() if d >= IDX_START}
+            kst = dt.datetime.utcnow() + dt.timedelta(hours=9)
+            cut = kst.strftime("%Y-%m-%d") if kst.hour * 60 + kst.minute >= 15 * 60 + 40 else (kst - dt.timedelta(days=1)).strftime("%Y-%m-%d")
+            s = {d: v for d, v in fn(arg).items() if IDX_START <= d <= cut}  # 장 마감 전 당일 값(장중)은 빼기
             if len(s) > 1000:
                 src = label
                 break
