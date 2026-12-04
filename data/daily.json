@@ -113,6 +113,189 @@
    "asof": "11/20 TrendForce"
   }
  ],
+ "indexHistory": {
+  "note": "코스피·코스닥 장기 추이(단위 pt). latest=최근 종가, changes=최근 종가의 기간별 등락률, yearEnd=연도별 마지막 거래일 종가(올해는 최근 종가), monthly=최근 12개월 월평균, highLow=2016년 이후 최고·최저 종가. 그날 시세는 markets를 보세요.",
+  "asof": "2026-12-03",
+  "latest": {
+   "kospi": 5518.27,
+   "kosdaq": 756.13
+  },
+  "changes": {
+   "1년": {
+    "base": "2025-12-03",
+    "kospi": "+36.7%",
+    "kosdaq": "-18.9%"
+   },
+   "3년": {
+    "base": "2023-12-01",
+    "kospi": "+120.3%",
+    "kosdaq": "-8.6%"
+   },
+   "5년": {
+    "base": "2021-12-03",
+    "kospi": "+85.9%",
+    "kosdaq": "-24.3%"
+   },
+   "10년": {
+    "base": "2016-12-02",
+    "kospi": "+180.0%",
+    "kosdaq": "+28.9%"
+   }
+  },
+  "yearEnd": [
+   {
+    "year": "2016",
+    "date": "2016-12-29",
+    "kospi": 2026.46,
+    "kosdaq": 631.44
+   },
+   {
+    "year": "2017",
+    "date": "2017-12-28",
+    "kospi": 2467.49,
+    "kosdaq": 798.42
+   },
+   {
+    "year": "2018",
+    "date": "2018-12-28",
+    "kospi": 2041.04,
+    "kosdaq": 675.65
+   },
+   {
+    "year": "2019",
+    "date": "2019-12-30",
+    "kospi": 2197.67,
+    "kosdaq": 669.83
+   },
+   {
+    "year": "2020",
+    "date": "2020-12-30",
+    "kospi": 2873.47,
+    "kosdaq": 968.42
+   },
+   {
+    "year": "2021",
+    "date": "2021-12-30",
+    "kospi": 2977.65,
+    "kosdaq": 1033.98
+   },
+   {
+    "year": "2022",
+    "date": "2022-12-29",
+    "kospi": 2236.4,
+    "kosdaq": 679.29
+   },
+   {
+    "year": "2023",
+    "date": "2023-12-28",
+    "kospi": 2655.28,
+    "kosdaq": 866.57
+   },
+   {
+    "year": "2024",
+    "date": "2024-12-30",
+    "kospi": 2399.49,
+    "kosdaq": 678.19
+   },
+   {
+    "year": "2025",
+    "date": "2025-12-30",
+    "kospi": 4214.17,
+    "kosdaq": 925.47
+   },
+   {
+    "year": "2026",
+    "date": "2026-12-03",
+    "kospi": 5518.27,
+    "kosdaq": 756.13
+   }
+  ],
+  "monthly": [
+   {
+    "month": "2026-01",
+    "kospi": 4807.38,
+    "kosdaq": 995.23
+   },
+   {
+    "month": "2026-02",
+    "kospi": 5575.4,
+    "kosdaq": 1138.17
+   },
+   {
+    "month": "2026-03",
+    "kospi": 5524.28,
+    "kosdaq": 1125.02
+   },
+   {
+    "month": "2026-04",
+    "kospi": 6061.49,
+    "kosdaq": 1138.84
+   },
+   {
+    "month": "2026-05",
+    "kospi": 7705.07,
+    "kosdaq": 1151.04
+   },
+   {
+    "month": "2026-06",
+    "kospi": 8468.8,
+    "kosdaq": 970.59
+   },
+   {
+    "month": "2026-07",
+    "kospi": 7000.54,
+    "kosdaq": 784.29
+   },
+   {
+    "month": "2026-08",
+    "kospi": 6633.05,
+    "kosdaq": 824.73
+   },
+   {
+    "month": "2026-09",
+    "kospi": 6847.75,
+    "kosdaq": 825.14
+   },
+   {
+    "month": "2026-10",
+    "kospi": 6046.31,
+    "kosdaq": 809.16
+   },
+   {
+    "month": "2026-11",
+    "kospi": 5157.44,
+    "kosdaq": 678.4
+   },
+   {
+    "month": "2026-12 (진행 중)",
+    "kospi": 5383.9,
+    "kosdaq": 740.02
+   }
+  ],
+  "highLow": {
+   "kospi": {
+    "high": {
+     "value": 9114.55,
+     "date": "2026-06-22"
+    },
+    "low": {
+     "value": 1457.64,
+     "date": "2020-03-19"
+    }
+   },
+   "kosdaq": {
+    "high": {
+     "value": 1226.18,
+     "date": "2026-04-27"
+    },
+    "low": {
+     "value": 428.35,
+     "date": "2020-03-19"
+    }
+   }
+  },
+  "src": "네이버 금융 일별 종가 (https://mingugim33.github.io/pcb-registry/data/history/index_daily.json), 차트: https://mingugim33.github.io/pcb-registry/#market"
+ },
  "holidays": [
   {
    "country": "KR",
