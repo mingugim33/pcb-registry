@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 2619,
+ "count": 2627,
  "items": [
+  {
+   "id": "7351325afcec",
+   "cat": "국제",
+   "tags": [],
+   "title": "中 '호랑이 사냥' 속도…한 달 새 전현직 지방 당서기 3명 조사",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-05 17:35",
+   "url": "https://www.hankyung.com/article/2026120513777"
+  },
   {
    "id": "5e3da5cfbc8c",
    "cat": "업무",
@@ -33,6 +43,36 @@
    "src": "한국경제 국제",
    "date": "2026-12-05 17:12",
    "url": "https://www.hankyung.com/article/2026120513667"
+  },
+  {
+   "id": "ff0727fd76e2",
+   "cat": "일반",
+   "tags": [],
+   "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대",
+   "desc": "국내 전기차 충전 운영(CPO) 시장이 대기업과 대형 사모펀드(PEF) 중심의 단독 경영·수직계열화 체제로 빠르게 재편되고 있다. 고정비 부담과 안전 규제 강화로 영세 사업자가 이탈하는 가운데, 자본력을 갖춘 빅플레…",
+   "src": "전자신문",
+   "date": "2026-12-05 17:09",
+   "url": "https://www.etnews.com/20261205000100"
+  },
+  {
+   "id": "9718da58a4ad",
+   "cat": "일반",
+   "tags": [],
+   "title": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
+   "desc": "네이버가 대화형 인공지능(AI) 검색 서비스 'AI탭'에 쇼핑 광고를 노출한다. 이는 요약형 검색 서비스 'AI 브리핑'에 이은 2번째 AI 광고 지면으로, AI 수익화에 박차를 가하는 것으로 풀이된다. 5일 업계에…",
+   "src": "전자신문",
+   "date": "2026-12-05 17:09",
+   "url": "https://www.etnews.com/20261205000099"
+  },
+  {
+   "id": "d661b531c5e4",
+   "cat": "일반",
+   "tags": [],
+   "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+   "desc": "11번가에서 외부의 비정상적인 시스템 접근으로 고객과 판매자 개인정보가 유출되는 사고가 발생했다. 비밀번호와 결제 정보 등 주요 민감 정보는 빠져나가지 않은 것으로 확인됐다. 11번가는 사고 인지 즉시 접근 경로를…",
+   "src": "전자신문",
+   "date": "2026-12-05 17:08",
+   "url": "https://www.etnews.com/20261205000090"
   },
   {
    "id": "bf044ec51d5b",
@@ -97,6 +137,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 16:32",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wNkoxeXVsVTE0WDlIOE55ZlZJcGhTcnU1eEVIT2pkY2RyVlJKWHFvU2RjMUs5RnpXRWdkVG50YUxJNUtxUHZVQUoyUHp2U3ZuOFdZLUJkaHUtcTFMTDhVbVdKeTc5UlZRY0RLbA?oc=5"
+  },
+  {
+   "id": "42e34f5462c1",
+   "cat": "업무",
+   "tags": [],
+   "title": "안성시·SK하이닉스, 반도체 방류수 '물길 변경' 추진…농업용수 취수도 개편",
+   "desc": "SK하이닉스가 용인 반도체클러스터 방류수의 고삼저수지 우회 배출을 추진한다. 5일 안성시에 따르면 시는 지난 4일 기후에너지환경부, SK하이닉스, 한국농어촌공사 등과 주민설명회를 열고 방류 경로 변경과 수질관리 대책…",
+   "src": "전자신문",
+   "date": "2026-12-05 16:20",
+   "url": "https://www.etnews.com/20261205000088"
   },
   {
    "id": "7cfc5ee97572",
@@ -277,6 +327,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 15:27",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cUs0cGp2V0l0M2ZmUUpUNk9rdGdkaC1aMlJDTWxvcVhpLVVmTHI2Y2ZQdVFZYW5EbXRLdFhNanF3RWxtOHdtbDllNEpNN01wNTdBbkd1TU92TEJLc21zUkhWMnpSX2VxRWhv?oc=5"
+  },
+  {
+   "id": "f958abb70b0a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…한국도 거론 - 한스경제",
+   "desc": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…한국도 거론 한스경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 15:27",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0d1ktQUpGdzhRQmxveDBHc2JUalMyRktWSDRxZGZEQ0w0NFhIeGhGSHBsMDlLeEsyd05IV181ZUJSN0NPS3BzYnhQZlVXSjB6LXpzRnNJcHUzS1g4ZUh3N3pkVU5IOGdUdkxB?oc=5"
   },
   {
    "id": "e83642c0796f",
@@ -1331,6 +1393,16 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nM1VYaHhJaTRiTGhtX0VsWUtYem1DdkJBY3Y0aWZhTzRLRWRUZVRjWk50QWFwMnRiZlZqMm9NTmZSREZ6Yno0ei1qMmEyUlVpcTNfZTZJdUlvMkxJQ0xxOTNOZnZ3el9NM0HSAW5BVV95cUxPZ3BnRGwyZHZPUl8wQ1NiRmdCQW9nMEl1NEJLUUdLLV9vUkxtR1JNR2xWREF2TWpTcjY0QlVBbHFkRkJJNjY4eWJFY2duXzlub0kzM2ZDOUlxTGpTX1loNEd1bGg2M19pV01zUkNlZw?oc=5"
   },
   {
+   "id": "9c6e1c04962c",
+   "cat": "일반",
+   "tags": [],
+   "title": "김고은 지원사격! 코드 쿤스트, 'Love is Blind' 아트워크",
+   "desc": "배우 김고은이 프로듀서 코드 쿤스트(CODE KUNST)의 노래에 표정을 더했다. 코드 쿤스트는 4일 오후 여섯 번째 정규앨범 'Prankstar'의 더블 타이틀곡 가운데 하나인 'Love is Blind (Feat…",
+   "src": "전자신문",
+   "date": "2026-12-05 13:08",
+   "url": "https://www.etnews.com/20261205000067"
+  },
+  {
    "id": "3f0579e7008b",
    "cat": "업무",
    "tags": [
@@ -1411,6 +1483,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 12:54",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TQkdKQTFoVmJieDZkbGw3dm1uR2JPU1paX01vbHhOLW1lWGhuNElsX3BhNjdUSjdESWVIWXE3QlZqTUhiNlVuQ3RwdzEzMmZGa2ptM09mWlFheC12N2hFTnh3?oc=5"
+  },
+  {
+   "id": "41b70a097de8",
+   "cat": "일반",
+   "tags": [],
+   "title": "13년 만의 '역주행'…베스티, 美 빌보드도 '주목'",
+   "desc": "그룹 베스티(BESTie)의 늦게 핀 전성기가 미국 빌보드까지 홀렸다. 빌보드(Billboard)는 4일(현지 시간) 베스티(혜연, 유지, 다혜, 해령)의 단독 인터뷰를 게재했다. 2013년 발표한 '연애의 조건'이…",
+   "src": "전자신문",
+   "date": "2026-12-05 12:51",
+   "url": "https://www.etnews.com/20261205000061"
   },
   {
    "id": "e33d61d121a3",
