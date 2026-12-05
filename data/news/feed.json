@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-06 08:00",
- "count": 2735,
+ "updated": "2026-12-06 08:30",
+ "count": 2746,
  "items": [
+  {
+   "id": "90f52b22d130",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI가 다 만든 노래, 유튜브서 구독료 못 받는다",
+   "desc": "[지디넷코리아]유튜브가 AI로 처음부터 끝까지 만든 음악을 유료 구독 수익 배분 대상에서 빼고, 가수의 목소리를 흉내 낸 AI 콘텐츠를 자동으로 찾아내는 도구도 도입한다.왈리드 디아브 유튜브 글로벌 음반 사업개발 총…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20261206081110"
+  },
+  {
+   "id": "f75817d70f8b",
+   "cat": "사회",
+   "tags": [],
+   "title": "제주 강풍 피해 밤사이 속출…간판·신호등 추락에 항공편 무더기 결항",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-06 08:20",
+   "url": "https://www.hankyung.com/article/2026120616907"
+  },
+  {
+   "id": "e1b998c2a93e",
+   "cat": "IT",
+   "tags": [],
+   "title": "[르포] 챗봇 넘어 현실 세계로…라스베이거스서 만난 피지컬 AI",
+   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] \"너희 혹시 밀레니엄 팔콘에서 일해 본 적 있어?\"디즈니 관계자가 영화 '스타워즈' 속 외계 종족을 구현한 로봇에 말을 걸었다. 인공지능(AI)을 탑재한 로봇 세 대…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 08:18",
+   "url": "https://zdnet.co.kr/view/?no=20261205142213"
+  },
+  {
+   "id": "94b61500e1b5",
+   "cat": "IT",
+   "tags": [],
+   "title": "수명 다한 위성 바꾼다...유텔샛, 원웹 교체 위성 첫 발사",
+   "desc": "[지디넷코리아]위성통신 기업 유텔샛이 저궤도 위성통신망 원웹의 위성을 교체하기 위해 새 위성 32기를 쏘아 올린다. 수명이 다한 위성을 차례로 바꾸면서 통신 용량도 늘리는 669기 규모 사업의 첫 발사다.유텔샛이 갱…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 08:10",
+   "url": "https://zdnet.co.kr/view/?no=20261206080557"
+  },
   {
    "id": "b38850d25af3",
    "cat": "IT",
@@ -11,6 +51,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-06 08:00",
    "url": "https://zdnet.co.kr/view/?no=20261205205111"
+  },
+  {
+   "id": "71c11140ca27",
+   "cat": "경제",
+   "tags": [],
+   "title": "암 진단 후 보험료 납입면제…갱신 때도 적용될까요?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 08:00",
+   "url": "https://www.hankyung.com/article/202612049831i"
+  },
+  {
+   "id": "6fe98e566d2a",
+   "cat": "증권",
+   "tags": [],
+   "title": "개미들 '비명' 터졌는데…'코스피 또 고비 온다' 서늘한 경고 [주간전망]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-06 08:00",
+   "url": "https://www.hankyung.com/article/2026120512526"
   },
   {
    "id": "d9c57c846b00",
@@ -33,6 +93,16 @@
    "url": "https://www.hankyung.com/article/2026120616467"
   },
   {
+   "id": "486edefe0f25",
+   "cat": "경제",
+   "tags": [],
+   "title": "헤드폰 쓰고 커피 한 잔…'시간당 1만원' 2030 핫플 어디길래 [박수림의 요즘 여기]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 07:30",
+   "url": "https://www.hankyung.com/article/202612040197g"
+  },
+  {
    "id": "47f9929afc39",
    "cat": "IT",
    "tags": [
@@ -43,6 +113,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-06 07:28",
    "url": "https://zdnet.co.kr/view/?no=20261206072811"
+  },
+  {
+   "id": "bf5b0331ebbe",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"탄압\" vs \"규제 필요\"…'만 14세 미만' SNS 규제 가능할까 [이정우의 중대사안]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-06 07:25",
+   "url": "https://www.hankyung.com/article/202612037111H"
+  },
+  {
+   "id": "45679f6944bc",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대차 싼타페 HEV, 美 판매 신기록…연간 7만대 돌파 눈앞",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 07:24",
+   "url": "https://www.hankyung.com/article/2026120616407"
   },
   {
    "id": "c639d9507daa",
@@ -65,6 +155,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-06 07:02",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Sc3NQLXZOdFpfSkhiYkx3cWdxaGxZcncwSXdZVU5lUS03OGZXbjFsLThlX0FrNm1zeTBRZUhxUlB3WFl1YzRHNjRZRUpxZw?oc=5"
+  },
+  {
+   "id": "981d6e7632f5",
+   "cat": "경제",
+   "tags": [],
+   "title": "상장사 합병가액 산정방식의 변화와 이사회의 과제 [디엘지 기업법무 핵심노트]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 07:00",
+   "url": "https://www.hankyung.com/article/202611300023i"
+  },
+  {
+   "id": "e890f1548fb4",
+   "cat": "경제",
+   "tags": [],
+   "title": "팔지도 않는 나라서 '대박' 조짐…러시아 MZ 홀린 K등산복 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 07:00",
+   "url": "https://www.hankyung.com/article/202612048939i"
   },
   {
    "id": "21a21cf7542d",
