@@ -1,7 +1,76 @@
 {
- "updated": "2026-12-05 18:30",
- "count": 2664,
+ "updated": "2026-12-05 18:45",
+ "count": 2672,
  "items": [
+  {
+   "id": "4a647d4fc3c4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박 - JTBC",
+   "desc": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 18:40",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pUk0teExCZ3BmZGpkdTBmOGxrRUtuU01HX2NaeEQ3ZTJGZk10T2l3SWVSd0hqMlpoWi1Wc2pLREVUZTVXVXV1QzlUSXd1dGFxN2VxQw?oc=5"
+  },
+  {
+   "id": "205819911b52",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\" - 싱글리스트",
+   "desc": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\" 싱글리스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 18:29",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKSFg5YkZfU01RTC1iSllLMF9GckRXMmZBMldtWjF2NWRpSDdNcjVsRGJieHpBQ0tKaFYxM2h6bnlzQzBIaC02REh1ZVlHRTZ2TnpfNnRBRFItUVhYSndjVmY2Y0dUUQ?oc=5"
+  },
+  {
+   "id": "cbe1648bc008",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신생·주목"
+   ],
+   "title": "고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가",
+   "desc": "국내 개인투자자들이 최근 주가가 급락한 엔비디아 주식을 1조원 넘게 사들였다. 젠슨 황 최고경영자(CEO)를 둘러싼 정치적 논란과 인공지능(AI) 반도체의 중국 우회 수출 의혹으로 주가가 고점 대비 30% 넘게 하락…",
+   "src": "전자신문",
+   "date": "2026-12-05 18:23",
+   "url": "https://www.etnews.com/20261205000110"
+  },
+  {
+   "id": "64fbacaf8d4f",
+   "cat": "IT",
+   "tags": [],
+   "title": "11번가 개인정보 7485명분 유출…피해자 대부분 판매자",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-05 18:15",
+   "url": "https://www.hankyung.com/article/2026120513947"
+  },
+  {
+   "id": "1bedef5fac07",
+   "cat": "국제",
+   "tags": [],
+   "title": "'스시자로' 찾는 한국인 몰리자…日 우체국, 냉장 보관 서비스 중단",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-05 18:15",
+   "url": "https://www.hankyung.com/article/2026120513937"
+  },
+  {
+   "id": "fc49a40e3da4",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122번",
+   "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 미국 의회 비공개 청문회에서 '기억나지 않는다'와 '모른다'는 취지의 답변을 260차례 반복한 것으로 나타났다. AI 반도체의 중국 유출 가능성을 둘러싼 의혹이 집중적으로 제기…",
+   "src": "전자신문",
+   "date": "2026-12-05 18:06",
+   "url": "https://www.etnews.com/20261205000109"
+  },
   {
    "id": "3e9eabb30b2e",
    "cat": "업무",
@@ -13,6 +82,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 18:05",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxUDBPZW13QlF3YW5IT0tvQ1FrbnV3VFE5SVVRSDZ0SlZmNDdjU3ZFZW1MTWxtZjk2ZXluQUhmSlRHYTN0b2FGbXBCYk1zZk5pTmFySWNQaEQ5TmotOGRtVDE1ZTNMYkFCTUE?oc=5"
+  },
+  {
+   "id": "b2d2fb996531",
+   "cat": "일반",
+   "tags": [],
+   "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속'",
+   "desc": "삼성전자 인도 노이다·첸나이 공장이 국제 물관리 인증에서 최고 등급을 받았다. 한국·중국·베트남에 이어 인도까지 인증이 확대되면서, 물 관리를 생산 경쟁력 한 축으로 삼는 전략이 삼성전자 글로벌 제조망 전반에 자리…",
+   "src": "전자신문",
+   "date": "2026-12-05 18:04",
+   "url": "https://www.etnews.com/20261205000108"
   },
   {
    "id": "7d2e56942878",
@@ -70,7 +149,7 @@
    "id": "6c42a655d6f4",
    "cat": "국제",
    "tags": [],
-   "title": "\"회사 그만두고 싶다\"던 직장인…AI에 돈 맡겼더니 '초대박'",
+   "title": "\"나 대신 돈 좀 벌어봐\"…AI에 13만원 맡겼더니 '4억 잭팟'",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-05 17:19",
@@ -241,6 +320,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-05 16:07",
    "url": "https://zdnet.co.kr/view/?no=20261205155111"
+  },
+  {
+   "id": "1bb98375706f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 ＂美 공장 안 지으면 300% 관세＂…한국 등 겨냥 - 한국경제TV",
+   "desc": "트럼프 ＂美 공장 안 지으면 300% 관세＂…한국 등 겨냥 한국경제TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 16:02",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1UjNXckx2QUJHc24tbHR6NnFlT3Vrc3RBdGNsamFMQ0VnZ3FkeWtEWVpaMzQyV3YyMXdMQ0pXV3dScTFOV2JQZmZFQkwyXzBTb1k1Qm9OQjdvSWRJTDVHZlE1M0IwNXAwM0JqS2tsQ1VPU2hKcTJ3?oc=5"
   },
   {
    "id": "b2bdf6a33991",
@@ -689,6 +780,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 14:38",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KTmQ2WTZicmI3bDZYUG5lbmFaRTVhNjhSa0t4X1ZZNU9JMUxFYXhkSzZBY2NPektoaWstdXJoT3V6T2NKWDNubUVrR0ZnMkgyc2lwV1o0V1hrTGxoLTdsXzgyTjA4dktOeWtBRQ?oc=5"
+  },
+  {
+   "id": "f36392c87d25",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”...한국도 언급 - 미디어펜",
+   "desc": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”...한국도 언급 미디어펜",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 14:37",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yOTFEWHhFQVV6LUNkSFdJZFVMT2FQM1Riam4xRURFTkhXZVdld1VoNXQzTmg0azJzT25rVEFyMmg1TDZ2U19tT2hybWJpY0pkV290aNIBWEFVX3lxTFBOY09LQXBKNW80YWxHUnYwQ2RZaXFqYldmOENqWVRGR0pfdkpGQmJkSWc1aV9KSkJrZUtmU2thb2xrdVVRTkNGQjJyeHhsN2hoRjVxWGNvODU?oc=5"
   },
   {
    "id": "a29e0b036233",
@@ -27934,16 +28037,6 @@
    "src": "한국경제 스포츠",
    "date": "2026-11-29 13:21",
    "url": "https://www.hankyung.com/article/202611296870i"
-  },
-  {
-   "id": "02a4c9c1e4b6",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "\"김기동 나가\" 외치던 팬들 환호…10년 만에 웃은 FC서울",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-11-28 18:31",
-   "url": "https://www.hankyung.com/article/2026112861877"
   }
  ]
 }
