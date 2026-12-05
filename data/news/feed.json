@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-05 12:15",
- "count": 2495,
+ "updated": "2026-12-05 12:30",
+ "count": 2501,
  "items": [
+  {
+   "id": "f1a7dbb99b08",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 보이스피싱 탐지 기준 생긴다",
+   "desc": "[지디넷코리아]AI로 만든 음성에 삽입한 워터마크를 잡음이 섞이거나 음질이 떨어진 상태에서도 찾아낼 수 있는지 평가하는 공통 기준이 마련됐다. 통신사의 보이스피싱 탐지 서비스 등에 쓰이는 워터마크 기술의 성능을 같은…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-05 12:26",
+   "url": "https://zdnet.co.kr/view/?no=20261205122654"
+  },
+  {
+   "id": "20662a7358de",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론 - 경향신문",
+   "desc": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국도 콕 집어 거론 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 12:25",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcGxiQl85VFNkUVhyOVZ0N25QOGVIQzk5LXdRTnRGREd2QUdUSVRTUXhyR1ZqaVYydmh3X2owb1Q4QjZXaEhVSktRNlQ4UWRCbFZKSnYycTZpN1Q3Y1BiSHROaWVKUmtWQ1RIckZ2QV9lSmlsRG5IZElhdzcwamFJdEdFQ0JwTWx2QUx6WmNSVE9PQV9MQXlvZXZJMUpmdlpiUVNiR2VRVm9RQQ?oc=5"
+  },
+  {
+   "id": "43b4ecf3401c",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 과학기술정보통신부",
+   "desc": "[지디넷코리아]◇과장급 전보▲ 네트워크정책과장 홍사찬 ▲ 통신정책기획과장 김준모 ▲ 통신이용제도과장 한정원",
+   "src": "ZDNet Korea",
+   "date": "2026-12-05 12:21",
+   "url": "https://zdnet.co.kr/view/?no=20261205122137"
+  },
+  {
+   "id": "9c70578892ab",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세 압박 재차 경고 - 아시아경제",
+   "desc": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세 압박 재차 경고 아시아경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 12:17",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zeUZMMlMzelBOdTVnWnZFSXUySGpNVGFjSFJGVllwVHpTazR5VlJ2UnM4aU9RbkRsMHhKblNfa1BlSy1teDZxVnI1T3NKS3dNSTE1cnBFZ2lreE1PMVhwQg?oc=5"
+  },
   {
    "id": "8ab7cc9ef5dd",
    "cat": "일반",
@@ -69,6 +113,16 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yYnlOelUxVllUMi1nWUhzd0V4U0tscmhVelVGVnhFenpCRVZVbjBzNUFQdDhLWDRWd2ZIeTRYRlM5ZEJhTTVmbUxRM1psVFJfTXFQd2psQ2IyTHc4V01hTXRMYk5nTVVJRHZkalhabW1mTzA?oc=5"
   },
   {
+   "id": "1680ff6cae40",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"35살은 왜 지원 안 해줘요\"…청년 혜택에 분통 터진 이유 [김익환의 부처 핸즈업]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-05 11:14",
+   "url": "https://www.hankyung.com/article/202612051169i"
+  },
+  {
    "id": "16d471d49090",
    "cat": "사회",
    "tags": [],
@@ -127,6 +181,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-05 11:00",
    "url": "https://www.hankyung.com/article/202612040847i"
+  },
+  {
+   "id": "fd9387f90b11",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "안와르: 말레이시아, 미국과 우호국으로서 관세 협상 진행할 것 - IDNFinancials",
+   "desc": "안와르: 말레이시아, 미국과 우호국으로서 관세 협상 진행할 것 IDNFinancials",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 11:00",
+   "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPU2w2eVJjUXN2dXhhajVuWjZaRzF4a2FZMUNPcVpQMFN4d0JwTFJPVzRWSGFhT2NOX2tqSDEwU0U1aW1DOGFBaGJDLTViNnl1R3NKRFNiQ21ERTlNbWg2amZrdDB3N3A0MHBHaXozZXQ0TGo4Zy1oWTNkZE5hTmJDaGtCbWxReGtxMDc2RzBHNFM3OHI2NV9JcWtQYWJmU1c4aV94eXV4amdENDdfU0ZseHhwS0tMUE40eV9fRUdoSEFoa2tHa3plbHVIRDNCSVpYT1JBdmg5TEVzNkN4ZExOakpKanI5S1h2RE85UG11UHZiNWlzWUtwNF9tSnV5RlBBWlgwSU4zSEpxbS1VbkJ1SVFic0FES1RyNVQ1V181QXk1T0tGcWtZeVlyNS13by1VTGcyVzFkRm5ESTQyMi1LVnl3MUlRbWZFN3dFODZVWEVqYXFGdEdoY19DaFlxU0h6X0gwb2ZGRmNEOTRRZ0FiN0ZTdDBXc1JwSjVJYzh2ZmF4LTIzUEtiRlVUSjU?oc=5"
   },
   {
    "id": "f87a9ae48188",
