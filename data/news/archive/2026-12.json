@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 2441,
+ "count": 2447,
  "items": [
+  {
+   "id": "f87a9ae48188",
+   "cat": "IT",
+   "tags": [],
+   "title": "테이텀 \"AI활용 막는 대신 허용 기준 세우는 보안 필요\"",
+   "desc": "[지디넷코리아]클라우드 보안 기업 테이텀시큐리티(대표 양혁재, 이하 테이컴)이 인공지능(AI) 코딩 에이전트의 파일 읽기 도구를 막아도, 접속 인증 정보인 응용프로그램 인터페이스(API) 키가 새는 경로 7개 중 6…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-05 10:43",
+   "url": "https://zdnet.co.kr/view/?no=20261204163214"
+  },
+  {
+   "id": "d046d234d29a",
+   "cat": "IT",
+   "tags": [
+    "공시"
+   ],
+   "title": "엑셈, 56억 규모 한전 ‘MDMS 사업’ 수주",
+   "desc": "[지디넷코리아]AI 및 IT 인프라 성능 관리 솔루션 전문 기업 엑셈(대표 조종암, 고평석)이 56억 원 규모의 한국전력 ‘MDMS 수용기반 확대 및 운영환경 개선 사업’ 단일판매·공급계약을 4일 공시했다.엑셈은 한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-05 10:34",
+   "url": "https://zdnet.co.kr/view/?no=20261205103443"
+  },
+  {
+   "id": "cf0940c09af7",
+   "cat": "사회",
+   "tags": [],
+   "title": "원광보건대 빠지고 연세대 입학연도 틀리고…한준호 중수청 고발",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-05 10:29",
+   "url": "https://www.hankyung.com/article/2026120511617"
+  },
   {
    "id": "1e294b78fcde",
    "cat": "IT",
@@ -11,6 +43,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-05 10:25",
    "url": "https://zdnet.co.kr/view/?no=20261205102539"
+  },
+  {
+   "id": "3cdc525922a8",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"한국보다 싸다\" 마운자로 사러 日로…제조사도 공급 우려",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-05 10:23",
+   "url": "https://www.hankyung.com/article/2026120511547"
   },
   {
    "id": "2d55f7379489",
@@ -63,6 +105,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-05 10:08",
    "url": "https://zdnet.co.kr/view/?no=20261205100616"
+  },
+  {
+   "id": "c606cfe9bfab",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"여성이면 누구든 상관없었다\"…19세 대학생 숨지게 한 유학생 진술",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-05 10:08",
+   "url": "https://www.hankyung.com/article/2026120511317"
   },
   {
    "id": "785bd94d9a55",
@@ -191,6 +243,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-05 09:24",
    "url": "https://www.hankyung.com/article/2026120511077"
+  },
+  {
+   "id": "5e79d16ecf3f",
+   "cat": "국제",
+   "tags": [],
+   "title": "중국 군용 휴머노이드와 97% 점유율 - 중국 로봇 굴기의 명암 > 두뇌 한계 드러낸 로봇병사와 증시 압박 = 중국 리스크 팩트체크 | - 데일리머니",
+   "desc": "중국 군용 휴머노이드와 97% 점유율 - 중국 로봇 굴기의 명암 > 두뇌 한계 드러낸 로봇병사와 증시 압박 = 중국 리스크 팩트체크 | 데일리머니",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 09:24",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqUElReWJmZEhGcmQ2OTV2Rkh6bG0xdjd0V3l0dmwtc0V6N2hRN0RkZEtoSWUyaWxjLTZnVTVaaFJTUmJXRWZqUXNWZ0NId0tBZDRGc3VnTEtSa19vS1VTczZNR3o2M25lT2FVejZPcVVmLVhwZnc?oc=5"
   },
   {
    "id": "c918b225a681",
