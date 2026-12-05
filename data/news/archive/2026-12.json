@@ -1,7 +1,37 @@
 {
  "month": "2026-12",
- "count": 2408,
+ "count": 2416,
  "items": [
+  {
+   "id": "87f8fb1de5fd",
+   "cat": "일반",
+   "tags": [],
+   "title": "몸에 좋다고 매일 먹었는데…“콩팥 망가진다” 전 서울대병원장이 경고한 영양제",
+   "desc": "건강을 챙기려고 매일 먹는 영양제가 오히려 콩팥 건강을 해칠 수 있다는 경고가 나왔다. 특히 고용량 비타민C는 체내에서 결석의 원인이 되는 물질로 바뀔 수 있어 주의가 필요하다. 몸에 좋다는 이유만으로 영양제를 과도…",
+   "src": "전자신문",
+   "date": "2026-12-05 09:00",
+   "url": "https://www.etnews.com/20261205000040"
+  },
+  {
+   "id": "bd2eb6a25271",
+   "cat": "업무",
+   "tags": [],
+   "title": "HMM, 美 터미널 투자 확대…하역 능력 50% 키운다",
+   "desc": "HMM이 미국 서부 항만 물류 거점에 대한 투자를 확대한다. 노후 하역 장비를 교체하고 터미널 운영 시설을 개선해 미주 항로 경쟁력을 강화하겠다는 전략이다. 5일 업계에 따르면 HMM은 미국 워싱턴주 타코마항에 위치…",
+   "src": "전자신문",
+   "date": "2026-12-05 09:00",
+   "url": "https://www.etnews.com/20261204000281"
+  },
+  {
+   "id": "34402fc29a5f",
+   "cat": "증권",
+   "tags": [],
+   "title": "“딸에게 아파트 물려주려 했는데”…재건축 앞두고 무슨 일이",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-05 09:00",
+   "url": "https://www.hankyung.com/article/202612037131i"
+  },
   {
    "id": "cff9212bce1c",
    "cat": "IT",
@@ -21,6 +51,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-05 08:42",
    "url": "https://www.hankyung.com/article/2026120510677"
+  },
+  {
+   "id": "30493b0dad5e",
+   "cat": "업무",
+   "tags": [],
+   "title": "“SK하이닉스, 美 뉴욕 60조 규모 낸드 공장 계획 접었다”",
+   "desc": "SK하이닉스의 미국 자회사 솔리다임이 미국 뉴욕주에 추진하던 450억달러(약 59조4000억원) 규모의 낸드플래시 메모리 공장 건설 계획을 철회한 것으로 알려졌다. 낸드 시장의 성장세가 둔화하는 가운데 미국 정부의…",
+   "src": "전자신문",
+   "date": "2026-12-05 08:36",
+   "url": "https://www.etnews.com/20261205000039"
+  },
+  {
+   "id": "3d66c2650ef5",
+   "cat": "증권",
+   "tags": [],
+   "title": "오픈AI가 망친 반등+젠슨 다시 사임?…\"AI, 터지는 게 아니라 꺼진다\" [김현석의 월스트리트나우]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-05 08:34",
+   "url": "https://www.hankyung.com/article/202612051052i"
   },
   {
    "id": "1fc7a8cc48f8",
@@ -101,6 +151,16 @@
    "src": "전자신문",
    "date": "2026-12-05 08:16",
    "url": "https://www.etnews.com/20261205000037"
+  },
+  {
+   "id": "77d671a5c925",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-05 08:15",
+   "url": "https://www.hankyung.com/article/2026120510407"
   },
   {
    "id": "7cdfd43b4144",
@@ -351,6 +411,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-05 06:00",
    "url": "https://www.hankyung.com/article/202612012873i"
+  },
+  {
+   "id": "14e9ff7c0764",
+   "cat": "국제",
+   "tags": [],
+   "title": "중국 막으려다 철강 한일전 벌어졌다...한·일 분쟁의 딜레마 - 조선일보",
+   "desc": "중국 막으려다 철강 한일전 벌어졌다...한·일 분쟁의 딜레마 조선일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 06:00",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZnNDZWxGcWZheF8yNU9YVDhWTG1wQXdVYW9UOUw5b1lhNEpEWGlWQlNBTTd6bEFKQzlGZDBGaWpWWkNxVEx1WEtvSHFIMjNROVBPdWFQXzhELVNRWllfOFV0UzhEVENweTBNTnE3QWxudnZmOEJVLTBhMkc3WENWOGE5TkpJdHdUZzZjaklnZGt5YktOd3BuMUJndFFUNURXX2ptQ0dHTndIRElkeEFGY1lIVkNFLUtYcDZ6OU5QSjV6TE9KS1lDRTVfNW0yN3lqdWZzTkwxakp4WDU5NVlEMA?oc=5"
   },
   {
    "id": "8c746cf20c09",
@@ -3035,6 +3105,19 @@
    "src": "한국경제 사회",
    "date": "2026-12-04 15:55",
    "url": "https://www.hankyung.com/article/202612040235H"
+  },
+  {
+   "id": "574106de566e",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "젠슨 황 불륜은 '빙산의 일각'…美의원 \"상무차관이 수출규제 회피 도와\" - 뉴시스",
+   "desc": "젠슨 황 불륜은 '빙산의 일각'…美의원 \"상무차관이 수출규제 회피 도와\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-04 15:55",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tVTJ3Rk1YZHptNHFXM2RhemVIUEhDSmNzV1Z5ZnRfTEdpUUFsX1k1WmpodU1FOHFiMVBLOEN0MmdObmNndm42V0RKcFlBa3p1MUh5QjFLLUpCc00tMHFMYtIBeEFVX3lxTE45UTJvZU54RzFYWVp1cHc4Zjl3X1JFd1h0MWlGNGVlclo5U0JzTFpIQ2cwWWZIbERaR1o5cG1CMy1oV3JsM2RLWjAzQVlNNVdWZFpJVDc4bUpuU19NdHNzNVg4dXhXUHptTzJQS0ZndEJGejhZbDZZTA?oc=5"
   },
   {
    "id": "52e0e888bd78",
