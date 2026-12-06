@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "summary": "오스트리아 레오벤에 본사를 둔 빈 증시 상장(ATS) 회사로, AI·서버 프로세서용 IC 기판과 고급 HDI·mSAP PCB를 만들어요. 2026/27 회계연도 상반기(4~9월)에 흑자로 돌아섰고, AMD·마벨과 손잡고 말레이시아 쿨림 증설을 키우고 있어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "도이체방크, 목표주가 220→200유로 하향·매수 의견 유지",
+   "src": "ad-hoc-news",
+   "date": "2026-12-04",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/at-und-s-stock-deutsche-bank-cuts-target-to-eur-200-keeps-buy/70640683",
+   "text": "도이체방크가 목표주가를 낮췄지만 매수 의견은 유지했습니다. 업계 가동률이 100%에 가까워 증설 발표가 이어질 것으로 보고, 4년간 적자였던 잉여현금흐름이 2028 회계연도에 흑자로 돌아설 것으로 예상했습니다(증권사 전망)."
+  },
+  {
    "title": "2분기 사상 최대 실적, 연간 전망 유지",
    "src": "AT&S 보도자료(EQS)",
    "date": "2026-11-05",
@@ -61,13 +68,6 @@
    "date": "2026-08-04",
    "url": "https://ats.net/en/ir-news/ats-delivers-a-strong-first-quarter-and-reaffirms-full-year-guidance/",
    "text": "매출 5.49억 유로, 순이익 0.41억 유로로 전년 적자에서 벗어났어요."
-  },
-  {
-   "title": "쿨림에 최대 20억 유로 증설, 전망 상향",
-   "src": "AT&S 보도자료",
-   "date": "2026-06-15",
-   "url": "https://ats.net/en/press/ats-expands-kulim-site-to-support-long-term-customer-demand-and-deepen-strategic-technology-partnerships/",
-   "text": "AMD 등과의 계약을 바탕으로 2공장 설비와 IC 기판 코어 신공장을 짓고, 연간 전망을 크게 올렸어요."
   }
  ],
  "relation": "IT 기기용 HDI 기술과 생산능력이 있어 노트북·태블릿 패널용 HDI의 후보 공급처로 검토할 수는 있지만, 패널용 공급 실적은 확인되지 않았어요. 한국 안산 공장은 2025년에 SOMACIS에 팔아서 국내 거점이 없어요.",
@@ -112,6 +112,10 @@
   {
    "title": "Wikipedia, AT&S (설립 연도·고객 이력)",
    "url": "https://en.wikipedia.org/wiki/AT%26S"
+  },
+  {
+   "title": "ad-hoc-news: 도이체방크, 목표주가 220→200유로 하향·매수 의견 유지",
+   "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/at-und-s-stock-deutsche-bank-cuts-target-to-eur-200-keeps-buy/70640683"
   }
  ],
  "largeIt": {

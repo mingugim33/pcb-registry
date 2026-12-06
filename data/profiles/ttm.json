@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "summary": "미국 나스닥 상장(TTMI) PCB 회사로, 데이터센터·네트워크용 고다층 기판과 항공우주·방산용 PCB·RF 부품을 만들어요. 2026년 3분기 매출이 12억 달러로 분기 최대였고, 유럽 PCB 업체 인수와 아시아 증설을 이어가고 있어요.",
  "facts": [
   {
@@ -35,6 +35,20 @@
  ],
  "news": [
   {
+   "title": "군·계측용 표면실장 RF 부품 21종 출시",
+   "src": "GuruFocus",
+   "date": "2026-12-04",
+   "url": "https://www.gurufocus.com/news/9239902/ttm-technologies-ttmi-adds-21-surfacemount-rf-components-for-defense-and-test-markets",
+   "text": "군·항공우주, 계측, 산업용 고객을 겨냥한 표면실장형 RF 부품 21종을 새로 내놓았습니다. 디스플레이 PCB와는 거리가 먼 방산·RF 쪽 소식입니다."
+  },
+  {
+   "title": "BofA 콘퍼런스: 데이터센터 네트워킹 매출 115% 성장, 2029년까지 16억 달러 증설",
+   "src": "Investing.com",
+   "date": "2026-12-01",
+   "url": "https://in.investing.com/news/stock-market-news/ttm-technologies-at-bofa-securities-leveraged-finance-conference-growth-and-spending-93CH-5733198",
+   "text": "3분기 데이터센터 네트워킹 매출이 1년 전보다 115% 늘어 전체의 약 40%가 됐고, 항공우주·방산은 35~36%로 수주잔고 20억 달러가 사상 최대라고 밝혔습니다. 2029년까지 약 16억 달러를 생산능력 확대에 쓸 계획입니다."
+  },
+  {
    "title": "상업·방산 부문을 하나로 합치는 조직 개편",
    "src": "TTM 보도자료",
    "date": "2026-11-16",
@@ -54,20 +68,6 @@
    "date": "2026-10-19",
    "url": "https://www.optics.org/news/mks-sells-ophir-optics-division-to-pcb-maker-ttm-for-650m",
    "text": "적외선 광학 역량을 더해 방산 포트폴리오를 넓히는 인수예요."
-  },
-  {
-   "title": "중국·말레이시아에 4억 달러 AI용 증설",
-   "src": "RTTNews",
-   "date": "2026-10-12",
-   "url": "https://www.rttnews.com/3698209/ttm-technologies-announces-400-mln-investment-plan-to-increase-production-shares-down.aspx",
-   "text": "기존 2025~2029년 12억 달러 투자 계획에 더해 중국 공장과 페낭 공장 설비를 늘려요."
-  },
-  {
-   "title": "뉴욕 시러큐스에 Ultra-HDI 공장 가동",
-   "src": "Evertiq",
-   "date": "2026-06-23",
-   "url": "https://evertiq.com/news/2026-06-23-ttm-technologies-opens-ultra-hdi-pcb-facility-in-syracuse",
-   "text": "미국 국방 예산 3천만 달러가 들어간 방산용 Ultra-HDI·첨단 패키징 공장이에요."
   }
  ],
  "relation": "방산·데이터센터 중심 회사라 대형·IT 패널 PCB 공급사로서 관련성은 낮아요. AI 서버용 증설 규모가 커서 업계 생산능력과 소재 수급을 볼 때 참고하는 정도예요.",
@@ -116,6 +116,14 @@
   {
    "title": "Nasdaq, 모바일 사업부 매각 발표 (2020-01-22)",
    "url": "https://www.nasdaq.com/press-release/ttm-technologies-inc.-to-sell-four-china-manufacturing-plants-comprising-its-mobility"
+  },
+  {
+   "title": "GuruFocus: 군·계측용 표면실장 RF 부품 21종 출시",
+   "url": "https://www.gurufocus.com/news/9239902/ttm-technologies-ttmi-adds-21-surfacemount-rf-components-for-defense-and-test-markets"
+  },
+  {
+   "title": "Investing.com: BofA 콘퍼런스: 데이터센터 네트워킹 매출 115% 성장, 2029년까지 16억 달러 증설",
+   "url": "https://in.investing.com/news/stock-market-news/ttm-technologies-at-bofa-securities-leveraged-finance-conference-growth-and-spending-93CH-5733198"
   }
  ],
  "largeIt": {

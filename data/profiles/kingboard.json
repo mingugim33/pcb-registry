@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "summary": "홍콩 상장(0148) 지주회사로, 자회사 킹보드 라미네이트(1888)를 통해 세계 최대급 CCL·동박·유리섬유 사업을 하고, PCB·화학·부동산 사업도 함께 해요. AI 수요로 CCL 가격이 계속 오르면서 2026년 상반기 적층판 부문 매출이 55% 늘었어요.",
  "facts": [
   {
@@ -42,6 +42,13 @@
    "text": "두꺼운 유리섬유 천 가격 상승폭이 8~11월 매달 미터당 1.5~1.6위안에서 12월 1.0위안으로 줄어 가격 주기가 정점에 가깝다고 봤어요. 다만 고급 동박과 AI용 CCL 덕분에 이익은 계속 늘 것으로 전망했어요(증권사 의견)."
   },
   {
+   "title": "AI발 기판 품귀로 범용 CCL 값 급등, PC·가전 원가 부담",
+   "src": "국민일보",
+   "date": "2026-12-02",
+   "url": "https://www.kmib.co.kr/article/20261201502180",
+   "text": "범용 CCL 가격이 1월 155위안에서 10월 약 500위안으로 3배 넘게 올랐다는 업계 자료가 소개됐습니다. 세계 최대 범용 CCL 업체인 킹보드 라미네이트가 상반기 보고서에서 범용 유리섬유 천 부족으로 일부 CCL 업체가 생산을 부분 중단했다고 밝힌 점도 언급됐습니다. PC·가전용 기판 원가 상승 요인입니다."
+  },
+  {
    "title": "홍콩 관탕 오피스 빌딩을 27억 홍콩달러에 매입, 보충 공시",
    "src": "SCMP·HKEX 공시",
    "date": "2026-11-27",
@@ -61,13 +68,6 @@
    "date": "2026-08-24",
    "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082400355.pdf",
    "text": "매출 35% 증가, 적층판 부문 매출 55% 증가. 경영진은 CCL 수급이 당분간 빠듯할 거라고 봤어요."
-  },
-  {
-   "title": "킹보드 라미네이트 상반기 이익 200% 이상 증가 예고",
-   "src": "The Standard",
-   "date": "2026-07-31",
-   "url": "https://www.thestandard.com.hk/finance/article/338739/Kingboard-Laminates-flags-200pc-H1-2026-profit-surge-parent-Kingboard-rises-4pc-despite-investment-loss",
-   "text": "원재료 부족과 가격 상승, 수직계열화 효과로 이익이 크게 늘 거라고 예고했어요."
   }
  ],
  "relation": "범용 FR-4·CEM CCL, 동박, 유리섬유를 함께 만드는 세계 최대급 공급사라, TV·모니터 소스 PCB와 T-con을 만드는 협력사의 원자재 단가를 사실상 좌우해요. 2025~2026년 여러 차례 가격을 올려 패널 PCB 단가 협상 때 꼭 보는 기준점이에요.",
@@ -112,6 +112,10 @@
   {
    "title": "SCMP - Kingboard buys distressed tower (2026-11)",
    "url": "https://www.scmp.com/business/banking-finance/article/3375688/china-resources-dropped-exclusive-talks-kingboard-buys-distressed-tower-sources"
+  },
+  {
+   "title": "국민일보: AI발 기판 품귀로 범용 CCL 값 급등, PC·가전 원가 부담",
+   "url": "https://www.kmib.co.kr/article/20261201502180"
   }
  ],
  "largeIt": {
