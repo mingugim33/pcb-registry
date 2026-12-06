@@ -1,7 +1,49 @@
 {
  "month": "2026-12",
- "count": 2777,
+ "count": 2783,
  "items": [
+  {
+   "id": "273f287028cc",
+   "cat": "IT",
+   "tags": [],
+   "title": "KISA \"내년 AI기반 SECaaS 시행...피지컬AI 보안모델 곧 선봬\"",
+   "desc": "[지디넷코리아]한국인터넷진흥원(KISA)이 내년에 중소기업의 보안 위협 대응력 향상을 위해 AI 기반 SECaaS(세카스로 발음) 도입을 지원한다. SECaaS(Security as a Service)는 '서비스형…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261205212132"
+  },
+  {
+   "id": "4079f6a1f31d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점 영향권 - 글로벌이코노믹",
+   "desc": "미국 관세, 베트남 35%·태국 18% 예고…삼성 휴대폰·LG 가전 수출 거점 영향권 글로벌이코노믹",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 11:52",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ05BaDFqcTRlT2xZQkhTUF9NVl9vWm8xM0p3eS1IaVM5aWR3NC1qRUpST3BCNUg0a3M5MlRYUDFaYjJrcEZibEFsWnpfeU15MUYwVHBuaWpZcVV0Sk5ReVgyRC1xa1haQW5seFZaYzJwYkRMaWRHMmctSEpjQW04MFpn?oc=5"
+  },
+  {
+   "id": "5a2f6217ab67",
+   "cat": "IT",
+   "tags": [],
+   "title": "비개발자 공무원, 오픈소스 AI 메인테이너 선정",
+   "desc": "[지디넷코리아]개발을 전공하지 않은 현직 공무원이 직접 만든 인공지능(AI) 문서 도구로 앤트로픽 지원 프로그램에 선정됐다.광진구청 류승인 AI전문관은 앤트로픽 '클로드 포 오픈소스(Claude for Open So…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 11:41",
+   "url": "https://zdnet.co.kr/view/?no=20261206105702"
+  },
+  {
+   "id": "07bd15f31f31",
+   "cat": "IT",
+   "tags": [],
+   "title": "4시간 만에 1321억…이베이, 게임스톱 빈티지 게임 수집품 경매 제동",
+   "desc": "[지디넷코리아]이베이가 ‘정책 위반’을 이유로 게임스톱이 최근 등록한 빈티지 비디오게임 관련 수집품 경매 게시물을 삭제할 예정이다.5일(현지시간) 블룸버그 등 외신에 따르면 이베이 대변인은 이메일 성명을 통해 해당…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 11:31",
+   "url": "https://zdnet.co.kr/view/?no=20261206110713"
+  },
   {
    "id": "537799202c7b",
    "cat": "IT",
@@ -76,6 +118,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261206111410"
   },
   {
+   "id": "fed75f64aa16",
+   "cat": "국제",
+   "tags": [],
+   "title": "美, 日 방위비 증액 압박…한국 언급하며 \"일본도 책임 다해야\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 11:15",
+   "url": "https://www.hankyung.com/article/2026120619047"
+  },
+  {
    "id": "7ae58a3a1205",
    "cat": "업무",
    "tags": [
@@ -96,6 +148,16 @@
    "src": "전자신문",
    "date": "2026-12-06 11:00",
    "url": "https://www.etnews.com/20261206000042"
+  },
+  {
+   "id": "4370c200d8c6",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"연어 스테이크 140만 개 불티\"…식탁 점령한 간편식 [박상경의 영수증 리뷰]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 11:00",
+   "url": "https://www.hankyung.com/article/202612049588g"
   },
   {
    "id": "47238b9c3a9d",
