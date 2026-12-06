@@ -1,7 +1,135 @@
 {
  "month": "2026-12",
- "count": 3047,
+ "count": 3069,
  "items": [
+  {
+   "id": "286f304e2612",
+   "cat": "경제",
+   "tags": [],
+   "title": "전기차보다 오래 사는 배터리…데이터센터·공장서 '제2의 수명'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:35",
+   "url": "https://www.hankyung.com/article/202612073017i"
+  },
+  {
+   "id": "b66e60ef28db",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"중국산 없이 가격 못 맞춘다\"…공개 반발에 정부 '발끈'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:30",
+   "url": "https://www.hankyung.com/article/202612073008i"
+  },
+  {
+   "id": "c55506b7aa60",
+   "cat": "증권",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "IPO 한파 뚫을까…'AI·제약·전력' 공모주 4곳 출격 대기",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 08:30",
+   "url": "https://www.hankyung.com/article/202612040224i"
+  },
+  {
+   "id": "c1dd7983b117",
+   "cat": "증권",
+   "tags": [],
+   "title": "[오늘의 증권가 콜]AI·반도체 종목 목표주가 줄상향...소비·뷰티↓",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 08:29",
+   "url": "https://www.hankyung.com/article/202612072941i"
+  },
+  {
+   "id": "1485c80343f8",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 바이오기업, 대중 투자 제한 지지…빅파마는 반발",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:27",
+   "url": "https://www.hankyung.com/article/202612072991i"
+  },
+  {
+   "id": "36a376a30160",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 도금재 반덤핑관세 부과 초읽기…재경부, 최고 33.67% 입법예고 - 철강금속신문",
+   "desc": "中 도금재 반덤핑관세 부과 초읽기…재경부, 최고 33.67% 입법예고 철강금속신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 08:27",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rM21KZEwzazlZSXFELU41bi00bWFhVzJfQlJkempEMzI0S0RQalJkbUNFcThGLUFtWEM5MHcwZE91WGhUVktYaG9SZkVRbnY0MmNKbVJIOGFSR01wREVfemUwaWlWWVQtdlE?oc=5"
+  },
+  {
+   "id": "bbbb9c55b526",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마켓라이브]12월 7일 증시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 08:26",
+   "url": "https://www.hankyung.com/article/202612072909i"
+  },
+  {
+   "id": "0ce6619b6a66",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "초대형 IPO에 자사주 매입도 급감…美 증시 주식 공급 과잉 경고",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:19",
+   "url": "https://www.hankyung.com/article/202612072901i"
+  },
+  {
+   "id": "02151a2c4b63",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"코인 100% 판 이유는…\" 투자 대박 난 '부자 아빠'의 경고",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:14",
+   "url": "https://www.hankyung.com/article/2026120729487"
+  },
+  {
+   "id": "a648497c9e15",
+   "cat": "경제",
+   "tags": [],
+   "title": "S&P500 압도했던 버핏…마지막 10년 초과수익률 알고보니",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:13",
+   "url": "https://www.hankyung.com/article/202612072944i"
+  },
+  {
+   "id": "28a420dd5fbb",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[밤 사이 해외뉴스 영상] 미 증시 하락 압력 커지나? 스페이스X·앤스로픽 IPO의 역설",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:10",
+   "url": "https://www.hankyung.com/article/202612072928i"
+  },
+  {
+   "id": "28918bbffb20",
+   "cat": "경제",
+   "tags": [],
+   "title": "전력망 투자 전성시대 온다…변압기·ESS 수혜 주목",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:05",
+   "url": "https://www.hankyung.com/article/202612072868i"
+  },
   {
    "id": "3ae5681391be",
    "cat": "업무",
@@ -11,6 +139,56 @@
    "src": "디일렉",
    "date": "2026-12-07 08:03",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66424"
+  },
+  {
+   "id": "a19ef1d67535",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"증시 반등 이끈 외인·기관…소프트웨어·보안·로봇 주목\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 08:01",
+   "url": "https://www.hankyung.com/article/2026120728646"
+  },
+  {
+   "id": "196c2f12822e",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아, 자체 맞춤형 HBM, 퀄 단계 진입…\"2028년 생산할 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 08:00",
+   "url": "https://www.hankyung.com/article/202611184271i"
+  },
+  {
+   "id": "90bee789a43a",
+   "cat": "증권",
+   "tags": [],
+   "title": "올해 가장 많이 빠진 조선…\"데이터센터·마스가, 좋은 일만 남았다\" [프리미엄9 투자스쿨]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 08:00",
+   "url": "https://www.hankyung.com/article/202612037655i"
+  },
+  {
+   "id": "8584cd010a95",
+   "cat": "경제",
+   "tags": [],
+   "title": "[밤 사이 해외뉴스] 글로벌 은행들이 AI 보안 비용에 분노한 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 07:55",
+   "url": "https://www.hankyung.com/article/202612072861i"
+  },
+  {
+   "id": "889415131989",
+   "cat": "일반",
+   "tags": [],
+   "title": "美안보국, 中 탈취 이유로 AI기업에 '암호해독' 연구 중단 요청",
+   "desc": "미국 국가안보국(NSA)이 중국의 기술 탈취 가능성을 우려해 오픈AI와 앤트로픽 등 미국 주요 인공지능(AI) 기업에 암호체계 해독 관련 연구를 일시 중단해달라고 요청한 것으로 알려졌다. 6일(현지시간) 미 온라인매…",
+   "src": "전자신문",
+   "date": "2026-12-07 07:54",
+   "url": "https://www.etnews.com/20261207000009"
   },
   {
    "id": "5940ee2c754c",
@@ -25,6 +203,18 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9idDdEY0dUUDlfeVJ5SjI1VXMzVjRKR2RfSnNoSWNhaTR6MU05S2VtRWp0UDE1Y2VIN1duc2RqbkNPMzREZHNCZ0VURDFzYnZ5MThheXo5NjVsWnFEdXhBZ2plaHA3X3BkZlpPbHVn?oc=5"
   },
   {
+   "id": "a5a05260a807",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "네덜란드, 美 반도체 수출 규제에 끝내 반기…ASML 보호 나서 - 메디컬투데이",
+   "desc": "네덜란드, 美 반도체 수출 규제에 끝내 반기…ASML 보호 나서 메디컬투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 07:53",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uNkJ3OEcxdkNsaWo4M1YwTmdCdF9RTWV1ZlZ2T19PLV9uSnV0ZC1QVW1aTkM2UnRiLU5GS0dTMEhtbnFYWjBleXIyWnNPYXFocWgydWlBRGlDQUJqSVdYYTF2alJsaXNUUGdIOQ?oc=5"
+  },
+  {
    "id": "0f68d0270e30",
    "cat": "사회",
    "tags": [],
@@ -33,6 +223,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-07 07:50",
    "url": "https://www.hankyung.com/article/2026120728557"
+  },
+  {
+   "id": "aa1e285d2bcf",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전닉스 개미들 '날벼락' 맞았는데…\"지금 사라\" 반전 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 07:49",
+   "url": "https://www.hankyung.com/article/2026120728496"
   },
   {
    "id": "c70baf405de6",
@@ -45,6 +245,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-07 07:46",
    "url": "https://www.hankyung.com/article/202612072846H"
+  },
+  {
+   "id": "fd56ee2aad4f",
+   "cat": "경제",
+   "tags": [],
+   "title": "'지금 일본서 털어와야 할 것'…한국인 계산기 바빠진 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 07:41",
+   "url": "https://www.hankyung.com/article/2026120728457"
+  },
+  {
+   "id": "ebbd80a7216c",
+   "cat": "증권",
+   "tags": [],
+   "title": "연말 증시 운명 가를 '슈퍼위크'의 시작 [오늘 아침 당신이 알아야 할 7가지]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 07:41",
+   "url": "https://www.hankyung.com/article/202612062661i"
   },
   {
    "id": "e97b9b54d65f",
@@ -159,6 +379,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 06:41",
    "url": "https://www.hankyung.com/article/202612062618i"
+  },
+  {
+   "id": "31f57b59a67f",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI 확산에 미국 고용시장 양극화…신입은 줄고 베테랑 몸값은 뛰어",
+   "desc": "인공지능(AI)이 반복·보조 업무를 대체하면서 초급 일자리는 줄어드는 반면, AI 도입을 이끌고 업무 결과를 검증할 수 있는 고경력 인력에 대한 수요는 커진 것으로 나타났다. 6일(현지시간) 월스트리트저널(WSJ)이…",
+   "src": "전자신문",
+   "date": "2026-12-07 06:41",
+   "url": "https://www.etnews.com/20261207000007"
   },
   {
    "id": "b592e5bc2439",
