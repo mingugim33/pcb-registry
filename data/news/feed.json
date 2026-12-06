@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-06 16:21",
- "count": 2883,
+ "updated": "2026-12-06 16:30",
+ "count": 2902,
  "items": [
+  {
+   "id": "283ba95374f0",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"월급 300만원인데 더 떼간다고?\"…새해 달라지는 10가지",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:17",
+   "url": "https://www.hankyung.com/article/202612049551H"
+  },
   {
    "id": "eeb22093c15b",
    "cat": "업무",
@@ -16,6 +26,58 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEdm9JaEpLdUl1a3hsNUx1VW5BVmlpVXhBS2Nsam5HaTgzdTNNVnVfYlpmNUFMa21YS1kyaEZJQjdUaTJRcVp4TnJn?oc=5"
   },
   {
+   "id": "297d26110c13",
+   "cat": "경제",
+   "tags": [],
+   "title": "맨손으로 가발 팔던 나라…'수출 1조달러' 기적 쌓다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:12",
+   "url": "https://www.hankyung.com/article/2026120618331"
+  },
+  {
+   "id": "8bb240e96a9f",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "무협, 바이어 찾아내 손잡아 줬다…中企 수출상담 6903건 연결",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:11",
+   "url": "https://www.hankyung.com/article/2026120618371"
+  },
+  {
+   "id": "4b19ff39b7c9",
+   "cat": "경제",
+   "tags": [],
+   "title": "미장일 하던 청년, 멕시코 법인에 입사…'무역아카데미' 미래 수출 주역 키워낸다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:11",
+   "url": "https://www.hankyung.com/article/2026120618351"
+  },
+  {
+   "id": "61e7cb85d78e",
+   "cat": "경제",
+   "tags": [],
+   "title": "중국과 18년째 독점 거래…선박 엔진 소재 입지 다져",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:10",
+   "url": "https://www.hankyung.com/article/2026120618421"
+  },
+  {
+   "id": "fb8b0f317341",
+   "cat": "경제",
+   "tags": [],
+   "title": "조선 기자재 국산화로 中 시장 뚫고 글로벌 도약",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:10",
+   "url": "https://www.hankyung.com/article/2026120618431"
+  },
+  {
    "id": "b7dd23cc250c",
    "cat": "국제",
    "tags": [],
@@ -24,6 +86,106 @@
    "src": "한국경제 국제",
    "date": "2026-12-06 16:07",
    "url": "https://www.hankyung.com/article/202612062183i"
+  },
+  {
+   "id": "0571f9bc6573",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 세정장비 기술력 높여 대만·헝가리까지 개척",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:05",
+   "url": "https://www.hankyung.com/article/2026120618411"
+  },
+  {
+   "id": "b9eab87a5085",
+   "cat": "경제",
+   "tags": [],
+   "title": "원전 밸브 경쟁력 입증…미국·UAE로 무대 넓혀",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:05",
+   "url": "https://www.hankyung.com/article/2026120618441"
+  },
+  {
+   "id": "848bfad25ebe",
+   "cat": "경제",
+   "tags": [],
+   "title": "AI 칩 검사 부품 수요 이끌어…수출액 역대 최대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:04",
+   "url": "https://www.hankyung.com/article/2026120618391"
+  },
+  {
+   "id": "4e4190c71a00",
+   "cat": "경제",
+   "tags": [],
+   "title": "고기능 화학소재로 중국부터 북미까지 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:04",
+   "url": "https://www.hankyung.com/article/2026120618401"
+  },
+  {
+   "id": "a7a5e3f7454a",
+   "cat": "업무",
+   "tags": [],
+   "title": "'금탑훈장' 기술력으로 반도체 소재 제품군 넓혀",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:04",
+   "url": "https://www.hankyung.com/article/2026120618511"
+  },
+  {
+   "id": "3995eff298e9",
+   "cat": "경제",
+   "tags": [],
+   "title": "친환경 車 흡음재 생산…테슬라·GM에도 납품",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:03",
+   "url": "https://www.hankyung.com/article/2026120618491"
+  },
+  {
+   "id": "ae51c0b5699f",
+   "cat": "경제",
+   "tags": [],
+   "title": "공장설비 자재 조달…12개국 생산거점 원스톱 공급",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:03",
+   "url": "https://www.hankyung.com/article/2026120618481"
+  },
+  {
+   "id": "09dd212abbcb",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 검사장비 국산화…20개국으로 판로 확대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:03",
+   "url": "https://www.hankyung.com/article/2026120618501"
+  },
+  {
+   "id": "6071bbcb523b",
+   "cat": "경제",
+   "tags": [],
+   "title": "HBM 검사장비로 '은탑훈장'…매출 과반이 해외서",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:02",
+   "url": "https://www.hankyung.com/article/2026120618461"
+  },
+  {
+   "id": "845f039ca9df",
+   "cat": "경제",
+   "tags": [],
+   "title": "고강도 경량 자동차부품, 북미·유럽 시장서 호평",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:02",
+   "url": "https://www.hankyung.com/article/2026120618471"
   },
   {
    "id": "db7dd610273a",
@@ -44,6 +206,36 @@
    "src": "전자신문",
    "date": "2026-12-06 16:00",
    "url": "https://www.etnews.com/20261204000168"
+  },
+  {
+   "id": "d6130d8a6774",
+   "cat": "경제",
+   "tags": [],
+   "title": "롯데, 한·일 청년 대상 첫 디자인 공모전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 16:00",
+   "url": "https://www.hankyung.com/article/202612062189i"
+  },
+  {
+   "id": "2084f6e589c2",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] '여수 1호' 석유화학 사업재편 실타래 풀렸다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 15:53",
+   "url": "https://www.hankyung.com/article/202612061918i"
+  },
+  {
+   "id": "54558a841b99",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"어제 동지 오늘 적\"…로봇개 시장서 맞붙은 두 방산기업",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 15:51",
+   "url": "https://www.hankyung.com/article/202612062164i"
   },
   {
    "id": "a8d530ef3f92",
