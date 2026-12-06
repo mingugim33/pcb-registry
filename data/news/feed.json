@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-06 10:30",
- "count": 2780,
+ "updated": "2026-12-06 10:45",
+ "count": 2788,
  "items": [
+  {
+   "id": "57680d958a45",
+   "cat": "국제",
+   "tags": [],
+   "title": "관광객이 꼽은 日먹거리 1위...\"초밥·라멘 아니라 ○○\" [도쿄나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 10:43",
+   "url": "https://www.hankyung.com/article/202612061866i"
+  },
+  {
+   "id": "114d37f6c983",
+   "cat": "국제",
+   "tags": [],
+   "title": "미군, '군기지 난사' 니달 하산 총살형 집행…2차대전 이후 처음",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 10:41",
+   "url": "https://www.hankyung.com/article/2026120618527"
+  },
+  {
+   "id": "2cb7b7d72837",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "2027년 1월 확정되는 美 301조 관세, 베트남 35%·한국 15% 갈림길…생산기지 재편 임박 - 글로벌이코노믹",
+   "desc": "2027년 1월 확정되는 美 301조 관세, 베트남 35%·한국 15% 갈림길…생산기지 재편 임박 글로벌이코노믹",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 10:38",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTVo1Mk1Nc0hSWWtyVzczOGlKMV9tVmRnTDRoR0F3ZTdoams0WG9XM1pPMDhMTGM5b2hON2ZTaFFVaXRGUkZKWWlTQlpuNlViNC0yUDFLLXJLdHN0bl83bFh1Q0JtOUNSRzZuQzVvd2FnWDRSWTU3TXU3ZktmamRlbg?oc=5"
+  },
+  {
+   "id": "baf93e9041fe",
+   "cat": "일반",
+   "tags": [],
+   "title": "월 130만원 버는데 순자산 1억5000만원…적게 번다고 꼭 가난한건 아니었다",
+   "desc": "한국에서 소득이 가장 낮은 계층에 속하면서도 순자산은 상위권에 드는 가구가 적지 않은 것으로 나타났다. 반대로 소득 상위 20%에 속하는 가구 중 절반가량은 순자산 기준으로 최상위 20%에 진입하지 못했다. 현재 벌…",
+   "src": "전자신문",
+   "date": "2026-12-06 10:24",
+   "url": "https://www.etnews.com/20261206000017"
+  },
   {
    "id": "19f9ec463ce3",
    "cat": "증권",
@@ -35,6 +77,26 @@
    "url": "https://www.hankyung.com/article/202612061792i"
   },
   {
+   "id": "6660551ea3c1",
+   "cat": "IT",
+   "tags": [],
+   "title": "[핫 컴퍼니]에이프릴바이오 \"이중표적 신약 3종 앞세워 기술수출 속도 높인다\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-06 10:12",
+   "url": "https://www.hankyung.com/article/202611308786i"
+  },
+  {
+   "id": "50408cfc368b",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔씨, R&D 투자 25% 늘렸다…내년 글로벌 신작 10종 출격 [정지은의 테크킥]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-06 10:12",
+   "url": "https://www.hankyung.com/article/202612061821i"
+  },
+  {
    "id": "3714f7332214",
    "cat": "IT",
    "tags": [],
@@ -43,6 +105,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-06 10:11",
    "url": "https://zdnet.co.kr/view/?no=20261205001045"
+  },
+  {
+   "id": "729cdcd0cace",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY② FOCUS]선진국, NAMs 제도화 추진 중… 한국도 규제 정비 서둘러야",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-06 10:11",
+   "url": "https://www.hankyung.com/article/202611308301i"
   },
   {
    "id": "a37845e9da78",
@@ -99,6 +171,16 @@
    "url": "https://www.etnews.com/20261204000074"
   },
   {
+   "id": "299e70be31df",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"과학계서도 '37번 수' 나와… 2년 뒤 수학처럼 난제 푼다\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-06 10:00",
+   "url": "https://www.hankyung.com/article/202612036982i"
+  },
+  {
    "id": "62286c8c8f26",
    "cat": "사회",
    "tags": [
@@ -136,7 +218,7 @@
    "id": "2d83b19b6c58",
    "cat": "국제",
    "tags": [],
-   "title": "\"美, 호르무즈 추락 F-16 아군 오인사격 가능성 조사\"",
+   "title": "WSJ \"美, 호르무즈 추락 F-16 아군 오인사격 가능성 조사\"",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-06 09:51",
@@ -295,7 +377,7 @@
    "id": "8e7f0acd5d10",
    "cat": "경제",
    "tags": [],
-   "title": "\"삼전닉스만 담더니\"…연금개미가 요즘 담는 ETF는 [김연지의 연금빌드업]",
+   "title": "'삼전닉스로 노후 대비하자' 개미들 몰리더니…'깜짝 결과' [김연지의 연금빌드업]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-06 09:00",
