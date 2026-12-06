@@ -1,7 +1,69 @@
 {
  "month": "2026-12",
- "count": 2768,
+ "count": 2774,
  "items": [
+  {
+   "id": "537799202c7b",
+   "cat": "IT",
+   "tags": [],
+   "title": "쾌속선 105번 띄웠다…세븐일레븐, 日 오하요 푸딩 280만개 판매",
+   "desc": "[지디넷코리아]세븐일레븐이 일본산 냉장 디저트를 들여오기 위해 구축한 해상 운송망을 바탕으로 상품군을 확대한다. 2년간 280만개 이상 판매된 ‘오하요 저지우유푸딩’에 이어 커피 맛을 더한 후속 제품을 선보인다.세븐…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 11:28",
+   "url": "https://zdnet.co.kr/view/?no=20261206091015"
+  },
+  {
+   "id": "d637531a3074",
+   "cat": "국제",
+   "tags": [],
+   "title": "[단독] 中 정부, 낸드 본딩 기술 수출 제한 추진…삼성전자·SK하이닉스-YMTC 특허계약 제동 걸리나 - 이코노미트리뷴",
+   "desc": "[단독] 中 정부, 낸드 본딩 기술 수출 제한 추진…삼성전자·SK하이닉스-YMTC 특허계약 제동 걸리나 이코노미트리뷴",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 11:22",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiN1p2c3ptVnN0cFhYVEh2VC0wMDFhVlJWZnItUnMya3dTSzBZTEp4bFphX1BLRVpfSi1LWEtLcjUtQlZJcTQ5WGpKY3VEeFdaRUljci1FY0RlbUNWdU1FNllDNHA1Y3BqbklpX1N3UnJNV1NSU3hV?oc=5"
+  },
+  {
+   "id": "2e53b1354404",
+   "cat": "IT",
+   "tags": [],
+   "title": "[영상] \"험준한 산길 초속 5m로 달려\"…AI 자율주행 두발 로봇 등장",
+   "desc": "[지디넷코리아]로봇 개발사 RAI 인스티튜트가 험준한 산악 지형을 고속으로 주행할 수 있는 자율주행 시스템을 개발해 주목 받고 있다.과학기술매체 인터레스팅엔지니어링은 RAI 인스티튜트가 험준한 야외 지형에서도 빠르고…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 11:21",
+   "url": "https://zdnet.co.kr/view/?no=20261205074910"
+  },
+  {
+   "id": "c0bfc1d61eee",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI도 SNS도 싫다…美 Z세대가 다시 꺼내 든 폴더폰",
+   "desc": "[지디넷코리아]스마트폰 제조사들이 앞다퉈 인공지능(AI) 기능을 강화하는 가운데 미국 Z세대 일부는 오히려 기능을 최소화한 휴대전화로 눈을 돌리고 있다. 어린 시절부터 스마트폰과 소셜미디어(SNS)를 접하며 성장한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 11:20",
+   "url": "https://zdnet.co.kr/view/?no=20261205142037"
+  },
+  {
+   "id": "bedae1a1c667",
+   "cat": "IT",
+   "tags": [],
+   "title": "[보안칼럼] 양자내성암호 시대, 대한민국 인증서 경쟁력 주목해야",
+   "desc": "[지디넷코리아]한국은 이미 수많은 인증수단을 서비스에 연결해 왔다. 공동인증서, 금융인증서, 은행 자체 인증서, 카카오·네이버·토스·PASS 인증서까지. 한국에서는 한 사람이 공동인증서와 금융인증서, 거래 은행의 인…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 11:15",
+   "url": "https://zdnet.co.kr/view/?no=20261206111410"
+  },
+  {
+   "id": "7ae58a3a1205",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국 다리형 로봇 수출통제, 글로벌 로봇 공급망 재편 변수로 부상 - 산업일보",
+   "desc": "중국 다리형 로봇 수출통제, 글로벌 로봇 공급망 재편 변수로 부상 산업일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 11:13",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE96VzJsU3hSQlI1REJCaU1KQzYzNncxRHVzNTZCZTFoSzRldndrMUJkdWhBN3dGNEo5T3hMZUJLTVRoOGF4?oc=5"
+  },
   {
    "id": "47238b9c3a9d",
    "cat": "IT",
