@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "count": 2788,
+ "count": 2790,
  "items": [
   {
    "id": "273f287028cc",
@@ -41,6 +41,16 @@
    "src": "전자신문",
    "date": "2026-12-06 12:00",
    "url": "https://www.etnews.com/20261204000085"
+  },
+  {
+   "id": "5a611115a576",
+   "cat": "IT",
+   "tags": [],
+   "title": "우체국 알뜰폰, 연말 신규 가입자에 골드바 쏜다",
+   "desc": "[지디넷코리아]우정사업본부가 우체국 알뜰폰 신규 가입자를 대상으로 골드바와 도서문화상품권을 내건 연말 경품 행사를 진행한다.우본은 통신비는 가볍게, 연말혜택은 풍성하게 행사를 진행한다고 7일 밝혔다.우체국 알뜰폰은…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261204192125"
   },
   {
    "id": "4079f6a1f31d",
@@ -703,6 +713,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-06 09:00",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oSTYxUFdyaUVOLVBwbnhqV21VdF9GME4zaDNmbFJvSlgtVXVZeTVGdXZVSWxiWmR3Ql9kb1prU1MyQzJfNWlnTGlONA?oc=5"
+  },
+  {
+   "id": "854d1b1d100c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "도널드 트럼프 관세·AI 쇼크...코스피 요동 - 브레이크뉴스",
+   "desc": "도널드 트럼프 관세·AI 쇼크...코스피 요동 브레이크뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 08:48",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VQzhvMFRLbGVzLUtuV1ozWEYyOEdlSnBlQTRKQkdmeVlYb01yeVh5UEJCY2ZmOUlFTUhJV1g4eXVHYVZKT3ZNQQ?oc=5"
   },
   {
    "id": "0f215d8fb669",
