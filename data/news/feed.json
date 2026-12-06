@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-06 20:45",
- "count": 3023,
+ "updated": "2026-12-06 21:00",
+ "count": 3028,
  "items": [
+  {
+   "id": "c5019d60b3b0",
+   "cat": "IT",
+   "tags": [],
+   "title": "[안광섭 AI 진테제] FDE와 SI 차이...'K-FDE'는 성공할까",
+   "desc": "[지디넷코리아]요즘 AI 업계에서 가장 각광받는 직군을 하나 꼽으라면 FDE다. 포워드 디플로이드 엔지니어(Forward Deployed Engineer)의 약자로, 고객 현장에 들어가 문제를 직접 해결하는 개발자를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-06 20:56",
+   "url": "https://zdnet.co.kr/view/?no=20261206205628"
+  },
   {
    "id": "b31b6b47444c",
    "cat": "IT",
@@ -23,6 +33,16 @@
    "url": "https://www.hankyung.com/article/2026120625817"
   },
   {
+   "id": "675e15857f77",
+   "cat": "증권",
+   "tags": [],
+   "title": "너무 강해서 팔고, 기대에 못미쳐 팔고…AI 딜레마 빠진 시장, 산타는 올까 [빈난새의 빈틈없이마켓]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-06 20:02",
+   "url": "https://www.hankyung.com/article/202612061722i"
+  },
+  {
    "id": "17566cb36301",
    "cat": "경제",
    "tags": [],
@@ -31,6 +51,28 @@
    "src": "한국경제 경제",
    "date": "2026-12-06 20:00",
    "url": "https://www.hankyung.com/article/202612049869i"
+  },
+  {
+   "id": "59f590b540c1",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전닉스 5조 넘게 팔아치우더니…개미들 몰려간 '이 종목' [한경우의 돈 되는 데이터]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-06 20:00",
+   "url": "https://www.hankyung.com/article/2026120403526"
+  },
+  {
+   "id": "68cba081f4a8",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피 18% 폭락에도 조용히 웃었다…공통점 살펴보니 [투자톡]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-06 20:00",
+   "url": "https://www.hankyung.com/article/2026120406696"
   },
   {
    "id": "1f5e26302995",
@@ -143,6 +185,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-06 18:44",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TR3dZYjcwbkF6bFA0RWxNaHNjMUlhNU1ZNWpTWEFPVzVja1N0MDVfRnBPTzRRbEZMdmR6NGxvaXdNV05vNjU1ZzVRVWRybTNBaS1xYtIBVEFVX3lxTE1TR3dZYjcwbkF6bFA0RWxNaHNjMUlhNU1ZNWpTWEFPVzVja1N0MDVfRnBPTzRRbEZMdmR6NGxvaXdNV05vNjU1ZzVRVWRybTNBaS1xYg?oc=5"
+  },
+  {
+   "id": "d24e826bf649",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 관세 압박 속 TSMC “투자 확대” SK는 “철회” - 세계일보",
+   "desc": "트럼프 관세 압박 속 TSMC “투자 확대” SK는 “철회” 세계일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 18:44",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lZ0dpRDJDRXlTOHRPckJ3UDVUX0NON0wxNFFWVzNyNHZQUmZFdTFsQWZyTFRZMmFUQVp0ZVVTQ21PQkRHXzJWRHpydDhKa2lxNWFrb2xR0gFUQVVfeXFMTVNHd1liNzBuQXpsUDRFbE1oc2MxSWE1TVk1alNYQU9XNWNrU3QwNV9GcE9PNFFsRkx2ZHo0bG9pd01XTm82NTVnNVFVZHJtM0FpLXFi?oc=5"
   },
   {
    "id": "482d06fb081c",
