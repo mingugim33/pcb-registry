@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 20:30",
- "count": 3020,
+ "updated": "2026-12-06 20:45",
+ "count": 3023,
  "items": [
   {
    "id": "b31b6b47444c",
@@ -13,6 +13,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261206202628"
   },
   {
+   "id": "75d8d93ff8ed",
+   "cat": "국제",
+   "tags": [],
+   "title": "'에이스' 최민정이 해냈다…혼성계주 시즌 첫 우승 따내",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 20:08",
+   "url": "https://www.hankyung.com/article/2026120625817"
+  },
+  {
+   "id": "17566cb36301",
+   "cat": "경제",
+   "tags": [],
+   "title": "美·中 빅테크 두바이 집결…자이텍스 글로벌 2026 개막",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-06 20:00",
+   "url": "https://www.hankyung.com/article/202612049869i"
+  },
+  {
    "id": "1f5e26302995",
    "cat": "사회",
    "tags": [],
@@ -21,6 +41,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-06 19:54",
    "url": "https://www.hankyung.com/article/2026120625647"
+  },
+  {
+   "id": "b5e6be699f8c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "삼성과 SK하이닉스는 미국으로부터 반도체 관세에 대한 압력이 점점 더 커지고 있다. - Vietnam.vn",
+   "desc": "삼성과 SK하이닉스는 미국으로부터 반도체 관세에 대한 압력이 점점 더 커지고 있다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 19:54",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTF2Tkc4REtWTkNMOVhnSXlMbTJIWkVocVFrZTNqcllrbC1FeFlEaEpnMkJMdlhVMGIzdXR5SklZbURhUjhRQno1cVdSWlNaemJVaXB6bmlockcwV0J0LWtrbXNGZjM4M1lYUWx0SHVDVzhwY3hKZm5YeVhPeVdVOG1mb21xYVRyRmc2TElOcDBseHNHQk54cA?oc=5"
   },
   {
    "id": "01ab73054da6",
@@ -331,8 +363,10 @@
   {
    "id": "6e1bf3df2605",
    "cat": "국제",
-   "tags": [],
-   "title": "엔비디아 \"재무보고 체계 구멍 뚫려\"…3분기 보고서 제출 연기",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황 복귀에도 1320조 넘게 증발…엔비디아 덮친 '겹악재'",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-06 17:58",
