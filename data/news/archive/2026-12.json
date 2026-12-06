@@ -1,7 +1,37 @@
 {
  "month": "2026-12",
- "count": 2928,
+ "count": 2937,
  "items": [
+  {
+   "id": "ac244d8381f3",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 황금삽 든 트럼프·TSMC 회장",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 18:03",
+   "url": "https://www.hankyung.com/article/2026120623861"
+  },
+  {
+   "id": "203e8bd1891b",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 데이터센터 장비 타깃…'화물 가로채기' 범죄 기승",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 18:02",
+   "url": "https://www.hankyung.com/article/2026120623891"
+  },
+  {
+   "id": "8b46d5f4cc00",
+   "cat": "국제",
+   "tags": [],
+   "title": "EU, 유럽산 車 보호조치 강화…韓 배터리 예외",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 18:01",
+   "url": "https://www.hankyung.com/article/2026120623881"
+  },
   {
    "id": "ffc6a2c4cbd4",
    "cat": "국제",
@@ -21,6 +51,48 @@
    "src": "한국경제 국제",
    "date": "2026-12-06 17:58",
    "url": "https://www.hankyung.com/article/2026120623901"
+  },
+  {
+   "id": "d664e745913c",
+   "cat": "IT",
+   "tags": [],
+   "title": "인제니아 \"녹내장 신약, 후기 임상까지 자체 진행\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-06 17:57",
+   "url": "https://www.hankyung.com/article/2026120624471"
+  },
+  {
+   "id": "1004bbeccab2",
+   "cat": "IT",
+   "tags": [],
+   "title": "네오이뮨텍 항암제 '역노화' 도전",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-06 17:56",
+   "url": "https://www.hankyung.com/article/2026120624491"
+  },
+  {
+   "id": "df712e24acc9",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 낸드 기술 수출 통제 검토…삼성·SK하이닉스 400단 적층 '제동' - 한국신용신문",
+   "desc": "中 낸드 기술 수출 통제 검토…삼성·SK하이닉스 400단 적층 '제동' 한국신용신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 17:51",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6TDhLNnlsS29sUktJRXAyYUkxRVU0VWowTTBtUV9oWUdiaWp5ejRNX0ItOENuTjJqc2FjSTZWR2pVRlBhNXdsdE5SekF3OHhBajFCT2dTb3V0NkZGaTBGUDkzNW1UZDVqdmJN?oc=5"
+  },
+  {
+   "id": "329bb2979d2a",
+   "cat": "IT",
+   "tags": [],
+   "title": "'한국 찜했다' 1년 내내 준비하더니…中 틱톡 '초강수'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-06 17:50",
+   "url": "https://www.hankyung.com/article/2026120624231"
   },
   {
    "id": "460894d14d44",
@@ -420,6 +492,18 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fd2tlU3pIS3pMaG9NcjlsazBVa2M0VV9zZHNvb1kweEJzZk9pQ0V3WmZMYU9aZzd2NlpiOXFfdTRMcW02LWpWOHR6My1JZnlndHJSZERTTnBfUdIBX0FVX3lxTFBDOHN5QlZXOUd6eXY4akNXRUQyUlRCV0VuZG1mZlk1V1A1bEtlaFBvYU50eU5KT1FnYjNDNWRwN2RTbDZsM05ZblJucmQxNTBZRWpqa3FtM2dyczJ2Qmlz?oc=5"
   },
   {
+   "id": "0244902de7b1",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 수출통제의 역설?…한국 낸드 증설 제동걸린 사이 중국 ‘맹추격’ - 경향신문",
+   "desc": "미국 수출통제의 역설?…한국 낸드 증설 제동걸린 사이 중국 ‘맹추격’ 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 16:47",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDOHN5QlZXOUd6eXY4akNXRUQyUlRCV0VuZG1mZlk1V1A1bEtlaFBvYU50eU5KT1FnYjNDNWRwN2RTbDZsM05ZblJucmQxNTBZRWpqa3FtM2dyczJ2Qmlz0gFfQVVfeXFMUEM4c3lCVlc5R3p5djhqQ1dFRDJSVEJXRW5kbWZmWTVXUDVsS2VoUG9hTnR5TkpPUWdiM0M1ZHA3ZFNsNmwzTlluUm5yZDE1MFlFamprcW0zZ3JzMnZCaXM?oc=5"
+  },
+  {
    "id": "bc7cde169078",
    "cat": "업무",
    "tags": [
@@ -486,6 +570,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-06 16:28",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCeWlLaHVVQWd4d1ZKbEJpQWNXVWNleXhCaEZQQ1N5LUFadXVBWW9XaGozdEk3TFdrRnZaVXVaMWlZWExCMlR4dW11dUpfd3M2ZnduQl9ncXkxRTVJejgxejZIS2c2Y3R2amFtTkdn0gFzQVVfeXFMTW5OYnRtdXA4Y0Rrcmd4OW9Td1dmUHVIb2R5SGdGTFE2dEZ3NjVqdlR6djJiczQxZHZNRXZtR3pzV0JONkVHdmsyMmlQZXAzT1RseUZwNlhrYTd5RUpici14TFlfT1Q3N2xLYXhkU0tVck9Ydw?oc=5"
+  },
+  {
+   "id": "06e65ec59886",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "K반도체 앞 커지는 미국 수출통제 변수...대미투자, 공급망 불확실성 커져 - 한국일보",
+   "desc": "K반도체 앞 커지는 미국 수출통제 변수...대미투자, 공급망 불확실성 커져 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 16:28",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uTmJ0bXVwOGNEa3JneDlvU3dXZlB1SG9keUhnRkxRNnRGdzY1anZUenYyYnM0MWR2TUV2bUd6c1dCTjZFR3ZrMjJpUGVwM09UbHlGcDZYa2E3eUVKYnIteExZX09UNzdsS2F4ZFNLVXJPWHfSAXNBVV95cUxNbk5idG11cDhjRGtyZ3g5b1N3V2ZQdUhvZHlIZ0ZMUTZ0Rnc2NWp2VHp2MmJzNDFkdk1Fdm1HenNXQk42RUd2azIyaVBlcDNPVGx5RnA2WGthN3lFSmJyLXhMWV9PVDc3bEtheGRTS1VyT1h3?oc=5"
   },
   {
    "id": "9133e64fab9e",
