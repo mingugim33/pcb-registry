@@ -1,7 +1,69 @@
 {
  "month": "2026-12",
- "count": 2913,
+ "count": 2928,
  "items": [
+  {
+   "id": "ffc6a2c4cbd4",
+   "cat": "국제",
+   "tags": [],
+   "title": "美·中 갈등 유탄 맞은 솔리다임",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 17:58",
+   "url": "https://www.hankyung.com/article/2026120624291"
+  },
+  {
+   "id": "6e1bf3df2605",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아 \"재무보고 체계 구멍 뚫려\"…3분기 보고서 제출 연기",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-06 17:58",
+   "url": "https://www.hankyung.com/article/2026120623901"
+  },
+  {
+   "id": "460894d14d44",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼양식품·KT&G·메리츠 주목받는 '한국판 버핏株'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-06 17:45",
+   "url": "https://www.hankyung.com/article/2026120624021"
+  },
+  {
+   "id": "e4875eb4ebc6",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황 사태에 美의회 ‘대중 강경론’ 급부상 - 부산일보",
+   "desc": "젠슨 황 사태에 美의회 ‘대중 강경론’ 급부상 부산일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 17:42",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ySTlrWTZQaWg1RGcyNWJwTHNUMUVNZGw2RndzVENTay01c1VzR0ZxWDVOY1luVndHVjVlaHZZXzlidEszWUtPQ083U0RQTU5waFpjZ1ZqbGRkZ0VZOWlraVNRODBhUU9EMGt1ZFFhSHNBVkJa?oc=5"
+  },
+  {
+   "id": "b375e19cae71",
+   "cat": "IT",
+   "tags": [],
+   "title": "오픈AI·앤트로픽 '양자컴도 못뚫는 암호' 6개월내 구축",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-06 17:40",
+   "url": "https://www.hankyung.com/article/2026120624011"
+  },
+  {
+   "id": "2fccb14bbb4c",
+   "cat": "사회",
+   "tags": [],
+   "title": "5분간 귤만한 우박 '와르르'…차량 유리창 박살 초토화된 제주도",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-06 17:40",
+   "url": "https://www.hankyung.com/article/2026120623147"
+  },
   {
    "id": "8a1326794104",
    "cat": "스포츠",
@@ -63,6 +125,16 @@
    "url": "https://www.hankyung.com/article/202611046148i"
   },
   {
+   "id": "2390538437bd",
+   "cat": "사회",
+   "tags": [],
+   "title": "中 휴머노이드 유비테크 \"한국 법인 설립 검토\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-06 17:31",
+   "url": "https://www.hankyung.com/article/2026120623631"
+  },
+  {
    "id": "664ea9dd2c6d",
    "cat": "경제",
    "tags": [],
@@ -81,6 +153,58 @@
    "src": "한국경제 경제",
    "date": "2026-12-06 17:30",
    "url": "https://www.hankyung.com/article/2026120623301"
+  },
+  {
+   "id": "1086dc81e6c2",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "환율·채권, 연말까지 원화강세 지속 가능성",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-06 17:27",
+   "url": "https://www.hankyung.com/article/2026120623291"
+  },
+  {
+   "id": "3b561c32d0c0",
+   "cat": "증권",
+   "tags": [],
+   "title": "뉴욕·상하이 증시…올 마지막 FOMC, 점도표에 쏠린 눈",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-06 17:27",
+   "url": "https://www.hankyung.com/article/2026120623321"
+  },
+  {
+   "id": "7819a9d3b232",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"질문하고 답 찾는 과정이 배움의 본질\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-06 17:26",
+   "url": "https://www.hankyung.com/article/2026120623251"
+  },
+  {
+   "id": "58c38d6e7ffb",
+   "cat": "사회",
+   "tags": [],
+   "title": "'취업률 전국 1위' 한기대…\"한학기는 기업 실전 훈련\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-06 17:25",
+   "url": "https://www.hankyung.com/article/2026120623241"
+  },
+  {
+   "id": "bb5a04f8e6d7",
+   "cat": "사회",
+   "tags": [],
+   "title": "작년 대학 신입생 중 삼수 이상 '장수생' 10년 만에 최다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-06 17:25",
+   "url": "https://www.hankyung.com/article/2026120623261"
   },
   {
    "id": "b4e359f24831",
@@ -284,6 +408,18 @@
    "url": "https://www.hankyung.com/article/202612062251i"
   },
   {
+   "id": "ddcd2012f93f",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 수출통제의 역설?…한국 낸드 증설 제동걸린 사이 중국 ‘맹추격’ - 경향신문",
+   "desc": "미국 수출통제의 역설?…한국 낸드 증설 제동걸린 사이 중국 ‘맹추격’ 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 16:47",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fd2tlU3pIS3pMaG9NcjlsazBVa2M0VV9zZHNvb1kweEJzZk9pQ0V3WmZMYU9aZzd2NlpiOXFfdTRMcW02LWpWOHR6My1JZnlndHJSZERTTnBfUdIBX0FVX3lxTFBDOHN5QlZXOUd6eXY4akNXRUQyUlRCV0VuZG1mZlk1V1A1bEtlaFBvYU50eU5KT1FnYjNDNWRwN2RTbDZsM05ZblJucmQxNTBZRWpqa3FtM2dyczJ2Qmlz?oc=5"
+  },
+  {
    "id": "bc7cde169078",
    "cat": "업무",
    "tags": [
@@ -370,6 +506,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-06 16:17",
    "url": "https://www.hankyung.com/article/202612049551H"
+  },
+  {
+   "id": "e8b781d7189f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국의 관세 압력과 베트남 기업들이 수출 성장세를 유지해야 하는 과제. - Vietnam.vn",
+   "desc": "미국의 관세 압력과 베트남 기업들이 수출 성장세를 유지해야 하는 과제. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 16:16",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWd4RlZickc3TlFnZFhBdi1VRmJuZXZZeUlBbk1zaWo2OFdvMi1aM0NvSjlyVzBLNlpYb2xKenVSeVZyV2MzR2g5SFRLMF9Jck9fM3B5T212d3VETkVnd29hN0hJeVZ0ZE9QdUpGY1g2a2JrX1JSLXA4NV9HSFNfd01rcmxOOVl6dWp5TXp0WEY1ZmlWQmh2YlhNMF80eDQyMl9HLTB4Ukc?oc=5"
   },
   {
    "id": "eeb22093c15b",
@@ -1359,6 +1507,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-06 11:28",
    "url": "https://zdnet.co.kr/view/?no=20261206091015"
+  },
+  {
+   "id": "5b2b838daf40",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 한국 거론하며 美 투자 압박···최대 300% 관세 경고 - 투데이코리아",
+   "desc": "트럼프, 한국 거론하며 美 투자 압박···최대 300% 관세 경고 투데이코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 11:24",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1amppbXpfRWF1RkxVNE1RLWZiVjF5TUlXUThDYnR6VXhyU0s0TzVndWNfTFhlWTlQdzYzUGRBam8tazFNdXdRVUdfVHNkMk9LbWdlYUhSWmxNWFpuc3h4NWFTNmVDdmZTVUtCdnUzdkY?oc=5"
   },
   {
    "id": "d637531a3074",
