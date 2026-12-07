@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 3379,
+ "count": 3385,
  "items": [
+  {
+   "id": "4d7f7765702a",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI가 찾아낸 암호체계 취약점, ECC P-256에 무게",
+   "desc": "미국 국가보안국(NSA)과 글로벌 빅테크가 양자내성암호(PQC) 전환을 서두르는 배경에 타원곡선암호(ECC)의 취약점이 있을 수 있다는 관측이 나온다. 암호 전문가들은 인터넷 통신과 전자서명 등에 널리 쓰이는 ECC…",
+   "src": "디일렉",
+   "date": "2026-12-07 15:14",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66446"
+  },
+  {
+   "id": "93a639969fb1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국의 ‘과잉생산 관세’ 부과 방안 발표: 주요 내용과 국내기업에 대한 시사점 - 법률신문",
+   "desc": "미국의 ‘과잉생산 관세’ 부과 방안 발표: 주요 내용과 국내기업에 대한 시사점 법률신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 15:02",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aRHVRQ2ZyOFdRYWh4bnh2bkJ0cFEwYldUWWFtWEVRR1h1S3BfVE1GR2VjN19ram1nQTFmX0ljRy1ZQ0RGTko5TWgxU0ZmclUtdklBdlQ1X2xRUkxXY3U0YXE0Qkc5bDNjRWFBYXlR0gFyQVVfeXFMTXdzVjNnN3NuX2JUeXZhOVZ4UHpBOW1STHhYTl9pMGt4ZDlEMEtHNUs5dG41OC02S0kwN09ZVkZ6M2RyNHVHOVkyRkU3UWVVdVUzSXpRV0c4RlhWOXd6ZFRpWHZMZTFFSldrV2xDNzFBR2Jn?oc=5"
+  },
   {
    "id": "40be16532fdd",
    "cat": "IT",
@@ -11,6 +33,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 15:00",
    "url": "https://zdnet.co.kr/view/?no=20261207145803"
+  },
+  {
+   "id": "300192331e01",
+   "cat": "일반",
+   "tags": [],
+   "title": "K브랜드 '짝퉁' 적발·차단 역대 최대…AI 사칭에 AI로 맞선다",
+   "desc": "K뷰티·K푸드의 인기가 높아지면서 K브랜드를 겨냥한 위조상품 판매 수법도 정교해지고 있다. 제품명과 포장을 베끼는 데서 나아가 브랜드를 사칭한 판매사이트, 생성형 인공지능(AI)으로 만든 광고 영상까지 등장했다. 해…",
+   "src": "전자신문",
+   "date": "2026-12-07 15:00",
+   "url": "https://www.etnews.com/20261207000328"
+  },
+  {
+   "id": "5119af57cb95",
+   "cat": "일반",
+   "tags": [],
+   "title": "양자컴 쇼크 덮친 코인시장…국내 거래소 방어책은",
+   "desc": "국내 가상자산거래소가 양자컴퓨터 시대에 대비해 보안 전략을 점검하고 있다. 일부 거래소는 양자내성암호(PQC)를 통신 구간에 적용했으며 고객 자산을 보관하는 지갑의 공개키 노출을 줄이는 방안을 검토하고 있다. 거래소…",
+   "src": "전자신문",
+   "date": "2026-12-07 15:00",
+   "url": "https://www.etnews.com/20261207000277"
   },
   {
    "id": "4de90bf213cd",
@@ -117,6 +159,16 @@
    "url": "https://www.hankyung.com/article/2026120742247"
   },
   {
+   "id": "76aaf6c23214",
+   "cat": "일반",
+   "tags": [],
+   "title": "랜섬웨어 공격 받은 LG엔솔, 글로벌 공장 복구 '시간 싸움'…하루 879억원 손실",
+   "desc": "LG에너지솔루션 15곳 국내외 공장이 사이버공격을 받아 가동을 멈추면서 하루 900억원 가까운 생산 차질이 예상된다. 국내 대기업이 외부 사이버 공격으로 생산시설 전체를 멈춘 것은 사실상 처음이다. 제조업 전반에서…",
+   "src": "전자신문",
+   "date": "2026-12-07 14:46",
+   "url": "https://www.etnews.com/20261207000350"
+  },
+  {
    "id": "fbfa4ae8a74e",
    "cat": "공시",
    "tags": [
@@ -169,6 +221,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 14:43",
    "url": "https://zdnet.co.kr/view/?no=20261207105352"
+  },
+  {
+   "id": "60fe99527098",
+   "cat": "일반",
+   "tags": [],
+   "title": "중국차 공세·수출 부진에 꺾인 獨 강성노조…감원·근로시간 연장 수용",
+   "desc": "중국 전기차의 유럽 시장 잠식과 수출 부진이 맞물리며 독일 제조업을 상징하던 강성 노동조합의 입지가 빠르게 좁아지고 있다는 분석이 나왔다. 영국 파이낸셜타임스(FT)는 6일(현지시간) 독일 자동차 산업의 구조적 위기…",
+   "src": "전자신문",
+   "date": "2026-12-07 14:43",
+   "url": "https://www.etnews.com/20261207000345"
   },
   {
    "id": "0a5e03fba9d4",
