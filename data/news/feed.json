@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-07 09:30",
- "count": 3118,
+ "updated": "2026-12-07 09:45",
+ "count": 3138,
  "items": [
+  {
+   "id": "64960c258c82",
+   "cat": "경제",
+   "tags": [],
+   "title": "KBI코스모링크, 제63회 무역의 날 '5천만불 수출의 탑' 수상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 09:36",
+   "url": "https://www.hankyung.com/article/202612073297i"
+  },
+  {
+   "id": "303558337e0b",
+   "cat": "경제",
+   "tags": [],
+   "title": "농업 보조금이냐 AI·국방 투자냐…EU, 7개년 예산안 진통",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 09:35",
+   "url": "https://www.hankyung.com/article/202612073201i"
+  },
+  {
+   "id": "5322407d0630",
+   "cat": "경제",
+   "tags": [],
+   "title": "쓰리에이로직스, 제63회 무역의 날 '700만불 수출의 탑' 수상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 09:32",
+   "url": "https://www.hankyung.com/article/202612073265i"
+  },
+  {
+   "id": "ffc2cd02476c",
+   "cat": "증권",
+   "tags": [],
+   "title": "오픈AI 매출 쇼크에 엔비디아까지 흔들…삼전닉스 또 파란불",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 09:31",
+   "url": "https://www.hankyung.com/article/2026120732626"
+  },
+  {
+   "id": "31913c5b8b18",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中·日 철강사 가격약속 받아준 한국…日은 한국산에 예외 없는 고율 관세 - 철강금속신문",
+   "desc": "中·日 철강사 가격약속 받아준 한국…日은 한국산에 예외 없는 고율 관세 철강금속신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 09:30",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBURzM2Yko5VnpaQ3ozbzhpbDFMT1R3T0NWSjhyVmlhZ01QSmJPUXk5X0otVXo4LUtrbThZMXdnamRObUdLZXoyMWZoUzZxNEhMbXNGYWgxMVVtRkdYblRSUU5aeFJUREdKblE?oc=5"
+  },
   {
    "id": "80a781e3b3f8",
    "cat": "IT",
@@ -27,6 +79,74 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800227"
   },
   {
+   "id": "628022cc8692",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국의 관세 위험, 기업은 공급망을 어떻게 관리해야 하는가? - 한국세정신문",
+   "desc": "미국의 관세 위험, 기업은 공급망을 어떻게 관리해야 하는가? 한국세정신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 09:29",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcGtYWHhHalRsV2E1OHRLZmNBcm9oNEFpTWpTNXVXS00tamt1eTB0c3gxNnpoRXpOdVhrZkRNUmo4aERGWHpJZ0ZtU1hIYUhuSVJyaHk5YmxXZTBSOW9na3VMSE9TczA?oc=5"
+  },
+  {
+   "id": "fad292468f40",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[위클리오늘] 트럼프, 한국 직접 거론하며 최대 300% 관세 경고 - 위클리오늘",
+   "desc": "[위클리오늘] 트럼프, 한국 직접 거론하며 최대 300% 관세 경고 위클리오늘",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 09:28",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zNGFWOEcxS0ZMNTJhaHNvTjdZbWRickFWSkJ1bDh3amljS0FXakZtbk8zcTJxbzNPMVJ4MGo0OUdxNXA0YjZtWWhua0JyOVR3TURubEtJXzBaYm4xdk5kUUlRejRCS2dobU52bm9R?oc=5"
+  },
+  {
+   "id": "af64d27ebe30",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "파라타항공, 강원도와 손잡고 양양~상하이 노선 활성화 나서",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 09:27",
+   "url": "https://www.hankyung.com/article/202612073233g"
+  },
+  {
+   "id": "f2be82dadade",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"일반주주 차별\"...자본시장 대전환위, 유진그룹 다올증권 인수 직격",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 09:25",
+   "url": "https://www.hankyung.com/article/202612073223i"
+  },
+  {
+   "id": "b8fbec8d506e",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성전자, 美냉각업체 인수설에…AI데이터센터 관련주↑",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 09:21",
+   "url": "https://www.hankyung.com/article/2026120731606"
+  },
+  {
+   "id": "756be082024e",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "아우토크립트, CES서 피지컬 AI 보안 기술 공개 계획에 '급등'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 09:18",
+   "url": "https://www.hankyung.com/article/2026120731846"
+  },
+  {
    "id": "64ab4f1dddc1",
    "cat": "IT",
    "tags": [],
@@ -37,6 +157,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261207091654"
   },
   {
+   "id": "da2fe917d38a",
+   "cat": "경제",
+   "tags": [],
+   "title": "'美 벨 헬기 1차벤더' 하나에어로다이내믹스 손창환 대표, 산업부장관 표창",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 09:16",
+   "url": "https://www.hankyung.com/article/202612073182i"
+  },
+  {
    "id": "faf023ff54ce",
    "cat": "IT",
    "tags": [],
@@ -45,6 +175,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 09:15",
    "url": "https://zdnet.co.kr/view/?no=20261207090514"
+  },
+  {
+   "id": "7d5618177718",
+   "cat": "일반",
+   "tags": [],
+   "title": "고이즈미 日 방위상 아내, 주차장서 6세 아들과 경비원 차로 들이받아",
+   "desc": "고이즈미 신지로 일본 방위상의 아내인 프리랜서 아나운서 다키가와 크리스텔(49)이 도쿄의 한 슈퍼마켓 주차장에서 운전 중 경비원과 아들을 치는 사고를 냈다. 경찰은 과실운전치상 혐의를 적용해 사고 경위를 조사하고 있…",
+   "src": "전자신문",
+   "date": "2026-12-07 09:14",
+   "url": "https://www.etnews.com/20261207000060"
   },
   {
    "id": "933f5028adf3",
@@ -87,6 +227,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 09:11",
    "url": "https://zdnet.co.kr/view/?no=20261207081538"
+  },
+  {
+   "id": "a2eb7252737b",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "15% 급등했다 10% 급락…오픈AI 우려에 소프트뱅크 주가 요동",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 09:11",
+   "url": "https://www.hankyung.com/article/202612073133i"
   },
   {
    "id": "f9dce2932443",
@@ -151,6 +303,16 @@
    "url": "https://www.hankyung.com/article/202612073134i"
   },
   {
+   "id": "eac9c037fa4c",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] 코스피 1.90% 오른 5341…코스닥 1.69% 상승한 723 개장",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 09:04",
+   "url": "https://www.hankyung.com/article/2026120731396"
+  },
+  {
    "id": "a7393a5b0e31",
    "cat": "사회",
    "tags": [],
@@ -201,6 +363,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261207081750"
   },
   {
+   "id": "b4847dc5e5f7",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"급락장이 기회\"… 초고수들 현대차·삼성전기 담고, 코스피 인버스 차익실현",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 08:56",
+   "url": "https://www.hankyung.com/article/202612073011i"
+  },
+  {
+   "id": "3ab848745ea9",
+   "cat": "증권",
+   "tags": [],
+   "title": "자본시장대전환위, 첫 메세지 다올證 직격…\"대주주만 프리미엄\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 08:56",
+   "url": "https://www.hankyung.com/article/2026120730756"
+  },
+  {
    "id": "d67e0cc32a6d",
    "cat": "IT",
    "tags": [],
@@ -239,6 +423,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 08:51",
    "url": "https://zdnet.co.kr/view/?no=20261207084745"
+  },
+  {
+   "id": "4e1215b3b2c7",
+   "cat": "국제",
+   "tags": [],
+   "title": "다 잡은 물고기 버렸는데…30억 날렸던 어민들 '환호' [도쿄나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-07 08:51",
+   "url": "https://www.hankyung.com/article/202612073040i"
   },
   {
    "id": "c0335079d775",
@@ -355,6 +549,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261207083618"
   },
   {
+   "id": "6f27170d891c",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "3년 만에 '17억 → 4467억' 신화…이번 급락장에 어떻게 대처했나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 08:36",
+   "url": "https://www.hankyung.com/article/202611110263i"
+  },
+  {
    "id": "286f304e2612",
    "cat": "경제",
    "tags": [],
@@ -400,11 +606,21 @@
    "id": "c1dd7983b117",
    "cat": "증권",
    "tags": [],
-   "title": "[오늘의 증권가 콜]AI·반도체 종목 목표주가 줄상향...소비·뷰티↓",
+   "title": "[오늘의 증권가 콜] AI·반도체 종목 목표주가 줄상향… 소비·뷰티↓",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-07 08:29",
    "url": "https://www.hankyung.com/article/202612072941i"
+  },
+  {
+   "id": "24a8e327cf47",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔화 \"달러당 164엔까지 떨어질수도\"…美·日 금리 인상이 변수",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-07 08:29",
+   "url": "https://www.hankyung.com/article/202612072995i"
   },
   {
    "id": "1485c80343f8",
@@ -880,7 +1096,7 @@
    "id": "7513ed5f93ff",
    "cat": "증권",
    "tags": [],
-   "title": "AI 강해도 약해도 문제…산타랠리 달린 '운명의 한 주' [빈난새의 빈틈없이마켓]",
+   "title": "AI 강해도 약해도 문제…딜레마 빠진 시장, 산타는 올까 [빈난새의 빈틈없이마켓]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-07 06:00",
