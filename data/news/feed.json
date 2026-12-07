@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-08 08:00",
- "count": 3915,
+ "updated": "2026-12-08 08:15",
+ "count": 3924,
  "items": [
+  {
+   "id": "1ae339f4e9a2",
+   "cat": "업무",
+   "tags": [],
+   "title": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
+   "desc": "이스트소프트가 설치형 AI 에이전트 ‘알비서’의 베타 버전을 이달 14일 출시한다. 이스트소프트는 지난 8월 정부의 ‘모두의 AI’ 사업 참여를 통해 알비서를 공개한 바 있다.이스트소프트에 따르면 알비서에 기존 사용…",
+   "src": "디일렉",
+   "date": "2026-12-08 08:08",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66469"
+  },
+  {
+   "id": "3da44afe1d7b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[글로벌 리스크 예측] 알루미늄 관세 ‘40~50%’ 확률 56%…합의설에도 하루 7%p 뛰었다 - 코인리더스",
+   "desc": "[글로벌 리스크 예측] 알루미늄 관세 ‘40~50%’ 확률 56%…합의설에도 하루 7%p 뛰었다 코인리더스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 08:05",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LQ0NjUnBHdnhKQVA1YTctM3ZucGVMQUMwTm1BTmJ4Z3dPS3pRaUFFZnI1NFBTRGIzWmZCRGpYNTdXWVpmQlR0dHBB?oc=5"
+  },
+  {
+   "id": "4633e75d2a95",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[밤 사이 해외뉴스] 테슬라·스페이스X 3조6000억달러 초대형 합병 무산…테슬라 장중 10%대 급락 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 08:01",
+   "url": "https://www.hankyung.com/article/202612085437i"
+  },
+  {
+   "id": "f3f140699f40",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"메모리 재고 10일치도 안 남았다\"…반도체 겨울론 잠재운 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 07:58",
+   "url": "https://www.hankyung.com/article/2026120854206"
+  },
+  {
+   "id": "88ab98731485",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"中기업, 中정부-엔비디아 비공개합의 활용해 美수출규제 우회\" - 연합뉴스",
+   "desc": "\"中기업, 中정부-엔비디아 비공개합의 활용해 美수출규제 우회\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 07:57",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zNXEzem1sc0luT1hGcV8tVUh0Nm1XLW1HQ2hjd0xtWkpvdF9ieXhSRF80amswMzdmaUpmcXpheDdRSnZVQlZyODZKRnNLM0J1WXdOVU1hTG5vY0HSAWBBVV95cUxNWXNtaGVuMC1zZE50UktRei0xZEhRLXVVb1N5NndrMjBmdzQ4SmhmMU1zbUoyYWhQRFRsMWtnblhYM3RDQmx5UHhoeXVUbkIwOF9hXzJUUEw2aVhBS2cxUzI?oc=5"
+  },
   {
    "id": "12e8a5454179",
    "cat": "증권",
@@ -11,6 +67,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-08 07:53",
    "url": "https://www.hankyung.com/article/202612074243i"
+  },
+  {
+   "id": "54e58670b7bd",
+   "cat": "국제",
+   "tags": [],
+   "title": "다카이치, '세계에서 가장 영향력 있는 여성' 1위",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-08 07:52",
+   "url": "https://www.hankyung.com/article/202612085419i"
   },
   {
    "id": "1acd03ba1371",
@@ -51,6 +117,26 @@
    "src": "한국경제 증권",
    "date": "2026-12-08 07:50",
    "url": "https://www.hankyung.com/article/2026120854016"
+  },
+  {
+   "id": "40ae6c4e2290",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 \"셧다운 땐 아시아·유럽 미군 이동\"…예산 협상 압박",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-08 07:48",
+   "url": "https://www.hankyung.com/article/2026120853947"
+  },
+  {
+   "id": "cb35d9c4d8c9",
+   "cat": "국제",
+   "tags": [],
+   "title": "폭설에도 눈 안 쌓이는 지붕…민달팽이서 찾은 해법",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-08 07:39",
+   "url": "https://www.hankyung.com/article/202612085397i"
   },
   {
    "id": "7bc47fb7345f",
@@ -148,7 +234,7 @@
    "id": "67d3560484c5",
    "cat": "경제",
    "tags": [],
-   "title": "시험장서 사인펜 쥐어줬더니…주가 25% 껑충 '뜻밖의 특수'",
+   "title": "'버티니까 이런 날도 오네요'…시험 치를 때마다 '매출 폭발'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 07:00",
@@ -158,7 +244,7 @@
    "id": "3a2353277da7",
    "cat": "경제",
    "tags": [],
-   "title": "온라인선 8분 만에 품절, 매장엔 대기 행렬…스타벅스에 무슨 일이 [강윤지의 유통 체크인]",
+   "title": "\"커피보다 '이거\" 받으러 왔어요\"…스타벅스에 벌어진 일 [강윤지의 유통 체크인]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 07:00",
@@ -183,6 +269,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-08 07:00",
    "url": "https://www.hankyung.com/article/202612074039H"
+  },
+  {
+   "id": "9dcab0df7cb2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'관세 폭탄' 맞은 아우디‥결국 미국서 만든다 - MBC 뉴스",
+   "desc": "'관세 폭탄' 맞은 아우디‥결국 미국서 만든다 MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 06:59",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iSGczVjFaRWpBOTBvWGN5a3NFcXhJNFROODVZeEJ1RUhpMWZ1RFFScTZUQUlHTllsNTBkYWJQZGU4S2NLNmswOGFqamp2UDhrb2QxVXFNcml3WWVPZVVqRmR1TER5bFFBZTV6RExHa1dnN2U2OVZ1dEVR0gF6QVVfeXFMTmtld2tWWGtWaEVlYUxhTmpJTjY4OURubl9td01fb3NWX2VWdV8xb2RPekdmcnVDUzU4ZUkzVFc5d2kzVzAxdE5weHZCVDdpMzFZU2t5dnlsRjVsNVNpRkFCd0N3a0kzZFY3Y2xnTFlkNWJlbUlaeU1seFE?oc=5"
   },
   {
    "id": "ccfecce2b79e",
@@ -232,7 +330,7 @@
    "id": "ad17ee84a633",
    "cat": "경제",
    "tags": [],
-   "title": "中 블루칼라의 재발견…소득 증가율 7년째 화이트칼라 추월 [차이나 워치]",
+   "title": "\"내 월급보다 더 빨리 오르네\"…요즘 中서 뜨는 '이 직군' [차이나 워치]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 06:37",
@@ -242,9 +340,10 @@
    "id": "0f480b73eac4",
    "cat": "경제",
    "tags": [
+    "거래량·특징주",
     "신생·주목"
    ],
-   "title": "첫날 '파란불' 뜨자 8곳 철회…공모주 투심 되살릴 열쇠는 [분석+]",
+   "title": "상장 첫날 '39.9%' 폭락…개미들 받아든 '충격의 성적표' [분석+]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 06:30",
@@ -330,7 +429,7 @@
    "id": "18c74f288308",
    "cat": "경제",
    "tags": [],
-   "title": "공채 입사 후 원양어선까지…달라지는 '경영 수업' [오너도 MZ세대가 온다 下]",
+   "title": "회장님 아들이 공채로 입사하더니…2년째 '사원'인 이유 [오너도 MZ세대가 온다 下]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 06:00",
@@ -340,7 +439,7 @@
    "id": "9a361e77e734",
    "cat": "경제",
    "tags": [],
-   "title": "매출 1위 매장 석 달간 문 닫더니…외식업계 '이유 있는 변신' [권용훈의 트렌드워치]",
+   "title": "한 달에 10억씩 벌던 매장 문 닫더니…석 달 만에 '반전' [권용훈의 트렌드워치]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 06:00",
