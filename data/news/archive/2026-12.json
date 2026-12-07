@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 3808,
+ "count": 3814,
  "items": [
+  {
+   "id": "4eae1ac0355d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[베트남 주간 이슈] 한국 신규투자 58.6억 달러 2위·삼성 반도체 후공정 확장…美 관세 35% 예고는 변수 - 인사이드비나",
+   "desc": "[베트남 주간 이슈] 한국 신규투자 58.6억 달러 2위·삼성 반도체 후공정 확장…美 관세 35% 예고는 변수 인사이드비나",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 21:47",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBscDVpdVZpcFZBRXRhcktKX2R3dVNhMnRlaHRkc2FRVDBLQmxjRnFLcE11eUVRdHA3ejJmX0h5SkZXeVJ3NUd4MUlKQUFYa0RRYVI4Z21wd3I3Y2VLRWNEM3I1X1NwTnZVamwycA?oc=5"
+  },
+  {
+   "id": "8a413581ae0a",
+   "cat": "IT",
+   "tags": [],
+   "title": "中, 위성에서 미사일 잡는 무기 시험…美 '발등에 불' [우주로 간다]",
+   "desc": "[지디넷코리아]미국 관리들이 중국이 위성에서 무기를 발사하는 새로운 우주 기반 미사일 방어 시험을 실시했다고 확인하면서 전 세계의 관심이 쏠리고 있다고 IT매체 아스테크니카가 6일(이하 현지시간) 보도했다.5일 미국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 21:43",
+   "url": "https://zdnet.co.kr/view/?no=20261207145422"
+  },
+  {
+   "id": "9fe3e91e3d68",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] 배우 논란에도 '두번째 시그널'은 방송돼요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 오늘 tvN '두번째 시그널'이 예정대로 첫 방송을 시작하는데요, 방영 전부터 주연 배우 논란으로 뜨거웠던 작품이라 많이 궁금하셨을 거예요. 2025년 12월쯤 주연…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 21:41",
+   "url": "https://zdnet.co.kr/view/?no=20261207104733"
+  },
   {
    "id": "b10c38d4c2cf",
    "cat": "국제",
@@ -45,6 +77,26 @@
    "url": "https://www.hankyung.com/article/202612075156i"
   },
   {
+   "id": "cc4fbc369eac",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 테슬라·스페이스X '3.6조달러 합병' 무산",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-07 21:08",
+   "url": "https://www.hankyung.com/article/202612075148i"
+  },
+  {
+   "id": "198cd5216f20",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"산타는 없단다\" 전단지 뿌렸다가…부모들 '분노 폭발'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-07 21:04",
+   "url": "https://www.hankyung.com/article/2026120751367"
+  },
+  {
    "id": "2e259a3df2d7",
    "cat": "IT",
    "tags": [],
@@ -63,6 +115,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 21:00",
    "url": "https://www.hankyung.com/article/202612074381g"
+  },
+  {
+   "id": "5b7858c11c37",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"어렵게 얻은 딸인데\" 친자 검사 결과 '충격'…50대男 사연",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-07 20:54",
+   "url": "https://www.hankyung.com/article/2026120751237"
   },
   {
    "id": "4f2d12c180dd",
