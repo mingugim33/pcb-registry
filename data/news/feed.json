@@ -1,7 +1,121 @@
 {
- "updated": "2026-12-07 14:45",
- "count": 3349,
+ "updated": "2026-12-07 15:00",
+ "count": 3387,
  "items": [
+  {
+   "id": "40be16532fdd",
+   "cat": "IT",
+   "tags": [],
+   "title": "크래프톤, 세계 3대 AI 학회 '뉴립스'서 논문 9편 채택",
+   "desc": "[지디넷코리아]크래프톤이 대형 언어모델을 활용해 소형 언어모델을 효율적으로 개발하는 인공지능(AI) 기술로 세계적인 AI 학회에서 연구 성과를 인정받았다. 해당 기술을 자체 소형 언어모델 개발에 적용해 초기 학습 구…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:00",
+   "url": "https://zdnet.co.kr/view/?no=20261207145803"
+  },
+  {
+   "id": "4de90bf213cd",
+   "cat": "IT",
+   "tags": [],
+   "title": "SOOP, 5명 이사로 승진…콘텐츠·플랫폼 사업 추진 속도↑",
+   "desc": "[지디넷코리아]SOOP은 사업본부장 3명과 기술 부문 책임자 2명을 포함해 5명을 정기 임원 인사에서 이사로 승진시켰다. 콘텐츠 사업과 플랫폼 기술 현장을 이끌어 온 차세대 리더를 중용해 내년도 주요 사업 추진에 속…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:58",
+   "url": "https://zdnet.co.kr/view/?no=20261207104233"
+  },
+  {
+   "id": "cc3672023c11",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "트러스테이, 일신건영 휴먼빌에 주거플랫폼 ‘노크타운’ 도입 협약",
+   "desc": "[지디넷코리아]트러스테이가 일신건영과 주거 브랜드 '휴먼빌' 단지에 주거플랫폼 '노크타운'을 도입하기 위한 업무협약(MOU)을 지난달 24일 체결했다.7일 회사에 따르면, 이번 협약으로 트러스테이의 주거 플랫폼 노크…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:57",
+   "url": "https://zdnet.co.kr/view/?no=20261207145713"
+  },
+  {
+   "id": "f8e288eaa22f",
+   "cat": "업무",
+   "tags": [],
+   "title": "KISA, 내년 PQC 시범전환 5개 분야 확대...9일 민간 가이드라인 발표",
+   "desc": "한국인터넷진흥원(KISA)이 내년 양자내성암호(PQC) 시범전환 사업을 확대한다. 정부는 오는 9일 민간기업을 대상으로 한 PQC 전환 가이드 초안도 공개한다. 최근 미국 정부와 빅테크가 양자컴퓨터에 의한 기존 공개…",
+   "src": "디일렉",
+   "date": "2026-12-07 14:56",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66442"
+  },
+  {
+   "id": "7ca98097d490",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HL D&I - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 14:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800437"
+  },
+  {
+   "id": "60bb696ed679",
+   "cat": "IT",
+   "tags": [],
+   "title": "이퀄베리 앞세운 부스터스, 5000만불 수출의 탑 수상",
+   "desc": "[지디넷코리아]브랜드 커머스 기업 부스터스가 스킨케어 브랜드 이퀄베리를 앞세워 수출 규모를 확대하고 있다. 미국 아마존에서 쌓은 브랜드 인지도를 바탕으로 미국과 영국의 주요 오프라인 유통채널에도 잇달아 진출하며 해외…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:51",
+   "url": "https://zdnet.co.kr/view/?no=20261207141547"
+  },
+  {
+   "id": "c68fbd671311",
+   "cat": "IT",
+   "tags": [],
+   "title": "동아ST, 도우와 AI 솔루션 독점판매계약",
+   "desc": "[지디넷코리아]동아에스트가 의료기관 대상 인공지능(AI) 솔루션 보급을 확대하며 디지털 헬스케어 사업 경쟁력 강화에 나선다.동아에스티(동아ST)는 서울 본사에서 의료 IT기업 ‘도우’(DOU)와 AI 솔루션 독점판매…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:51",
+   "url": "https://zdnet.co.kr/view/?no=20261207145135"
+  },
+  {
+   "id": "cb2a7beeffd1",
+   "cat": "IT",
+   "tags": [],
+   "title": "마키나락스, 'K-DEX 2026'서 함정 정비·국방도면 AI 선보인다",
+   "desc": "[지디넷코리아]마키나락스가 함정 장비의 정비 이력을 분석하고 유사한 국방도면을 찾아주는 인공지능(AI) 기술을 선보인다. 숙련 인력이 부족한 상황에서도 장비 운용을 지원하고 군수품 도면 관리에 필요한 업무를 줄이는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:50",
+   "url": "https://zdnet.co.kr/view/?no=20261207144937"
+  },
+  {
+   "id": "631fb7618bec",
+   "cat": "IT",
+   "tags": [],
+   "title": "위홈, 외국인 관광객 대상 정찰제 공항 밴 ‘위홈밴’ 출시",
+   "desc": "[지디넷코리아]위홈이 외국인 관광객의 공항과 숙소 간 이동을 지원하는 정찰제 공항 밴 서비스 '위홈밴'을 출시했다. 지난 9월 선보인 게스트 전용 공항 콜밴 서비스를 보완해 요금·예약·결제 전 과정을 정비하고 플랫폼…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:48",
+   "url": "https://zdnet.co.kr/view/?no=20261207144842"
+  },
+  {
+   "id": "496811998f8b",
+   "cat": "업무",
+   "tags": [],
+   "title": "한경연 \"내년 3.9% 성장…반도체 호황, 다른 산업으로 넓혀야\"",
+   "desc": "[지디넷코리아]내년 한국 경제가 반도체 호황에 힘입어 3.9% 성장하겠지만, 다른 산업과 청년 일자리로 성장 효과가 확산되는 데는 한계가 있을 것이라는 전망이 나왔다.한국경제인협회 한국경제연구원은 7일 FKI타워 컨…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:47",
+   "url": "https://zdnet.co.kr/view/?no=20261207144715"
+  },
+  {
+   "id": "db63e6d6ea56",
+   "cat": "국제",
+   "tags": [],
+   "title": "이란 \"미국 공격에도 계속 대화 용의…협상 공은 미국에\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-07 14:46",
+   "url": "https://www.hankyung.com/article/2026120742247"
+  },
   {
    "id": "fbfa4ae8a74e",
    "cat": "공시",
@@ -13,6 +127,26 @@
    "src": "DART 공시",
    "date": "2026-12-07 14:45",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800452"
+  },
+  {
+   "id": "e58cb7e4dded",
+   "cat": "IT",
+   "tags": [],
+   "title": "'새해 결심도 AI와 함께'…오픈AI, 성수동에 챗GPT 팝업 연다",
+   "desc": "[지디넷코리아]오픈AI가 국내 첫 챗GPT 팝업스토어를 열고 인공지능(AI) 에이전트 '닷츠'를 활용한 쇼핑과 일정 관리, 새해 목표 설정 등 일상 속 AI 활용 경험을 선보인다.오픈AI는 오는 17일부터 20일까지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:45",
+   "url": "https://zdnet.co.kr/view/?no=20261207144443"
+  },
+  {
+   "id": "89fea32d2d9a",
+   "cat": "증권",
+   "tags": [],
+   "title": "미래에셋운용, 'TIGER 머니마켓액티브' ETF 순자산 4조원 돌파",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:45",
+   "url": "https://www.hankyung.com/article/2026120742226"
   },
   {
    "id": "59164cfbba66",
@@ -27,6 +161,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900435"
   },
   {
+   "id": "10031cb80fe3",
+   "cat": "IT",
+   "tags": [],
+   "title": "대포를 살 돈, AI를 키울 돈, 재정이 곧 국력이다",
+   "desc": "[지디넷코리아]국회 예산 결산 위원장을 하면서 한 달 가까이 여야의 치열한 논쟁을 보았다. 지금 국회 논쟁은 한국의 미래에 얼마나 기여할까? 한국의 좌표는 어디에 있는 걸까? 미·중 패권전쟁에서 살아가는 길은 무엇일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:43",
+   "url": "https://zdnet.co.kr/view/?no=20261207105352"
+  },
+  {
    "id": "0a5e03fba9d4",
    "cat": "공시",
    "tags": [
@@ -37,6 +181,80 @@
    "src": "DART 공시",
    "date": "2026-12-07 14:40",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900427"
+  },
+  {
+   "id": "0be8fc48647e",
+   "cat": "IT",
+   "tags": [],
+   "title": "1억개 팔린 CU '연세우유 생크림빵'서 식중독균 검출",
+   "desc": "[지디넷코리아]누적 판매량 1억개를 넘긴 편의점 CU의 인기 디저트 시리즈 ‘연세우유 생크림빵’의 대표 상품에서 식중독균이 검출됐다.7일 서울시 식품안전정보에 따르면 ‘연세우유 우유생크림빵’은 식품의약품안전처의 검사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:40",
+   "url": "https://zdnet.co.kr/view/?no=20261207143541"
+  },
+  {
+   "id": "ab2a5a07ee80",
+   "cat": "증권",
+   "tags": [],
+   "title": "뉴욕 야간거래서 AI·반도체·암호화폐주 집중 거래…기관은 '미온적'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:40",
+   "url": "https://www.hankyung.com/article/202612074056i"
+  },
+  {
+   "id": "aa8df2f57b32",
+   "cat": "IT",
+   "tags": [],
+   "title": "영풍, '6억불 수출의 탑'…고순도 아연·유가금속 수출 확대",
+   "desc": "[지디넷코리아]영풍이 고순도 아연과 유가금속의 해외 판로를 넓히며 '6억불 수출의 탑'을 받았다.영풍은 지난 4일 서울 강남구 코엑스에서 열린 제63회 무역의 날 기념식에서 수출 확대 성과를 인정받아 수상했다고 7일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:39",
+   "url": "https://zdnet.co.kr/view/?no=20261207143901"
+  },
+  {
+   "id": "9a20d800e31a",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성운용, 퇴직연금 안전자산 투자 방안으로 ETF 5종 추천",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:36",
+   "url": "https://www.hankyung.com/article/2026120741626"
+  },
+  {
+   "id": "9491671b7489",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "로크웰 오토메이션, 엔비디아와 폐쇄망 산업용 AI 구현",
+   "desc": "[지디넷코리아]로크웰 오토메이션이 엔비디아와 손잡고 외부 클라우드 연결 없이 공장 설비 제어 프로그램을 개발할 수 있는 인공지능(AI) 에이전트 기술을 선보였다.제조기업이 핵심 생산 데이터와 지식재산권을 외부에 노출…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 14:34",
+   "url": "https://zdnet.co.kr/view/?no=20261207143404"
+  },
+  {
+   "id": "32b9b76895e1",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"AI 커닝이 쏘아올린 공\"…끝없는 불황 뚫고 대반전 왔다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:33",
+   "url": "https://www.hankyung.com/article/202612073892i"
+  },
+  {
+   "id": "70b8b040c84c",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오후시황] 외인 이어 개인도 '순매도' 전환…코스피 5260선 강보합",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:33",
+   "url": "https://www.hankyung.com/article/202612074101i"
   },
   {
    "id": "2067783fd43d",
@@ -87,6 +305,60 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900421"
   },
   {
+   "id": "86d97c9d3fa6",
+   "cat": "경제",
+   "tags": [],
+   "title": "놀유니버스, 소방공무원 재충전 돕는다…4000만원 상당 포인트 후원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:30",
+   "url": "https://www.hankyung.com/article/202612074125g"
+  },
+  {
+   "id": "a4b2712d4fc2",
+   "cat": "경제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "디아이씨·인천대, 中 중희토류 뺀 전기차 모터 만든다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:29",
+   "url": "https://www.hankyung.com/article/202612074174i"
+  },
+  {
+   "id": "2ce0bef664e0",
+   "cat": "증권",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "연말 공모주 한파에…마더스제약, 코스닥 상장 철회",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:28",
+   "url": "https://www.hankyung.com/article/2026120741596"
+  },
+  {
+   "id": "ee9e277b6ce3",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 청주공항 민간활주로 건설 정부 제7차 공항계획 포함",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:27",
+   "url": "https://www.hankyung.com/article/2026120741787"
+  },
+  {
+   "id": "092b9f83197c",
+   "cat": "경제",
+   "tags": [],
+   "title": "전 세계 휩쓴 '불닭볶음면'…조현민이 눈여겨본 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:27",
+   "url": "https://www.hankyung.com/article/202612074096i"
+  },
+  {
    "id": "b6ef03325705",
    "cat": "업무",
    "tags": [],
@@ -117,6 +389,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 14:24",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nUk04cjY2dmZROUd1aGd2NUx4VmktMzFuaFdTa0ZXNnVpeUJ0VGRqdWhRNlk1UWpDUHdlSGVlV0RDeW1uams2SzFxTWRzRWNUelZvNlN0azd6a2NJbWh2aGVIeFFRWHhNNFktRjVKbmdkR3M?oc=5"
+  },
+  {
+   "id": "f8e0826bdc5c",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"급락장에도 그대로 들고 간다\"…15명이 3304억 '잭팟' 뭘 샀길래",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:24",
+   "url": "https://www.hankyung.com/article/202612074139i"
   },
   {
    "id": "e0dbf72dc8f1",
@@ -151,6 +435,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261207141847"
   },
   {
+   "id": "cb8c76b91ada",
+   "cat": "증권",
+   "tags": [],
+   "title": "iM증권, 미국 주식 하루 23시간 거래 서비스 개시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:21",
+   "url": "https://www.hankyung.com/article/2026120741406"
+  },
+  {
    "id": "1bfee33bd125",
    "cat": "IT",
    "tags": [],
@@ -173,6 +467,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800415"
   },
   {
+   "id": "1571eaefc20f",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "유진證 '주주권 보호 시사'에…다올證 장중 16%대 급등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:18",
+   "url": "https://www.hankyung.com/article/2026120741106"
+  },
+  {
    "id": "64a440dfdb3f",
    "cat": "IT",
    "tags": [],
@@ -193,6 +499,16 @@
    "url": "https://www.hankyung.com/article/202612074130i"
   },
   {
+   "id": "e2a11f533449",
+   "cat": "경제",
+   "tags": [],
+   "title": "청호나이스, '5000만불 수출의 탑' 수상…미국 매출 8년 새 70배",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:17",
+   "url": "https://www.hankyung.com/article/202612074135i"
+  },
+  {
    "id": "6ebedac039d5",
    "cat": "공시",
    "tags": [
@@ -205,6 +521,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800394"
   },
   {
+   "id": "66a8067fbe8b",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"대주주만 비싸게?\" 논란에…유진證 \"일반주주 보호하겠다\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:15",
+   "url": "https://www.hankyung.com/article/2026120741287"
+  },
+  {
    "id": "abc983d89722",
    "cat": "업무",
    "tags": [],
@@ -215,6 +541,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261207135611"
   },
   {
+   "id": "e65231100275",
+   "cat": "경제",
+   "tags": [],
+   "title": "SNT에너지, 올해만 6번째 수주...560억원 규모 신호남복합발전소 기자재 공급",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:14",
+   "url": "https://www.hankyung.com/article/202612074084i"
+  },
+  {
    "id": "0401c4335dc9",
    "cat": "업무",
    "tags": [],
@@ -223,6 +559,30 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 14:13",
    "url": "https://zdnet.co.kr/view/?no=20261207141344"
+  },
+  {
+   "id": "41c832cf1438",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황 또 짐 싼다?…20년 만에 벌어진 일에 서학개미 '초긴장'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:13",
+   "url": "https://www.hankyung.com/article/202612073092g"
+  },
+  {
+   "id": "3eb5feae11d7",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'디지털 금' 흔들리자 진짜 금 뛰었다…더불어 급등한 종목",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:11",
+   "url": "https://www.hankyung.com/article/202612074003i"
   },
   {
    "id": "12acee44408a",
@@ -301,6 +661,18 @@
    "url": "https://www.etnews.com/20261207000298"
   },
   {
+   "id": "8b5472846ba5",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "日 키옥시아, 2.2조엔 자사주 매입에 장중 10%이상 급등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:01",
+   "url": "https://www.hankyung.com/article/202612074058i"
+  },
+  {
    "id": "05b3e813d987",
    "cat": "업무",
    "tags": [],
@@ -331,6 +703,16 @@
    "src": "전자신문",
    "date": "2026-12-07 14:00",
    "url": "https://www.etnews.com/20261207000149"
+  },
+  {
+   "id": "fe93490c6da5",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"싼 맛에 타던 저가항공 맞나\"…확 달라진 일본행 비행기 풍경",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 14:00",
+   "url": "https://www.hankyung.com/article/202612072695i"
   },
   {
    "id": "f4a00dd44888",
@@ -6809,6 +7191,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261205225100"
   },
   {
+   "id": "7eebefdb04c8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출규제의 역설…SK하이닉스 60조 투자 구상에 제동 - 중소기업투데이",
+   "desc": "美 반도체 수출규제의 역설…SK하이닉스 60조 투자 구상에 제동 중소기업투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 22:58",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aTS1Sb09HTDVHakJTNlFTQnBGb1VYTXJzR05YRTN5b2FrbmFPSFdWSHdzMFhQU09faldwTUhWY2JieEY1R3ZNQVBEeE04a1VjWHhqVjVkWUt1RmJTeVJkUUhWaEJ4cjdr0gFsQVVfeXFMT1UyM2Z1YmhjTFpQb2l5dm8xdE15WXRqS2loLWdIWnctZ0I4TEZvQkIyT1g4Ri1tdm5fd2RpeVpKSDN4dnRWamtGWGp5UkpDMDBDY0hjYkNMNVFSN0YxNFVxN1NrZXI1UE1uVjlR?oc=5"
+  },
+  {
    "id": "2e029ebe562c",
    "cat": "업무",
    "tags": [
@@ -7395,6 +7789,18 @@
    "src": "전자신문",
    "date": "2026-12-05 17:00",
    "url": "https://www.etnews.com/20261204000293"
+  },
+  {
+   "id": "6d6f5c381049",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\" - 코인리더스",
+   "desc": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\" 코인리더스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-05 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKT01Nam4xTTY5bVh5XzlVSmphREZzVjBYM2JHYnl2cnkyN0VYQUUxaExDb1lNNVdrVEdMcHFIRHZmbFhLblhsUFVn?oc=5"
   },
   {
    "id": "a8137964d00c",
