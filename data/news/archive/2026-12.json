@@ -1,7 +1,111 @@
 {
  "month": "2026-12",
- "count": 3630,
+ "count": 3646,
  "items": [
+  {
+   "id": "4922d07779a1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)고려아연 - 주요사항보고서(소송등의제기)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000451"
+  },
+  {
+   "id": "50fde7c2e3d8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)폴라리스AI - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000433"
+  },
+  {
+   "id": "568db07466ea",
+   "cat": "업무",
+   "tags": [],
+   "title": "로크웰-엔비디아, 외부 연결 없는 산업용 에이전틱 AI 시연",
+   "desc": "산업 자동화·디지털 전환(DX) 기업 로크웰 오토메이션(이하 로크웰)이 미국 워싱턴 D.C 엔비디아 GTC에서 엔비디아와 협력해 외부 클라우드 연결 없이 산업용 인공지능(AI) 에이전트를 안전하게 구동하는 통합 기술…",
+   "src": "디일렉",
+   "date": "2026-12-07 17:39",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66457"
+  },
+  {
+   "id": "f751220873c7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이전트AI - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000442"
+  },
+  {
+   "id": "0c59bba836e2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)레이저쎌 - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000441"
+  },
+  {
+   "id": "e55637437b4c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)육일씨엔에쓰 - 주요사항보고서(자기전환사채매도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000427"
+  },
+  {
+   "id": "c3192346c9aa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프롬바이오 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000436"
+  },
+  {
+   "id": "32a771807e81",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프롬바이오 - 기타주요경영사항 (일반공모증자(소액공모) 유상증자 결정 철회)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900866"
+  },
+  {
+   "id": "0bc3d47de0fb",
+   "cat": "IT",
+   "tags": [],
+   "title": "한경 바이오인사이트포럼 2027",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 17:31",
+   "url": "https://www.hankyung.com/article/2026120748331"
+  },
   {
    "id": "3eb1d921027e",
    "cat": "업무",
@@ -13,6 +117,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 17:30",
    "url": "https://zdnet.co.kr/view/?no=20261207110331"
+  },
+  {
+   "id": "77bb81cdbb43",
+   "cat": "IT",
+   "tags": [],
+   "title": "한인 바이오기업 오믹인사이트, AI 활용한 노화 치료제 개발",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 17:30",
+   "url": "https://www.hankyung.com/article/2026120748341"
+  },
+  {
+   "id": "eced1ee6b410",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"그간 미뤄온 개인정보 보호 숙제…AI가 더 빠르게 청구하고 있어\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 17:29",
+   "url": "https://www.hankyung.com/article/2026120748091"
   },
   {
    "id": "de4fa4907039",
@@ -49,6 +173,16 @@
    "src": "DART 공시",
    "date": "2026-12-07 17:28",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261201000346"
+  },
+  {
+   "id": "f60c4099ae7d",
+   "cat": "IT",
+   "tags": [],
+   "title": "LGU+, AWS 클라우드로 AI 개발 시간 60% 단축",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 17:28",
+   "url": "https://www.hankyung.com/article/2026120748121"
   },
   {
    "id": "51b433b6c616",
@@ -107,6 +241,26 @@
    "src": "DART 공시",
    "date": "2026-12-07 17:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000406"
+  },
+  {
+   "id": "414631864598",
+   "cat": "업무",
+   "tags": [],
+   "title": "애플, AI에이전트용 앱스토어 구축 검토",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 17:27",
+   "url": "https://www.hankyung.com/article/2026120748111"
+  },
+  {
+   "id": "98eb4dcaad23",
+   "cat": "IT",
+   "tags": [],
+   "title": "오픈AI 韓 팝업서 신년계획 짜볼까",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 17:27",
+   "url": "https://www.hankyung.com/article/2026120748081"
   },
   {
    "id": "d3a440f78bf1",
@@ -450,6 +604,18 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTnhraThsWU1MNFVOSmFIS1ZKcTd3cnk4OEM2R1lMQXlkN0lFcmEwdkx2T0Z2N3pzMV9SX0pTX1RaaktiUjBub3R2RzdRc3AwWmh6X25QNzFYd3dYMXF0b3FHOFZmX0xaWEJIZNIBb0FVX3lxTE5XczBlUVRsTWFrRDc2N0UwYjAzZTRRRDI5X184R0ZGUEM0azNPejk2bDc2eUhJdkpySGw5QXd2V192SFRVaWltcjgxVGlPa3hVUnZJNG42Yzdta1JNVkRMaXBDOGpVeGdUb3NhZFR4SQ?oc=5"
   },
   {
+   "id": "a4f1c51f7520",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피 급락에도 산타랠리에 거는 기대…46년간 12월 상승 확률 60%, 최근 6년 70% 육박",
+   "desc": "코스피가 가파른 반등 이후 급락하면서 연말 랠리에 대한 기대가 흔들리고 있다. 인공지능(AI) 산업의 수익성에 대한 의구심이 기술주 전반으로 확산하면서 투자심리가 위축됐지만, 과거 시장 흐름과 외국인 수급, 반도체…",
+   "src": "전자신문",
+   "date": "2026-12-07 17:06",
+   "url": "https://www.etnews.com/20261207000424"
+  },
+  {
    "id": "53b3f72e7717",
    "cat": "공시",
    "tags": [
@@ -718,6 +884,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 16:47",
    "url": "https://www.hankyung.com/article/202612074669i"
+  },
+  {
+   "id": "7afe04cd110e",
+   "cat": "IT",
+   "tags": [],
+   "title": "유바이오로직스, 차세대 백신·면역치료제 개발 속도 높인다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 16:47",
+   "url": "https://www.hankyung.com/article/202612074639i"
   },
   {
    "id": "14f7467f649c",
