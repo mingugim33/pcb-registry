@@ -1,7 +1,70 @@
 {
  "month": "2026-12",
- "count": 3253,
+ "count": 3263,
  "items": [
+  {
+   "id": "0b89aa7a6d9e",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 안전 주도권도 기술력…영국 규제 논쟁이 던진 화두",
+   "desc": "[지디넷코리아]영국 내부에서 인공지능(AI) 안전 규제 방식을 놓고 이견이 불거졌다. 정보기관과 의회 일각은 안전성 검사와 규제 강화를 요구했지만 정부는 미국 최신 AI 기술을 이용하지 못할 위험이 있다며 사전 검사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 12:27",
+   "url": "https://zdnet.co.kr/view/?no=20261207103554"
+  },
+  {
+   "id": "69e6c2fbe0cf",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "[AI 고속도로] IPO 밀리고 대출도 위태…英 네오클라우드 엔스케일 비상",
+   "desc": "[지디넷코리아]영국 네오클라우드 기업 엔스케일이 인공지능(AI) 인프라 사업 확대 과정에서 자금 조달 문제에 직면했다. 미국의 AI 반도체 수출규제 강화로 기존 대출금을 조기에 상환해야 할 가능성이 제기된 데다 기업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 12:27",
+   "url": "https://zdnet.co.kr/view/?no=20261207100007"
+  },
+  {
+   "id": "3c9c2e08e734",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG CNS, 3164억 규모 예탁결제원 차세대시스템 사업 우선협상자 선정",
+   "desc": "[지디넷코리아]LG CNS가 3164억원 규모 한국예탁결제원 차세대시스템 2단계 구축 사업 우선협상대상자로 선정됐다.이번 사업은 2011년 구축한 예탁결제원 핵심 업무시스템을 전면 개편하는 대형 시스템통합(SI) 프…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 12:27",
+   "url": "https://zdnet.co.kr/view/?no=20261207103646"
+  },
+  {
+   "id": "eadc02c52113",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG CNS, 그룹사 클라우드PC 사이버 공격 정황 포착…시스템 긴급 차단",
+   "desc": "[지디넷코리아]LG CNS가 운영하는 LG그룹 계열사 클라우드PC 환경에서 사이버 공격 의심 정황이 포착됐다. 기업 측은 추가 피해를 막기 위해 시스템을 긴급 차단하고 정확한 원인과 피해 범위를 조사 중이라고 밝혔다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 12:26",
+   "url": "https://zdnet.co.kr/view/?no=20261207115036"
+  },
+  {
+   "id": "e5c6804ed8c8",
+   "cat": "사회",
+   "tags": [],
+   "title": "밥 먹기 전 손 닦았는데 '으악'…식당 물티슈서 기준치 3280배 세균",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 12:18",
+   "url": "https://www.hankyung.com/article/2026120739077"
+  },
+  {
+   "id": "96bc9b0e748a",
+   "cat": "업무",
+   "tags": [],
+   "title": "론디안 왓슨, 2026년 상반기 실적 발표: 강력한 매출 성장과 2026년 주식매수선택권 제도 아래 야심 찬 목표 설정",
+   "desc": "[지디넷코리아]뉴욕, 2026년 12월 6일 /PRNewswire/ -- 배터리와 인쇄회로기판(PCB)용 전해동박을 생산하는 글로벌 선도 기업 론디안 왓슨 뉴 에너지 테크(LONDIAN WASON NEW ENERGY…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 12:10",
+   "url": "https://zdnet.co.kr/view/?no=20261207121004"
+  },
   {
    "id": "6781b619e478",
    "cat": "업무",
@@ -11,6 +74,28 @@
    "src": "디일렉",
    "date": "2026-12-07 12:07",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66440"
+  },
+  {
+   "id": "337d30371b6c",
+   "cat": "IT",
+   "tags": [],
+   "title": "현대바이오, 임상 미참여 전립선암 환자에 '페니트리움' 치료목적 사용 신청",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 12:06",
+   "url": "https://www.hankyung.com/article/202612073888i"
+  },
+  {
+   "id": "15effefc0a0a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 안 가면 관세 300%…삼성·SK 추가 투자 고심 : 경제 - 재경일보",
+   "desc": "미국 안 가면 관세 300%…삼성·SK 추가 투자 고심 : 경제 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 12:04",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWd3pMU3VOd0pqYk5VbXFrWFJ0VmZGWlBWMFlwNjQ5QWFpeGM3bllzTm9UMTg4VnhlNVRpSDF3aUxVNWV2Tngtdi10Yw?oc=5"
   },
   {
    "id": "0b73150e5f6c",
@@ -43,6 +128,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 11:38",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hQ2FlV2YwNy1xaW9wZ3NRTXlWLTNFeERsVzVMYjd5ckFDNGZvb1FjY3U5R0ZuSGxzWkZsZDFyTzZ2TGpBMFQ1ZEE4dw?oc=5"
+  },
+  {
+   "id": "60bd11485f37",
+   "cat": "IT",
+   "tags": [],
+   "title": "'제2의 불닭 만들자'…농식품 초기 기업 CEO-투자자 만남의 장 열린다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 11:38",
+   "url": "https://www.hankyung.com/article/202612073762i"
   },
   {
    "id": "b1562bc3da35",
@@ -121,6 +216,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 11:29",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fUFBDeGNneFRMLTVLdmhUT1ZsMVZHcFZqX29WQjNaY1hNQ1JpazE0RG5XM0daRm9BUlcwNXROcFRiUWR2MTA0Zm5WZ2pMQ3BGRjYtX2toQmt0bXRRLW1EQtIBYEFVX3lxTE9fUFBDeGNneFRMLTVLdmhUT1ZsMVZHcFZqX29WQjNaY1hNQ1JpazE0RG5XM0daRm9BUlcwNXROcFRiUWR2MTA0Zm5WZ2pMQ3BGRjYtX2toQmt0bXRRLW1EQg?oc=5"
+  },
+  {
+   "id": "3ceba659d162",
+   "cat": "IT",
+   "tags": [],
+   "title": "디자이너들도 개발 넘본다…게임 개발자 절반 \"AI로 일자리 걱정\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-07 11:29",
+   "url": "https://www.hankyung.com/article/202612073753i"
   },
   {
    "id": "3eda47618d83",
