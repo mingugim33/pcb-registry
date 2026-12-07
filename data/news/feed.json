@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-07 13:00",
- "count": 3283,
+ "updated": "2026-12-07 13:15",
+ "count": 3285,
  "items": [
+  {
+   "id": "12ab22223b16",
+   "cat": "연예",
+   "tags": [],
+   "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-07 13:02",
+   "url": "https://www.hankyung.com/article/202612073559H"
+  },
   {
    "id": "a4fd7849fb17",
    "cat": "업무",
@@ -13,6 +23,16 @@
    "src": "디일렉",
    "date": "2026-12-07 12:52",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66426"
+  },
+  {
+   "id": "6230ff623f5d",
+   "cat": "일반",
+   "tags": [],
+   "title": "60주년 맞는 CES, 화두는 '현장 속 AI'…한국관 184개사 출격",
+   "desc": "60주년을 맞는 세계 최대 정보통신·가전 전시회 'CES 2027'이 내년 1월 6일부터 나흘간 미국 라스베이거스에서 열린다. 이번 전시회의 핵심은 시연과 구현을 넘어 실제 산업과 일상에서 성과를 내는 '현장 속 인…",
+   "src": "전자신문",
+   "date": "2026-12-07 12:52",
+   "url": "https://www.etnews.com/20261207000232"
   },
   {
    "id": "99bec214c763",
@@ -417,7 +437,7 @@
    "id": "93b8ae17d684",
    "cat": "경제",
    "tags": [],
-   "title": "노후 버팀목이 애물단지로…건물주 본전까지 포기한 이유",
+   "title": "월세 받으며 노후 보내려다…72억 건물, 두 달 만에 52억 매물로",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-07 11:18",
@@ -2294,6 +2314,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 08:00",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15X3NBT2JVSFY2MHhKUDdBQktiRUhvSi1aS2RnQlJ0RWIwOHEyeDdOTWhQNFNmRHhTeGpMMTdIYkR1OUpWTGV0LS1IZm96N3NyNExYbmxQcUtVejhBSEdRd1A2YTBneU50R2lwenprOW12T1h5eF9KQw?oc=5"
+  },
+  {
+   "id": "f34cd69fbc9a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국의 새로운 반도체 수출 규제 조치로 인해 은행들이 아시아 AI 데이터센터 자금 조달에 대한 심사를 더욱 엄격히 하고 있다 - TradingView",
+   "desc": "미국의 새로운 반도체 수출 규제 조치로 인해 은행들이 아시아 AI 데이터센터 자금 조달에 대한 심사를 더욱 엄격히 하고 있다 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 08:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRUYtRDllT2xVWDQzZEpJV3VqUlNwU24tYkQyOUNORFZGZ2d4bXd4Ui1tQk85S3lfdGVNTUpnUTVXMXo2bVQ0MTlWWVluc3BIRy1QTmFOMFVvcWpETTZWQUxjT3pRTHp3ZjY5YWVWTG83S1Y5bklF?oc=5"
   },
   {
    "id": "8584cd010a95",
@@ -34491,16 +34523,6 @@
    "src": "한국경제 스포츠",
    "date": "2026-11-30 13:57",
    "url": "https://www.hankyung.com/article/202611308979i"
-  },
-  {
-   "id": "3bb64840867a",
-   "cat": "업무",
-   "title": "New on OLED-Info Pro: an OLED equipment market report, with fab-by-fab supplier data and a build-your-own spending forecast",
-   "desc": "Building an OLED fab means buying hundreds of tools from dozens of suppliers, and the choice of supplier for each proces…",
-   "src": "OLED-Info",
-   "date": "2026-11-30 13:00",
-   "url": "https://www.oled-info.com/new-oled-info-pro-oled-equipment-report-fab-fab-supplier-data-and-build-your",
-   "tags": []
   }
  ]
 }
