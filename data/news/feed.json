@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-07 23:15",
- "count": 3842,
+ "updated": "2026-12-07 23:30",
+ "count": 3848,
  "items": [
+  {
+   "id": "38a2f5a3e5ed",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 답변에 쓰인 뉴스, 사용량 따라 대가 매겨야\"",
+   "desc": "[지디넷코리아]생성형 AI가 이용자 질문에 답하기 위해 뉴스를 실시간으로 검색하고 요약하는 만큼, 답변에 쓰인 뉴스의 사용량을 기준으로 언론사에 대가를 지급해야 한다는 주장이 나왔다. 구글과 오픈AI 등 글로벌 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 23:09",
+   "url": "https://zdnet.co.kr/view/?no=20261207170527"
+  },
+  {
+   "id": "f34d133539cf",
+   "cat": "증권",
+   "tags": [],
+   "title": "테슬라·스페이스X '몸값', 서로 너무 비싸게 불렀다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 23:07",
+   "url": "https://www.hankyung.com/article/2026120752121"
+  },
+  {
+   "id": "c2a667179e03",
+   "cat": "IT",
+   "tags": [],
+   "title": "우체국쇼핑, 40주년 맞아 최대 40% 할인",
+   "desc": "[지디넷코리아]우체국쇼핑이 서비스 출범 40주년을 맞아 소비자 감사 이벤트를 열고 최대 40% 할인을 제공한다.한국우편사업진흥원은 우체국쇼핑 서비스 40주년을 맞아 이날부터 오는 20일까지 연말 감사 이벤트를 진행한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 23:00",
+   "url": "https://zdnet.co.kr/view/?no=20261207175211"
+  },
   {
    "id": "2a5080c07bf7",
    "cat": "IT",
@@ -103,6 +133,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-07 22:30",
    "url": "https://www.hankyung.com/article/2026120752027"
+  },
+  {
+   "id": "7820fac8d4ae",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 22:30",
+   "url": "https://www.hankyung.com/article/2026120752037"
   },
   {
    "id": "8269d3c7ec8c",
@@ -2597,6 +2637,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800726"
   },
   {
+   "id": "fa6319e66984",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대만, 첨단 반도체 수출통제 넓힌다…미국과 중국 압박 공조 : 국제 - 재경일보",
+   "desc": "대만, 첨단 반도체 수출통제 넓힌다…미국과 중국 압박 공조 : 국제 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:59",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12cHNQV25tUnp2SE95anNpQXIwdE8xTFZQWGlTdUtITEpmV285Mlh4UkFMZ3dDYUpnSVl3MlRER1NnV1V5OGdzZUZFWQ?oc=5"
+  },
+  {
    "id": "f113dde1bc5b",
    "cat": "공시",
    "tags": [
@@ -2859,6 +2911,16 @@
    "src": "DART 공시",
    "date": "2026-12-07 16:45",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900703"
+  },
+  {
+   "id": "137e6387be0f",
+   "cat": "국제",
+   "tags": [],
+   "title": "中 컬러강판이 비운 자리, 베트남산 컬러강판이 파고든다 - 스틸데일리",
+   "desc": "中 컬러강판이 비운 자리, 베트남산 컬러강판이 파고든다 스틸데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:45",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00OVc1a3RodURndnE5NjZyU08xYzZ5V3FDdzBNWjR6ZlAxeEdBckhTTW9UY0xWX0pSeW14SklidnV6OUVkS3RHc191dG5PX055eGduaDZPV19qMVJsX0luRENyakxOYVRzeFVBQWJFZmnSAXRBVV95cUxQRkhjd2N5ZFNrZTdhSVNnSm55M094a1NCYll5cEF0VUlmc003Q1hJTmZSRFVPZnhHYXJSNGlPSGl5eW5DVDhfWE5QZGFqSVhQUXh1MGNLdWpndnFNT2hXc1VjNlBadnpkRlpyZ0o0WGp3Z2tXYg?oc=5"
   },
   {
    "id": "6be84e11967e",
