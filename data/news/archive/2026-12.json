@@ -1,7 +1,75 @@
 {
  "month": "2026-12",
- "count": 3542,
+ "count": 3561,
  "items": [
+  {
+   "id": "eab6169fe035",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)그린플러스 - [기재정정]최대주주변경을수반하는주식양수도계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900723"
+  },
+  {
+   "id": "87130eea4409",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이수앱지스 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000313"
+  },
+  {
+   "id": "d4acd57c4451",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)DH오토리드 - 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900722"
+  },
+  {
+   "id": "cf3053efc908",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)진흥기업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800695"
+  },
+  {
+   "id": "358027729d79",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"스마트폰 3대 중 1대가 삼성\"…메모리 대란에도 점유율 '껑충'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:47",
+   "url": "https://www.hankyung.com/article/2026120746587"
+  },
+  {
+   "id": "14f7467f649c",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "[속보] 울산 이동경, K리그1 MVP…2년 연속 수상",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-07 16:46",
+   "url": "https://www.hankyung.com/article/2026120746807"
+  },
   {
    "id": "e018c4cc52bf",
    "cat": "공시",
@@ -151,6 +219,16 @@
    "src": "디일렉",
    "date": "2026-12-07 16:34",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66449"
+  },
+  {
+   "id": "d7f33c112479",
+   "cat": "증권",
+   "tags": [],
+   "title": "낮에도 美 주식 사고판다…90분 만에 엔비디아 6100억 거래",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:34",
+   "url": "https://www.hankyung.com/article/2026120746127"
   },
   {
    "id": "b95e164bc80d",
@@ -357,6 +435,16 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WNnVQZzhUVURJQVNVQ0VHTGNYTU5iMmlQanUxZzczM1N1akxNaFBYbm1aZkFoQlR2YUxnZUxSS1VvSkRnd25mRkNlNA?oc=5"
   },
   {
+   "id": "58ce85dbd5a2",
+   "cat": "증권",
+   "tags": [],
+   "title": "日은 배당소득도 손익통산하는데…韓은 해외주식 손실이월도 안돼",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:21",
+   "url": "https://www.hankyung.com/article/202612074456i"
+  },
+  {
    "id": "11e65c0602c4",
    "cat": "IT",
    "tags": [],
@@ -377,6 +465,29 @@
    "src": "DART 공시",
    "date": "2026-12-07 16:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800618"
+  },
+  {
+   "id": "d3083c16f99f",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 7일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:20",
+   "url": "https://www.hankyung.com/article/202612074468i"
+  },
+  {
+   "id": "e5078c99b416",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "중국 수출통제 우려에 게르마늄값 급등…고려아연 강세 : 금융 - 재경일보",
+   "desc": "중국 수출통제 우려에 게르마늄값 급등…고려아연 강세 : 금융 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:19",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6X29kTUZJSjIwZ2szLVRuUl95bGdERDY1LUlWWHVfeVA4RFg2czhYNDM5NmxNdVEwTHdUV3ZxNFVVZkh5MGdsN2pFQQ?oc=5"
   },
   {
    "id": "02c8fcc33396",
@@ -497,6 +608,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261207161308"
   },
   {
+   "id": "13658dcc3347",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "올해는 반·바·지, 내년은 '소·보·로'?…무더기 상한가 행진",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:13",
+   "url": "https://www.hankyung.com/article/202612074026i"
+  },
+  {
    "id": "14f8e2e23555",
    "cat": "공시",
    "tags": [
@@ -533,6 +656,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000223"
   },
   {
+   "id": "29c21bc4167d",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마감시황] 외인·기관·개미 '모두 팔자'에…코스피 결국 '음봉 마감'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:11",
+   "url": "https://www.hankyung.com/article/202612074470i"
+  },
+  {
    "id": "76f98976f4b4",
    "cat": "업무",
    "tags": [],
@@ -565,6 +698,26 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDhkSWYzNDJfX0FPM2QxdlpSOTgxVTFZWkpuRHhtVHphRFd0cVpQRXdPSjFXbGZwU0dQT1JMeWlHVzFrekNWSXozLUdZeWQtdmltX2xMVWpTQy1nemRFUk1UaHpFbnhRczIzZTY2bU5zREw3Szk0bkF1Rk5fNTNjZQ?oc=5"
   },
   {
+   "id": "99eafd88c309",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] LG엔솔 \"글로벌 생산시설 15곳 중 7곳 생산 재개\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:08",
+   "url": "https://www.hankyung.com/article/2026120745417"
+  },
+  {
+   "id": "3e0753e66ea9",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"반도체로 번 달러 쏟아진다\"…내년말 환율 1230원 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:08",
+   "url": "https://www.hankyung.com/article/2026120744187"
+  },
+  {
    "id": "77fa652bc518",
    "cat": "공시",
    "tags": [
@@ -587,6 +740,18 @@
    "src": "DART 공시",
    "date": "2026-12-07 16:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000294"
+  },
+  {
+   "id": "cd20a53956c3",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "14% 급등 후 상승폭 반납…'FDA 호재' 에이비엘바이오 무슨 일이",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:07",
+   "url": "https://www.hankyung.com/article/202612074421i"
   },
   {
    "id": "96641972c99f",
@@ -908,6 +1073,30 @@
    "url": "https://www.hankyung.com/article/2026120733001"
   },
   {
+   "id": "987915702f7d",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "트럼프 입 열 때마다 '롤러코스터'…남북경협주 위험한 급등락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:58",
+   "url": "https://www.hankyung.com/article/202612074471i"
+  },
+  {
+   "id": "2b384cd466f0",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 나스닥 첫 야간 거래서 낙폭 줄인 엔비디아, 알파벳…코스피도 급락 대신 '약보합'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:58",
+   "url": "https://www.hankyung.com/article/202612074116i"
+  },
+  {
    "id": "750eaa8ad4aa",
    "cat": "IT",
    "tags": [],
@@ -936,6 +1125,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-07 15:57",
    "url": "https://www.hankyung.com/article/2026120744207"
+  },
+  {
+   "id": "a97020e89058",
+   "cat": "증권",
+   "tags": [],
+   "title": "GS건설, 데이터센터發 실적 개선 기대…내년 영업이익 50% '껑충'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:57",
+   "url": "https://www.hankyung.com/article/202612074410i"
   },
   {
    "id": "e2933c84b828",
@@ -5119,6 +5318,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 08:00",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRUYtRDllT2xVWDQzZEpJV3VqUlNwU24tYkQyOUNORFZGZ2d4bXd4Ui1tQk85S3lfdGVNTUpnUTVXMXo2bVQ0MTlWWVluc3BIRy1QTmFOMFVvcWpETTZWQUxjT3pRTHp3ZjY5YWVWTG83S1Y5bklF?oc=5"
+  },
+  {
+   "id": "448c15b27bf8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 추가관세 철폐 땐 의류값 9.4% 하락 - 국제섬유신문",
+   "desc": "美 추가관세 철폐 땐 의류값 9.4% 하락 국제섬유신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 08:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YU3RNNF9GWFRTNnpSNDhoVUtIUFg2RzVEeWY0Q242VmlBTUg0SmQ5dmV0S0JFTHBEN0d0a04wb1VpbzdXblJDSndmZ3ZZcUxLRlVTUVM5NG5WRkI0U0MzaFFyTWVBdG8?oc=5"
   },
   {
    "id": "8584cd010a95",
