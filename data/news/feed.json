@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-07 19:15",
- "count": 3783,
+ "updated": "2026-12-07 20:00",
+ "count": 3787,
  "items": [
+  {
+   "id": "d3162ecacfb7",
+   "cat": "IT",
+   "tags": [],
+   "title": "파르나스호텔 해킹…식음 예약 고객 이름·전화번호 유출",
+   "desc": "[지디넷코리아]파르나스호텔의 식음 예약 시스템에 외부 비인가 접근이 발생해 일부 고객의 개인정보가 유출됐다. 회사는 접근 경로를 차단하고 관계 기관 및 외부 보안 전문기관과 함께 정확한 유출 경위와 피해 범위를 조사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 19:45",
+   "url": "https://zdnet.co.kr/view/?no=20261207194144"
+  },
+  {
+   "id": "7607f98327b6",
+   "cat": "사회",
+   "tags": [],
+   "title": "국수본, LG엔솔 '사이버 공격' 내사 착수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 18:59",
+   "url": "https://www.hankyung.com/article/2026120750577"
+  },
   {
    "id": "99c29ed438b2",
    "cat": "IT",
@@ -11,6 +31,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 18:52",
    "url": "https://zdnet.co.kr/view/?no=20261207183405"
+  },
+  {
+   "id": "dbbabd291ea3",
+   "cat": "사회",
+   "tags": [],
+   "title": "SM, 숙소 무단 침입 사생팬 고소…\"법적 책임 물을 것\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 18:50",
+   "url": "https://www.hankyung.com/article/2026120750527"
   },
   {
    "id": "d36bc87c0bd6",
@@ -56,7 +86,7 @@
    "id": "c8ec6a86e847",
    "cat": "국제",
    "tags": [],
-   "title": "1년에 단 4일만…'2600만원'짜리 英 '선사 유적지' 결혼식",
+   "title": "1년에 딱 4일만 열린다…'2600만원' 결혼식장 어디길래",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-07 18:37",
@@ -78,7 +108,7 @@
    "id": "ef8c3aafa300",
    "cat": "IT",
    "tags": [],
-   "title": "김용하 넥슨게임즈 \"인력 이탈로 블루아카이브 서비스 악영향\"...디나미스원 심경 밝혀",
+   "title": "김용하 넥슨게임즈 \"인력 이탈로 블루아카이브 서비스 악영향\"...디나미스원 논란 심경 밝혀",
    "desc": "[지디넷코리아]넥슨게임즈가 최근 디나미스 원과 관련한 포렌식 내용과 함께 강경한 입장을 밝힌 가운데, 블루아카이브 총괄을 맡고있는 김용하 넥슨게임즈 IO본부장이 추가 심경을 밝혔다.김 본부장은 7일 \"오랫동안 함께…",
    "src": "ZDNet Korea",
    "date": "2026-12-07 18:32",
@@ -985,6 +1015,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 17:45",
    "url": "https://www.hankyung.com/article/2026120749031"
+  },
+  {
+   "id": "ba8e8065789d",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[2026년 12월호] 드론 관련 기업이 알아야 할 수출통제 - 드론저널",
+   "desc": "[2026년 12월호] 드론 관련 기업이 알아야 할 수출통제 드론저널",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 17:45",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SaERRRHdrUnhBNnZ4NW5fQjZIWmhKckVjWVlIOFZKMVRBeVcyQXNaN1VaeEpOYWZnWVRVRXNvdHYxYUJxR2JjSEpFTnpRWnM0M2drcm1nWHNzd0xWVXdtbDlsVFRkLUI1dGI2Tw?oc=5"
   },
   {
    "id": "50fde7c2e3d8",
@@ -2420,8 +2462,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "정부, “미국 관세 15%가 핵심… 25%는 염려 안해도 돼” - www.dt.co.kr",
-   "desc": "정부, “미국 관세 15%가 핵심… 25%는 염려 안해도 돼” www.dt.co.kr",
+   "title": "정부, “미국 관세 15%가 핵심…25%는 염려 안해도 돼” - www.dt.co.kr",
+   "desc": "정부, “미국 관세 15%가 핵심…25%는 염려 안해도 돼” www.dt.co.kr",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 16:38",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZeXdyMHBuc1BVZXRNWDdEVXBicmVkRGhGTnVQQTF3cnlNWmRZMk0xY1RhZldadUdfUkJQMnh2MEptak1XS2hIUVBkTEg4QQ?oc=5"
