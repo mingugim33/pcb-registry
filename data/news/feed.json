@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-07 09:00",
- "count": 3100,
+ "updated": "2026-12-07 09:15",
+ "count": 3105,
  "items": [
+  {
+   "id": "870573c904fa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SNT에너지 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 09:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800217"
+  },
+  {
+   "id": "bf07ef29138c",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"두 번 다신 못 키울 것 같아\"…공유가 털어놓은 상실감 [건강!톡]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 09:06",
+   "url": "https://www.hankyung.com/article/2026120731467"
+  },
+  {
+   "id": "ed3851c10d6f",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"부끄러움 모르는 사회\"…교수들이 꼽은 올해의 사자성어 '무치지치'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 09:05",
+   "url": "https://www.hankyung.com/article/202612073134i"
+  },
+  {
+   "id": "a7393a5b0e31",
+   "cat": "사회",
+   "tags": [],
+   "title": "박진영, 올해도 사재 10억원 내놔…5년간 50억원",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 09:02",
+   "url": "https://www.hankyung.com/article/202612073100H"
+  },
   {
    "id": "d8857dd121f7",
    "cat": "IT",
@@ -157,6 +199,16 @@
    "url": "https://www.hankyung.com/article/202612073032i"
   },
   {
+   "id": "d96671e40d8b",
+   "cat": "사회",
+   "tags": [],
+   "title": "판사들 집단 반발 확산…서울중앙지법도 '조희대 탄핵' 회의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 08:37",
+   "url": "https://www.hankyung.com/article/202612073031H"
+  },
+  {
    "id": "5e39dcafc7c0",
    "cat": "업무",
    "tags": [],
@@ -239,6 +291,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 08:27",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rM21KZEwzazlZSXFELU41bi00bWFhVzJfQlJkempEMzI0S0RQalJkbUNFcThGLUFtWEM5MHcwZE91WGhUVktYaG9SZkVRbnY0MmNKbVJIOGFSR01wREVfemUwaWlWWVQtdlE?oc=5"
+  },
+  {
+   "id": "191ef68829a1",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"아버지께 감사\"…쓰레기차 앞 생일사진 찍은 15세 딸 '감동'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 08:27",
+   "url": "https://www.hankyung.com/article/2026120729967"
   },
   {
    "id": "bbbb9c55b526",
@@ -538,7 +600,7 @@
    "id": "ea4607279734",
    "cat": "사회",
    "tags": [],
-   "title": "'돈 들어온다' 소문에 연말마다 오픈런…첫날부터 동났다",
+   "title": "\"혹시 재고 남아 있나요\"…돈 들어온단 소문에 '품절 대란'",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-07 06:48",
@@ -672,7 +734,7 @@
    "id": "2ed400d92f23",
    "cat": "사회",
    "tags": [],
-   "title": "입사 6일만에 괴롭힘 18건 신고한 직원…\"업무 마비될 지경\" [사장님 고충백서]",
+   "title": "입사 6일 만에 괴롭힘 18건 신고…\"업무 마비될 지경\" [사장님 고충백서]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-07 06:00",
@@ -32558,16 +32620,6 @@
    "src": "한국경제 스포츠",
    "date": "2026-11-30 10:49",
    "url": "https://www.hankyung.com/article/202611308463i"
-  },
-  {
-   "id": "a10d1c3e4eb8",
-   "cat": "연예",
-   "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-11-30 09:09",
-   "url": "https://www.hankyung.com/article/202611307975H",
-   "tags": []
   }
  ]
 }
