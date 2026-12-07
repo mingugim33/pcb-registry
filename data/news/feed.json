@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08 01:00",
- "count": 3860,
+ "updated": "2026-12-08 01:30",
+ "count": 3862,
  "items": [
+  {
+   "id": "278639463cdf",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주",
+    "신생·주목"
+   ],
+   "title": "머스크의 '빅딜' 무산…테슬라 주가 11% 급락 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 00:59",
+   "url": "https://www.hankyung.com/article/202612085245i"
+  },
   {
    "id": "8f81d5ddb886",
    "cat": "국제",
@@ -11,6 +24,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 00:48",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rUXJkNkRSemRkWGpuaFZmZkZxM3F3cS13bzBoR2FoSWtqYXdoUUJrVmFlU0x3dnJRNjM5dlRqaWJoU21CNkN4MTRSX00zai0yR3VQUzB5X3lOWkh1VkZvMlZxVQ?oc=5"
+  },
+  {
+   "id": "5a7607db4a81",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세에 대응하는 캐나다… 카니 총리, 주정부·이누이트 지도자들과 경제협력 논의 - 한국공공정책신문",
+   "desc": "미국 관세에 대응하는 캐나다… 카니 총리, 주정부·이누이트 지도자들과 경제협력 논의 한국공공정책신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 00:44",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBGVHpFZUNGLUlDMTA4YnI5STNpZVIzNHM5b3FuZHhkMmtQYWtpMWNTejVnY25UQ3J3TW40ZW5razZqSzQ?oc=5"
   },
   {
    "id": "305a45ab1883",
@@ -611,7 +636,7 @@
    "id": "588dd7318299",
    "cat": "IT",
    "tags": [],
-   "title": "코오롱 '인보사' 약효 입증 최종 실패",
+   "title": "코오롱티슈진 '인보사' 약효 입증 실패",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-07 19:57",
@@ -1097,7 +1122,7 @@
    "id": "ff5217686ff7",
    "cat": "사회",
    "tags": [],
-   "title": "[포토] \"내년은 나의 해\"…아기양의 힘찬 도약",
+   "title": "[포토] 아기 흑비양의 첫 나들이",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-07 18:12",
@@ -1601,7 +1626,7 @@
    "id": "c517853d2422",
    "cat": "증권",
    "tags": [],
-   "title": "1년 만에 국민소득 5만弗 넘지만…체감경기는 '싸늘'",
+   "title": "1년 만에 국민소득 5만달러 넘지만…체감경기는 '싸늘'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-07 17:49",
@@ -1611,7 +1636,7 @@
    "id": "88073ace3f59",
    "cat": "증권",
    "tags": [],
-   "title": "4만弗도 체감 못하는데, 국민소득 5만弗?",
+   "title": "4만달러도 체감 못하는데, 국민소득 5만달러?",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-07 17:49",
@@ -1671,7 +1696,7 @@
    "id": "d46d234f1817",
    "cat": "증권",
    "tags": [],
-   "title": "내년 K조선 유망주는 [한경 프리미엄9 TODAY]",
+   "title": "17억을 4467억으로 불린 비결 [한경 프리미엄9 TODAY]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-07 17:46",
@@ -1943,7 +1968,7 @@
    "id": "17db58611f6b",
    "cat": "업무",
    "tags": [],
-   "title": "호남 반도체 용수, 절반은 재생수로 충당한다",
+   "title": "호남 반도체 용수, 30%는 재생수로 충당한다",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-07 17:31",

@@ -1,7 +1,20 @@
 {
  "month": "2026-12",
- "count": 3860,
+ "count": 3862,
  "items": [
+  {
+   "id": "278639463cdf",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주",
+    "신생·주목"
+   ],
+   "title": "머스크의 '빅딜' 무산…테슬라 주가 11% 급락 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 00:59",
+   "url": "https://www.hankyung.com/article/202612085245i"
+  },
   {
    "id": "8f81d5ddb886",
    "cat": "국제",
@@ -11,6 +24,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 00:48",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rUXJkNkRSemRkWGpuaFZmZkZxM3F3cS13bzBoR2FoSWtqYXdoUUJrVmFlU0x3dnJRNjM5dlRqaWJoU21CNkN4MTRSX00zai0yR3VQUzB5X3lOWkh1VkZvMlZxVQ?oc=5"
+  },
+  {
+   "id": "5a7607db4a81",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세에 대응하는 캐나다… 카니 총리, 주정부·이누이트 지도자들과 경제협력 논의 - 한국공공정책신문",
+   "desc": "미국 관세에 대응하는 캐나다… 카니 총리, 주정부·이누이트 지도자들과 경제협력 논의 한국공공정책신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 00:44",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBGVHpFZUNGLUlDMTA4YnI5STNpZVIzNHM5b3FuZHhkMmtQYWtpMWNTejVnY25UQ3J3TW40ZW5razZqSzQ?oc=5"
   },
   {
    "id": "305a45ab1883",
