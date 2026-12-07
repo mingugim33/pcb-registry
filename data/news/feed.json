@@ -1,7 +1,160 @@
 {
- "updated": "2026-12-07 17:00",
- "count": 3580,
+ "updated": "2026-12-07 17:15",
+ "count": 3601,
  "items": [
+  {
+   "id": "1f39bb1615f9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)메디포스트 - 주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000380"
+  },
+  {
+   "id": "dc9e615935ff",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)셀리드 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000391"
+  },
+  {
+   "id": "b425bfc7159c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)알테오젠 - [기재정정]증권신고서(합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000414"
+  },
+  {
+   "id": "2ca11117db33",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화시스템 - [기재정정]타법인주식및출자증권처분결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800796"
+  },
+  {
+   "id": "cd9c3e827781",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)루멘스바이오스 - [첨부정정]주요사항보고서(주권관련사채권양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000388"
+  },
+  {
+   "id": "331139c02605",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[마감] 중국 수출통제 우려에 게르마늄값 급등…고려아연 '주목' - 한스경제",
+   "desc": "[마감] 중국 수출통제 우려에 게르마늄값 급등…고려아연 '주목' 한스경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 17:07",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MTnhraThsWU1MNFVOSmFIS1ZKcTd3cnk4OEM2R1lMQXlkN0lFcmEwdkx2T0Z2N3pzMV9SX0pTX1RaaktiUjBub3R2RzdRc3AwWmh6X25QNzFYd3dYMXF0b3FHOFZmX0xaWEJIZNIBb0FVX3lxTE5XczBlUVRsTWFrRDc2N0UwYjAzZTRRRDI5X184R0ZGUEM0azNPejk2bDc2eUhJdkpySGw5QXd2V192SFRVaWltcjgxVGlPa3hVUnZJNG42Yzdta1JNVkRMaXBDOGpVeGdUb3NhZFR4SQ?oc=5"
+  },
+  {
+   "id": "53b3f72e7717",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼일씨엔에스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800773"
+  },
+  {
+   "id": "970598931169",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)경남제약 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 17:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900753"
+  },
+  {
+   "id": "ff4dbe0299b5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 통상본부장 “미국 25% 관세 우려 크지 않아…15% 합의 유지” - BBS 불교방송",
+   "desc": "박정성 통상본부장 “미국 25% 관세 우려 크지 않아…15% 합의 유지” BBS 불교방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 17:04",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BSjB1SDNVT2pGclhJZmY2ZkRxbWdQQUpTNWQwNHVhcEMtbFNKckwyc0haaVZhbHZaRERtd0x0N2xxbzh6eG1Oemdaekt0VUNkZExxLUpuRkNtZ2s0dk0tXzVCVFAtZW00NmF3?oc=5"
+  },
+  {
+   "id": "18e83dfd2db3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 저가 공세에 한일 철강 관세전쟁…‘수출 장벽’ 높아지나 - 아시아투데이",
+   "desc": "中 저가 공세에 한일 철강 관세전쟁…‘수출 장벽’ 높아지나 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 17:02",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBad21SOFhSRnNUdy1wcS1QWjBmVDhmMmRyYkxGNXBFVkxIeDZsQ3E5ekFQOVQ5Tjl0YWdrNGlvWGJob0pCak5DRUY5akFkdzhsUWNqQjBsZk42dXE4Z0J2b3dvaEhOcW9tand3N1FR?oc=5"
+  },
+  {
+   "id": "4a672cd719f4",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "삼성전자, 아이멕·ASML과 차세대 노광장비 18나노 배선 검증",
+   "desc": "삼성전자가 벨기에 반도체연구소 아이멕(imec), 네덜란드 ASML, 미국 램리서치와 함께 차세대 노광장비 '하이NA 극자외선(EUV)'으로 18나노미터(㎚) 간격 배선을 한 번의 노광으로 구현하는 데 성공했다. 7…",
+   "src": "전자신문",
+   "date": "2026-12-07 17:00",
+   "url": "https://www.etnews.com/20261207000270"
+  },
+  {
+   "id": "a30ba05d06f1",
+   "cat": "일반",
+   "tags": [],
+   "title": "中 철강, 내년에도 어렵다…공급과잉 우려에 K철강 '한숨'",
+   "desc": "중국 철강업계의 겨울철 재고 비축 수요가 부진한 모습을 보이면서 국내 철강사들의 긴장감이 커지고 있다. 중국 부동산·건설 경기침체로 철강재 수요 회복이 지연되는 가운데, 제철소의 재고 부담마저 확대되고 있다. 7일…",
+   "src": "전자신문",
+   "date": "2026-12-07 17:00",
+   "url": "https://www.etnews.com/20261207000257"
+  },
+  {
+   "id": "1fafd3a1de9f",
+   "cat": "업무",
+   "tags": [],
+   "title": "상반기 OLED 점유율 삼성D 45.6%·LGD 22.7% 1, 2위…중소형은 BOE 2위 약진",
+   "desc": "삼성디스플레이와 LG디스플레이가 중국의 거센 추격 속에서도 유기발광다이오드(OLED) 1, 2위를 지킨 것으로 나타났다. 양국 경쟁 최대 전장인 중소형 OLED 부문에서는 BOE가 2위로 약진하며 추격세가 두드러졌다…",
+   "src": "전자신문",
+   "date": "2026-12-07 17:00",
+   "url": "https://www.etnews.com/20261207000256"
+  },
   {
    "id": "f5a7c6273612",
    "cat": "공시",
@@ -51,6 +204,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000337"
   },
   {
+   "id": "45fb2e8599d0",
+   "cat": "일반",
+   "tags": [],
+   "title": "英 선사유적지 스톤헨지, 결혼식장으로 개방…“1년에 단 4일, 2600만원짜리”",
+   "desc": "영국의 선사시대 유적 스톤헨지가 내년부터 결혼식장으로 개방된다. 7일(현지시간) 영국 일간 더타임스에 따르면 영국 문화유산 관리국은 내년 5월부터 스톤헨지에서 결혼식을 진행할 수 있도록 허용할 방침이다. 이용 요금은…",
+   "src": "전자신문",
+   "date": "2026-12-07 16:57",
+   "url": "https://www.etnews.com/20261207000421"
+  },
+  {
+   "id": "f9d82d162b91",
+   "cat": "경제",
+   "tags": [],
+   "title": "신성이엔지, 서홍석 부사장 등 임원 3명 승진…현장 전문가 중용",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 16:56",
+   "url": "https://www.hankyung.com/article/202612074704i"
+  },
+  {
    "id": "eab6169fe035",
    "cat": "공시",
    "tags": [
@@ -93,6 +266,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 16:52",
    "url": "https://zdnet.co.kr/view/?no=20261207164225"
+  },
+  {
+   "id": "2694918178aa",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"침대 고르기도 과학\"…에이스침대, 궤도와 유튜브 예능 공개",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 16:52",
+   "url": "https://www.hankyung.com/article/202612074693i"
   },
   {
    "id": "d4acd57c4451",
@@ -139,6 +322,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 16:47",
    "url": "https://www.hankyung.com/article/2026120746587"
+  },
+  {
+   "id": "dddad05f3be5",
+   "cat": "경제",
+   "tags": [],
+   "title": "정밀 도금장비 맞춤 설계로 수출길 연 디엠텍코리아",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 16:47",
+   "url": "https://www.hankyung.com/article/202612074669i"
   },
   {
    "id": "14f7467f649c",
@@ -449,6 +642,16 @@
    "url": "https://www.etnews.com/20261207000368"
   },
   {
+   "id": "4cb36bcb399f",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"원전 필요하지만 우리 동네는 좀\"…깊어지는 에너지 갈등",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 16:30",
+   "url": "https://www.hankyung.com/article/202612073696i"
+  },
+  {
    "id": "0e247f1d7d3b",
    "cat": "사회",
    "tags": [],
@@ -575,6 +778,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 16:21",
    "url": "https://www.hankyung.com/article/202612074456i"
+  },
+  {
+   "id": "897021d57912",
+   "cat": "경제",
+   "tags": [],
+   "title": "사이버 공격에 '셧다운' LG엔솔 \"글로벌 공장 7곳 생산 재개\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 16:21",
+   "url": "https://www.hankyung.com/article/202612074547g"
   },
   {
    "id": "11e65c0602c4",
@@ -988,6 +1201,18 @@
    "url": "https://www.hankyung.com/article/2026120732871"
   },
   {
+   "id": "62a9a8d70982",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 통상본부장 \"美 관세 25% 가능성, 염려할 것 아냐\" | - 연합인포맥스",
+   "desc": "박정성 통상본부장 \"美 관세 25% 가능성, 염려할 것 아냐\" | 연합인포맥스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:04",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oZjduYndRWUQzZ1FGVVZUWFU0MjlNYkRaUzMzY2M4cUFiZVhjV0lSX3pvaE5EeFBKeWctWFFKZ1V4WUZiTDZ5SGRUSS1DUkwzd3VPYnhEOTczNkZPLXE0VHJqUERfQklzZ2x2d20wQXBTMmph?oc=5"
+  },
+  {
    "id": "de65030cee33",
    "cat": "국제",
    "tags": [
@@ -1195,6 +1420,18 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiM2Nyam5kZG85Y3FTcFkwR2M5Vjlsb1hIRllpc21zZlhSejN4Tmc4dGFHUURDaDA5NFNmM0VWUFUzZ1lMcW1kNHJTSQ?oc=5"
   },
   {
+   "id": "92d7246a8466",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 '25% 관세' 압박에 술렁이는데…통상 수장의 판단은 달랐다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 16:00",
+   "url": "https://www.hankyung.com/article/202612074329i"
+  },
+  {
    "id": "c63ed346454a",
    "cat": "IT",
    "tags": [],
@@ -1307,6 +1544,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 15:52",
    "url": "https://www.hankyung.com/article/202612074323i"
+  },
+  {
+   "id": "c4f979a5f6fa",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, '300% 관세' 거론하며 삼전닉스 압박...美 추가투자 카드 필요 - 자유일보",
+   "desc": "트럼프, '300% 관세' 거론하며 삼전닉스 압박...美 추가투자 카드 필요 자유일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 15:51",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVZVdQVDExaUN3NUx6M1RlR3B0cWRJY2VFYXRyLUMxd0JoMGlydUhMTXV1VmIzUjdnWTUyMzJ1cE1QYmNwSXE0WnRvTlVsSE1TR19FNVJjWVUwWmRwN0I4ZW9DMUktWkMzNF9TZlo5TdIBb0FVX3lxTFBVZVdQVDExaUN3NUx6M1RlR3B0cWRJY2VFYXRyLUMxd0JoMGlydUhMTXV1VmIzUjdnWTUyMzJ1cE1QYmNwSXE0WnRvTlVsSE1TR19FNVJjWVUwWmRwN0I4ZW9DMUktWkMzNF9TZlo5TQ?oc=5"
   },
   {
    "id": "744f5b4db32d",
@@ -1472,7 +1721,7 @@
    "id": "6e2aafe02452",
    "cat": "경제",
    "tags": [],
-   "title": "주식으로 샤넬백 사려 했는데…크리스마스 앞두고 심상찮다",
+   "title": "주식으로 돈 벌어 '샤넬백' 사려고 했더니…지갑 닫은 개미들",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-07 15:39",
@@ -2077,7 +2326,7 @@
    "id": "76aaf6c23214",
    "cat": "일반",
    "tags": [],
-   "title": "랜섬웨어 공격 받은 LG엔솔, 글로벌 공장 복구 '시간 싸움'…하루 879억원 손실",
+   "title": "사이버공격 산업현장 덮쳤다...LG엔솔, 랜섬웨어에 공장 가동 중단",
    "desc": "LG에너지솔루션 15곳 국내외 공장이 사이버공격을 받아 가동을 멈추면서 하루 900억원 가까운 생산 차질이 예상된다. 국내 대기업이 외부 사이버 공격으로 생산시설 전체를 멈춘 것은 사실상 처음이다. 제조업 전반에서…",
    "src": "전자신문",
    "date": "2026-12-07 14:46",
@@ -37702,16 +37951,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-11-30 17:32",
    "url": "https://www.hankyung.com/article/2026113097911"
-  },
-  {
-   "id": "37cdff2e9251",
-   "cat": "연예",
-   "title": "위성락 뛰어넘은 사토 신이치…진선규 \"다들 언제 죽냐 물었죠\" [인터뷰+]",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-11-30 17:03",
-   "url": "https://www.hankyung.com/article/202611309317H",
-   "tags": []
   }
  ]
 }
