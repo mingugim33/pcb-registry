@@ -1,7 +1,287 @@
 {
- "updated": "2026-12-07 16:00",
- "count": 3456,
+ "updated": "2026-12-07 16:15",
+ "count": 3485,
  "items": [
+  {
+   "id": "96a4f1086a68",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)셀리드 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000283"
+  },
+  {
+   "id": "14f8e2e23555",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서울전자통신 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000227"
+  },
+  {
+   "id": "12a7da81973a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서울전자통신 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000225"
+  },
+  {
+   "id": "8285851d7f27",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서울전자통신 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000223"
+  },
+  {
+   "id": "727bf802c4ab",
+   "cat": "연예",
+   "tags": [],
+   "title": "앤더블, 팬들과 완성한 겨울동화…볼거리 넘친 첫 팬콘 '성료'",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-07 16:09",
+   "url": "https://www.hankyung.com/article/202612074479H"
+  },
+  {
+   "id": "8cfd08b0e592",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "통상본부장, 이르면 연말 방미 추진…美 관세 15% 유지에 무게 - 이데일리",
+   "desc": "통상본부장, 이르면 연말 방미 추진…美 관세 15% 유지에 무게 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:08",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUDhkSWYzNDJfX0FPM2QxdlpSOTgxVTFZWkpuRHhtVHphRFd0cVpQRXdPSjFXbGZwU0dQT1JMeWlHVzFrekNWSXozLUdZeWQtdmltX2xMVWpTQy1nemRFUk1UaHpFbnhRczIzZTY2bU5zREw3Szk0bkF1Rk5fNTNjZQ?oc=5"
+  },
+  {
+   "id": "77fa652bc518",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)신송홀딩스 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000299"
+  },
+  {
+   "id": "3ba1dedaca40",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)이씨스 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000294"
+  },
+  {
+   "id": "c5b107cfabe6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)GMI벤처 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900556"
+  },
+  {
+   "id": "de65030cee33",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 수출통제 우려와 LG에너지솔루션 사이버 공격 겹악재 - 머니터링",
+   "desc": "엔비디아 수출통제 우려와 LG에너지솔루션 사이버 공격 겹악재 머니터링",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:03",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEtOYnhWWExHVlo2dzRvRi1lb3dvMDlONzA3WkRTdTRndl9kZFg3V3NMZDBZZWdNcnV2S1MxajM1emRqRXZIQjVuUWNPd0czX0h6RkRacnEwd3RjQ21WbHpoc1Z6dk1qNnMwdFNzam5iUGVDUlVKSmdtRDRiLWxXTGNaRWp0Q1pIbUd5LTJBTGs4M2EwRlU1RGxn?oc=5"
+  },
+  {
+   "id": "f091c2560768",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디젠스 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:03",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000282"
+  },
+  {
+   "id": "0c610e6d2286",
+   "cat": "일반",
+   "tags": [],
+   "title": "'제조AX의 역설' 클라우드 해킹이 생산 중단까지…글로벌 생산망 비상",
+   "desc": "LG에너지솔루션이 사이버 공격으로 국내외 생산시설 가동을 중단하면서 제조 현장의 디지털 인프라 보안이 과제로 떠올랐다. 글로벌 제조 인프라가 로봇과 스마트팩토리를 활용한 통합 관리 체계로 전환되는 가운데 불거진 이례…",
+   "src": "전자신문",
+   "date": "2026-12-07 16:00",
+   "url": "https://www.etnews.com/20261207000357"
+  },
+  {
+   "id": "c42d15093a54",
+   "cat": "일반",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한미공동위 연내 무산…박정성, 美 직접 찾아 301조·디지털 대응",
+   "desc": "한미 통상 현안을 논의하는 한미공동위원회 연내 개최가 사실상 무산됐다. 미국 무역법 301조 과잉생산 조사와 디지털 규제 갈등이 쌓인 가운데, 정부는 공동위 대신 연말·연초 통상교섭본부장의 직접 방미로 설득전에 나선…",
+   "src": "전자신문",
+   "date": "2026-12-07 16:00",
+   "url": "https://www.etnews.com/20261207000336"
+  },
+  {
+   "id": "a4335f6e74c4",
+   "cat": "일반",
+   "tags": [],
+   "title": "뉴욕 쇼핑거리에 등장한 휴머노이드…일상으로 들어온 로봇",
+   "desc": "미국 뉴욕 맨해튼 대표 쇼핑 지역인 소호에 휴머노이드 로봇 전문 전시장이 등장했다. 휴머노이드 로봇이 일반 소비자가 오가는 도심 상권에 들어선 것으로, 대중화를 위한 행보로 풀이된다. 4일(현지시간) 소호에 위치한…",
+   "src": "전자신문",
+   "date": "2026-12-07 16:00",
+   "url": "https://www.etnews.com/20261207000301"
+  },
+  {
+   "id": "595998d3714b",
+   "cat": "일반",
+   "tags": [],
+   "title": "HK이노엔 '케이캡', 내년 초 美 허가 분수령…6500만 환자 시장 겨냥",
+   "desc": "내년 초 미국 시장 진입을 앞둔 HK이노엔의 위식도역류질환 신약 '케이캡'이 조만간 미국 식품의약국(FDA) 품목허가 심사결과를 받는다. 미국은 위식도역류질환 환자가 약 6500만명에 달하는데다 세계 최대 의약품 시…",
+   "src": "전자신문",
+   "date": "2026-12-07 16:00",
+   "url": "https://www.etnews.com/20261207000250"
+  },
+  {
+   "id": "414757b4ea0a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 통상본부장 \"美 관세 25% 가능성, 염려할 것 아냐\" - KB Think",
+   "desc": "박정성 통상본부장 \"美 관세 25% 가능성, 염려할 것 아냐\" KB Think",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMUmFJd0tkOGk5bGhqQ2I0Q3VkdVdmOGNpSzVURk9wREE5bktZMVJHY2hZRVBESS1TNEhqU1l4R2JoeGdhMWJrQW1KMFFtSVZJd3IyLU4zOW9QZG1HaU9ZY0NHNy0zMThWM3FnbS14RDBHQQ?oc=5"
+  },
+  {
+   "id": "0774602cc25c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "통상본부장 \"미국 관세 15%가 핵심…25% 큰 염려 안해도 돼\" - 연합뉴스",
+   "desc": "통상본부장 \"미국 관세 15%가 핵심…25% 큰 염려 안해도 돼\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBubWlHNzNRX0JZLTRWcHZJdGZfaVZjbGZ0Z0pCbVp6SUhmM1h1OHV5bTc5ekc1R1g2cnB6Z2E3OGVHRFpGRS10andqaGsyZXphWTNSWVJnUnhXT2vSAWBBVV95cUxOLVlwSFBRYkFGdDhyby1FUTMwd25oRExOa211c3RUTExMS05ydVlaWHpPT3pLcENUSk92b0JnQksyY1N2WU5uTWNka1hWZHlBdVRiaVF1cEFPMFYxdkxBT0g?oc=5"
+  },
+  {
+   "id": "def00f79f429",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 통상본부장 \"美 관세 25% 부과, 크게 염려할 부분 아냐\" - 뉴스핌",
+   "desc": "박정성 통상본부장 \"美 관세 25% 부과, 크게 염려할 부분 아냐\" 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQX01GV0JRenZtTWt3OHlHeXFuRDFJenFXcElOdHFUdkR5OVFxXzdpMHZQTkRVWm9adWFVb1plTlBrT09JRlJUMDdxREp6RF9rd2xJTWc1VFdWdTRu?oc=5"
+  },
+  {
+   "id": "d4de7103b409",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 통상본부장 \"美 301조, 손가락 아닌 달을 봐야…15% 관세 합의 유지가 핵심\" - 한국경제",
+   "desc": "박정성 통상본부장 \"美 301조, 손가락 아닌 달을 봐야…15% 관세 합의 유지가 핵심\" 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54Zi1HUTlaaWN2Wk9yRDBYdUZPaWg3bUhLOHVaZ2NtR0hZd2s2RVlXbTRackFEb1BReF9FWi15U2t1S2lqQXZGTFRQbk1hMjZ1cGNCNUhaZktFQQ?oc=5"
+  },
+  {
+   "id": "6ab9dcff8c4e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 \"美 25% 관세 크게 염려 안 해…15% 합의 유지가 핵심\" - 뉴시스",
+   "desc": "박정성 \"美 25% 관세 크게 염려 안 해…15% 합의 유지가 핵심\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9seXdIWk8zb1JiU0xQR183Z1ZRY29BNmlBWVFRRG5DaWVPamxHUzU4MnhqaWxPcks4VXJvbWRLYnJhblNweVltRFNXZWlHZzBXTUpxSUNKcmdxSTZSM2htaNIBeEFVX3lxTE0yYkpLdGFBT3IyZy1qYW9wOVB1emRYQ1lzY211dnV1a2hLVzdFLW5iVTFDVlRSZHVVMENmTEJ5S0JaRUtzSUV1Z3BZZzZaVVRORFhxaE1XVGZqZ3o5cTJVVy0tQzdRLVM2cTROOC1aV1JaOTlEeXZXNg?oc=5"
+  },
+  {
+   "id": "913281914210",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 25% 관세 우려에 선 그은 정부…CPTPP·메르코수르로 통상 영토 넓힌다 - 아주경제",
+   "desc": "美 25% 관세 우려에 선 그은 정부…CPTPP·메르코수르로 통상 영토 넓힌다 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CNzd5MGFQMDR0Z29DV2U0OTNCblNJb1c0d1VXd3VWUjNJekpVV2gtRFVHTFQybjFERHJUeXdBaGN5TkJ3RUMzRk9EUm8tRk1zUnN5NV9BMVFqQdIBWEFVX3lxTFAydy1HOXFkLU16aURrX2RPcjVyUkxDQ0g1VE80aUN0UG05YklxMnhlc0Ruenh1a2pSSXRRUjBHVDVUZmlud1NxR0RkMEFVSjZyVmUyUktxRTY?oc=5"
+  },
+  {
+   "id": "38d5edd22100",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "정부, 한미 관세 합의 유지에 주력…美 과잉생산 조사 대응 본격화 - 서울뉴스통신",
+   "desc": "정부, 한미 관세 합의 유지에 주력…美 과잉생산 조사 대응 본격화 서울뉴스통신",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45TWJGMFRyUUZmS0o3S2lkMWVfR0xpNGwyWnhEaUJiTUlEZnpGXzM4eXk0dWx3U0xxdDlzbHVieU9QaGZVbGotRzczY1ZiYTA2M0c5WllGb2J2SV91NVlkTk5vWkNweGZqcTFZ?oc=5"
+  },
+  {
+   "id": "f2e20a915dc1",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 “美 301조 25% 크게 염려할 부분 아냐…연말·연초 방미” - 아시아투데이",
+   "desc": "박정성 “美 301조 25% 크게 염려할 부분 아냐…연말·연초 방미” 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUzJmVjdpdmVXdU94Z1VhU3RJVlRNcV9YbWlnZVpSNWVaUWlaSUJBbzBMY2FoT1RQUjViWkFOX0dWZkM1RUxYcFpPRzByeWN4Mm1IdlVUQVZMbEpuSFRsalVaMnJpeXVJRnZkdW53?oc=5"
+  },
+  {
+   "id": "240ea83e4a2c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑셀세라퓨틱스 - 기타시장안내 (관리종목 지정사유 추가우려(주가 1,000원 미달))",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 16:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900567"
+  },
   {
    "id": "750eaa8ad4aa",
    "cat": "IT",
@@ -11,6 +291,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 15:57",
    "url": "https://zdnet.co.kr/view/?no=20261207155733"
+  },
+  {
+   "id": "e2933c84b828",
+   "cat": "업무",
+   "tags": [],
+   "title": "씨엠티엑스, '7천만불 수출의 탑' 수상",
+   "desc": "반도체 식각 공정용 소재부품 전문기업 씨엠티엑스가 제 63회 무역의 날을 맞아 '7천만불 수출의 탑'을 수상했다고 7일 밝혔다. 6년 연속 수출 기록을 새로 썼다. 지난 2021년 1백만불 수출의 탑을 시작으로 20…",
+   "src": "디일렉",
+   "date": "2026-12-07 15:56",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66445"
+  },
+  {
+   "id": "bfff8c67f3e0",
+   "cat": "일반",
+   "tags": [],
+   "title": "'토르'가 날씨 전한다…크리스 헴스워스, KBS 기상캐스터 변신",
+   "desc": "할리우드 배우 크리스 헴스워스가 KBS '뉴스9'에서 날씨를 전한다. 전자신문 취재 결과, 크리스 헴스워스는 7일 방송하는 KBS1 '뉴스9'에서 일일 기상캐스터로 나서 날씨 예보를 진행한다. 헴스워스가 날씨 예",
+   "src": "전자신문",
+   "date": "2026-12-07 15:56",
+   "url": "https://www.etnews.com/20261207000403"
   },
   {
    "id": "e00f4cc69bd4",
@@ -63,6 +363,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261207132633"
   },
   {
+   "id": "fd57fce1e96b",
+   "cat": "일반",
+   "tags": [],
+   "title": "한준호 “학벌사회서 자유롭지 못했다”…학력 부풀리기 사과",
+   "desc": "한준호 행정안전부 장관 후보자가 학력·이력 부풀리기와 과거 인종차별성 발언 논란에 대해 고개를 숙였다. 그러나 각종 의혹에 대한 구체적인 해명이나 사퇴 여부에 대해서는 답하지 않았다. 한 후보자는 7일 서울 종로구…",
+   "src": "전자신문",
+   "date": "2026-12-07 15:49",
+   "url": "https://www.etnews.com/20261207000391"
+  },
+  {
    "id": "75d3b96d12c7",
    "cat": "증권",
    "tags": [],
@@ -95,6 +405,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 15:47",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Gajh4cElDNFpzY2FlM0YtRTlWRUxaTXNJQ2d3SS1iMW9BRGstcjN4THowdU83elBxSnUyS3hLWFRuZmdWU2VWcnRZYkNyazE1YUc3YmpkYS1UN1Z2VDZIT28wWEJ5WTZCaXJV0gFvQVVfeXFMUFVlV1BUMTFpQ3c1THozVGVHcHRxZEljZUVhdHItQzF3QmgwaXJ1SExNdXVWYjNSN2dZNTIzMnVwTVBiY3BJcTRadG9OVWxITVNHX0U1UmNZVTBaZHA3Qjhlb0MxSS1aQzM0X1NmWjlN?oc=5"
+  },
+  {
+   "id": "cdc0cb66bda9",
+   "cat": "일반",
+   "tags": [],
+   "title": "코스피 9000서 5000으로 빠질때…눈치 빠른 개미들 '33조', 어디로 향했나 봤더니",
+   "desc": "국내 증시가 급격한 변동성을 보이는 사이 개인투자자들의 투자 방향은 미국으로 향했다. 미국 주식은 물론 채권까지 매수 대상에 올리면서 달러 자산에 대한 투자 규모를 역대 최대 수준으로 늘렸다. 국내 증시의 불확실성이…",
+   "src": "전자신문",
+   "date": "2026-12-07 15:46",
+   "url": "https://www.etnews.com/20261207000389"
   },
   {
    "id": "000a57dffd6e",
@@ -137,6 +457,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 15:40",
    "url": "https://www.hankyung.com/article/202612074353i"
+  },
+  {
+   "id": "d74e48d82bed",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “美에 공장 안 지으면 300% 관세”…삼성·SK 고심 - 매일경제",
+   "desc": "트럼프 “美에 공장 안 지으면 300% 관세”…삼성·SK 고심 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 15:40",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaOWZYTHNVM3J5WkQ5V21IWGtWaXN1bFlDT1puMUk4bHFlSzlwWGxEQk5tYURhMDdtODZFcGZ0ckdpVGdCck5UMGFKOVFQY1NWZWc?oc=5"
   },
   {
    "id": "b88e2a4eade6",
@@ -1473,7 +1805,7 @@
    "id": "fb360a06b99e",
    "cat": "일반",
    "tags": [],
-   "title": "AI로도 못 지운 조진웅…'두번째 시그널' 정의로운 형사로 오늘 TV 복귀",
+   "title": "'소년범 논란' 조진웅…'두번째 시그널' 정의로운 형사로 오늘 시청자 만난다",
    "desc": "청소년기 범죄 이력이 뒤늦게 알려지면서 연예계 활동을 중단한 배우 조진웅(50)이 출연한 tvN 드라마 '두번째 시그널'이 7일 시청자들과 만난다. '두번째 시그널'은 2016년 큰 인기를 끌었던 드라마 '시그널'의…",
    "src": "전자신문",
    "date": "2026-12-07 13:46",
