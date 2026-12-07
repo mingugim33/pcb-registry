@@ -1,7 +1,143 @@
 {
  "month": "2026-12",
- "count": 3419,
+ "count": 3449,
  "items": [
+  {
+   "id": "750eaa8ad4aa",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI발 정보유출 우려 커진다…폴라리스오피스, 기업 문서 보안 시장 공략",
+   "desc": "[지디넷코리아]인공지능(AI)을 악용한 사이버 공격이 고도화되는 가운데, 폴라리스오피스가 자체 문서 처리 및 보안 기술을 앞세워 기업용 모바일 문서 보안 시장 공략에 나섰다.폴라리스오피스는 최근 첨단산업 분야 대기업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:57",
+   "url": "https://zdnet.co.kr/view/?no=20261207155733"
+  },
+  {
+   "id": "e00f4cc69bd4",
+   "cat": "IT",
+   "tags": [],
+   "title": "결승 전부터 SNS에 뜬 우승자 '스포'...멍드는 서바이벌 예능",
+   "desc": "[지디넷코리아]결승전에서 심사위원이 마지막으로 부를 이름을 SNS 게시물 제목에서 먼저 읽었다면 어떨까. 누가 이길지 가늠하며 보던 경연은 그 순간부터 우승자가 어떻게 이겼는지 확인하는 경연이 된다. 게시물을 열어보…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:55",
+   "url": "https://zdnet.co.kr/view/?no=20261207154113"
+  },
+  {
+   "id": "671c48c6331c",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 강남대로 1개 차로 막힌다…무림페이퍼 앞에 인쇄단체 집결",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 15:52",
+   "url": "https://www.hankyung.com/article/202612074323i"
+  },
+  {
+   "id": "744f5b4db32d",
+   "cat": "IT",
+   "tags": [],
+   "title": "프리랜서도 정부 혜택 놓치지 않게…행안부, 맞춤형 안내 강화",
+   "desc": "[지디넷코리아]정부가 프리랜서와 노무제공자를 대상으로 맞춤형 정부 지원 혜택 안내에 나선다. 고용보험료 지원부터 출산급여, 무료 법률지원까지 개인 상황에 맞는 혜택을 직접 찾아보지 않아도 안내받을 수 있도록 지원한다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:50",
+   "url": "https://zdnet.co.kr/view/?no=20261207155028"
+  },
+  {
+   "id": "09b0afa4b764",
+   "cat": "IT",
+   "tags": [],
+   "title": "웹젠, 임직원 자녀 대상 로봇·자율주행 코딩 교육 진행",
+   "desc": "[지디넷코리아]웹젠이 임직원 자녀를 대상으로 로봇 제어와 자율주행 기술 등을 체험할 수 있는 코딩 교육을 진행했다. 미취학 아동부터 초등학교 고학년까지 참여할 수 있도록 연령별 맞춤형 교육 과정을 마련했다.웹젠(대표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:50",
+   "url": "https://zdnet.co.kr/view/?no=20261207154300"
+  },
+  {
+   "id": "a7ad732f94bc",
+   "cat": "IT",
+   "tags": [],
+   "title": "'바다 괴물'의 사냥 순간…심해 아귀, 먹이 포착 첫 관찰[영상]",
+   "desc": "[지디넷코리아]커다란 입으로 유명한 심해 아귀가 실제로 먹이를 삼키는 모습이 처음으로 공개돼 관심을 끌고 있다.과학기술매체 인터레스팅엔지니어링은 2021년 과학자들이 나미비아 연안에서 심해 아귀가 먹이를 섭취하는 장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:49",
+   "url": "https://zdnet.co.kr/view/?no=20261207132633"
+  },
+  {
+   "id": "75d3b96d12c7",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"美 금리 올려도 코스피 연말 5500 간다…환율은 1325원\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:48",
+   "url": "https://www.hankyung.com/article/2026120744157"
+  },
+  {
+   "id": "32d5b45d1eb4",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 반도체주 약세에 코스피도 뒷걸음…외인 매도에 5223 마감",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:47",
+   "url": "https://www.hankyung.com/article/2026120744376"
+  },
+  {
+   "id": "ce9424317a0e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, '300% 관세' 거론하며 삼전닉스 압박...美 추가투자 카드 필요 - 자유일보",
+   "desc": "트럼프, '300% 관세' 거론하며 삼전닉스 압박...美 추가투자 카드 필요 자유일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 15:47",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Gajh4cElDNFpzY2FlM0YtRTlWRUxaTXNJQ2d3SS1iMW9BRGstcjN4THowdU83elBxSnUyS3hLWFRuZmdWU2VWcnRZYkNyazE1YUc3YmpkYS1UN1Z2VDZIT28wWEJ5WTZCaXJV0gFvQVVfeXFMUFVlV1BUMTFpQ3c1THozVGVHcHRxZEljZUVhdHItQzF3QmgwaXJ1SExNdXVWYjNSN2dZNTIzMnVwTVBiY3BJcTRadG9OVWxITVNHX0U1UmNZVTBaZHA3Qjhlb0MxSS1aQzM0X1NmWjlN?oc=5"
+  },
+  {
+   "id": "000a57dffd6e",
+   "cat": "IT",
+   "tags": [],
+   "title": "이상중 전 KISA 원장 해임 효력 정지",
+   "desc": "[지디넷코리아]법원이 경력 기재와 업무추진비 집행 문제 등을 이유로 해임된 이상중 전 한국인터넷진흥원(KISA) 원장의 해임처분 효력을 정지했다. 이재명 대통령이 해임을 재가한 10월28일 이후 40일 만이며, 이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:45",
+   "url": "https://zdnet.co.kr/view/?no=20261207154530"
+  },
+  {
+   "id": "5d9adeb5e5ad",
+   "cat": "경제",
+   "tags": [],
+   "title": "최대 지상군 방산전 8일 개막…보름새 13곳 늘어난 581개사 참가",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 15:44",
+   "url": "https://www.hankyung.com/article/202612074349i"
+  },
+  {
+   "id": "09eccce51b14",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "K반도체 초호황 속 짙어지는 그림자…美 관세 압박·中 거센 추격 - www.2news.co.kr",
+   "desc": "K반도체 초호황 속 짙어지는 그림자…美 관세 압박·中 거센 추격 www.2news.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 15:43",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1remlzQWNpWmdVU0I1WkhlcHFFbXRBa1ZZYWxFbEU5bklYb3MtRzM2Uml2RlNjbUt6Z2dLemhNUlRSNENHQl9pSEdHbzVETWFUZno5b0FvN1hTSUZpdnF1Uks2NzBzU0JR?oc=5"
+  },
+  {
+   "id": "4c2a5f5b2ab2",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI가 앞당긴 양자보안 시대…삼성SDS 10거래일 새 48% 상승",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:40",
+   "url": "https://www.hankyung.com/article/202612074353i"
+  },
   {
    "id": "b88e2a4eade6",
    "cat": "공시",
@@ -13,6 +149,26 @@
    "src": "DART 공시",
    "date": "2026-12-07 15:39",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900527"
+  },
+  {
+   "id": "6e2aafe02452",
+   "cat": "경제",
+   "tags": [],
+   "title": "주식으로 샤넬백 사려 했는데…크리스마스 앞두고 심상찮다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 15:39",
+   "url": "https://www.hankyung.com/article/202612073390g"
+  },
+  {
+   "id": "e2c346cf6edc",
+   "cat": "경제",
+   "tags": [],
+   "title": "CMTX, '7000만불 수출의 탑' 수상…6년 연속 기록 경신",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 15:38",
+   "url": "https://www.hankyung.com/article/202612074413i"
   },
   {
    "id": "25d60e0941d0",
@@ -38,6 +194,46 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEY3dkcVYzVXdLMnZraTFYdGhiZ0lERlZXVlRoVWh1RTNYdzhmU1QzekRhV1loWll3Z0p5VDJfdjNVNFpwOUgwSXowdV9pdVRocWNyaG45TzBfaVJfaERGM3dsSVlGN2M?oc=5"
   },
   {
+   "id": "1193ce6eadca",
+   "cat": "IT",
+   "tags": [],
+   "title": "스마일게이트, '비버롹스 2026' 인디관 운영…관람객 투표 첫 도입",
+   "desc": "[지디넷코리아]스마일게이트가 인디게임 축제 비버롹스 2026에서 창작자 발굴과 육성, 시장 진출로 이어지는 인디게임 생태계 지원 활동을 소개한다. 관람객이 직접 수상작 선정에 참여하는 투표 프로그램도 처음으로 도입한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:35",
+   "url": "https://zdnet.co.kr/view/?no=20261207153311"
+  },
+  {
+   "id": "aec57dc86b7c",
+   "cat": "IT",
+   "tags": [],
+   "title": "아늑앳홈, CJ온스타일서 ‘고이고이 경추베개’ 판매",
+   "desc": "[지디넷코리아]더휴식이 운영하는 아늑호텔의 자체 브랜드(PB) 아늑앳홈이 '고이고이 경추베개'로 CJ온스타일 TV홈쇼핑에 처음 진출한다. 방송은 이달 8일 진행되며 CJ온스타일 모바일 앱에서도 동시 송출된다.7일 회…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:33",
+   "url": "https://zdnet.co.kr/view/?no=20261207153322"
+  },
+  {
+   "id": "528f1a402e41",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 개발에 쏠린 투자…안전성 평가에도 GPU 필요",
+   "desc": "[지디넷코리아]인공지능(AI) 안전성 평가에도 모델 개발처럼 컴퓨팅 인프라와 비용이 필요한 만큼 공공 투자를 확대하고 민간 전문기관을 육성해야 한다는 제안이 나왔다.최민석 AI안전연구소 정책실장은 7일 서울 여의도…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:31",
+   "url": "https://zdnet.co.kr/view/?no=20261207151838"
+  },
+  {
+   "id": "8c32830fb039",
+   "cat": "증권",
+   "tags": [],
+   "title": "'더 떨어진다' 달러 하락에 베팅…하루아침에 날벼락 맞았다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:31",
+   "url": "https://www.hankyung.com/article/2026120743697"
+  },
+  {
    "id": "1c804862235a",
    "cat": "일반",
    "tags": [],
@@ -46,6 +242,16 @@
    "src": "전자신문",
    "date": "2026-12-07 15:30",
    "url": "https://www.etnews.com/20261207000334"
+  },
+  {
+   "id": "8829690e3ffe",
+   "cat": "IT",
+   "tags": [],
+   "title": "[기고] 2027년 제조업의 승부처: 더 빠른 혁신, 타협 없는 품질",
+   "desc": "[지디넷코리아]2027년을 맞이하는 제조업체들은 쉽지 않은 과제를 안고 있다. 제품과 생산 공정의 복잡성은 갈수록 높아지는 반면, 혁신과 생산 속도는 더욱 빨라져야 한다. 지난 몇 년간 소프트웨어와 전자 기술은 제품…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:30",
+   "url": "https://zdnet.co.kr/view/?no=20261207152159"
   },
   {
    "id": "a26ac5ce4b54",
@@ -58,6 +264,16 @@
    "src": "DART 공시",
    "date": "2026-12-07 15:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800501"
+  },
+  {
+   "id": "fdcfe084e506",
+   "cat": "증권",
+   "tags": [],
+   "title": "한국 경제, 2027년 4%대 성장이 가능할까?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:29",
+   "url": "https://www.hankyung.com/article/202612074121i"
   },
   {
    "id": "5c1769ec8224",
@@ -80,6 +296,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261207143518"
   },
   {
+   "id": "f3e6733439d2",
+   "cat": "국제",
+   "tags": [],
+   "title": "아시아 낮 시간까지 파고드는 美 증시…日·홍콩도 거래 시간 연장 검토",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-07 15:26",
+   "url": "https://www.hankyung.com/article/202612074376i"
+  },
+  {
    "id": "f72e2077d5fb",
    "cat": "업무",
    "tags": [],
@@ -88,6 +314,16 @@
    "src": "디일렉",
    "date": "2026-12-07 15:22",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66122"
+  },
+  {
+   "id": "22cf2928eb85",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 포탄·자주포 넘어 드론으로…K방산, 무인체계 도전장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 15:22",
+   "url": "https://www.hankyung.com/article/202612074335i"
   },
   {
    "id": "45e60646a730",
@@ -160,6 +396,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 15:13",
    "url": "https://zdnet.co.kr/view/?no=20261207151348"
+  },
+  {
+   "id": "b1533b1f89e7",
+   "cat": "증권",
+   "tags": [],
+   "title": "합병 앞두고 주주들 마음 돌리려다…SK에 닥친 '3500억 복병'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 15:13",
+   "url": "https://www.hankyung.com/article/2026120740726"
+  },
+  {
+   "id": "a1cd1092dfcf",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"저탄소 철강 쓴 전기차 사면 혜택\"…정부 지원금 푼다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 15:12",
+   "url": "https://www.hankyung.com/article/202612074192i"
   },
   {
    "id": "a923ee4194b8",
@@ -272,6 +528,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261207103728"
   },
   {
+   "id": "352e54997a1b",
+   "cat": "경제",
+   "tags": [],
+   "title": "손 떨려서 애들만 먹였는데…요즘 마트 갔다 '깜짝' 놀란 이유 [트렌드+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 15:06",
+   "url": "https://www.hankyung.com/article/202612072932g"
+  },
+  {
    "id": "93a639969fb1",
    "cat": "업무",
    "tags": [
@@ -282,6 +548,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 15:02",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aRHVRQ2ZyOFdRYWh4bnh2bkJ0cFEwYldUWWFtWEVRR1h1S3BfVE1GR2VjN19ram1nQTFmX0ljRy1ZQ0RGTko5TWgxU0ZmclUtdklBdlQ1X2xRUkxXY3U0YXE0Qkc5bDNjRWFBYXlR0gFyQVVfeXFMTXdzVjNnN3NuX2JUeXZhOVZ4UHpBOW1STHhYTl9pMGt4ZDlEMEtHNUs5dG41OC02S0kwN09ZVkZ6M2RyNHVHOVkyRkU3UWVVdVUzSXpRV0c4RlhWOXd6ZFRpWHZMZTFFSldrV2xDNzFBR2Jn?oc=5"
+  },
+  {
+   "id": "f78db741c98d",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"한국 과수원 맞나요?\"…농촌에 등장한 '특급 일꾼'의 정체",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-07 15:02",
+   "url": "https://www.hankyung.com/article/202612074263i"
   },
   {
    "id": "40be16532fdd",
@@ -324,6 +600,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261207104233"
   },
   {
+   "id": "61dc20348c3c",
+   "cat": "증권",
+   "tags": [],
+   "title": "SK이노-SKIET, 내년 2월 합병 추진…삼수 끝에 금감원 승인",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:58",
+   "url": "https://www.hankyung.com/article/2026120742497"
+  },
+  {
    "id": "cc3672023c11",
    "cat": "IT",
    "tags": [
@@ -356,6 +642,18 @@
    "src": "DART 공시",
    "date": "2026-12-07 14:56",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800437"
+  },
+  {
+   "id": "02e4bba32660",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"100만원 넘었네\"…'잭팟' 기대감에 주가 14% 급등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 14:55",
+   "url": "https://www.hankyung.com/article/202612074257i"
   },
   {
    "id": "7a2d56653ab0",
@@ -1660,6 +1958,16 @@
    "src": "한국경제 스포츠",
    "date": "2026-12-07 11:50",
    "url": "https://www.hankyung.com/article/202612073837i"
+  },
+  {
+   "id": "817e6c003924",
+   "cat": "업무",
+   "tags": [],
+   "title": "[WIKI 이슈] 동남아 거쳐 중국으로...美, 엔비디아 AI 칩 ‘우회 공급망’ 차단 나서 - 위키리크스한국",
+   "desc": "[WIKI 이슈] 동남아 거쳐 중국으로...美, 엔비디아 AI 칩 ‘우회 공급망’ 차단 나서 위키리크스한국",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 11:43",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KZnpfRjF3TF9HSFBLekVFOVY2cGhMT2ExRFliRFppLUEwZ21pamMxRTlDbkxKb19XMk83cGNOMk1XbzlWdXVxWlBMWC13b3psdUEwd3lzZGlWcm9nX3Q5SDRYdXYxWW5LbGppMVhfLXE?oc=5"
   },
   {
    "id": "c5143ce62fc3",
