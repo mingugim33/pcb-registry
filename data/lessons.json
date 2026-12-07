@@ -1592,5 +1592,200 @@
     "url": "https://www.electronics.org/news-release/global-electronics-association-growing-shortages-across-pcb-supply-chain-threaten-next"
    }
   ]
+ },
+ {
+  "no": 41,
+  "date": "2026-12-04",
+  "topic": "소스 PCB와 컨트롤 보드(T-con): 대형 패널의 신경과 두뇌",
+  "analogy": "T-con은 반장, 소스 PCB는 반장 말을 반 전체에 전하는 긴 복도",
+  "one": "T-con(컨트롤 보드)은 화면에 언제 무엇을 그릴지 정하는 두뇌이고, 소스 PCB는 그 명령을 패널 가장자리의 수많은 드라이버 칩에 나눠 주는 신경망이에요.",
+  "easy": [
+   "선생님(TV 메인보드)이 반장(T-con)에게 그림을 전하면, 반장은 그림을 줄별로 나눠 순서와 박자를 정해요.",
+   "TV 화면은 넓어서 반장 혼자 모든 자리에 갈 수 없어요. 그래서 긴 복도(소스 PCB)를 깔고 곳곳에 심부름꾼(COF 위 드라이버 칩)을 세워 각자 맡은 세로줄 픽셀에 전기를 보내요.",
+   "대형 패널은 유리 가장자리에 길쭉한 소스 PCB가 붙고, 거기서 얇은 COF 여러 장이 유리로 이어져요. T-con은 별도 보드이거나 소스 PCB와 한 판으로 합쳐지기도 해요.",
+   "노트북·태블릿처럼 화면이 작으면 T-con과 연결 회로가 패널 뒤 작은 기판 하나에 모이는 경우가 많고, 신호는 보통 eDP로 들어와요."
+  ],
+  "picture": "[TV 메인보드] ── 케이블(Vx1 등) ──▶ [T-con = 반장]\n                                    │ FFC\n                                    ▼\n ┌────────── 소스 PCB (긴 복도) ──────────┐\n   │COF│ │COF│ │COF│ │COF│ │COF│\n ┌─┴───┴───┴───┴───┴───┴───┴───┴───┴───┴─┐\n │        패널 유리 (수백만 개 픽셀)        │\n └────────────────────────────────────────┘",
+  "terms": [
+   {
+    "k": "T-con (Timing Controller)",
+    "v": "영상을 나누고 보정해서 어느 드라이버에 언제 보낼지 박자를 정하는 칩/보드"
+   },
+   {
+    "k": "소스 PCB (X-board)",
+    "v": "패널 가장자리를 따라 길게 붙는 경성 PCB. 신호와 전원을 여러 COF에 나눠 줌"
+   },
+   {
+    "k": "COF (Chip On Film)",
+    "v": "얇은 필름 위에 드라이버 칩을 올린 부품"
+   },
+   {
+    "k": "FFC",
+    "v": "T-con 보드와 소스 PCB를 잇는 납작한 리본 케이블"
+   },
+   {
+    "k": "eDP / Vx1",
+    "v": "본체에서 T-con으로 영상을 보내는 규격. 노트북은 주로 eDP, TV는 Vx1 등"
+   }
+  ],
+  "why": "대형 패널에는 소스 PCB와 컨트롤 보드가 함께 들어가서 하나만 늦어도 모듈을 출하할 수 없어요. 소스 PCB는 인치별로 길이가 달라 품목이 많고, 원판 한 장에서 몇 개가 나오는지가 단가에 크게 영향을 줘요. T-con과 소스 PCB를 합치는 설계 변경이 생기면 층수·면적·업체 구성이 함께 바뀌니 개발 단계부터 확인해 두면 좋아요.",
+  "quiz": {
+   "q": "대형 TV 패널에서 T-con의 신호를 받아 여러 COF에 나눠 주는 길쭉한 기판은?",
+   "options": [
+    "메인보드",
+    "파워보드",
+    "소스 PCB",
+    "배터리 보호회로"
+   ],
+   "answer": 2,
+   "explain": "소스 PCB는 패널 가장자리를 따라 길게 붙어 T-con의 신호와 전원을 COF 위 드라이버 칩들에 나눠 줘요."
+  },
+  "sources": [
+   {
+    "title": "Analogix, LCD Timing Controllers – Technology and Features",
+    "url": "https://analogix.com/en/node/17527"
+   },
+   {
+    "title": "iFixit, General TV board descriptions",
+    "url": "https://www.ifixit.com/Wiki/General_TV_board_descriptions"
+   },
+   {
+    "title": "TV Parts Today, The Timing Control Board",
+    "url": "https://tvpartstoday.com/blogs/blog/the-timing-control-board-what-it-is-what-it-does-in-your-tv"
+   }
+  ]
+ },
+ {
+  "no": 42,
+  "date": "2026-12-07",
+  "topic": "TV·모니터 패널 안의 PCB 지도 (COF·소스 PCB·FFC·T-con이 어디에 붙나)",
+  "analogy": "관리사무소에서 각 동 출입구까지 이어진 단지 도로",
+  "one": "TV 신호는 메인보드 → T-con → FFC 케이블 → 소스 PCB → COF → 패널 순서로 흘러가요. 이 길 위에 있는 기판들이 우리가 사는 PCB예요.",
+  "easy": [
+   "관리사무소의 방송이 큰길을 따라가다 단지 도로로 나뉘고, 각 동 출입구를 지나 집집마다 전달되는 아파트 단지를 떠올려 봐요.",
+   "메인보드가 영상을 보내면 T-con 보드가 '어느 픽셀을 언제, 얼마나 밝게' 켤지 시간표를 짜고, 이 시간표가 FFC를 타고 소스 PCB로 가요.",
+   "소스 PCB는 신호를 여러 갈래로 나눠 패널 테두리의 COF들에 전하고, COF 안의 구동칩(DDI)이 픽셀 한 줄 한 줄에 전압을 넣어요.",
+   "패널 뒤에는 보통 'T-con 보드 1장 + FFC 몇 가닥 + 소스 PCB 1~2장 + 빗살처럼 늘어선 COF'가 보여요. 제품마다 T-con이 메인보드나 소스 PCB와 합쳐지기도 해요."
+  ],
+  "picture": "메인보드 -> T-con 보드 -> (FFC) -> 소스 PCB -> COF 여러 개 -> 패널 유리\nT-con = 관리사무소 / FFC = 큰길 / 소스 PCB = 단지 도로 / COF = 동 출입구",
+  "terms": [
+   {
+    "k": "T-con 보드",
+    "v": "영상 신호를 '언제, 어느 픽셀에' 보낼지 시간표로 바꾸는 작은 두뇌 기판"
+   },
+   {
+    "k": "FFC (Flexible Flat Cable)",
+    "v": "T-con과 소스 PCB를 잇는 납작한 리본 케이블. 기판보다 '선'에 가까움"
+   },
+   {
+    "k": "소스 PCB (X-board)",
+    "v": "패널 가장자리를 따라 길게 붙는 경성 기판"
+   },
+   {
+    "k": "COF (Chip on Film)",
+    "v": "필름 위에 구동칩을 올린 것. 소스 PCB와 패널 유리를 잇는 마지막 다리"
+   },
+   {
+    "k": "DDI (Display Driver IC)",
+    "v": "픽셀에 실제 전압을 넣는 구동칩"
+   }
+  ],
+  "why": "대형 패널 한 장에도 T-con 보드, 소스 PCB, FFC, COF가 함께 들어가 하나만 늦어도 모듈을 만들 수 없어요. 품목별로 '어디에 붙는 무엇인지' 알아야 BOM을 읽고 업체와 대화할 수 있어요. 소스 PCB는 인치별로 길이가 달라 품목과 단가가 나뉘고, 구조가 바뀌면 층수·면적이 달라지니 실제 BOM으로 꼭 확인해요.",
+  "quiz": {
+   "q": "TV 패널에서 소스 PCB와 패널 유리 사이를 직접 이어 주는 '마지막 다리'는?",
+   "options": [
+    "FFC",
+    "T-con 보드",
+    "COF",
+    "파워보드"
+   ],
+   "answer": 2,
+   "explain": "COF는 구동칩이 올라간 얇은 필름으로, 한쪽은 소스 PCB에, 다른 쪽은 패널 유리에 붙어요. FFC는 T-con과 소스 PCB를 잇는 케이블이에요."
+  },
+  "sources": [
+   {
+    "title": "LG그룹 보도자료 - 고성능 2메탈 COF",
+    "url": "https://www.lg.co.kr/media/release/25921"
+   },
+   {
+    "title": "TV Parts Today, The Timing Control (T-Con) Board",
+    "url": "https://tvpartstoday.com/blogs/blog/the-timing-control-board-what-it-is-what-it-does-in-your-tv"
+   },
+   {
+    "title": "iFixit, General TV board descriptions",
+    "url": "https://www.ifixit.com/Wiki/General_TV_board_descriptions"
+   }
+  ]
+ },
+ {
+  "no": 43,
+  "date": "2026-12-08",
+  "topic": "노트북·태블릿 패널 구조와 HDI 기판",
+  "analogy": "좁은 땅에 지은 복층 아파트와 층마다 놓인 작은 계단",
+  "one": "노트북·태블릿 패널은 얇은 덮개 안에 회로를 꽉 채워야 해서, 구멍을 아주 작게 뚫어 층층이 쌓는 HDI 기판이 쓰이는 경우가 많아요.",
+  "easy": [
+   "TV는 넓은 마당이 있는 단독주택 같아요. 소스 PCB를 길게 깔 자리가 있죠. 노트북 덮개는 두께가 몇 mm뿐인 좁은 땅이라 같은 일을 훨씬 작은 기판에 해내야 해요.",
+   "노트북은 본체 메인보드의 그래픽 칩이 eDP라는 규격으로 영상을 보내요. eDP는 전원·데이터·제어 신호를 커넥터 하나로 묶어, 힌지를 지나는 얇은 케이블로 패널 뒤 작은 기판에 들어가요.",
+   "패널 뒤 작은 기판에는 T-con(시간표 담당), 전원 회로, 백라이트 드라이버 같은 부품이 모여요. 태블릿은 MIPI라는 규격을 많이 쓰고, 구동칩이 T-con 일까지 함께 하기도 해요(구조는 모델마다 달라요).",
+   "좁은 땅에 많은 집을 지으려면 위로 쌓아야 하죠. HDI(고밀도 기판)는 레이저로 머리카락보다 가는 구멍(마이크로비아)을 뚫어 한 층씩 쌓아 올리는(빌드업) 기판이에요. 큰 관통 구멍 대신 층마다 작은 계단을 두니, 같은 면적에 선을 훨씬 많이 지나가게 할 수 있어요.",
+   "계단을 한 줄로 바로 쌓으면(스택) 공간을 덜 쓰고, 옆으로 비켜 쌓으면(스태거드) 더 튼튼하다고 알려져 있어요. 모든 층을 이렇게 잇는 방식(Any-layer, ELIC)은 층마다 따로 뚫고 붙여야 해서 가장 비싸요."
+  ],
+  "picture": "[노트북]\n 본체 메인보드(그래픽 칩)\n      │ eDP 케이블 (힌지 통과)\n      ▼\n 패널 뒤 작은 PCB : T-con · 전원 · 백라이트 드라이버\n      │\n   COF / 구동칩 ──▶ 패널 유리\n\n[HDI 단면 - 복층 아파트]\n 일반 PCB          HDI 기판\n ━━━┃━━━          ━━┓━━━━━━   ← 1층 (레이저 구멍)\n ━━━┃━━━          ━━┗━┓━━━━   ← 2층 (옆으로 비켜 쌓기)\n ━━━┃━━━          ━━━━┗━━━━   ← 3층\n 큰 엘리베이터 1대    층마다 작은 계단",
+  "terms": [
+   {
+    "k": "eDP (embedded DisplayPort)",
+    "v": "노트북 본체에서 패널로 영상·전원·제어 신호를 한 커넥터로 보내는 규격"
+   },
+   {
+    "k": "MIPI",
+    "v": "태블릿·모바일 같은 작은 화면에서 많이 쓰는 영상 연결 규격"
+   },
+   {
+    "k": "PSR (Panel Self-Refresh)",
+    "v": "화면이 멈춰 있을 때 T-con이 그림을 기억해 그래픽 칩을 쉬게 하는 절전 기능"
+   },
+   {
+    "k": "HDI (High Density Interconnect)",
+    "v": "작은 구멍과 가는 선으로 좁은 면적에 회로를 촘촘히 넣은 고밀도 기판"
+   },
+   {
+    "k": "마이크로비아(Microvia)",
+    "v": "레이저로 뚫은 아주 작은 층간 연결 구멍"
+   },
+   {
+    "k": "빌드업(SBU)",
+    "v": "한 층씩 뚫고 붙이기를 반복해 기판을 쌓아 올리는 공법. 1+N+1, 2+N+2처럼 '몇 차'로 말함"
+   },
+   {
+    "k": "Any-layer (ELIC)",
+    "v": "모든 층을 마이크로비아로 잇는 가장 고난도·고가의 HDI"
+   }
+  ],
+  "why": "HDI는 빌드업 차수(1차, 2차, Any-layer)가 올라갈수록 적층·레이저 가공을 반복해야 해서 단가와 리드타임이 함께 늘고, 만들 수 있는 업체 수는 줄어요. 노트북·태블릿 패널 기판 견적을 받을 때는 '몇 층, 몇 차 빌드업, 스택인지 스태거드인지'를 사양서에서 먼저 확인하고, 같은 조건으로 업체를 비교해야 해요. 얇은 베젤·OLED 노트북처럼 공간이 더 좁아지는 모델은 기판 사양이 올라갈 수 있으니 개발 초기부터 공급 가능한 업체를 미리 챙겨 두면 좋아요(실제 사양은 모델별 도면으로 확인).",
+  "quiz": {
+   "q": "HDI 기판에서 층과 층 사이를 잇기 위해 레이저로 뚫은 아주 작은 구멍을 무엇이라고 할까요?",
+   "options": [
+    "관통홀",
+    "마이크로비아",
+    "FFC",
+    "커넥터"
+   ],
+   "answer": 1,
+   "explain": "마이크로비아는 레이저로 뚫은 작은 층간 구멍이에요. 큰 관통홀 대신 이 작은 구멍을 층마다 써서 좁은 면적에 회로를 촘촘히 넣어요."
+  },
+  "sources": [
+   {
+    "title": "Analogix, LCD Timing Controllers – Technology and Features",
+    "url": "https://analogix.com/en/node/17527"
+   },
+   {
+    "title": "Altium, Microvia Technology and Beyond for HDI Design",
+    "url": "https://resources.altium.com/p/microvia-technology-and-beyond-hdi-design"
+   },
+   {
+    "title": "Altium, Open Source Laptop – Lid Assembly Design Part 1",
+    "url": "https://resources.altium.com/p/open-source-laptop-part-four"
+   }
+  ]
  }
 ]
