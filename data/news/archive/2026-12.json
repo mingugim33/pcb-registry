@@ -1,7 +1,79 @@
 {
  "month": "2026-12",
- "count": 3385,
+ "count": 3407,
  "items": [
+  {
+   "id": "a26ac5ce4b54",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼호개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-07 15:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800501"
+  },
+  {
+   "id": "5c1769ec8224",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 에이전트 경쟁 새 기준은 보안…페르소나AI 기술력 '시선'",
+   "desc": "[지디넷코리아]글로벌 인공지능(AI) 시장이 거대언어모델(LLM) 중심에서 실제 업무를 수행하는 AI 에이전트 중심으로 빠르게 전환하면서 보안과 실행 안정성이 새로운 핵심 과제로 부상했다.기존 생성형 AI 오류가 잘…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:27",
+   "url": "https://zdnet.co.kr/view/?no=20261207152716"
+  },
+  {
+   "id": "282bdd87ab2b",
+   "cat": "IT",
+   "tags": [],
+   "title": "빨아도 살충 효과 그대로…'효과 3년' 신개념 모기장 나올까",
+   "desc": "[지디넷코리아]스위스 연방재료과학기술연구소(Empa) 연구진이 액체 살충제를 섬유 내부에 저장한 뒤 서서히 방출하는 새로운 합성 섬유를 개발해 주목받고 있다.과학기술 매체 뉴아틀라스는 Empa 연구진이 살충제를 섬유…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:26",
+   "url": "https://zdnet.co.kr/view/?no=20261207143518"
+  },
+  {
+   "id": "f72e2077d5fb",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성중공업, 3년 연속 상선 수주 목표 돌파",
+   "desc": "삼성중공업이 3년 연속 상선부문 수주 목표를 초과 달성했다. 지난해 연간 실적을 20% 이상 넘어선 것으로 7일 파악됐다.삼성중공업은 지난 1일 오세아니아 지역 선주로부터 액화천연가스(LNG) 운반선 1척, 유럽 지…",
+   "src": "디일렉",
+   "date": "2026-12-07 15:22",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66122"
+  },
+  {
+   "id": "45e60646a730",
+   "cat": "업무",
+   "tags": [],
+   "title": "NHN 계열사 잇단 침해사고...이번엔 국가 AI데이터센터",
+   "desc": "NHN두레이와 NHN KCP에 이어 NHN클라우드에서도 보안 침해사고가 발생했다. NHN클라우드는 엔비디아 그래픽처리장치(GPU) 드라이버의 취약점이 공격 경로로 악용됐을 가능성을 제기했다.7일 NHN클라우드에 따르…",
+   "src": "디일렉",
+   "date": "2026-12-07 15:18",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66450"
+  },
+  {
+   "id": "e4e0df21a491",
+   "cat": "IT",
+   "tags": [],
+   "title": "과방위, 여당 간사로 '김남국' 의원 선출",
+   "desc": "[지디넷코리아]김남국 더불어민주당 의원이 국회 과학기술정보방송통신위원회 여당 간사직을 맡게 됐다. 21대 국회 과방위 후반기 간사를 맡던 한준호 의원이 행정안전부 장관 후보자가 되면서 간사직을 물러난 데 따른 것이다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:16",
+   "url": "https://zdnet.co.kr/view/?no=20261207150939"
+  },
+  {
+   "id": "34e359142b5e",
+   "cat": "업무",
+   "tags": [],
+   "title": "LNG·컨테이너에 밀렸던 원유운반선의 부활",
+   "desc": "액화천연가스 운반선(LNGC)과 컨테이너선에 밀렸던 원유운반선이 부활할 조짐을 보이고 있다. 지정학적 위기로 원유 조달처가 다변화되면서 해상운송 거리가 늘어났기 때문이다. 노후 선박 교체까지 맞물리며 발주가 급증하는…",
+   "src": "디일렉",
+   "date": "2026-12-07 15:15",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66400"
+  },
   {
    "id": "4d7f7765702a",
    "cat": "업무",
@@ -11,6 +83,126 @@
    "src": "디일렉",
    "date": "2026-12-07 15:14",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66446"
+  },
+  {
+   "id": "66058cd956b0",
+   "cat": "IT",
+   "tags": [],
+   "title": "에픽게임즈, 언리얼 엔진 6 개발 방향 공개…AI 기반 제작 환경 구축",
+   "desc": "[지디넷코리아]에픽게임즈가 차세대 게임 엔진인 언리얼 엔진 6의 개발 방향을 공개했다. 언리얼 엔진 5와 포트나이트 언리얼 에디터(UEFN)를 통합하고 인공지능(AI)을 활용해 콘텐츠 제작 효율을 높인다는 구상이다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:13",
+   "url": "https://zdnet.co.kr/view/?no=20261207151350"
+  },
+  {
+   "id": "3ff205a85870",
+   "cat": "IT",
+   "tags": [],
+   "title": "병원계, 전담간호사 자격시험 도입에 우려 표명",
+   "desc": "[지디넷코리아]병원계가 전담간호사 자격시험 도입 추진과 관련해 우려를 표명했다.대한병원협회‧대한의사협회‧사립대학교의료원협의회‧대한사립대학병원협회‧대한중소병원협회‧대한수련병원협의회(이하 병원계)는 최근 이수진 의원이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:13",
+   "url": "https://zdnet.co.kr/view/?no=20261207151348"
+  },
+  {
+   "id": "a923ee4194b8",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국만화영상진흥원, 월드 웹툰 페스티벌서 창작 지원사업 성과 공개",
+   "desc": "[지디넷코리아]한국만화영상진흥원이 월드 웹툰 페스티벌에서 만화·웹툰 창작 지원사업 성과를 공개하고 미래 웹툰 작가 발굴에 나섰다.한국만화영상진흥원은 지난 2일부터 6일까지 열린 '2026 월드 웹툰 페스티벌'에서 프…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:10",
+   "url": "https://zdnet.co.kr/view/?no=20261207151056"
+  },
+  {
+   "id": "429ea729a61d",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI 에이전트 시대 주도권 잡는다…AWS가 이끄는 생태계 대전환",
+   "desc": "[지디넷코리아]아마존웹서비스(AWS)가 인공지능(AI) 에이전트 시대를 맞아 클라우드 사업 전반에 걸친 대대적인 변화에 나섰다.자체 AI 반도체와 데이터센터 성능을 끌어올리는 동시에 오픈AI와 협력을 확대하고 데이터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:10",
+   "url": "https://zdnet.co.kr/view/?no=20261207134122"
+  },
+  {
+   "id": "649faab3a6a1",
+   "cat": "IT",
+   "tags": [],
+   "title": "하정우 부위원장 \"AI 안전도 골든타임\"…초지능 대응 TF 출범 예고",
+   "desc": "[지디넷코리아]국가인공지능전략위원회가 초지능 인공지능(AI) 시대에 대비하기 위한 전담 조직을 가동한다. AI 기술 경쟁력 확보와 함께 경제·산업·일자리·국가 안보 등 사회 전반에 미칠 영향에 대응하기 위해서다.하정…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:09",
+   "url": "https://zdnet.co.kr/view/?no=20261207150840"
+  },
+  {
+   "id": "e8e5e5778928",
+   "cat": "IT",
+   "tags": [],
+   "title": "영국 OTT에도 BBC 수신료 부과 추진에...반대 청원 100만명 돌파",
+   "desc": "[지디넷코리아]영국 정부가 BBC 수신료를 인하하는 대신 넷플릭스 등 OTT 이용자에게도 수신료를 부과하는 방안을 추진하자 반대 청원 서명자가 100만명을 넘어섰다.6일(현지시간) BBC는 정부 소식통을 인용해 앤디…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:09",
+   "url": "https://zdnet.co.kr/view/?no=20261207103732"
+  },
+  {
+   "id": "5dbccd342886",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국 진출 10주년 넷플릭스, K콘텐츠 인재 육성에 힘 싣는다",
+   "desc": "[지디넷코리아]넷플릭스는 문화체육관광부, 콘진원과 협력해 K콘텐츠 산업을 이끌 전문 인력을 양성하고 있다고 7일 밝혔다.코카×넷플릭스 프로덕션 아카데미가 올해 교육 과정을 마무리했다. 지난 6월부터 11월까지 총 9…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:07",
+   "url": "https://zdnet.co.kr/view/?no=20261207105054"
+  },
+  {
+   "id": "ddacc4f5cab2",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT에스테이트, NC이스트폴서 AI 방탈출 게임 선봬",
+   "desc": "[지디넷코리아]KT 그룹 부동산 전문 기업 KT에스테이트가 KT 자체 AI 기술을 활용한 방탈출 게임을 선보인다.KT에스테이트는 체험형 콘텐츠 기업 유니크굿컴퍼니와 AI 방탈출 게임 환상 탐정단, 에피소드 1 산타…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:07",
+   "url": "https://zdnet.co.kr/view/?no=20261207135703"
+  },
+  {
+   "id": "628d798643ac",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 사실상 접어",
+   "desc": "[지디넷코리아]삼성전자가 SiC(탄화규소)·GaN(질화갈륨) 등 그동안 모색해 오던 차세대 전력반도체 시장 진출을 사실상 정리한 것으로 알려졌다. 관련 사업을 이끌어 온 화합물반도체솔루션(CSS) 팀장과 주요 임원들…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:07",
+   "url": "https://zdnet.co.kr/view/?no=20261207100607"
+  },
+  {
+   "id": "57e43e834f44",
+   "cat": "IT",
+   "tags": [],
+   "title": "배민 영수증 광고, 소비자 마음 움직였다",
+   "desc": "[지디넷코리아]우아한형제들의 배달의민족(배민) 브랜드 캠페인 '배민영수증 프로젝트' 영상이 '2026 대한민국광고대상' 온라인영상 숏필름 부문 금상을 수상했다.7일 회사에 따르면, 한국광고총연합회가 주최해 올해 33…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:07",
+   "url": "https://zdnet.co.kr/view/?no=20261207145835"
+  },
+  {
+   "id": "860975d423f7",
+   "cat": "IT",
+   "tags": [],
+   "title": "SKT, 해외여행 일정 등록하면 N페이 최대 1만 포인트 지급",
+   "desc": "[지디넷코리아]SK텔레콤이 연말 해외여행객을 대상으로 여행 일정을 등록하면 네이버 N페이 포인트를 지급한다.SK텔레콤은 T로밍 여행일정 등록 이벤트를 진행한다고 7일 밝혔다.로밍 가입자 전용 멤버십 클럽 T로밍에서도…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:07",
+   "url": "https://zdnet.co.kr/view/?no=20261207110736"
+  },
+  {
+   "id": "1bcbd7f9b1ee",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI에게 내 계좌 맡길 수 있나…에이전틱 금융 넘어야 하는 '신뢰의 벽'",
+   "desc": "[지디넷코리아]인공지능(AI)이 단순 질의응답을 넘어 이용자의 의도를 파악하고 실제 금융거래까지 실행하는 ‘에이전틱 금융(Agentic Finance)’ 시대가 열리고 있다. 관련업계서는 에이전틱 금융은 현재 금융…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 15:06",
+   "url": "https://zdnet.co.kr/view/?no=20261207103728"
   },
   {
    "id": "93a639969fb1",
@@ -875,6 +1067,18 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Mck5TZ1U0UzN0MXdTTkc5NjBCSGJwRWE3bWRnZjFPMVB5VzNWWFduRnRBOWFzYWF1bTVETEVCYmtLb29VQzN1WHdneGVuYUVaTFFlSnVoWFpSc3pXOFlJbTdHT2JSQQ?oc=5"
   },
   {
+   "id": "862b88920467",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 또 ‘300% 관세’ 으름장…삼성바이오·셀트리온·롯바의 관세 대응법 - 마이데일리",
+   "desc": "트럼프 또 ‘300% 관세’ 으름장…삼성바이오·셀트리온·롯바의 관세 대응법 마이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 13:44",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBacEZGamhHdHpPYzNBOWozMm03d0Z6ZTRIdTdTSkRyNkpNREFxc2xpX1lQaHk2YXhFRHhXaGx0TkJDbkJpWTVLYzlDamhRRkZlQkZhUjJWZ3VoNE44TllqWg?oc=5"
+  },
+  {
    "id": "7d8aab308bcf",
    "cat": "국제",
    "tags": [
@@ -994,6 +1198,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 13:26",
    "url": "https://www.hankyung.com/article/2026120739687"
+  },
+  {
+   "id": "2899767f9620",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美에 공장 안 지으면 관세 300%?…트럼프 압박에 삼성·SK 어쩌나 [핫이슈] - 서울신문",
+   "desc": "美에 공장 안 지으면 관세 300%?…트럼프 압박에 삼성·SK 어쩌나 [핫이슈] 서울신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 13:26",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1abWxIS1hKUmJxYlJjQ01qOF94NVE3UDQxZ1Z5UURKWWFLUjJ2VVRlUVA2T3RrT0FTak9aUG13TVVyeXJFN0JjdlNady1maUhPZUdoWWhjX21pUQ?oc=5"
   },
   {
    "id": "b314075c8d3b",
@@ -6402,6 +6618,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-06 10:51",
    "url": "https://zdnet.co.kr/view/?no=20261206105116"
+  },
+  {
+   "id": "a683779925af",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 한·일 등 거론 \"美에 공장 안지으면 최대 300% 관세 부과\" > 시애틀 뉴스/핫이슈 - SeattleN",
+   "desc": "트럼프, 한·일 등 거론 \"美에 공장 안지으면 최대 300% 관세 부과\" > 시애틀 뉴스/핫이슈 SeattleN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 10:49",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15LVBZMkliLXBueTNNbUZ5V2c0UUM3REstR1pZWGVNMkhSdU1VVkh2UUhRWW9mbXJQWjQzYm93cEg1RjZHVE1RSElIRVRpd0wzRkY2OFJnaElKTk1YUk1RRUdSMWc0XzljX0w0MVRMVnI?oc=5"
   },
   {
    "id": "13b35d76e03e",
