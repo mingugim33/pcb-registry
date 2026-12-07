@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 3901,
+ "count": 3904,
  "items": [
+  {
+   "id": "0649eb35660c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)LIG디펜스앤에어로스페이스 - 단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 07:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800001"
+  },
   {
    "id": "633f1de6fb6c",
    "cat": "업무",
@@ -47,6 +59,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 07:00",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jQkJPSzVXcUVlQWlNV2d6VHNGUVZWWWpOQy1XR2Y3cWF1NWlXSFhpQkRhTC0ycTUzTXZvc3kzWUFrSDhEYjV5emo2VEdqSjh2RFpsdw?oc=5"
+  },
+  {
+   "id": "ba5a7036f2a7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국법은 무엇을 타고 국경을 넘는가 [D&A 관세·외환리포트] - 매일경제",
+   "desc": "미국법은 무엇을 타고 국경을 넘는가 [D&A 관세·외환리포트] 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 07:00",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBMM2xpcjFKbzF3b0EyODk4YXpkdnNXMmtab0JIYU9iUElJS1NtNzEwenJCMElLN0NObUlRbThSRjloY3dCSXc?oc=5"
+  },
+  {
+   "id": "ccfecce2b79e",
+   "cat": "사회",
+   "tags": [],
+   "title": "공부는 1시간, 폰은 2시간…초4 스마트폰 사용량 보니",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 06:58",
+   "url": "https://www.hankyung.com/article/2026120853487"
   },
   {
    "id": "ce0ce6dcb0c2",
