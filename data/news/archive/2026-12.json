@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 3250,
+ "count": 3253,
  "items": [
+  {
+   "id": "6781b619e478",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG 해킹 비상…LG엔솔 공장 멈추고 LG전자 업무 차질",
+   "desc": "LG그룹 주요 계열사들의 정보시스템이 잇따라 공격 받아 공장 가동이 중단되는 사태까지 벌어졌다. 그룹의 IT 인프라 구축과 운영을 담당하는 LG CNS는 \"일부 LG 계열사의 클라우드PC에서도 사이버 침해 의심 정황…",
+   "src": "디일렉",
+   "date": "2026-12-07 12:07",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66440"
+  },
   {
    "id": "0b73150e5f6c",
    "cat": "스포츠",
@@ -21,6 +31,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 11:38",
    "url": "https://www.hankyung.com/article/202612073739i"
+  },
+  {
+   "id": "16cef36ced5a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 공장 없으면 관세 폭탄? 삼성·SK 대응책 고심 : 기업·산업 - 재경일보",
+   "desc": "미국 공장 없으면 관세 폭탄? 삼성·SK 대응책 고심 : 기업·산업 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 11:38",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hQ2FlV2YwNy1xaW9wZ3NRTXlWLTNFeERsVzVMYjd5ckFDNGZvb1FjY3U5R0ZuSGxzWkZsZDFyTzZ2TGpBMFQ1ZEE4dw?oc=5"
   },
   {
    "id": "b1562bc3da35",
@@ -89,6 +111,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 11:30",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBWmJwUUVwZmp0NUszZWFBQ0RCZi1LOHVqTllIZUdIcWVoR1BkSFBaVWNYUXJGUmc1VG1kRFh6QUFNcTRGSUFCcm93TUR6Snh3S0c0ZmpieTVFYlBBeWY0dGh5Y3JiVlU?oc=5"
+  },
+  {
+   "id": "da514c286564",
+   "cat": "국제",
+   "tags": [],
+   "title": "대만 엔비디아 직원, AI서버 74대 中밀수출…\"일부 日 경유\" - 연합뉴스",
+   "desc": "대만 엔비디아 직원, AI서버 74대 中밀수출…\"일부 日 경유\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 11:29",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fUFBDeGNneFRMLTVLdmhUT1ZsMVZHcFZqX29WQjNaY1hNQ1JpazE0RG5XM0daRm9BUlcwNXROcFRiUWR2MTA0Zm5WZ2pMQ3BGRjYtX2toQmt0bXRRLW1EQtIBYEFVX3lxTE9fUFBDeGNneFRMLTVLdmhUT1ZsMVZHcFZqX29WQjNaY1hNQ1JpazE0RG5XM0daRm9BUlcwNXROcFRiUWR2MTA0Zm5WZ2pMQ3BGRjYtX2toQmt0bXRRLW1EQg?oc=5"
   },
   {
    "id": "3eda47618d83",
