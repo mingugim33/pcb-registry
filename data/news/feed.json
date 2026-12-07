@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-07 13:15",
- "count": 3285,
+ "updated": "2026-12-07 13:30",
+ "count": 3292,
  "items": [
+  {
+   "id": "8a62448f3e80",
+   "cat": "업무",
+   "tags": [],
+   "title": "갤럭시S27, 상위 모델에만 실리콘 카본 배터리 탑재하나",
+   "desc": "[지디넷코리아]삼성전자가 내년 초 출시할 차세대 플래그십 스마트폰 ‘갤럭시S27 시리즈’에 모델별로 서로 다른 배터리 기술을 적용할 것이라는 전망이 나왔다.IT매체 샘모바일은 6일(현지시간) 갤럭시S27 프로와 울트…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 13:19",
+   "url": "https://zdnet.co.kr/view/?no=20261207123222"
+  },
+  {
+   "id": "d392ef03d6c5",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울중앙지법 단독판사회의 시작…'曺 탄핵 대응' 논의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 13:19",
+   "url": "https://www.hankyung.com/article/2026120739757"
+  },
+  {
+   "id": "263d97e56170",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "호남 반도체는 '과잉생산', 미국 투자 안 하면 300% 관세 - 현장언론 민플러스",
+   "desc": "호남 반도체는 '과잉생산', 미국 투자 안 하면 300% 관세 현장언론 민플러스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 13:13",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NR0luS0NTRVNXX3dwSVFMeGdyNHUyQnNFWWpKVVc0d2p0dmFwb190LVB6U0hNS0dfSUswTVpXb3gzRGdDaDREM2VXMTZYQ2RnNm9kUXRaWDlVdHcyaWFTRWQxQVJmTHZXaU5wRjZ3?oc=5"
+  },
+  {
+   "id": "e37ab8c275fd",
+   "cat": "IT",
+   "tags": [],
+   "title": "나인랩스, 기관투자자 대상 '2026 IR 데이' 행사 개최",
+   "desc": "[지디넷코리아]AI 데이터센터 액체냉각 및 모듈러 데이터센터 전문기업 나인랩스가 기관투자자 대상 기업설명회를 열고 콜드플레이트·CDU 등 AI 데이터센터 냉각 사업 전략을 공개했다.2일 강남구 서울창업허브 스케일업센…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 13:09",
+   "url": "https://zdnet.co.kr/view/?no=20261207130937"
+  },
+  {
+   "id": "37c399673731",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"美 FBI, 中 스파이 의혹 앨리스 황 조사 착수\"",
+   "desc": "[지디넷코리아]미국 법무부 소속 연방수사국(FBI)이 싱가포르 데이터센터 기업 메가스피드 전 임원인 앨리스 황 조사에 착수했다. 미국 정부에 사전 등록 없이 외국 정부 대리 활동을 금하는 '외국 대리인 등록법(FAR…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 13:07",
+   "url": "https://zdnet.co.kr/view/?no=20261207104335"
+  },
   {
    "id": "12ab22223b16",
    "cat": "연예",
@@ -11,6 +63,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-07 13:02",
    "url": "https://www.hankyung.com/article/202612073559H"
+  },
+  {
+   "id": "c16992262d2e",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"환경미화원이 왜 그랜저 타냐\"…신고까지 했다가 '역풍'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 12:56",
+   "url": "https://www.hankyung.com/article/2026120739107"
   },
   {
    "id": "a4fd7849fb17",
@@ -437,7 +499,7 @@
    "id": "93b8ae17d684",
    "cat": "경제",
    "tags": [],
-   "title": "월세 받으며 노후 보내려다…72억 건물, 두 달 만에 52억 매물로",
+   "title": "노후 버팀목이 애물단지로…건물주 본전까지 포기한 이유",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-07 11:18",
@@ -3068,6 +3130,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-06 18:25",
    "url": "https://www.hankyung.com/article/2026120624737"
+  },
+  {
+   "id": "4cc35c39d4e8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"美서 생산 안 하면 100~300% 관세\"…韓 등 교역국 압박 - 광주타임즈",
+   "desc": "트럼프 \"美서 생산 안 하면 100~300% 관세\"…韓 등 교역국 압박 광주타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-06 18:18",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wU2lvOEpLRGFFdWJXTG1aT3c4aS1OYlNVeVB4N0o0ZkM0TGFXa3NrR0JsaEl5V1dEMDJpUVhEamlybDhaTHRiZi1CSERIT0NxTDNvUDF3WjllOGdZWkZ1Y2VUUW81eDFlYkE?oc=5"
   },
   {
    "id": "421f37380ff9",
