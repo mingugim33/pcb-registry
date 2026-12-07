@@ -1,7 +1,59 @@
 {
  "month": "2026-12",
- "count": 3646,
+ "count": 3678,
  "items": [
+  {
+   "id": "f46b832c6795",
+   "cat": "IT",
+   "tags": [],
+   "title": "곡면형 화면·49개 스피커 CGV '스크린X LED관'서 안구정화 해보니",
+   "desc": "[지디넷코리아]스크린X 상영관은 '둠스데이' 개봉 전과 후로 나뉠 것이라는 확신이 있습니다. 왜 마블 영화를 스크린X관에서, 또 스크린X LED관에서 봐야 하는지 알게 될 것입니다.CJ CGV가 마블 대작 영화 '어…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 17:55",
+   "url": "https://zdnet.co.kr/view/?no=20261207162408"
+  },
+  {
+   "id": "b6f2f7c7fd00",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대만, AI 반도체 수출 통제 확대 검토…중국 우회 수출 경계 - 아주경제",
+   "desc": "대만, AI 반도체 수출 통제 확대 검토…중국 우회 수출 경계 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 17:52",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hT1ZXMFJ2b2l5a3dTRWVwM1RrbUxQVFdpLWNCX1RDZWdhdmhJc3EtRVV4Ri1EaGFRczZDTEkxanJpOVpLbm9fUDRFaFMwdnlvZmVseFc3MWl3Z9IBWEFVX3lxTE5UQVBuY3FKT2pSYXp5SW52c1RtcGtlN1ROSk5NR3RrczBhQmZ4NmtpOXlNaWlZaUhWN05KZG9LbzBmTEhNd3duOUZVLVpsN0M2Qkx5UXpWS3A?oc=5"
+  },
+  {
+   "id": "64bcb20f38b5",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔씨 '아스트라에 오라티오', AGF 2026 부스에 사흘간 1만8000명 방문",
+   "desc": "[지디넷코리아]엔씨가 국내 서브컬처 축제 AGF 2026에서 신작 아스트라에 오라티오를 향한 이용자들의 관심을 확인했다. 행사 기간 부스에 1만 8000명이 방문했으며 첫 PC 버전 시연에는 약 4500명이 참여했다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 17:47",
+   "url": "https://zdnet.co.kr/view/?no=20261207171544"
+  },
+  {
+   "id": "17e8cb3c7847",
+   "cat": "사회",
+   "tags": [],
+   "title": "'엄마 아빠는 옛날에 얼음 낚시도 해봤어'…정말 현실 되나",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:47",
+   "url": "https://www.hankyung.com/article/2026120748771"
+  },
+  {
+   "id": "d46d234f1817",
+   "cat": "증권",
+   "tags": [],
+   "title": "내년 K조선 유망주는 [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 17:46",
+   "url": "https://www.hankyung.com/article/2026120749051"
+  },
   {
    "id": "4922d07779a1",
    "cat": "공시",
@@ -37,6 +89,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66457"
   },
   {
+   "id": "738ae09eee08",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"유럽 삼킨 K푸드·K뷰티\"…한진, 글로벌 물류 지원 동유럽·중동 등 확대",
+   "desc": "[지디넷코리아]한진이 미국과 서유럽을 중심으로 구축해 온 K브랜드의 해외 진출 지원 범위를 동유럽과 중동, 중남미 등으로 넓힌다. 국가별로 소비 행태와 유통채널, 수입 규제가 다른 만큼 현지 물류 대응 역량을 강화하…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 17:39",
+   "url": "https://zdnet.co.kr/view/?no=20261207171304"
+  },
+  {
    "id": "f751220873c7",
    "cat": "공시",
    "tags": [
@@ -47,6 +109,16 @@
    "src": "DART 공시",
    "date": "2026-12-07 17:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000442"
+  },
+  {
+   "id": "043afd335856",
+   "cat": "IT",
+   "tags": [],
+   "title": "이상중 KISA 원장, 해임 40일 만의 복귀…\"사실 바로잡겠다\"",
+   "desc": "[지디넷코리아]이상중 한국인터넷진흥원(KISA) 원장이 법원의 해임처분 효력 정지 결정으로 해임 40일 만에 원장직에 복귀하며 \"기쁘다는 말에 앞서 그동안의 일들이 하나씩 떠오른다\"는 심경을 밝혔다.이 원장은 이날…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 17:38",
+   "url": "https://zdnet.co.kr/view/?no=20261207173844"
   },
   {
    "id": "0c59bba836e2",
@@ -61,6 +133,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000441"
   },
   {
+   "id": "c1c7e7edf2e4",
+   "cat": "IT",
+   "tags": [],
+   "title": "국내 출시 15년 ‘스컬트라’, 맞춤형 시술의 가치와 올바른 시술 원칙 강조",
+   "desc": "[지디넷코리아]갈더마코리아는 ‘스컬트라’ 국내 출시 15주년 기자간담회를 열고, 주요 성과와 임상적 가치를 조명하는 한편, 변하는 에스테틱 흐름 속 올바르고 안전한 시술 원칙을 제시했다.스컬트라는 PLLA(Poly-…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 17:36",
+   "url": "https://zdnet.co.kr/view/?no=20261207173608"
+  },
+  {
    "id": "e55637437b4c",
    "cat": "공시",
    "tags": [
@@ -71,6 +153,26 @@
    "src": "DART 공시",
    "date": "2026-12-07 17:35",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000427"
+  },
+  {
+   "id": "b3242ecc63ea",
+   "cat": "IT",
+   "tags": [],
+   "title": "라이엇게임즈 '리프트바운드', 첫 한국 챔피언 탄생…박찬 우승",
+   "desc": "[지디넷코리아]라이엇게임즈가 리그 오브 레전드(LoL) 지식재산권(IP)을 기반으로 선보인 실물 트레이딩 카드 게임(TCG) 리프트바운드의 국내 첫 메이저 대회를 마쳤다. 메인 이벤트에 500명 이상이 참가하며 국내…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 17:35",
+   "url": "https://zdnet.co.kr/view/?no=20261207165352"
+  },
+  {
+   "id": "1eba99c9a95d",
+   "cat": "증권",
+   "tags": [],
+   "title": "이젠 짜장면 대신 카레…'지금 들어가야 돈 쓸어 담는다'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 17:35",
+   "url": "https://www.hankyung.com/article/2026120748071"
   },
   {
    "id": "c3192346c9aa",
@@ -97,6 +199,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900866"
   },
   {
+   "id": "1008b2171f2d",
+   "cat": "IT",
+   "tags": [],
+   "title": "스마일게이트 'CFS 2026 그랜드 파이널', 중국 올 게이머스 2연패",
+   "desc": "[지디넷코리아]스마일게이트의 크로스파이어 글로벌 이스포츠 대회에서 중국 올 게이머스가 2년 연속 정상에 올랐다. 지난해에 이어 필리핀 팀 스탈리온과 결승에서 맞붙어 마지막 세트까지 이어진 접전 끝에 우승을 차지했다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-07 17:32",
+   "url": "https://zdnet.co.kr/view/?no=20261207173251"
+  },
+  {
    "id": "0bc3d47de0fb",
    "cat": "IT",
    "tags": [],
@@ -105,6 +217,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-07 17:31",
    "url": "https://www.hankyung.com/article/2026120748331"
+  },
+  {
+   "id": "17db58611f6b",
+   "cat": "업무",
+   "tags": [],
+   "title": "호남 반도체 용수, 절반은 재생수로 충당한다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:31",
+   "url": "https://www.hankyung.com/article/2026120747611"
   },
   {
    "id": "3eb1d921027e",
@@ -183,6 +305,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-07 17:28",
    "url": "https://www.hankyung.com/article/2026120748121"
+  },
+  {
+   "id": "3d85a0e8a67b",
+   "cat": "사회",
+   "tags": [],
+   "title": "홍콩 야시장 둘러본 오세훈 \"서울, 야간경제 차별화해야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:28",
+   "url": "https://www.hankyung.com/article/2026120747601"
   },
   {
    "id": "51b433b6c616",
@@ -359,6 +491,66 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800804"
   },
   {
+   "id": "f3d04ac614fe",
+   "cat": "사회",
+   "tags": [],
+   "title": "경기, 토허구역 아파트 실거주 '현미경 조사'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:24",
+   "url": "https://www.hankyung.com/article/2026120747571"
+  },
+  {
+   "id": "c76690d2f387",
+   "cat": "사회",
+   "tags": [],
+   "title": "충남, 석탄발전 폐지 대응기금 100억 추가 조성",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:24",
+   "url": "https://www.hankyung.com/article/2026120747581"
+  },
+  {
+   "id": "b17181e6de78",
+   "cat": "사회",
+   "tags": [],
+   "title": "식당 물티슈서 기준치 3280배 세균 검출…서울시, 제조업체 4곳 입건",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:24",
+   "url": "https://www.hankyung.com/article/202612074765i"
+  },
+  {
+   "id": "29e222d72b53",
+   "cat": "사회",
+   "tags": [],
+   "title": "세종시 '행정수도 완성 펀드' 만든다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:24",
+   "url": "https://www.hankyung.com/article/2026120747591"
+  },
+  {
+   "id": "22340a8f7fe5",
+   "cat": "증권",
+   "tags": [],
+   "title": "'양자 해킹' 공포에 15년 잠자던 비트코인 1350개 대거 피난",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 17:24",
+   "url": "https://www.hankyung.com/article/2026120747767"
+  },
+  {
+   "id": "1db216e7f12c",
+   "cat": "사회",
+   "tags": [],
+   "title": "진해신항CC·웅동1지구 사업 '본궤도'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:23",
+   "url": "https://www.hankyung.com/article/2026120747721"
+  },
+  {
    "id": "49cc3a184106",
    "cat": "IT",
    "tags": [],
@@ -393,6 +585,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900801"
   },
   {
+   "id": "c2287b39d48f",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산판 오픈 이노베이션 개최…\"대기업·벤처간 기술교류 성과\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:21",
+   "url": "https://www.hankyung.com/article/2026120747711"
+  },
+  {
    "id": "862c851bb7ba",
    "cat": "공시",
    "tags": [
@@ -417,6 +619,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000409"
   },
   {
+   "id": "19013826c69a",
+   "cat": "사회",
+   "tags": [],
+   "title": "경주 보문관광단지서 '밤 산책' 해볼까",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:19",
+   "url": "https://www.hankyung.com/article/2026120747671"
+  },
+  {
    "id": "aedb3f0dc21b",
    "cat": "IT",
    "tags": [],
@@ -439,6 +651,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900780"
   },
   {
+   "id": "db93879b060d",
+   "cat": "사회",
+   "tags": [],
+   "title": "울산 중구 '별난숲 산림휴양관' 운영 시작",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:18",
+   "url": "https://www.hankyung.com/article/2026120747701"
+  },
+  {
    "id": "33e7d9f0f2b7",
    "cat": "공시",
    "tags": [
@@ -449,6 +671,16 @@
    "src": "DART 공시",
    "date": "2026-12-07 17:17",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000424"
+  },
+  {
+   "id": "50edc0ce0fbd",
+   "cat": "사회",
+   "tags": [],
+   "title": "경남, 농어촌진흥기금 접수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:17",
+   "url": "https://www.hankyung.com/article/2026120747691"
   },
   {
    "id": "2d42e7aa4c54",
@@ -509,6 +741,16 @@
    "src": "DART 공시",
    "date": "2026-12-07 17:16",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800855"
+  },
+  {
+   "id": "4492679f9d30",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산 '발코니 뮤직쇼' 개최",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-07 17:16",
+   "url": "https://www.hankyung.com/article/2026120747631"
   },
   {
    "id": "9e4a3e803998",
@@ -577,6 +819,16 @@
    "src": "DART 공시",
    "date": "2026-12-07 17:10",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800796"
+  },
+  {
+   "id": "926e631d5993",
+   "cat": "증권",
+   "tags": [],
+   "title": "나스닥 담은 국내 ETF 132조…'23시간 거래'에 투자 셈법 바뀐다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 17:09",
+   "url": "https://www.hankyung.com/article/202612074414i"
   },
   {
    "id": "cd9c3e827781",
@@ -708,6 +960,18 @@
    "url": "https://www.etnews.com/20261207000256"
   },
   {
+   "id": "037366ae0f2f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "타이완, 첨단 반도체 수출 통제 확대 추진…미 대중국 규제 공조 - news.sbs.co.kr",
+   "desc": "타이완, 첨단 반도체 수출 통제 확대 추진…미 대중국 규제 공조 news.sbs.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 17:00",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhUGthc1QtOVBRNWQ3Y0dVanM3WGdILWZRUFdXMHlOT3BobTVOVUJfZzM2U3JKSE5SaDA3ektnci10LXEzV2wwWmZOTF96U0t4WHhLQUFTVWdqUkMxOHNEeGN6QzZlQQ?oc=5"
+  },
+  {
    "id": "f5a7c6273612",
    "cat": "공시",
    "tags": [
@@ -766,6 +1030,16 @@
    "url": "https://www.etnews.com/20261207000421"
   },
   {
+   "id": "4a94237fd93d",
+   "cat": "증권",
+   "tags": [],
+   "title": "'삼전이냐 마이크론이냐'…낮에도 열린 美 정규 거래소, 무엇이 달라졌나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:57",
+   "url": "https://www.hankyung.com/article/202612074518i"
+  },
+  {
    "id": "f9d82d162b91",
    "cat": "경제",
    "tags": [],
@@ -774,6 +1048,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 16:56",
    "url": "https://www.hankyung.com/article/202612074704i"
+  },
+  {
+   "id": "847ce3da688b",
+   "cat": "증권",
+   "tags": [],
+   "title": "서동주 '반토막' 한탄에…존 리 \"주가 떨어져서 얼마나 좋냐\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-07 16:56",
+   "url": "https://www.hankyung.com/article/202612074607H"
   },
   {
    "id": "eab6169fe035",
@@ -796,6 +1080,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 16:54",
    "url": "https://zdnet.co.kr/view/?no=20261207165422"
+  },
+  {
+   "id": "839c714c2852",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"최상급 표현이 바닥났다\"…역대급 엘니뇨로 남미 각국 국가비상사태",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-07 16:54",
+   "url": "https://www.hankyung.com/article/2026120744387"
   },
   {
    "id": "87130eea4409",
@@ -1054,6 +1348,18 @@
    "src": "DART 공시",
    "date": "2026-12-07 16:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900645"
+  },
+  {
+   "id": "b8ab806e0f17",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "정부, “미국 관세 15%가 핵심…25%는 염려 안해도 돼” - www.dt.co.kr",
+   "desc": "정부, “미국 관세 15%가 핵심…25%는 염려 안해도 돼” www.dt.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:38",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZeXdyMHBuc1BVZXRNWDdEVXBicmVkRGhGTnVQQTF3cnlNWmRZMk0xY1RhZldadUdfUkJQMnh2MEptak1XS2hIUVBkTEg4QQ?oc=5"
   },
   {
    "id": "f64338ae8761",
@@ -1563,6 +1869,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000223"
   },
   {
+   "id": "27a9a29fd12f",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[특징주] 고려아연, 게르마늄 가격상승에 12%↑…100만원 회복(종합) - 연합뉴스",
+   "desc": "[특징주] 고려아연, 게르마늄 가격상승에 12%↑…100만원 회복(종합) 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:12",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JR0lUUnlMU1hpbXpxRXRRUHZNY2l5dUJTeVhMQ0FmT0U5b1FSUlhaUXpxeWFtb01fYTlRdzU3SFdSUENqa09zMThCZUlTZlktNVNKdlJPOVJ5dThTUy1Wd9IBYEFVX3lxTE9JR0lUUnlMU1hpbXpxRXRRUHZNY2l5dUJTeVhMQ0FmT0U5b1FSUlhaUXpxeWFtb01fYTlRdzU3SFdSUENqa09zMThCZUlTZlktNVNKdlJPOVJ5dThTUy1Wdw?oc=5"
+  },
+  {
    "id": "29c21bc4167d",
    "cat": "증권",
    "tags": [],
@@ -1992,6 +2310,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 16:00",
    "url": "https://www.hankyung.com/article/202612074329i"
+  },
+  {
+   "id": "35a2752dda0b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 “美 301조 25% 크게 염려할 부분 아냐…연말·연초 방미” - 아시아투데이",
+   "desc": "박정성 “美 301조 25% 크게 염려할 부분 아냐…연말·연초 방미” 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 16:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zWFl1MVJvMjBLRkRzNFNnN2p4SHRZLTRfQkx3dUpEUEE4dDFnMUFXaUtpQkZYRFMxWTFrWTh4c2FRUU9MQkpVb0tzRWxqZDdac1NTaHE4X1hkQlJ6NzlHRlJWMjRqOW9PTWVaMw?oc=5"
   },
   {
    "id": "c63ed346454a",
