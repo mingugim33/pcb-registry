@@ -1,7 +1,287 @@
 {
  "month": "2026-12",
- "count": 4438,
+ "count": 4493,
  "items": [
+  {
+   "id": "2069bd78ddec",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피노 - [기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900710"
+  },
+  {
+   "id": "31575e111c19",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)진시스템 - [기재정정]주요사항보고서(유형자산양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000356"
+  },
+  {
+   "id": "108cbbe2d8cc",
+   "cat": "업무",
+   "tags": [],
+   "title": "그리너지, 해외 방산 대기업과 군용 배터리 개발",
+   "desc": "그리너지가 해외 방산 대기업의 차세대 군용 배터리 개발 사업에 참여한다. 자체 개발한 리튬티탄산화물(LTO) 배터리 기술을 기반으로 군용차량 배터리 시장 진입을 추진한다.그리너지는 해외 방산업체와 군용차량용 6T 배…",
+   "src": "디일렉",
+   "date": "2026-12-08 17:40",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66540"
+  },
+  {
+   "id": "567bf628adfe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대구백화점 - [기재정정]주요사항보고서(유형자산양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000357"
+  },
+  {
+   "id": "a7687cc66156",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유신 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900701"
+  },
+  {
+   "id": "c6d0ace4a72b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에이치디현대스포츠 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000368"
+  },
+  {
+   "id": "906a22863cb3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에이치디현대스포츠 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000367"
+  },
+  {
+   "id": "3a32e8ef03c6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)라닉스 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000355"
+  },
+  {
+   "id": "0073866b2cc5",
+   "cat": "경제",
+   "tags": [],
+   "title": "매출 꺾인 '캠핑계 에르메스'…중국 노려 돌파구 찾는다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:33",
+   "url": "https://www.hankyung.com/article/2026120873651"
+  },
+  {
+   "id": "8a3df5c078cd",
+   "cat": "증권",
+   "tags": [],
+   "title": "회사채·비상장 지분도 토큰으로…기업 자금조달 문턱 낮아진다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 17:33",
+   "url": "https://www.hankyung.com/article/2026120873791"
+  },
+  {
+   "id": "f356195d4d21",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)CSA 코스믹 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000351"
+  },
+  {
+   "id": "8e6f4ac88cbb",
+   "cat": "경제",
+   "tags": [],
+   "title": "K뷰티 새 판로로 뜬 한의원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:32",
+   "url": "https://www.hankyung.com/article/2026120873641"
+  },
+  {
+   "id": "26be429241ed",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "삼양, 美 크로거와 협업…'불닭 히트롤' 내놓는다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:32",
+   "url": "https://www.hankyung.com/article/2026120873631"
+  },
+  {
+   "id": "244ef3458ecf",
+   "cat": "경제",
+   "tags": [],
+   "title": "스타벅스 줄 세운 '헬로키티'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:31",
+   "url": "https://www.hankyung.com/article/2026120873671"
+  },
+  {
+   "id": "e5b659d2eb60",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 도미노피자, 겨울 신제품 출시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:31",
+   "url": "https://www.hankyung.com/article/2026120873661"
+  },
+  {
+   "id": "5d5812476b35",
+   "cat": "증권",
+   "tags": [],
+   "title": "증권은 디지털인데 결제는 지금처럼 하라고?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 17:31",
+   "url": "https://www.hankyung.com/article/2026120873741"
+  },
+  {
+   "id": "8c77f50e362d",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"빅테크 AI투자 둔화\" vs \"반도체 낙관론 접기 이르다\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 17:31",
+   "url": "https://www.hankyung.com/article/2026120873551"
+  },
+  {
+   "id": "0a14b1e5e314",
+   "cat": "증권",
+   "tags": [],
+   "title": "하반기 수익 낸 ETF, 1019개 중 139개뿐",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 17:29",
+   "url": "https://www.hankyung.com/article/2026120873511"
+  },
+  {
+   "id": "ec063d57e0f8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 관세에 중국산 제3국으로…“K-수출 ‘보호무역 풍선효과’ 이중고” - 문화일보",
+   "desc": "美 관세에 중국산 제3국으로…“K-수출 ‘보호무역 풍선효과’ 이중고” 문화일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 17:29",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85Z2g0cEhfNDNGVEIwVUpvU1BPLTRIWGJidDVhY3lWRVlCdjVaNzFCd24wNDBGbmcyOXVIQVEtdVppSDFDS1Y1UkxvRHdxTklt?oc=5"
+  },
+  {
+   "id": "eed1c66d36b0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)진원생명과학 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000343"
+  },
+  {
+   "id": "f59f0a8371c0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)메디포스트 - [첨부정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000352"
+  },
+  {
+   "id": "b8cbf462a7bc",
+   "cat": "증권",
+   "tags": [],
+   "title": "예탁결제원도 뚫렸다…고객·직원 정보유출 피해",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 17:28",
+   "url": "https://www.hankyung.com/article/2026120873541"
+  },
+  {
+   "id": "801572440815",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)마이크로디지탈 - 주권매매거래정지기간변경 (상장폐지 사유 발생)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900706"
+  },
+  {
+   "id": "6e9fb229a19a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)CSA 코스믹 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000344"
+  },
+  {
+   "id": "f78dfebcb699",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)그리드위즈 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900673"
+  },
   {
    "id": "2f9415c27015",
    "cat": "업무",
@@ -21,6 +301,30 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:26",
    "url": "https://zdnet.co.kr/view/?no=20261208162858"
+  },
+  {
+   "id": "200d84d7cb9c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000350"
+  },
+  {
+   "id": "2f65cf57d5d3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)쏠리드 - 타법인주식및출자증권처분결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900705"
   },
   {
    "id": "8b0f57128211",
@@ -45,6 +349,54 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TX2FpRnp5M3gyMXFKUzkyRnUyYnhuTGY5dy1jVzNnV285U2tuTWpSdUlQeGZJZ2tvekNKM0g2dHk2M0RGS1BEdUVYcHFnaWl1dUE?oc=5"
   },
   {
+   "id": "f762c02ab597",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)그리드위즈 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000341"
+  },
+  {
+   "id": "7cfc16e0cecf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000345"
+  },
+  {
+   "id": "cbca592c88b3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디에이피 - 신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900610"
+  },
+  {
+   "id": "9eab39039c0b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이진 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000313"
+  },
+  {
    "id": "874dfe9ab7b4",
    "cat": "IT",
    "tags": [],
@@ -53,6 +405,42 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:21",
    "url": "https://zdnet.co.kr/view/?no=20261208172119"
+  },
+  {
+   "id": "6c3e58d6e3d8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코아스템켐온 - 투자판단관련주요경영사항 (경영지배인 해임의 건)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900626"
+  },
+  {
+   "id": "c158a8d6f3d5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코아스템켐온 - 기타주요경영사항 (제5회 무기명식 무보증 사모 전환사채권 발행결정 철회)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900625"
+  },
+  {
+   "id": "883af8ce9496",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코아스템켐온 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000319"
   },
   {
    "id": "093b3f4e9ae3",
@@ -65,6 +453,42 @@
    "url": "https://zdnet.co.kr/view/?no=20261208171924"
   },
   {
+   "id": "f37ab08467d0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)캐스텍코리아 - 주요사항보고서(소송등의제기)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000308"
+  },
+  {
+   "id": "0345fdb4fdf4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)시선AI - [기재정정]자기전환사채매도결정 (4회차)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900600"
+  },
+  {
+   "id": "6d9203a33403",
+   "cat": "경제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "공정위 늑장 제재…OK금융 보험사 인수 '암초'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:16",
+   "url": "https://www.hankyung.com/article/2026120872941"
+  },
+  {
    "id": "27b9f25712ec",
    "cat": "IT",
    "tags": [],
@@ -73,6 +497,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:15",
    "url": "https://zdnet.co.kr/view/?no=20261208171535"
+  },
+  {
+   "id": "2fa00cad9305",
+   "cat": "경제",
+   "tags": [],
+   "title": "11월 중기대출 6조 급증…4년 만에 최대폭 증가",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:15",
+   "url": "https://www.hankyung.com/article/2026120873001"
   },
   {
    "id": "5bb4aa7d3702",
@@ -95,6 +529,46 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:14",
    "url": "https://zdnet.co.kr/view/?no=20261208171332"
+  },
+  {
+   "id": "c540286ad787",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 마포구 금고 맡은 하나銀…82년 만에 변화",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:14",
+   "url": "https://www.hankyung.com/article/2026120872981"
+  },
+  {
+   "id": "faf635980b03",
+   "cat": "경제",
+   "tags": [],
+   "title": "금융사, ELS 팔때 수익보다 손실 먼저 알려야",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:13",
+   "url": "https://www.hankyung.com/article/2026120872971"
+  },
+  {
+   "id": "ce307dc44953",
+   "cat": "경제",
+   "tags": [],
+   "title": "부산·경남銀 통합 논의 속도…'부울경 메가뱅크' 구상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:13",
+   "url": "https://www.hankyung.com/article/2026120872961"
+  },
+  {
+   "id": "8619d28ea9f3",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼성월렛, 연간 결제액 11년 만에 100조 돌파",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:13",
+   "url": "https://www.hankyung.com/article/2026120872951"
   },
   {
    "id": "c824f97b8b22",
@@ -141,6 +615,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900594"
   },
   {
+   "id": "8c1ca6b183ff",
+   "cat": "경제",
+   "tags": [],
+   "title": "국세청, '세무냥이' 합격 취소…추가 합격은 없어",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:10",
+   "url": "https://www.hankyung.com/article/2026120872757"
+  },
+  {
    "id": "e33fb88cfb7e",
    "cat": "공시",
    "tags": [
@@ -173,6 +657,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261208170720"
   },
   {
+   "id": "a02ca0a01bd3",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"요양보호사에 매달 5만원씩 현금 지원한다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:07",
+   "url": "https://www.hankyung.com/article/202612087278i"
+  },
+  {
+   "id": "213ffad9ec5c",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"AI가 대신 결제하는 시대…빅테크·스테이블코인 잇는 가교 될 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:06",
+   "url": "https://www.hankyung.com/article/202612086990i"
+  },
+  {
    "id": "03168f9b093f",
    "cat": "IT",
    "tags": [],
@@ -191,6 +695,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:05",
    "url": "https://zdnet.co.kr/view/?no=20261208170511"
+  },
+  {
+   "id": "df8d398f05cc",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[마감시황] \"번스타인 쇼크도 이겼다\"...기타법인 순매수에 코스피 2% 반등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 17:05",
+   "url": "https://www.hankyung.com/article/202612087149i"
+  },
+  {
+   "id": "316f066dd578",
+   "cat": "경제",
+   "tags": [],
+   "title": "국내서 벼랑 끝 경쟁 中 전기차, 해외선 '차이나 스피드'로 질주",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:04",
+   "url": "https://www.hankyung.com/article/2026120872351"
   },
   {
    "id": "d90d74f302ca",
@@ -215,6 +741,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 17:02",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800582"
+  },
+  {
+   "id": "ae4f4c8ec95f",
+   "cat": "증권",
+   "tags": [],
+   "title": "전·월세 치솟는데 소비자물가 2%?…이런 불만 사그라든다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 17:02",
+   "url": "https://www.hankyung.com/article/202612087237i"
   },
   {
    "id": "c4e6b69f1712",
@@ -315,6 +851,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800571"
   },
   {
+   "id": "ccf6ce0e7b9d",
+   "cat": "경제",
+   "tags": [],
+   "title": "잠수함 핵심 장비 국산화한 케이티이…美 조선·AI 데이터센터 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 16:53",
+   "url": "https://www.hankyung.com/article/202612087217i"
+  },
+  {
    "id": "2f318646cd77",
    "cat": "업무",
    "tags": [],
@@ -323,6 +869,16 @@
    "src": "디일렉",
    "date": "2026-12-08 16:49",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66536"
+  },
+  {
+   "id": "def626075f5f",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"지금이 매수할 시간\"…연말 앞두고 반등 조짐",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:48",
+   "url": "https://www.hankyung.com/article/202612087082i"
   },
   {
    "id": "d700f1a7f9bd",
@@ -335,6 +891,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 16:47",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800558"
+  },
+  {
+   "id": "5b7772d52a0d",
+   "cat": "경제",
+   "tags": [],
+   "title": "GKL, 벡스코와 맞손…외국인 마이스 관광객 잡는다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 16:47",
+   "url": "https://www.hankyung.com/article/202612087199i"
   },
   {
    "id": "9be81bd78547",
@@ -361,6 +927,16 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15cmZXSnNyTVpRWWVjNE5IMEpxc0pMRjAyRnIweVVBeUdTdzRmQnhNVGhXeEF2V1c0ZGgtN05Ob3ZVYlM3TldMdmttNmZZeG5icERNMUlMT0w3Xzg2N1V5aFZpMHBxYkli?oc=5"
   },
   {
+   "id": "bcb549be15d4",
+   "cat": "경제",
+   "tags": [],
+   "title": "“AI 투자비도 회수 못할 판”…산업계, 공정위 가격 규제 강화에 반발",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 16:42",
+   "url": "https://www.hankyung.com/article/202612087110i"
+  },
+  {
    "id": "ccb1377cd838",
    "cat": "공시",
    "tags": [
@@ -383,6 +959,26 @@
    "src": "DART 공시",
    "date": "2026-12-08 16:39",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000292"
+  },
+  {
+   "id": "fe35c2aaba0c",
+   "cat": "경제",
+   "tags": [],
+   "title": "이노션, '생성형 AI 검색 최적화' 전담 조직 신설…사업 본격 확대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 16:38",
+   "url": "https://www.hankyung.com/article/202612087167g"
+  },
+  {
+   "id": "1f48682f2339",
+   "cat": "증권",
+   "tags": [],
+   "title": "예탁결제원까지 뚫렸다…증권업계서도 '연쇄 AI해킹'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:38",
+   "url": "https://www.hankyung.com/article/202612087076i"
   },
   {
    "id": "693cac354ca2",
@@ -413,6 +1009,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 16:34",
    "url": "https://zdnet.co.kr/view/?no=20261208162602"
+  },
+  {
+   "id": "ea437fceff18",
+   "cat": "경제",
+   "tags": [],
+   "title": "'이젠 고속철도 안 타요'…장거리 버스의 기막힌 대역전 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 16:34",
+   "url": "https://www.hankyung.com/article/202611135252i"
   },
   {
    "id": "7510b60bc61f",
