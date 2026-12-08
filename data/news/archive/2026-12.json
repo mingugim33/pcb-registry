@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 4622,
+ "count": 4630,
  "items": [
+  {
+   "id": "f4c20762813d",
+   "cat": "IT",
+   "tags": [
+    "신소재"
+   ],
+   "title": "코히어, 음성 인식 모델 트랜스크라이브 2 공개…기기용 나노도",
+   "desc": "[지디넷코리아]캐나다 토론토에 본사를 둔 기업용 AI 개발사 코히어가 현지 시각 12월 7일 음성 인식 모델 '코히어 트랜스크라이브 2'와 소형 모델 '나노'를 공개했다. 음성 인식은 사람이 말한 내용을 글로 바꾸는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 20:31",
+   "url": "https://zdnet.co.kr/view/?no=20261208203150"
+  },
+  {
+   "id": "35341aa9b9ec",
+   "cat": "IT",
+   "tags": [],
+   "title": "오픈AI, 총격 소송 기각 요청…\"챗GPT, 1,800번 넘게 거부\"",
+   "desc": "[지디넷코리아]테크크런치에 따르면, 오픈AI가 현지 시각 12월 7일 미국 연방법원에 캐나다 브리티시컬럼비아주 텀블러 리지 학교 총격 사건 피해자와 유족이 낸 소송들을 기각해 달라고 요청했다. 원고들은 오픈AI에 과…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 20:31",
+   "url": "https://zdnet.co.kr/view/?no=20261208203103"
+  },
   {
    "id": "b1991b88e750",
    "cat": "업무",
@@ -15,6 +37,16 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QQjhVb2RIcE80cThVX2RKRmJNc2tTOWh2aW1XUllNTHdXcXVJSlVkeW1HWHliNzVjQXNwX09uNHRMYm9TMkVYVVRvT2Njekx2V19kaXpn?oc=5"
   },
   {
+   "id": "effb8a662d1c",
+   "cat": "경제",
+   "tags": [],
+   "title": "세계 1·2위 클라우드에 칼빼든 EU…아마존과 MS '게이트키퍼'지정",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 20:21",
+   "url": "https://www.hankyung.com/article/202612087645i"
+  },
+  {
    "id": "f4716b77b6c5",
    "cat": "IT",
    "tags": [],
@@ -23,6 +55,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 20:10",
    "url": "https://zdnet.co.kr/view/?no=20261208201002"
+  },
+  {
+   "id": "fcac0fc9aea8",
+   "cat": "경제",
+   "tags": [],
+   "title": "정부 \"내년 국고채 219.8조 발행\"…상반기 55~60% 공급",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 20:04",
+   "url": "https://www.hankyung.com/article/202612087646i"
   },
   {
    "id": "ade9418c4728",
@@ -72,6 +114,48 @@
    "src": "DART 공시",
    "date": "2026-12-08 20:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208100003"
+  },
+  {
+   "id": "fbe9e2ec250c",
+   "cat": "경제",
+   "tags": [],
+   "title": "상속세가 주식 시가를 넘을 때, 무엇으로 낼 것인가? [가온의 패밀리오피스 리포트]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 20:00",
+   "url": "https://www.hankyung.com/article/202612074523i"
+  },
+  {
+   "id": "af8af620115c",
+   "cat": "증권",
+   "tags": [],
+   "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 20:00",
+   "url": "https://www.hankyung.com/article/2026120869486"
+  },
+  {
+   "id": "bb84b31aba54",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨황과 트럼프의 '대마불사' 게임…미중갈등에 끼인 韓 반도체 [워싱턴나우+]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-08 19:57",
+   "url": "https://www.hankyung.com/article/202612085362i"
+  },
+  {
+   "id": "878db363f333",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 정부 또 문 닫을 위기…트럼프 \"셧다운시 한국에도 영향\" [이상은의 워싱턴나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-08 19:56",
+   "url": "https://www.hankyung.com/article/202612086469i"
   },
   {
    "id": "081708e08832",
