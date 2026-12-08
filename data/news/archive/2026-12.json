@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 4699,
+ "count": 4704,
  "items": [
+  {
+   "id": "8cddc21aee00",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "03화 자동차 관세 유지와 미국 증설 발표 - 브런치",
+   "desc": "03화 자동차 관세 유지와 미국 증설 발표 브런치",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 07:05",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fRGhnQTdoQVV4djdnN3lsZWo5Y1lwT3M1akk2Nk83ZnBBZno0aEtuam0wRmR2MjZnSTJuUlFtNjJhUmV2WHc?oc=5"
+  },
   {
    "id": "533141fd7b90",
    "cat": "IT",
@@ -11,6 +23,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 07:00",
    "url": "https://zdnet.co.kr/view/?no=20261208164917"
+  },
+  {
+   "id": "fd281d5b56ce",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"명품 말고 달항아리·나전칠기 \"…유통가 점령한 '힙트래디션' [장서우의 하입:hype]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 07:00",
+   "url": "https://www.hankyung.com/article/202612086931i"
+  },
+  {
+   "id": "257ba7e9d4a4",
+   "cat": "경제",
+   "tags": [],
+   "title": "'청년들이 중소기업은 싫다는데 별수 있나요'…쏟아진 한숨",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 06:58",
+   "url": "https://www.hankyung.com/article/2026120978987"
   },
   {
    "id": "1bfc68fdfbaa",
@@ -33,6 +65,18 @@
    "url": "https://www.hankyung.com/article/202612097882i"
   },
   {
+   "id": "635e7ecde083",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황 해명 일주일 만에…美 검찰서 터진 또 다른 악재",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 06:31",
+   "url": "https://www.hankyung.com/article/2026120978597"
+  },
+  {
    "id": "b6dd28c75bf8",
    "cat": "증권",
    "tags": [],
@@ -51,6 +95,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 06:30",
    "url": "https://www.hankyung.com/article/2026120869886"
+  },
+  {
+   "id": "e13e0a35f844",
+   "cat": "국제",
+   "tags": [],
+   "title": "日, 공항 주변 높이 규제 완화…오사카·도쿄 초고층 개발 탄력받나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 06:24",
+   "url": "https://www.hankyung.com/article/202612097832i"
   },
   {
    "id": "0e5aa0adb7d5",
