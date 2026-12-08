@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-09 06:45",
+ "updated": "2026-12-09 07:00",
  "count": 4000,
  "items": [
+  {
+   "id": "533141fd7b90",
+   "cat": "IT",
+   "tags": [],
+   "title": "로봇 1000대 시대 병목 '데이터'…씨이랩, 디지털 트윈·합성데이터로 선점 나서",
+   "desc": "[지디넷코리아]정부가 피지컬 AI 육성에 속도를 내면서 로봇을 현장에 배치한 이후의 과제도 관심을 모으고 있다. 로봇이 스스로 움직이고 판단하려면 방대한 학습 데이터가 필요한데, 실제 산업 현장에서는 정작 중요한 사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 07:00",
+   "url": "https://zdnet.co.kr/view/?no=20261208164917"
+  },
+  {
+   "id": "1bfc68fdfbaa",
+   "cat": "IT",
+   "tags": [],
+   "title": "[K-제조 셧다운(하)] 제조 분야 침해 증가세...신속 복구 체계 갖춰야",
+   "desc": "[지디넷코리아]제조 공장이 사이버 공격으로 멈추는 사건이 국내외에서 잇따르고 있다. 공격받은 뒤 재가동까지 짧게는 하루, 길게는 한 달 넘게 걸렸다. 복구가 길어질수록 손실이 누적되고 협력사와 고객사로 피해가 번진다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 06:51",
+   "url": "https://zdnet.co.kr/view/?no=20261208163503"
+  },
   {
    "id": "d6d6f186943c",
    "cat": "증권",
@@ -117,6 +137,16 @@
    "url": "https://www.hankyung.com/article/202612037015i"
   },
   {
+   "id": "2eb6d6596310",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"놀러 갔다가 녹초 됐어요\"…인기 폭발한 축제에 쏟아진 불만 [트렌드시그널]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 06:00",
+   "url": "https://www.hankyung.com/article/202612087029g"
+  },
+  {
    "id": "c7f1bdd7b52a",
    "cat": "업무",
    "tags": [
@@ -127,6 +157,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 05:59",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FTDctM0liTVZETEVWdFRUUVRhVEFCQ3N0cGtUdHdySEtSVE5SZ2szQ01tcjRSNUs0SWRicVBwUDZoUVNLemwxbm9OZ0dvU0hnbW11dkpVeTBwU2ZTX2NHdHowMUM5cm1LbDJhbQ?oc=5"
+  },
+  {
+   "id": "488b726c504f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "캐나다 | 21일 자정 데드라인... 美 관세 폭탄 막아라, 워싱턴서 '끝장 협상' - 밴쿠버 중앙일보",
+   "desc": "캐나다 | 21일 자정 데드라인... 美 관세 폭탄 막아라, 워싱턴서 '끝장 협상' 밴쿠버 중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 03:55",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcDJSeHRMV3NVR2hHbzFYb2FZRktoUXVhWWhGMGFJRi1zcGNFeXNhcmZHQzY4RlVNbTFyTmcyWmpMR0Z1d05QTGZ2NWZ1NjE3ZEdDdlppNTlXUEVNNE9LMlpXaXVqYWFZdldJZ3ZFbUpDdm8yb1NTYnNrMTNnXzhMT0dB?oc=5"
   },
   {
    "id": "e84603021ae0",
@@ -42558,50 +42600,6 @@
    "src": "전자신문",
    "date": "2026-12-02 18:22",
    "url": "https://www.etnews.com/20261202000515"
-  },
-  {
-   "id": "a3ff0d307f80",
-   "cat": "경제",
-   "title": "정부, 與 '65세 정년' 법안 \"존중\"…부총리 단장 범정부 추진단 구성키로",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 18:21",
-   "url": "https://www.hankyung.com/article/2026120255417",
-   "tags": []
-  },
-  {
-   "id": "f0816d9e01ac",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中 수출통제, 국내 부품사엔 기회…감속기 등 핵심기술 국산화 시급 [2026 미래 로봇 리더스 포럼] - 파이낸셜뉴스",
-   "desc": "中 수출통제, 국내 부품사엔 기회…감속기 등 핵심기술 국산화 시급 [2026 미래 로봇 리더스 포럼] 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 18:21",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaQTNfcTNCem1hZVFlLVVTUjlLdVlTWDNwbXpreUlBSkloLVZrZk91OFZyOEd4U1BFQ1NtR2VOb3BNdzBibnNxVkllUTBqUHVRdko2WG5UVEpxdw?oc=5"
-  },
-  {
-   "id": "7210127893fb",
-   "cat": "IT",
-   "title": "위세아이텍, 대구교통공사와 AI 기반 도시철도 운영 최적화 추진",
-   "desc": "[지디넷코리아]위세아이텍이 인공지능(AI)을 활용해 도시철도 운행계획을 최적화하는 기술 개발에 나선다. 실제 열차 운행 데이터를 분석해 지연과 운행 경합 가능성을 사전에 파악하고 효율적인 열차 운영 방안을 마련하는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 18:19",
-   "url": "https://zdnet.co.kr/view/?no=20261202181846",
-   "tags": []
-  },
-  {
-   "id": "2b4f4818b2de",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “한중일서 생산하면 막대한 관세” - 부산일보",
-   "desc": "트럼프 “한중일서 생산하면 막대한 관세” 부산일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 18:18",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rMnlzWGRkRzNvVUlZT1dlWlhHMW5PeFBodUdmci1QY1pfMThUWEF0dFlMRkZGZG4xYUxHamFFX0k5YWZXSk9TbGlPS21GYlZUVmxVbW1XazdwSzhXWDN6eENycWxpVm0xeGF5M2dpdE9UazJTT3luSGllUQ?oc=5"
   }
  ]
 }
