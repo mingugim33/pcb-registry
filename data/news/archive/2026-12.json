@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 4153,
+ "count": 4162,
  "items": [
+  {
+   "id": "528edb726e22",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"더 떨어졌네? 지금이 기회\"…초고수들 '줍줍' 나선 종목",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 12:06",
+   "url": "https://www.hankyung.com/article/202612086425i"
+  },
   {
    "id": "1e7bc49c31f9",
    "cat": "IT",
@@ -35,6 +45,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261208114544"
   },
   {
+   "id": "5127e83b7e75",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 11:43",
+   "url": "https://www.hankyung.com/article/2026120863436"
+  },
+  {
+   "id": "1939d6c051fa",
+   "cat": "증권",
+   "tags": [],
+   "title": "서학 초고수들, 칩 상승·하락 양방향 베팅…마이크론·엔비디아 지속 매수",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 11:43",
+   "url": "https://www.hankyung.com/article/202612086202i"
+  },
+  {
    "id": "d40cb4a522a7",
    "cat": "IT",
    "tags": [
@@ -45,6 +75,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 11:39",
    "url": "https://zdnet.co.kr/view/?no=20261208113855"
+  },
+  {
+   "id": "f247ec38d96b",
+   "cat": "연예",
+   "tags": [],
+   "title": "'흑백요리사3' 내년 1월 5일 공개",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-08 11:39",
+   "url": "https://www.hankyung.com/article/202612086332H"
   },
   {
    "id": "bfbda34b00ab",
@@ -67,6 +107,28 @@
    "src": "DART 공시",
    "date": "2026-12-08 11:37",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900198"
+  },
+  {
+   "id": "51b84fd29255",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오전시황] 코스피, 낙폭 축소해 5200선 회복...지주·철강·금융株 강세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 11:37",
+   "url": "https://www.hankyung.com/article/202612086272i"
+  },
+  {
+   "id": "cb66d2f6ab7a",
+   "cat": "연예",
+   "tags": [],
+   "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-08 11:35",
+   "url": "https://www.hankyung.com/article/202612086304H"
   },
   {
    "id": "a4e54a270780",
@@ -121,6 +183,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 11:26",
    "url": "https://zdnet.co.kr/view/?no=20261208112607"
+  },
+  {
+   "id": "528aa2beaf83",
+   "cat": "경제",
+   "tags": [],
+   "title": "[하워드 막스 메모] \"일반인의 시선으로 바라본 AI\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 11:22",
+   "url": "https://www.hankyung.com/article/202612074842i"
+  },
+  {
+   "id": "db3aba4cb865",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"내 주식 모처럼 빨간불인데\"…증권가 경고 나선 까닭 [종목+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 11:22",
+   "url": "https://www.hankyung.com/article/2026120862956"
   },
   {
    "id": "4de3f9b875e4",
@@ -403,6 +485,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 11:00",
    "url": "https://zdnet.co.kr/view/?no=20261208110059"
+  },
+  {
+   "id": "62d9d0d6a1b0",
+   "cat": "일반",
+   "tags": [],
+   "title": "R&D 비중 OECD 2위·삼극특허 3위…생산성은 여전히 '평균 이하'",
+   "desc": "한국이 경제협력개발기구(OECD)에 가입한 지 30년 만에 연구개발(R&D)과 특허 등 혁신 지표에서 최상위권으로 올라섰지만, 노동생산성은 여전히 OECD 평균에 못 미치는 것으로 나타났다. 대한상공회의소는 8일 '…",
+   "src": "전자신문",
+   "date": "2026-12-08 11:00",
+   "url": "https://www.etnews.com/20261208000135"
   },
   {
    "id": "8702bd6ffa84",

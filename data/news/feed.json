@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-08 12:00",
+ "updated": "2026-12-08 12:15",
  "count": 4000,
  "items": [
+  {
+   "id": "528edb726e22",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"더 떨어졌네? 지금이 기회\"…초고수들 '줍줍' 나선 종목",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 12:06",
+   "url": "https://www.hankyung.com/article/202612086425i"
+  },
   {
    "id": "1e7bc49c31f9",
    "cat": "IT",
@@ -35,6 +45,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261208114544"
   },
   {
+   "id": "5127e83b7e75",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 2%대 하락 딛고 상승 전환…코스닥도 오름세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 11:43",
+   "url": "https://www.hankyung.com/article/2026120863436"
+  },
+  {
+   "id": "1939d6c051fa",
+   "cat": "증권",
+   "tags": [],
+   "title": "서학 초고수들, 칩 상승·하락 양방향 베팅…마이크론·엔비디아 지속 매수",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 11:43",
+   "url": "https://www.hankyung.com/article/202612086202i"
+  },
+  {
    "id": "d40cb4a522a7",
    "cat": "IT",
    "tags": [
@@ -45,6 +75,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 11:39",
    "url": "https://zdnet.co.kr/view/?no=20261208113855"
+  },
+  {
+   "id": "f247ec38d96b",
+   "cat": "연예",
+   "tags": [],
+   "title": "'흑백요리사3' 내년 1월 5일 공개",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-08 11:39",
+   "url": "https://www.hankyung.com/article/202612086332H"
   },
   {
    "id": "bfbda34b00ab",
@@ -67,6 +107,28 @@
    "src": "DART 공시",
    "date": "2026-12-08 11:37",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900198"
+  },
+  {
+   "id": "51b84fd29255",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오전시황] 코스피, 낙폭 축소해 5200선 회복...지주·철강·금융株 강세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 11:37",
+   "url": "https://www.hankyung.com/article/202612086272i"
+  },
+  {
+   "id": "cb66d2f6ab7a",
+   "cat": "연예",
+   "tags": [],
+   "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-08 11:35",
+   "url": "https://www.hankyung.com/article/202612086304H"
   },
   {
    "id": "a4e54a270780",
@@ -121,6 +183,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 11:26",
    "url": "https://zdnet.co.kr/view/?no=20261208112607"
+  },
+  {
+   "id": "528aa2beaf83",
+   "cat": "경제",
+   "tags": [],
+   "title": "[하워드 막스 메모] \"일반인의 시선으로 바라본 AI\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 11:22",
+   "url": "https://www.hankyung.com/article/202612074842i"
+  },
+  {
+   "id": "db3aba4cb865",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"내 주식 모처럼 빨간불인데\"…증권가 경고 나선 까닭 [종목+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 11:22",
+   "url": "https://www.hankyung.com/article/2026120862956"
   },
   {
    "id": "4de3f9b875e4",
@@ -405,6 +487,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208110059"
   },
   {
+   "id": "62d9d0d6a1b0",
+   "cat": "일반",
+   "tags": [],
+   "title": "R&D 비중 OECD 2위·삼극특허 3위…생산성은 여전히 '평균 이하'",
+   "desc": "한국이 경제협력개발기구(OECD)에 가입한 지 30년 만에 연구개발(R&D)과 특허 등 혁신 지표에서 최상위권으로 올라섰지만, 노동생산성은 여전히 OECD 평균에 못 미치는 것으로 나타났다. 대한상공회의소는 8일 '…",
+   "src": "전자신문",
+   "date": "2026-12-08 11:00",
+   "url": "https://www.etnews.com/20261208000135"
+  },
+  {
    "id": "8702bd6ffa84",
    "cat": "IT",
    "tags": [],
@@ -506,7 +598,7 @@
    "id": "3ce3af16dae5",
    "cat": "증권",
    "tags": [],
-   "title": "“D램 가격 1년 내 정점”…번스타인, 메모리 5社 목표가 줄하향",
+   "title": "\"D램 가격 1년 내 정점\"…번스타인, 메모리 5社 목표가 줄하향",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-08 10:45",
@@ -42328,107 +42420,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-02 05:33",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54cUhMUU4ycmt6Z1Ayb29Cb2pIaWxYYWozOHBWZlZOZUFzQ3JuSlpXSHhVWGZSSl9XT1o5T1QybDNXN2RXcXpiaEZmNldsM0cwSWxzci10ZF9PUQ?oc=5"
-  },
-  {
-   "id": "65978d5a8ce5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 관세 없는 미국은 이전 40년간 그랬듯 웃음거리 - SBS Biz",
-   "desc": "트럼프 관세 없는 미국은 이전 40년간 그랬듯 웃음거리 SBS Biz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 05:32",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNmNiUTNsN0VOYlU1MFhLYkNOQmtDV2ZpemdnbUR2NnNSUlVSREFWeVcySHFPRk9TTlRHTjhRaUpmTy0zTTUtVllpaGdtaXdDbjVj0gFYQVVfeXFMT19FQlNxYU94cnVUdnlHTENMVF9kSHNpSnhBR19zWHJkRkRJcDExdkJtNDlfcHI5YUNLYmZ4TUQyazBfb2xKc1NULTZ6b193WXFBNmEwd2ViNA?oc=5"
-  },
-  {
-   "id": "e67a3d415ddb",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국, 4족보행 로봇 수출 통제...한국, 중국 대체 공급처로 부상하나 - 로봇신문",
-   "desc": "중국, 4족보행 로봇 수출 통제...한국, 중국 대체 공급처로 부상하나 로봇신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 05:23",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNWkprZkptLTl5eWppTWJPdmZCOXdmUnR5Q1BRbFQwa2MtSFpMTTdtYjcxbV9fOVVvSEFPMUt6VldtZEFCQVQ2ZFVaZ1dBOC0yMmE0Smg4VmFjU1RmTmxZMmluSWpHT3Q1SWRQLQ?oc=5"
-  },
-  {
-   "id": "f390a206f1dc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"관세 없인 美 웃음거리…한중일서 생산시 엄청난 관세\" - 조세금융신문",
-   "desc": "트럼프 \"관세 없인 美 웃음거리…한중일서 생산시 엄청난 관세\" 조세금융신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 05:04",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Bdl9wVktrZFFpRDZ1aEoxUmFKNDl6c2FJT3F5T051NXk2dG5ic2xlMG93dlNXSkVkczd6dXQyTGFzTml0ckhTekQ0TGlmN2dBekxOWFplT3pOYXRIUWVIOFV5QQ?oc=5"
-  },
-  {
-   "id": "73a7d5b9f39a",
-   "cat": "IT",
-   "title": "아마존 \"차세대 AI칩 성능 10배로\"…긴 개발 주기는 숙제",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 05:01",
-   "url": "https://www.hankyung.com/article/202612023107i",
-   "tags": []
-  },
-  {
-   "id": "711094ff3f84",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"관세 없인 美 웃음거리…한중일서 생산시 엄청난 관세\" - 연합뉴스",
-   "desc": "트럼프 \"관세 없인 美 웃음거리…한중일서 생산시 엄청난 관세\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 04:58",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qdFV3eHRLaWtIUGJTeE1paXZQUjR4eUhvTTB0YTU5UHVXRzNkN3VKS2YwR29KR0xFbEpJdHpjSTFrOWJ3VGxWdThFLUR2WXpPRmx6T0RNcHN3U2PSAWBBVV95cUxQMVBYZzVFNURvZEpJd3E2Z2pPb1c4RGF5bks2blpNeDd6MFhTSUhtRFhYcU9OcC1OV1ZsbjVRNldONzlHZzhET3NhS3UtR1NhRzZoU1RQR2lfQmpLNm94SHg?oc=5"
-  },
-  {
-   "id": "3d47b00ace80",
-   "cat": "국제",
-   "title": "탈엔비디아 추진하던 AWS \"엔비디아 GPU 200만개 더 들인다\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 04:48",
-   "url": "https://www.hankyung.com/article/202612023105i"
-  },
-  {
-   "id": "b5d83fae836d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"한국·일본서 제품 만들면 막대한 관세\" - YTN",
-   "desc": "트럼프 \"한국·일본서 제품 만들면 막대한 관세\" YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 03:18",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jWmM2eVRYZXRNbU9nZ2kwcHpFMjRVR1pDczlYWVZVYzY3RnNfckxmY1JOUW9KNEFzVFdvSlE0N192TmhhZjA2TXZXOTNUOXFVMlE2WWZjd2F3UFJOTHc?oc=5"
-  },
-  {
-   "id": "e5fb81837c53",
-   "cat": "IT",
-   "title": "'AI 백화점' 아마존의 승부수…中 저가 AI모델 대체할 '에르고' 출시",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 03:02",
-   "url": "https://www.hankyung.com/article/202612023098i",
-   "tags": []
-  },
-  {
-   "id": "b4dfd3269fb1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "프리랜드 전 캐나다 부총리, 정권교체 후에도 트럼프 관세 고착 경고 - 글로벌이코노믹",
-   "desc": "프리랜드 전 캐나다 부총리, 정권교체 후에도 트럼프 관세 고착 경고 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 01:00",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0R4bnE4dE1xN01WTkp2YUlvb3cxXzh0YkpfaUZ0OUdwZXhIU01NU3NqYmhBTGJTT1ZPZUNVd2lzSVpfQmJYOGNSWk5hWGFBSzZuOEFjZUNaOTM0U284dHl4Z05pUjFoenlkZ1Y4ZlR1NHJvNXZ4cVR4TktHRWg0NG1ycVoxUQ?oc=5"
   }
  ]
 }
