@@ -1,7 +1,259 @@
 {
  "month": "2026-12",
- "count": 4109,
+ "count": 4140,
  "items": [
+  {
+   "id": "a4e54a270780",
+   "cat": "IT",
+   "tags": [],
+   "title": "버티고우 게임즈, '스페셜포스2: S.K.I.L.L.' 국내 정식 서비스",
+   "desc": "[지디넷코리아]버티고우 게임즈가 원작 주요 개발진과 함께 신작 FPS '스페셜포스2: S.K.I.L.L.'의 국내 서비스를 시작한다.버티고우 게임즈는 게임 플랫폼 파파야플레이에서 '스페셜포스2: S.K.I.L.L.'…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:30",
+   "url": "https://zdnet.co.kr/view/?no=20261208111310"
+  },
+  {
+   "id": "8c91b49437d2",
+   "cat": "IT",
+   "tags": [],
+   "title": "건국대 2027 편입 경쟁률 30.18 대 1…402명 모집에 1만2131명 지원",
+   "desc": "[지디넷코리아]건국대학교는 2027학년도 편입학 모집 원서접수 마감 결과, 402명 모집에 총 1만 2131명이 지원해 최종 30.18 대 1의 경쟁률을 나타냈다고 밝혔다.지원 전형별로 특성화고졸재직자가 10명 모집…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:26",
+   "url": "https://zdnet.co.kr/view/?no=20261208112607"
+  },
+  {
+   "id": "4de3f9b875e4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)케이피항공산업 - 주요사항보고서(무상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 11:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000082"
+  },
+  {
+   "id": "ed109f6faddc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)케이피항공산업 - 주권매매거래정지 (무상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 11:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900201"
+  },
+  {
+   "id": "2d6f354b6f0f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)WISCOM - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 11:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000081"
+  },
+  {
+   "id": "06eea0da5fb3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"中, 세계 제조업 30% 장악\"…관세 등 급제동시 '경제위기' 경고 - 아시아경제",
+   "desc": "\"中, 세계 제조업 30% 장악\"…관세 등 급제동시 '경제위기' 경고 아시아경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 11:19",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02bFNQX3ZrZmQ2d0JyMjFLbGtBdXBfRmZuUVVMd2dVRVJST3hleDdnWVItZHJkTGZXZjBXajFUWkFjMllCYU42a1A5UlFYUFlweWpsUERaVHRvTWdNTkpVMw?oc=5"
+  },
+  {
+   "id": "72f7084357a9",
+   "cat": "IT",
+   "tags": [],
+   "title": "코오롱티슈진, '이레사'처럼 부활할까…바이오마커서 돌파구 발견",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 11:18",
+   "url": "https://www.hankyung.com/article/202612086216i"
+  },
+  {
+   "id": "142eeee3b088",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 직원까지 가담해 AI 서버 中 밀수출… '美 수출 통제' 또 뚫렸다 - 더퍼블릭",
+   "desc": "엔비디아, 직원까지 가담해 AI 서버 中 밀수출… '美 수출 통제' 또 뚫렸다 더퍼블릭",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 11:15",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CSGFCV2M1RS1raThhcmRRYlpRSW1KM3N1aGZUNUVvTmNwS0VITnBKWWRsWkxnLVY0T3dmby1GbG1Wd2RwRnR2bHhTdUpOOU1TOWFQZzUwckxCN1RnTC13cS1ORVg0dmFUTllr0gFvQVVfeXFMTnR6UzlKcG9ZUzI1aXJpeV9rWFF3YVhkRWVxOWwySFdocTJkTWRoc0ZDaXNtc1p2ZEg0NnliWmZULVB3bnNVQ1RqbkhIX1R1S1JjMnItczltSkR4VzhRcm9RSXpxYW1UaTFrYU5tbTh3?oc=5"
+  },
+  {
+   "id": "9ec5f6009168",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 “최대 300% 관세” 압박에 K-반도체 딜레마…삼성·SK, 대미 추가 투자 셈법 복잡 - 더퍼블릭",
+   "desc": "美 “최대 300% 관세” 압박에 K-반도체 딜레마…삼성·SK, 대미 추가 투자 셈법 복잡 더퍼블릭",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 11:15",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yb0JyalMtQ3JPRzU3N2xUb2V2dmFISVZfU05VQi1NUFRTemNGaExHTlBVVVJsMU1sUUVGQVYtTVR0VC12TjI1TU9FVWJ1eGFXS2FCcDhmNkJWVGFQdk1wZVFPclRtdUhZV0ZN0gFvQVVfeXFMUGJ6SzlQZnlaci1MVWlUSmJ2QjJGX1E5WEp4TVE3NG9RVlZVQ21lSHNYc09WWEtwUlFZbmlCY2x0VmpieVlTWXE2VW53WGRfU1NNOW1jS2w1VDVuNlpTcUI4NkRIaXozX3dxQmxGWHdZ?oc=5"
+  },
+  {
+   "id": "f02420a85682",
+   "cat": "IT",
+   "tags": [],
+   "title": "국악계 성폭력에 산하기관 성비위까지…문체부 관리·감독은",
+   "desc": "[지디넷코리아]국악계에서 성폭력 사건과 의혹이 잇따라 불거지면서 주무부처인 문화체육관광부의 관리·감독 체계가 도마 위에 올랐다. 문체부 본부와 산하기관에서도 성비위가 반복적으로 발생한 것으로 나타나면서 문화예술계 전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:12",
+   "url": "https://zdnet.co.kr/view/?no=20261208095104"
+  },
+  {
+   "id": "80382916a08f",
+   "cat": "IT",
+   "tags": [],
+   "title": "양자컴퓨터發 보안 위협…국내 가상자산 거래소, 양자내성암호 도입 모색",
+   "desc": "[지디넷코리아]인공지능(AI)과 양자컴퓨팅 기술 발전으로 가상자산 암호체계가 무력화될 수 있다는 우려가 커지면서 국내외 가상자산 거래소가 보안 강화에 나섰다. 국내 거래소는 양자내성암호(PQC) 기술 도입을 추진하고…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:12",
+   "url": "https://zdnet.co.kr/view/?no=20261208104521"
+  },
+  {
+   "id": "545743c55b7c",
+   "cat": "IT",
+   "tags": [],
+   "title": "금융사 앱을 열지 않는다…687조원 흔드는 'AI발 머니무브'",
+   "desc": "[지디넷코리아]인공지능(AI)이 단순 질의응답을 넘어 이용자의 의도를 파악하고 실제 금융거래까지 실행하는 ‘에이전틱 금융(Agentic Finance)’ 시대가 열리고 있다. 관련업계서는 에이전틱 금융은 현재 금융…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:10",
+   "url": "https://zdnet.co.kr/view/?no=20261208081807"
+  },
+  {
+   "id": "96ffeeb6caba",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 에이전트 바꿔도 정보 그대로…엔비디아·오픈AI·MS 맞손",
+   "desc": "[지디넷코리아]엔비디아와 오픈AI, 마이크로소프트(MS)가 서로 다른 인공지능(AI) 에이전트 간 호환성을 확보하기 위해 손을 잡았다. 이용자가 AI 서비스를 바꾸더라도 기존에 축적한 업무 정보와 작업 내역을 활용할…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:10",
+   "url": "https://zdnet.co.kr/view/?no=20261208072501"
+  },
+  {
+   "id": "e508900fd19c",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국후지필름BI, AI•클라우드 탑재한 차세대 A3 컬러 복합기 '아페오스 C7072 시리즈' 출시",
+   "desc": "[지디넷코리아] 문서 출력•관리를 넘어 데이터 활용 인프라로… AI 시대 복합기의 새로운 역할 제시 후지필름BI의 독자 AI 기술 '레일리 비즈니스' 적용… 기업의 AI 활용을 위한 데이터 기반 구축 지원 업계 최고…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:10",
+   "url": "https://zdnet.co.kr/view/?no=20261208111002"
+  },
+  {
+   "id": "0606166cb43c",
+   "cat": "IT",
+   "tags": [],
+   "title": "[AI 고속도로] 자금난에 전력·인허가도 발목…네오클라우드 투자 전망 40%↓",
+   "desc": "[지디넷코리아]글로벌 네오클라우드 기업들의 인공지능(AI) 인프라 투자 확대 속도가 둔화될 것이라는 전망이 나왔다. 데이터센터 구축에 필요한 자금 조달과 전력 확보, 인허가 등에 어려움이 커지면서 오는 2030년까지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:09",
+   "url": "https://zdnet.co.kr/view/?no=20261208080404"
+  },
+  {
+   "id": "b50e021a24c9",
+   "cat": "IT",
+   "tags": [],
+   "title": "코히어, 음성인식 AI 경쟁 가세…한국어 등 14개 언어 지원",
+   "desc": "[지디넷코리아]캐나다 인공지능(AI) 기업 코히어가 한국어를 비롯한 14개 언어를 지원하는 음성인식 AI 모델을 공개했다. 소음이 섞인 녹음이나 여러 언어를 혼용하는 대화에서도 음성인식 정확도를 높이고 개인 컴퓨터와…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:09",
+   "url": "https://zdnet.co.kr/view/?no=20261208081911"
+  },
+  {
+   "id": "3dfd5f96a7db",
+   "cat": "IT",
+   "tags": [],
+   "title": "세라젬 이승현 상무, '제63회 무역의 날' 대통령표창 수상",
+   "desc": "[지디넷코리아]세라젬의 핵심 제품군인 척추 관리 의료기기 ‘마스터 V 컬렉션’의 사업 전략과 체험 중심 유통망 혁신을 이끈 이승현 상무가 국가 수출 확대에 기여한 공로로 정부포상을 받았다.세라은 서울 삼성동 코엑스에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:09",
+   "url": "https://zdnet.co.kr/view/?no=20261208110355"
+  },
+  {
+   "id": "f1b309ed027d",
+   "cat": "업무",
+   "tags": [],
+   "title": "구글, 제미나이 코딩 모델 API 가격 2배 인상…개발자 비용 부담 가중",
+   "desc": "[지디넷코리아]구글이 제미나이 일부 모델 애플리케이션 프로그래밍 인터페이스(API) 이용료를 두 배로 인상했다. 제미나이 4 카본과 아르곤 출시 당시 제공한 한시적 50% 할인 혜택이 종료된 데 따른 것이다.8일 더…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:09",
+   "url": "https://zdnet.co.kr/view/?no=20261208083056"
+  },
+  {
+   "id": "301db392f7eb",
+   "cat": "IT",
+   "tags": [],
+   "title": "플레이위드코리아 \"로한 원, 원작의 재미는 그대로, 시작은 더 가볍게\"",
+   "desc": "[지디넷코리아]사냥으로 장비를 갖추고 그 장비로 필드에서 맞붙는 재미는 ‘로한 원’에서도 이어진다. 플레이위드코리아는 '로한 원'의 레벨과 장비 체계를 단순화해 신규·복귀 이용자의 성장 부담을 줄이고, 지역별로 나뉘…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:09",
+   "url": "https://zdnet.co.kr/view/?no=20261208102859"
+  },
+  {
+   "id": "2f3b12b6fcd7",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국게임산업협회·게임문화재단, 보호자 게임리터러시 교육 영상 공개",
+   "desc": "[지디넷코리아]한국게임산업협회와 게임문화재단이 보호자가 자녀가 즐기는 게임을 직접 체험하고 이를 대화의 소재로 삼는 과정을 영상에 담았다.한국게임산업협회는 게임문화재단과 함께 기획·제작한 ‘보호자 게임리터러시 교육’…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:07",
+   "url": "https://zdnet.co.kr/view/?no=20261208110721"
+  },
+  {
+   "id": "e9e86530c696",
+   "cat": "IT",
+   "tags": [],
+   "title": "씽크포비엘, 중국과 AI 신뢰성 기술 협력 확대",
+   "desc": "[지디넷코리아]중국 기업과 연구기관이 국내 인공지능(AI) 신뢰성 기업인 씽크포비엘에 잇따라 기술 협력을 제안했다.씽크포비엘은 지난 3~4일 중국 선전에서 열린 '2026 AI+연구개발 디지털 서밋(AiDD)'에 참…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:07",
+   "url": "https://zdnet.co.kr/view/?no=20261208110650"
+  },
+  {
+   "id": "6be91aa976e3",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"2030년이면 개발자 필요없다?\"…30만뷰 터진 영상",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 11:07",
+   "url": "https://www.hankyung.com/article/202612075139g"
+  },
+  {
+   "id": "28ad322a2ec7",
+   "cat": "업무",
+   "tags": [],
+   "title": "고사 위기 韓 SiC·GaN 생태계…중국 등 '해외 종속' 우려",
+   "desc": "[지디넷코리아]국내 SiC(탄화규소)·GaN(질화갈륨) 등 차세대 전력반도체 생태계가 크게 약화될 것이라는 우려가 나온다. 삼성전자를 비롯한 주요 반도체 기업들이 시장 진입 속도를 크게 늦추고 있어서다.삼성전자에서는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:06",
+   "url": "https://zdnet.co.kr/view/?no=20261208093126"
+  },
+  {
+   "id": "6e7db89371c1",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"일하는 피지컬 AI 공개\"…마음AI, 'CES 2027'서 6개 산업 사례 소개",
+   "desc": "[지디넷코리아]풀스택 피지컬 AI기업 마음AI(대표 유태준)가 내년 1월 6일부터 9일까지(현지시각) 미국 라스베이거스에서 열리는 ‘CES 2027’에 참가한다. 실제 산업 현장에서 작동하는 피지컬 AI 기술과 적용…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:05",
+   "url": "https://zdnet.co.kr/view/?no=20261208110547"
+  },
   {
    "id": "bc0e6a367c74",
    "cat": "경제",
@@ -21,6 +273,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-08 11:01",
    "url": "https://www.hankyung.com/article/202612086122H"
+  },
+  {
+   "id": "af28d2f6989f",
+   "cat": "IT",
+   "tags": [],
+   "title": "블리자드, 차기 블리즈컨 2028년 11월 개최",
+   "desc": "[지디넷코리아]블리자드 엔터테인먼트가 차기 블리즈컨을 2028년 미국 애너하임에서 연다. 내년 상반기에는 개발진이 직접 진행하는 쇼케이스를 통해 게임별 신작 소식과 업데이트를 소개한다.블리자드는 연말 메시지를 통해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 11:00",
+   "url": "https://zdnet.co.kr/view/?no=20261208110059"
   },
   {
    "id": "8702bd6ffa84",
@@ -59,6 +321,16 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Jc25CNHlnVTJ6TFo0WE1lWlNXbXhiTW95aUJTaDFSVTRxclBSVi1qcF8tMDFWbzh4S19KZEs0OHZYSmVMaE5lSENJZ25lUG9JREVTX25B?oc=5"
   },
   {
+   "id": "ace1c30b3997",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"딸, 이것 좀 해줘\" 엄마 심부름도 끝?…'AI 신세계' 열린다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 10:52",
+   "url": "https://www.hankyung.com/article/202612086141g"
+  },
+  {
    "id": "5266fa2958b0",
    "cat": "IT",
    "tags": [],
@@ -67,6 +339,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 10:51",
    "url": "https://zdnet.co.kr/view/?no=20261208085408"
+  },
+  {
+   "id": "52ef22920ca9",
+   "cat": "사회",
+   "tags": [],
+   "title": "김수현 소속사 '쿠쿠에 모델료 8.7억 지급' 판결…양측 항소",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 10:51",
+   "url": "https://www.hankyung.com/article/2026120860597"
   },
   {
    "id": "38ca11c14511",
@@ -131,6 +413,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261207172323"
   },
   {
+   "id": "92d2149c3967",
+   "cat": "IT",
+   "tags": [],
+   "title": "254조 호주 의료시장 뚫었다…씨어스 심전도 패치 허가",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 10:31",
+   "url": "https://www.hankyung.com/article/202612086025i"
+  },
+  {
    "id": "1d42558262ae",
    "cat": "IT",
    "tags": [],
@@ -183,6 +475,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208101252"
   },
   {
+   "id": "7091e931ad3b",
+   "cat": "IT",
+   "tags": [],
+   "title": "하이닉스보다 여기가 더 좋다고?…'꿈의 직장' 1위 뒤집혔다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 10:28",
+   "url": "https://www.hankyung.com/article/202612086093g"
+  },
+  {
    "id": "1e98c196797d",
    "cat": "IT",
    "tags": [],
@@ -211,6 +513,16 @@
    "src": "전자신문",
    "date": "2026-12-08 10:25",
    "url": "https://www.etnews.com/20261208000171"
+  },
+  {
+   "id": "ae30e6fdad98",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 법무부 \"촉법소년 연령 13세로…형법·소년법 신속 개정\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 10:24",
+   "url": "https://www.hankyung.com/article/2026120860817"
   },
   {
    "id": "f118a587dff6",
@@ -643,6 +955,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 09:48",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90YWc3STJ0QVZEeXlRRW54SHVGa29VRmRFMmc2eWFyVDVQcGZ1X2pCOXI1elNDNUtkMnV2Z0xvMV80VlE3aVBNTWVPRUhIVXZ1dVlxYnk4VDZGUWlRbGc?oc=5"
+  },
+  {
+   "id": "2dd839e218d8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "기아, 현대차 이어 美 워싱턴 로비 '총력전'…차량 보안·트럼프 관세 파고 정조준 - 더구루",
+   "desc": "기아, 현대차 이어 美 워싱턴 로비 '총력전'…차량 보안·트럼프 관세 파고 정조준 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:48",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZXzFqSEJhTm1qVUlmUlZ0SmF3YW5wWHVfN25rWE43dHZNQTFVaEJ2eXQ1d2JWVFBlNlJDQUN0MWxUc3Y3NFpDYkExSlFqamM5Y3pEV3ExZk1rbE8wT0RIcHFESQ?oc=5"
   },
   {
    "id": "5206254636ba",
