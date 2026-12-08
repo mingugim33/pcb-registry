@@ -1,7 +1,161 @@
 {
  "month": "2026-12",
- "count": 4199,
+ "count": 4213,
  "items": [
+  {
+   "id": "4bcee4bba74f",
+   "cat": "IT",
+   "tags": [],
+   "title": "인텔리안테크, ‘6G 비전 페스트 2026’서 저궤도 위성통신 장비 전시",
+   "desc": "[지디넷코리아]인텔리안테크놀로지스가 위성과 지상망을 잇는 게이트웨이 안테나부터 항공기·무인기용 단말까지 저궤도 위성통신 장비를 선보인다. 해상·항공·기업·방산용 단말을 공급해 온 인텔리안테크는 위성통신 인프라 전반으…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:56",
+   "url": "https://zdnet.co.kr/view/?no=20261208135641"
+  },
+  {
+   "id": "6b850221e825",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)아이브이쥐 - [기재정정]회사합병결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 13:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000148"
+  },
+  {
+   "id": "941e082149e2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)카카오인베스트먼트 - [기재정정]회사합병결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 13:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000146"
+  },
+  {
+   "id": "0a619936cc5d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)팬엔터테인먼트 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 13:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900278"
+  },
+  {
+   "id": "f04556c2b41f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유아이엘 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 13:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000134"
+  },
+  {
+   "id": "835bf0585099",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)카카오인베스트먼트 - [기재정정]회사합병결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 13:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000143"
+  },
+  {
+   "id": "6e6eb25fb8c4",
+   "cat": "IT",
+   "tags": [],
+   "title": "최대 6000m 잠수하는 中 수중로봇…\"1000번째 잠수 성공\"",
+   "desc": "[지디넷코리아]중국이 자체 개발한 원격조종 수중로봇(ROV) 하이마(Haima)가 1000번째 잠수에 성공하며 중국 심해 탐사 역사에 새로운 이정표를 세웠다.과학기술매체 인터레스팅엔지니어링은 중국 지질조사국을 인용해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:50",
+   "url": "https://zdnet.co.kr/view/?no=20261208105236"
+  },
+  {
+   "id": "b27405464b67",
+   "cat": "IT",
+   "tags": [],
+   "title": "K-OSSC, EU 사이버복원력법 한국어 실무 가이드 발간",
+   "desc": "[지디넷코리아]한국오픈소스보안커뮤니티(K-OSSC)가 유럽연합(EU) 사이버 복원력법(CRA)의 한국어 실무 가이드를 발간하고 주한EU대표부에 이를 전달했다.K-OSSC는 4일 서울 중구 서울스퀘어를 방문해 EU대표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:49",
+   "url": "https://zdnet.co.kr/view/?no=20261204115427"
+  },
+  {
+   "id": "63b173873bb1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘트럼프 타워’로 환심 사기?…베트남의 관세 협상 승부수 - Chosunbiz",
+   "desc": "‘트럼프 타워’로 환심 사기?…베트남의 관세 협상 승부수 Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 13:49",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkduWm4tWmljRjc1Q0hlU0N4RklzZzJzdlVVQjk3d1NGMUg4SE0tR0JTLXFJV3ltZlhpOEVQc2U2emcwenFuUVZYNlAzT3FfSmY3d1Z5dFl3YnBPNHhDTGl4Z0diNGVSZWM2X3BKUGNsd3JTMVlTV1B6Ym5PeEpLSDIxZnpRNnZ2eTFZeFp0bGZ4SWdlcExrQUZQV0pFUdIBsgFBVV95cUxQYVdtTDhIVVB4Tm9ETzNGU3huTmo0dXp3a21vSEdrdml4UEVSTnpVbGJXWF95cWxub2VqdFFRWDBYWlltZjkwcGN1dUxWeTRaZ0h4YldfQjBMNUZFS2k0ZHYzQXlhTXliRXJOMVBzamNmdHR0aHBDQkdzV0RmU3VDbG1lc3JPOWVUbFBSZW9BX2hQbm5PSDQtR0JTMmFsLWxIU1JUU1NvVVlzcXJDbzFPaV9n?oc=5"
+  },
+  {
+   "id": "b935d0047f60",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)카카오 - [기재정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 13:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000125"
+  },
+  {
+   "id": "cdb05e9d6c3a",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT, 엔비디아와 AI 기반 6G 핵심 기술 공동 개발",
+   "desc": "[지디넷코리아]KT가 엔비디아와 협력해 마이크로 AI 엣지와 시맨틱 통신, AI-RAN 등 피지컬 AI 시대를 뒷받침할 6G 핵심 기술 개발에 나선다.KT는 엔비디아와 협력해 피지컬AI 시대에 대비한 차세대 6G 핵…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:44",
+   "url": "https://zdnet.co.kr/view/?no=20261208103503"
+  },
+  {
+   "id": "17e5902b1a41",
+   "cat": "IT",
+   "tags": [],
+   "title": "KX넥스지, PQC 기반 저궤도위성 통신 보안기술 개발 본격화",
+   "desc": "[지디넷코리아]AI·양자 보안 플랫폼 기업 KX넥스지(대표 고태진)는 양자내성암호(PQC) 기반 저궤도위성 통신 보안기술 개발과 공공 위성통신망 사업 참여를 통해 차세대 위성통신 보안 분야로 사업 영역을 확대한다고…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:43",
+   "url": "https://zdnet.co.kr/view/?no=20261208134335"
+  },
+  {
+   "id": "b109fbc528a2",
+   "cat": "IT",
+   "tags": [],
+   "title": "LGU+, 강남 '틈'서 영 프레임즈 전시 진행",
+   "desc": "[지디넷코리아]LG유플러스가 서울 강남 문화예술 복합 공간 U+일상비일상의틈(이하 틈)에서 AI 기술과 다양한 예술 장르를 결합한 청년 아티스트 기획전을 선보인다.LG유플러스는 틈에서 청년 아티스트 작품을 소개하는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:41",
+   "url": "https://zdnet.co.kr/view/?no=20261208100528"
+  },
+  {
+   "id": "4b19d1c9fecb",
+   "cat": "IT",
+   "tags": [],
+   "title": "SKT, 2026 한국의경영대상 CX 부문 대상",
+   "desc": "[지디넷코리아]SK텔레콤이 현장 중심 가입자 소통과 서비스 혁신을 앞세워 2026 한국의경영대상 고객경험(CX)부문 대상을 차지했다.SK텔레콤은 한국능률협회컨설팅 주관 2026 한국의경영대상 매니지먼트 영역 CX 부…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:41",
+   "url": "https://zdnet.co.kr/view/?no=20261208102034"
+  },
   {
    "id": "dcbbafdc2740",
    "cat": "공시",
