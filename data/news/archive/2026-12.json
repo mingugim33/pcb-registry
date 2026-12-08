@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 4573,
+ "count": 4603,
  "items": [
+  {
+   "id": "18d11a98d67b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에스아이리소스 - 단일판매ㆍ공급계약해지",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 18:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900746"
+  },
+  {
+   "id": "daee69648ce6",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] 아파트 문 앞까지 배달이 막히면 누가 손해 볼까요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 청담동의 한 아파트가 아이들과 어르신이 다니는 길이 위험하다는 이유로 배달 오토바이의 단지 내 진입을 막았는데요, 이 때문에 배달이 얼마나 달라졌는지 살펴봤어요. 이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 18:42",
+   "url": "https://zdnet.co.kr/view/?no=20261208101640"
+  },
+  {
+   "id": "13e416241f04",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:39",
+   "url": "https://www.hankyung.com/article/2026120875877"
+  },
   {
    "id": "bd93bfd63739",
    "cat": "업무",
@@ -13,6 +45,36 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 18:38",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sS1RXUkl0YTNRZWY1MDVQTjJKNE5fWmNyVkJicVhfMHY2VndWeGVfc3lmOEVHRTJKUVNBMkdQbW9oQVh3Z0ZvcFFPOG1VSXczMUtVUVNDcGx4NnVuWW81aVVSN2Jyczk0d0JLRnVfR2U?oc=5"
+  },
+  {
+   "id": "5de6940c1f9f",
+   "cat": "IT",
+   "tags": [],
+   "title": "건국대 조쌍구 교수팀, 미세중력 활용 상처 치유 줄기세포 제작 기술 개발",
+   "desc": "[지디넷코리아]건국대학교는 첨단바이오공학부 조쌍구 교수(스템엑소원 대표) 연구팀이 스템엑소원과 함께 우주 미세중력 환경을 모사한 3차원 배양 기술을 활용해 증식력과 상처 치유 효과를 높인 고기능성 줄기세포 제작 기술…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 18:36",
+   "url": "https://zdnet.co.kr/view/?no=20261208183637"
+  },
+  {
+   "id": "137d84d6e554",
+   "cat": "경제",
+   "tags": [],
+   "title": "1조 빚에 비상경영 돌입한 대동…임원 급여 반토막·희망퇴직 단행",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:34",
+   "url": "https://www.hankyung.com/article/202612087556i"
+  },
+  {
+   "id": "d8ecc93c6262",
+   "cat": "경제",
+   "tags": [],
+   "title": "무인차·로봇개…K방산 '미래 전장' 열었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:30",
+   "url": "https://www.hankyung.com/article/2026120875031"
   },
   {
    "id": "13393ef289c0",
@@ -43,6 +105,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 18:28",
    "url": "https://zdnet.co.kr/view/?no=20261208170842"
+  },
+  {
+   "id": "79c03ac587ef",
+   "cat": "IT",
+   "tags": [],
+   "title": "페이코 600만명 정보 유출…신분증 사본·주민번호 털려",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 18:28",
+   "url": "https://www.hankyung.com/article/2026120875021"
   },
   {
    "id": "dfbb2bc82cfe",
@@ -77,6 +149,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261208172246"
   },
   {
+   "id": "97640a51b678",
+   "cat": "IT",
+   "tags": [],
+   "title": "쏘카, 중고차 최고가 매입 서비스 도입",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 18:27",
+   "url": "https://www.hankyung.com/article/2026120875011"
+  },
+  {
+   "id": "0d7de39f1cd9",
+   "cat": "IT",
+   "tags": [],
+   "title": "카카오, 인적분할 내년 3월로 또 연기",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 18:25",
+   "url": "https://www.hankyung.com/article/2026120875001"
+  },
+  {
+   "id": "915a1d8c676a",
+   "cat": "경제",
+   "tags": [],
+   "title": "배터리 소재업계 \"생산세액공제, 직접 환급 필요…수출에도 적용해야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:25",
+   "url": "https://www.hankyung.com/article/202612087271i"
+  },
+  {
    "id": "26fa69e12874",
    "cat": "IT",
    "tags": [],
@@ -107,6 +209,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208182355"
   },
   {
+   "id": "85f24b2d5c13",
+   "cat": "경제",
+   "tags": [],
+   "title": "중동에도 에어택시·자율차 현실로…두바이 일상 파고든 '피지컬 AI'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:23",
+   "url": "https://www.hankyung.com/article/2026120874651"
+  },
+  {
    "id": "fb55ac2c181d",
    "cat": "IT",
    "tags": [],
@@ -115,6 +227,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 18:22",
    "url": "https://zdnet.co.kr/view/?no=20261208182215"
+  },
+  {
+   "id": "a0781880f4b6",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "정의선 \"전기차 고객 부담 줄일 실질방안 검토\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:22",
+   "url": "https://www.hankyung.com/article/2026120874661"
   },
   {
    "id": "baf981131f63",
@@ -127,6 +251,38 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66549"
   },
   {
+   "id": "f9843252185b",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "KT, 엔비디아 손잡고 AI 통신 인프라 개발",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 18:21",
+   "url": "https://www.hankyung.com/article/2026120874621"
+  },
+  {
+   "id": "43d1750f8404",
+   "cat": "경제",
+   "tags": [],
+   "title": "SGC그룹 '오너 3세' 이우성 부회장·이원준 부사장 승진",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:21",
+   "url": "https://www.hankyung.com/article/2026120874681"
+  },
+  {
+   "id": "ce3c548edde9",
+   "cat": "경제",
+   "tags": [],
+   "title": "코오롱인더, 베트남 타이어코드 공장 증설",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:21",
+   "url": "https://www.hankyung.com/article/2026120874671"
+  },
+  {
    "id": "e3069a35fa0b",
    "cat": "IT",
    "tags": [],
@@ -135,6 +291,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 18:18",
    "url": "https://zdnet.co.kr/view/?no=20261208181851"
+  },
+  {
+   "id": "fd552551f3b7",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 국내 수출 물류 무인화 가동…구인난·비용 상승 넘을 돌파구로 부상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:18",
+   "url": "https://www.hankyung.com/article/2026120873981"
   },
   {
    "id": "b0517a23a3f7",
@@ -157,6 +323,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66547"
   },
   {
+   "id": "fa94c6245f5d",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 \"韓, 대미투자 76억弗 추가 송금\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:12",
+   "url": "https://www.hankyung.com/article/2026120874581"
+  },
+  {
    "id": "596e8aa17c05",
    "cat": "IT",
    "tags": [],
@@ -177,6 +353,36 @@
    "src": "DART 공시",
    "date": "2026-12-08 18:09",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900751"
+  },
+  {
+   "id": "944887aedb29",
+   "cat": "경제",
+   "tags": [],
+   "title": "요양보호사·간병인에 매달 5만원 현금 준다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:09",
+   "url": "https://www.hankyung.com/article/2026120874971"
+  },
+  {
+   "id": "b142d4a01a4e",
+   "cat": "경제",
+   "tags": [],
+   "title": "집값 싸고 안정적 일자리까지…충청권 '결혼·출산 1번지' 됐다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:09",
+   "url": "https://www.hankyung.com/article/2026120874951"
+  },
+  {
+   "id": "301270898da2",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"국가 전력망 멈춘다\"…주민투표 덫에 걸린 기후부",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:09",
+   "url": "https://www.hankyung.com/article/202612087543i"
   },
   {
    "id": "591499c7fdb4",
@@ -271,6 +477,26 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85TkpXakI4cVhqRDFIdTdrMFFZRzNmOEV5NzlGSENrOWxuQ19EUTcya2RmeTdCYmkzZmxMajZiXy1PZkdzWDdTQTFTYzM2NWVFd1FYZ2VzbDhCaDTSAWBBVV95cUxNdW8zRFBsb2pzcXdzdFVHeEo0TlZtWFBWUXo3SkdvTi01UmZNWk0zdTUwQXR0aWFnMHQ5dVh4RG1CZFRVSXBZYXV6QWdaNGFOUTdZTzE1ZFd3Y19KUHVqWU4?oc=5"
   },
   {
+   "id": "78ba1b149f13",
+   "cat": "IT",
+   "tags": [],
+   "title": "[단독] 자율주행 트레일러 첫 상업 운행",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 18:03",
+   "url": "https://www.hankyung.com/article/2026120874911"
+  },
+  {
+   "id": "d90d4179339e",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 18:03",
+   "url": "https://www.hankyung.com/article/2026120874641"
+  },
+  {
    "id": "f4262d58a7ce",
    "cat": "IT",
    "tags": [],
@@ -279,6 +505,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:59",
    "url": "https://zdnet.co.kr/view/?no=20261208175349"
+  },
+  {
+   "id": "8a43be0f84ba",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"황금삽 가질래\" 농담인 줄…못 말리는 트럼프의 금사랑 [영상]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-08 17:59",
+   "url": "https://www.hankyung.com/article/202612087513H"
   },
   {
    "id": "7c1d87fa9fa3",
@@ -291,6 +527,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 17:58",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000383"
+  },
+  {
+   "id": "634a684b8b72",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"도라지 빼고 마라탕\"…물가지수 5년 만에 확 바뀐다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:58",
+   "url": "https://www.hankyung.com/article/2026120875177"
   },
   {
    "id": "97fe74048bfd",
@@ -311,6 +557,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:57",
    "url": "https://zdnet.co.kr/view/?no=20261208175751"
+  },
+  {
+   "id": "83abcf22614c",
+   "cat": "경제",
+   "tags": [],
+   "title": "'印尼 큰손' 된 힙합 프로듀서…\"음악도 투자도 완성이 중요\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:56",
+   "url": "https://www.hankyung.com/article/2026120873931"
   },
   {
    "id": "0ad1690c8145",
@@ -377,6 +633,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 17:50",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208600730"
+  },
+  {
+   "id": "94f9e38a160a",
+   "cat": "경제",
+   "tags": [],
+   "title": "초반에 흔들린 '두번째 시그널'…조진웅 악재 극복할 수 있을까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:50",
+   "url": "https://www.hankyung.com/article/2026120874261"
   },
   {
    "id": "21820c2b5cf7",
@@ -455,6 +721,16 @@
    "url": "https://www.hankyung.com/article/2026120874231"
   },
   {
+   "id": "30663d70cf2b",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG엔솔 공장 15곳 중 13곳 재가동",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:48",
+   "url": "https://www.hankyung.com/article/2026120874391"
+  },
+  {
    "id": "cc2e5223bf0d",
    "cat": "사회",
    "tags": [],
@@ -473,6 +749,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-08 17:47",
    "url": "https://www.hankyung.com/article/2026120874411"
+  },
+  {
+   "id": "664a2016157c",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"수갑·포승 쓰는 노동감독관?…소상공인들 범죄자 취급하나\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:47",
+   "url": "https://www.hankyung.com/article/2026120874211"
   },
   {
    "id": "3b6c574704cc",
@@ -495,6 +781,16 @@
    "src": "전자신문",
    "date": "2026-12-08 17:45",
    "url": "https://www.etnews.com/20261208000458"
+  },
+  {
+   "id": "1afdc9366721",
+   "cat": "경제",
+   "tags": [],
+   "title": "국산콩으로 만든 에센스·수술용 로봇 등 16곳 으뜸중기상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 17:44",
+   "url": "https://www.hankyung.com/article/2026120874081"
   },
   {
    "id": "2069bd78ddec",
@@ -1021,6 +1317,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 17:26",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900705"
+  },
+  {
+   "id": "f3910f43d2e6",
+   "cat": "국제",
+   "tags": [],
+   "title": "中, 美 막히자 유럽서 엔비디아 칩 '우회 수혈' - 뉴시스",
+   "desc": "中, 美 막히자 유럽서 엔비디아 칩 '우회 수혈' 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 17:26",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0cGpkOEZ3b1p1WXFzVmU1SE9Sd0hTX2U0QmJva01RNWdpMzNGSmRIbGV4RU9pa1I5Rk5pN0tmdEtFNFBQeEw1azYxV201V2hkNjJhdGRDaWQ5YnZhcVFJN2JRUERMOGtHUDVxX001WnpVMzNvRFIxUtIBeEFVX3lxTFA0cGpkOEZ3b1p1WXFzVmU1SE9Sd0hTX2U0QmJva01RNWdpMzNGSmRIbGV4RU9pa1I5Rk5pN0tmdEtFNFBQeEw1azYxV201V2hkNjJhdGRDaWQ5YnZhcVFJN2JRUERMOGtHUDVxX001WnpVMzNvRFIxUg?oc=5"
   },
   {
    "id": "8b0f57128211",
