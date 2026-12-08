@@ -1,7 +1,85 @@
 {
  "month": "2026-12",
- "count": 4728,
+ "count": 4739,
  "items": [
+  {
+   "id": "72a43803c3d1",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "빅텍, 한화시스템과 K2 전차 열상 유닛 공급 계약",
+   "desc": "빅텍은 한화시스템과 수출용 K2 전차 열상 유닛 공급 계약을 체결했다고 8일 공시를 통해 밝혔다.계약 금액은 75억원으로 지난해 매출의 9.03%다. 납품 마감 후 10일 내에 현금으로 지급한다. 계약 기간은 202…",
+   "src": "디일렉",
+   "date": "2026-12-09 08:07",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66563"
+  },
+  {
+   "id": "346a111d7114",
+   "cat": "업무",
+   "tags": [],
+   "title": "국제 금값 소폭 하락…Fed 금리 인상에 촉각",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 08:07",
+   "url": "https://www.hankyung.com/article/202612098034i"
+  },
+  {
+   "id": "a29cb3349f59",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[글로벌 리스크 예측] 캐나다산 알루미늄 40~50% 관세 유지 확률 45%…하루 새 8%p 하락 - 코인리더스",
+   "desc": "[글로벌 리스크 예측] 캐나다산 알루미늄 40~50% 관세 유지 확률 45%…하루 새 8%p 하락 코인리더스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 08:05",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50SzNGVDZsUk9aVTR3MG95cTF6UUdrWTNjcC1mbXI1OFV4MXUwUjFLalNuUFZsS2xxSnMzZ1ExaUVaOVMxRXBSMVpR?oc=5"
+  },
+  {
+   "id": "2ccc5b05aba5",
+   "cat": "업무",
+   "tags": [],
+   "title": "KAI, 시너지IB투자와 우주항공 유망기업 발굴",
+   "desc": "한국항공우주산업(KAI)과 시너비IB투자가 항공우주 분야 혁신 기업을 발굴한다.KAI는 8일 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 시너비IB투자와 지속 가능한 산업 생태계 조성을 위한 항공우주 오픈 이…",
+   "src": "디일렉",
+   "date": "2026-12-09 08:04",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66562"
+  },
+  {
+   "id": "75d6da6bd4c9",
+   "cat": "업무",
+   "tags": [],
+   "title": "한화에어로, 프랑스 방산 업계와 다연장 협력",
+   "desc": "한화에어로스페이스가 프랑스 방산 기업들과 글로벌 장거리 정밀 타격 시장을 공략한다.한화에어로스페이스는 8일 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 사프란 일렉트로닉스&디펜스(E&D), MBDA 프랑스와…",
+   "src": "디일렉",
+   "date": "2026-12-09 08:03",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66561"
+  },
+  {
+   "id": "c8a4c7addf96",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "대한항공-HD현대중공업, 수출 함정용 무인기 개발 협력",
+   "desc": "대한항공은 8일 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 HD현대중공업과 수출 함정용 무인기 개발과 사업 협력을 위한 업무 협약(MOU)을 체결했다고 밝혔다. MOU는 수출용 함정에 탑재할 무인기 개발과…",
+   "src": "디일렉",
+   "date": "2026-12-09 08:02",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66558"
+  },
+  {
+   "id": "8405c51fc4e3",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[밤 사이 해외뉴스] \"5% 폭락 다음 날 6% 급등\"…증시 흔드는 '보이지 않는 손'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 08:02",
+   "url": "https://www.hankyung.com/article/202612097988i"
+  },
   {
    "id": "1c72ba367af9",
    "cat": "IT",
@@ -11,6 +89,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 08:00",
    "url": "https://zdnet.co.kr/view/?no=20261208223342"
+  },
+  {
+   "id": "04a438d46688",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 07:58",
+   "url": "https://www.hankyung.com/article/2026120979927"
   },
   {
    "id": "c0b31351e9a5",
@@ -135,6 +223,39 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 07:29",
    "url": "https://www.hankyung.com/article/2026120979146"
+  },
+  {
+   "id": "b24127f9adb2",
+   "cat": "경제",
+   "tags": [],
+   "title": "임원 되는 사람, 따로 있었다…'별 다는 공식' 봤더니",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 07:24",
+   "url": "https://www.hankyung.com/article/2026120979047"
+  },
+  {
+   "id": "0e8e6306c58c",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"中 메모리 주문 줄어도…내년 AI 반도체 공급 부족 여전\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 07:18",
+   "url": "https://www.hankyung.com/article/2026120979236"
+  },
+  {
+   "id": "5acd371da932",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "AMD, 뉴욕증시 반등에도 약세…대중국 AI 반도체 수출 규제 부담 - 제민일보",
+   "desc": "AMD, 뉴욕증시 반등에도 약세…대중국 AI 반도체 수출 규제 부담 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 07:18",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tVXk4M09fTTJ2MnRNMkxtbWk2R1RESFZLUjM0NVoyWFNydDZ0N0N4bTd5RVZ4M2FKeTRuZW9VTmNPMThDU0cwVFVvek8yVm04UFJDTDBTT1JhQ2JLNFZ0SERlUGcwZw?oc=5"
   },
   {
    "id": "a639a64252a1",

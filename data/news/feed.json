@@ -1,7 +1,85 @@
 {
- "updated": "2026-12-09 08:00",
+ "updated": "2026-12-09 08:15",
  "count": 4000,
  "items": [
+  {
+   "id": "72a43803c3d1",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "빅텍, 한화시스템과 K2 전차 열상 유닛 공급 계약",
+   "desc": "빅텍은 한화시스템과 수출용 K2 전차 열상 유닛 공급 계약을 체결했다고 8일 공시를 통해 밝혔다.계약 금액은 75억원으로 지난해 매출의 9.03%다. 납품 마감 후 10일 내에 현금으로 지급한다. 계약 기간은 202…",
+   "src": "디일렉",
+   "date": "2026-12-09 08:07",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66563"
+  },
+  {
+   "id": "346a111d7114",
+   "cat": "업무",
+   "tags": [],
+   "title": "국제 금값 소폭 하락…Fed 금리 인상에 촉각",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 08:07",
+   "url": "https://www.hankyung.com/article/202612098034i"
+  },
+  {
+   "id": "a29cb3349f59",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[글로벌 리스크 예측] 캐나다산 알루미늄 40~50% 관세 유지 확률 45%…하루 새 8%p 하락 - 코인리더스",
+   "desc": "[글로벌 리스크 예측] 캐나다산 알루미늄 40~50% 관세 유지 확률 45%…하루 새 8%p 하락 코인리더스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 08:05",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50SzNGVDZsUk9aVTR3MG95cTF6UUdrWTNjcC1mbXI1OFV4MXUwUjFLalNuUFZsS2xxSnMzZ1ExaUVaOVMxRXBSMVpR?oc=5"
+  },
+  {
+   "id": "2ccc5b05aba5",
+   "cat": "업무",
+   "tags": [],
+   "title": "KAI, 시너지IB투자와 우주항공 유망기업 발굴",
+   "desc": "한국항공우주산업(KAI)과 시너비IB투자가 항공우주 분야 혁신 기업을 발굴한다.KAI는 8일 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 시너비IB투자와 지속 가능한 산업 생태계 조성을 위한 항공우주 오픈 이…",
+   "src": "디일렉",
+   "date": "2026-12-09 08:04",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66562"
+  },
+  {
+   "id": "75d6da6bd4c9",
+   "cat": "업무",
+   "tags": [],
+   "title": "한화에어로, 프랑스 방산 업계와 다연장 협력",
+   "desc": "한화에어로스페이스가 프랑스 방산 기업들과 글로벌 장거리 정밀 타격 시장을 공략한다.한화에어로스페이스는 8일 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 사프란 일렉트로닉스&디펜스(E&D), MBDA 프랑스와…",
+   "src": "디일렉",
+   "date": "2026-12-09 08:03",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66561"
+  },
+  {
+   "id": "c8a4c7addf96",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "대한항공-HD현대중공업, 수출 함정용 무인기 개발 협력",
+   "desc": "대한항공은 8일 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 HD현대중공업과 수출 함정용 무인기 개발과 사업 협력을 위한 업무 협약(MOU)을 체결했다고 밝혔다. MOU는 수출용 함정에 탑재할 무인기 개발과…",
+   "src": "디일렉",
+   "date": "2026-12-09 08:02",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66558"
+  },
+  {
+   "id": "8405c51fc4e3",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[밤 사이 해외뉴스] \"5% 폭락 다음 날 6% 급등\"…증시 흔드는 '보이지 않는 손'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 08:02",
+   "url": "https://www.hankyung.com/article/202612097988i"
+  },
   {
    "id": "1c72ba367af9",
    "cat": "IT",
@@ -11,6 +89,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 08:00",
    "url": "https://zdnet.co.kr/view/?no=20261208223342"
+  },
+  {
+   "id": "04a438d46688",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 07:58",
+   "url": "https://www.hankyung.com/article/2026120979927"
   },
   {
    "id": "c0b31351e9a5",
@@ -137,6 +225,39 @@
    "url": "https://www.hankyung.com/article/2026120979146"
   },
   {
+   "id": "b24127f9adb2",
+   "cat": "경제",
+   "tags": [],
+   "title": "임원 되는 사람, 따로 있었다…'별 다는 공식' 봤더니",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 07:24",
+   "url": "https://www.hankyung.com/article/2026120979047"
+  },
+  {
+   "id": "0e8e6306c58c",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"中 메모리 주문 줄어도…내년 AI 반도체 공급 부족 여전\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 07:18",
+   "url": "https://www.hankyung.com/article/2026120979236"
+  },
+  {
+   "id": "5acd371da932",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "AMD, 뉴욕증시 반등에도 약세…대중국 AI 반도체 수출 규제 부담 - 제민일보",
+   "desc": "AMD, 뉴욕증시 반등에도 약세…대중국 AI 반도체 수출 규제 부담 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 07:18",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tVXk4M09fTTJ2MnRNMkxtbWk2R1RESFZLUjM0NVoyWFNydDZ0N0N4bTd5RVZ4M2FKeTRuZW9VTmNPMThDU0cwVFVvek8yVm04UFJDTDBTT1JhQ2JLNFZ0SERlUGcwZw?oc=5"
+  },
+  {
    "id": "a639a64252a1",
    "cat": "IT",
    "tags": [],
@@ -160,7 +281,7 @@
    "id": "574c46f40548",
    "cat": "국제",
    "tags": [],
-   "title": "\"여친과 헤어지고 주식 투자해요\"…청년들 지갑 닫은 이유 [도쿄나우]",
+   "title": "“여친과 헤어지고 주식 샀다”…미래 불안에 지갑 닫는 일본 [도쿄나우]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-09 07:10",
@@ -212,7 +333,7 @@
    "id": "fd281d5b56ce",
    "cat": "경제",
    "tags": [],
-   "title": "\"명품 말고 달항아리·나전칠기 \"…유통가 점령한 '힙트래디션' [장서우의 하입:hype]",
+   "title": "박물관서 보던 건데 \"이건 사야 해\"…요즘 MZ들 푹 빠졌다 [장서우의 하입:hype]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 07:00",
@@ -2339,7 +2460,7 @@
    "id": "0073866b2cc5",
    "cat": "경제",
    "tags": [],
-   "title": "12만원 하던 '캠핑계 에르메스'가 지금은…급기야 中에 SOS",
+   "title": "매출 꺾인 '캠핑계 에르메스' … 중국 노려 돌파구 찾는다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 17:33",
@@ -42505,116 +42626,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-02 18:49",
    "url": "https://www.hankyung.com/article/2026120254061",
-   "tags": []
-  },
-  {
-   "id": "a83939be2851",
-   "cat": "IT",
-   "title": "기차표 예매·쇼핑 대행…'국민 AI 비서' 시대 연다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 18:45",
-   "url": "https://www.hankyung.com/article/2026120253961",
-   "tags": []
-  },
-  {
-   "id": "db9747dc76c7",
-   "cat": "IT",
-   "title": "아마존 \"AI에이전트 중심으로 클라우드 재설계\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 18:45",
-   "url": "https://www.hankyung.com/article/2026120254001",
-   "tags": []
-  },
-  {
-   "id": "46c4202c9dbd",
-   "cat": "IT",
-   "title": "카카오톡에서 신선식품도 산다…카카오·롯데마트 '장보기' 출시",
-   "desc": "[지디넷코리아]카카오는 과일, 채소, 정육 등 신선식품부터 가공식품, 생활필수품까지 다양한 마트 상품을 편리하게 구매할 수 있도록 롯데마트·슈퍼와 협력해 온라인 장보기 서비스 '카카오톡 장보기'를 선보인다고 2일 밝…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 18:43",
-   "url": "https://zdnet.co.kr/view/?no=20261202183046",
-   "tags": []
-  },
-  {
-   "id": "8e06f94908e6",
-   "cat": "IT",
-   "title": "카카오모빌리티까지 가세…'국방 AX' 판 커졌다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 18:43",
-   "url": "https://www.hankyung.com/article/2026120253951",
-   "tags": []
-  },
-  {
-   "id": "a2331f8ea485",
-   "cat": "IT",
-   "title": "롯데이노베이트, 얼굴인식 '정확도 100%' 기술 개발",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 18:42",
-   "url": "https://www.hankyung.com/article/2026120254011",
-   "tags": []
-  },
-  {
-   "id": "a6073dedc017",
-   "cat": "IT",
-   "title": "'K콘텐츠 등용문' 넷플릭스, 뷰티·푸드 수출길도 연다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 18:42",
-   "url": "https://www.hankyung.com/article/2026120253981",
-   "tags": []
-  },
-  {
-   "id": "bd1b805f7a29",
-   "cat": "IT",
-   "title": "지상파 UHD를 서비스 플랫폼으로…의무 편성 폐지 제안",
-   "desc": "[지디넷코리아]지상파 UHD(초고화질) 방송 정책의 중심을 단순 화질 개선에서 차세대 서비스 플랫폼 구축으로 전환해야 한다는 주장이 나왔다. 방송사 경영난으로 차세대 방송망 구축이 지연되는 가운데, UHD 의무 편성…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 18:40",
-   "url": "https://zdnet.co.kr/view/?no=20261202173234",
-   "tags": []
-  },
-  {
-   "id": "09fc9706cf26",
-   "cat": "IT",
-   "title": "넷마블 '몬길: 스타다이', 신규 5성 캐릭터 '루' 추가",
-   "desc": "[지디넷코리아]넷마블이 몬길: 스타다이브에 번개 속성 신규 캐릭터를 선보인다. 캐릭터 고유 서사를 담은 특별 이벤트 스토리와 신규 에피소드를 추가하고 이용자 성장 지원 이벤트도 진행한다.넷마블(대표 김병규)은 넷마블…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 18:39",
-   "url": "https://zdnet.co.kr/view/?no=20261202173948",
-   "tags": []
-  },
-  {
-   "id": "42f724afd327",
-   "cat": "경제",
-   "title": "세액 공제·배터리 구독…韓 전기차 가격 싸진다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 18:39",
-   "url": "https://www.hankyung.com/article/2026120254851",
-   "tags": []
-  },
-  {
-   "id": "9982d12a7844",
-   "cat": "사회",
-   "title": "서울중앙지법 단독판사 7일 회의…'대법원장 탄핵 반대' 논의",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 18:38",
-   "url": "https://www.hankyung.com/article/2026120256137",
-   "tags": []
-  },
-  {
-   "id": "13ec75d0a805",
-   "cat": "사회",
-   "title": "식사 요구 거절당한 남학생…대학 강의실서 여학생 폭행 '현행범 체포'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 18:37",
-   "url": "https://www.hankyung.com/article/2026120255977",
    "tags": []
   }
  ]
