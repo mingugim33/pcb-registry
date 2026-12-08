@@ -1787,5 +1787,76 @@
     "url": "https://resources.altium.com/p/open-source-laptop-part-four"
    }
   ]
+ },
+ {
+  "no": 49,
+  "date": "2026-12-08",
+  "topic": "IL Imaging(내층 이미징)과 Oxide: 다층 PCB 속 숨은 층 만들기",
+  "analogy": "샌드위치를 덮기 전에 속 재료를 먼저 그려 넣고, 빵이 미끄러지지 않게 표면을 까슬까슬하게 만드는 일",
+  "one": "IL Imaging은 다층 PCB의 안쪽 층에 회로를 그려 넣는 공정이고, Oxide는 그 층이 다른 층과 단단히 붙도록 구리 표면을 거칠게 만드는 처리예요.",
+  "easy": [
+   "여러 층짜리 PCB는 회로가 그려진 얇은 판을 샌드위치처럼 겹쳐 눌러 붙여 만들어요. 한 번 덮고 나면 안쪽 층은 다시 손댈 수 없어서, 붙이기 전에 회로를 먼저 그려 둬야 해요. 이게 IL(Inner Layer) Imaging이에요.",
+   "방법은 사진 인화와 비슷해요. CCL 동박 위에 빛에 반응하는 드라이필름을 붙이고, 회로 모양대로 UV 빛을 쪼여요(노광). 필름 마스크를 대고 쪼이거나, 마스크 없이 레이저로 바로 그리기도 해요(LDI).",
+   "그다음 빛을 안 받은 필름을 씻어 내고(현상), 드러난 구리를 녹이고(에칭), 남은 필름을 벗기면(박리) 구리 회로만 남아요. 이 세 단계를 묶어 DES라고 불러요. 마지막으로 카메라 검사(AOI)로 끊김·붙음을 찾아요.",
+   "이제 층을 겹쳐 붙일 차례인데, 매끈한 구리는 접착제(프리프레그 수지)가 잘 안 붙어요. 그래서 구리 표면을 화학적으로 아주 미세하게 거칠게 만드는데, 이게 Oxide(산화 처리)예요. 까슬까슬한 면이 접착제를 꽉 붙잡아 줘요.",
+   "예전엔 검게 변하는 블랙 옥사이드를 많이 썼고, 요즘은 미세 에칭과 접착 촉진제를 쓰는 '옥사이드 대체(Oxide Alternative, 본딩 처리)' 공정을 많이 써요."
+  ],
+  "picture": "[내층 만들기]\n CCL → 전처리 → 드라이필름 붙이기 → 노광(필름/LDI)\n     → 현상 → 에칭 → 박리 (DES) → AOI 검사\n     → Oxide(표면 거칠게) → 적층(겹쳐 누르기)\n\n[Oxide 전후 - 확대해 보면]\n 매끈한 구리   ________  ← 접착제가 미끄러짐\n 처리한 구리   /\\/\\/\\/\\  ← 접착제가 꽉 붙잡음",
+  "terms": [
+   {
+    "k": "IL (Inner Layer) Imaging",
+    "v": "내층 이미징. 적층 전에 안쪽 층에 회로를 그리는 공정"
+   },
+   {
+    "k": "OL (Outer Layer) Imaging",
+    "v": "외층 이미징. 적층·드릴·도금 후 바깥층 회로를 그리는 공정"
+   },
+   {
+    "k": "드라이필름(DFR)",
+    "v": "빛을 받으면 굳는 감광 필름"
+   },
+   {
+    "k": "LDI (Laser Direct Imaging)",
+    "v": "마스크 없이 레이저로 회로를 바로 그리는 노광 방식. 미세 회로·정렬에 유리"
+   },
+   {
+    "k": "DES",
+    "v": "Develop(현상)·Etch(에칭)·Strip(박리)을 한 라인에서 연속으로 하는 공정"
+   },
+   {
+    "k": "AOI",
+    "v": "카메라로 회로를 찍어 설계 데이터와 비교하는 자동 광학 검사"
+   },
+   {
+    "k": "Oxide / Oxide Alternative(본딩 처리)",
+    "v": "적층 전 구리 표면을 미세하게 거칠게 해 프리프레그와 잘 붙게 하는 처리"
+   },
+   {
+    "k": "디라미네이션(Delamination)",
+    "v": "층과 층이 들뜨거나 벌어지는 불량. 접착이 약하면 납땜 열에서 생기기 쉬움"
+   }
+  ],
+  "why": "내층은 적층 후 고칠 수 없어서, IL 수율이 그대로 업체의 원가와 납기에 반영돼요. 미세 선폭이나 HDI 사양(노트북·태블릿 패널 기판 등)을 맡길 때는 업체가 LDI를 갖췄는지, 몇 대인지가 대응 능력과 캐파를 가늠하는 기준이 돼요. Oxide가 약하면 납땜 열을 받을 때 층이 들뜨는(디라미네이션) 불량이 날 수 있으니, 업체 점검 때 본딩 처리 방식과 신뢰성 시험(리플로우·열충격) 결과를 확인해 보면 좋아요. 층수가 늘수록 IL과 Oxide를 더 많이 반복하니 단가에도 영향을 줘요.",
+  "quiz": {
+   "q": "내층 회로를 다 만든 뒤, 다른 층과 잘 붙도록 구리 표면을 미세하게 거칠게 만드는 처리는?",
+   "options": [
+    "AOI",
+    "Oxide(본딩 처리)",
+    "LDI",
+    "박리(Strip)"
+   ],
+   "answer": 1,
+   "explain": "Oxide(또는 옥사이드 대체 본딩 처리)는 구리 표면을 거칠게 해 프리프레그 수지가 꽉 붙게 해 줘요. AOI는 검사, LDI는 노광 방식, 박리는 필름을 벗기는 단계예요."
+  },
+  "sources": [
+   {
+    "title": "Altium, The PCB Fabrication Process—What Every Design Engineer Needs To Know, Part 1",
+    "url": "https://resources.altium.com/p/pcb-fabrication-process-what-every-design-engineer-needs-know-part-1"
+   },
+   {
+    "title": "Atotech(MKS), Surface treatment – inner layer bonding",
+    "url": "https://www.atotech.com/products/electronics/surface-treatment/"
+   }
+  ]
  }
 ]
