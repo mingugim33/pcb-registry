@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-08 18:00",
+ "updated": "2026-12-08 18:15",
  "count": 4000,
  "items": [
+  {
+   "id": "937012734445",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)페니트리움바이오 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 18:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900751"
+  },
+  {
+   "id": "591499c7fdb4",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG CNS 클라우드PC 침해 의심...VDI 공급업체 '노심초사'",
+   "desc": "LG CNS가 운영하는 가상 데스크톱 인프라(VDI)에서 사이버 침해 의심 정황이 발견되면서 관련 솔루션 공급업체들이 긴장하고 있다. 특정 VDI 솔루션의 보안 취약점이 원인으로 밝혀질 경우 같은 제품을 사용하는 다…",
+   "src": "디일렉",
+   "date": "2026-12-08 18:08",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66537"
+  },
+  {
+   "id": "1cb30b08b87d",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"일자리 구해요\" 피켓 들고 거리로…'해외 알바'는 3년새 두 배 늘어",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 18:07",
+   "url": "https://www.hankyung.com/article/2026120874481"
+  },
+  {
+   "id": "7d1bb9c29825",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"차라리 기술 배울래요\" 공구 잡는 청년들",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 18:06",
+   "url": "https://www.hankyung.com/article/2026120874471"
+  },
+  {
+   "id": "b8e99542b7fd",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"日 아내 군말없이 밥 차려줘\"…'갓경규' 한일부부 영상 논란",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 18:06",
+   "url": "https://www.hankyung.com/article/202612087533H"
+  },
+  {
+   "id": "136973c643d2",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"오늘도 허탕이네\" 돌아선 청년들…50대 경력직 벽은 높았다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 18:06",
+   "url": "https://www.hankyung.com/article/2026120874461"
+  },
+  {
+   "id": "99e678661987",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"작년 4명, 올해 65명\"…7급 공무원 고득점자 폭증",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 18:04",
+   "url": "https://www.hankyung.com/article/2026120872867"
+  },
+  {
+   "id": "b5a8191111a7",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"中, 수출 통제 도입 3년여만에 처음 미국행 갈륨 선적 승인\" - 연합뉴스",
+   "desc": "\"中, 수출 통제 도입 3년여만에 처음 미국행 갈륨 선적 승인\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 18:03",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85TkpXakI4cVhqRDFIdTdrMFFZRzNmOEV5NzlGSENrOWxuQ19EUTcya2RmeTdCYmkzZmxMajZiXy1PZkdzWDdTQTFTYzM2NWVFd1FYZ2VzbDhCaDTSAWBBVV95cUxNdW8zRFBsb2pzcXdzdFVHeEo0TlZtWFBWUXo3SkdvTi01UmZNWk0zdTUwQXR0aWFnMHQ5dVh4RG1CZFRVSXBZYXV6QWdaNGFOUTdZTzE1ZFd3Y19KUHVqWU4?oc=5"
+  },
   {
    "id": "f4262d58a7ce",
    "cat": "IT",
@@ -43,6 +127,38 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:57",
    "url": "https://zdnet.co.kr/view/?no=20261208175751"
+  },
+  {
+   "id": "0ad1690c8145",
+   "cat": "사회",
+   "tags": [],
+   "title": "제6회 김우중 의료인상에 이두익·채종희·정경원",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:54",
+   "url": "https://www.hankyung.com/article/2026120873831"
+  },
+  {
+   "id": "683c588a4100",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남산 공기압축기에 대한 미국의 반덤핑 조치 관련 예비 조사 결과. - Vietnam.vn",
+   "desc": "베트남산 공기압축기에 대한 미국의 반덤핑 조치 관련 예비 조사 결과. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 17:54",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXJaRmpNRFBidHJKNlRKejVVOEZuWlpnMnJNQWs5RHViMTdWOE0wTkpwd0hEYko0ZF9oTEE0WG9qQTlaQ3VnWFpLSzB3cEhhV2VLNkpYbGNVYjBZa3c2SFJycTI5OGhYX0NiYVRURUZMUUlxZ0RuZEI2VmVNY09zQldBUmNrRnlRcWNSMEdaUFgwd1VBWXBHbnEwbHBLV3B3R1N0cUxmd3V4R2ktdVBVMHpDSzN4alVqRHZuYTQzV1h1OVE2WU13?oc=5"
+  },
+  {
+   "id": "403a6157bb43",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"연세대 나왔는데 월급 220만원\"…SKY마저 무너졌다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:53",
+   "url": "https://www.hankyung.com/article/2026120874821"
   },
   {
    "id": "ca8a78ad7880",
@@ -91,6 +207,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208600736"
   },
   {
+   "id": "8955c8474b87",
+   "cat": "사회",
+   "tags": [],
+   "title": "환자 정보 빼돌리더니 \"연매출 10% 내놔\"…병원들 '초비상'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:49",
+   "url": "https://www.hankyung.com/article/2026120874381"
+  },
+  {
+   "id": "042781557661",
+   "cat": "사회",
+   "tags": [],
+   "title": "촉법소년 범죄 갈수록 늘어…연령기준 만 13세로 낮춘다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:49",
+   "url": "https://www.hankyung.com/article/2026120874181"
+  },
+  {
+   "id": "b39704c35fd8",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 때아닌 겨울 폭우에 무너진 제방",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:49",
+   "url": "https://www.hankyung.com/article/2026120874201"
+  },
+  {
    "id": "ab9dc2917241",
    "cat": "국제",
    "tags": [
@@ -115,6 +261,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900556"
   },
   {
+   "id": "6b29f1744450",
+   "cat": "사회",
+   "tags": [],
+   "title": "李대통령 \"일가족이 죽음 선택…그런 빚이라면 면책해야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:48",
+   "url": "https://www.hankyung.com/article/2026120874231"
+  },
+  {
+   "id": "cc2e5223bf0d",
+   "cat": "사회",
+   "tags": [],
+   "title": "영재학교 학생, 시험 前 교내서버 해킹",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:47",
+   "url": "https://www.hankyung.com/article/2026120874171"
+  },
+  {
    "id": "3b6c574704cc",
    "cat": "공시",
    "tags": [
@@ -125,6 +291,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 17:46",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900712"
+  },
+  {
+   "id": "bcaa86b20c59",
+   "cat": "일반",
+   "tags": [],
+   "title": "대학 안가고 기술 배웠더니…“25세에 시급 5만원, 월급 900만원” AI시대 진짜 승자됐다",
+   "desc": "인공지능(AI) 산업의 급성장이 미국 노동시장의 임금 지형을 바꾸고 있다. AI 서비스를 구동하는 데이터센터 건설이 급증하면서 용접공과 전기공, 배관공 등 숙련 기술직의 몸값이 치솟고 있다. 일부 현장에서는 대학을…",
+   "src": "전자신문",
+   "date": "2026-12-08 17:45",
+   "url": "https://www.etnews.com/20261208000458"
   },
   {
    "id": "2069bd78ddec",
@@ -213,6 +389,36 @@
    "url": "https://www.hankyung.com/article/2026120874001"
   },
   {
+   "id": "781fd174d9a1",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 경찰 \"세종 흉기살인 김건학, '스토킹 피해자 죽이려 했다' 진술\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:40",
+   "url": "https://www.hankyung.com/article/2026120874617"
+  },
+  {
+   "id": "841d5c13130f",
+   "cat": "사회",
+   "tags": [],
+   "title": "대한변협 인권재단 인권상에 이용우 前 대법관",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:40",
+   "url": "https://www.hankyung.com/article/2026120873841"
+  },
+  {
+   "id": "7a1e0db2aa25",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] SGC그룹 ; 신한라이프 ; 콜마그룹 등",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:39",
+   "url": "https://www.hankyung.com/article/2026120874431"
+  },
+  {
    "id": "a7687cc66156",
    "cat": "공시",
    "tags": [
@@ -253,6 +459,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-08 17:38",
    "url": "https://www.hankyung.com/article/2026120874031"
+  },
+  {
+   "id": "275ce590baf6",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 김순자씨 별세",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:38",
+   "url": "https://www.hankyung.com/article/2026120874371"
   },
   {
    "id": "c6d0ace4a72b",
@@ -321,6 +537,36 @@
    "url": "https://www.hankyung.com/article/2026120873911"
   },
   {
+   "id": "5eb7d130c21d",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "'골프 여제' 박인비, 박세리 이어…두 번째로 세계 골프 명예의전당",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-08 17:34",
+   "url": "https://www.hankyung.com/article/2026120873891"
+  },
+  {
+   "id": "3695ebc07283",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "\"팀이 바뀌다 보니까\"…'308억 사나이' 구자욱, 첫 공식석상서 '당황'",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-08 17:34",
+   "url": "https://www.hankyung.com/article/2026120873157"
+  },
+  {
+   "id": "cdba0f8b66d4",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "한국 '배드민턴 간판' 안세영, BWF 올해의 여자선수 첫 4연패",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-08 17:34",
+   "url": "https://www.hankyung.com/article/2026120873881"
+  },
+  {
    "id": "0073866b2cc5",
    "cat": "경제",
    "tags": [],
@@ -378,7 +624,7 @@
    "id": "244ef3458ecf",
    "cat": "경제",
    "tags": [],
-   "title": "스타벅스 문 열자마자 우르르…또 '오픈런' 벌어진 이유",
+   "title": "스타벅스 줄 세운 '헬로키티'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 17:31",
@@ -631,6 +877,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208172119"
   },
   {
+   "id": "86d2ddfb71b5",
+   "cat": "사회",
+   "tags": [],
+   "title": "정창수 강북구청장 \"보여주기식 사업 손질…생활 인프라 확충할 것\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:21",
+   "url": "https://www.hankyung.com/article/2026120873081"
+  },
+  {
    "id": "6c3e58d6e3d8",
    "cat": "공시",
    "tags": [
@@ -667,6 +923,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000319"
   },
   {
+   "id": "f6fb5935df25",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"집값 떨어진다\" 난리였는데…1104억 들인 기피시설 '반전'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:20",
+   "url": "https://www.hankyung.com/article/2026120873021"
+  },
+  {
    "id": "093b3f4e9ae3",
    "cat": "IT",
    "tags": [],
@@ -675,6 +941,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 17:19",
    "url": "https://zdnet.co.kr/view/?no=20261208171924"
+  },
+  {
+   "id": "c64318dd4c26",
+   "cat": "사회",
+   "tags": [],
+   "title": "서초구, 위반건축물 양성화 지원",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:19",
+   "url": "https://www.hankyung.com/article/2026120873101"
   },
   {
    "id": "f37ab08467d0",
@@ -689,6 +965,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000308"
   },
   {
+   "id": "6fa566aa6824",
+   "cat": "사회",
+   "tags": [],
+   "title": "강남구, 어린이집 회계 실무교육",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:18",
+   "url": "https://www.hankyung.com/article/2026120873091"
+  },
+  {
+   "id": "9d3eeece16a9",
+   "cat": "사회",
+   "tags": [],
+   "title": "10년간 '아시아 최고' 지킨 인천공항",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:18",
+   "url": "https://www.hankyung.com/article/2026120873071"
+  },
+  {
+   "id": "7a861fff010e",
+   "cat": "사회",
+   "tags": [],
+   "title": "경기국제공항 건설 탄력받나",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:18",
+   "url": "https://www.hankyung.com/article/2026120873061"
+  },
+  {
    "id": "0345fdb4fdf4",
    "cat": "공시",
    "tags": [
@@ -701,6 +1007,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900600"
   },
   {
+   "id": "b39c7e0f03e1",
+   "cat": "사회",
+   "tags": [],
+   "title": "대구가 키운 유니콘들, 글로벌 AX 이끈다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:17",
+   "url": "https://www.hankyung.com/article/2026120873161"
+  },
+  {
+   "id": "bf0de9995f07",
+   "cat": "사회",
+   "tags": [],
+   "title": "경남청년미래센터 개소, 고립 청년들에 손 내민다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:17",
+   "url": "https://www.hankyung.com/article/2026120873141"
+  },
+  {
    "id": "6d9203a33403",
    "cat": "경제",
    "tags": [
@@ -711,6 +1037,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-08 17:16",
    "url": "https://www.hankyung.com/article/2026120872941"
+  },
+  {
+   "id": "314f2ccd7741",
+   "cat": "사회",
+   "tags": [],
+   "title": "실타래처럼 얽힌 인간과 기술…부산 '공생 직조' 展",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:16",
+   "url": "https://www.hankyung.com/article/2026120873171"
+  },
+  {
+   "id": "1d3c0206eb4f",
+   "cat": "사회",
+   "tags": [],
+   "title": "울산, 산업현장 로봇 실증사업 첫발",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 17:16",
+   "url": "https://www.hankyung.com/article/2026120873131"
   },
   {
    "id": "27b9f25712ec",
@@ -859,6 +1205,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 17:08",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900669"
+  },
+  {
+   "id": "30a768166cfa",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국은 베트남에서 수입된 제품에 대한 예비 조사 결과를 발표했습니다. - Vietnam.vn",
+   "desc": "미국은 베트남에서 수입된 제품에 대한 예비 조사 결과를 발표했습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 17:08",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHg4MUJDeHBxOFk5UHlibTRBQVQtSUJ0SllqNWJIbTllWWpuVVVRdkJRQkdpR1dHWXBUQnNhMFFkelRMZFVPRE54S1FDeE1vVU4wamVYLUl0WDZ0V0pGYlFUbDhiU1ZIUC1ON0dWWFBDaU5tWDZxLV8xSzZnbWNRdEV1YWgwd1VuaEt0cGdaMTd5T1ZkSkE?oc=5"
   },
   {
    "id": "c42aa0594f63",
@@ -42212,361 +42568,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-02 16:49",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GWFFiRFltYzQ0SFF6Z01FSkN5c1IybnYzbHpjY1puZ3NQWWg4VTY5X2xYVzlyRFZwMGdIREpJVHNEeEdlVll0STJxdEtySURYblJmZlp3UFRFLWdEdEtZRVg5clZDNDlFOGVXY29FcW42UdIBckFVX3lxTE9GWFFiRFltYzQ0SFF6Z01FSkN5c1IybnYzbHpjY1puZ3NQWWg4VTY5X2xYVzlyRFZwMGdIREpJVHNEeEdlVll0STJxdEtySURYblJmZlp3UFRFLWdEdEtZRVg5clZDNDlFOGVXY29FcW42UQ?oc=5"
-  },
-  {
-   "id": "d2cdd866ddfc",
-   "cat": "IT",
-   "title": "같은 ‘흑백요리사’ 봐도 광고는 다르다...넷플릭스의 K브랜드 전략",
-   "desc": "[지디넷코리아]넷플릭스에서 같은 ‘흑백요리사’를 봐도 시청자마다 다른 광고가 나온다. 식품·가구·외식 등 5개 브랜드가 광고주로 참여했고, 넷플릭스는 시청자 관심사에 맞춰 노출할 광고를 골랐다. 넷플릭스는 이런 광고…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 16:47",
-   "url": "https://zdnet.co.kr/view/?no=20261202135928"
-  },
-  {
-   "id": "679348cf8fe2",
-   "cat": "IT",
-   "title": "팔란티어, 美 국방 AI에 그록 지원…xAI 공급 경로 확대",
-   "desc": "[지디넷코리아]팔란티어가 일론 머스크가 이끄는 인공지능(AI) 기업 xAI의 모델 '그록'을 미국 정부와 국방기관에서도 활용할 수 있도록 지원 범위를 넓혔다.1일(현지시간) 팔란티어는 공식 홈페이지를 통해 미국 정부…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 16:47",
-   "url": "https://zdnet.co.kr/view/?no=20261202164101"
-  },
-  {
-   "id": "d38c74df84ad",
-   "cat": "사회",
-   "title": "침몰 해광호 선체서 화재 추정 흔적 발견…실종자는 아직",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 16:46",
-   "url": "https://www.hankyung.com/article/2026120251497",
-   "tags": []
-  },
-  {
-   "id": "9462a5c90538",
-   "cat": "IT",
-   "title": "[인사] 엠투데이",
-   "desc": "[지디넷코리아][편집국] ▲자동차모빌리티팀장 이정근 ▲부동산유통팀장 한장희",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 16:45",
-   "url": "https://zdnet.co.kr/view/?no=20261202164500"
-  },
-  {
-   "id": "c89c6f21be46",
-   "cat": "국제",
-   "title": "자기 얼굴 수놓은 양탄자 받은 트럼프 \"벽에 자랑스럽게 걸 것\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 16:45",
-   "url": "https://www.hankyung.com/article/2026120251487",
-   "tags": []
-  },
-  {
-   "id": "df518e7aab9e",
-   "cat": "국제",
-   "title": "'몰라보게 날렵해졌네'…867일 만에 모습 드러낸 타이거 우즈",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 16:45",
-   "url": "https://www.hankyung.com/article/202612025185i",
-   "tags": []
-  },
-  {
-   "id": "c6ff304ce7ae",
-   "cat": "증권",
-   "tags": [],
-   "title": "'고수익 기법' 믿었다가 날벼락…'시세 조종' 실상 드러났다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:44",
-   "url": "https://www.hankyung.com/article/2026120251467"
-  },
-  {
-   "id": "cbadb0d95d99",
-   "cat": "IT",
-   "title": "박세준 티오리 대표 \"AI 공격 비용 하락, 이젠 모두가 표적\"",
-   "desc": "[지디넷코리아]박세준 티오리 대표가 2일 \"AI 시대에 공격 비용이 크게 낮아져 모든 조직과 자산이 공격 대상이 됐다\"고 진단했다. 그는 \"이에 맞서 국산 보안 AI를 해킹 문제를 풀며 크는 모델로 훈련시키고 있다\"…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 16:41",
-   "url": "https://zdnet.co.kr/view/?no=20261202161700"
-  },
-  {
-   "id": "fd63cdd9fb8c",
-   "cat": "국제",
-   "title": "버핏 별세에 美 정재계 추모…오바마 \"정직함 덕분에 존경받아\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 16:41",
-   "url": "https://www.hankyung.com/article/2026120251477",
-   "tags": []
-  },
-  {
-   "id": "a11e91211fc3",
-   "cat": "사회",
-   "title": "\"영장 신청 때 증거수집 막은 형소법\"…헌재에 권한쟁의심판 청구돼",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 16:36",
-   "url": "https://www.hankyung.com/article/2026120251457",
-   "tags": []
-  },
-  {
-   "id": "51af78fabd8f",
-   "cat": "IT",
-   "title": "레드햇·IBM, 기존 오픈소스 환경에 보안 패치 제공",
-   "desc": "[지디넷코리아]레드햇과 IBM이 기업에서 사용 중인 오픈소스 패키지 버전을 유지하면서 보안 취약점을 수정할 수 있는 서비스를 아마존웹서비스(AWS) 마켓플레이스에서 공급한다.양사는 오픈소스 보안 패치를 제공하는 '라…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 16:35",
-   "url": "https://zdnet.co.kr/view/?no=20261202163405"
-  },
-  {
-   "id": "4306c9cddbc3",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "자진상폐 아니라는데 급등...미래에셋생명 '미스터리'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:34",
-   "url": "https://www.hankyung.com/article/202612024839i"
-  },
-  {
-   "id": "86344af2f193",
-   "cat": "증권",
-   "tags": [],
-   "title": "투자자 예탁금 90조 육박하는데…신용잔고는 10거래일째 감소",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:33",
-   "url": "https://www.hankyung.com/article/2026120251357"
-  },
-  {
-   "id": "e70303f1e43e",
-   "cat": "사회",
-   "title": "교사 5명 중 4명 \"학교의 외부인 출입 통제 제대로 안 된다\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 16:32",
-   "url": "https://www.hankyung.com/article/2026120251347",
-   "tags": []
-  },
-  {
-   "id": "d932e97bc93d",
-   "cat": "경제",
-   "title": "[단독] 10조원 투자할 '첨단기술 투자회사'…올해 출범 물건너갔다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 16:31",
-   "url": "https://www.hankyung.com/article/202612024958i"
-  },
-  {
-   "id": "b487a68accaf",
-   "cat": "일반",
-   "title": "“지금 기분이 어때?” 물어볼 필요 없나…日 연구진, 눈동자로 심리 읽는 AI 개발",
-   "desc": "눈동자의 움직임이나 심박수, 신체 움직임 등을 분석해 사람의 심리 상태를 파악하는 인공지능(AI) 기술이 일본에서 개발되고 있다. 연구진은 해당 기술이 향후 정신건강 관리뿐만 아니라 개인의 인지 능력과 운동 수행 능…",
-   "src": "전자신문",
-   "date": "2026-12-02 16:30",
-   "url": "https://www.etnews.com/20261202000275",
-   "tags": []
-  },
-  {
-   "id": "5093998303da",
-   "cat": "일반",
-   "title": "한국에서 장사하면서 한국인은 출입 금지?…이천서 등장한 '노코리안존'",
-   "desc": "경기 이천시의 한 외국 식료품점이 한국인의 매장 이용을 제한한다는 공지를 붙여 온라인상에서 논란이 일고 있다. 지난달 30일 소셜미디어(SNS) 스레드에는 '우리 동네에 노코리안존(No Korean Zone)이 등장…",
-   "src": "전자신문",
-   "date": "2026-12-02 16:30",
-   "url": "https://www.etnews.com/20261202000144",
-   "tags": []
-  },
-  {
-   "id": "82ad8a4ebb4c",
-   "cat": "IT",
-   "title": "인텔리빅스, 전천후 AI 카메라 앞세워 국방 시장 공략",
-   "desc": "[지디넷코리아]인텔리빅스가 눈과 비, 안개 등 악천후에도 사람과 차량을 탐지하는 인공지능(AI) 카메라를 앞세워 국방 시장 공략에 나선다. 군 경계시설에 활용할 수 있는 영상감시 기술과 자율주행 순찰로봇 등 국방 특…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 16:30",
-   "url": "https://zdnet.co.kr/view/?no=20261202163043"
-  },
-  {
-   "id": "ed565b3a4ee1",
-   "cat": "증권",
-   "tags": [],
-   "title": "[마감시황] 돌아오는 외국인, 5거래일 연속 매수...로봇·보안주는 차익실현",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:29",
-   "url": "https://www.hankyung.com/article/202612025170i"
-  },
-  {
-   "id": "f9afda32df79",
-   "cat": "증권",
-   "tags": [],
-   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 2일)",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:29",
-   "url": "https://www.hankyung.com/article/202612025114i"
-  },
-  {
-   "id": "d1f00d3ac660",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "올해 코스피 80조 가까이 사들인 기타법인…순매수액 '역대 최대'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:29",
-   "url": "https://www.hankyung.com/article/2026120251337"
-  },
-  {
-   "id": "a4d09c2f1921",
-   "cat": "증권",
-   "tags": [],
-   "title": "바닥 다진 코스피, 5일 연속 상승…\"지난 주부터 삼전닉스 다시 매수\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:27",
-   "url": "https://www.hankyung.com/article/202612024671i"
-  },
-  {
-   "id": "2615cf7e89ae",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국이 19조원 무역흑자 내고도 관세 폭탄…싱가포르 강력 반발 - 진일보 | 전남일보",
-   "desc": "미국이 19조원 무역흑자 내고도 관세 폭탄…싱가포르 강력 반발 진일보 | 전남일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 16:27",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwNUJxS0h5WVEwLU1lYVZWaXJOZDNlWElKX0ZnNmJEdzB3dHBHNWNMc0pyRHRvWG9IeFZpZm1LTnFneUlGX3g1T0QxT3F3bkFpMnFMUlFzZHI1eDFNQXA2LXBwNjFPQm1sbzRmU3pjbw?oc=5"
-  },
-  {
-   "id": "98ca03e0ff3d",
-   "cat": "일반",
-   "title": "삼성화재 위탁업체 메타엠 해킹…고객 18명 휴대전화번호 유출",
-   "desc": "삼성화재는 상담 업무를 위탁한 메타엠 상담콜 시스템이 해킹돼 고객 18명 휴대전화번호가 유출됐다고 2일 밝혔다. 현재까지 휴대전화번호 외에 추가로 유출된 고객정보는 없는 것으로 파악됐다. 메타엠은 지난달 12일 상담…",
-   "src": "전자신문",
-   "date": "2026-12-02 16:26",
-   "url": "https://www.etnews.com/20261202000471",
-   "tags": []
-  },
-  {
-   "id": "0812283947fc",
-   "cat": "일반",
-   "title": "다비드상 '성기 크기' 농담했다가…넷플릭스, 이탈리아에 6억 배상 판결",
-   "desc": "넷플릭스가 르네상스 시대 거장 미켈란젤로의 대표작인 다비드상의 성기 크기를 소재로 농담하는 장면을 영화에 넣었다가 이탈리아에서 6억원대의 손해배상 판결을 받았다. 1일(현지시각) AP통신과 미국 연예 전문매체 버라이…",
-   "src": "전자신문",
-   "date": "2026-12-02 16:25",
-   "url": "https://www.etnews.com/20261202000138",
-   "tags": []
-  },
-  {
-   "id": "e1deafcb703c",
-   "cat": "경제",
-   "title": "파라타항공, 전 좌석 무료 초고속 와이파이 도입…기내 서비스 강화",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 16:22",
-   "url": "https://www.hankyung.com/article/202612025109g"
-  },
-  {
-   "id": "89a8dd7151a7",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국, 첨단 로봇 수출 통제…글로벌 로봇 공급망에 파장 - 인터내셔널포커스",
-   "desc": "중국, 첨단 로봇 수출 통제…글로벌 로봇 공급망에 파장 인터내셔널포커스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 16:21",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xdFpUN2thQVA4MWNqVW1GZmxlS2tHREJFbF9VX3hKRGVzYXFvOVJqUmhmQ1FFODRnMURaR2tDUm1QRDJfQnU5Vlo3VUFLY3JIZGptTWN3?oc=5"
-  },
-  {
-   "id": "4003e566a54c",
-   "cat": "증권",
-   "tags": [],
-   "title": "안덕수 국세청장 \"부동산·자본시장 탈세에 엄정 대응\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:20",
-   "url": "https://www.hankyung.com/article/202612024910i"
-  },
-  {
-   "id": "579c1c8a57df",
-   "cat": "IT",
-   "title": "안국약품, 원료의약품 사업 인수…해외 고객·시장 확대 추진",
-   "desc": "[지디넷코리아]안국약품은 영진약품의 전주공장을 포함한 원료의약품 사업부문을 인수하고 글로벌 원료의약품 시장 진출을 본격화한다.인수 대상은 영진약품 전주공장 자산과 원료의약품 사업 및 관련 연구개발 부문이며, 인수금액…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 16:18",
-   "url": "https://zdnet.co.kr/view/?no=20261202161803"
-  },
-  {
-   "id": "73f94983a937",
-   "cat": "사회",
-   "title": "서정민 법무차관 취임…\"일선 공소청 업무 적체 심각\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 16:18",
-   "url": "https://www.hankyung.com/article/202612025113i",
-   "tags": []
-  },
-  {
-   "id": "35bafd38ca4f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"美, 관세 덕에 존중받아…외국 기업들 수조 달러 투자\" - 뉴스1",
-   "desc": "트럼프 \"美, 관세 덕에 존중받아…외국 기업들 수조 달러 투자\" 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 16:18",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDMXJrNnJpTjNRYV9xWl9ORjBGOHk4MVQ1N3NLOFZ5b01RZ0hBV3VRMHc3WnctSXJRRFZGLWU0dkhYR2FyaVV2UDg3X0xyS25VRDF1RGh4Nlg?oc=5"
-  },
-  {
-   "id": "60a50ec7750a",
-   "cat": "일반",
-   "title": "짐 무거워져도 스스로 자세 바꾸는 '로봇 기술'",
-   "desc": "상황에 따라 스스로 자세를 바꾸는 휴머노이드 로봇 기술이 개발됐습니다. 미국 미시간대학교 연구진은 지난 23일(현지시간) 로봇 제어 기술 '푸시미믹(PushMimic)'을 공개했습니다. 푸시미믹은 로봇이 상자의 무게…",
-   "src": "전자신문",
-   "date": "2026-12-02 16:15",
-   "url": "https://www.etnews.com/20261201000439",
-   "tags": []
-  },
-  {
-   "id": "a0ee0e5e8ac0",
-   "cat": "사회",
-   "title": "오세훈 \"전작권 전환, 서두르는 것이 능사가 아니다\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 16:14",
-   "url": "https://www.hankyung.com/article/202612025046i",
-   "tags": []
-  },
-  {
-   "id": "2d46eaa789c1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "싱가포르 총리 “관세 낮추려 국가 정책 타협 없다” : 국제 - 재경일보",
-   "desc": "싱가포르 총리 “관세 낮추려 국가 정책 타협 없다” : 국제 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 16:13",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kcWFFOWxIOUpHQmgyZTlmZmVVd004d1dYMi15eFJBTW1TSk1JeVRUQWE0MmJqc0ZYWkZQbHNpQU9jX1VTZmRZcFA1MA?oc=5"
-  },
-  {
-   "id": "0cb3ea9ddc0c",
-   "cat": "증권",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "버핏이 남긴 207조 주식…벅셔해서웨이의 향방은? [워런 버핏 별세]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 16:12",
-   "url": "https://www.hankyung.com/article/202612025058i"
   }
  ]
 }
