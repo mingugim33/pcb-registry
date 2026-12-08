@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 4710,
+ "count": 4715,
  "items": [
+  {
+   "id": "04c2611be06f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 07:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800007"
+  },
+  {
+   "id": "9088c3c4e463",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱글로벌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 07:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800001"
+  },
+  {
+   "id": "5da941517a2d",
+   "cat": "업무",
+   "tags": [],
+   "title": "“저수익 사업 팔고 AI반도체 투자”…日, 기업에 세제 혜택",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 07:30",
+   "url": "https://www.hankyung.com/article/202612087689i"
+  },
+  {
+   "id": "5dc5f15a70b3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "50% 관세에도 美 수입 1위…부진했던 철강주 '꿈틀' - 한국경제",
+   "desc": "50% 관세에도 美 수입 1위…부진했던 철강주 '꿈틀' 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 07:30",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95OTAtZ25XaUtTa0pYR3ZIY3lDV2lZUzZsZFFGUWkteEE3ekRXV1JGU2lKRXIwYWVmX0p5OUF6RTdkQmp6YUdabkFFVkVUODQwal84THEwbXhMZw?oc=5"
+  },
   {
    "id": "a639a64252a1",
    "cat": "IT",
@@ -105,6 +151,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-09 06:58",
    "url": "https://www.hankyung.com/article/2026120978987"
+  },
+  {
+   "id": "f020a84fcae7",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "로이터 中, 수출 통제 이후 첫 미국행 갈륨 승인 - SBS Biz",
+   "desc": "로이터 中, 수출 통제 이후 첫 미국행 갈륨 승인 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 06:52",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rVmQ1T0VkUTRBNnp0U093cGVtN0dGV3ZqZENLRDgtVGUyNHlZb3NnSFprbzJCM3dnN3lYempSNlk2Y1RsUlpKYVhPUzZ3Vms3anVr0gFYQVVfeXFMT2VkbkNWa3ZNYmJqaWdqamhOTWJ3R0lfa3dCbHBualk0SmFRT2c1bVZrVXRRcnpRNkVOYWxuY1VPQXA5TFl1QVROZURNUlBZNUZkT3BwX0Rvdg?oc=5"
   },
   {
    "id": "1bfc68fdfbaa",
