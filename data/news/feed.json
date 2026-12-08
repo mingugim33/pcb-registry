@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-08 14:00",
+ "updated": "2026-12-08 14:15",
  "count": 4000,
  "items": [
+  {
+   "id": "f8f35d6e0a34",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)핑거 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 14:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900245"
+  },
   {
    "id": "4bcee4bba74f",
    "cat": "IT",
@@ -137,6 +149,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208134335"
   },
   {
+   "id": "d409ca5dae60",
+   "cat": "일반",
+   "tags": [],
+   "title": "조희대 탄핵 반대한 법관들 놓고 여야 공방…與 “왜 판사들만 성역이냐” 野 “탄핵권 남용”",
+   "desc": "여야가 8일 국회 법제사법위원회 전체회의에서 조희대 대법원장 탄핵 추진에 반대 입장을 낸 법관들을 놓고 맞붙었다. 더불어민주당은 법관들의 집단 의사 표현을 정치 행위로 보고 징계를 거론하자 국민의힘은 민주당이 조 대…",
+   "src": "전자신문",
+   "date": "2026-12-08 13:42",
+   "url": "https://www.etnews.com/20261208000267"
+  },
+  {
    "id": "b109fbc528a2",
    "cat": "IT",
    "tags": [],
@@ -155,6 +177,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 13:41",
    "url": "https://zdnet.co.kr/view/?no=20261208102034"
+  },
+  {
+   "id": "8f5bd13c402e",
+   "cat": "일반",
+   "tags": [],
+   "title": "李, '벤처투자 대전환' 선언…정부가 손실 먼저, 연기금엔 초과수익 더",
+   "desc": "이재명 대통령이 이른바 '정부 벤처투자 정책 대전환'을 강조했다. 성공 여부가 불투명해도 성장 잠재력이 큰 기업과 산업에 자금이 흘러가도록 정부가 먼저 위험을 감수해야 한다는 취지다. 이를 위해 정부는 연기금이 모태…",
+   "src": "전자신문",
+   "date": "2026-12-08 13:41",
+   "url": "https://www.etnews.com/20261208000266"
+  },
+  {
+   "id": "544bd807de84",
+   "cat": "일반",
+   "tags": [],
+   "title": "전남편 살해한 의사, 면회 온 딸과 옷 바꿔 입고 '탈옥'…딸은 감옥에 남았다",
+   "desc": "벨기에에서 전남편을 살해한 혐의로 징역 30년을 선고받은 여성이 면회 온 미성년 딸과 옷을 바꿔 입는 수법으로 탈옥해 경찰이 추적에 나섰다. 7일(현지시간) 영국 BBC와 AP통신 등에 따르면 벨기에 경찰은 전날 수…",
+   "src": "전자신문",
+   "date": "2026-12-08 13:41",
+   "url": "https://www.etnews.com/20261208000265"
   },
   {
    "id": "dcbbafdc2740",
@@ -209,6 +251,16 @@
    "src": "전자신문",
    "date": "2026-12-08 13:20",
    "url": "https://www.etnews.com/20261208000253"
+  },
+  {
+   "id": "e9042c6e962b",
+   "cat": "일반",
+   "tags": [],
+   "title": "트럼프 “美 셧다운 시 한국·일본에도 영향”…해외 주둔 미군 철수도 언급",
+   "desc": "도널드 트럼프 미국 대통령이 연방정부 셧다운(일시적 업무정지) 시 한국과 일본 등 동맹국에도 여파가 미칠 수 있다고 경고했다. 트럼프 대통령은 7일(현지시간) 케네디센터 시상식에 참석해 셧다운 가능성에 대한 취재진…",
+   "src": "전자신문",
+   "date": "2026-12-08 13:18",
+   "url": "https://www.etnews.com/20261208000252"
   },
   {
    "id": "5601d5e38018",
@@ -42371,57 +42423,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 08:13",
    "url": "https://www.hankyung.com/article/202612023328i"
-  },
-  {
-   "id": "acd0dd37c130",
-   "cat": "사회",
-   "title": "경찰, 쿠팡 '허위 세금계산서' 의혹 수사…전·현직 대표도 대상",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 08:12",
-   "url": "https://www.hankyung.com/article/202612023287g"
-  },
-  {
-   "id": "2bb9d82da5b8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “한중일 생산 땐 엄청난 관세” - 브릿지경제",
-   "desc": "트럼프 “한중일 생산 땐 엄청난 관세” 브릿지경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 08:12",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HMF9tOHE4MUJwZlVTb01kUnlCNm9yUDl5ckNoVTlLNjJ6d2hZZmVRUzdwc1RHUUZjdEtrM3BocGQ4Q2t5b1Z0ZHdPdklTMy0yMnRja2NOTQ?oc=5"
-  },
-  {
-   "id": "59ae6c95682f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “한중일 생산 땐 엄청난 관세” - 브릿지경제",
-   "desc": "트럼프 “한중일 생산 땐 엄청난 관세” 브릿지경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 08:12",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBweFI2OFlrT0pDTmY2Tno3Mm56UFRoVWpURGppa3M2bzhRZE80dUtBY1B6dTF4a2VleElIMkNsZWQ1ekpCYktpS2hkT3Z4dDdDdVN6NzZsR1RyZw?oc=5"
-  },
-  {
-   "id": "de5c825cf55a",
-   "cat": "경제",
-   "title": "\"배에 'K-지게차' 싣고 美 진격\"…뒤에는 한국 '게임왕' [인터뷰]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 08:00",
-   "url": "https://www.hankyung.com/article/202612012346g"
-  },
-  {
-   "id": "f9890596fc9f",
-   "cat": "경제",
-   "title": "65세부터 지하철 이용 무료인데…전문가들 지적한 이유 [남정민의 정책레시피]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 08:00",
-   "url": "https://www.hankyung.com/article/202612012174i"
   }
  ]
 }
