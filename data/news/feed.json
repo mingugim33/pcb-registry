@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-08 22:45",
+ "updated": "2026-12-08 23:00",
  "count": 4000,
  "items": [
+  {
+   "id": "cb64617f55aa",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"아들과 차 사라졌다\"…12세 초등생 무면허로 45km 질주",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 22:32",
+   "url": "https://www.hankyung.com/article/2026120877447"
+  },
   {
    "id": "fd4b381e4f8a",
    "cat": "일반",
@@ -31,6 +41,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 22:10",
    "url": "https://zdnet.co.kr/view/?no=20261208221002"
+  },
+  {
+   "id": "a3b24f2d102c",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"남은 3주에 달렸다\"…직장인 '13월의 월급' 늘리는 비결 [연말정산의 고수]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 22:00",
+   "url": "https://www.hankyung.com/article/2026120245726"
+  },
+  {
+   "id": "b153fb85fd1d",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI가 암호기술까지 뚫자…올해 147% 폭등한 '이 주식'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 21:52",
+   "url": "https://www.hankyung.com/article/202612087723i"
   },
   {
    "id": "6d8563cbdd2d",
@@ -42568,38 +42600,6 @@
    "tags": [
     "거래량·특징주"
    ]
-  },
-  {
-   "id": "73a8ab91cdc5",
-   "cat": "증권",
-   "tags": [],
-   "title": "넷플릭스 반토막 날 때 주가 40% 뛴 월트디즈니",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 17:44",
-   "url": "https://www.hankyung.com/article/2026120254331"
-  },
-  {
-   "id": "6534c01a0a1d",
-   "cat": "국제",
-   "title": "전설은 잠들지 않는다…평생 스노볼 굴린 '가치투자 대가'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 17:43",
-   "url": "https://www.hankyung.com/article/2026120254401",
-   "tags": []
-  },
-  {
-   "id": "6605ec42caa5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)더코디 - 주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-02 17:43",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261202000407"
   }
  ]
 }

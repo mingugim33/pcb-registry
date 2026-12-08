@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 4642,
+ "count": 4645,
  "items": [
+  {
+   "id": "cb64617f55aa",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"아들과 차 사라졌다\"…12세 초등생 무면허로 45km 질주",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 22:32",
+   "url": "https://www.hankyung.com/article/2026120877447"
+  },
   {
    "id": "fd4b381e4f8a",
    "cat": "일반",
@@ -31,6 +41,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 22:10",
    "url": "https://zdnet.co.kr/view/?no=20261208221002"
+  },
+  {
+   "id": "a3b24f2d102c",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"남은 3주에 달렸다\"…직장인 '13월의 월급' 늘리는 비결 [연말정산의 고수]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 22:00",
+   "url": "https://www.hankyung.com/article/2026120245726"
+  },
+  {
+   "id": "b153fb85fd1d",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI가 암호기술까지 뚫자…올해 147% 폭등한 '이 주식'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 21:52",
+   "url": "https://www.hankyung.com/article/202612087723i"
   },
   {
    "id": "6d8563cbdd2d",
