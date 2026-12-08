@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-08 14:45",
+ "updated": "2026-12-08 15:00",
  "count": 4000,
  "items": [
+  {
+   "id": "06b4beb0f8e5",
+   "cat": "업무",
+   "tags": [],
+   "title": "현대로템, 차세대 지상 무기 공개",
+   "desc": "현대로템이 현대위아, 기아와 함께 현대자동차그룹의 유무인 무기 체계를 총망라했다.현대로템은 오는 11일까지 열리는 대한민국 국제지상군방위산업전(K-DEX)에 참가해 현대자동차그룹 통합 부스를 운영한다고 8일 밝혔다.…",
+   "src": "디일렉",
+   "date": "2026-12-08 14:55",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66497"
+  },
+  {
+   "id": "a998d7d72f8d",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"700명 CISO·정보보호 담당자 수료\"...KISIA, 5개 권역 교육 성료",
+   "desc": "[지디넷코리아]한국정보보호산업협회(KISIA, 회장 김진수)는 지난 5월부터 9월까지 전국 5개 권역(대구·서울·광주·부산·대전)에서 진행한 '2026년 지역 전략기업 및 CISO 대상 순회 보안교육'을 성황리에 마…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 14:55",
+   "url": "https://zdnet.co.kr/view/?no=20261208145509"
+  },
+  {
+   "id": "0d2a6d7b4638",
+   "cat": "IT",
+   "tags": [],
+   "title": "NHN페이코 해킹에 606만명 정보 유출…간편결제 최대 규모",
+   "desc": "[지디넷코리아]간편결제 서비스 기업 NHN페이코가 해킹 사고로 약 606만명에 달하는 개인·가맹점 회원 개인정보가 유출됐다. 로그인 정보와 결제 비밀번호, 카드 정보 등은 유출되지 않은 것으로 파악됐다.NHN페이코는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 14:53",
+   "url": "https://zdnet.co.kr/view/?no=20261208144634"
+  },
+  {
+   "id": "d25fb70f4079",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"1년만에 1천만불 더\"...안랩, 무역의날 '2천만 불 수출의 탑’ 수상",
+   "desc": "[지디넷코리아]AI-네이티브 보안 플랫폼 기업 안랩(대표 강석균)이 지난 4일 서울 삼성동 코엑스에서 열린 제63회 무역의 날 기념식에서 ‘2천만 불 수출의 탑’과 ‘특별탑’을 동시 수상했다.무역의 날 기념식은 산업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 14:44",
+   "url": "https://zdnet.co.kr/view/?no=20261208144414"
+  },
   {
    "id": "bd2102d86746",
    "cat": "공시",
@@ -13,6 +53,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 14:39",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900340"
+  },
+  {
+   "id": "dc9023575034",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 롯데, 국내 첫 자율주행 트레일러 투입…韓·美 수출 물류 자동화",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 14:37",
+   "url": "https://www.hankyung.com/article/202612086654i"
   },
   {
    "id": "60ebbb569681",
@@ -37,6 +87,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000171"
   },
   {
+   "id": "37ab8e0ad789",
+   "cat": "IT",
+   "tags": [],
+   "title": "[박희범의 과학카페] 기관장도 울고, 간부들도 울고…",
+   "desc": "[지디넷코리아]정부출연연구기관장 퇴임식이 짠한 감동을 줘 화제다.한국기계연구원 본원 소강당에서 지난 7일 오후 진행된 류석현 원장 퇴임식 현장 얘기다. 이날은 기관장도 울컥하고, 경영진들도 목이 맸다. 간부회의서 우…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 14:33",
+   "url": "https://zdnet.co.kr/view/?no=20261208143336"
+  },
+  {
    "id": "3c288d0f0438",
    "cat": "공시",
    "tags": [
@@ -49,10 +109,20 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000151"
   },
   {
+   "id": "55d70a70e1a8",
+   "cat": "사회",
+   "tags": [],
+   "title": "기말고사 앞두고 학생이 서버 털었다…과학영재학교 '발칵'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 14:32",
+   "url": "https://www.hankyung.com/article/202612086582i"
+  },
+  {
    "id": "b96f5deaa517",
    "cat": "IT",
    "tags": [],
-   "title": "박용진 규제합리화위 부위원장 \"K게임 경쟁 상대, 정부 규제 아닌 글로벌 기업이어야”",
+   "title": "박용진 규제합리화위 부위원장 \"K게임 경쟁 상대, 정부 규제 아닌 글로벌 기업이어야\"",
    "desc": "[지디넷코리아]대통령 소속 규제합리화위원회 박용진 부위원장이 국내 게임산업의 글로벌 경쟁력 강화를 위해 불합리한 규제를 개선하고 산업 변화에 맞춰 정부의 제도와 인식도 바뀌어야 한다고 강조했다.박 부위원장은 8일 규…",
    "src": "ZDNet Korea",
    "date": "2026-12-08 14:29",
@@ -81,6 +151,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 14:28",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pUWc3OW1BTVJYWHI3X1hHbWx0bWVLbjJmcGFndnRlSlNxdWZvbkRwXzA4d2tRT29yY0lib0xpZUhFMWI2RENlRmN6clJSczk3VmZWbnpBZDZnc01XZWhkTkZseG5RS2NF0gFuQVVfeXFMUFBHNnhLNjlWZ1JURVZUT2otWmNtWlQzRmFyTzdKdVAxZXk2T0RzT251WUM0c3VwN0FyeDhoWW9UQXV2MUxBZm13YmU3RXo0NS1jQk9MZG5rc3p6cUFWbGlGUl9kcXZ1UTczT0RyMVE?oc=5"
+  },
+  {
+   "id": "d2b22d34c4b9",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'세금 10조 넘게 아낄 수도'…젠슨 황의 놀라운 '절세 기술'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-08 14:28",
+   "url": "https://www.hankyung.com/article/2026120866797"
   },
   {
    "id": "cbf7c0f9cdc2",
@@ -160,7 +242,7 @@
    "id": "6bd65a6ceab5",
    "cat": "IT",
    "tags": [],
-   "title": "\"OTT 포기해도 AI 구독은 못 끊어요\"…요즘 20대 속내",
+   "title": "'넷플릭스보다 좋다고?'…요즘 20대가 푹 빠진 '이 서비스'",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-08 14:20",
@@ -368,6 +450,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 13:52",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900278"
+  },
+  {
+   "id": "bf9f9200e3dc",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] NHN페이코 해킹, 개인정보 570만건 유출…\"결제정보 미포함\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-08 13:52",
+   "url": "https://www.hankyung.com/article/2026120865667"
   },
   {
    "id": "f04556c2b41f",
@@ -42343,92 +42435,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-02 09:12",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1ZGU2V2F3TnN3QzJXSWpBSi00V0JVV1c2Tl9sbnZUM0NkN25qcVo5Ul9KcldrNUdIZUlBTTJQYk44ajVIXzBHVXdQUmRMUjhpZzJCWUVqVjNkOWNtQnc?oc=5"
-  },
-  {
-   "id": "a1a19c030466",
-   "cat": "IT",
-   "title": "헥토이노베이션, 외국인 대상 스테이블코인 결제 실증",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 09:08",
-   "url": "https://www.hankyung.com/article/202612023608i",
-   "tags": []
-  },
-  {
-   "id": "a65d8c61b98d",
-   "cat": "IT",
-   "title": "[Bio News Up-To-Date]국내에서 일어난 바이오산업 관련 소식 업데이트",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 09:05",
-   "url": "https://www.hankyung.com/article/202611307961i",
-   "tags": []
-  },
-  {
-   "id": "5572b23a9c69",
-   "cat": "사회",
-   "title": "초등생에 '김일성·김정일 생일' 적게 했다…성남서 무슨 일이",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 09:04",
-   "url": "https://www.hankyung.com/article/202612023562H"
-  },
-  {
-   "id": "93835798107c",
-   "cat": "IT",
-   "title": "[Monthly Figures]숫자로 보는 제약·바이오산업 주요 이슈와 트렌드",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 09:03",
-   "url": "https://www.hankyung.com/article/202611307912i",
-   "tags": []
-  },
-  {
-   "id": "9bcf205e4974",
-   "cat": "IT",
-   "title": "[Editor's letter]변곡점 맞은 동물실험",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-02 09:02",
-   "url": "https://www.hankyung.com/article/202611307871i",
-   "tags": []
-  },
-  {
-   "id": "6535269eabaf",
-   "cat": "국제",
-   "tags": [],
-   "title": "'4조 GPU 중국으로 밀수'...앨리스 황 추적 - 네이버페이 머니스토리",
-   "desc": "'4조 GPU 중국으로 밀수'...앨리스 황 추적 네이버페이 머니스토리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 09:01",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWaU4xbEg3OGI5UGFDMWh0YV9NUUNyOWhYa19TcWpLZlB4blBTNTFjMmJSY1lhbzlfMjhleWMzNGpFOGs1ZWZIMlNITTlrQUhNa2c?oc=5"
-  },
-  {
-   "id": "575446e5224b",
-   "cat": "경제",
-   "title": "가상자산 무기한선물, 국내에서 과세할 수 있을까 [김기동의 크립토 인사이트]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 09:00",
-   "url": "https://www.hankyung.com/article/202611300112i"
-  },
-  {
-   "id": "f6a760f0cebc",
-   "cat": "경제",
-   "title": "\"설탕도 안 들어가는데 왜?\"…제로 음료마저 가격 오른다 [프라이스&]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 09:00",
-   "url": "https://www.hankyung.com/article/202612013058i"
-  },
-  {
-   "id": "728052cfc241",
-   "cat": "경제",
-   "title": "근정전·경회루 입은 맥심 커피믹스…전통문화 한정판 4종 출시",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 08:56",
-   "url": "https://www.hankyung.com/article/202612023501g"
   }
  ]
 }
