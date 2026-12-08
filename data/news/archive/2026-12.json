@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 4361,
+ "count": 4390,
  "items": [
+  {
+   "id": "7510b60bc61f",
+   "cat": "일반",
+   "tags": [],
+   "title": "사이버 위협 커지는데…정부, 국가안보실 사이버안보 지원조직 기능 축소",
+   "desc": "금융·제조 등 전방위로 보안 위기감이 높아진 가운데 정부가 국가안보실의 사이버안보 실무 지원조직 기능을 축소한 것으로 확인됐다. 인공지능(AI)발 해킹 위협까지 더해지며 각국이 대응력을 강화하는 상황에서 우리나라는…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:30",
+   "url": "https://www.etnews.com/20261208000389"
+  },
   {
    "id": "9bb6e808630e",
    "cat": "업무",
@@ -23,6 +33,26 @@
    "src": "DART 공시",
    "date": "2026-12-08 16:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800554"
+  },
+  {
+   "id": "a52d65b66691",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"이제 남은 날은 5일 뿐\"…코스피 상승에도 웃지 못하는 이유",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:26",
+   "url": "https://www.hankyung.com/article/202612086929i"
+  },
+  {
+   "id": "d481cba0fc67",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 8일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:25",
+   "url": "https://www.hankyung.com/article/202612087078i"
   },
   {
    "id": "a6df99b0e649",
@@ -81,6 +111,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800511"
   },
   {
+   "id": "fc9c31134110",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"10년내 매출 10배 뛴다\"…증권가가 추천한 '이 종목' [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:16",
+   "url": "https://www.hankyung.com/article/202612086885i"
+  },
+  {
+   "id": "1772ad138da9",
+   "cat": "일반",
+   "tags": [],
+   "title": "'제임스 웹' 다음 주자 '로먼'이 공개한 첫 우주…'별 3억개' 100억 화소에 담았다",
+   "desc": "제임스 웹 우주망원경에 이어 인류의 우주 탐사에 새로운 장을 열 낸시 그레이스 로먼 우주망원경이 처음으로 포착한 우주의 모습이 공개됐다. 광활한 카리나 성운부터 수억 개의 별이 빼곡하게 자리 잡은 우리은하 중심부까지…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:15",
+   "url": "https://www.etnews.com/20261208000366"
+  },
+  {
+   "id": "79a253280925",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 데이터센터에 보안까지…삼성SDS·LG CNS 눈길",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:14",
+   "url": "https://www.hankyung.com/article/202612086916i"
+  },
+  {
    "id": "258b69e1b9e0",
    "cat": "공시",
    "tags": [
@@ -101,6 +161,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 16:12",
    "url": "https://zdnet.co.kr/view/?no=20261208160127"
+  },
+  {
+   "id": "d0bd526dd882",
+   "cat": "일반",
+   "tags": [],
+   "title": "줄 서서 먹었는데, '한정선' 위생불량…유명 치킨집도 딱 걸렸다",
+   "desc": "SNS에서 오픈런 열풍을 일으킨 과일 찹쌀떡 브랜드 한정선과 처갓집양념치킨, BBQ 등 주요 치킨 프랜차이즈 가맹점이 식품위생법 위반으로 적발됐다. 배달음식과 무인 식품판매 시장이 확대되는 가운데 정부의 집중 점검에…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:12",
+   "url": "https://www.etnews.com/20261208000404"
   },
   {
    "id": "6450e98fa52d",
@@ -135,6 +205,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000255"
   },
   {
+   "id": "628e5126116a",
+   "cat": "증권",
+   "tags": [],
+   "title": "PBR 0.2배, 이제는 호재…DL·오리온·세아 등 중소형 지주사 '정책 랠리'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:07",
+   "url": "https://www.hankyung.com/article/202612087028i"
+  },
+  {
+   "id": "338a94304579",
+   "cat": "증권",
+   "tags": [],
+   "title": "정부, 22일까지 1호 대미투자사업에 76억弗 송금 검토",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:05",
+   "url": "https://www.hankyung.com/article/202612086692i"
+  },
+  {
+   "id": "204c3951df8d",
+   "cat": "일반",
+   "tags": [],
+   "title": "美 텍사스 발전사업에 100억달러 투입하나…정부, 22일 전 결론",
+   "desc": "정부가 대미투자 1호 사업인 미국 텍사스 가스복합화력발전 프로젝트의 2차 투자금(76억달러) 송금 여부를 이달 22일 이전에 결정한다. 향후 투자금 납입 요청은 분기별로 실시하고 양국 정부 간 사전협의를 거친다. 재…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:04",
+   "url": "https://www.etnews.com/20261208000400"
+  },
+  {
    "id": "70ba51c61fbe",
    "cat": "IT",
    "tags": [],
@@ -155,6 +255,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 16:02",
    "url": "https://zdnet.co.kr/view/?no=20261208155654"
+  },
+  {
+   "id": "a2940a7ad899",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 16:01",
+   "url": "https://www.hankyung.com/article/2026120858841"
   },
   {
    "id": "c27765c0f31a",
@@ -207,6 +317,18 @@
    "url": "https://www.etnews.com/20261208000243"
   },
   {
+   "id": "bb3321518033",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[단독]토스, 뱅킹서클 유럽·호주 결제망 쓴다",
+   "desc": "토스가 글로벌 결제 인프라 기업 뱅킹서클과 손잡았다. 이번 협약으로 토스는 유럽연합(EU)과 영국, 호주 등 현지 결제망을 이용할 길을 열었다. 8일 본지 취재를 종합하면 토스는 최근 뱅킹서클과 협약을 맺었다. 뱅킹…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:00",
+   "url": "https://www.etnews.com/20261208000299"
+  },
+  {
    "id": "995b839fd97f",
    "cat": "경제",
    "tags": [],
@@ -239,6 +361,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000245"
   },
   {
+   "id": "07e40de2c825",
+   "cat": "증권",
+   "tags": [],
+   "title": "[단독] 정부, 장기투자 활성화 고삐…금융투자 세제 개편 착수",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:58",
+   "url": "https://www.hankyung.com/article/202612086901i"
+  },
+  {
    "id": "90bb5a9e3ced",
    "cat": "공시",
    "tags": [
@@ -259,6 +391,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-08 15:57",
    "url": "https://www.hankyung.com/article/202612087032i"
+  },
+  {
+   "id": "65d839219052",
+   "cat": "증권",
+   "tags": [],
+   "title": "녹십자·신세계·에쓰오일…반도체 흔들릴 때 '실적 반등주' 주목",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:57",
+   "url": "https://www.hankyung.com/article/2026120858951"
   },
   {
    "id": "2a5eedd48c8f",
@@ -283,6 +425,16 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQzg3ZU1BaE9sR2FGSXZxcFVNX3FJRXNvd1lQSW84bnU3eE9TbFYtTWg2bWRwNkhJdmE4YUxscWNWVnlBMm5oN2NhUQ?oc=5"
   },
   {
+   "id": "02da0654cff4",
+   "cat": "증권",
+   "tags": [],
+   "title": "퀄리티와 성장을 모두 고려한다면…",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:55",
+   "url": "https://www.hankyung.com/article/2026120858961"
+  },
+  {
    "id": "08defe5725c3",
    "cat": "업무",
    "tags": [],
@@ -303,6 +455,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 15:54",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000228"
+  },
+  {
+   "id": "6ce533350088",
+   "cat": "증권",
+   "tags": [],
+   "title": "차등배당 기업이 한국에서 태동하는가",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:54",
+   "url": "https://www.hankyung.com/article/2026120858981"
   },
   {
    "id": "3d357d6fc849",
@@ -389,6 +551,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208090304"
   },
   {
+   "id": "6d9ecf5ef2d1",
+   "cat": "증권",
+   "tags": [],
+   "title": "상장사 올해 128조 쏜다…NH투자·삼성증권·KT '배당 맛집'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:44",
+   "url": "https://www.hankyung.com/article/2026120859091"
+  },
+  {
    "id": "36490c8415ed",
    "cat": "사회",
    "tags": [],
@@ -397,6 +569,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-08 15:43",
    "url": "https://www.hankyung.com/article/2026120869277"
+  },
+  {
+   "id": "3bd9eab0c97e",
+   "cat": "증권",
+   "tags": [],
+   "title": "앤트로픽 ETF, 편입 비중부터 확인하세요",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:43",
+   "url": "https://www.hankyung.com/article/2026120859001"
   },
   {
    "id": "134454fd00a0",
@@ -409,6 +591,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 15:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900465"
+  },
+  {
+   "id": "f523d1e29553",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성전자는 주주환원, 하이닉스는 가격 매력",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:42",
+   "url": "https://www.hankyung.com/article/2026120859081"
   },
   {
    "id": "1b3cb46dcc3c",
@@ -429,6 +621,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-08 15:41",
    "url": "https://www.hankyung.com/article/202612086983i"
+  },
+  {
+   "id": "4505900d5730",
+   "cat": "증권",
+   "tags": [],
+   "title": "'삼전닉스' 내던질 땐 언제고…엿새 만에 6조원 쓸어담았다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:41",
+   "url": "https://www.hankyung.com/article/2026120859131"
   },
   {
    "id": "2eeb68b6e825",
@@ -453,6 +655,66 @@
    "url": "https://zdnet.co.kr/view/?no=20261208154004"
   },
   {
+   "id": "6cbbb38c99da",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 장 초반 하락 딛고 2%대 상승…5300선 회복",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:39",
+   "url": "https://www.hankyung.com/article/2026120869096"
+  },
+  {
+   "id": "88e3e207a525",
+   "cat": "증권",
+   "tags": [],
+   "title": "미래에셋증권, 방치된 연금…AI가 내 성향·자산 맞춰 투자 설계",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:39",
+   "url": "https://www.hankyung.com/article/2026120859161"
+  },
+  {
+   "id": "4b1df6edd9cd",
+   "cat": "증권",
+   "tags": [],
+   "title": "한국투자증권, 연말에 ISA 만들면 내년에 4000만원까지 투자",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:38",
+   "url": "https://www.hankyung.com/article/2026120859171"
+  },
+  {
+   "id": "a1f4e82706f6",
+   "cat": "증권",
+   "tags": [],
+   "title": "하반기 '돈 번' ETF 7개 중 1개 뿐…수익률 1위, 뭐길래",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:38",
+   "url": "https://www.hankyung.com/article/202612086032i"
+  },
+  {
+   "id": "3d6e99665aee",
+   "cat": "증권",
+   "tags": [],
+   "title": "KB증권, 매수 타이밍 놓쳤다면…연 4%로 이자 챙기세요",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:37",
+   "url": "https://www.hankyung.com/article/2026120859251"
+  },
+  {
+   "id": "a04175e9ec77",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성증권, 주요 원자재 선물 투자…상승·하락 모두 대응",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:37",
+   "url": "https://www.hankyung.com/article/2026120859191"
+  },
+  {
    "id": "05d20ed44670",
    "cat": "IT",
    "tags": [],
@@ -473,6 +735,16 @@
    "url": "https://www.hankyung.com/article/202612086583i"
   },
   {
+   "id": "4c47bd22a046",
+   "cat": "증권",
+   "tags": [],
+   "title": "NH투자증권, 투자 습관까지 AI가 읽고 맞춤 주식 전략 제시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:36",
+   "url": "https://www.hankyung.com/article/2026120859221"
+  },
+  {
    "id": "4f04714b4c8d",
    "cat": "IT",
    "tags": [],
@@ -491,6 +763,16 @@
    "src": "전자신문",
    "date": "2026-12-08 15:35",
    "url": "https://www.etnews.com/20261208000382"
+  },
+  {
+   "id": "38dda18628f2",
+   "cat": "증권",
+   "tags": [],
+   "title": "신한투자증권, DC·IRP 수익률 최상위권…전담팀이 밀착 관리",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 15:35",
+   "url": "https://www.hankyung.com/article/2026120859231"
   },
   {
    "id": "30ff629966b6",
@@ -1061,6 +1343,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-08 14:37",
    "url": "https://www.hankyung.com/article/202612086654i"
+  },
+  {
+   "id": "c963fa2b8312",
+   "cat": "일반",
+   "tags": [],
+   "title": "[뉴스줌인]연기금, 벤처투자로 흐른다…출자요청권 첫 행사 예고",
+   "desc": "중소벤처기업부가 8일 이재명 대통령 주재 국무회의에 보고한 '벤처투자 활성화를 위한 모태펀드 성과확산 방안'은 민간 자금이 부족한 분야에 정부가 마중물 재원을 공급하는 동시에 연기금 등 민간 자금 유입과 투자금 회수…",
+   "src": "전자신문",
+   "date": "2026-12-08 14:36",
+   "url": "https://www.etnews.com/20261208000324"
   },
   {
    "id": "60ebbb569681",
