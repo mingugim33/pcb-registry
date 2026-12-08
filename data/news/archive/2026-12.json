@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 4684,
+ "count": 4689,
  "items": [
+  {
+   "id": "0e5aa0adb7d5",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울시, 동대문 서울시립도서관 '24시간 도서관' 검토",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 06:10",
+   "url": "https://www.hankyung.com/article/202612097788i"
+  },
   {
    "id": "94941f75f761",
    "cat": "IT",
@@ -11,6 +21,38 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 06:00",
    "url": "https://zdnet.co.kr/view/?no=20261208161425"
+  },
+  {
+   "id": "284ae4a74964",
+   "cat": "일반",
+   "tags": [],
+   "title": "사람 2명 죽인 印호랑이, 동물원 탈출 '발칵'… 특공대·드론 수색까지",
+   "desc": "인도 남부에서 올해 초 농장 근로자 2명을 공격해 숨지게 한 것으로 추정되는 호랑이가 동물원을 탈출해 당국에 비상이 걸렸다. 수색 작업에는 특공대와 드론은 물론 호랑이를 유인하기 위한 살아 있는 염소까지 동원됐다.…",
+   "src": "전자신문",
+   "date": "2026-12-09 06:00",
+   "url": "https://www.etnews.com/20261208000415"
+  },
+  {
+   "id": "242727eb6d14",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "제왕절개 직후 프러포즈한 英 남성…비판 쏟아진 이유",
+   "desc": "제왕절개로 아이를 출산한 연인에게 수술실에서 프러포즈한 남성이 뜻밖의 비판을 받고 있습니다. 지난달 27일(현지시간) 영국의 크리스토퍼 에이비슨(39)은 연인 로렌이 아들을 출산하자 신생아 위에 반지 상자를 올려놓고…",
+   "src": "전자신문",
+   "date": "2026-12-09 06:00",
+   "url": "https://www.etnews.com/20261208000203"
+  },
+  {
+   "id": "18865d0c1e9a",
+   "cat": "사회",
+   "tags": [],
+   "title": "1450만원 찾으려다 453만원 더 보냈다…사기 피해자를 노린 사기 [판결문 속의 세상]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 06:00",
+   "url": "https://www.hankyung.com/article/202612037015i"
   },
   {
    "id": "c7f1bdd7b52a",
@@ -23,6 +65,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 05:59",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FTDctM0liTVZETEVWdFRUUVRhVEFCQ3N0cGtUdHdySEtSVE5SZ2szQ01tcjRSNUs0SWRicVBwUDZoUVNLemwxbm9OZ0dvU0hnbW11dkpVeTBwU2ZTX2NHdHowMUM5cm1LbDJhbQ?oc=5"
+  },
+  {
+   "id": "e84603021ae0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "수출 규제 강화에…엔비디아 칩 재판매업체, AI 서버 주문 미국으로 돌려 - CEO Economy",
+   "desc": "수출 규제 강화에…엔비디아 칩 재판매업체, AI 서버 주문 미국으로 돌려 CEO Economy",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 03:28",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWJuMUxVVDgwc2hacG9zMWtuRVNQc2lXbFFENXlLQTl6RDF6OXZfQmdYcjgwY3dRLW50YWM3ZkVkUzBLcUtocjhIWGtRLVBmdWs2OE5adExvSFBQa0haemFveXZ4b2gtZ054Z0hGODl6UWVuSnFrSHNnLW9rN1Y3V0Nab3NVZTE3bFNoTm1zZFVVQ0VPNUVIeEVPNzd6RFZGLTNsenB2cGt5dzQ3?oc=5"
   },
   {
    "id": "a7b4b40fb877",
