@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-08 13:15",
+ "updated": "2026-12-08 13:30",
  "count": 4000,
  "items": [
+  {
+   "id": "488d55cd8f01",
+   "cat": "IT",
+   "tags": [],
+   "title": "포티넷 \"양자내성암호 도입 서둘러야\"…8단계 전환 로드맵 제시",
+   "desc": "[지디넷코리아]글로벌 네트워크 보안 융합 솔루션 기업 포티넷(한국지사장 김종덕)이 공식 블로그를 통해 기업이 양자내성암호(PQC) 전환을 서둘러야 한다고 밝혔다. 이번 글은 칼 윈저(Carl Windsor) 포티넷…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:26",
+   "url": "https://zdnet.co.kr/view/?no=20261208132630"
+  },
   {
    "id": "3cb7e890c8da",
    "cat": "공시",
@@ -15,6 +25,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900240"
   },
   {
+   "id": "170e291d7a70",
+   "cat": "IT",
+   "tags": [],
+   "title": "본인전송요구권 민간 전 분야 확대",
+   "desc": "[지디넷코리아]개인정보보호위원회가 기업과 기관에 흩어진 개인정보를 내가 원하는 곳으로 전송해 쓰는 본인전송요구권을 보건의료, 통신, 에너지 분야에서 민간 전 분야로 넓혔다. 법령이 정한 기준에 해당하는 정보전송자는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:09",
+   "url": "https://zdnet.co.kr/view/?no=20261208130229"
+  },
+  {
+   "id": "ccbb86c1dd06",
+   "cat": "IT",
+   "tags": [],
+   "title": "中, 지구 준위성서 소행성 샘플 채취…美·日 이어 3번째 [우주로 간다]",
+   "desc": "[지디넷코리아]중국의 소행성 탐사선 '톈원 2호'가 지구 준위성인 카모알레와에서 소행성 샘플을 채취했다. 중국은 이번 임무를 통해 일본과 미국에 이어 우주에서 직접 소행성 물질을 채취한 세 번째 국가가 됐다.7일(이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:07",
+   "url": "https://zdnet.co.kr/view/?no=20261208095902"
+  },
+  {
+   "id": "866d60015a85",
+   "cat": "IT",
+   "tags": [],
+   "title": "소프트프릭, AI 모델 프라이버시 진단 특허 5건 등록",
+   "desc": "[지디넷코리아]API 거버넌스 전문기업 소프트프릭(대표 김동철)은 인공지능(AI) 모델 응답을 분석해 학습 데이터와 민감정보의 노출 위험을 진단하는 기술로 특허 5건을 등록했다고 7일 밝혔다. 회사는 자체 AI 보안…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:07",
+   "url": "https://zdnet.co.kr/view/?no=20261208130729"
+  },
+  {
    "id": "6bff1682f42f",
    "cat": "공시",
    "tags": [
@@ -25,6 +65,16 @@
    "src": "DART 공시",
    "date": "2026-12-08 13:05",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000096"
+  },
+  {
+   "id": "12664a9d1603",
+   "cat": "업무",
+   "tags": [],
+   "title": "공급망 참여사 71%, 파트너사 보안 요건 못 맞췄다",
+   "desc": "[지디넷코리아]사이버 보안 업체 카스퍼스키가 24개국 중소중견기업을 조사한 결과, 공급망 참여 기업의 71%가 파트너사의 IT 보안 요건을 모두 충족하지 못한 것으로 나타났다.카스퍼스키는 이 같은 내용의 '계약관련…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 13:05",
+   "url": "https://zdnet.co.kr/view/?no=20261208130006"
   },
   {
    "id": "7007a825f87e",
@@ -57,6 +107,16 @@
    "url": "https://www.etnews.com/20261208000093"
   },
   {
+   "id": "46214d1daf98",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 넣는다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 13:00",
+   "url": "https://www.hankyung.com/article/202612086022g"
+  },
+  {
    "id": "67324d24df95",
    "cat": "IT",
    "tags": [
@@ -69,6 +129,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261208125705"
   },
   {
+   "id": "e22631c6035f",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 엔비디아 로봇용 칩도 수출통제하나…중국 휴머노이드 산업 ‘비상’ - 로봇신문",
+   "desc": "미국, 엔비디아 로봇용 칩도 수출통제하나…중국 휴머노이드 산업 ‘비상’ 로봇신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 12:37",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ySW90Z1lrY0tpM1JNRG94VmxmamFVcV8zZEt4OFBuczFRcGV6czFnS0tJRG5PWW1fMENvYS03aE80RjhWTGRqY0ExQmVWWGNHNkxvX2xYWTZSb0N4NHM3eGZpQUUyRU5sOEhqbQ?oc=5"
+  },
+  {
    "id": "3c2da2a081e6",
    "cat": "일반",
    "tags": [],
@@ -79,10 +151,20 @@
    "url": "https://www.etnews.com/20261208000229"
   },
   {
+   "id": "bcb085d7511b",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY⑥ COMPANY]HLB바이오스텝, 대체시험 포함하는 임상 설계 가능 “내년 서비스 시작해 점차 확대”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 12:32",
+   "url": "https://www.hankyung.com/article/202611308666i"
+  },
+  {
    "id": "be38aaf0c9d8",
    "cat": "IT",
    "tags": [],
-   "title": "[인터뷰] 왕중식 한국IBM 컨설팅 대표 \"AI는 돈 버는 곳부터…전환은 CEO가 이끌어야\"",
+   "title": "왕중식 한국IBM 컨설팅 \"AI는 돈 버는 곳부터…전환은 CEO가 이끌어야\"",
    "desc": "[지디넷코리아]\"AI로 인건비를 줄인다고 하지만 정작 토큰 비용은 계속 올라갑니다. 그러니 AI 투자가 성과로 어떻게 이어지는지 알 수 없는 거죠. 실제로 수익이 나는 곳에 먼저 AI를 도입해야 투자했을 때 얼마가…",
    "src": "ZDNet Korea",
    "date": "2026-12-08 12:28",
@@ -102,7 +184,7 @@
    "id": "c966ded005f1",
    "cat": "업무",
    "tags": [],
-   "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 출하 목표...10월 계획보다 2600만대↓",
+   "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 목표...10월 계획보다 2600만대↓",
    "desc": "[지디넷코리아]삼성전자 스마트폰(MX)사업부가 내년에 스마트폰을 2억 3000만대 출하한다는 계획을 세웠다. 지난 10월 수립했던 2억 5600만대보다 2600만대 적다. 중저가 제품 물량을 줄였다. 내년에도 메모리…",
    "src": "ZDNet Korea",
    "date": "2026-12-08 12:10",
@@ -2909,7 +2991,7 @@
    "id": "3a2353277da7",
    "cat": "경제",
    "tags": [],
-   "title": "\"커피보다 '이거\" 받으러 왔어요\"…스타벅스에 벌어진 일 [강윤지의 유통 체크인]",
+   "title": "\"커피보다 '이거\" 받으러 왔어요\"…스타벅스에서 벌어진 일 [강윤지의 유통 체크인]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 07:00",
@@ -3387,6 +3469,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 00:37",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KYnNXZFBBWFhXYVNxVmxNcDctLXVTbXJjeGtyU2l5SGNlcHhCZWpCT3BMRmlvNEdSZVNpeGJQZzAzQ0pLY21LMVR3?oc=5"
+  },
+  {
+   "id": "53d3e4e7b11d",
+   "cat": "업무",
+   "tags": [],
+   "title": "미 ‘공장 지으라’, 중국 공장 장비 제한, 호남 ‘과잉생산’ 지적…한국 반도체 3중고 - 한겨레",
+   "desc": "미 ‘공장 지으라’, 중국 공장 장비 제한, 호남 ‘과잉생산’ 지적…한국 반도체 3중고 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 00:37",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4za05YWHQ1Vlh1RHdtSmpybmlGTk5fZEpIRGNvNWlPR1pJWUNGelp3YWlxajFFYjBLMTdLTjZhclFtUEh3bGYxRF9LeHZNUXhKVVRzRTQxR3Iyb2JSVDY4SXlzV3pmakZnNVE?oc=5"
   },
   {
    "id": "414b4e0bfa98",
@@ -42321,107 +42413,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-02 07:00",
    "url": "https://www.hankyung.com/article/202612012521g"
-  },
-  {
-   "id": "1512d9d856fd",
-   "cat": "사회",
-   "title": "AI가 결제하고 스테이블코인이 송금하는 시대, 한국은? [태평양의 미래금융]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 07:00",
-   "url": "https://www.hankyung.com/article/202611309010i"
-  },
-  {
-   "id": "9ce76339f379",
-   "cat": "업무",
-   "title": "\"러트닉, 반도체 수출통제 증언 거부\" 美 상원 주장",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 06:59",
-   "url": "https://www.hankyung.com/article/202612023191i",
-   "tags": []
-  },
-  {
-   "id": "dedb089e8e98",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"러트닉, 반도체 수출통제 증언 거부\" 美 상원 주장 - 한국경제",
-   "desc": "\"러트닉, 반도체 수출통제 증언 거부\" 美 상원 주장 한국경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 06:59",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtTV9SOVFGZ0Q4TEhqd0pVSTFLaG10THY1SG4zRFdCXzA1SGlVdl8wRlhuaHBqRUZTNk1mYkd1NVZyUlJhcFc0ZWpYNEJPbVpZLVZRVXk1N2FpZw?oc=5"
-  },
-  {
-   "id": "11e8e31cb776",
-   "cat": "업무",
-   "title": "선거 참패에도 관세 직진…트럼프 \"한중일서 생산시 엄청난 관세\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 06:55",
-   "url": "https://www.hankyung.com/article/2026120231907",
-   "tags": []
-  },
-  {
-   "id": "fd2fbec22695",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "선거 참패에도 관세 직진…트럼프 \"한중일서 생산시 엄청난 관세\" - 한국경제",
-   "desc": "선거 참패에도 관세 직진…트럼프 \"한중일서 생산시 엄청난 관세\" 한국경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 06:55",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43cndLQUVwSk9LZFJJVW5GcGJBS3FPMmlhMFo1Rmx0QzBfNUZmdVozUzdsNFZnTDV5cUhkME9DM1NfUWwxbVRETm1KWVNwY05tTGI4Mk1zUUVzUQ?oc=5"
-  },
-  {
-   "id": "802545760807",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “한·중·일에서 생산하면 막대한 관세”… 중간선거 패배에도 관세 옹호 - Chosunbiz",
-   "desc": "트럼프 “한·중·일에서 생산하면 막대한 관세”… 중간선거 패배에도 관세 옹호 Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 06:40",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbTBuaW9Ua0dnSVpRTF91N0dleV9lTmF3eUZyR3R3MVk1VFBwZkV5LU5icGt4d2RiUWNYNlFUNTRkOHY2aUpIU3NuRzMwai1QM2puNXU4M0FQN01kS2diLXBNZzBNTFVYYU5sRjR2enVOMnkwMkdSMVBtY1Bvb1NEVWtYNGJ6OVlyak9tSHNHRFdCTFJBVUs3WEtRQ3lKUdIBsgFBVV95cUxOMDFsREh6Q29xRFZoakFUTURYVktERWVwS2tHb0tVSTM5VURyczJxMlZZb2hBZ0pIMHhsUk4yLU9jX195RFc5dGJHU25xQmZhYmxyUGRSRnpaUDBZT0hMdF8zUElVVE51WmdMdjA2UXpaelc5WjB0ZFN5anprOFhhcUZFdG5rekx0aHRfajF6OGNvRmloNmdsUXlWczZLSmQxVnktUkttcGVsUm5sOFVvbGdn?oc=5"
-  },
-  {
-   "id": "420dc7c97014",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 관세 없었다면 美는 웃음거리…예상보다 효과 좋아 - 아주경제",
-   "desc": "트럼프 관세 없었다면 美는 웃음거리…예상보다 효과 좋아 아주경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 06:39",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2NjFTWVVENmpQLTNyTWpYZ0hYMDVER2JtaTdPMFR3SVktQ2tHdXdJWU1QRlNqbWJuYUJvN2d4dkt6MndfRTRtMWtBZ3RBM1RjRVBFTXdhX2ZwZ9IBWEFVX3lxTFA5NFZuQXV3bjFia3lBdU8xUC0wM3hCem9tbHlNdW5UZXU2bjdMZXg0bnZlMUV4a25PcldjT0VPRTM5UE9PeEJJSENIeHY5LU9LQ0RTZnpobjU?oc=5"
-  },
-  {
-   "id": "6e03d5bbd8f3",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 “중국 진출하면 위험”…중국은 로봇 수출 통제로 맞불 - 서울경제",
-   "desc": "미국 “중국 진출하면 위험”…중국은 로봇 수출 통제로 맞불 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 06:35",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUN1RVdk9CTDFmWm5EbGRCUGwxWnk2Q0tHVkFjTFd4Z1VIRHYtVXdGUkEyVUcyeFRUWGlDN0N5ZVl0MVp3MTJaWHE1YW1lYTl4a0HSAVNBVV95cUxQS0pHLThUYkpDazhEYW5TenFqTExRaXlNbk5tZ2JKclJZSFEwUTdMUXA2eS11ZEtUdG00RU9nenpkVlUwd01EN2V6cmNTLXhYNlpfMA?oc=5"
-  },
-  {
-   "id": "59482b822168",
-   "cat": "국제",
-   "title": "트럼프 \"'불륜녀 중국 첩자인줄 몰랐다' 젠슨황 진실해보여\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 06:27",
-   "url": "https://www.hankyung.com/article/2026120231627",
-   "tags": [
-    "신생·주목"
-   ]
   }
  ]
 }
