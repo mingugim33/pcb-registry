@@ -1,7 +1,31 @@
 {
  "month": "2026-12",
- "count": 4390,
+ "count": 4393,
  "items": [
+  {
+   "id": "ccb1377cd838",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)롯데렌탈 - 주요사항보고서(주식교환ㆍ이전결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 16:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000290"
+  },
+  {
+   "id": "87b0a40d30d6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)그린플러스 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 16:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000292"
+  },
   {
    "id": "7510b60bc61f",
    "cat": "일반",
@@ -97,6 +121,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 16:20",
    "url": "https://zdnet.co.kr/view/?no=20261208161957"
+  },
+  {
+   "id": "4efe3bfcbdf7",
+   "cat": "IT",
+   "tags": [],
+   "title": "한미약품 \"황상연 대표 사임은 일신상 문제…﻿경영 갈등 무관\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-08 16:18",
+   "url": "https://www.hankyung.com/article/202612087072i"
   },
   {
    "id": "c48bb5f11d62",
