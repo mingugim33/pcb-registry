@@ -1,7 +1,61 @@
 {
  "month": "2026-12",
- "count": 4022,
+ "count": 4051,
  "items": [
+  {
+   "id": "7d65dc24d0c1",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "체육공단, 스포츠산업 창업 지원 운영 기관 워크숍 개최",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-08 10:11",
+   "url": "https://www.hankyung.com/article/202612086013i"
+  },
+  {
+   "id": "63bf60cd3286",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)라이콤 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 10:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900080"
+  },
+  {
+   "id": "b5d6c7f62987",
+   "cat": "경제",
+   "tags": [],
+   "title": "도미노피자, 겨울 신메뉴 '라구 스테이크 피자' 11일 출시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 10:05",
+   "url": "https://www.hankyung.com/article/202612085990i"
+  },
+  {
+   "id": "8b08db980f95",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "또 역사 쓴 안세영…배드민턴 사상 첫 '올해의 여자 선수' 4연패",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-08 10:05",
+   "url": "https://www.hankyung.com/article/202612085984i"
+  },
+  {
+   "id": "617935995b65",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 기업들, 美 AI칩 수출규제 우회…엔비디아와 中 당국 비공개 합의 활용 - 아주경제",
+   "desc": "中 기업들, 美 AI칩 수출규제 우회…엔비디아와 中 당국 비공개 합의 활용 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 10:03",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QQ1R6X3p2SU9RSVVRMnNtY19iSlY1d2k0cTFTRGpWNndfY2lUcUR5RnE4dTRlb192OVpGN21zbGpPcko2VVJuRTZQdUdBT1JCLVVKVzhXbmtSUdIBWEFVX3lxTE1PWTdIRWJpUHFJclpucV8tVk1oczVEX2ZJUVN5NHVzU2E0VmRtYjV5SV9paGU0dUUzbGhmbVY0V01aelFwSWZrRGNEV3pWd21aeUZCZzZJSkI?oc=5"
+  },
   {
    "id": "271b7b4b23f7",
    "cat": "IT",
@@ -25,6 +79,30 @@
    "url": "https://zdnet.co.kr/view/?no=20261208084133"
   },
   {
+   "id": "3e8d852466f4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "아우디, 미국 공장 신설…'폐쇄 위기' 독일 공장은 전기차로 전환",
+   "desc": "독일 완성차 아우디가 미국에 첫 생산공장을 짓되 존폐 위기에 몰린 독일 공장 1곳은 전기차 전용 공장으로 살려두는 절충안을 내놨다. 미국 관세 장벽을 넘기 위해 현지 생산을 선택하는 한편 자국 내 반발을 달래려는 조…",
+   "src": "전자신문",
+   "date": "2026-12-08 09:58",
+   "url": "https://www.etnews.com/20261208000126"
+  },
+  {
+   "id": "046761309702",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"AMD는 제2의 엔비디아 아냐\"…월가, 대중국 수출 통제 리스크 선 긋기 - 연합인포맥스",
+   "desc": "\"AMD는 제2의 엔비디아 아냐\"…월가, 대중국 수출 통제 리스크 선 긋기 연합인포맥스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:57",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pZi1KRXJIblNiT3Z0b0dtb3RmbEM4RkZoT2ljV191MnpiN3dEcEIxWTZ1REVySWI2NFgwY2k4OWNFZjlOazM5V1M5VERkSk5ieklPelFmUVRmSms4MUhoemVoNlVfV2JFeVhGU3NzdTDSAXRBVV95cUxQM05reFRoV0h2TlB5VUpzSkVzY1lQVDlpN3ZhcjF3N3haMWl1OElzVURpWk1aRWd6ZElVMmxzdkYyNmtaQ1dOV2xuT1g3SWNCWEx4STBhRE9UQXhuaXJSak0tSmE3YlowRGdQTWZSZnNSa3A2dQ?oc=5"
+  },
+  {
    "id": "75d0b9acab5d",
    "cat": "공시",
    "tags": [
@@ -37,6 +115,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800100"
   },
   {
+   "id": "c378c00ae377",
+   "cat": "증권",
+   "tags": [],
+   "title": "탄소배출권도 쪼개 투자…한투 \"토큰증권 모든 유형 출시할 것\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:56",
+   "url": "https://www.hankyung.com/article/202612085705i"
+  },
+  {
    "id": "df510d5d8da5",
    "cat": "IT",
    "tags": [],
@@ -47,6 +135,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208094016"
   },
   {
+   "id": "04dae5c944f1",
+   "cat": "증권",
+   "tags": [],
+   "title": "'미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:54",
+   "url": "https://www.hankyung.com/article/2026120858426"
+  },
+  {
    "id": "32f61b9f6e19",
    "cat": "업무",
    "tags": [],
@@ -55,6 +153,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 09:51",
    "url": "https://zdnet.co.kr/view/?no=20261208082817"
+  },
+  {
+   "id": "1eedaa151c5b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "기아, 현대차 이어 美 워싱턴 로비 '총력전'…차량 보안·트럼프 관세 파고 정조준 - 더구루",
+   "desc": "기아, 현대차 이어 美 워싱턴 로비 '총력전'…차량 보안·트럼프 관세 파고 정조준 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90YWc3STJ0QVZEeXlRRW54SHVGa29VRmRFMmc2eWFyVDVQcGZ1X2pCOXI1elNDNUtkMnV2Z0xvMV80VlE3aVBNTWVPRUhIVXZ1dVlxYnk4VDZGUWlRbGc?oc=5"
   },
   {
    "id": "5206254636ba",
@@ -75,6 +185,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 09:46",
    "url": "https://zdnet.co.kr/view/?no=20261208094134"
+  },
+  {
+   "id": "2a700d1fb25e",
+   "cat": "경제",
+   "tags": [],
+   "title": "'이러다가 제조업 뿌리째 뽑힐라'…생각보다 심각한 상황",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 09:46",
+   "url": "https://www.hankyung.com/article/202612085773i"
+  },
+  {
+   "id": "b801097ad9b4",
+   "cat": "증권",
+   "tags": [],
+   "title": "[개장시황] 테슬라 합병 무산·번스타인 쇼크에...코스피 2% 하락 출발",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:44",
+   "url": "https://www.hankyung.com/article/202612085695i"
   },
   {
    "id": "b68139b15fd2",
@@ -111,6 +241,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261208092229"
   },
   {
+   "id": "717cbb01e799",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼성중공업에 휴머노이드 공급\"…빅웨이브로보틱스 '上'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:38",
+   "url": "https://www.hankyung.com/article/2026120857606"
+  },
+  {
+   "id": "4483f20320d8",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "취임 9개월 만에 사퇴라니…주가 7% 넘게 급락한 '이 회사'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:36",
+   "url": "https://www.hankyung.com/article/2026120858236"
+  },
+  {
    "id": "8a5619fd8957",
    "cat": "공시",
    "tags": [
@@ -133,6 +285,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208093122"
   },
   {
+   "id": "2eacdf8b0317",
+   "cat": "일반",
+   "tags": [],
+   "title": "李대통령, 與 4선 의원과 만찬…김민석·정청래 별도로 만나기도",
+   "desc": "이재명 대통령이 더불어민주당 소속 4선 중진 국회의원들과의 만찬에서 당대 화합을 강조했다. 특히 지난 전당대회 과정에서 벌어진 김민석 민주당 대표와 정청래 전 대표의 갈등을 직접적으로 언급하며 통합을 위한 두 사람의…",
+   "src": "전자신문",
+   "date": "2026-12-08 09:30",
+   "url": "https://www.etnews.com/20261208000076"
+  },
+  {
    "id": "3d0053dcbcc5",
    "cat": "IT",
    "tags": [],
@@ -153,6 +315,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261208090156"
   },
   {
+   "id": "fe609a583f2e",
+   "cat": "증권",
+   "tags": [],
+   "title": "KB증권, 서민금융진흥원 OCIO 우선협상대상자 선정",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:28",
+   "url": "https://www.hankyung.com/article/2026120857986"
+  },
+  {
+   "id": "1a8a381a1577",
+   "cat": "국제",
+   "tags": [],
+   "title": "AMD도 중국사업 리스크…CNBC \"엔비디아와 다르다\" - 연합뉴스",
+   "desc": "AMD도 중국사업 리스크…CNBC \"엔비디아와 다르다\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:28",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jenZvUGtxY3BUR1NKQVBmUTBjZFlCZnhPb2c2Q0phMnFEaWhVT0RuUUtUQmIzcHVGRnREVEMtRmhmTm01VW0wcXJHVUdSeVdsaFNIMGJZeFpfTkRab3dqQ9IBYEFVX3lxTE9jenZvUGtxY3BUR1NKQVBmUTBjZFlCZnhPb2c2Q0phMnFEaWhVT0RuUUtUQmIzcHVGRnREVEMtRmhmTm01VW0wcXJHVUdSeVdsaFNIMGJZeFpfTkRab3dqQw?oc=5"
+  },
+  {
    "id": "b164a1a1af59",
    "cat": "업무",
    "tags": [],
@@ -161,6 +343,50 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 09:27",
    "url": "https://zdnet.co.kr/view/?no=20261208091621"
+  },
+  {
+   "id": "759e276d8a68",
+   "cat": "증권",
+   "tags": [],
+   "title": "해킹에 공장 15곳 멈췄다더니…LG엔솔 하락장서 '반전'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:26",
+   "url": "https://www.hankyung.com/article/2026120857796"
+  },
+  {
+   "id": "673e21b800a4",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI 에이전트 표준 논의에…관련주 무더기 상한가",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:25",
+   "url": "https://www.hankyung.com/article/2026120857416"
+  },
+  {
+   "id": "b7b526ead551",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코오롱티슈진, TG-C 미국 임상 3상 또 실패…하한가 직행",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:25",
+   "url": "https://www.hankyung.com/article/2026120857856"
+  },
+  {
+   "id": "8dfaaa443520",
+   "cat": "증권",
+   "tags": [],
+   "title": "형은 109억 건물주인데…주식 '-90%' 찍은 양세찬의 한탄",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:24",
+   "url": "https://www.hankyung.com/article/202612085690H"
   },
   {
    "id": "e0ac1538545a",
@@ -185,6 +411,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-08 09:22",
    "url": "https://www.hankyung.com/article/202612085429i"
+  },
+  {
+   "id": "782ba13e38dd",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"AI에 돈 쏟아붓는다더니\"…삼전닉스 또 악재 터졌다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:22",
+   "url": "https://www.hankyung.com/article/2026120857466"
   },
   {
    "id": "c05108604da6",
@@ -217,6 +453,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208091943"
   },
   {
+   "id": "480b1349f3ba",
+   "cat": "경제",
+   "tags": [],
+   "title": "세아상역, 글로벌 기후변화 대응 평가 최고등급…업계 유일",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 09:20",
+   "url": "https://www.hankyung.com/article/202612085753i"
+  },
+  {
    "id": "8fec2182e29e",
    "cat": "업무",
    "tags": [
@@ -229,6 +475,18 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ReC1jaGpyWW1XU3hhN2JFSWw5RGZzYW92THEySHNuVFVWbEVybDRCcW9iTFFRRWJmMDR0cGVjQ2xfNWxFaVY3cnZzUzRkYnE4SGF0UTJjX1FWZlc4QnNWX1IyMWJGWk81b3RlTV9B?oc=5"
   },
   {
+   "id": "7d7f225c9887",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘35% 관세’ 급한 베트남, 트럼프 회담 하루 전 차남 에릭부터 만난다 - 아시아투데이",
+   "desc": "‘35% 관세’ 급한 베트남, 트럼프 회담 하루 전 차남 에릭부터 만난다 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:19",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTElEREE0SVIwdzd1ZkRodjA5ZTZBVjRvek5xamVLNVBsTVR1dUtKbnFtbUpFMHY3TllkRXpmQkNKY0NnandlTDc1TWJWVzBEQ045Yk5LdndWQU1rSk9qdTNKWnJTNHhKc2pmVw?oc=5"
+  },
+  {
    "id": "24acce2f3632",
    "cat": "IT",
    "tags": [],
@@ -239,6 +497,38 @@
    "url": "https://zdnet.co.kr/view/?no=20261208091852"
   },
   {
+   "id": "63cb6faec284",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG엔솔, 멈췄던 공장 재가동…이르면 9일 전면 정상화",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 09:13",
+   "url": "https://www.hankyung.com/article/2026120857027"
+  },
+  {
+   "id": "79b90aa005f4",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼표시멘트, 에너지 효율혁신 우수기업 선정…연료 사용량 절감",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 09:13",
+   "url": "https://www.hankyung.com/article/202612085719i"
+  },
+  {
+   "id": "c7b3e0861d65",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 1%대 하락해 5100선으로 밀려…삼전닉스 약세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:13",
+   "url": "https://www.hankyung.com/article/2026120856186"
+  },
+  {
    "id": "b5b2c2e0ae28",
    "cat": "IT",
    "tags": [],
@@ -247,6 +537,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 09:11",
    "url": "https://zdnet.co.kr/view/?no=20261208091111"
+  },
+  {
+   "id": "2f753286adf2",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "엔비디아 중국과 비밀 합의?, 마이크론 등급 하향…그런데 \"반도체 강세\" 돌아선 MS [김현석의 월스트리트나우]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:11",
+   "url": "https://www.hankyung.com/article/202612085327i"
   },
   {
    "id": "d36309d338df",
@@ -737,6 +1039,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-08 08:32",
    "url": "https://www.hankyung.com/article/202612085558i"
+  },
+  {
+   "id": "e9024a068322",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세 압박과 트럼프 타워 — 베트남의 선택이 한국에 던지는 질문 - 얼리어답터뉴스",
+   "desc": "관세 압박과 트럼프 타워 — 베트남의 선택이 한국에 던지는 질문 얼리어답터뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 08:32",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJSHdzMkFhYWFXVFJNMDFDQzdvT1NPWE5xRlF4VEVVaXZDS3R1SHlkMnQ4dGNZMjlPblVQRlhib05ZYmVDNUJwdlpR?oc=5"
   },
   {
    "id": "16bdb04f50da",

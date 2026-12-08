@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-08 10:00",
+ "updated": "2026-12-08 10:15",
  "count": 4000,
  "items": [
+  {
+   "id": "7d65dc24d0c1",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "체육공단, 스포츠산업 창업 지원 운영 기관 워크숍 개최",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-08 10:11",
+   "url": "https://www.hankyung.com/article/202612086013i"
+  },
+  {
+   "id": "63bf60cd3286",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)라이콤 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 10:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900080"
+  },
+  {
+   "id": "b5d6c7f62987",
+   "cat": "경제",
+   "tags": [],
+   "title": "도미노피자, 겨울 신메뉴 '라구 스테이크 피자' 11일 출시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 10:05",
+   "url": "https://www.hankyung.com/article/202612085990i"
+  },
+  {
+   "id": "8b08db980f95",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "또 역사 쓴 안세영…배드민턴 사상 첫 '올해의 여자 선수' 4연패",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-08 10:05",
+   "url": "https://www.hankyung.com/article/202612085984i"
+  },
+  {
+   "id": "617935995b65",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 기업들, 美 AI칩 수출규제 우회…엔비디아와 中 당국 비공개 합의 활용 - 아주경제",
+   "desc": "中 기업들, 美 AI칩 수출규제 우회…엔비디아와 中 당국 비공개 합의 활용 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 10:03",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QQ1R6X3p2SU9RSVVRMnNtY19iSlY1d2k0cTFTRGpWNndfY2lUcUR5RnE4dTRlb192OVpGN21zbGpPcko2VVJuRTZQdUdBT1JCLVVKVzhXbmtSUdIBWEFVX3lxTE1PWTdIRWJpUHFJclpucV8tVk1oczVEX2ZJUVN5NHVzU2E0VmRtYjV5SV9paGU0dUUzbGhmbVY0V01aelFwSWZrRGNEV3pWd21aeUZCZzZJSkI?oc=5"
+  },
   {
    "id": "271b7b4b23f7",
    "cat": "IT",
@@ -25,6 +79,30 @@
    "url": "https://zdnet.co.kr/view/?no=20261208084133"
   },
   {
+   "id": "3e8d852466f4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "아우디, 미국 공장 신설…'폐쇄 위기' 독일 공장은 전기차로 전환",
+   "desc": "독일 완성차 아우디가 미국에 첫 생산공장을 짓되 존폐 위기에 몰린 독일 공장 1곳은 전기차 전용 공장으로 살려두는 절충안을 내놨다. 미국 관세 장벽을 넘기 위해 현지 생산을 선택하는 한편 자국 내 반발을 달래려는 조…",
+   "src": "전자신문",
+   "date": "2026-12-08 09:58",
+   "url": "https://www.etnews.com/20261208000126"
+  },
+  {
+   "id": "046761309702",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"AMD는 제2의 엔비디아 아냐\"…월가, 대중국 수출 통제 리스크 선 긋기 - 연합인포맥스",
+   "desc": "\"AMD는 제2의 엔비디아 아냐\"…월가, 대중국 수출 통제 리스크 선 긋기 연합인포맥스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:57",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pZi1KRXJIblNiT3Z0b0dtb3RmbEM4RkZoT2ljV191MnpiN3dEcEIxWTZ1REVySWI2NFgwY2k4OWNFZjlOazM5V1M5VERkSk5ieklPelFmUVRmSms4MUhoemVoNlVfV2JFeVhGU3NzdTDSAXRBVV95cUxQM05reFRoV0h2TlB5VUpzSkVzY1lQVDlpN3ZhcjF3N3haMWl1OElzVURpWk1aRWd6ZElVMmxzdkYyNmtaQ1dOV2xuT1g3SWNCWEx4STBhRE9UQXhuaXJSak0tSmE3YlowRGdQTWZSZnNSa3A2dQ?oc=5"
+  },
+  {
    "id": "75d0b9acab5d",
    "cat": "공시",
    "tags": [
@@ -37,6 +115,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800100"
   },
   {
+   "id": "c378c00ae377",
+   "cat": "증권",
+   "tags": [],
+   "title": "탄소배출권도 쪼개 투자…한투 \"토큰증권 모든 유형 출시할 것\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:56",
+   "url": "https://www.hankyung.com/article/202612085705i"
+  },
+  {
    "id": "df510d5d8da5",
    "cat": "IT",
    "tags": [],
@@ -47,6 +135,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208094016"
   },
   {
+   "id": "04dae5c944f1",
+   "cat": "증권",
+   "tags": [],
+   "title": "'미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:54",
+   "url": "https://www.hankyung.com/article/2026120858426"
+  },
+  {
    "id": "32f61b9f6e19",
    "cat": "업무",
    "tags": [],
@@ -55,6 +153,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 09:51",
    "url": "https://zdnet.co.kr/view/?no=20261208082817"
+  },
+  {
+   "id": "1eedaa151c5b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "기아, 현대차 이어 美 워싱턴 로비 '총력전'…차량 보안·트럼프 관세 파고 정조준 - 더구루",
+   "desc": "기아, 현대차 이어 美 워싱턴 로비 '총력전'…차량 보안·트럼프 관세 파고 정조준 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90YWc3STJ0QVZEeXlRRW54SHVGa29VRmRFMmc2eWFyVDVQcGZ1X2pCOXI1elNDNUtkMnV2Z0xvMV80VlE3aVBNTWVPRUhIVXZ1dVlxYnk4VDZGUWlRbGc?oc=5"
   },
   {
    "id": "5206254636ba",
@@ -75,6 +185,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 09:46",
    "url": "https://zdnet.co.kr/view/?no=20261208094134"
+  },
+  {
+   "id": "2a700d1fb25e",
+   "cat": "경제",
+   "tags": [],
+   "title": "'이러다가 제조업 뿌리째 뽑힐라'…생각보다 심각한 상황",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 09:46",
+   "url": "https://www.hankyung.com/article/202612085773i"
+  },
+  {
+   "id": "b801097ad9b4",
+   "cat": "증권",
+   "tags": [],
+   "title": "[개장시황] 테슬라 합병 무산·번스타인 쇼크에...코스피 2% 하락 출발",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:44",
+   "url": "https://www.hankyung.com/article/202612085695i"
   },
   {
    "id": "b68139b15fd2",
@@ -111,6 +241,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261208092229"
   },
   {
+   "id": "717cbb01e799",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼성중공업에 휴머노이드 공급\"…빅웨이브로보틱스 '上'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:38",
+   "url": "https://www.hankyung.com/article/2026120857606"
+  },
+  {
+   "id": "4483f20320d8",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "취임 9개월 만에 사퇴라니…주가 7% 넘게 급락한 '이 회사'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:36",
+   "url": "https://www.hankyung.com/article/2026120858236"
+  },
+  {
    "id": "8a5619fd8957",
    "cat": "공시",
    "tags": [
@@ -133,6 +285,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208093122"
   },
   {
+   "id": "2eacdf8b0317",
+   "cat": "일반",
+   "tags": [],
+   "title": "李대통령, 與 4선 의원과 만찬…김민석·정청래 별도로 만나기도",
+   "desc": "이재명 대통령이 더불어민주당 소속 4선 중진 국회의원들과의 만찬에서 당대 화합을 강조했다. 특히 지난 전당대회 과정에서 벌어진 김민석 민주당 대표와 정청래 전 대표의 갈등을 직접적으로 언급하며 통합을 위한 두 사람의…",
+   "src": "전자신문",
+   "date": "2026-12-08 09:30",
+   "url": "https://www.etnews.com/20261208000076"
+  },
+  {
    "id": "3d0053dcbcc5",
    "cat": "IT",
    "tags": [],
@@ -153,6 +315,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261208090156"
   },
   {
+   "id": "fe609a583f2e",
+   "cat": "증권",
+   "tags": [],
+   "title": "KB증권, 서민금융진흥원 OCIO 우선협상대상자 선정",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:28",
+   "url": "https://www.hankyung.com/article/2026120857986"
+  },
+  {
+   "id": "1a8a381a1577",
+   "cat": "국제",
+   "tags": [],
+   "title": "AMD도 중국사업 리스크…CNBC \"엔비디아와 다르다\" - 연합뉴스",
+   "desc": "AMD도 중국사업 리스크…CNBC \"엔비디아와 다르다\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:28",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jenZvUGtxY3BUR1NKQVBmUTBjZFlCZnhPb2c2Q0phMnFEaWhVT0RuUUtUQmIzcHVGRnREVEMtRmhmTm01VW0wcXJHVUdSeVdsaFNIMGJZeFpfTkRab3dqQ9IBYEFVX3lxTE9jenZvUGtxY3BUR1NKQVBmUTBjZFlCZnhPb2c2Q0phMnFEaWhVT0RuUUtUQmIzcHVGRnREVEMtRmhmTm01VW0wcXJHVUdSeVdsaFNIMGJZeFpfTkRab3dqQw?oc=5"
+  },
+  {
    "id": "b164a1a1af59",
    "cat": "업무",
    "tags": [],
@@ -161,6 +343,50 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 09:27",
    "url": "https://zdnet.co.kr/view/?no=20261208091621"
+  },
+  {
+   "id": "759e276d8a68",
+   "cat": "증권",
+   "tags": [],
+   "title": "해킹에 공장 15곳 멈췄다더니…LG엔솔 하락장서 '반전'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:26",
+   "url": "https://www.hankyung.com/article/2026120857796"
+  },
+  {
+   "id": "673e21b800a4",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI 에이전트 표준 논의에…관련주 무더기 상한가",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:25",
+   "url": "https://www.hankyung.com/article/2026120857416"
+  },
+  {
+   "id": "b7b526ead551",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코오롱티슈진, TG-C 미국 임상 3상 또 실패…하한가 직행",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:25",
+   "url": "https://www.hankyung.com/article/2026120857856"
+  },
+  {
+   "id": "8dfaaa443520",
+   "cat": "증권",
+   "tags": [],
+   "title": "형은 109억 건물주인데…주식 '-90%' 찍은 양세찬의 한탄",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:24",
+   "url": "https://www.hankyung.com/article/202612085690H"
   },
   {
    "id": "e0ac1538545a",
@@ -185,6 +411,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-08 09:22",
    "url": "https://www.hankyung.com/article/202612085429i"
+  },
+  {
+   "id": "782ba13e38dd",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"AI에 돈 쏟아붓는다더니\"…삼전닉스 또 악재 터졌다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:22",
+   "url": "https://www.hankyung.com/article/2026120857466"
   },
   {
    "id": "c05108604da6",
@@ -217,6 +453,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208091943"
   },
   {
+   "id": "480b1349f3ba",
+   "cat": "경제",
+   "tags": [],
+   "title": "세아상역, 글로벌 기후변화 대응 평가 최고등급…업계 유일",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 09:20",
+   "url": "https://www.hankyung.com/article/202612085753i"
+  },
+  {
    "id": "8fec2182e29e",
    "cat": "업무",
    "tags": [
@@ -229,6 +475,18 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ReC1jaGpyWW1XU3hhN2JFSWw5RGZzYW92THEySHNuVFVWbEVybDRCcW9iTFFRRWJmMDR0cGVjQ2xfNWxFaVY3cnZzUzRkYnE4SGF0UTJjX1FWZlc4QnNWX1IyMWJGWk81b3RlTV9B?oc=5"
   },
   {
+   "id": "7d7f225c9887",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘35% 관세’ 급한 베트남, 트럼프 회담 하루 전 차남 에릭부터 만난다 - 아시아투데이",
+   "desc": "‘35% 관세’ 급한 베트남, 트럼프 회담 하루 전 차남 에릭부터 만난다 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 09:19",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aTElEREE0SVIwdzd1ZkRodjA5ZTZBVjRvek5xamVLNVBsTVR1dUtKbnFtbUpFMHY3TllkRXpmQkNKY0NnandlTDc1TWJWVzBEQ045Yk5LdndWQU1rSk9qdTNKWnJTNHhKc2pmVw?oc=5"
+  },
+  {
    "id": "24acce2f3632",
    "cat": "IT",
    "tags": [],
@@ -239,6 +497,38 @@
    "url": "https://zdnet.co.kr/view/?no=20261208091852"
   },
   {
+   "id": "63cb6faec284",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG엔솔, 멈췄던 공장 재가동…이르면 9일 전면 정상화",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 09:13",
+   "url": "https://www.hankyung.com/article/2026120857027"
+  },
+  {
+   "id": "79b90aa005f4",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼표시멘트, 에너지 효율혁신 우수기업 선정…연료 사용량 절감",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 09:13",
+   "url": "https://www.hankyung.com/article/202612085719i"
+  },
+  {
+   "id": "c7b3e0861d65",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 1%대 하락해 5100선으로 밀려…삼전닉스 약세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:13",
+   "url": "https://www.hankyung.com/article/2026120856186"
+  },
+  {
    "id": "b5b2c2e0ae28",
    "cat": "IT",
    "tags": [],
@@ -247,6 +537,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 09:11",
    "url": "https://zdnet.co.kr/view/?no=20261208091111"
+  },
+  {
+   "id": "2f753286adf2",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "엔비디아 중국과 비밀 합의?, 마이크론 등급 하향…그런데 \"반도체 강세\" 돌아선 MS [김현석의 월스트리트나우]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 09:11",
+   "url": "https://www.hankyung.com/article/202612085327i"
   },
   {
    "id": "d36309d338df",
@@ -422,7 +724,7 @@
    "id": "f4558635b3f7",
    "cat": "경제",
    "tags": [],
-   "title": "990원 소주 990만병 풀더니…이번엔 1990원짜리 나왔다 [권용훈의 트렌드워치]",
+   "title": "'990원 소주' 들여놓자마자 완판…이번에도 작정하고 내놨다 [권용훈의 트렌드워치]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 09:00",
@@ -516,7 +818,7 @@
    "id": "51b24d1f97d7",
    "cat": "증권",
    "tags": [],
-   "title": "반도체주 꺾이면 코스닥?…'종목 장세' 조건 따져보니 [분석+]",
+   "title": "삼전닉스만 바라봤는데…증권가가 주목한 '다음 타자' [분석+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-08 08:54",
@@ -737,6 +1039,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-08 08:32",
    "url": "https://www.hankyung.com/article/202612085558i"
+  },
+  {
+   "id": "e9024a068322",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세 압박과 트럼프 타워 — 베트남의 선택이 한국에 던지는 질문 - 얼리어답터뉴스",
+   "desc": "관세 압박과 트럼프 타워 — 베트남의 선택이 한국에 던지는 질문 얼리어답터뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 08:32",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJSHdzMkFhYWFXVFJNMDFDQzdvT1NPWE5xRlF4VEVVaXZDS3R1SHlkMnQ4dGNZMjlPblVQRlhib05ZYmVDNUJwdlpR?oc=5"
   },
   {
    "id": "16bdb04f50da",
@@ -1266,7 +1580,7 @@
    "id": "d24ccb5e3afc",
    "cat": "경제",
    "tags": [],
-   "title": "한국 기업들 '8000억 빚더미' 앉았는데…北서 포착된 모습 [전선의 손익계산서]",
+   "title": "\"내 공장인데 들어가지도 못한다\"…10년 버틴 사장님 결국 [전선의 손익계산서]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-08 07:00",
@@ -41983,275 +42297,6 @@
    "src": "전자신문",
    "date": "2026-12-01 16:00",
    "url": "https://www.etnews.com/20261201000237"
-  },
-  {
-   "id": "d2fde39cea5e",
-   "cat": "업무",
-   "title": "삼성전자, '41% 싼' AI 노트북으로 인도 PC판 흔든다",
-   "desc": "삼성전자가 실속형 인공지능(AI) 노트북 'New 갤럭시 북6'를 인도에 출시하며 신흥시장 공략에 나섰다. 한국, 미국, 영국 등 주요국에 이어 판매 지역을 인도로 넓혔다. 프리미엄 중심이던 갤럭시 북6 시리즈 가격…",
-   "src": "전자신문",
-   "date": "2026-12-01 16:00",
-   "url": "https://www.etnews.com/20261201000218"
-  },
-  {
-   "id": "922ab91cbba5",
-   "cat": "일반",
-   "title": "“경쟁력 저하·인재 유출 뻔한데”…지방 이전 거론에 과기 주요 기관 속앓이",
-   "desc": "정부의 공공기관 2차 지방 이전 발표가 임박하면서 과학기술계 주요 기관의 우려가 커지고 있다. 산·학·연 집적 효과와 전문 인력 확보 효율성 등을 배제한 채 국가 균형 발전 논리로 이전이 추진되면서다. 1일 과학기술…",
-   "src": "전자신문",
-   "date": "2026-12-01 16:00",
-   "url": "https://www.etnews.com/20261201000214"
-  },
-  {
-   "id": "702f9ff82b63",
-   "cat": "업무",
-   "title": "Samsung Display to supply QD-OLED panels to EIZO for its first OLED ColorEdge professional monitor",
-   "desc": "Samsung Display announced that it will supply 31.5\" 4K QD-OLED panels to Japan's EIZO, for the ColorEdge CG3200X - the f…",
-   "src": "OLED-Info",
-   "date": "2026-12-01 15:37",
-   "url": "https://www.oled-info.com/samsung-display-supply-qd-oled-panels-eizo-its-first-oled-coloredge",
-   "tags": []
-  },
-  {
-   "id": "a4fcd967bb62",
-   "cat": "업무",
-   "title": "금 맡기고 대출받는다…에일릿·피에코·TPA코리아 보험 개발",
-   "desc": "개인이 보유한 실물 금을 담보로 금융기관에서 대출받을 수 있도록 특화 보험상품 개발이 추진된다. 금값 하락에 따른 금융기관의 손실 위험을 줄이고 실물 금을 활용한 담보대출과 토큰증권(STO) 시장을 활성화한다는 취지…",
-   "src": "전자신문",
-   "date": "2026-12-01 15:35",
-   "url": "https://www.etnews.com/20261201000375"
-  },
-  {
-   "id": "4cff3cde9087",
-   "cat": "IT",
-   "title": "라세미아, 가뭄저항성 생명공학 콩 우루과이 상업화 승인 신청",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-01 15:32",
-   "url": "https://www.hankyung.com/article/2026113096527",
-   "tags": []
-  },
-  {
-   "id": "c7ccea0540e7",
-   "cat": "업무",
-   "title": "센시리온, 디에프로봇에 실내 유해물질 감지용 센서 공급",
-   "desc": "스위스 센서 전문기업 센시리온이 오픈소스 하드웨어 전문기업 디에프로봇(DFRobot)과 실내 공기질 측정 분야에서 협력한다.센시리온은 디에프로봇이 신규 포름알데히드(HCHO) 감지 모듈 '그래비티 SFA40(Grav…",
-   "src": "디일렉",
-   "date": "2026-12-01 15:29",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66140",
-   "tags": []
-  },
-  {
-   "id": "90913e7172aa",
-   "cat": "일반",
-   "title": "전채부터 디저트까지 싹 먹더니 '먹튀'…英 식당 “9명을 수배합니다”",
-   "desc": "영국의 한 음식점에서 여성 9명이 전채부터 디저트까지 주문해 배불리 먹고도 40만원이 넘는 식대를 지불하지 않은 채 사라져 업주가 분통을 터뜨렸다. 경찰은 무전취식 사건으로 접수해 조사 중이다. 30일(현지시간) 데…",
-   "src": "전자신문",
-   "date": "2026-12-01 15:20",
-   "url": "https://www.etnews.com/20261201000344"
-  },
-  {
-   "id": "ab59838e7734",
-   "cat": "업무",
-   "title": "SK하이닉스, PCIe 6.0 SSD 생산 준비...내년 하반기 양산 전망",
-   "desc": "삼성전자와 마이크론에 이어 SK하이닉스도 고속 데이터 전송 규격인 PCI익스프레스(PCIe) 6.0을 지원하는 기업용 솔리드스테이트드라이브(SSD) 생산을 준비하고 있다. 업계에선 SK하이닉스가 내년 하반기 양산에…",
-   "src": "디일렉",
-   "date": "2026-12-01 15:14",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66113"
-  },
-  {
-   "id": "8d3f4bd1b54b",
-   "cat": "일반",
-   "title": "李 “무료 반대”…15일 첫선 '모두의 AI' 구독료, 지역화폐로 환급될까",
-   "desc": "이재명 대통령의 핵심 공약이었던 '모두의 AI'가 이달 15일경 첫선을 보인다. 다만 이 대통령은 서비스 가치 인정을 위해 '완전 무료화' 대신 '유료 운영'이 바람직하다고 밝혔다. 이에 따라 구독료에 해당하는 금액…",
-   "src": "전자신문",
-   "date": "2026-12-01 15:08",
-   "url": "https://www.etnews.com/20261201000353"
-  },
-  {
-   "id": "a2cb14e917d9",
-   "cat": "업무",
-   "title": "HPE 주니퍼 라우터 취약점, 실제 공격에 악용",
-   "desc": "HPE '주니퍼 세션 스마트 라우터(Session Smart Router)'의 치명적 취약점을 악용한 실제 공격 사례가 확인됐다.1일 외신에 따르면 지난 10월 25일 'HPE 주니퍼 세션 스마트 컨덕터'에서 발견된…",
-   "src": "디일렉",
-   "date": "2026-12-01 15:05",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66141"
-  },
-  {
-   "id": "c6030f2af222",
-   "cat": "일반",
-   "title": "테슬라 FSD v15, 화려한 3D 화면 이면엔 '4연속 급제동'·연산 한계 논란",
-   "desc": "테슬라가 성능 '25배 향상'과 3차원(3D) 주행 시각화를 앞세워 북미 시장에 배포한 최신 자율주행 소프트웨어 'FSD(Full Self-Driving) v15'가 초기 주행 단계에서 잦은 급제동과 소심 주행 논란…",
-   "src": "전자신문",
-   "date": "2026-12-01 15:03",
-   "url": "https://www.etnews.com/20261201000348"
-  },
-  {
-   "id": "4112c571be62",
-   "cat": "일반",
-   "title": "'AI x 소프트웨이브 2026' 2일 개막…AI·SW 산업 혁신 한눈에",
-   "desc": "인공지능(AI)을 중심으로 소프트웨어(SW) 산업의 기술과 사업 영역이 빠르게 확장되는 가운데 국내외 기업의 최신 기술과 비즈니스 기회를 한자리에서 살펴볼 수 있는 전시회가 열린다. 제11회 대한민국 소프트웨어대전…",
-   "src": "전자신문",
-   "date": "2026-12-01 15:01",
-   "url": "https://www.etnews.com/20261201000346"
-  },
-  {
-   "id": "985c563bed4c",
-   "cat": "일반",
-   "title": "오픈AI·앤트로픽, AI 안전·속도조절 재차 촉구…'인류 통제 상실' 경고",
-   "desc": "오픈AI와 앤트로픽이 차세대 인공지능(AI)에 대한 인류의 통제 상실을 경고하며 초지능(ASI) 안전기준 확립과 차세대 AI 모델 활용에 대한 속도조절을 촉구하고 나섰다. 양사 최고경영자(CEO)는 30일(현지시간)…",
-   "src": "전자신문",
-   "date": "2026-12-01 15:01",
-   "url": "https://www.etnews.com/20261201000345"
-  },
-  {
-   "id": "c808651b9a67",
-   "cat": "IT",
-   "title": "에이치플러스 양지병원, 베트남 취약계층 200명에 의료나눔",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-01 15:00",
-   "url": "https://www.hankyung.com/article/202612012014i",
-   "tags": []
-  },
-  {
-   "id": "030236223704",
-   "cat": "IT",
-   "title": "\"나도 20대 초반이고 싶다\"…1년치 구독료 쏘는 네이버",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-01 14:54",
-   "url": "https://www.hankyung.com/article/202612011996i",
-   "tags": []
-  },
-  {
-   "id": "5273e4d759d7",
-   "cat": "업무",
-   "title": "ISTE, SK하이닉스 용인향 풉 클리너 수주",
-   "desc": "아이에스티이(ISTE)가 SK하이닉스 경기 용인 반도체 클러스터 1기 팹에 반도체 이송 용기(풉, FOUP) 세정 장비(클리너)를 납품한다고 1일 밝혔다.회사는 이날 SK하이닉스로부터 약 62억원 규모 풉 클리너 공…",
-   "src": "디일렉",
-   "date": "2026-12-01 14:53",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66126"
-  },
-  {
-   "id": "660b13d4d426",
-   "cat": "업무",
-   "title": "랜섬웨어 조직 \"고영테크놀러지 10GB DB 탈취\"...2일 공개 예고",
-   "desc": "랜섬웨어 조직 '에버레스트(Everest)'가 고영테크놀러지(이하 고영)의 내부 데이터 10기가바이트(GB) 가량을 탈취했다고 주장했다. 데이터 공개 시점을 2일로 예고했다.에버레스트는 지난 달 26일 고영을 피해기…",
-   "src": "디일렉",
-   "date": "2026-12-01 14:51",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66130"
-  },
-  {
-   "id": "006dfe3b5632",
-   "cat": "업무",
-   "title": "SKMP, SK하이닉스 EUV 신너 공급사 첫 선정... 이엔에프와 2파전",
-   "desc": "SK머티리얼즈퍼포먼스(SKMP)가 SK하이닉스에 극자외선(EUV) 노광 공정용 신너 공급사로 첫 선정됐다. 기존 이엔에프테크놀로지가 단독으로 공급해오던 품목이다. SK하이닉스는 조달처 이원화로 소재 수급 안정성을 높…",
-   "src": "디일렉",
-   "date": "2026-12-01 14:50",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66131"
-  },
-  {
-   "id": "1816d3f017c8",
-   "cat": "업무",
-   "title": "세미파이브, 280억원 규모 데이터센터용 ASIC 추가 수주",
-   "desc": "세미파이브는 1일 반도체 팹리스 기업과 약 280억원 규모의 차세대 시스템 반도체 개발 계약을 체결했다고 밝혔다.이번 계약은 대규모 인공지능(AI) 데이터 처리 과정에서 발생하는 데이터 이동 병목을 줄이고 시스템 연…",
-   "src": "디일렉",
-   "date": "2026-12-01 14:18",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66111"
-  },
-  {
-   "id": "fb2b8d0ca40e",
-   "cat": "업무",
-   "title": "피델릭스 허위매출 반영해 과창판 상장?...中모회사는 몰랐나",
-   "desc": "메모리 반도체 팹리스 피델릭스가 회계부정으로 주식 거래가 정지되고 상장적격성 실질심사 대상 여부를 심사받는 가운데 중국 모회사 동심반도체가 피델릭스 허위매출을 알고도 자사 실적에 그대로 넣어 과창판에 상장한 것 아니…",
-   "src": "디일렉",
-   "date": "2026-12-01 14:16",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66081"
-  },
-  {
-   "id": "8fb868d9bc87",
-   "cat": "업무",
-   "title": "하나에어로, 대만 에버그린에 보잉 777X 치공구 공급",
-   "desc": "하나에어로다이내믹스가 대만 에버그린항공우주와 첫 거래에 성공했다.하나에어로다이내믹스는 대만의 항공기 수리·유지보수(MRO) 기업인 에버그린항공우주로부터 보잉의 차세대 대형 여객기 '777X'용 조립 치공구 설계·제작…",
-   "src": "디일렉",
-   "date": "2026-12-01 13:52",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66132"
-  },
-  {
-   "id": "e5f823848480",
-   "cat": "IT",
-   "title": "쎌바이오텍, 장 건강 유산균 '듀오락 아이비에스' 온라인 출시",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-01 13:51",
-   "url": "https://www.hankyung.com/article/202612011709i",
-   "tags": []
-  },
-  {
-   "id": "88cee3df27ba",
-   "cat": "업무",
-   "title": "LS전선, 폐알루미늄으로 유럽 뚫을 전선 만든다",
-   "desc": "LS전선이 버려진 알루미늄을 되살려 탄소배출을 크게 줄인 전선 도체를 개발했다. 탄소 규제 문턱이 높아지는 유럽에서 수주 경쟁력을 높일 카드로 꼽힌다. LS전선은 2028년 이후 이 도체를 전력 케이블에 적용한다.1…",
-   "src": "디일렉",
-   "date": "2026-12-01 13:44",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66134"
-  },
-  {
-   "id": "e773f2541279",
-   "cat": "IT",
-   "title": "\"AI로 만든 앱 1분 만에 출시\"…바이브코딩 시장 공략하는 AWS",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-01 13:43",
-   "url": "https://www.hankyung.com/article/202612011702i",
-   "tags": []
-  },
-  {
-   "id": "d605e24f4589",
-   "cat": "업무",
-   "title": "삼성SDI, 차세대 '소금 배터리' 상용화 성큼",
-   "desc": "삼성SDI가 차세대 소듐이온(나트륨이온) 배터리의 상용화 난제로 꼽히는 수명 저하 문제를 개선할 기술을 개발했다.삼성SDI는 '무음극 소듐 메탈 배터리'에 독자 설계한 초박막 코팅 기술을 적용한 연구 결과를 지난달…",
-   "src": "디일렉",
-   "date": "2026-12-01 13:39",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66121"
-  },
-  {
-   "id": "090824998d1b",
-   "cat": "업무",
-   "title": "가온전선, 美 AI 데이터센터용 배전케이블 540억원 수주",
-   "desc": "LS전선 자회사 가온전선이 미국에서 데이터센터 전문 개발사를 신규 고객사로 확보했다.가온전선은 미국 자회사 LSCUS가 현지 대형 인공지능(AI) 데이터센터 프로젝트에 4000만달러(약 540억원) 규모의 중압(MV…",
-   "src": "디일렉",
-   "date": "2026-12-01 13:37",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66120"
-  },
-  {
-   "id": "16577abe4375",
-   "cat": "IT",
-   "title": "로킷헬스케어, AI 기반 뇌 건강 관리 솔루션 출시",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-01 13:33",
-   "url": "https://www.hankyung.com/article/202612011690i",
-   "tags": []
-  },
-  {
-   "id": "a7a9a6dfd4d0",
-   "cat": "IT",
-   "title": "네오이뮨텍, 외국인 6거래일 연속 순매수…\"미국 매출·기술이전 성과 주목했나\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-01 13:30",
-   "url": "https://www.hankyung.com/article/202612011676i"
-  },
-  {
-   "id": "22d65d13e17c",
-   "cat": "업무",
-   "title": "네이버·두나무 가입한 한경협 \"거래소 지분 20% 규제 반대\"",
-   "desc": "한국경제인협회(한경협)가 가상자산 거래소의 대주주 지분을 20%로 제한하는 정부의 디지털자산기본법 제정안에 반대 입장을 표명했다. 네이버와 두나무는 지난해 2월 한경협 회원사로 가입했다. 네이버파이낸셜이 두나무를 완…",
-   "src": "디일렉",
-   "date": "2026-12-01 13:03",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66125"
   }
  ]
 }
