@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 4651,
+ "count": 4653,
  "items": [
+  {
+   "id": "5b203d2ca798",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성·구글·젠몬 'AI 글라스' 출격, 메타 독주 흔든다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 00:08",
+   "url": "https://www.hankyung.com/article/2026120877711"
+  },
   {
    "id": "3c985b29a286",
    "cat": "업무",
@@ -25,6 +35,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 23:23",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sU2hoS0dzWlVDWHJYcjlLTEZCVWk0MFhSSHdDdUxVYVlrM2lWQnhIMWJ2XzFIOTJOQWlDSXM3Y3c0WVhh?oc=5"
+  },
+  {
+   "id": "3b486aeeac5b",
+   "cat": "증권",
+   "tags": [],
+   "title": "컴캐스트 분사 기대에 상승…월가 “넷플릭스가 인수하는 게 적합” [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 23:16",
+   "url": "https://www.hankyung.com/article/202612087760i"
   },
   {
    "id": "d8a9e8267479",
