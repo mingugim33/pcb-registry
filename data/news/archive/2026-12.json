@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 4613,
+ "count": 4617,
  "items": [
+  {
+   "id": "e28f04a8bd62",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)HLB - 정정신고서제출요구 ( 2026.11.27. 제출 증권신고서(합병) )",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 20:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208100007"
+  },
+  {
+   "id": "3ed1048efc61",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)HLB생명과학 - 정정명령부과 ( 2026.11.19. 제출 주요사항보고서(회사합병 결정) )",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 20:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208100012"
+  },
+  {
+   "id": "6e5fe20044c2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한국철강 - 정정명령부과 ( 2026.11.27. 제출 주요사항보고서(주식교환ㆍ이전 결정) )",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 20:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208100003"
+  },
+  {
+   "id": "081708e08832",
+   "cat": "경제",
+   "tags": [],
+   "title": "LNG선 피격에도 국제유가 나흘째 하락 이유는?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-08 19:27",
+   "url": "https://www.hankyung.com/article/202612087598i"
+  },
   {
    "id": "b24c46af5c0f",
    "cat": "증권",
