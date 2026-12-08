@@ -1,7 +1,85 @@
 {
  "month": "2026-12",
- "count": 4393,
+ "count": 4405,
  "items": [
+  {
+   "id": "19e632e79787",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)그린플러스 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 17:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000297"
+  },
+  {
+   "id": "e1b8a3152ea6",
+   "cat": "IT",
+   "tags": [],
+   "title": "서울디지털대, AI 전환 첫걸음은 데이터…학내 LLM·보안 인프라 구축",
+   "desc": "[지디넷코리아]서울디지털대학교가 학내 데이터를 기반으로 인공지능 전환(AX)에 나선다. 교육 콘텐츠뿐 아니라 학사행정과 시스템 운영, 경영 등 대학 업무 전반에 AI를 접목하기 위한 전략이다.외부 서비스에 의존하지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 16:54",
+   "url": "https://zdnet.co.kr/view/?no=20261208165441"
+  },
+  {
+   "id": "873a1d3ac4b5",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
+   "desc": "[지디넷코리아]스마트폰 화면에는 똑같이 ‘5G’가 뜨지만, 망에 접속하는 방식은 달라진다. SK텔레콤·KT·LG유플러스가 모두 5G 단독모드(SA) 전국 서비스를 시작하면서다. LTE망을 함께 쓰던 기존 비단독모드(…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 16:54",
+   "url": "https://zdnet.co.kr/view/?no=20261208152554"
+  },
+  {
+   "id": "d0286b34d8d6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)케이씨텍 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 16:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800571"
+  },
+  {
+   "id": "2f318646cd77",
+   "cat": "업무",
+   "tags": [],
+   "title": "NHN페이코 606만 회원정보 유출...일본 NHN테코러스도 해킹",
+   "desc": "NHN페이코에서 606만명의 개인정보가 유출됐다. 일본 계열사 NHN테코러스에서도 보안사고가 발견됐다. 한 달도 채 되지 않아 피해가 확인된 NHN 계열사만 5곳이다.NHN페이코 정승규 대표는 8일 \"개인회원 570…",
+   "src": "디일렉",
+   "date": "2026-12-08 16:49",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66536"
+  },
+  {
+   "id": "d700f1a7f9bd",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)스틱인베스트먼트 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 16:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800558"
+  },
+  {
+   "id": "9be81bd78547",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“용인·호남에 1800조 쏟아 붓는데”…삼성·SK, 트럼프 ‘관세 300%’ 엄포에 대미 투자 부담↑ - CEO스코어데일리",
+   "desc": "“용인·호남에 1800조 쏟아 붓는데”…삼성·SK, 트럼프 ‘관세 300%’ 엄포에 대미 투자 부담↑ CEO스코어데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 16:44",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tNWpiOXBQYl9ydnlhX3FlRXNoYTF6S2FJV2hBMFhCVEdSU2RGVkdUcENnLTlsQ0hvMWVMTWxkWm1UcnMyZ2Q3Y2ZPalhGMXFVLUVRbzBVbl9MVXlNeTFxTHFPR0xBV3Y5MGc?oc=5"
+  },
   {
    "id": "ccb1377cd838",
    "cat": "공시",
@@ -27,6 +105,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000292"
   },
   {
+   "id": "693cac354ca2",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 통제, 내일은 늦다\"…노벨평화상 수상자의 경고",
+   "desc": "[지디넷코리아]노벨평화상 수상자 무함마드 유누스와 세계적인 인공지능(AI) 석학 요슈아 벤지오가 AI가 인간의 통제를 벗어날 위험을 경고하며 국제사회 공동 대응을 촉구했다.두 사람은 8일 서울 여의도 국회에서 열린…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 16:35",
+   "url": "https://zdnet.co.kr/view/?no=20261208163045"
+  },
+  {
+   "id": "e9477cfc2102",
+   "cat": "IT",
+   "tags": [],
+   "title": "델 \"2027년은 에이전틱 거버넌스 시대…기업 IT 전면 재편\"",
+   "desc": "[지디넷코리아]델 테크놀로지스가 내년을 '에이전틱 거버넌스 시대'로 규정했다. 스스로 판단하고 업무를 수행하는 인공지능(AI) 에이전트가 기업 IT 인프라의 주요 수요처로 자리 잡으면서 운영 비용과 보안, 데이터 관…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 16:34",
+   "url": "https://zdnet.co.kr/view/?no=20261208134136"
+  },
+  {
+   "id": "6cdcd7e0659a",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국게임산업협회, 규제위에 9개 현안 전달...박용진 부위원장 \"신속히 검토\"",
+   "desc": "[지디넷코리아]박용진 규제합리화위원회 부위원장이 국내 게임산업의 경쟁력을 저해하는 낡은 규제 개선에 나선다. 해외에는 없는 국내 특유의 규제와 산업 환경 변화를 반영하지 못하는 규제를 중점적으로 들여다보겠다는 방침이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 16:34",
+   "url": "https://zdnet.co.kr/view/?no=20261208162602"
+  },
+  {
    "id": "7510b60bc61f",
    "cat": "일반",
    "tags": [],
@@ -35,6 +143,16 @@
    "src": "전자신문",
    "date": "2026-12-08 16:30",
    "url": "https://www.etnews.com/20261208000389"
+  },
+  {
+   "id": "d093ab1fb81d",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"이 사람 위험하다\" 경고했지만…8개월 뒤 벌어진 참극",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-08 16:30",
+   "url": "https://www.hankyung.com/article/2026120870277"
   },
   {
    "id": "9bb6e808630e",
@@ -541,6 +659,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 15:50",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96V0dKUHg2bEotNU0yRVYwb29Ud3RaOG0xd1dybmNpM3BPRFBpa2RaT3l3SHV2UVJNaTlfRVhMSzNoaVpYVVVEaGhtRW05U3Bua1JPV0JFSFFrSzdLZkh1UVBwd0FXbEFjSUZxNk5hMndDc0E?oc=5"
+  },
+  {
+   "id": "0642d7dfe677",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 공세에 美 관세에… 강경한 독일 車노조도 고개 숙였다 - 동아일보",
+   "desc": "中 공세에 美 관세에… 강경한 독일 車노조도 고개 숙였다 동아일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 15:50",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vSVRwMklLNkJUMHp3SXhTS01Db2JrbHJqRnE4TnJiQjVOdW1zYzE2STV4TWZuT0lxSWFtNEppY3U2OXc3TGluRWlLc05BTk5UZV9tNHBLVVZaX2JuUXJhZXdMbmt5d9IBZkFVX3lxTE5vSVRwMklLNkJUMHp3SXhTS01Db2JrbHJqRnE4TnJiQjVOdW1zYzE2STV4TWZuT0lxSWFtNEppY3U2OXc3TGluRWlLc05BTk5UZV9tNHBLVVZaX2JuUXJhZXdMbmt5dw?oc=5"
   },
   {
    "id": "738c3b4ed21b",
