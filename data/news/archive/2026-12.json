@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 4237,
+ "count": 4249,
  "items": [
+  {
+   "id": "bd2102d86746",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피노 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 14:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900340"
+  },
+  {
+   "id": "60ebbb569681",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성 감사에 적발됐던 파운드리 협력사 위더맥스, 결국 파산",
+   "desc": "삼성전자 감사에서 용역비 부당 청구 사실이 적발됐던 반도체 설계업체 위더맥스가 파산했다.적발 이후인 지난해 초 삼성 파운드리의 공식 설계 솔루션 파트너(DSP)로 선정됐던 회사다. 한때 180여명에 달했던 임직원 상…",
+   "src": "디일렉",
+   "date": "2026-12-08 14:35",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66496"
+  },
+  {
+   "id": "ec7be7fd7e51",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)카카오인베스트먼트 - [기재정정]회사분할결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 14:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000171"
+  },
+  {
+   "id": "3c288d0f0438",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)카카오 - [기재정정]주요사항보고서(회사분할결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 14:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000151"
+  },
   {
    "id": "b96f5deaa517",
    "cat": "IT",
@@ -11,6 +57,30 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 14:29",
    "url": "https://zdnet.co.kr/view/?no=20261208142705"
+  },
+  {
+   "id": "178968263dd5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"美증시, 트럼프 '관세 엄포' 더는 안통해…유가는 여전히 영향권\" - 이데일리",
+   "desc": "\"美증시, 트럼프 '관세 엄포' 더는 안통해…유가는 여전히 영향권\" 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 14:29",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdE1RamhTdDZqWW0yOXJLWjh4VFo1cWN5RVREYklld1ktcDVQSEt1TDlJOWJPcC1VQ1hDY3ZiTWczQUNrOVRzMDlyYWNzdmtjdjlhd0J1QlVZUHNVSm9iZ0I5QTl0MkkxWDZCUDBZVV82azF1WE9ZcC1ubWNKRy1WRw?oc=5"
+  },
+  {
+   "id": "204087df5fa2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "씨티, 엔비디아 목표주가 20% 하향…\"지배구조·수출규제 우려\" - 머니투데이",
+   "desc": "씨티, 엔비디아 목표주가 20% 하향…\"지배구조·수출규제 우려\" 머니투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 14:28",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pUWc3OW1BTVJYWHI3X1hHbWx0bWVLbjJmcGFndnRlSlNxdWZvbkRwXzA4d2tRT29yY0lib0xpZUhFMWI2RENlRmN6clJSczk3VmZWbnpBZDZnc01XZWhkTkZseG5RS2NF0gFuQVVfeXFMUFBHNnhLNjlWZ1JURVZUT2otWmNtWlQzRmFyTzdKdVAxZXk2T0RzT251WUM0c3VwN0FyeDhoWW9UQXV2MUxBZm13YmU3RXo0NS1jQk9MZG5rc3p6cUFWbGlGUl9kcXZ1UTczT0RyMVE?oc=5"
   },
   {
    "id": "cbf7c0f9cdc2",
@@ -55,6 +125,26 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-08 14:25",
    "url": "https://www.hankyung.com/article/202612086285g"
+  },
+  {
+   "id": "c231b1161c21",
+   "cat": "업무",
+   "tags": [],
+   "title": "동화일렉트로라이트, 말레이시아 전해액 공장 증설 완료",
+   "desc": "동화일렉트로라이트가 말레이시아 전해액 생산능력을 기존의 2.6배로 늘렸다.동화일렉트로라이트는 말레이시아 공장 증설을 마무리했다고 8일 밝혔다. 연간 생산능력은 기존 1만톤(t)에서 2만6000t으로 확대했다. 신규…",
+   "src": "디일렉",
+   "date": "2026-12-08 14:24",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66501"
+  },
+  {
+   "id": "4dc83faf2990",
+   "cat": "업무",
+   "tags": [],
+   "title": "엠오티, 무역의 날 '1000만불 수출탑' 수상",
+   "desc": "배터리 장비업체 엠오티가 주요 고객사의 해외 설비투자에 힘입어 1000만달러 이상의 수출실적을 달성했다.엠오티는 지난 4일 열린 '제63회 무역의 날' 기념식에서 1000만불 수출탑을 수상했다고 8일 밝혔다. 수출실…",
+   "src": "디일렉",
+   "date": "2026-12-08 14:24",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66502"
   },
   {
    "id": "df6d2a93b917",
@@ -127,6 +217,29 @@
    "url": "https://zdnet.co.kr/view/?no=20261208141002"
   },
   {
+   "id": "cb28c24c96e1",
+   "cat": "일반",
+   "tags": [],
+   "title": "NHN페이코 해킹…개인회원 570만명 정보 유출",
+   "desc": "NHN페이코가 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출됐다. NHN페이코는 지난 6일 외부인의 비인가 접근을 인지한 뒤 조사에 착수했으며, 고객 개인정보가 외부로 유출된 사실을 확인했다고 8…",
+   "src": "전자신문",
+   "date": "2026-12-08 14:10",
+   "url": "https://www.etnews.com/20261208000294"
+  },
+  {
+   "id": "a695ab5ed42a",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주",
+    "공시"
+   ],
+   "title": "HW 인상부터 선금 축소까지…사면초가 몰린 공공SW 시장",
+   "desc": "올 초부터 하드웨어(HW) 가격 급등으로 공공시장에서 수익성 악화를 겪는 소프트웨어(SW) 업계가 최근 선급금(선금) 지급제도 개편으로 자금난까지 직면했다. 선금 지급 비율이 기존 70% 수준에서 최소 30%까지 낮…",
+   "src": "전자신문",
+   "date": "2026-12-08 14:09",
+   "url": "https://www.etnews.com/20261208000080"
+  },
+  {
    "id": "d2d90923d6d0",
    "cat": "업무",
    "tags": [
@@ -169,6 +282,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 14:06",
    "url": "https://zdnet.co.kr/view/?no=20261208111006"
+  },
+  {
+   "id": "c935696bac87",
+   "cat": "일반",
+   "tags": [],
+   "title": "조각투자 발행법 또 밀리나…발행법·거래소 인가 해 넘길 위기",
+   "desc": "조각투자 상품 발행 문턱을 낮추기 위한 자본시장법 개정안의 연내 처리가 불투명해졌다. 정기국회 회기 종료(9일)를 하루 앞두고 다른 쟁점 법안에 또다시 논의 순서가 밀릴 가능성이 커졌다. 조각투자 장외거래소 본인가도…",
+   "src": "전자신문",
+   "date": "2026-12-08 14:04",
+   "url": "https://www.etnews.com/20261208000289"
   },
   {
    "id": "fd256165c567",
@@ -1775,6 +1898,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-08 10:01",
    "url": "https://www.hankyung.com/article/202612085708i"
+  },
+  {
+   "id": "da691a0213eb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세 압박과 트럼프 타워 — 베트남의 선택이 한국에 던지는 질문 - 뉴스N연합",
+   "desc": "관세 압박과 트럼프 타워 — 베트남의 선택이 한국에 던지는 질문 뉴스N연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 10:01",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBa01Va05lRkdPc0s2RWVOOV9weXlyM2R6LS1MS0tFQnRsT1VJb2xZajNJZW1PUGVpeVpLbGpLa1I5bmQtVnpsdXV3?oc=5"
   },
   {
    "id": "271b7b4b23f7",
