@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-08 20:15",
+ "updated": "2026-12-08 20:30",
  "count": 4000,
  "items": [
+  {
+   "id": "f4716b77b6c5",
+   "cat": "IT",
+   "tags": [],
+   "title": "독창적인 아이디어는 손글씨에서 시작된다",
+   "desc": "[지디넷코리아]Goodnotes 조사 결과, '손글씨 먼저, 그 다음 AI'를 쓰는 사람이 독창적인 아이디어에 2.4배 더 자주 도달 도쿄, 2026년 12월 5일 /PRNewswire/ -- 디지털 노트 앱 Goo…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-08 20:10",
+   "url": "https://zdnet.co.kr/view/?no=20261208201002"
+  },
   {
    "id": "ade9418c4728",
    "cat": "국제",
@@ -42581,18 +42591,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-02 17:30",
    "url": "https://zdnet.co.kr/view/?no=20261202172634"
-  },
-  {
-   "id": "f7c07e9487b4",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)동일기연 - [첨부추가]주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-02 17:30",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261202000408"
   }
  ]
 }
