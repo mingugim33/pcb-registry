@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-09 07:45",
+ "updated": "2026-12-09 08:00",
  "count": 4000,
  "items": [
+  {
+   "id": "1c72ba367af9",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 시대, 사람의 경쟁력은 어디서 오는가",
+   "desc": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관련 최신 트렌드와 인사이트를 전달합니다.[편집자 주]A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261208223342"
+  },
+  {
+   "id": "c0b31351e9a5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성전자 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 07:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800008"
+  },
+  {
+   "id": "b336d400f5db",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성전자 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 07:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800011"
+  },
+  {
+   "id": "4baf3836439a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성전자 - 타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 07:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800009"
+  },
+  {
+   "id": "d0403ee0cdf2",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 금리 인상 '카운트다운'…연말 증시 주도주는 [당신이 알아야 할 7가지]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:42",
+   "url": "https://www.hankyung.com/article/202612097935i"
+  },
   {
    "id": "04c2611be06f",
    "cat": "공시",
@@ -13,6 +69,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 07:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800007"
+  },
+  {
+   "id": "6d312b412686",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼성바이오, 유상증자·6공장 착공 지연 반영…목표가↓\"-KB",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:39",
+   "url": "https://www.hankyung.com/article/2026120979546"
   },
   {
    "id": "9088c3c4e463",
@@ -49,6 +115,28 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95OTAtZ25XaUtTa0pYR3ZIY3lDV2lZUzZsZFFGUWkteEE3ekRXV1JGU2lKRXIwYWVmX0p5OUF6RTdkQmp6YUdabkFFVkVUODQwal84THEwbXhMZw?oc=5"
   },
   {
+   "id": "374a476b0737",
+   "cat": "증권",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "50% 관세에도 美 수입 1위…부진했던 철강주 '꿈틀'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:30",
+   "url": "https://www.hankyung.com/article/202612087021i"
+  },
+  {
+   "id": "dc57045e1331",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"코나아이, 지역화폐 예산 확대에 내년 결제대금 24조원 전망\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:29",
+   "url": "https://www.hankyung.com/article/2026120979146"
+  },
+  {
    "id": "a639a64252a1",
    "cat": "IT",
    "tags": [],
@@ -79,6 +167,16 @@
    "url": "https://www.hankyung.com/article/202612087708i"
   },
   {
+   "id": "df8b0b119874",
+   "cat": "증권",
+   "tags": [],
+   "title": "기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:07",
+   "url": "https://www.hankyung.com/article/2026120979026"
+  },
+  {
    "id": "8cddc21aee00",
    "cat": "업무",
    "tags": [
@@ -89,6 +187,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 07:05",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fRGhnQTdoQVV4djdnN3lsZWo5Y1lwT3M1akk2Nk83ZnBBZno0aEtuam0wRmR2MjZnSTJuUlFtNjJhUmV2WHc?oc=5"
+  },
+  {
+   "id": "1fec63420b99",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"외국어 몰라도 대화 술술\"…삼성·구글 합작 AI 안경 써보니",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 07:01",
+   "url": "https://www.hankyung.com/article/202612087223i"
   },
   {
    "id": "533141fd7b90",
@@ -143,6 +251,16 @@
    "url": "https://www.hankyung.com/article/202612073470i"
   },
   {
+   "id": "bda7950e6f74",
+   "cat": "증권",
+   "tags": [],
+   "title": "하향세 타는 국제 유가…내년 전망과 수혜주·피해주는",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:00",
+   "url": "https://www.hankyung.com/article/202612087067i"
+  },
+  {
    "id": "257ba7e9d4a4",
    "cat": "경제",
    "tags": [],
@@ -175,6 +293,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208163503"
   },
   {
+   "id": "f015ef689885",
+   "cat": "증권",
+   "tags": [],
+   "title": "뉴욕증시 사흘 만에 반등…MS 4% 상승 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 06:49",
+   "url": "https://www.hankyung.com/article/202612097891i"
+  },
+  {
    "id": "d6d6f186943c",
    "cat": "증권",
    "tags": [],
@@ -200,7 +328,7 @@
    "id": "b6dd28c75bf8",
    "cat": "증권",
    "tags": [],
-   "title": "\"PBR 역대 최저 수준\"…'불기둥' 세운 철강주, 바닥 찍었나 [종목+]",
+   "title": "\"더 떨어질 곳도 없다\"…찬밥 신세였던 철강주에 깜짝 전망 [종목+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-09 06:30",
@@ -210,7 +338,7 @@
    "id": "150009672619",
    "cat": "증권",
    "tags": [],
-   "title": "\"내년에 쏠쏠하겠네\"…비과세 배당 기대에 금융지주 '쑥' [분석+]",
+   "title": "'주가만 오른 게 아니었네'…은행주 투자자들 웃는 이유 [분석+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-09 06:30",
@@ -331,6 +459,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 05:59",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FTDctM0liTVZETEVWdFRUUVRhVEFCQ3N0cGtUdHdySEtSVE5SZ2szQ01tcjRSNUs0SWRicVBwUDZoUVNLemwxbm9OZ0dvU0hnbW11dkpVeTBwU2ZTX2NHdHowMUM5cm1LbDJhbQ?oc=5"
+  },
+  {
+   "id": "0c258da1c1ac",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 대중국 관세·보복 대응 수단 대폭 강화 - 시사주간",
+   "desc": "EU, 대중국 관세·보복 대응 수단 대폭 강화 시사주간",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 05:35",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44LTJmTTBZYjRMSVI1bWM3WFQxeE01VjdydnBsZ1F4bjl4ZWxMMTNFMHprYkFyMWtIcW9QX1dPRDA0cmM0d0lHX2ptM2RibVBxRXV2WmFBNkdvNHhBNVRmZi1ZcnA0dFlBZ3BZ?oc=5"
   },
   {
    "id": "488b726c504f",
@@ -42475,140 +42615,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-02 18:37",
    "url": "https://www.hankyung.com/article/2026120255977",
-   "tags": []
-  },
-  {
-   "id": "ab9d993d553b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 대통령은 국내 생산 증진에 대한 자신의 의지를 강조하며 관세 정책을 옹호했다. - Vietnam.vn",
-   "desc": "트럼프 대통령은 국내 생산 증진에 대한 자신의 의지를 강조하며 관세 정책을 옹호했다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-02 18:37",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnhBZEoyLWR1MHZHeVZub1BmMXdsQjVFOGpvRjFtRGlpOF9GZm80d0NBdlR2YWExV3o4Q0ctcF9MeDNVWmZFbmRYYXZtczNCN3dpM2dwZTBDUEFhVzNoMjJUdE1Qcl9fM0w2c0NHMXE3YzBkOXN5NjdBVXV0dEpWVXM4RTZBRmN5TW5oeXUtMWpZODI2OTV1SDZoU3ZmTE40dHpQYS1mNTFSeE9ma2Rn?oc=5"
-  },
-  {
-   "id": "12063931a96d",
-   "cat": "경제",
-   "title": "덩치는 큰데 기름값은 아낀다…미국인들 사로잡은 한국車",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 18:36",
-   "url": "https://www.hankyung.com/article/2026120254861",
-   "tags": []
-  },
-  {
-   "id": "337e464520f6",
-   "cat": "경제",
-   "title": "'전력기기 골리앗' 대규모 증설…韓과 치열한 수주 경쟁",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 18:35",
-   "url": "https://www.hankyung.com/article/2026120254881",
-   "tags": []
-  },
-  {
-   "id": "27cfcb58ce70",
-   "cat": "경제",
-   "title": "현대엘리베이터 대표에 이상훈",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 18:34",
-   "url": "https://www.hankyung.com/article/2026120254941",
-   "tags": []
-  },
-  {
-   "id": "cecb29188eff",
-   "cat": "경제",
-   "title": "OCI, SK실트론과 폴리실리콘 공급 계약",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 18:34",
-   "url": "https://www.hankyung.com/article/2026120254871",
-   "tags": []
-  },
-  {
-   "id": "477ef83a63c2",
-   "cat": "경제",
-   "title": "[포토] '더 뉴 BMW X5' 국내 출시",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 18:33",
-   "url": "https://www.hankyung.com/article/2026120254921",
-   "tags": []
-  },
-  {
-   "id": "4e7177c40ae2",
-   "cat": "사회",
-   "title": "[속보] 경찰, '심야 소집 갑질' DL그룹 회장 수사…강서경찰서 배당",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 18:33",
-   "url": "https://www.hankyung.com/article/2026120256397",
-   "tags": []
-  },
-  {
-   "id": "71c2e5ec78b3",
-   "cat": "국제",
-   "title": "쓴소리 했다간 칼 맞는다…'시진핑 공포' 휩싸인 中 공산당",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 18:32",
-   "url": "https://www.hankyung.com/article/2026120253851",
-   "tags": []
-  },
-  {
-   "id": "22c7a020546b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)에스피소프트 - 주요사항보고서(자기주식취득결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-02 18:32",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261202000448"
-  },
-  {
-   "id": "3db7403a0316",
-   "cat": "IT",
-   "title": "CJ ENM, 광고주 설명회 ‘밋 앤 그로우 2027’ 연다",
-   "desc": "[지디넷코리아]CJ ENM은 광고주 설명회 밋 앤 그로우 2027을 진행한다고 2일 밝혔다.오는 15일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스에서 열리는 행사 주제는 통합 세일즈 시너지다. CJ ENM과 주요…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 18:31",
-   "url": "https://zdnet.co.kr/view/?no=20261202175238",
-   "tags": []
-  },
-  {
-   "id": "ce93208653a0",
-   "cat": "IT",
-   "title": "KT, 가입자 목소리로 바꾼 서비스 성과 공유",
-   "desc": "[지디넷코리아]KT가 가입자 목소리를 실제 서비스 개선으로 연결한 성과를 공유했다.KT는 고객이 바꾸는 KT, 고객의 날 행사를 진행했다고 2일 밝혔다.행사에는 지난 2일 KT광화문빌딩 웨스트에서 고객경청포럼에 참여…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 18:31",
-   "url": "https://zdnet.co.kr/view/?no=20261202180626",
-   "tags": []
-  },
-  {
-   "id": "5f85fca6a641",
-   "cat": "국제",
-   "title": "英서 아내에 약물 먹여 성폭행 잇따라…온라인서 공범 모으기도",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 18:31",
-   "url": "https://www.hankyung.com/article/2026120256127",
-   "tags": []
-  },
-  {
-   "id": "8c38692c8d2b",
-   "cat": "국제",
-   "title": "월가 \"美 침체 온다\"…내년 금리인하 베팅",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 18:30",
-   "url": "https://www.hankyung.com/article/2026120253941",
    "tags": []
   }
  ]

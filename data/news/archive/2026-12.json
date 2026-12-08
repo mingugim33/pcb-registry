@@ -1,7 +1,63 @@
 {
  "month": "2026-12",
- "count": 4715,
+ "count": 4728,
  "items": [
+  {
+   "id": "1c72ba367af9",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 시대, 사람의 경쟁력은 어디서 오는가",
+   "desc": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관련 최신 트렌드와 인사이트를 전달합니다.[편집자 주]A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261208223342"
+  },
+  {
+   "id": "c0b31351e9a5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성전자 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 07:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800008"
+  },
+  {
+   "id": "b336d400f5db",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성전자 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 07:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800011"
+  },
+  {
+   "id": "4baf3836439a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성전자 - 타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 07:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800009"
+  },
+  {
+   "id": "d0403ee0cdf2",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 금리 인상 '카운트다운'…연말 증시 주도주는 [당신이 알아야 할 7가지]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:42",
+   "url": "https://www.hankyung.com/article/202612097935i"
+  },
   {
    "id": "04c2611be06f",
    "cat": "공시",
@@ -13,6 +69,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 07:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800007"
+  },
+  {
+   "id": "6d312b412686",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼성바이오, 유상증자·6공장 착공 지연 반영…목표가↓\"-KB",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:39",
+   "url": "https://www.hankyung.com/article/2026120979546"
   },
   {
    "id": "9088c3c4e463",
@@ -49,6 +115,28 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95OTAtZ25XaUtTa0pYR3ZIY3lDV2lZUzZsZFFGUWkteEE3ekRXV1JGU2lKRXIwYWVmX0p5OUF6RTdkQmp6YUdabkFFVkVUODQwal84THEwbXhMZw?oc=5"
   },
   {
+   "id": "374a476b0737",
+   "cat": "증권",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "50% 관세에도 美 수입 1위…부진했던 철강주 '꿈틀'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:30",
+   "url": "https://www.hankyung.com/article/202612087021i"
+  },
+  {
+   "id": "dc57045e1331",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"코나아이, 지역화폐 예산 확대에 내년 결제대금 24조원 전망\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:29",
+   "url": "https://www.hankyung.com/article/2026120979146"
+  },
+  {
    "id": "a639a64252a1",
    "cat": "IT",
    "tags": [],
@@ -79,6 +167,16 @@
    "url": "https://www.hankyung.com/article/202612087708i"
   },
   {
+   "id": "df8b0b119874",
+   "cat": "증권",
+   "tags": [],
+   "title": "기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:07",
+   "url": "https://www.hankyung.com/article/2026120979026"
+  },
+  {
    "id": "8cddc21aee00",
    "cat": "업무",
    "tags": [
@@ -89,6 +187,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 07:05",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fRGhnQTdoQVV4djdnN3lsZWo5Y1lwT3M1akk2Nk83ZnBBZno0aEtuam0wRmR2MjZnSTJuUlFtNjJhUmV2WHc?oc=5"
+  },
+  {
+   "id": "1fec63420b99",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"외국어 몰라도 대화 술술\"…삼성·구글 합작 AI 안경 써보니",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 07:01",
+   "url": "https://www.hankyung.com/article/202612087223i"
   },
   {
    "id": "533141fd7b90",
@@ -143,6 +251,16 @@
    "url": "https://www.hankyung.com/article/202612073470i"
   },
   {
+   "id": "bda7950e6f74",
+   "cat": "증권",
+   "tags": [],
+   "title": "하향세 타는 국제 유가…내년 전망과 수혜주·피해주는",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 07:00",
+   "url": "https://www.hankyung.com/article/202612087067i"
+  },
+  {
    "id": "257ba7e9d4a4",
    "cat": "경제",
    "tags": [],
@@ -173,6 +291,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 06:51",
    "url": "https://zdnet.co.kr/view/?no=20261208163503"
+  },
+  {
+   "id": "f015ef689885",
+   "cat": "증권",
+   "tags": [],
+   "title": "뉴욕증시 사흘 만에 반등…MS 4% 상승 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 06:49",
+   "url": "https://www.hankyung.com/article/202612097891i"
   },
   {
    "id": "d6d6f186943c",
@@ -331,6 +459,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 05:59",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FTDctM0liTVZETEVWdFRUUVRhVEFCQ3N0cGtUdHdySEtSVE5SZ2szQ01tcjRSNUs0SWRicVBwUDZoUVNLemwxbm9OZ0dvU0hnbW11dkpVeTBwU2ZTX2NHdHowMUM5cm1LbDJhbQ?oc=5"
+  },
+  {
+   "id": "0c258da1c1ac",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 대중국 관세·보복 대응 수단 대폭 강화 - 시사주간",
+   "desc": "EU, 대중국 관세·보복 대응 수단 대폭 강화 시사주간",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 05:35",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44LTJmTTBZYjRMSVI1bWM3WFQxeE01VjdydnBsZ1F4bjl4ZWxMMTNFMHprYkFyMWtIcW9QX1dPRDA0cmM0d0lHX2ptM2RibVBxRXV2WmFBNkdvNHhBNVRmZi1ZcnA0dFlBZ3BZ?oc=5"
   },
   {
    "id": "488b726c504f",
