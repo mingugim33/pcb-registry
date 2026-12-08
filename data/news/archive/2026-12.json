@@ -1,7 +1,81 @@
 {
  "month": "2026-12",
- "count": 4329,
+ "count": 4341,
  "items": [
+  {
+   "id": "258b69e1b9e0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)영진약품 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 16:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000248"
+  },
+  {
+   "id": "4233ae94a78d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이에이 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-08 16:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000255"
+  },
+  {
+   "id": "c27765c0f31a",
+   "cat": "일반",
+   "tags": [],
+   "title": "더 센 비만약 온다…릴리, 마운자로 넘어선 '레타트루타이드' 공개",
+   "desc": "일라이 릴리의 차세대 비만치료제 '레타트루타이드'가 임상 3상에서 자사 주력 제품인 마운자로보다 뛰어난 체중감량 효과를 보였다. 릴리는 내년 1분기 레타트루타이드 품목 허가를 신청하고, 2030년까지 비만 신약을 총…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:00",
+   "url": "https://www.etnews.com/20261208000335"
+  },
+  {
+   "id": "e577862a2831",
+   "cat": "일반",
+   "tags": [],
+   "title": "한미약품, AI 'Q-에이전트' 품질보증 적용…연 500시간↓",
+   "desc": "한미약품이 인공지능(AI) 에이전트를 생산현장 품질보증(QA) 업무에 적용해 업무 혁신을 시도한다. 품질관리 효율 향상은 물론이고, 규제 대응력까지 개선될 것으로 기대된다. 한미약품은 평택제조센터 품질보증(QA) 현…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:00",
+   "url": "https://www.etnews.com/20261208000321"
+  },
+  {
+   "id": "b02dbe211d11",
+   "cat": "일반",
+   "tags": [],
+   "title": "[뉴스줌인]해외로 향하는 토스, 서비스 밑그림 그린다",
+   "desc": "토스가 해외 법인을 잇달아 세우고 글로벌 금융사와 제휴를 넓히고 있다. 현지 법인이 서비스 준비를 맡고, 정산에 필요한 결제망은 외부 사업자와 협력하는 방식이다. 뱅킹서클과 협약은 토스 앱의 해외 진출뿐 아니라 토스…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:00",
+   "url": "https://www.etnews.com/20261208000305"
+  },
+  {
+   "id": "bda674b72e81",
+   "cat": "일반",
+   "tags": [],
+   "title": "LG전자, 인도 전장 사업 본격화…글로벌 완성차 TCU 수주",
+   "desc": "LG전자가 인도에서 가전을 넘어 전장으로 사업 영역을 확대한다. 지난 달 인도 전장 시장 진출 계획을 발표한 데 이어 차량용 통신 부품을 수주했다. LG전자 인도 법인은 글로벌 완성차로부터 차량용 통신제어장치(TCU…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:00",
+   "url": "https://www.etnews.com/20261208000274"
+  },
+  {
+   "id": "2522e243f824",
+   "cat": "일반",
+   "tags": [],
+   "title": "'스케일업 팁스' 지원기업 매출 30% 더 늘어…“실증·첫 구매·후속투자 연계해야”",
+   "desc": "스케일업 팁스가 딥테크 기업의 매출 성장과 연구개발(R&D) 투자 확대에 기여한 것으로 나타났다. 지원 기업의 매출 증가 효과가 비교 기업 대비 30%에 달했다. 전문가들은 정책 지원 효과를 극대화하기 위해 R&D부…",
+   "src": "전자신문",
+   "date": "2026-12-08 16:00",
+   "url": "https://www.etnews.com/20261208000243"
+  },
   {
    "id": "3f1597aeb0da",
    "cat": "공시",
@@ -35,6 +109,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 15:55",
    "url": "https://zdnet.co.kr/view/?no=20261208155505"
+  },
+  {
+   "id": "b1bdb5484a4f",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 수출통제 속 중국행 엔비디아칩 유럽 우회 : 국제 - 재경일보",
+   "desc": "미국 수출통제 속 중국행 엔비디아칩 유럽 우회 : 국제 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 15:55",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQzg3ZU1BaE9sR2FGSXZxcFVNX3FJRXNvd1lQSW84bnU3eE9TbFYtTWg2bWRwNkhJdmE4YUxscWNWVnlBMm5oN2NhUQ?oc=5"
   },
   {
    "id": "08defe5725c3",
@@ -205,6 +291,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 15:35",
    "url": "https://zdnet.co.kr/view/?no=20261208152941"
+  },
+  {
+   "id": "27dde39dfee5",
+   "cat": "일반",
+   "tags": [],
+   "title": "한국예탁결제원, 해킹 공격 받아…“정보유출 여부 확인 중”",
+   "desc": "금융권 전반에서 해킹으로 인한 고객 정보유출이 잇따르는 가운데 한국예탁결제원도 해킹 공격을 받았다. 해킹으로 인한 개인정보 유출 여부는 확인되지 않았다. 8일 업계에 따르면 예탁결제원은 이날 외부로부터 해킹 공격을…",
+   "src": "전자신문",
+   "date": "2026-12-08 15:35",
+   "url": "https://www.etnews.com/20261208000382"
   },
   {
    "id": "30ff629966b6",
@@ -525,6 +621,18 @@
    "src": "디일렉",
    "date": "2026-12-08 15:05",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66516"
+  },
+  {
+   "id": "1e7e7684197a",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "정의선 회장 “국내생산세액공제 바탕으로 전기차 구매부담 경감 모색”",
+   "desc": "정의선 현대차그룹 회장이 전기차 국내생산세액공제 도입에 따른 혜택을 소비자와 나누겠다는 의지를 밝혔다. 또, 부품 업계와 상생 의지도 재차 강조했다. 정 회장은 8일 기아 오토랜드 화성을 방문한 조정식 국회의장과 전…",
+   "src": "전자신문",
+   "date": "2026-12-08 15:05",
+   "url": "https://www.etnews.com/20261208000356"
   },
   {
    "id": "9ada3889c306",
@@ -1282,6 +1390,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261208103503"
   },
   {
+   "id": "3a088e5d01c2",
+   "cat": "국제",
+   "tags": [],
+   "title": "중국 자동차에 내준 한국 도로 - 자유일보",
+   "desc": "중국 자동차에 내준 한국 도로 자유일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 13:44",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVRXFKZ05IWFE0LWlCd3F2eHNtWUtJMXJieXh6azJ0OW5qY3F0Vmcyc2dSNW1DVU1pWG9BOElMSHBJVVpkTEtkd3VncmJGazlYZ2NaRE5jaU5pbmJSN0VtSEU5NWR6TDdrZEoxMHJHRdIBb0FVX3lxTFBVRXFKZ05IWFE0LWlCd3F2eHNtWUtJMXJieXh6azJ0OW5qY3F0Vmcyc2dSNW1DVU1pWG9BOElMSHBJVVpkTEtkd3VncmJGazlYZ2NaRE5jaU5pbmJSN0VtSEU5NWR6TDdrZEoxMHJHRQ?oc=5"
+  },
+  {
    "id": "17e5902b1a41",
    "cat": "IT",
    "tags": [],
@@ -1362,6 +1480,18 @@
    "src": "DART 공시",
    "date": "2026-12-08 13:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800258"
+  },
+  {
+   "id": "35af5719c49f",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "안도걸 \"미국 통상 압박 강화, 선제적 대응전략 마련해야\" - 광주데일리뉴스",
+   "desc": "안도걸 \"미국 통상 압박 강화, 선제적 대응전략 마련해야\" 광주데일리뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 13:38",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zeFZfcUxHeDg1NmNsektlekkzNWdXNUFnVDBHdk50ZlZYMUFodmY1WXpzTnhsa193SkJNaTVEY3poU0NiRzN5RWNmY0RUNExBQjUxbi1QODlCS0hPQXVpdlJHSFhSS3JZdlE?oc=5"
   },
   {
    "id": "9d692a0fff56",
