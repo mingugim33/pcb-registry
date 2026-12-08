@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-08 19:30",
+ "updated": "2026-12-08 19:45",
  "count": 4000,
  "items": [
+  {
+   "id": "b24c46af5c0f",
+   "cat": "증권",
+   "tags": [],
+   "title": "JP모건, 코스피 1만2500 간다더니…7200으로 눈높이 낮췄다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 19:21",
+   "url": "https://www.hankyung.com/article/2026120876177"
+  },
   {
    "id": "2d929f1687d3",
    "cat": "IT",
@@ -51,6 +61,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 19:10",
    "url": "https://zdnet.co.kr/view/?no=20261208191004"
+  },
+  {
+   "id": "d298e33eaa23",
+   "cat": "증권",
+   "tags": [],
+   "title": "FOMC 개막…점도표에 따른 채권 투자 전략은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 18:56",
+   "url": "https://www.hankyung.com/article/202612087574i"
   },
   {
    "id": "18d11a98d67b",
@@ -1172,7 +1192,7 @@
    "id": "8a3df5c078cd",
    "cat": "증권",
    "tags": [],
-   "title": "회사채·비상장 지분도 토큰으로…기업 자금조달 문턱 낮아진다",
+   "title": "기업 특정 사업 투자금도 토큰으로…자금조달 길 넓어진다",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-08 17:33",
@@ -42562,26 +42582,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-02 17:27",
    "url": "https://www.hankyung.com/article/2026120253631",
-   "tags": []
-  },
-  {
-   "id": "7d0bbd0f68c9",
-   "cat": "사회",
-   "title": "19년 만에 광주 군공항 이전 속도",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 17:27",
-   "url": "https://www.hankyung.com/article/2026120253611",
-   "tags": []
-  },
-  {
-   "id": "cb9878ef9dc2",
-   "cat": "사회",
-   "title": "김두관, CCS 100억 투자 의사 밝혀",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 17:27",
-   "url": "https://www.hankyung.com/article/2026120253621",
    "tags": []
   }
  ]

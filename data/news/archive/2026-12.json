@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 4611,
+ "count": 4613,
  "items": [
+  {
+   "id": "b24c46af5c0f",
+   "cat": "증권",
+   "tags": [],
+   "title": "JP모건, 코스피 1만2500 간다더니…7200으로 눈높이 낮췄다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 19:21",
+   "url": "https://www.hankyung.com/article/2026120876177"
+  },
   {
    "id": "2d929f1687d3",
    "cat": "IT",
@@ -51,6 +61,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-08 19:10",
    "url": "https://zdnet.co.kr/view/?no=20261208191004"
+  },
+  {
+   "id": "d298e33eaa23",
+   "cat": "증권",
+   "tags": [],
+   "title": "FOMC 개막…점도표에 따른 채권 투자 전략은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-08 18:56",
+   "url": "https://www.hankyung.com/article/202612087574i"
   },
   {
    "id": "18d11a98d67b",
