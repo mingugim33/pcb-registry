@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-09 12:45",
+ "updated": "2026-12-09 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "5692720f89bb",
+   "cat": "업무",
+   "tags": [],
+   "title": "OLED Emitter Systems, Part 4: Hyperfluorescence, pTSF and PSF",
+   "desc": "The OLED emitter is the material at the heart of every pixel, the part of the OLED stack that actually emits the light.…",
+   "src": "OLED-Info",
+   "date": "2026-12-09 13:00",
+   "url": "https://www.oled-info.com/oled-emitter-systems-part-4-hyperfluorescence-ptsf-and-psf-sensitized-era"
+  },
+  {
+   "id": "de5f6e842777",
+   "cat": "IT",
+   "tags": [],
+   "title": "경찰청, 병원 5곳 파일 627만개 복구…\"나이트스파이어 랜섬웨어 주의\"",
+   "desc": "[지디넷코리아]경찰이 파일을 암호화해 풀어 주는 대가로 금전을 요구하는 악성 프로그램인 '나이트스파이어(NightSpire)' 랜섬웨어가 의료정보시스템 구축과 유지보수 업체를 먼저 뚫은 뒤 국내 중소형 병의원으로 감…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:46",
+   "url": "https://zdnet.co.kr/view/?no=20261209124544"
+  },
+  {
+   "id": "9decd0678837",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "FTA 타결 이어 저작권 논의까지…K콘텐츠 중국 시장 청신호",
+   "desc": "[지디넷코리아]한중 자유무역협정(FTA) 서비스·투자 후속협상이 실질 타결된 가운데 양국이 저작권 분야 협력 강화에 나섰다. 강유정 문화체육관광부 장관 후보자가 한중 문화교류 확대와 후속 대책 마련을 최우선 현안으로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:33",
+   "url": "https://zdnet.co.kr/view/?no=20261209122930"
+  },
   {
    "id": "7423bcbc78d4",
    "cat": "IT",
@@ -2201,8 +2233,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "워싱턴서 열린 한·미 경제관계 미래 토론…“美 원한 대미 투자인데 관세로 불이익” [美슐랭] - 세계일보",
-   "desc": "워싱턴서 열린 한·미 경제관계 미래 토론…“美 원한 대미 투자인데 관세로 불이익” [美슐랭] 세계일보",
+   "title": "\"트럼프가 원한 해외 기업 대미투자... 정작 한국 기업들은 관세로 불이익\" [美슐랭] - 세계일보",
+   "desc": "\"트럼프가 원한 해외 기업 대미투자... 정작 한국 기업들은 관세로 불이익\" [美슐랭] 세계일보",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 08:10",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hcUlELXJrbzZRbEh0WThZV3VCbUlVcGhOd1lMM05KTWJXVmlBcDVTVnRsTFRXcC1wU2I4XzlBa18xaTBWOVQ1UmIzbnBjSWc5T00xZm9MeVbSAVRBVV95cUxOWGFuUHl4aEtma2JoeDdBLVgzanltT0t0WkFjakJHOEFxTXNOVmNkeUFBQ3k4TGdyVHV0VElUR21nUE1maEo5MlNaMGxFejFKVHA3WGE?oc=5"
@@ -42610,36 +42642,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-03 09:12",
    "url": "https://www.hankyung.com/article/2026120362967"
-  },
-  {
-   "id": "1b3573d774ea",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼성전자 매수 1위로 복귀…초고수들, SK하이닉스 차익실현 매도",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 09:07",
-   "url": "https://www.hankyung.com/article/202612036174i"
-  },
-  {
-   "id": "fe52f7223add",
-   "cat": "IT",
-   "tags": [],
-   "title": "최대 1000명 인적성 검사 한 번에 요청…나인하이어, 행동과학연구소 무료 연동",
-   "desc": "[지디넷코리아]웍스피어의 채용 관리 솔루션 '나인하이어'가 행동과학연구소(KIRBS) 인적성 검사 연동 기능을 출시하고 외부 검사 서비스 연결을 확대했다.3일 회사에 따르면, 나인하이어에서 인적성 검사 연동을 설정한…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 09:06",
-   "url": "https://zdnet.co.kr/view/?no=20261203085811"
-  },
-  {
-   "id": "6ee9bc697aeb",
-   "cat": "사회",
-   "tags": [],
-   "title": "유준상 이어 송승환도 \"남경주 선처 탄원서 철회하겠다\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 09:06",
-   "url": "https://www.hankyung.com/article/202612036269H"
   }
  ]
 }

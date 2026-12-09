@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 4965,
+ "count": 4968,
  "items": [
+  {
+   "id": "5692720f89bb",
+   "cat": "업무",
+   "tags": [],
+   "title": "OLED Emitter Systems, Part 4: Hyperfluorescence, pTSF and PSF",
+   "desc": "The OLED emitter is the material at the heart of every pixel, the part of the OLED stack that actually emits the light.…",
+   "src": "OLED-Info",
+   "date": "2026-12-09 13:00",
+   "url": "https://www.oled-info.com/oled-emitter-systems-part-4-hyperfluorescence-ptsf-and-psf-sensitized-era"
+  },
+  {
+   "id": "de5f6e842777",
+   "cat": "IT",
+   "tags": [],
+   "title": "경찰청, 병원 5곳 파일 627만개 복구…\"나이트스파이어 랜섬웨어 주의\"",
+   "desc": "[지디넷코리아]경찰이 파일을 암호화해 풀어 주는 대가로 금전을 요구하는 악성 프로그램인 '나이트스파이어(NightSpire)' 랜섬웨어가 의료정보시스템 구축과 유지보수 업체를 먼저 뚫은 뒤 국내 중소형 병의원으로 감…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:46",
+   "url": "https://zdnet.co.kr/view/?no=20261209124544"
+  },
+  {
+   "id": "9decd0678837",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "FTA 타결 이어 저작권 논의까지…K콘텐츠 중국 시장 청신호",
+   "desc": "[지디넷코리아]한중 자유무역협정(FTA) 서비스·투자 후속협상이 실질 타결된 가운데 양국이 저작권 분야 협력 강화에 나섰다. 강유정 문화체육관광부 장관 후보자가 한중 문화교류 확대와 후속 대책 마련을 최우선 현안으로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:33",
+   "url": "https://zdnet.co.kr/view/?no=20261209122930"
+  },
   {
    "id": "7423bcbc78d4",
    "cat": "IT",
