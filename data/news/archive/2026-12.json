@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 4946,
+ "count": 4951,
  "items": [
+  {
+   "id": "0be3e562ece2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)프레스티지바이오파마 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 12:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800203"
+  },
+  {
+   "id": "e00b47a37d83",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"반차 썼는데 왜 30분 더 있어요?\"…내일부터 달라진다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 12:00",
+   "url": "https://www.hankyung.com/article/202612098966i"
+  },
   {
    "id": "bead9c613ac6",
    "cat": "IT",
@@ -11,6 +33,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 11:56",
    "url": "https://zdnet.co.kr/view/?no=20261209112925"
+  },
+  {
+   "id": "474776ed2e4b",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오전시황]코스피 낙폭 줄여 5290선…현대모비스 10% 급등·코스닥 상승 전환",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 11:44",
+   "url": "https://www.hankyung.com/article/202612098949i"
   },
   {
    "id": "4ca163227127",
@@ -177,6 +211,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000069"
   },
   {
+   "id": "760c1d72fd9c",
+   "cat": "증권",
+   "tags": [],
+   "title": "서학 초고수, 반도체 팔고 美 초단기 국채 상품 대거 사들여",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 11:15",
+   "url": "https://www.hankyung.com/article/202612098734i"
+  },
+  {
    "id": "4d27c0d0da2d",
    "cat": "경제",
    "tags": [],
@@ -185,6 +229,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-09 11:14",
    "url": "https://www.hankyung.com/article/202612098853i"
+  },
+  {
+   "id": "82e7d2dde7b0",
+   "cat": "증권",
+   "tags": [],
+   "title": "[단독] 국책銀 보험 자회사 합친다…IBK연금보험·KDB생명 합병 추진",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 11:12",
+   "url": "https://www.hankyung.com/article/202612098693i"
   },
   {
    "id": "9fd02aa4b811",
