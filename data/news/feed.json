@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-10 07:45",
+ "updated": "2026-12-10 08:00",
  "count": 4000,
  "items": [
+  {
+   "id": "ee3a190afe28",
+   "cat": "국제",
+   "tags": [],
+   "title": "20대 60% \"술 안마셔요\"...일본서 뜨는 '제3의 무알코올' [도쿄나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 07:52",
+   "url": "https://www.hankyung.com/article/202612100629i"
+  },
   {
    "id": "c90de23781bb",
    "cat": "업무",
@@ -23,6 +33,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66622"
   },
   {
+   "id": "2a132b163b30",
+   "cat": "경제",
+   "tags": [],
+   "title": "트럼프, 금리 올린 Fed에 격분…\"美 경제 죽이려 한다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 07:38",
+   "url": "https://www.hankyung.com/article/2026121005987"
+  },
+  {
    "id": "069a6f8cd80e",
    "cat": "공시",
    "tags": [
@@ -35,6 +55,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000538"
   },
   {
+   "id": "d0795d2530ac",
+   "cat": "경제",
+   "tags": [],
+   "title": "카페 사장님들 돈 들여 장만했는데…\"1년 뒤 퇴출\" 날벼락 [박종관의 정책관통]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 07:29",
+   "url": "https://www.hankyung.com/article/202612099143i"
+  },
+  {
    "id": "17c83d455a5d",
    "cat": "IT",
    "tags": [],
@@ -45,6 +75,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209162204"
   },
   {
+   "id": "e88917e6d8ce",
+   "cat": "국제",
+   "tags": [],
+   "title": "다이애나비의 '복수 드레스' 뭐길래…무려 95억에 팔렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 07:19",
+   "url": "https://www.hankyung.com/article/2026121005497"
+  },
+  {
    "id": "222ed91638ec",
    "cat": "증권",
    "tags": [],
@@ -53,6 +93,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 07:18",
    "url": "https://www.hankyung.com/article/202612100591i"
+  },
+  {
+   "id": "655436659812",
+   "cat": "경제",
+   "tags": [],
+   "title": "금리 인상에도 버텼다…뉴욕증시 '혼조 마감'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 07:12",
+   "url": "https://www.hankyung.com/article/2026121005667"
   },
   {
    "id": "eb1fd3b90c58",
@@ -107,6 +157,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 07:00",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkaWRFeXRCTzdvWkZ6LUdpOGdEQmpkWF9vRGtuYzJkWWp1cElVR3lfVnlrdFJhYmpxN3Zjeld1dXczcWtFeVVob1NGSQ?oc=5"
+  },
+  {
+   "id": "aa5d1cb902e8",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"한국보다 50만원 싸다고?\"…요즘 뜨는 '일본 특산품'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 07:00",
+   "url": "https://www.hankyung.com/article/2026120900681"
+  },
+  {
+   "id": "ed02bc545621",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 무탠다드 실적 6000억 육박…K-SPA 2위 굳혔다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 07:00",
+   "url": "https://www.hankyung.com/article/202612099247i"
   },
   {
    "id": "c778191a2208",
@@ -42568,83 +42638,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-03 17:55",
    "url": "https://www.hankyung.com/article/2026120382281"
-  },
-  {
-   "id": "304fba630ac1",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)유진스팩10호 - 주권매매거래정지해제 (합병결정 철회)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:55",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900687"
-  },
-  {
-   "id": "de3e13759c9f",
-   "cat": "업무",
-   "tags": [],
-   "title": "SK에코플랜트, AI 데이터센터 부문 독립",
-   "desc": "SK에코플랜트가 인공지능(AI) 데이터센터(DC)의 설계와 시공 역량을 강화하기 위한 조직개편을 실시했다. AI DC 사업단을 AI DC 부문으로 격상했다고 3일 밝혔다. 지난 8월 AI 솔루션 사업부문 산하에 신설…",
-   "src": "디일렉",
-   "date": "2026-12-03 17:54",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66332"
-  },
-  {
-   "id": "10e950ab9836",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)대우건설 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203800803"
-  },
-  {
-   "id": "323fdc926008",
-   "cat": "증권",
-   "tags": [],
-   "title": "제이알리츠 채무변제안 가결…\"2028년까지 전액 상환\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 17:54",
-   "url": "https://www.hankyung.com/article/2026120383061"
-  },
-  {
-   "id": "69c70fb1f05e",
-   "cat": "공시",
-   "tags": [
-    "신소재",
-    "공시"
-   ],
-   "title": "(코스닥)중앙첨단소재 - 최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:53",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900802"
-  },
-  {
-   "id": "b3d40b932105",
-   "cat": "업무",
-   "tags": [],
-   "title": "생명연, 미생물 세포공장서 '비사볼올' 만들어 독일에 이전",
-   "desc": "[지디넷코리아]한국생명공학연구원(KRIBB)은 이대희 합성생물학연구센터장과 이승구 국가바이오파운드리사업단장 연구팀이 개발한 '비사볼올'을 독일 바이오 소재 기업 ‘인셈프라’에 이전했다고 3일 밝혔다.‘비사볼올'은 캐…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 17:52",
-   "url": "https://zdnet.co.kr/view/?no=20261203175220"
-  },
-  {
-   "id": "8c173c288cae",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] 美 록펠러센터, 크리스마스 트리 점등",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 17:51",
-   "url": "https://www.hankyung.com/article/2026120382261"
   }
  ]
 }
