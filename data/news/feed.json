@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-10 04:15",
+ "updated": "2026-12-10 04:30",
  "count": 4000,
  "items": [
+  {
+   "id": "734fee27a9a6",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] Fed, 예상보다 '강한 긴축' 신호…내년 최소 '두 차례' 추가 인상 [Fed 워치]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 04:07",
+   "url": "https://www.hankyung.com/article/202612100461i"
+  },
+  {
+   "id": "71c8e614fa80",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] 美 기준금리 연 4~4.25%로 인상…내년 2번 추가인상 전망[Fed 워치]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 04:02",
+   "url": "https://www.hankyung.com/article/202612100450i"
+  },
   {
    "id": "1ce45bada2bd",
    "cat": "업무",
@@ -37,6 +57,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 03:55",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGxNUXpWOEUtclFrMzJyb0J5cW5OMVlZdnFtZHFVd0c5S2pxVHdBN0hDTkVRLTBFM2hMaGRoaUVjbWZQNkN3LUJTX3ZRMzRDb3cza0x4NDJ1YS15YXZrZ05wRU1jaFR4MnRkX0dEWXhMejBXdWQ2bHRRSExjOWMyZnVB?oc=5"
+  },
+  {
+   "id": "facaca7aa818",
+   "cat": "증권",
+   "tags": [],
+   "title": "내년 FOMC 일정은…금리 결정은 7회만 [Fed 워치]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 03:40",
+   "url": "https://www.hankyung.com/article/202612100448i"
   },
   {
    "id": "4896187e4c76",
@@ -42634,40 +42664,6 @@
    "src": "DART 공시",
    "date": "2026-12-03 17:25",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900663"
-  },
-  {
-   "id": "e740eb811af9",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "\"게임 밖 일상에서도 만나요\"…넥슨이 삼성과 손잡은 이유",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-03 17:24",
-   "url": "https://www.hankyung.com/article/2026120381311"
-  },
-  {
-   "id": "737142c2e31a",
-   "cat": "사회",
-   "tags": [],
-   "title": "'골수암 의심' 아내 부탁에 살해…60대 남편 항소심도 '실형'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 17:24",
-   "url": "https://www.hankyung.com/article/2026120381147"
-  },
-  {
-   "id": "c9d97bfd42e5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)큐리언트 - 주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:24",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000455"
   }
  ]
 }
