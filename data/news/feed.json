@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-09 11:45",
+ "updated": "2026-12-09 12:00",
  "count": 4000,
  "items": [
+  {
+   "id": "bead9c613ac6",
+   "cat": "IT",
+   "tags": [],
+   "title": "[ZD e게임] 넥슨 '엠버스 오브 더 언크라운드', 핵앤슬래시에 영지 경영 재미 더해",
+   "desc": "[지디넷코리아]쉴 새 없이 적을 공격하고 회피하는 과정에서 느껴지는 손맛부터 전투를 마치고 돌아온 영지를 하나둘 발전시키는 재미까지. 넥슨이 개발 중인 PC MMORPG '엠버스 오브 더 언크라운드'에서는 캐릭터 개…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:56",
+   "url": "https://zdnet.co.kr/view/?no=20261209112925"
+  },
+  {
+   "id": "4ca163227127",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "현대차그룹, 美 현지 생산 확대 승부수…관세 대응·공급망 강화 - 이지경제",
+   "desc": "현대차그룹, 美 현지 생산 확대 승부수…관세 대응·공급망 강화 이지경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 11:37",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fR2dLUmFfNmFJQ3Q0Wl95WEdQaTlMbWRIa3J2MG03Z3RzVlRNT3IzMm1hb3FLdFhXYndnbjBPWjZreDVCTmxiU1E0WGQxVW5GeEx1LXRyX0lvNDZfM3ktN3pTc1VRcWRTNE5fc2x3?oc=5"
+  },
+  {
+   "id": "264f0da74817",
+   "cat": "IT",
+   "tags": [],
+   "title": "K-팔란티어 나올 토양 만든다…네이버클라우드의 국방 AI 승부수",
+   "desc": "[지디넷코리아]네이버클라우드가 한국판 팔란티어의 탄생을 뒷받침하는 국방 인공지능(AI) 기반 기술 공급자로 나선다.자체 데이터센터와 AI 모델, 데이터 플랫폼을 바탕으로 군 AI 인프라 공백을 해소하고 국내 방산·A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:35",
+   "url": "https://zdnet.co.kr/view/?no=20261209111556"
+  },
+  {
+   "id": "a5f38d76a6cd",
+   "cat": "IT",
+   "tags": [],
+   "title": "포스코그룹, 연말 이웃사랑 성금 100억원 기탁",
+   "desc": "[지디넷코리아]포스코그룹이 연말 이웃사랑 성금을 기탁하고, 사업회사별 기술과 임직원 역량을 활용한 지역사회 지원을 이어간다.포스코그룹은 9일 서울 중구 사회복지공동모금회 회관에서 이웃사랑 성금 100억원을 전달했다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:34",
+   "url": "https://zdnet.co.kr/view/?no=20261209113407"
+  },
   {
    "id": "e0d60ad27b12",
    "cat": "공시",
@@ -15,6 +57,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800193"
   },
   {
+   "id": "70c54f5bdbb4",
+   "cat": "IT",
+   "tags": [],
+   "title": "코오롱, 티슈진에 1000억원 추가 투자…TG-C 후속 개발 지원",
+   "desc": "[지디넷코리아]코오롱이 코오롱티슈진의 골관절염 치료제 후속 개발을 지원하기 위해 추가 투자에 나서고, 교환사채 발행으로 재원도 확보한다.코오롱은 코오롱티슈진이 추진하는 1000억원 규모의 제3자 배정 유상증자에 전액…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:31",
+   "url": "https://zdnet.co.kr/view/?no=20261209113131"
+  },
+  {
    "id": "2efa1bc5e249",
    "cat": "일반",
    "tags": [],
@@ -23,6 +75,16 @@
    "src": "전자신문",
    "date": "2026-12-09 11:30",
    "url": "https://www.etnews.com/20261209000129"
+  },
+  {
+   "id": "646cbadf42c9",
+   "cat": "사회",
+   "tags": [],
+   "title": "법무부, '가석방 없는 무기형' 도입 추진…법원이 선고 때 선택",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 11:30",
+   "url": "https://www.hankyung.com/article/202612098918i"
   },
   {
    "id": "5565aac473a4",
@@ -69,6 +131,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 11:26",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900188"
+  },
+  {
+   "id": "39e1fca70709",
+   "cat": "사회",
+   "tags": [],
+   "title": "60대男, 흉기 휘두른 50대 '맨손 제압'…현행범 체포",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 11:23",
+   "url": "https://www.hankyung.com/article/2026120988347"
   },
   {
    "id": "a2d68aa99ca8",
@@ -16041,6 +16113,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 15:29",
    "url": "https://www.hankyung.com/article/202612074121i"
+  },
+  {
+   "id": "a19254625d11",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나 - 시사일보",
+   "desc": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나 시사일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-07 15:29",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlTGNRWEZ5OUU5dlptdnJaZkxvOERSTWszYmdQOUlKWDBLR1ZWd2l1eGFCZHk4TEFqYkRLZFU0ZFdScmVIeWR0SWhyZ0U?oc=5"
   },
   {
    "id": "5c1769ec8224",
@@ -42546,86 +42630,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-03 08:51",
    "url": "https://www.hankyung.com/article/202612036253i"
-  },
-  {
-   "id": "a84d6414e03a",
-   "cat": "경제",
-   "tags": [],
-   "title": "美 식품업계 덮친 '제로슈거' 소송…알룰로스 논란 확산",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 08:50",
-   "url": "https://www.hankyung.com/article/202612036249i"
-  },
-  {
-   "id": "6df6f39f91aa",
-   "cat": "IT",
-   "tags": [],
-   "title": "클룩, 해외 한인 소상공인 온라인 판로 확대…유럽·일본 입점 업체↑",
-   "desc": "[지디넷코리아]클룩이 해외에서 투어·체험을 운영하는 한인 소상공인의 온라인 판로 확대를 지원하며 유럽과 일본에서 입점 업체 수·판매 상품 수·매출을 모두 끌어올렸다.3일 회사에 따르면, 올해 1~10월 유럽 지역 한…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 08:48",
-   "url": "https://zdnet.co.kr/view/?no=20261203084033"
-  },
-  {
-   "id": "35e7ff321770",
-   "cat": "IT",
-   "tags": [],
-   "title": "금융위기 때 BYD에 베팅한 버핏…전기차 성장사에 남긴 발자취",
-   "desc": "[지디넷코리아]워렌 버핏이 별세하면서 중국 BYD의 성장 초기에 단행했던 투자가 다시 주목받고 있다. 전기차 시장이 열리기 전 배터리 업체의 가능성을 알아본 투자였으며, BYD는 당시의 신뢰가 기술혁신을 이어가는 동…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 08:48",
-   "url": "https://zdnet.co.kr/view/?no=20261203084848"
-  },
-  {
-   "id": "4ffeb6e6daf4",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"앞뒤 조명 새롭네\"…현대차 더 뉴 싼타페 티저 공개",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 08:48",
-   "url": "https://www.hankyung.com/article/202612036241g"
-  },
-  {
-   "id": "1006dfacab7a",
-   "cat": "업무",
-   "tags": [],
-   "title": "엔화 달러당 161엔대 '털썩'…원엔 환율은 19년만에 최저치로",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-03 08:45",
-   "url": "https://www.hankyung.com/article/202612036208i"
-  },
-  {
-   "id": "0d9affbc0229",
-   "cat": "IT",
-   "tags": [],
-   "title": "내년 예산 825조원 확정...추가 국채 없이 4조원 늘렸다",
-   "desc": "[지디넷코리아]국회가 역대 최대인 825조원 규모의 2027년도 예산안을 확정했다. 정부안보다 약 4조1300억원 늘어난 지출은 추가 국채 발행 없이 미래대응기금 재원으로 충당한다. 일자리, 서민금융, 주거 안정 예…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 08:41",
-   "url": "https://zdnet.co.kr/view/?no=20261203083945"
-  },
-  {
-   "id": "f1714ad0b3f6",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"200억 당첨됐다\" 직장 그만뒀는데…8년 만에 '뜻밖의 근황'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 08:41",
-   "url": "https://www.hankyung.com/article/2026120362127"
-  },
-  {
-   "id": "3d87567906d5",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"증권주, 상승장 대비 수단…'배당 7.4%' 삼성증권 최선호\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 08:41",
-   "url": "https://www.hankyung.com/article/2026120362236"
   }
  ]
 }
