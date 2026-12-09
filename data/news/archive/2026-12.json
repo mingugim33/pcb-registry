@@ -1,7 +1,93 @@
 {
  "month": "2026-12",
- "count": 5104,
+ "count": 5117,
  "items": [
+  {
+   "id": "0d3bab85c1ad",
+   "cat": "IT",
+   "tags": [],
+   "title": "국가유산청, ‘국가유산의 날’ 유공자 포상…허민 청장 \"국가유산 지키고 세계인과 소통\"",
+   "desc": "[지디넷코리아]국가유산청이 ‘제3회 국가유산의 날’을 맞아 나전칠기와 목조각 등 전통기술을 이어 온 보유자와 국가유산 보존·연구·활용에 기여한 개인·단체에 포상했다.국가유산청은 9일 오후 서울 강남구 국가유산진흥원…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 16:00",
+   "url": "https://zdnet.co.kr/view/?no=20261209153848"
+  },
+  {
+   "id": "cfe8820ecfca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK케미칼 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 15:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000325"
+  },
+  {
+   "id": "07d1940ff917",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)민간임대허브제5호위탁관리부동산투자회사 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 15:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000334"
+  },
+  {
+   "id": "02d4b3cb68f5",
+   "cat": "IT",
+   "tags": [],
+   "title": "[ZD SW 투데이] NHN클라우드, '컴업 2026' 참여",
+   "desc": "[지디넷코리아]지디넷코리아가 소프트웨어(SW) 업계의 다양한 소식을 한 눈에 볼 수 있는 'ZD SW 투데이'를 새롭게 마련했습니다. SW뿐 아니라 클라우드, 보안, 인공지능(AI) 등 여러 분야에서 활발히 활동하고…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 15:51",
+   "url": "https://zdnet.co.kr/view/?no=20261209154946"
+  },
+  {
+   "id": "c4bd013d29df",
+   "cat": "업무",
+   "tags": [],
+   "title": "직원 한 명당 비용 월 1350만원…AI 비용, 인건비 맞먹는다",
+   "desc": "기업의 인공지능(AI) 사용료가 인건비에 맞먹는 비용 부담으로 떠올랐다. AI 에이전트 확산으로 토큰 사용량이 폭증하면서 일부 미국 기업의 직원 1인당 AI 비용은 연간 1억6000만원까지 치솟았다. AI 투자 재원…",
+   "src": "디일렉",
+   "date": "2026-12-09 15:49",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66585"
+  },
+  {
+   "id": "4e8b57f067be",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)메쎄이상 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 15:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900437"
+  },
+  {
+   "id": "093de88377e7",
+   "cat": "업무",
+   "tags": [],
+   "title": "아우토크립트-로비고스,로봇·모빌리티 사이버보안 협력",
+   "desc": "[지디넷코리아]피지컬 AI 보안 전문기업 아우토크립트(대표 이석우·김덕수)가 AI 기반 스마트 물류 플랫폼 기업 로비고스와 로봇·피지컬 AI 환경의 사이버보안 강화에 나선다. 두 회사는 8일 아우토크립트 여의도 본사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 15:47",
+   "url": "https://zdnet.co.kr/view/?no=20261209154735"
+  },
+  {
+   "id": "eac6e5a8fd5e",
+   "cat": "IT",
+   "tags": [],
+   "title": "박효대 에스넷그룹 회장 \"올해 AI 수주 1600억\"…내년 '풀스택 AI' 본격화",
+   "desc": "[지디넷코리아]\"올해 에스넷그룹 AI 관련 수주 규모는 약 1600억원으로 연말까지 추가 사업도 이어지고 있습니다. 다양한 AI 프로젝트를 수행하며 통합 지원 체계를 갖춘 만큼 내년에는 인프라 설계·구축부터 운영,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 15:45",
+   "url": "https://zdnet.co.kr/view/?no=20261209154446"
+  },
   {
    "id": "b0f2ef5f0de1",
    "cat": "공시",
@@ -63,6 +149,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900388"
   },
   {
+   "id": "37980d5148bf",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 국방수권법에 '中 반도체 수출 통제' 포함‥삼성·SK 중국공장은 예외 - MBC 뉴스",
+   "desc": "美 국방수권법에 '中 반도체 수출 통제' 포함‥삼성·SK 중국공장은 예외 MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 15:41",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15MzJ5UVBwVXlfTDcxLWR6a1pZU1N3SUtsaV9JeHV2TTZuTGlwZFNZYkc2dDJxZ3FiUnlkOGlKN1NyZjluNzVQYnBLM2NUU2JDVExyY2N5SnVKZUZ0Q3k3VHNKRnRLT0I4VzNZOU1LU3p2cTR10gF0QVVfeXFMUEZSRlpNQnlMUENXLUN5N2lZM2hoUEYtd1JTWjNvTnRER2ExWG9PdVJnR1M5NUpMLWhzWV9wR3NzcTR5NEJFS0tZTktaQzltUXRWWGxMS3RhNXdEbVFPd1pBcElTaG9Mbm9SY1d5Q3NERC0yclQ?oc=5"
+  },
+  {
+   "id": "dda4de8d8f5f",
+   "cat": "업무",
+   "tags": [],
+   "title": "KAI, 무기체계에 국산 AI 반도체 넣는다…수퍼게이트·가온칩스와 협력",
+   "desc": "[지디넷코리아]한국항공우주산업(KAI)이 무기체계에서 인공지능(AI) 연산을 수행할 국산 반도체 개발을 위해 국내 전문기업들과 협력을 확대한다.KAI는 9일 경기 고양시 킨텍스에서 열린 '2026 대한민국 국제지상군…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 15:40",
+   "url": "https://zdnet.co.kr/view/?no=20261209154050"
+  },
+  {
    "id": "36318179dea5",
    "cat": "공시",
    "tags": [
@@ -87,6 +195,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900390"
   },
   {
+   "id": "cdd8e4dcbafe",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세·중국 핵심광물·EU 환경규제…내년 통상 대응은 - 재경일보",
+   "desc": "미국 관세·중국 핵심광물·EU 환경규제…내년 통상 대응은 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 15:35",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OekhrNXVyWWJMRjAwM3RQRUpxQU9JbUxMZnN4Y3NlVXZfbjhFTkh5MHcxZ3NSdEJtTldWZ1RsQUhJQmpzOEdwQndSSQ?oc=5"
+  },
+  {
    "id": "9603e8606542",
    "cat": "공시",
    "tags": [
@@ -99,6 +219,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900369"
   },
   {
+   "id": "cdc9190dac86",
+   "cat": "IT",
+   "tags": [],
+   "title": "파수AI, 문서 보안에 PQC 적용 앞당겨",
+   "desc": "[지디넷코리아]파수AI(대표 조규곤)가 자사의 대표 데이터 보안 솔루션 ‘파수 엔터프라이즈 디알엠(Fasoo Enterprise DRM, 이하 FED)’에 양자내성암호(PQC, Post-Quantum Cryptogr…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 15:32",
+   "url": "https://zdnet.co.kr/view/?no=20261209153244"
+  },
+  {
    "id": "93fa14030229",
    "cat": "국제",
    "tags": [],
@@ -107,6 +237,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 15:30",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBSR0d1Xy0tQ1N5SHE3M25aVmJXb0RCbUpxalVDV3NHMHAxc0c5SG1VUzNhSURYQ0tLZkxqSG1nVl9tX00?oc=5"
+  },
+  {
+   "id": "1e19f216f261",
+   "cat": "IT",
+   "tags": [],
+   "title": "정우식 원자력연 원장 \"차세대 원자로 연구 실용에 방점\"",
+   "desc": "[지디넷코리아]\"원자력연은 이제 논문으로 끝나는 연구에서 안전성분석보고서(SAR)를 통과하는 연구로 전환한다.\"정우식 한국원자력연구원장이 지난 8일 가진 기자간담회에서 \"경수형 i-SMR(한국형 혁신형 소형모듈원자로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 15:30",
+   "url": "https://zdnet.co.kr/view/?no=20261209153056"
   },
   {
    "id": "e2b343d72296",
