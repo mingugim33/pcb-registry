@@ -1,7 +1,133 @@
 {
- "updated": "2026-12-09 18:00",
+ "updated": "2026-12-09 18:15",
  "count": 4000,
  "items": [
+  {
+   "id": "9014b12a4ecb",
+   "cat": "IT",
+   "tags": [],
+   "title": "먹는 임신중지약 '미프진' 국내 허가",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:13",
+   "url": "https://www.hankyung.com/article/2026120901151"
+  },
+  {
+   "id": "11449a47b3b0",
+   "cat": "IT",
+   "tags": [],
+   "title": "침대 뺀 호텔방서 하루 5000건 미팅…월가의 '바이오 딜' 전쟁",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:09",
+   "url": "https://www.hankyung.com/article/2026120999951"
+  },
+  {
+   "id": "d1e59082dff9",
+   "cat": "업무",
+   "tags": [],
+   "title": "옥타, 금융·대기업 정조준...AI 에이전트 보안 전면에",
+   "desc": "아이덴티티 보안 업체 옥타가 내년 금융권과 대기업 중심의 영업을 강화한다. 인공지능(AI) 에이전트를 도입하려는 기업 수요에 맞춰 에이전트의 식별부터 권한 관리, 활동 모니터링, 보안 위협 대응을 지원하는 솔루션을…",
+   "src": "디일렉",
+   "date": "2026-12-09 18:08",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66605"
+  },
+  {
+   "id": "332a7a72d257",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)와이지-원 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 18:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900719"
+  },
+  {
+   "id": "c6f4e58c813f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)플래티어 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 18:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000506"
+  },
+  {
+   "id": "6605dd65cb47",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피노 - 타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 18:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900741"
+  },
+  {
+   "id": "a77970a708a4",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"관절염약, 반전 실마리 있다\"…코오롱티슈진, 美 임상 재도전",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:04",
+   "url": "https://www.hankyung.com/article/2026120900991"
+  },
+  {
+   "id": "617665cf1ad5",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"블록버스터 신약 찾아라\"…K바이오 수장들 제주 집결",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:04",
+   "url": "https://www.hankyung.com/article/2026120999931"
+  },
+  {
+   "id": "bcdbe8682d62",
+   "cat": "IT",
+   "tags": [],
+   "title": "고흥에 '민관 우주수송 거점' 짓는다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:02",
+   "url": "https://www.hankyung.com/article/2026120900291"
+  },
+  {
+   "id": "d89784d10353",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 팩토리·사우디 사업에 집중\"…이해진, 네이버 성장축 전환 주문",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:01",
+   "url": "https://www.hankyung.com/article/2026120900301"
+  },
+  {
+   "id": "ae76221acf49",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨 신임 대표이사에 강대현 넥슨코리아 대표",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:00",
+   "url": "https://www.hankyung.com/article/2026120900341"
+  },
+  {
+   "id": "ac9312b2aaa2",
+   "cat": "IT",
+   "tags": [],
+   "title": "수레시 바부 부사장 \"해저케이블·인재 갖춘 韓, AI 인프라 유리\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:00",
+   "url": "https://www.hankyung.com/article/2026120900281"
+  },
   {
    "id": "9806d43968b5",
    "cat": "IT",
@@ -23,6 +149,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 17:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000529"
+  },
+  {
+   "id": "3a2f9308bf92",
+   "cat": "IT",
+   "tags": [],
+   "title": "화재 감지하는 기지국…전파로 드론 추적",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 17:58",
+   "url": "https://www.hankyung.com/article/2026120900901"
   },
   {
    "id": "aaf5db6622f4",
@@ -249,6 +385,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-09 17:28",
    "url": "https://www.hankyung.com/article/2026120999631"
+  },
+  {
+   "id": "60ba892727a6",
+   "cat": "IT",
+   "tags": [],
+   "title": "투자 땐, 삼전닉스…먹을 땐, 두쫀쿠…물을 땐, 제미나이",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 17:28",
+   "url": "https://www.hankyung.com/article/2026120999641"
   },
   {
    "id": "c2690164ece8",
@@ -1278,6 +1424,19 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SeVY1Wi11WTNLaGI5aGgzNjhyUTVTMHBodnlhQ21ZeXBJeE1wbHVDa0F1R1pJY2h2YmdnRjNMSTN4X0xXbWUtSDF0RHR1YUxYa21JdEplYUVYdF9wSFl1QlFMTkQ0NTQ3a0F1Wm52eVk?oc=5"
   },
   {
+   "id": "ab9c1df02dfb",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] - 서울신문",
+   "desc": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] 서울신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 16:02",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcUFETnoxYklFRzRlZHdpWFN3UUYxWG1IVlJOMmwxRDVTemtZc3Z2YVFnb1NwOUt1WWNMXzNyM3hpNkZ2bzVEYlphSlhua19RVHhueVdxQ2RfQQ?oc=5"
+  },
+  {
    "id": "0d3bab85c1ad",
    "cat": "IT",
    "tags": [],
@@ -2249,7 +2408,7 @@
    "id": "e5590c911277",
    "cat": "일반",
    "tags": [],
-   "title": "삼성전자, 美 모덱서스 19조원에 인수… 'AI 냉각' 사업에 '통 큰 투자'",
+   "title": "삼성 '19조원 베팅'…'AI 냉각' 통큰 투자",
    "desc": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각 전문기업 모덱서스 솔루션스(모덱서스)를 인수한다. 인수가는 145억달러(약 19조원)으로, 2017년 하만(80억달러) 인수를 넘어서는 삼성전자 역대 최대 규모 인수합…",
    "src": "전자신문",
    "date": "2026-12-09 14:56",
@@ -42516,168 +42675,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-03 14:58",
    "url": "https://www.hankyung.com/article/202612037500i"
-  },
-  {
-   "id": "35ed8abd73e0",
-   "cat": "업무",
-   "tags": [],
-   "title": "SK하이닉스, 美빅테크 전담조직 만든다…'맞춤형 AI 메모리' 승부수",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 14:57",
-   "url": "https://www.hankyung.com/article/202612037436g"
-  },
-  {
-   "id": "a1672e268aba",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 유권자 다수가 '트럼프 행정부의 관세·외교 정책 전환을 원한다'는 여론 조사 나와 - 부동산신문",
-   "desc": "미국 유권자 다수가 '트럼프 행정부의 관세·외교 정책 전환을 원한다'는 여론 조사 나와 부동산신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 14:56",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YaGMyS0Zfb2Y0NTJqakdydVBoNlVWOGtncHdfNnp1TU5WR2JkSTIzX1F1b0hPY2FmYUxiQzVSNkV0dXhMSlBPN0ZYelpoZHhBVG9YY0Q2M2JJQjRDQ2xNLTZpemtqNGE2?oc=5"
-  },
-  {
-   "id": "ebbcbd443b0f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 유권자 다수가 '트럼프 행정부의 관세·외교 정책 전환을 원한다'는 여론 조사 나와 - 부동산신문",
-   "desc": "미국 유권자 다수가 '트럼프 행정부의 관세·외교 정책 전환을 원한다'는 여론 조사 나와 부동산신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 14:56",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZM0pZeXhtT1ZjZmk2cUxobnFmeC1vaVFoOG5kM3JsVHp6LVNadHdmS3ExQXJ3c1JjTm90UjZHWDFfb0Y5ZUU0M2hUSFRSaktldU9nRDU0SnB6Wi1aRVp0RUc3OWNPdw?oc=5"
-  },
-  {
-   "id": "dea275bbaad0",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)윈하이텍 - 단일판매ㆍ공급계약해지",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 14:55",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900382"
-  },
-  {
-   "id": "03fad8df3258",
-   "cat": "일반",
-   "tags": [],
-   "title": "[단독] 전자랜드, AI 추천 가전 전문몰 '노바딜' 열었다",
-   "desc": "전자랜드가 인공지능(AI) 기반 추천 서비스를 앞세운 가전 전문 온라인 쇼핑몰을 새로 열었다. 내수 침체와 이커머스 공세에 맞서 온라인 채널을 늘리면서 디지털 유통 경쟁력 강화에 나섰다. 가전양판업계가 생존을 위한…",
-   "src": "전자신문",
-   "date": "2026-12-03 14:55",
-   "url": "https://www.etnews.com/20261203000338"
-  },
-  {
-   "id": "2150809f5961",
-   "cat": "IT",
-   "tags": [],
-   "title": "우주청 내년 예산 1조 6251억원…출범 3년만에 2.14배 '몸집'",
-   "desc": "[지디넷코리아]우주항공청 내년 예산이 1조 6251억원으로 최종 확정됐다. 출범당시 대비 초고속 예산 증가세다.우주항공청은 내년 예산이 올해 1조 1201억원 대비 5050억원, 45.1% 증가한 총 1조 6,251…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 14:52",
-   "url": "https://zdnet.co.kr/view/?no=20261203145227"
-  },
-  {
-   "id": "9b56b52fb768",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)샘표 - [기재정정]주요사항보고서(회사합병결정) (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 14:52",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203800376"
-  },
-  {
-   "id": "f4a354a49f6e",
-   "cat": "경제",
-   "tags": [],
-   "title": "젊은 피 가득 채우는 SK…'80년대생 임원' 대거 발탁",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 14:52",
-   "url": "https://www.hankyung.com/article/202612037411g"
-  },
-  {
-   "id": "096efe314884",
-   "cat": "증권",
-   "tags": [],
-   "title": "한국거래소, 부산 노숙인 150명에 영양특식·방한용품",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 14:52",
-   "url": "https://www.hankyung.com/article/2026120375056"
-  },
-  {
-   "id": "3eb81609db34",
-   "cat": "IT",
-   "tags": [],
-   "title": "11번가, 신임 대표에 권태섭 요기요 전 공동대표",
-   "desc": "[지디넷코리아]11번가가 신임 대표로 권태섭 요기요 전 공동대표를 내정하고, 기존 사업 모델에 인공지능(AI)·데이터 기반 서비스 혁신을 더해 성장을 추진한다. 11번가는 3일 권태섭 신임 대표이사를 내정했다고 밝혔…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 14:51",
-   "url": "https://zdnet.co.kr/view/?no=20261203143211"
-  },
-  {
-   "id": "1477102ec757",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"온 가족 한우 배 터지게 먹는 날\"…작정하고 반값에 내놨다 [트렌드+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 14:49",
-   "url": "https://www.hankyung.com/article/202612036360g"
-  },
-  {
-   "id": "a7a131e86f7f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)샘표식품 - [기재정정]주요사항보고서(회사합병결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 14:47",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000229"
-  },
-  {
-   "id": "a7baf8172660",
-   "cat": "IT",
-   "tags": [],
-   "title": "더한옥헤리티지, ‘릴레샤또’ 신규 회원 선정",
-   "desc": "[지디넷코리아]더한옥헤리티지가 개관 1년 만에 '릴레샤또'의 신규 회원으로 선정됐다.3일 회사에 따르면, 더한옥헤리티지는 올해 릴레샤또 신규 회원으로 뽑힌 16곳 가운데 한국 호텔로는 유일하게 이름을 올렸다. 195…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 14:46",
-   "url": "https://zdnet.co.kr/view/?no=20261203144601"
-  },
-  {
-   "id": "cc41d892b01f",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI시대 기업보안 전략은…마크애니, 프라이빗 세미나 개최",
-   "desc": "[지디넷코리아]AI를 활용한 사이버 공격이 자동화·고도화하면서 기업의 보안 대응도 공격 탐지와 차단을 넘어 선제적 취약점 진단과 방어에 활용하는 AI 자체의 통제까지 고려해야 하는 상황이다.정보보호 전문기업 마크애니…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 14:45",
-   "url": "https://zdnet.co.kr/view/?no=20261203144540"
-  },
-  {
-   "id": "4079d676abcd",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)샘표 - [기재정정]주요사항보고서(회사합병결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 14:44",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000230"
   }
  ]
 }

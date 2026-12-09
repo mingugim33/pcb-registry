@@ -1,7 +1,133 @@
 {
  "month": "2026-12",
- "count": 5274,
+ "count": 5289,
  "items": [
+  {
+   "id": "9014b12a4ecb",
+   "cat": "IT",
+   "tags": [],
+   "title": "먹는 임신중지약 '미프진' 국내 허가",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:13",
+   "url": "https://www.hankyung.com/article/2026120901151"
+  },
+  {
+   "id": "11449a47b3b0",
+   "cat": "IT",
+   "tags": [],
+   "title": "침대 뺀 호텔방서 하루 5000건 미팅…월가의 '바이오 딜' 전쟁",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:09",
+   "url": "https://www.hankyung.com/article/2026120999951"
+  },
+  {
+   "id": "d1e59082dff9",
+   "cat": "업무",
+   "tags": [],
+   "title": "옥타, 금융·대기업 정조준...AI 에이전트 보안 전면에",
+   "desc": "아이덴티티 보안 업체 옥타가 내년 금융권과 대기업 중심의 영업을 강화한다. 인공지능(AI) 에이전트를 도입하려는 기업 수요에 맞춰 에이전트의 식별부터 권한 관리, 활동 모니터링, 보안 위협 대응을 지원하는 솔루션을…",
+   "src": "디일렉",
+   "date": "2026-12-09 18:08",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66605"
+  },
+  {
+   "id": "332a7a72d257",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)와이지-원 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 18:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900719"
+  },
+  {
+   "id": "c6f4e58c813f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)플래티어 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 18:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000506"
+  },
+  {
+   "id": "6605dd65cb47",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피노 - 타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 18:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900741"
+  },
+  {
+   "id": "a77970a708a4",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"관절염약, 반전 실마리 있다\"…코오롱티슈진, 美 임상 재도전",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:04",
+   "url": "https://www.hankyung.com/article/2026120900991"
+  },
+  {
+   "id": "617665cf1ad5",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"블록버스터 신약 찾아라\"…K바이오 수장들 제주 집결",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:04",
+   "url": "https://www.hankyung.com/article/2026120999931"
+  },
+  {
+   "id": "bcdbe8682d62",
+   "cat": "IT",
+   "tags": [],
+   "title": "고흥에 '민관 우주수송 거점' 짓는다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:02",
+   "url": "https://www.hankyung.com/article/2026120900291"
+  },
+  {
+   "id": "d89784d10353",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 팩토리·사우디 사업에 집중\"…이해진, 네이버 성장축 전환 주문",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:01",
+   "url": "https://www.hankyung.com/article/2026120900301"
+  },
+  {
+   "id": "ae76221acf49",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨 신임 대표이사에 강대현 넥슨코리아 대표",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:00",
+   "url": "https://www.hankyung.com/article/2026120900341"
+  },
+  {
+   "id": "ac9312b2aaa2",
+   "cat": "IT",
+   "tags": [],
+   "title": "수레시 바부 부사장 \"해저케이블·인재 갖춘 韓, AI 인프라 유리\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 18:00",
+   "url": "https://www.hankyung.com/article/2026120900281"
+  },
   {
    "id": "9806d43968b5",
    "cat": "IT",
@@ -23,6 +149,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 17:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000529"
+  },
+  {
+   "id": "3a2f9308bf92",
+   "cat": "IT",
+   "tags": [],
+   "title": "화재 감지하는 기지국…전파로 드론 추적",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 17:58",
+   "url": "https://www.hankyung.com/article/2026120900901"
   },
   {
    "id": "aaf5db6622f4",
@@ -249,6 +385,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-09 17:28",
    "url": "https://www.hankyung.com/article/2026120999631"
+  },
+  {
+   "id": "60ba892727a6",
+   "cat": "IT",
+   "tags": [],
+   "title": "투자 땐, 삼전닉스…먹을 땐, 두쫀쿠…물을 땐, 제미나이",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 17:28",
+   "url": "https://www.hankyung.com/article/2026120999641"
   },
   {
    "id": "c2690164ece8",
@@ -1276,6 +1422,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 16:02",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SeVY1Wi11WTNLaGI5aGgzNjhyUTVTMHBodnlhQ21ZeXBJeE1wbHVDa0F1R1pJY2h2YmdnRjNMSTN4X0xXbWUtSDF0RHR1YUxYa21JdEplYUVYdF9wSFl1QlFMTkQ0NTQ3a0F1Wm52eVk?oc=5"
+  },
+  {
+   "id": "ab9c1df02dfb",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] - 서울신문",
+   "desc": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] 서울신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 16:02",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcUFETnoxYklFRzRlZHdpWFN3UUYxWG1IVlJOMmwxRDVTemtZc3Z2YVFnb1NwOUt1WWNMXzNyM3hpNkZ2bzVEYlphSlhua19RVHhueVdxQ2RfQQ?oc=5"
   },
   {
    "id": "0d3bab85c1ad",
