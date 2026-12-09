@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 4973,
+ "count": 4980,
  "items": [
+  {
+   "id": "f33a70f4b3a3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동남합성 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 13:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000147"
+  },
+  {
+   "id": "53989525ca97",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 13:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000141"
+  },
+  {
+   "id": "b374effe17b4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"투자하라면서 관세에 비자까지 막아\"...앤디 김 美상원의원, 트럼프 정책 직격 - KBC광주방송",
+   "desc": "\"투자하라면서 관세에 비자까지 막아\"...앤디 김 美상원의원, 트럼프 정책 직격 KBC광주방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 13:29",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uZFVmZnFuWGswd0VwVGxCa21wRDJIRHJ0M2RpcmY0cEkzamd2eUFjVUpsWTJ0ZU11ZW91enBFcHdZUUphTWl2Sk5lYThGZjI2QWM4NHFZdmhkQ2paZEs5bA?oc=5"
+  },
+  {
+   "id": "a5080336b1a7",
+   "cat": "업무",
+   "tags": [],
+   "title": "오이솔루션, CPO용 200·400mW급 고출력 레이저 개발 중",
+   "desc": "오이솔루션이 공동광학패키징(CPO)용 고출력 레이저 반도체 사업을 강화한다.인공지능(AI) 데이터센터 내 광통신 적용 범위가 확대되면서 고출력 레이저 수요가 늘어날 것으로 판단했다. 자체 레이저 칩 개발과 생산능력…",
+   "src": "디일렉",
+   "date": "2026-12-09 13:26",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66578"
+  },
   {
    "id": "9424f9e504c3",
    "cat": "IT",
@@ -11,6 +57,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 13:10",
    "url": "https://zdnet.co.kr/view/?no=20261209131002"
+  },
+  {
+   "id": "5c21fa8b46f2",
+   "cat": "업무",
+   "tags": [],
+   "title": "망고부스트, 서울–대전서 원거리 GPU 네트워킹 실증",
+   "desc": "망고부스트가 서울과 대전의 그래픽처리장치(GPU) 서버를 400기가비트(Gbps) 회선으로 연결해 원거리 인공지능(AI) 분산추론을 실증했다.망고부스트는 9일 국가 연구시험망 KOREN을 이용해 서울 강남 데이터센터…",
+   "src": "디일렉",
+   "date": "2026-12-09 13:01",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66577"
   },
   {
    "id": "5692720f89bb",
@@ -33,6 +89,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 13:00",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WUE9JSFZ3VXczeXJWd3VnRHE3UE5pMWpBMFFjSzBVV0RiTml4SjlGWnBmVUdHcnMtWjNFMF9FLWFsR3I3dEU2NzVMTkJYU0Vz?oc=5"
+  },
+  {
+   "id": "3c7e9fe5e1f4",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"AI는 돈 주고 빌리면 된다\"…中 기업들이 진짜 돈 쏟는 곳은",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 13:00",
+   "url": "https://www.hankyung.com/article/202610189011i"
+  },
+  {
+   "id": "6e5602c733dc",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황 스캔들 후폭풍 어디까지…몸값 두 배 뛴 '귀하신 몸'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 12:56",
+   "url": "https://www.hankyung.com/article/202612098319i"
   },
   {
    "id": "de5f6e842777",

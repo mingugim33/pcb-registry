@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-09 13:30",
+ "updated": "2026-12-09 13:45",
  "count": 4000,
  "items": [
+  {
+   "id": "f33a70f4b3a3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동남합성 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 13:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000147"
+  },
+  {
+   "id": "53989525ca97",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 13:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000141"
+  },
+  {
+   "id": "b374effe17b4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"투자하라면서 관세에 비자까지 막아\"...앤디 김 美상원의원, 트럼프 정책 직격 - KBC광주방송",
+   "desc": "\"투자하라면서 관세에 비자까지 막아\"...앤디 김 美상원의원, 트럼프 정책 직격 KBC광주방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 13:29",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uZFVmZnFuWGswd0VwVGxCa21wRDJIRHJ0M2RpcmY0cEkzamd2eUFjVUpsWTJ0ZU11ZW91enBFcHdZUUphTWl2Sk5lYThGZjI2QWM4NHFZdmhkQ2paZEs5bA?oc=5"
+  },
+  {
+   "id": "a5080336b1a7",
+   "cat": "업무",
+   "tags": [],
+   "title": "오이솔루션, CPO용 200·400mW급 고출력 레이저 개발 중",
+   "desc": "오이솔루션이 공동광학패키징(CPO)용 고출력 레이저 반도체 사업을 강화한다.인공지능(AI) 데이터센터 내 광통신 적용 범위가 확대되면서 고출력 레이저 수요가 늘어날 것으로 판단했다. 자체 레이저 칩 개발과 생산능력…",
+   "src": "디일렉",
+   "date": "2026-12-09 13:26",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66578"
+  },
   {
    "id": "9424f9e504c3",
    "cat": "IT",
@@ -11,6 +57,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 13:10",
    "url": "https://zdnet.co.kr/view/?no=20261209131002"
+  },
+  {
+   "id": "5c21fa8b46f2",
+   "cat": "업무",
+   "tags": [],
+   "title": "망고부스트, 서울–대전서 원거리 GPU 네트워킹 실증",
+   "desc": "망고부스트가 서울과 대전의 그래픽처리장치(GPU) 서버를 400기가비트(Gbps) 회선으로 연결해 원거리 인공지능(AI) 분산추론을 실증했다.망고부스트는 9일 국가 연구시험망 KOREN을 이용해 서울 강남 데이터센터…",
+   "src": "디일렉",
+   "date": "2026-12-09 13:01",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66577"
   },
   {
    "id": "5692720f89bb",
@@ -33,6 +89,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 13:00",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WUE9JSFZ3VXczeXJWd3VnRHE3UE5pMWpBMFFjSzBVV0RiTml4SjlGWnBmVUdHcnMtWjNFMF9FLWFsR3I3dEU2NzVMTkJYU0Vz?oc=5"
+  },
+  {
+   "id": "3c7e9fe5e1f4",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"AI는 돈 주고 빌리면 된다\"…中 기업들이 진짜 돈 쏟는 곳은",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 13:00",
+   "url": "https://www.hankyung.com/article/202610189011i"
+  },
+  {
+   "id": "6e5602c733dc",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황 스캔들 후폭풍 어디까지…몸값 두 배 뛴 '귀하신 몸'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 12:56",
+   "url": "https://www.hankyung.com/article/202612098319i"
   },
   {
    "id": "de5f6e842777",
@@ -42576,76 +42654,6 @@
    "src": "DART 공시",
    "date": "2026-12-03 09:24",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900124"
-  },
-  {
-   "id": "b1b9d32e5211",
-   "cat": "경제",
-   "tags": [],
-   "title": "홍대에 등장한 호빵트럭…첫날 1500명 몰렸다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 09:22",
-   "url": "https://www.hankyung.com/article/202612036396i"
-  },
-  {
-   "id": "1f216f6ccdb8",
-   "cat": "IT",
-   "tags": [],
-   "title": "현대차, 더 뉴 싼타페 첫 티저…이달 중 디자인 공개",
-   "desc": "[지디넷코리아]현대자동차가 중형 스포츠유틸리티차(SUV) 싼타페의 부분변경 모델 출시를 앞두고 새로운 디자인을 예고했다. 전·후면에 새로운 조명 디자인을 적용해 기존의 강인한 SUV 이미지를 유지하면서 디자인 일체감…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 09:20",
-   "url": "https://zdnet.co.kr/view/?no=20261203085528"
-  },
-  {
-   "id": "3906cc339adf",
-   "cat": "일반",
-   "tags": [],
-   "title": "오픈AI, 챗GPT '닷츠' 무신사·컬리 등 8개사 연결…플러스로 확대",
-   "desc": "오픈AI가 챗GPT 인공지능(AI) 에이전트 서비스 '닷츠' 이용 대상을 플러스 요금제 가입자로 확대한다. 패션·배달·도서·여행 등 국내 기업과 연계 서비스 제공도 시작했다. 오픈AI는 3일 국내 8개사와 협력해 한…",
-   "src": "전자신문",
-   "date": "2026-12-03 09:19",
-   "url": "https://www.etnews.com/20261203000036"
-  },
-  {
-   "id": "16d7f065ed21",
-   "cat": "IT",
-   "tags": [],
-   "title": "신성이엔지, CDP 기후변화 B등급 2년 연속 획득",
-   "desc": "[지디넷코리아]신성이엔지가 글로벌 환경정보 공개 비영리기구 CDP(Carbon Disclosure Project)의 2026년 기후변화 평가에서 2년 연속 'B(관리)' 등급을 받았다고 3일 밝혔다.CDP는 2000…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 09:19",
-   "url": "https://zdnet.co.kr/view/?no=20261203091413"
-  },
-  {
-   "id": "59a6eba6ef7f",
-   "cat": "IT",
-   "tags": [],
-   "title": "그릭요거트 매출 75.8%↑…CU, 자체 브랜드 ‘그릭타임’ 출시",
-   "desc": "[지디넷코리아]CU가 자체 그릭요거트 브랜드 ‘그릭타임’을 선보인다. 관련 매출이 늘면서 상품 분류를 세분화하고, 맛과 곁들임 구성을 다양화해 간식과 간편식 수요를 함께 공략한다.BGF리테일이 운영하는 편의점 CU는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 09:17",
-   "url": "https://zdnet.co.kr/view/?no=20261203091026"
-  },
-  {
-   "id": "d8829609f546",
-   "cat": "IT",
-   "tags": [],
-   "title": "후지필름, 미러리스 카메라 신제품 'X-T6' 공개",
-   "desc": "[지디넷코리아]후지필름이 2일(현지시간) 글로벌 신제품 발표 행사 'X 서밋 파리 2026'에서 6세대 X시리즈 미러리스 카메라 'X-T6'과 중망원 렌즈 신제품 '후지논 XF50-140mmF2.8 R LM OIS…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 09:16",
-   "url": "https://zdnet.co.kr/view/?no=20261203091523"
-  },
-  {
-   "id": "5de5ccb7ac12",
-   "cat": "IT",
-   "tags": [],
-   "title": "저작물 무단 학습한 AI 기업 또 패소…美 대법원까지 가나",
-   "desc": "[지디넷코리아]인공지능(AI) 서비스 개발 과정에서 저작권자의 허락 없이 저작물을 활용한 미국 AI 기업이 법원에 재심을 요청했으나 받아들여지지 않았다. AI 학습을 목적으로 저작물을 이용했더라도 기존 저작물의 시장…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 09:16",
-   "url": "https://zdnet.co.kr/view/?no=20261203091615"
   }
  ]
 }
