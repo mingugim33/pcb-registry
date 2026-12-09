@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-10 04:30",
+ "updated": "2026-12-10 05:00",
  "count": 4000,
  "items": [
+  {
+   "id": "383c10d53b80",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 케빈 워시 \"AI의 금융시장 교란에 적극 대응\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 04:43",
+   "url": "https://www.hankyung.com/article/202612100472i"
+  },
+  {
+   "id": "cde40823502d",
+   "cat": "IT",
+   "tags": [],
+   "title": "HP, AMD 기반 워크스테이션 신제품 2종 공개",
+   "desc": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP가 9일(현지시간) 워싱턴 주 시애틀에서 진행된 '앰플리파이 2026' 행사에서 로컬 AI 처리를 위한 AMD 라이젠 기반 워크스테이션 신제품을 공개했다.신제품은 모바…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 04:15",
+   "url": "https://zdnet.co.kr/view/?no=20261210002554"
+  },
+  {
+   "id": "48c786b3b3d9",
+   "cat": "IT",
+   "tags": [],
+   "title": "HP, 문서 출력·스캔에 AI 결합한 기업용 복합기 3종 출시",
+   "desc": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP가 9일(현지시간) 워싱턴 주 시애틀에서 진행된 '앰플리파이 2026' 행사에서 AI를 결합한 기업용 프린터 신제품 3종을 공개했다.HP 레이저젯 엔터프라이즈 MFP…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 04:10",
+   "url": "https://zdnet.co.kr/view/?no=20261210002225"
+  },
   {
    "id": "734fee27a9a6",
    "cat": "증권",
@@ -11,6 +41,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 04:07",
    "url": "https://www.hankyung.com/article/202612100461i"
+  },
+  {
+   "id": "edd8f5cc124c",
+   "cat": "IT",
+   "tags": [],
+   "title": "HP, 에이전틱 AI 보안 향상 기능 '울프 포 AI' 공개",
+   "desc": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP가 9일(현지시간) 워싱턴 주 시애틀에서 진행된 '앰플리파이 2026' 행사에서 기업 내 안전한 AI 활용을 돕는 보안 솔루션 'HP 울프 포 AI'를 공개했다.HP는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 04:05",
+   "url": "https://zdnet.co.kr/view/?no=20261210002404"
   },
   {
    "id": "71c8e614fa80",
@@ -33,6 +73,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 04:00",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdmJZWXVSMmNsQXhrcW1wUTc2YS1xaXlkYlJDU0hmR25keG9aUDZINTNKbEhEdjRUWW1oUkU4SW9PN2RsRXpiVE5wbHBLQWZ4T1dFdnBTanh5T2Fyb0ZoMWtxY0FaYUNOMHRuS3J4SEZoM01QdWRReTBuWmVWWUxuOGRR?oc=5"
+  },
+  {
+   "id": "8ca911af424f",
+   "cat": "IT",
+   "tags": [],
+   "title": "HP, 기업 환경 고려한 차세대 AI PC 신제품 공개",
+   "desc": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP가 9일(현지시간) 워싱턴 주 시애틀에서 진행된 '앰플리파이 2026' 행사에서 기업 환경을 고려한 차세대 AI PC 신제품과 주변기기, 서비스를 공개했다.태블릿과 노…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 04:00",
+   "url": "https://zdnet.co.kr/view/?no=20261210001952"
   },
   {
    "id": "a9a0aecf7147",
@@ -105,6 +155,16 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fdlR6ME51aFVvRXg0WnZWV2FsV3RVdFNuMzVpRVpMaExvWmFWcEE1QzFTSm1GT1hnYjFaNFJ5MGlLNVBGdnBzRklCb2ZscTh1a1hnWXhJbFRpb0R1TUE?oc=5"
   },
   {
+   "id": "5bb144c95c99",
+   "cat": "IT",
+   "tags": [],
+   "title": "뉴욕, 런던 및 싱가포르, 2026년 금융도시 벤치마크에서 최상위권 유지, 61개 도시 중 58곳 점수 상승",
+   "desc": "[지디넷코리아]아부다비, 아랍에미리트, 2026년 12월 9일 /PRNewswire/ -- 뉴욕대학교 아부다비 스턴경영대학원(Stern at NYUAD)이 8일 아부다비 금융 주간(Abu Dhabi Finance W…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 02:10",
+   "url": "https://zdnet.co.kr/view/?no=20261210021004"
+  },
+  {
    "id": "69bc45667616",
    "cat": "증권",
    "tags": [],
@@ -145,6 +205,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 01:25",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMU0yVlczNEJmMi05Xy0tcFdWakJJYjdQNm00M3JtZ1BoT1JMNUh4S01wVFVXLWNtYnVVYXJXN0R5bU14RndGcW1zR2JpcnZtUG5ZY25oMnVKZEQyTXpra0NvZldCaE45aDJBYmRvZTgyczBUSC1mS21uUk1aYWhiM3pLT2plcHdWb2c?oc=5"
+  },
+  {
+   "id": "34ed6068efb5",
+   "cat": "IT",
+   "tags": [],
+   "title": "어릴 적 즐겨 먹던 짠 과자…성인 된 뒤 장 건강에 미치는 영향은",
+   "desc": "[지디넷코리아]어린 시절 즐겨 먹었던 간식이 성인이 된 이후의 장 건강에도 영향을 미칠까. 북유럽 연구진이 11만여명의 식습관을 장기간 추적한 결과 감자칩이나 팝콘 등 짠 간식을 많이 먹은 청소년은 향후 염증성 장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 01:00",
+   "url": "https://zdnet.co.kr/view/?no=20261209232830"
   },
   {
    "id": "b92c4352ca6e",
@@ -201,6 +271,16 @@
    "url": "https://www.hankyung.com/article/202612090399i"
   },
   {
+   "id": "fe9d948081b1",
+   "cat": "IT",
+   "tags": [],
+   "title": "황정아 의원 \"화이트해커 지원 법 대표발의 할 것\"",
+   "desc": "[지디넷코리아]황정아 민주당 의원은 9일 서울 엘타워에서 열린 '2026 정보보호산업인의 밤' 행사에서 “화이트해커를 지원하는 법안을 대표발의할 것\"이라고 밝혔다. 이날 행사는 '정보보호산업이 만드는 모두가 안전한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 00:01",
+   "url": "https://zdnet.co.kr/view/?no=20261210000124"
+  },
+  {
    "id": "a17a451d5be9",
    "cat": "업무",
    "tags": [
@@ -245,6 +325,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66610"
   },
   {
+   "id": "6739c885785c",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG엔솔, 사이버 공격 나흘 만에 글로벌 전 공장 생산 재개",
+   "desc": "[지디넷코리아]LG에너지솔루션이 사이버 공격으로 중단했던 글로벌 생산시설 가동을 모두 재개했다.LG에너지솔루션은 9일 오후 10시 기준 글로벌 전 생산시설이 생산을 재개했다고 밝혔다. 지난 6일 새벽 외부 사이버 공…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 23:40",
+   "url": "https://zdnet.co.kr/view/?no=20261209234022"
+  },
+  {
    "id": "f9c26c8f9824",
    "cat": "업무",
    "tags": [
@@ -265,6 +355,16 @@
    "src": "디일렉",
    "date": "2026-12-09 23:39",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66604"
+  },
+  {
+   "id": "8ff9ef81d15a",
+   "cat": "IT",
+   "tags": [],
+   "title": "김진수 KISIA 회장 \"정부가 정보보호기업의 VVIP 고객이 돼달라\"",
+   "desc": "[지디넷코리아]\"정부가 우리 정보보호 기업들의 VVIP 고객이 돼 주십시오.\"김진수 한국정보보호산업협회장은 9일 서울 엘타워에서 열린 '2026 정보보호산업인의 밤' 행사에서 환영사를 하며 당국에 이 같은 바람을 전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 23:39",
+   "url": "https://zdnet.co.kr/view/?no=20261209233908"
   },
   {
    "id": "e36148bc195e",
@@ -42558,112 +42658,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-03 17:29",
    "url": "https://www.hankyung.com/article/2026120381801"
-  },
-  {
-   "id": "c9cabf53662f",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] 눈 내리는 롯데월드 퍼레이드",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 17:28",
-   "url": "https://www.hankyung.com/article/2026120381821"
-  },
-  {
-   "id": "0d911b6288ae",
-   "cat": "일반",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "“삼전닉스만 82조 사들였다”…올해 코스피 그나마 떠받친 '역대급 큰손'은",
-   "desc": "올해 국내 주식시장에서 기타법인의 순매수 규모가 80조원에 가까워지며 사상 최대치를 기록했다. 2000년 이후 지난해까지 26년 동안 쌓인 누적 순매수액을 단숨에 넘어선 수준이다. 한국거래소 통계를 바탕으로 연합뉴스…",
-   "src": "전자신문",
-   "date": "2026-12-03 17:27",
-   "url": "https://www.etnews.com/20261203000443"
-  },
-  {
-   "id": "9d953e1d0450",
-   "cat": "경제",
-   "tags": [],
-   "title": "SK플래닛, 11번가 매각 재추진",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 17:27",
-   "url": "https://www.hankyung.com/article/2026120381831"
-  },
-  {
-   "id": "3c8fff0cf09a",
-   "cat": "일반",
-   "tags": [],
-   "title": "서울타워 '사랑의 자물쇠' 철거된다는 데…“우리 자물쇠 찾으로 가야되나”",
-   "desc": "서울의 대표 랜드마크인 YTN서울타워(남산타워)가 대대적인 새 단장을 위해 내년 1월부터 3월까지 휴업한다. 타워 앞을 가득 채웠던 명물 '사랑의 자물쇠'도 안전 문제와 환경 훼손 우려로 철거된다. YTN서울타워를…",
-   "src": "전자신문",
-   "date": "2026-12-03 17:26",
-   "url": "https://www.etnews.com/20261203000442"
-  },
-  {
-   "id": "acb3eca78f98",
-   "cat": "IT",
-   "tags": [],
-   "title": "센드버드, ACC 2026서 쇼핑·예약·고객 관리 AI 에이전트 선보인다",
-   "desc": "[지디넷코리아]센드버드가 인공지능(AI) 에이전트 활용 범위를 고객 상담에서 상품 구매와 고객 유지 등 매출 창출 영역으로 확대한다.센드버드는 'AI & 클라우드 컨퍼런스 2026(ACC 2026)'에 참가해 브랜드…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 17:26",
-   "url": "https://zdnet.co.kr/view/?no=20261203172637"
-  },
-  {
-   "id": "b3005447bfdc",
-   "cat": "업무",
-   "tags": [],
-   "title": "토스뱅크도 애플페이 시작…'환전 수수료 0원' 앞세워 해외결제 공략",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 17:26",
-   "url": "https://www.hankyung.com/article/202612037759i"
-  },
-  {
-   "id": "d07c0f608d70",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)우진비앤지 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:26",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900705"
-  },
-  {
-   "id": "549aef7b3092",
-   "cat": "IT",
-   "tags": [],
-   "title": "美 전력망 투자 빗장 풀린다…LS일렉트릭, 구자균 북미 전략 결실 기대",
-   "desc": "[지디넷코리아]미국 의회가 에너지 인프라 인허가 절차를 간소화하는 법안을 통과시키면서 국내 전력기기 업계에 추가 성장 기대감이 커지고 있다. 초고압 변압기 생산능력과 미국 현지 거점을 확충해온 LS일렉트릭도 북미 전…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 17:25",
-   "url": "https://zdnet.co.kr/view/?no=20261203163503"
-  },
-  {
-   "id": "b3db68bec7f9",
-   "cat": "IT",
-   "tags": [],
-   "title": "석창규 회장 \"AI 토큰 많이 쓰는 직원이 회사 살린다\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-03 17:25",
-   "url": "https://www.hankyung.com/article/2026120381241"
-  },
-  {
-   "id": "412969443395",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)크레버스 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:25",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900663"
   }
  ]
 }
