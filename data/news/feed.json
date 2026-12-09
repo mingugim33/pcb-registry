@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-10 00:30",
+ "updated": "2026-12-10 00:45",
  "count": 4000,
  "items": [
+  {
+   "id": "33b923dd97f6",
+   "cat": "경제",
+   "tags": [],
+   "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 00:05",
+   "url": "https://www.hankyung.com/article/202612090399i"
+  },
   {
    "id": "a17a451d5be9",
    "cat": "업무",
@@ -4108,6 +4118,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 14:52",
    "url": "https://zdnet.co.kr/view/?no=20261209141859"
+  },
+  {
+   "id": "2a43c9efb3db",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세에 백기, 아우디도 미국행…현대차는 현지생산으로 맞불 - 뉴스토마토",
+   "desc": "관세에 백기, 아우디도 미국행…현대차는 현지생산으로 맞불 뉴스토마토",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 14:52",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wQ1NOazU2N2pscm5yaWJiUTh6a1hXZGVrNnRlU0dyX1c3TlR0bFdtU0cxXzZENExWVE9qZTNhZFpFT2twM3RzRlBYMnJmUVBYTjluVXVsbzlidl82eDZPeA?oc=5"
   },
   {
    "id": "0d5ba1224ede",
@@ -42629,26 +42651,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-03 17:18",
    "url": "https://zdnet.co.kr/view/?no=20261203171422"
-  },
-  {
-   "id": "46328566e31c",
-   "cat": "업무",
-   "tags": [],
-   "title": "한국 반도체엔 ‘과잉생산’, 미국 공장엔 세금 감면…미국이 세계를 보는 법 - 현장언론 민플러스",
-   "desc": "한국 반도체엔 ‘과잉생산’, 미국 공장엔 세금 감면…미국이 세계를 보는 법 현장언론 민플러스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 17:18",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nZzZfeENpVlNCRHBpN3NwOVVjWExTbF82dFdQem4xbVhHV2NJdnI5Q3dSSC1FcVhGaWNaVnM2Q1h4R3BaMkVvMl95UmdtcDhROGNxS2wtM0UwVWVKRlBpaE9HaWhPSGxuek1UUlJR?oc=5"
-  },
-  {
-   "id": "7b2cc2397898",
-   "cat": "IT",
-   "tags": [],
-   "title": "신규 배달라이더 안전교육 의무화…배민라이더스쿨, 민간 유일 실습교육기관 지정",
-   "desc": "[지디넷코리아]신규 배달라이더의 교통안전교육이 의무화된 가운데 배민라이더스쿨이 민간에서 유일하게 정부 지정 실습교육기관으로 선정됐다. 배달 플랫폼에 관계없이 이륜차 배달라이더라면 누구나 무료로 실습교육을 받을 수 있…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 17:17",
-   "url": "https://zdnet.co.kr/view/?no=20261203171552"
   }
  ]
 }
