@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-09 16:30",
+ "updated": "2026-12-09 16:45",
  "count": 4000,
  "items": [
+  {
+   "id": "ef2b2fd487ef",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국알콜 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 16:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000430"
+  },
+  {
+   "id": "1e301ca2d5f2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동아지질 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 16:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800607"
+  },
+  {
+   "id": "2e1f50c4a3e0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)버넥트 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 16:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900615"
+  },
+  {
+   "id": "f0f6e1c60fc4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대로템 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 16:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800562"
+  },
+  {
+   "id": "ccf3c101465c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)액트로 - 권리락 (무상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 16:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900608"
+  },
+  {
+   "id": "87c34543db01",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 16:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000390"
+  },
+  {
+   "id": "4538c27a7a47",
+   "cat": "사회",
+   "tags": [],
+   "title": "성동일 '원조 개딸' 성빈, 성균관대 뚫었다…현대무용으로 합격",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 16:32",
+   "url": "https://www.hankyung.com/article/202612099543H"
+  },
   {
    "id": "a78cb4c98488",
    "cat": "공시",
@@ -25,6 +107,48 @@
    "src": "DART 공시",
    "date": "2026-12-09 16:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000381"
+  },
+  {
+   "id": "ec7c20aae750",
+   "cat": "일반",
+   "tags": [
+    "신소재"
+   ],
+   "title": "현대차, 의왕 전고체 파일럿 라인 증설…배터리 기술 내재화 속도",
+   "desc": "현대자동차가 지난해 3월 가동한 의왕연구소 전고체 배터리 시험생산 라인을 증설한다. 시험 생산 규모를 확대하며 배터리 기술 내재화에 속도를 내는 모습이다. 9일 업계에 따르면 현대차는 경기 의왕연구소 차세대 배터리…",
+   "src": "전자신문",
+   "date": "2026-12-09 16:30",
+   "url": "https://www.etnews.com/20261209000363"
+  },
+  {
+   "id": "738fdf11bb50",
+   "cat": "일반",
+   "tags": [],
+   "title": "생후 10개월 아기까지…필리핀 아동 성범죄 생중계한 프랑스 남성 8명 기소",
+   "desc": "필리핀에서 아동을 상대로 성폭행과 폭행, 고문 등을 저지른 범죄에 가담한 혐의로 프랑스 남성 8명이 법정에 서게 됐다. 피해자 가운데는 태어난 지 10개월밖에 되지 않은 아기도 포함된 것으로 드러났다. 8일(현지시간…",
+   "src": "전자신문",
+   "date": "2026-12-09 16:30",
+   "url": "https://www.etnews.com/20261209000236"
+  },
+  {
+   "id": "6d42eb950d7c",
+   "cat": "일반",
+   "tags": [],
+   "title": "은행권 AI, 추론은 '국산 NPU'로",
+   "desc": "은행권에서 인공지능(AI) 추론 인프라에 국산 신경망처리장치(NPU)를 쓰는 사례가 늘고 있다. 학습을 마친 AI가 고객 질문에 답을 내는 '추론'은 국산 NPU에 맡기고, 값비싼 외산 그래픽처리장치(GPU)는 모델…",
+   "src": "전자신문",
+   "date": "2026-12-09 16:30",
+   "url": "https://www.etnews.com/20261209000233"
+  },
+  {
+   "id": "e05fea3d2357",
+   "cat": "일반",
+   "tags": [],
+   "title": "“범인도 그림 보고 놀라 자수할 듯”…독일 경찰 몽타주에 조롱 쏟아졌다",
+   "desc": "독일 경찰이 빈집털이 사건의 용의자를 찾기 위해 배포한 몽타주가 뜻밖의 웃음거리가 되고 있다. 눈이 비정상적으로 크게 그려진 몽타주를 본 누리꾼들은 그림 속 인물들이 묘사에 불만을 품고 경찰에 찾아갈 것 같다며 조롱…",
+   "src": "전자신문",
+   "date": "2026-12-09 16:30",
+   "url": "https://www.etnews.com/20261209000133"
   },
   {
    "id": "0f506a243957",
@@ -83,6 +207,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 16:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000409"
+  },
+  {
+   "id": "de6ada03e246",
+   "cat": "사회",
+   "tags": [],
+   "title": "낙태죄 헌법불합치 7년 만에…먹는 임신중지약 국내 도입",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 16:27",
+   "url": "https://www.hankyung.com/article/202612099733H"
   },
   {
    "id": "a6ca147f6aa2",
@@ -177,6 +311,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 16:16",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900498"
+  },
+  {
+   "id": "a74b84c33ac9",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 9일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 16:16",
+   "url": "https://www.hankyung.com/article/202612099638i"
   },
   {
    "id": "96d4b88662cc",
@@ -281,6 +425,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209144908"
   },
   {
+   "id": "0ede38ceb07f",
+   "cat": "경제",
+   "tags": [],
+   "title": "남의 나라가 돈 풀어도 돈 번다?…세계 공장 쓸어담은 '이곳' [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 16:02",
+   "url": "https://www.hankyung.com/article/202612099230i"
+  },
+  {
    "id": "0d3bab85c1ad",
    "cat": "IT",
    "tags": [],
@@ -357,6 +511,16 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vcVJ0QldoSHVySmJoTUZqTDUyUXM2R0RyZ2lwaGxMWjc2ck41SVp6eEV3M1pxd3BIVVZVdzJsQ2pWZk5XNXIyMm95Vmc1cDJMaXN0R3NIUGJPQXJTTTBoVG84YTNRY00y?oc=5"
   },
   {
+   "id": "93c768194a90",
+   "cat": "경제",
+   "tags": [],
+   "title": "일상에서 길어올린 가치…거창함 대신 '쓸모'를 담았다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:56",
+   "url": "https://www.hankyung.com/article/2026120984221"
+  },
+  {
    "id": "07d1940ff917",
    "cat": "공시",
    "tags": [
@@ -367,6 +531,46 @@
    "src": "DART 공시",
    "date": "2026-12-09 15:54",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000334"
+  },
+  {
+   "id": "8e819168917c",
+   "cat": "경제",
+   "tags": [],
+   "title": "증권사 해외채권 투자액 9조…5년새 2배 늘었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:54",
+   "url": "https://www.hankyung.com/article/202612099596i"
+  },
+  {
+   "id": "01325133735e",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대자동차, 달항아리 미학 담아 시간을 초월한 럭셔리를 빚다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:54",
+   "url": "https://www.hankyung.com/article/2026120984241"
+  },
+  {
+   "id": "e4673c0837fe",
+   "cat": "경제",
+   "tags": [],
+   "title": "GS칼텍스, 최저가 주유 찾던 운전자에 여유를 안기다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:53",
+   "url": "https://www.hankyung.com/article/2026120984231"
+  },
+  {
+   "id": "07e012296187",
+   "cat": "경제",
+   "tags": [],
+   "title": "KT&G, 주주부터 청년까지, 함께 커온 이들에 하이파이브를",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:53",
+   "url": "https://www.hankyung.com/article/2026120984281"
   },
   {
    "id": "b584c4113050",
@@ -389,6 +593,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 15:51",
    "url": "https://zdnet.co.kr/view/?no=20261209154946"
+  },
+  {
+   "id": "78e722495e7c",
+   "cat": "경제",
+   "tags": [],
+   "title": "롯데칠성음료, 사이다 한 병에 지구 지킬 정신을 담다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:51",
+   "url": "https://www.hankyung.com/article/2026120984271"
+  },
+  {
+   "id": "8199f7b5ac89",
+   "cat": "경제",
+   "tags": [],
+   "title": "CJ제일제당, 생선구이의 맛있는 일탈이 시작됐다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:51",
+   "url": "https://www.hankyung.com/article/2026120984261"
+  },
+  {
+   "id": "ea79e8bbe4d7",
+   "cat": "경제",
+   "tags": [],
+   "title": "신한은행, 복잡한 금융생활, 손짓 한 번으로 끝낸다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:50",
+   "url": "https://www.hankyung.com/article/2026120984321"
   },
   {
    "id": "c4bd013d29df",
@@ -433,6 +667,16 @@
    "url": "https://www.hankyung.com/article/202612099622i"
   },
   {
+   "id": "4ac21e4779d8",
+   "cat": "경제",
+   "tags": [],
+   "title": "아모레퍼시픽, 잔주름 펴고, 속탄력 채우는 '빛의 입자'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:48",
+   "url": "https://www.hankyung.com/article/2026120984311"
+  },
+  {
    "id": "093de88377e7",
    "cat": "업무",
    "tags": [],
@@ -441,6 +685,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 15:47",
    "url": "https://zdnet.co.kr/view/?no=20261209154735"
+  },
+  {
+   "id": "03e79c01f1ac",
+   "cat": "경제",
+   "tags": [],
+   "title": "KB금융그룹, 검게 그은 소방헬멧서 붉게 우는 시를 읽다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:47",
+   "url": "https://www.hankyung.com/article/2026120984131"
+  },
+  {
+   "id": "bc7ae8935f88",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"한국 증시, 반도체만 정답 아니다\"…JP모간이 찍은 곳은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 15:47",
+   "url": "https://www.hankyung.com/article/202612099268i"
+  },
+  {
+   "id": "4c21f1620c6c",
+   "cat": "증권",
+   "tags": [],
+   "title": "KB증권, 티끌 모아도 티끌, 굴려야 불어나요",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 15:46",
+   "url": "https://www.hankyung.com/article/2026120984121"
   },
   {
    "id": "eac6e5a8fd5e",
@@ -461,6 +735,16 @@
    "src": "전자신문",
    "date": "2026-12-09 15:45",
    "url": "https://www.etnews.com/20261209000396"
+  },
+  {
+   "id": "2175cc44567f",
+   "cat": "경제",
+   "tags": [],
+   "title": "신한카드, 친환경 소비 되새기는 그림 같은 카드",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:45",
+   "url": "https://www.hankyung.com/article/2026120984091"
   },
   {
    "id": "b0f2ef5f0de1",
@@ -533,6 +817,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 15:41",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15MzJ5UVBwVXlfTDcxLWR6a1pZU1N3SUtsaV9JeHV2TTZuTGlwZFNZYkc2dDJxZ3FiUnlkOGlKN1NyZjluNzVQYnBLM2NUU2JDVExyY2N5SnVKZUZ0Q3k3VHNKRnRLT0I4VzNZOU1LU3p2cTR10gF0QVVfeXFMUEZSRlpNQnlMUENXLUN5N2lZM2hoUEYtd1JTWjNvTnRER2ExWG9PdVJnR1M5NUpMLWhzWV9wR3NzcTR5NEJFS0tZTktaQzltUXRWWGxMS3RhNXdEbVFPd1pBcElTaG9Mbm9SY1d5Q3NERC0yclQ?oc=5"
+  },
+  {
+   "id": "6381d45d149d",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, FOMC 경계감·반도체 삭풍에 하락…5260선 마감",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 15:41",
+   "url": "https://www.hankyung.com/article/2026120995446"
   },
   {
    "id": "dda4de8d8f5f",
@@ -615,6 +909,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900369"
   },
   {
+   "id": "c7bb008fba4e",
+   "cat": "경제",
+   "tags": [],
+   "title": "마흔 넘긴 85년생, 절반도 안 살았다?…예상 수명에 '깜짝'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 15:34",
+   "url": "https://www.hankyung.com/article/202612099459i"
+  },
+  {
    "id": "cdc9190dac86",
    "cat": "IT",
    "tags": [],
@@ -643,6 +947,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 15:30",
    "url": "https://zdnet.co.kr/view/?no=20261209153056"
+  },
+  {
+   "id": "54668ebb1da1",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "하락장에도 나홀로 급등한 부국증권… 5거래일 연속 랠리 펼치는 이유",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 15:29",
+   "url": "https://www.hankyung.com/article/202612098748i"
   },
   {
    "id": "f51dcf437ef9",
@@ -3031,6 +3347,18 @@
    "url": "https://www.hankyung.com/article/2026120984966"
   },
   {
+   "id": "867f54fcdc9f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[이슈 직썰] 앤디 김 상원의원 “韓 투자 요구하며 관세 부과 정책은 착취적” - 직썰",
+   "desc": "[이슈 직썰] 앤디 김 상원의원 “韓 투자 요구하며 관세 부과 정책은 착취적” 직썰",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:14",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BSVgtX0R0VHdfNXNSdThGdGYwalhFUXJxN0F0VEtUVlRWeUE5N25lbWFyT20xbnZyMzdLUUFhMFQ3bU5mdFJpc2Iwb3c4MUI3NEc2UjljaEFPaGtlLVdETWJmR3JwcDJJ0gFsQVVfeXFMT2RZNG10MkdXV1dSMmVvMldqVVJScm5jM0dDYnFEYTNOM2lKcUc4c0NFS1lYRmNVbHNYczlJclAxdkRYNV9NcW1OWnFGM2ZoRkF1Nm4xMGZ0RUR1OGdSbWpzY3JoMTFEQWsxUjB3?oc=5"
+  },
+  {
    "id": "32c22806478f",
    "cat": "IT",
    "tags": [],
@@ -4059,7 +4387,7 @@
    "id": "42e0390c6e30",
    "cat": "경제",
    "tags": [],
-   "title": "삼성전자, 19조 쏟아부었다…사상 최대 M&A 승부수",
+   "title": "삼성전자, 美 AI 데이터센터 냉각 기업 인수…'19조 빅딜'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 08:30",
@@ -42320,330 +42648,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-03 13:37",
    "url": "https://zdnet.co.kr/view/?no=20261203111547"
-  },
-  {
-   "id": "f566e3bbfecf",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 매관매직 사건 김건희…대법원 징역 5년 원심 확정",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 13:37",
-   "url": "https://www.hankyung.com/article/202612037169i"
-  },
-  {
-   "id": "56b018a20fa8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美·印, 새 관세 압박 속 무역 협상 마무리...\"이달 G20 정상회의서 발표 있을 것\" - 뉴스핌",
-   "desc": "美·印, 새 관세 압박 속 무역 협상 마무리...\"이달 G20 정상회의서 발표 있을 것\" 뉴스핌",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 13:36",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00SjJ5VWlfZklkc1dDSGRhRVVYejFnc2JmbExvajJRYXZkeVpuLW5kbERPdWRYZEx5czVjNDFkY0hkS19vU2xiWV9GZGZWdTdfZl9ucjZjRUxTekFh?oc=5"
-  },
-  {
-   "id": "71da2d9a5194",
-   "cat": "IT",
-   "tags": [],
-   "title": "내년 기업 AI 비용 관리 본격화…질의당 비용·와트당 토큰 따진다",
-   "desc": "[지디넷코리아]내년 기업 인공지능(AI) 투자 기조가 도입 확대에서 비용 관리와 운영 효율성 중심으로 전환된다는 전망이 제시됐다.AI 사용량 증가와 전력 부족으로 질의당 비용과 전력 대비 토큰 생성량이 새로운 성과…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:35",
-   "url": "https://zdnet.co.kr/view/?no=20261203114923"
-  },
-  {
-   "id": "d8b9262f2d1b",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"사실상 몰수\"…디지털자산법 거래소 지분 규제에 여야 반발",
-   "desc": "[지디넷코리아]디지털자산법 정부안에 담긴 가상자산 거래소 대주주 지분 제한 조항을 두고 여야 의원들과 전문가들 사이에서 과도한 규제라는 비판이 이어졌다.3일 국회에서 열린 정무위원회 디지털자산법 공청회에서는 대주주…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:35",
-   "url": "https://zdnet.co.kr/view/?no=20261203131529"
-  },
-  {
-   "id": "ad15d3993bd5",
-   "cat": "업무",
-   "tags": [],
-   "title": "SK쉴더스, 에이전틱 AI 대응 '제로트러스트 전략' 공개",
-   "desc": "[지디넷코리아]SK쉴더스가 AI 에이전트와 응용프로그램 인터페이스(API) 같은 비인간 주체도 사람처럼 지속적으로 인증하고 최소 권한만 줘야 한다는 보안 전략을 공개했다. '절대 신뢰하지 않고 항상 검증한다'는 제로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:35",
-   "url": "https://zdnet.co.kr/view/?no=20261203133529"
-  },
-  {
-   "id": "68fa5feaea6b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)알파칩스 - 주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 13:35",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000118"
-  },
-  {
-   "id": "fabaa940d466",
-   "cat": "IT",
-   "tags": [],
-   "title": "SK이노, 에너지 솔루션 조직 신설…핵심 경영진 46% 교체",
-   "desc": "[지디넷코리아]SK이노베이션이 에너지 솔루션 사업 조직을 보강하고 핵심 경영진을 교체하며 미래 성장전략 실행에 속도를 낸다.SK이노베이션은 3일 계열 사업 자회사들과 함께 2027년 임원인사와 조직개편을 단행했다고…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:34",
-   "url": "https://zdnet.co.kr/view/?no=20261203133435"
-  },
-  {
-   "id": "484faea4cc64",
-   "cat": "업무",
-   "tags": [],
-   "title": "신성이엔지, 2년 연속 CDP 기후변화 평가 'B'",
-   "desc": "신성이엔지가 글로벌 환경정보 공개 비영리기구 CDP의 올해 기후변화 평가에서 'B(관리)' 등급을 받았다고 3일 밝혔다. 2년 연속 B등급을 받았다.CDP는 영국에 설립된 비영리기구다. 기업과 지방정부의 환경정보 공…",
-   "src": "디일렉",
-   "date": "2026-12-03 13:33",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66302"
-  },
-  {
-   "id": "bd6163a51292",
-   "cat": "업무",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "퀄컴, 아태 스타트업 15곳 엣지 AI 개발 지원",
-   "desc": "퀄컴이 한국, 일본, 싱가포르의 스타트업 15곳을 대상으로 엣지 인공지능(AI) 기술 개발과 상용화를 지원했다.퀄컴은 일본 도쿄에서 '퀄컴 AI 이노베이터 프로그램 2026 – APAC 데모 데이'를 열고 참가 스타…",
-   "src": "디일렉",
-   "date": "2026-12-03 13:33",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66301"
-  },
-  {
-   "id": "eedf0136433d",
-   "cat": "업무",
-   "tags": [],
-   "title": "AMD, HPE와 랙 스케일 AI 협력 확대",
-   "desc": "AMD가 HPE와 인공지능(AI) 인프라 분야 협력을 서버에서 랙 스케일 시스템까지 확대한다. 양사는 AMD의 AI 랙 시스템 '헬리오스' 기능을 강화하고 에이전틱 AI용 랙 시스템도 개발한다.AMD는 HPE와 클라…",
-   "src": "디일렉",
-   "date": "2026-12-03 13:33",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66297"
-  },
-  {
-   "id": "152983ff9b0f",
-   "cat": "업무",
-   "tags": [],
-   "title": "WSTS \"내년 반도체 시장 44% 성장, 2조6000억달러 육박\"",
-   "desc": "세계 반도체 시장이 메모리와 로직 반도체를 중심으로 내년에도 높은 성장세를 이어갈 것이라는 전망이 나왔다. 다만 작년 대비 두 배 이상 성장한 올해와 비교하면 성장률 자체는 낮아질 것으로 보인다.세계반도체무역통계기구…",
-   "src": "디일렉",
-   "date": "2026-12-03 13:31",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66303"
-  },
-  {
-   "id": "30de8934f573",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 새로운 관세 정책은 무역 상대국들에게 압력을 가하고 있다. - Vietnam.vn",
-   "desc": "미국의 새로운 관세 정책은 무역 상대국들에게 압력을 가하고 있다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 13:31",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWG9qOTB5a1JRZG5jRGJrbmNLa25BV2xHS0htMUVEZ1pGSDNTYXViQ1llMk9ST1JWcnUxZjZHVVJ2M2hoeTZLaXNtZnRxQ3pOSjZFMU50cHNQejRteFU3NFFLOWljTy1waFFqZDFZSUFrdkZaOFMwbGZ2enVxU2JaZ1JCNTVjSVdKbFRubFhzWlYwSHJxeUdZVFN4MA?oc=5"
-  },
-  {
-   "id": "aed699138546",
-   "cat": "IT",
-   "tags": [],
-   "title": "SK 2027년 정기 임원인사 명단",
-   "desc": "[지디넷코리아]◇ 신규 선임▲재무전략담당 류호경 ▲SK리츠운용1본부장 김명교 ▲SK China 상하이 AI R&D센터 기획실장 이동헌 ▲SK China 중국경영경제연구소장 강순동",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:29",
-   "url": "https://zdnet.co.kr/view/?no=20261203132952"
-  },
-  {
-   "id": "57fa67916bfa",
-   "cat": "업무",
-   "tags": [],
-   "title": "텔레픽스, 2028년까지 수출전략형 차세대 광시야 위성 카메라 개발",
-   "desc": "[지디넷코리아]우주 AI 종합 솔루션 기업 텔레픽스(대표 조성익)가 수출전략형 차세대 고해상도 광시야 위성 카메라 개발에 나선다.조성익 대표는 \"최근 방위사업청 ‘2026년 GVC30(글로벌 공급망 진입 지원사업)…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:29",
-   "url": "https://zdnet.co.kr/view/?no=20261203132946"
-  },
-  {
-   "id": "ef322b9e7337",
-   "cat": "IT",
-   "tags": [],
-   "title": "SK이노베이션 계열 2027년 정기 임원인사 명단",
-   "desc": "[지디넷코리아]◇ SK이노베이션 신규 선임▲Portfolio 최적화실장 이진우 ▲재무기획실장 백준현 ▲재무1실장 문동희◇ SK이노베이션 E&S 신규 선임▲광양발전소장 김상현 ▲LNG마케팅실장 심준영 ▲PRISM Au…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:27",
-   "url": "https://zdnet.co.kr/view/?no=20261203132730"
-  },
-  {
-   "id": "2ac526fb2bcc",
-   "cat": "업무",
-   "tags": [],
-   "title": "문체부, 디지털관광주민증 법적 근거 마련…체류형 관광 플랫폼 육성",
-   "desc": "[지디넷코리아]정부가 디지털관광주민증의 법적 근거를 마련하고 체류형 관광 플랫폼으로 육성한다. 기존 관광시설 할인 혜택에 더해 체류 실적에 따른 포인트 적립 제도를 도입하고 전용 애플리케이션(앱)도 구축한다.문화체육…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:27",
-   "url": "https://zdnet.co.kr/view/?no=20261203132710"
-  },
-  {
-   "id": "238af0f949ff",
-   "cat": "사회",
-   "tags": [],
-   "title": "두 딸 키우려 밤에도 택시 운전…71세 엄마의 마지막 선물",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 13:27",
-   "url": "https://www.hankyung.com/article/2026120371637"
-  },
-  {
-   "id": "ac6d43b59e2d",
-   "cat": "증권",
-   "tags": [],
-   "title": "반토막 난 테마 ETF…연금계좌에서 '존버'가 답일까",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 13:26",
-   "url": "https://www.hankyung.com/article/202611235134i"
-  },
-  {
-   "id": "160741871d36",
-   "cat": "IT",
-   "tags": [],
-   "title": "문체부, 광고산업 발전 유공자 16명 포상…AI·디지털 혁신 주목",
-   "desc": "[지디넷코리아]문화체육관광부가 인공지능(AI) 기술 도입과 디지털 전환 등 국내 광고산업 발전에 기여한 유공자 16명에게 정부포상을 수여한다.문화체육관광부는 김영수 제1차관이 3일 '2026 한국광고대회'에 참석해…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:25",
-   "url": "https://zdnet.co.kr/view/?no=20261203132544"
-  },
-  {
-   "id": "ae85e5f0c96f",
-   "cat": "IT",
-   "tags": [],
-   "title": "케이사인 \"KMS 솔루션에 한국형 양자내성암호 적용\"",
-   "desc": "[지디넷코리아]케이사인이 암호키 관리 솔루션 '케이사인KMS(KSignKMS)'에 양자내성암호(PQC)를 3단계로 적용하는 로드맵을 공개했다. PQC는 양자컴퓨터로도 풀기 어렵게 설계한 차세대 암호다.조현삼 케이사인…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:24",
-   "url": "https://zdnet.co.kr/view/?no=20261203132301"
-  },
-  {
-   "id": "b38b4ca5e18b",
-   "cat": "IT",
-   "tags": [],
-   "title": "SK하이닉스 2027년 정기 임원인사 명단",
-   "desc": "[지디넷코리아]SK하이닉스가 인공지능(AI) 산업 성장을 주도하고 미래 성장 기반을 구축하기 위해 2027년 조직개편과 임원인사를 단행했다고 3일 밝혔다. 신규 선임 임원은 32명이다. 지난해 37명보다 5명 줄었다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:24",
-   "url": "https://zdnet.co.kr/view/?no=20261203132401"
-  },
-  {
-   "id": "5ec80c74497f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)유비쿼스홀딩스 - 주요사항보고서(자기주식취득신탁계약체결결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 13:24",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000115"
-  },
-  {
-   "id": "7ca8e2a66620",
-   "cat": "경제",
-   "tags": [],
-   "title": "1억8000만원 vs 1570만원…같은 한국인데 소득 격차 '11배'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 13:16",
-   "url": "https://www.hankyung.com/article/2026120371387"
-  },
-  {
-   "id": "06150a40cff3",
-   "cat": "일반",
-   "tags": [],
-   "title": "李대통령, 김민석·정청래 등 與 4선들과 7일 靑 만찬",
-   "desc": "이재명 대통령이 오는 7일 김민석 대표와 정청래 의원 등 더불어민주당 4선 중진 의원들을 청와대로 초청해 만찬 회동을 한다. 당내 계파 갈등이 격화하는 상황에서 당·청 소통을 강화하고 여권 내홍 수습의 계기를 마련할…",
-   "src": "전자신문",
-   "date": "2026-12-03 13:13",
-   "url": "https://www.etnews.com/20261203000218"
-  },
-  {
-   "id": "1cb6af8366db",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "체육공단, 전국 6개 권역서 '찾아가는 보조 사업자 맞춤형 교육' 진행",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-12-03 13:12",
-   "url": "https://www.hankyung.com/article/202612037150i"
-  },
-  {
-   "id": "15e573f47ac7",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)에스케이에코플랜트 - [첨부정정]주요사항보고서(주식교환ㆍ이전결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 13:10",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000113"
-  },
-  {
-   "id": "9d83204eca59",
-   "cat": "업무",
-   "tags": [],
-   "title": "신규 연구, 선박 추적 데이터로 물가 상승 요인 규명",
-   "desc": "[지디넷코리아]선전, 중국 2026년 12월 3일 /PRNewswire/ -- 공장에 여유 생산 능력이 있어도 소매업체는 필요한 상품을 구하지 못해 어려움을 겪을 수 있다. 공급망이 붕괴되면 생산자와 구매자 사이의…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:10",
-   "url": "https://zdnet.co.kr/view/?no=20261203131003"
-  },
-  {
-   "id": "fc000b4e45fe",
-   "cat": "일반",
-   "tags": [],
-   "title": "1만 2000년 전 멸종한 늑대…새끼 2마리 추가 탄생",
-   "desc": "약 1만 2000년 전 멸종한 다이어울프의 특징을 재현한 늑대 2마리가 추가로 탄생했습니다. 미국 생명공학 기업 콜로설 바이오사이언스는 지난 1일(현지시간) 유전자 편집 기술로 탄생한 늑대 '베어(Baer)'와 '고…",
-   "src": "전자신문",
-   "date": "2026-12-03 13:05",
-   "url": "https://www.etnews.com/20261202000433"
-  },
-  {
-   "id": "8b996ac7d03c",
-   "cat": "일반",
-   "tags": [],
-   "title": "“과자 먹었다고 두 살 아들 때려 숨지게 해”…목욕 중 익사로 조작한 美 커플",
-   "desc": "미국에서 먹지 말라고 한 과자를 먹었다는 이유로 두 살 아들을 폭행해 사망에 이르게 한 여성과 그의 남자친구가 각각 중형을 선고받았다. 두 사람은 아이가 목욕 도중 물에 빠져 숨진 것처럼 사건을 조작해 지속적인 학대…",
-   "src": "전자신문",
-   "date": "2026-12-03 13:05",
-   "url": "https://www.etnews.com/20261202000405"
-  },
-  {
-   "id": "5a0e8f311fcc",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)삼표산업 - 유상증자결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 13:04",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000111"
-  },
-  {
-   "id": "5ef05f1c2026",
-   "cat": "증권",
-   "tags": [],
-   "title": "마이크론 팔았다…서학 초고수, 메모리 칩 종목 두고 엇갈린 선택",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 13:04",
-   "url": "https://www.hankyung.com/article/202612037108i"
   }
  ]
 }
