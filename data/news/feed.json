@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-09 22:45",
+ "updated": "2026-12-09 23:00",
  "count": 4000,
  "items": [
+  {
+   "id": "581084906462",
+   "cat": "업무",
+   "tags": [],
+   "title": "Tsinghua researchers double the lifetime of sensitizer-free deep-blue OLEDs with a new TADF mixed host",
+   "desc": "Researchers from Tsinghua University have developed a new mixed host for deep-blue OLEDs that doubles the device lifetim…",
+   "src": "OLED-Info",
+   "date": "2026-12-09 23:00",
+   "url": "https://www.oled-info.com/tsinghua-researchers-double-lifetime-sensitizer-free-deep-blue-oleds-new-tadf"
+  },
+  {
+   "id": "eb16601ffa7e",
+   "cat": "IT",
+   "tags": [],
+   "title": "[부음] 양성운 한국자동차기자협회 수석부회장 조모상",
+   "desc": "[지디넷코리아]▲표수진(향년 96세)씨 별세, 양성운(한국자동차기자협회 수석부회장, 메트로신문 산업부 차장)씨 조모상=광주 국빈장례문화원 301호, 발인 11일 오전 6시30분, 장지 목포 휴 추모공원. ☎ 062-…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 22:55",
+   "url": "https://zdnet.co.kr/view/?no=20261209225554"
+  },
   {
    "id": "e523ff5840c7",
    "cat": "IT",
@@ -43,6 +63,18 @@
    "src": "디일렉",
    "date": "2026-12-09 22:10",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66626"
+  },
+  {
+   "id": "2ae07f26f731",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'그 남자의 입만 본다'…코스피 폭락에 울던 개미들 '초긴장' [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 22:00",
+   "url": "https://www.hankyung.com/article/2026120992936"
   },
   {
    "id": "9a4007474bb5",
@@ -291,8 +323,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "美 국방수권법에 對中 반도체 수출통제 3법 모두 담았다 - 데일리안",
-   "desc": "美 국방수권법에 對中 반도체 수출통제 3법 모두 담았다 데일리안",
+   "title": "美 국방수권법에 對中 반도체 수출통제 3법 모두 담겼다 - 데일리안",
+   "desc": "美 국방수권법에 對中 반도체 수출통제 3법 모두 담겼다 데일리안",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 19:46",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZC1HaFFhdUZIOW1KT3ptTnZqaXVtTy1nOEFKaXpHRzlkUld3RnRWT1IxQ0dXNDFKYUY4UVhnMUI2ejlHLTljWGg1SXVlNmx6ZC01UXphQkplUHJlT1B6c3JRMFFWaDJ4eGJET1MxNHNQejVCazJLVzRoTXc2RW1MYVNnWkwzODBRdlRHalFnLXVBSDdSZzFKaDVRZXRab3VFM1lWLTV6UXRERUpnS0FlSnk5WWN0NXp5amc3T1hNVWRwR3ZVa09YSmpNUnR4YTFnVnhHWVhRUmNFSmJCbEN6ZVFGTmdGX3F6dTh0V2JHX2VYejFLNWQ4UU5hZkl1SHVEdFluT1RmMF9FalRkMWJHSkp1N0FXeDA?oc=5"
@@ -434,6 +466,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 19:05",
    "url": "https://zdnet.co.kr/view/?no=20261209174918"
+  },
+  {
+   "id": "75827dbe68e8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "03화 자동차 관세 유지와 미국 증설 발표 - 브런치",
+   "desc": "03화 자동차 관세 유지와 미국 증설 발표 브런치",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 19:05",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yREdDRUtpWjdFRXd0WGUzRmNORTZ0UzNOS2Z1MXNSam11TS1yTWtCbXJEUXlNVTlrR21ub1pQQ2hnTG93Y3FsR0Y5dWUzZw?oc=5"
   },
   {
    "id": "56243496b52f",
@@ -42601,46 +42645,6 @@
    "src": "전자신문",
    "date": "2026-12-03 17:00",
    "url": "https://www.etnews.com/20261203000005"
-  },
-  {
-   "id": "6b31d1fd7939",
-   "cat": "일반",
-   "tags": [],
-   "title": "[정보통신 미래모임] “AI 에이전트, 사람처럼 관리해야”…명령부터 실행까지 추적",
-   "desc": "인공지능(AI) 에이전트가 사람을 대신해 업무를 수행하면서 기업의 새로운 보안 관리 대상으로 떠올랐다. AI에 부여한 권한이 사이버 공격에 악용되거나 AI의 잘못된 판단으로 보안 사고가 발생할 수 있는 만큼 업무 수…",
-   "src": "전자신문",
-   "date": "2026-12-03 17:00",
-   "url": "https://www.etnews.com/20261203000004"
-  },
-  {
-   "id": "bc212d6d4255",
-   "cat": "IT",
-   "tags": [],
-   "title": "[ZD e게임] 포근한 탐험에 액션감 더한 보스전…크래프톤 '왈츠앤잼' 해보니",
-   "desc": "[지디넷코리아]크래프톤 산하 플라이웨이게임즈는 3일 오후 5시 액션 어드벤처 플랫포머 '왈츠앤잼'을 정식 출시했다.이용자는 주인공 '왈츠'를 조작해 영혼 강아지 '잼'과 함께 사후세계를 탐험한다. 업타운으로 향하던…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 17:00",
-   "url": "https://zdnet.co.kr/view/?no=20261203135711"
-  },
-  {
-   "id": "a770f07ed99e",
-   "cat": "경제",
-   "tags": [],
-   "title": "동원F&B 김성용 대표, 부회장 승진…후임에 정문목 동원홈푸드 대표 내정",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 17:00",
-   "url": "https://www.hankyung.com/article/202612037247g"
-  },
-  {
-   "id": "ddafd4b7acc6",
-   "cat": "경제",
-   "tags": [],
-   "title": "동원F&B 새 대표에 '글로벌 사업통' 정문목…김성용 부회장 승진",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 17:00",
-   "url": "https://www.hankyung.com/article/202612036438i"
   }
  ]
 }
