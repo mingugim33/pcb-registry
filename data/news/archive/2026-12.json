@@ -1,7 +1,65 @@
 {
  "month": "2026-12",
- "count": 4869,
+ "count": 4878,
  "items": [
+  {
+   "id": "bd2144b3c19c",
+   "cat": "사회",
+   "tags": [],
+   "title": "철도노조 10일 오전 9시 파업 예고…서울 지하철 1·3·4호선 하루 18회 증편",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 10:41",
+   "url": "https://www.hankyung.com/article/202612098721i"
+  },
+  {
+   "id": "9adafc3a0764",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코오롱티슈진 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000047"
+  },
+  {
+   "id": "6221a08282f4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)까뮤이앤씨 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800144"
+  },
+  {
+   "id": "0fe457579f47",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이텍모빌리티 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900126"
+  },
+  {
+   "id": "4bca4f3d1d78",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미래컴퍼니 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900132"
+  },
   {
    "id": "7d4cd0b89911",
    "cat": "IT",
@@ -21,6 +79,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:29",
    "url": "https://zdnet.co.kr/view/?no=20261209091937"
+  },
+  {
+   "id": "45c1f4e2ee24",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "폴란드 총리 9년 만에 중국 방문…우크라이나 휴전·EU 관세 갈등 해법 모색 - 뉴스워커",
+   "desc": "폴란드 총리 9년 만에 중국 방문…우크라이나 휴전·EU 관세 갈등 해법 모색 뉴스워커",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:28",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rdV9qNkxpY2Vha19aT1h4cmpZWGdsVHdxY0RTWm9ER0FHZ2U4a2MyWk5NZVJ0U1RlNTJHdXdFUWsybUNUcXRkUW1ncE40X05oVW00WGRHanpQWndjZk04WHU5Skg3aWNxb092YldyaWfSAXRBVV95cUxOaEsycXBXeXFjeUJOcDVzWVRiX0h6dVZUUmlXNzVGNGNrOVRRUUtJMFRmZmdObmh3QXotYmNqVzRuRkdZaWhNdkpZbmhwampOUHhBQmh3dGNnbEF2UVRTRzVxd0hqQVlremJOVVRkdW1CY3VZcQ?oc=5"
+  },
+  {
+   "id": "a46c7c871571",
+   "cat": "일반",
+   "tags": [],
+   "title": "전 세계 17대, 일생에 한 번 볼까 말까…56년 전 '벤츠 슈퍼카' 경매로",
+   "desc": "독일 자동차 제조업체 메르세데스-벤츠가 반세기 넘게 보유해 온 희귀 슈퍼카를 경매에 내놓는다. 전 세계에 단 17대만 제작된 차량으로 예상 낙찰가는 358억원에 달한다. 6일(현지시간) 미국 ABC뉴스에 따르면 메르…",
+   "src": "전자신문",
+   "date": "2026-12-09 10:24",
+   "url": "https://www.etnews.com/20261208000323"
   },
   {
    "id": "d847040d4021",
@@ -85,6 +165,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:14",
    "url": "https://zdnet.co.kr/view/?no=20261209101454"
+  },
+  {
+   "id": "107aa129e43a",
+   "cat": "경제",
+   "tags": [],
+   "title": "한솔로지스유, 화물운송 플랫폼 '카고링크' 회원사 1300곳 돌파",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 10:14",
+   "url": "https://www.hankyung.com/article/202612098612i"
   },
   {
    "id": "32c22806478f",
@@ -818,6 +908,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 08:58",
    "url": "https://www.hankyung.com/article/2026120982306"
+  },
+  {
+   "id": "c1d67399edc5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[속보]“관세로 한국 착취” 앤디 김, 트럼프에 쓴 소리 - 한경매거진",
+   "desc": "[속보]“관세로 한국 착취” 앤디 김, 트럼프에 쓴 소리 한경매거진",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 08:58",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NM0dMR2dDQVZ1ZW9TZk5xeHhFV1hqcEVjNTlic2UxNDZENC1kVUZBeEZmQ2FBbVpDcFV3dTd1ZnQzZFBJcEc1eUVFUzJJcWJSOU9mT29RbFU3NFVlVlZxWTR2SzhjLWR6cHNLTg?oc=5"
   },
   {
    "id": "d5044c96571c",

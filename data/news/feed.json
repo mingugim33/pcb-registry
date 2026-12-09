@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-09 10:30",
+ "updated": "2026-12-09 10:45",
  "count": 4000,
  "items": [
+  {
+   "id": "bd2144b3c19c",
+   "cat": "사회",
+   "tags": [],
+   "title": "철도노조 10일 오전 9시 파업 예고…서울 지하철 1·3·4호선 하루 18회 증편",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 10:41",
+   "url": "https://www.hankyung.com/article/202612098721i"
+  },
+  {
+   "id": "9adafc3a0764",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코오롱티슈진 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000047"
+  },
+  {
+   "id": "6221a08282f4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)까뮤이앤씨 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800144"
+  },
+  {
+   "id": "0fe457579f47",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이텍모빌리티 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900126"
+  },
+  {
+   "id": "4bca4f3d1d78",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미래컴퍼니 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900132"
+  },
   {
    "id": "7d4cd0b89911",
    "cat": "IT",
@@ -21,6 +79,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:29",
    "url": "https://zdnet.co.kr/view/?no=20261209091937"
+  },
+  {
+   "id": "45c1f4e2ee24",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "폴란드 총리 9년 만에 중국 방문…우크라이나 휴전·EU 관세 갈등 해법 모색 - 뉴스워커",
+   "desc": "폴란드 총리 9년 만에 중국 방문…우크라이나 휴전·EU 관세 갈등 해법 모색 뉴스워커",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:28",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rdV9qNkxpY2Vha19aT1h4cmpZWGdsVHdxY0RTWm9ER0FHZ2U4a2MyWk5NZVJ0U1RlNTJHdXdFUWsybUNUcXRkUW1ncE40X05oVW00WGRHanpQWndjZk04WHU5Skg3aWNxb092YldyaWfSAXRBVV95cUxOaEsycXBXeXFjeUJOcDVzWVRiX0h6dVZUUmlXNzVGNGNrOVRRUUtJMFRmZmdObmh3QXotYmNqVzRuRkdZaWhNdkpZbmhwampOUHhBQmh3dGNnbEF2UVRTRzVxd0hqQVlremJOVVRkdW1CY3VZcQ?oc=5"
+  },
+  {
+   "id": "a46c7c871571",
+   "cat": "일반",
+   "tags": [],
+   "title": "전 세계 17대, 일생에 한 번 볼까 말까…56년 전 '벤츠 슈퍼카' 경매로",
+   "desc": "독일 자동차 제조업체 메르세데스-벤츠가 반세기 넘게 보유해 온 희귀 슈퍼카를 경매에 내놓는다. 전 세계에 단 17대만 제작된 차량으로 예상 낙찰가는 358억원에 달한다. 6일(현지시간) 미국 ABC뉴스에 따르면 메르…",
+   "src": "전자신문",
+   "date": "2026-12-09 10:24",
+   "url": "https://www.etnews.com/20261208000323"
   },
   {
    "id": "d847040d4021",
@@ -85,6 +165,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:14",
    "url": "https://zdnet.co.kr/view/?no=20261209101454"
+  },
+  {
+   "id": "107aa129e43a",
+   "cat": "경제",
+   "tags": [],
+   "title": "한솔로지스유, 화물운송 플랫폼 '카고링크' 회원사 1300곳 돌파",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 10:14",
+   "url": "https://www.hankyung.com/article/202612098612i"
   },
   {
    "id": "32c22806478f",
@@ -818,6 +908,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 08:58",
    "url": "https://www.hankyung.com/article/2026120982306"
+  },
+  {
+   "id": "c1d67399edc5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[속보]“관세로 한국 착취” 앤디 김, 트럼프에 쓴 소리 - 한경매거진",
+   "desc": "[속보]“관세로 한국 착취” 앤디 김, 트럼프에 쓴 소리 한경매거진",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 08:58",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NM0dMR2dDQVZ1ZW9TZk5xeHhFV1hqcEVjNTlic2UxNDZENC1kVUZBeEZmQ2FBbVpDcFV3dTd1ZnQzZFBJcEc1eUVFUzJJcWJSOU9mT29RbFU3NFVlVlZxWTR2SzhjLWR6cHNLTg?oc=5"
   },
   {
    "id": "d5044c96571c",
@@ -42511,108 +42613,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-03 06:35",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjdkVlVUWER2Vi0tYlpLYWtYMHYyeHhYcGJFX0tkbndxazFycTVKa1J3YUVHajdOcExnVW9WRENwRmtCcDg4bHhjMGc4NWI5Q2ljbUc0VUlsMDgxQTdWNzIwSVZvcDdmWUVkTzYwS19NN05Nd1ZRenNjazFzbm9HcEpPMEVCTFVO?oc=5"
-  },
-  {
-   "id": "ac1e3f828efd",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 ‘추가 관세’ 후보로 한국 등 16곳 명시…“무역법 301조 조사 개시” - 동아일보",
-   "desc": "美 ‘추가 관세’ 후보로 한국 등 16곳 명시…“무역법 301조 조사 개시” 동아일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 06:31",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOFAtd2FwQ2FwSGFjNDNvZXJqMWRpY0R5b2hsc3dsUjQ3eFM1bVVnZDhpWmxOaURRUUNnQ0NkNjdfUVFtaGpCdTFSVTJSWlgtQ2p6YkhXRDVocDJhUEV0SVhZSXlBaTV4aHYwRFd0MERaUmw1S19SSVhvYXgwWGtCOXB3SUR1VGV4Tk9YQ2NLV08zVG8zUW12S2Z5MNIBZkFVX3lxTE9GMy0yd1NvQm1qemZBdS1nTHRWWXRxM3ByNURRSURNb1FHZkxYeFJaUnVMbnFKejhQMHBXN1poZGNxYndRNFNfSFEzc1hIWnJLZnYzcTVIa2xvVkwzN2IzRURyMEZ6dw?oc=5"
-  },
-  {
-   "id": "cd9a6943fb11",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "'관세 방패'로 유임된 현대차 무뇨스…정작 본업은 '총제적 위기' - IT조선",
-   "desc": "'관세 방패'로 유임된 현대차 무뇨스…정작 본업은 '총제적 위기' IT조선",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 06:30",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xXzFTV0U4TkRrODBuRXQ2RGdpUWdzRjVoSW5XeHUyNnJsQ0dYc2lySTZlZ0RQc2ZSU3E0VW5xNl93TWVGdk1RYmpPUWNld0RfUng0NnA5Y0ZSUWxJQzhjZWVSbGx0VzEwSVBUSFc2alZFbHdJ0gF0QVVfeXFMTnFfMVNXRThORGs4MG5FdDZEZ2lRZ3NGNWhJbld4dTI2cmxDR1hzaXJJNmVnRFBzZlJTcTRVbnE2X3dNZUZ2TVFiak9RY2V3RF9SeDQ2cDljRlJRbElDOGNlZVJsbHRXMTBJUFRIVzZqVkVsd0k?oc=5"
-  },
-  {
-   "id": "efddad00de6d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "'관세 방패'로 유임된 현대차 무뇨스…정작 본업은 '총제적 위기' - IT조선",
-   "desc": "'관세 방패'로 유임된 현대차 무뇨스…정작 본업은 '총제적 위기' IT조선",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 06:30",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00M2w1THItZVBLZXprMzZHWE5oZzByWVpKZ2t0dHFHUTVNRTJ2UW10Q0ZyRnQ4VEx3eVA1SE4yQm52TDJfUnpyVHZoTjFEalRaa0RtQjJPdWdzbU1ZaHFudkxtckxyRDd1UzREa2FkambSAXRBVV95cUxOcV8xU1dFOE5EazgwbkV0NkRnaVFnc0Y1aEluV3h1MjZybENHWHNpckk2ZWdEUHNmUlNxNFVucTZfd01lRnZNUWJqT1FjZXdEX1J4NDZwOWNGUlFsSUM4Y2VlUmxsdFcxMElQVEhXNmpWRWx3SQ?oc=5"
-  },
-  {
-   "id": "ed1756fb075a",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "\"워싱턴에 숙소 잡아라\"…12시간 증언에도 젠슨 황 향한 압박",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-03 06:22",
-   "url": "https://www.hankyung.com/article/2026120359857"
-  },
-  {
-   "id": "518850dd602d",
-   "cat": "사회",
-   "tags": [],
-   "title": "3990만원 시계, 청탁 대가였나…김건희 오늘 대법 선고",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 06:15",
-   "url": "https://www.hankyung.com/article/2026120359787"
-  },
-  {
-   "id": "27464086729c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "‘캔 소재’ 中 주석 도금 강판에 덤핑 관세 추진하지만… 대만산도 ‘골치’ - Chosunbiz",
-   "desc": "‘캔 소재’ 中 주석 도금 강판에 덤핑 관세 추진하지만… 대만산도 ‘골치’ Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 06:06",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVm1WM2lDZnBaTjBUd2pZcWMxNVhxXzIyTXRWTlBsZXJNSEd5YmxSeVdoalZjdjRjaTRqNDh2Yl9ZMm8wTjF5VERUTGlwSm5CUmlvY0pXdTc2dFVaOVEtYlBIT2J1YWFTMHdyWjRBdV9VZjdVd2R0ZzdCVHdzWXoxUDFxLU1nSDFMYmh4VFRMbng1Y3VpcnZkUtIBmAFBVV95cUxOVm1WM2lDZnBaTjBUd2pZcWMxNVhxXzIyTXRWTlBsZXJNSEd5YmxSeVdoalZjdjRjaTRqNDh2Yl9ZMm8wTjF5VERUTGlwSm5CUmlvY0pXdTc2dFVaOVEtYlBIT2J1YWFTMHdyWjRBdV9VZjdVd2R0ZzdCVHdzWXoxUDFxLU1nSDFMYmh4VFRMbng1Y3VpcnZkUg?oc=5"
-  },
-  {
-   "id": "283b92e7f9e1",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 수출 통제가 중국 AI 발전 속도를 '늦출' 수 있을까? - www.cn-insight.kr",
-   "desc": "미국의 수출 통제가 중국 AI 발전 속도를 '늦출' 수 있을까? www.cn-insight.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 06:04",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JNEREdXNWQ09FQjU2Y1ZGYmZJdTFHdTBnN3FUYjdVUzI1cDJwTFZOcldyckpIM2hFRW1VVV9xMy03VVlnOTJuR0hpSGZPMFJrcUE0NVVSdk10S1NldkFnUENLRkdqTzV1dlE?oc=5"
-  },
-  {
-   "id": "5f448e25855d",
-   "cat": "경제",
-   "tags": [],
-   "title": "제니·수지도 푹 빠졌다…2030 꽂힌 '귀족 사우나' 정체 [프라이스&]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 06:01",
-   "url": "https://www.hankyung.com/article/202611297183i"
-  },
-  {
-   "id": "6fffc38cf0a9",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"삼성전자 1등, 현대차 2등\"…대기업 '깜짝 성적' 뭐길래",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 06:01",
-   "url": "https://www.hankyung.com/article/202612035912g"
   }
  ]
 }
