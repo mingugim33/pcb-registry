@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 5117,
+ "count": 5128,
  "items": [
+  {
+   "id": "e64f28003816",
+   "cat": "업무",
+   "tags": [],
+   "title": "매니코어소프트, AICA에 국산 NPU 액체냉각 서버 전시",
+   "desc": "매니코어소프트가 인공지능산업융합사업단(AICA)의 AI 반도체 검증센터에 자사의 액체냉각 서버 '딥가젯(deep gadget) dg5R'을 전시했다고 9일 밝혔다. 해당 서버는 퓨리오사AI의 신경망처리장치(NPU)…",
+   "src": "디일렉",
+   "date": "2026-12-09 16:11",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66592"
+  },
   {
    "id": "0d3bab85c1ad",
    "cat": "IT",
@@ -11,6 +21,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 16:00",
    "url": "https://zdnet.co.kr/view/?no=20261209153848"
+  },
+  {
+   "id": "a1a55e16eed3",
+   "cat": "일반",
+   "tags": [],
+   "title": "제조사 떠난 자리에 양판점…日 가전산업의 생존 실험",
+   "desc": "일본 가전양판점 노지마가 자국 대기업 가전 제조사업을 잇달아 인수하며 새로운 사업 모델 구축에 나섰다. 소니에서 분사한 PC 제조기업 바이오(VAIO)에 이어 히타치 국내외 생활가전 사업까지 품었다. 노지마는 이달…",
+   "src": "전자신문",
+   "date": "2026-12-09 16:00",
+   "url": "https://www.etnews.com/20261209000076"
   },
   {
    "id": "cfe8820ecfca",
@@ -25,6 +45,40 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000325"
   },
   {
+   "id": "f2f1dd415c9b",
+   "cat": "업무",
+   "tags": [],
+   "title": "SOOP도 해킹…20년 넘은 해킹 수법에 개인정보·인증 토큰 유출",
+   "desc": "인터넷 방송 플랫폼 SOOP(숲)이 해킹당했다. 20년 전부터 알려진 해킹 수법 'SQL 인젝션(SQL Injection)'에 내부 데이터베이스(DB)가 뚫렸다. 회원 아이디와 상품 주문 내역, 외부 서비스와 연동할…",
+   "src": "디일렉",
+   "date": "2026-12-09 15:57",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66591"
+  },
+  {
+   "id": "938e22c6a68b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중국 수출통제 강화한 美국방수권법안 공개…이번 주 하원 표결 - 자유일보",
+   "desc": "대중국 수출통제 강화한 美국방수권법안 공개…이번 주 하원 표결 자유일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 15:56",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuWWFVZy1TYUo4NlVtMVh2UDkwOTFOaWh5M3J3SmdpeDU0T0FVT1NnSUFLaVhENHNDX2Ita1F6bThOOUl1TDg1aW9vUkRkUFZBUWlwZE1rbV9qSjRDRkVJRlgtUC1PQ0l3OW9J0gFvQVVfeXFMUFU3RUQ3bUJwdWdTdUJ5blRkTEFlM2g4OHN4dmVvT2ZZNG9iUXpzSEFJbFZtVW05cWRLdklPenhTcWZmWlRlbUhueU41YjlvZE5kUjgyWFZBMU5XdEtrNUg1Z3lnUy05QXdudHZweDBr?oc=5"
+  },
+  {
+   "id": "421a54c6079e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 “미국 대한국 정책은 착취적”…“투자 요구하며 관세로 발목” - 공감신문",
+   "desc": "앤디 김 “미국 대한국 정책은 착취적”…“투자 요구하며 관세로 발목” 공감신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 15:56",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vcVJ0QldoSHVySmJoTUZqTDUyUXM2R0RyZ2lwaGxMWjc2ck41SVp6eEV3M1pxd3BIVVZVdzJsQ2pWZk5XNXIyMm95Vmc1cDJMaXN0R3NIUGJPQXJTTTBoVG84YTNRY00y?oc=5"
+  },
+  {
    "id": "07d1940ff917",
    "cat": "공시",
    "tags": [
@@ -35,6 +89,18 @@
    "src": "DART 공시",
    "date": "2026-12-09 15:54",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000334"
+  },
+  {
+   "id": "b584c4113050",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "日 히로시마 치과서 대낮 총격에 원장 등 2명 사망…“사망자 중 범인 있다”",
+   "desc": "일본 히로시마의 한 치과에서 총격 사건이 벌어져 남성 2명이 목숨을 잃었다. 9일 교도통신에 따르면 히로시마현 경찰은 이날 오전 9시15분경 히로시마시 아사미나미구 도모히가시에 있는 치과에서 총상을 입었다는 신고가…",
+   "src": "전자신문",
+   "date": "2026-12-09 15:52",
+   "url": "https://www.etnews.com/20261209000298"
   },
   {
    "id": "02d4b3cb68f5",
@@ -69,6 +135,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900437"
   },
   {
+   "id": "4fa898413463",
+   "cat": "IT",
+   "tags": [],
+   "title": "동화약품, 만평처럼 한눈에 '각막 지키기' 캠페인",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 15:49",
+   "url": "https://www.hankyung.com/article/2026120984301"
+  },
+  {
    "id": "093de88377e7",
    "cat": "업무",
    "tags": [],
@@ -87,6 +163,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 15:45",
    "url": "https://zdnet.co.kr/view/?no=20261209154446"
+  },
+  {
+   "id": "4a49374c3af5",
+   "cat": "일반",
+   "tags": [],
+   "title": "코인 과세도 안 하는데…새해부터 내 거래정보 국세청으로 넘어간다",
+   "desc": "가상자산 소득 과세가 2029년으로 연기됐지만 내년 1월 1일부터 발생하는 투자자 거래정보는 국세청에 제출된다. 거래소별로 분산돼 있던 고객 정보가 국세청에 집중되면서 해킹에 따른 대규모 정보 유출 우려도 제기된다.…",
+   "src": "전자신문",
+   "date": "2026-12-09 15:45",
+   "url": "https://www.etnews.com/20261209000396"
   },
   {
    "id": "b0f2ef5f0de1",
@@ -171,6 +257,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261209154050"
   },
   {
+   "id": "7f8d2256e57e",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "대한의료정보학회, 디지털헬스 스타트업과 투자업계 연결",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 15:40",
+   "url": "https://www.hankyung.com/article/202612099567i"
+  },
+  {
    "id": "36318179dea5",
    "cat": "공시",
    "tags": [
@@ -205,6 +303,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 15:35",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OekhrNXVyWWJMRjAwM3RQRUpxQU9JbUxMZnN4Y3NlVXZfbjhFTkh5MHcxZ3NSdEJtTldWZ1RsQUhJQmpzOEdwQndSSQ?oc=5"
+  },
+  {
+   "id": "e699435c929a",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"삼성바이오로직스, 5공장 가동 임박… 매출 7조원 시대 열린다\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 15:35",
+   "url": "https://www.hankyung.com/article/202612098145i"
   },
   {
    "id": "9603e8606542",
@@ -1667,6 +1775,18 @@
    "src": "전자신문",
    "date": "2026-12-09 11:40",
    "url": "https://www.etnews.com/20261209000208"
+  },
+  {
+   "id": "bd516308100e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI칩 수출 통제망, 싱가포르 메가스피드 기소로 제3국 우회 허점 드러나 - 뉴스N연합",
+   "desc": "AI칩 수출 통제망, 싱가포르 메가스피드 기소로 제3국 우회 허점 드러나 뉴스N연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 11:39",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pbzdkcUlkSWNhYktiNldERmNHLUJobmxIaFJWaDR1MFlLWW1XVUpOY1d0eVJxUkV5ZTVrUUwyN25IU3Q4QmpXREhB?oc=5"
   },
   {
    "id": "4ca163227127",
