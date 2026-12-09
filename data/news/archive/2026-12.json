@@ -1,7 +1,49 @@
 {
  "month": "2026-12",
- "count": 5261,
+ "count": 5274,
  "items": [
+  {
+   "id": "9806d43968b5",
+   "cat": "IT",
+   "tags": [],
+   "title": "[써보고서] \"일본어 메뉴판 보고 추천해줘\"...삼성 인텔리전트 아이웨어",
+   "desc": "[지디넷코리아]인공지능(AI)과 대화할 때면 답답한 순간이 적지 않았다. 응답이 나오기까지 버퍼링이 걸리거나, AI가 말하는 도중 질문을 던지면 제대로 인식하지 못하는 등 기계적인 어색함이 남았기 때문이다. 그러나…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:59",
+   "url": "https://zdnet.co.kr/view/?no=20261208162054"
+  },
+  {
+   "id": "e153d04bcf8f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한샘 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000529"
+  },
+  {
+   "id": "aaf5db6622f4",
+   "cat": "IT",
+   "tags": [],
+   "title": "자원순환보증금센터, 빈용기 재사용 우수 사업자 20곳에 총 상금 5400만원 수여",
+   "desc": "[지디넷코리아]하나로마트 목포점과 제주 서귀포시가 ‘2026년도 빈용기 재사용 실천 우수사례 포상’에서 대상인 기후에너지환경부 장관상을 수상했다.자원순환보증금관리센터(이사장 박용규)는 9일 서울 소공동 프레지던트호텔…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:55",
+   "url": "https://zdnet.co.kr/view/?no=20261209175522"
+  },
+  {
+   "id": "1274427a0ed1",
+   "cat": "국제",
+   "tags": [],
+   "title": "허약해진 日체력 '백약이 무효'…\"엔저 탈출은 美에 달렸다\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 17:50",
+   "url": "https://www.hankyung.com/article/2026120900641"
+  },
   {
    "id": "56c711b0fd13",
    "cat": "공시",
@@ -27,6 +69,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000510"
   },
   {
+   "id": "0f5cd63c6741",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 도입·경영 컨설팅 8주 만에…터틀날리지, '에이파이 26' 출시",
+   "desc": "[지디넷코리아]터틀날리지(구 유클릭)가 IT 기술 전문성과 경영 컨설팅 역량을 결합한 구독형 서비스를 앞세워 중견·중소기업 인공지능 전환(AX) 시장 공략에 나선다.터틀날리지는 중견·중소기업 AX와 경영 혁신을 지원…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:42",
+   "url": "https://zdnet.co.kr/view/?no=20261209174227"
+  },
+  {
    "id": "fcd1c84f28af",
    "cat": "공시",
    "tags": [
@@ -37,6 +89,18 @@
    "src": "DART 공시",
    "date": "2026-12-09 17:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800730"
+  },
+  {
+   "id": "3f2c09247675",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\" - 연합뉴스",
+   "desc": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 17:41",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMSEotMThrWXlnaEZPRXdONGNYZ1hCNHB5MjhZcTAxeFhTeWYwZnl5MmRBdEhfLVJOc201TjNqN0JTSi1JR0pHX2dtS3lVbmd2VEx3WmtpM1lVV0HSAWBBVV95cUxPdThSRE5uSkZvcXNGZ29wSk5CWXBlWnVoMUVFcG1MTllUR2dOS2x1SEV4RUE2a3prdGg3Y3ZPbVlta1FTSWx4dnZyQi1QM3ZqLTZYVnB1dXdWM2xSRFBHVFY?oc=5"
   },
   {
    "id": "c4e12349518e",
@@ -51,6 +115,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900747"
   },
   {
+   "id": "1d4431bfe30b",
+   "cat": "IT",
+   "tags": [],
+   "title": "HDRN, AI 검색 노출 무료 진단…공식 홈페이지 인용률까지 분석",
+   "desc": "[지디넷코리아]생성형 인공지능(AI) 검색에서 기업 브랜드가 얼마나 자주 언급되는지, 공식 홈페이지가 답변 출처로 활용되는지 확인할 수 있는 무료 진단 서비스가 나왔다.HDRN은 자체 개발한 AI 검색 가시성 분석…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:40",
+   "url": "https://zdnet.co.kr/view/?no=20261209174002"
+  },
+  {
    "id": "a1e74c822d54",
    "cat": "사회",
    "tags": [],
@@ -59,6 +133,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-09 17:39",
    "url": "https://www.hankyung.com/article/202612099973i"
+  },
+  {
+   "id": "da061bc27f7e",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 극우 州총리 탄생에…독일 '反 나치 시위'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 17:35",
+   "url": "https://www.hankyung.com/article/2026120999791"
   },
   {
    "id": "e9326051e633",
@@ -73,6 +157,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900723"
   },
   {
+   "id": "8e885ee8bd65",
+   "cat": "국제",
+   "tags": [],
+   "title": "아시아 첫 예측시장, 싱가포르 개설 추진",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 17:34",
+   "url": "https://www.hankyung.com/article/2026120999811"
+  },
+  {
+   "id": "ccd1ed9d6968",
+   "cat": "국제",
+   "tags": [],
+   "title": "7년 멈춘 日 LNG선 건조…정부 나선다고 부활 가능할까",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 17:34",
+   "url": "https://www.hankyung.com/article/2026120999751"
+  },
+  {
    "id": "80e216284a38",
    "cat": "경제",
    "tags": [],
@@ -81,6 +185,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-09 17:33",
    "url": "https://www.hankyung.com/article/2026120999701"
+  },
+  {
+   "id": "2546ab64f166",
+   "cat": "IT",
+   "tags": [],
+   "title": "제2우주센터 남고흥으로…2032년부터는 연 2회 발사",
+   "desc": "[지디넷코리아]제2우주센터 건립 후보지 최우선 협상 대상지로 나로우주센터 인근 고흥군 봉래면 일원을 확정했다. 또 오는 2032년부터는 국내에서 연 2회이상 발사체를 쏘아 올린다.우주항공청은 9일 오송 H호텔에서 국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:32",
+   "url": "https://zdnet.co.kr/view/?no=20261209173203"
   },
   {
    "id": "66ca2a88b3db",
@@ -511,6 +625,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 16:54",
    "url": "https://zdnet.co.kr/view/?no=20261209165400"
+  },
+  {
+   "id": "e4858944e6c3",
+   "cat": "국제",
+   "tags": [],
+   "title": "日 \"北, 탄도미사일 가능성 물체 발사…日 EEZ밖 낙하한 듯\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 16:54",
+   "url": "https://www.hankyung.com/article/2026120998417"
   },
   {
    "id": "aec337d515f3",
@@ -4104,6 +4228,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:17",
    "url": "https://zdnet.co.kr/view/?no=20261209101726"
+  },
+  {
+   "id": "72d388280128",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\" - 세계일보",
+   "desc": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\" 세계일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:17",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00YUp4cjNWMFRtVGNaWC1LZXlrOGFpY0h2MThIQmFnSy1rRzBxeGdQNnR3VlBDbTFzdy1UeTV1X0lRQThuRGMtaEJDYlZhQnBsOEhHbkhGNGw5eE5kcE43cGNyWWlxbHpNNHNj0gFUQVVfeXFMTzFJQ010YWNQQy1GNG13dWhRQmZPdFhsZzFZNmNxVUd1VzFsZEdjWWsxQVdoc2JoRS15enZIZHVBR2FncHlLR0FiQm9PczYwN2FlRjVN?oc=5"
   },
   {
    "id": "fba9939a6057",
