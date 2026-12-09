@@ -1,7 +1,121 @@
 {
  "month": "2026-12",
- "count": 4812,
+ "count": 4837,
  "items": [
+  {
+   "id": "52807a637e45",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버가 구글·오픈AI와의 AI 경쟁서 '창작자'에 주목한 이유",
+   "desc": "[지디넷코리아]AI가 콘텐츠를 손쉽게 만들어내는 시대, 네이버는 오히려 사람이 만드는 콘텐츠에 돈을 쏟고 있다. 누구나 그럴듯한 글을 빠르게 생산할 수 있게 된 만큼 실제 경험에서 얻은 노하우와 오랜 시간 쌓아온 전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 10:00",
+   "url": "https://zdnet.co.kr/view/?no=20261207170843"
+  },
+  {
+   "id": "4777491df426",
+   "cat": "IT",
+   "tags": [],
+   "title": "주문 10배 몰렸다…‘칸쵸 초코호빵’ 긴급 증산",
+   "desc": "[지디넷코리아]롯데웰푸드가 ‘칸쵸 초코호빵’의 주문량이 생산 물량을 크게 웃돌자 공급 확대에 나섰다. 초코 과자 칸쵸를 크게 키운 듯한 모양과 호빵에 새겨진 이름을 찾는 재미가 소비자 관심을 끌었다는 분석이다.롯데웰…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:49",
+   "url": "https://zdnet.co.kr/view/?no=20261209094121"
+  },
+  {
+   "id": "9c20aaf701ba",
+   "cat": "IT",
+   "tags": [],
+   "title": "카페24, 쇼핑몰 광고 만드는 '챗GPT 광고' 서비스 출시",
+   "desc": "[지디넷코리아]카페24는 자사 플랫폼 기반 소비자 대상 직접 판매(D2C) 쇼핑몰에서 챗GPT 광고 캠페인을 직접 만들고 운영할 수 있는 '챗GPT 광고' 서비스를 출시했다고 9일 밝혔다.이번 출시로 자사몰 운영자는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:49",
+   "url": "https://zdnet.co.kr/view/?no=20261209092536"
+  },
+  {
+   "id": "3ef5c636d458",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 서비스 확대 멈췄던 캔바, 비용 10분의 1로 낮췄다",
+   "desc": "[지디넷코리아]글로벌 디자인 플랫폼 기업 캔바가 자체 인공지능(AI) 모델 개발과 기술 구조 개편으로 AI 서비스 제공 비용을 90% 이상 줄였다.캔바는 9일 차세대 AI 에이전트 '코라(Cora)'를 공개하고 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:47",
+   "url": "https://zdnet.co.kr/view/?no=20261209064238"
+  },
+  {
+   "id": "c3d96b7edd46",
+   "cat": "IT",
+   "tags": [],
+   "title": "비트코인 개발진, 양자 위협 대응책 공개…거래 승인 방식 다양화",
+   "desc": "[지디넷코리아]비트코인 개발진이 양자컴퓨터 보안 위협 대응 방안을 공개했다. 새로운 전자서명 기술을 도입하고 복수 거래 승인 방식을 지원해 이용자 자산을 보호할 수 있도록 한다는 구상이다.맷 코랄로, 피터 우일레,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:47",
+   "url": "https://zdnet.co.kr/view/?no=20261209093958"
+  },
+  {
+   "id": "e8dabea68f23",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버웹툰, 용산서 포그랜드 팝업 진행",
+   "desc": "[지디넷코리아]네이버웹툰이 인기 웹툰 지식재산권(IP)을 활용한 릴레이 팝업스토어 운영을 마무리하고 다양한 작품의 굿즈를 한곳에서 구매할 수 있는 오프라인 판매 공간을 마련한다. 작품별 팝업스토어를 통해 확인한 팬덤…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:44",
+   "url": "https://zdnet.co.kr/view/?no=20261209094424"
+  },
+  {
+   "id": "1de92256f4af",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"국민배당·K보너스 검토 안해\"…김민석 제안 일축한 박홍근",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 09:44",
+   "url": "https://www.hankyung.com/article/202612098437i"
+  },
+  {
+   "id": "8e20a13dad5c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 \"美, 투자 요구하며 관세 부과...韓에 착취적 정책\" - 이투데이",
+   "desc": "앤디 김 \"美, 투자 요구하며 관세 부과...韓에 착취적 정책\" 이투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 09:43",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZNHJ1QlRkc1hhNGVLeE0tcUNIcndwdkQxYmxSUU1VVTF1dExTUDdJRnpzUjA2aXlid19XN2JXM3g1Yk9BTS0tYXZhSEhaT21XcmFNOQ?oc=5"
+  },
+  {
+   "id": "a44223f6c1b7",
+   "cat": "증권",
+   "tags": [],
+   "title": "자본시장대전환위 \"다올증권 100% 인수 요구?…사실무근\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 09:42",
+   "url": "https://www.hankyung.com/article/2026120984466"
+  },
+  {
+   "id": "7a3a685d36b1",
+   "cat": "IT",
+   "tags": [],
+   "title": "방어회 사면 소금김밥 덤…롯데마트, 홈파티 먹거리 할인",
+   "desc": "[지디넷코리아]롯데마트가 연말 집에서 모임을 준비하는 고객을 겨냥해 식재료와 즉석조리식품 할인에 나선다. 방어회에 소금김밥을 함께 제공하고 크리스마스에 맞춰 받아볼 수 있는 홈파티 메뉴 예약도 받는다.롯데마트는 오는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:39",
+   "url": "https://zdnet.co.kr/view/?no=20261209092859"
+  },
+  {
+   "id": "40ebac378ea8",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "중국 밖 음극재 수요 늘어도…중국계가 공급 96.7% 차지",
+   "desc": "[지디넷코리아]글로벌 전기차용 배터리 음극재 수요가 중국 밖에서도 빠르게 늘고 있지만, 공급에서는 중국 업체들의 강세가 이어지고 있다.9일 SNE리서치에 따르면 올해 1~10월 글로벌 전기차용 배터리 음극재 적재량은…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:35",
+   "url": "https://zdnet.co.kr/view/?no=20261209093526"
+  },
   {
    "id": "749644d05ac5",
    "cat": "업무",
@@ -33,6 +147,38 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66568"
   },
   {
+   "id": "d9dec932d777",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[개장시황] 엔비디아 닷새째 하락에 반도체 약세…코스피 1%대 하락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 09:33",
+   "url": "https://www.hankyung.com/article/202612098343i"
+  },
+  {
+   "id": "c1f485a15b2e",
+   "cat": "IT",
+   "tags": [],
+   "title": "알파인 리눅스, AI 코드 개발 공식 허용…오픈소스 개발 방식 변화 주목",
+   "desc": "[지디넷코리아]알파인 리눅스가 인공지능(AI)을 활용한 코드 개발을 공식 허용했다. 클라우드와 컨테이너 환경에서 쓰이는 리눅스 배포판이 AI 활용을 공식적인 개발 방식으로 인정하면서 오픈소스 생태계에도 영향을 미칠지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:32",
+   "url": "https://zdnet.co.kr/view/?no=20261209090552"
+  },
+  {
+   "id": "d32720a194dc",
+   "cat": "증권",
+   "tags": [],
+   "title": "사진 보자마자 \"와!\" 탄성…확 달라진 싼타페에 주가도 들썩",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 09:31",
+   "url": "https://www.hankyung.com/article/2026120983536"
+  },
+  {
    "id": "2109198807a8",
    "cat": "IT",
    "tags": [],
@@ -51,6 +197,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-09 09:30",
    "url": "https://www.hankyung.com/article/202612087731i"
+  },
+  {
+   "id": "e86fcd2aaafb",
+   "cat": "IT",
+   "tags": [],
+   "title": "비트코인 흔든 AI…앤트로픽, 암호 해독 제동",
+   "desc": "[지디넷코리아]인공지능(AI)이 비트코인 등 가상자산을 보호하는 암호체계를 무력화할 수 있다는 우려가 확산하자 앤트로픽이 자사 AI 모델을 활용한 암호 해독 연구에 제동을 걸었다.8일(현지시간) 로이터와 테크크런치에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 09:30",
+   "url": "https://zdnet.co.kr/view/?no=20261209070027"
+  },
+  {
+   "id": "22b657a59004",
+   "cat": "IT",
+   "tags": [],
+   "title": "박일수 마스오토 대표 \"자율주행 트레일러 상업 운송 시작…20조 시장 잡겠다”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 09:30",
+   "url": "https://www.hankyung.com/article/202612086631i"
   },
   {
    "id": "055911fbb4c0",
@@ -105,6 +271,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209091524"
   },
   {
+   "id": "0f620e300e72",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성전자, 19조 쏟아붓는 'AI 냉각'…어떤 종목이 뜰까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 09:24",
+   "url": "https://www.hankyung.com/article/202612098267i"
+  },
+  {
    "id": "ddce540507c3",
    "cat": "IT",
    "tags": [],
@@ -125,6 +301,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 09:23",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XblZkZFFKX0NCVEZSb3VDT05JbmNqNGJGcUVrN28xZnhoNm1kc1hnbjE3TC0wVHRVd1dENXh6Tk5PbnByN192R0gyVFZkdnE1S09FdFdCSV9GY3hGajlScEhoVFo5Q1pRZHZHWlpydDU?oc=5"
+  },
+  {
+   "id": "a460e3f5f770",
+   "cat": "IT",
+   "tags": [],
+   "title": "갤럭스 석차옥 대표의 서울대 연구팀, 국제 AI 약물·표적 결합 예측 1위",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 09:23",
+   "url": "https://www.hankyung.com/article/202612098309i"
   },
   {
    "id": "421265efe0f7",
@@ -161,6 +347,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209085536"
   },
   {
+   "id": "7ad72f9b2428",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"연애하면 10만원 줍니다\"…직장인들 '이색 소개팅' 뭐길래",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 09:15",
+   "url": "https://www.hankyung.com/article/202612098236g"
+  },
+  {
    "id": "fa02d424df7b",
    "cat": "사회",
    "tags": [],
@@ -171,6 +367,16 @@
    "url": "https://www.hankyung.com/article/202612098249H"
   },
   {
+   "id": "7ca247181aa5",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 미 반도체 삭풍에 하락 출발…5200선 등락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 09:11",
+   "url": "https://www.hankyung.com/article/2026120982486"
+  },
+  {
    "id": "3269a29961c7",
    "cat": "IT",
    "tags": [],
@@ -179,6 +385,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 09:10",
    "url": "https://zdnet.co.kr/view/?no=20261209085157"
+  },
+  {
+   "id": "2ab8b0c68810",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "NHN, 자회사 페이코 개인정보 유출 소식에 급락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 09:10",
+   "url": "https://www.hankyung.com/article/2026120982826"
   },
   {
    "id": "2ebb32a587a9",
@@ -265,6 +483,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209090035"
   },
   {
+   "id": "56f5ce9c5e75",
+   "cat": "증권",
+   "tags": [],
+   "title": "웨이버스 \"육군 중형표준차량 XR 시뮬레이터 수주\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 08:58",
+   "url": "https://www.hankyung.com/article/2026120982306"
+  },
+  {
    "id": "d5044c96571c",
    "cat": "업무",
    "tags": [
@@ -297,6 +525,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 08:56",
    "url": "https://zdnet.co.kr/view/?no=20261209085601"
+  },
+  {
+   "id": "d743cd6d2325",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG 전직 부사장, 오픈AI 이끈다…정기현 신임 한국대표 선임",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 08:56",
+   "url": "https://www.hankyung.com/article/202612098214g"
+  },
+  {
+   "id": "1924b1983f32",
+   "cat": "IT",
+   "tags": [],
+   "title": "휴온스, 가족친화인증 최고등급 선정 ... 12년 연속 가족친화기업 자격 유지",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 08:55",
+   "url": "https://www.hankyung.com/article/202612098221i"
   },
   {
    "id": "cff09781958a",
@@ -6916,6 +7164,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-08 11:30",
    "url": "https://www.hankyung.com/article/202612085238i"
+  },
+  {
+   "id": "11b2b2f6fb8f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국기업, 中정부-엔비디아 비공개합의로 美수출규제 뚫었다…동남아 AI거점엔 미국 자금 10조원 - 미주중앙일보",
+   "desc": "중국기업, 中정부-엔비디아 비공개합의로 美수출규제 뚫었다…동남아 AI거점엔 미국 자금 10조원 미주중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 11:30",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00WU9Rc3ZrbFVTS1lRZjNDZVI4UlQwTnJ0SFc0NjVfMUlWdTh2a0FRcmhVV0pjRWpmZ1QyanU2YWM4THQycDNFNFVmSkJ4V2RJUzVlbTZNUUxKNDQtdUM2M1d3?oc=5"
   },
   {
    "id": "2c73efdcc9c3",
