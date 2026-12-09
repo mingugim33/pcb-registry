@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 5034,
+ "count": 5038,
  "items": [
+  {
+   "id": "58f0c44ec96b",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"HBM 하이브리드 본딩, 파티클 제어가 최대 난제\"",
+   "desc": "미세 입자(파티클) 제어가 고대역폭메모리(HBM)의 하이브리드 본딩(Hybrid Bonding) 적용을 늦추는 핵심 문제로 부상했다. 당초 HBM4부터 적용할 것으로 예상됐던 하이브리드 본딩이 수율과 생산성 문제로…",
+   "src": "디일렉",
+   "date": "2026-12-09 14:39",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66582"
+  },
   {
    "id": "c997a6b3cb01",
    "cat": "IT",
@@ -41,6 +51,16 @@
    "src": "전자신문",
    "date": "2026-12-09 14:27",
    "url": "https://www.etnews.com/20261209000326"
+  },
+  {
+   "id": "44882f5a0033",
+   "cat": "업무",
+   "tags": [],
+   "title": "‘중국 반도체 규제’ 3법 담은 미 국방수권법…삼성·SK 중국 공장은 예외 - 한겨레",
+   "desc": "‘중국 반도체 규제’ 3법 담은 미 국방수권법…삼성·SK 중국 공장은 예외 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 14:27",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ZG9xSXYtVHFxWDFQTHUyc1lhVXFnWFN3NXpoVmZIV2Fnc1NlS3Y4WFRnLWJqSGdPT1hITktsMWdfOVpqNGlpcnk1MmhyT3I5TDF4eThSNmJBdDJZaUhqNWF2LWNNMGZyc0JMelZVQQ?oc=5"
   },
   {
    "id": "69ed6448c7d8",
@@ -569,6 +589,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261209131002"
   },
   {
+   "id": "bc47da59f6b8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 불확실성에 각국 새 무역 파트너 물색 - 토큰포스트",
+   "desc": "미국 관세 불확실성에 각국 새 무역 파트너 물색 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 13:06",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwTGl0d0FMRVdKRTFrVjcwTE1CVEtYQXdKV3FBenNLRFB4bC1ZZlF3Q1RrQnNRU2lKMjMwN2wycjB0R2ZyREZqZms2LXkwSWhMUTBfYXE5c9IBXEFVX3lxTFBtMG9mRS1mUjA3RlgtUFFqVTdXbHNUNWpXRGpRVVNoV3NlX3lVQmdFTnI4TXNZWHcyeXZrbC1fMjdIR2tDOTQxYTZUSnV1NFVGWVgwT1hpcThPczNH?oc=5"
+  },
+  {
    "id": "5c21fa8b46f2",
    "cat": "업무",
    "tags": [],
@@ -631,6 +663,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 12:46",
    "url": "https://zdnet.co.kr/view/?no=20261209124544"
+  },
+  {
+   "id": "593a577219f3",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'아메리카 쇼크' 시청률 1.9%…미중 AI 패권 경쟁, 중국 로봇 수출통제 임박 - 톱스타뉴스",
+   "desc": "'아메리카 쇼크' 시청률 1.9%…미중 AI 패권 경쟁, 중국 로봇 수출통제 임박 톱스타뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 12:37",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vOHp1akpxZEFIYnlyVUlVLXVUYXBwTGlLNUM3UkhfSWtfTGZURDBmNF9iMUhmcE43WEpOeUI3c2tmbGppNmtRZzZsbHNsaEV1ZzU4T0xGZXVNRm1meW1SMEMyRlpFMm05OWgzb2lOajlPQQ?oc=5"
   },
   {
    "id": "9decd0678837",

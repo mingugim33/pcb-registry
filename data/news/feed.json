@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-09 14:38",
+ "updated": "2026-12-09 14:45",
  "count": 4000,
  "items": [
+  {
+   "id": "58f0c44ec96b",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"HBM 하이브리드 본딩, 파티클 제어가 최대 난제\"",
+   "desc": "미세 입자(파티클) 제어가 고대역폭메모리(HBM)의 하이브리드 본딩(Hybrid Bonding) 적용을 늦추는 핵심 문제로 부상했다. 당초 HBM4부터 적용할 것으로 예상됐던 하이브리드 본딩이 수율과 생산성 문제로…",
+   "src": "디일렉",
+   "date": "2026-12-09 14:39",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66582"
+  },
   {
    "id": "c997a6b3cb01",
    "cat": "IT",
@@ -41,6 +51,16 @@
    "src": "전자신문",
    "date": "2026-12-09 14:27",
    "url": "https://www.etnews.com/20261209000326"
+  },
+  {
+   "id": "44882f5a0033",
+   "cat": "업무",
+   "tags": [],
+   "title": "‘중국 반도체 규제’ 3법 담은 미 국방수권법…삼성·SK 중국 공장은 예외 - 한겨레",
+   "desc": "‘중국 반도체 규제’ 3법 담은 미 국방수권법…삼성·SK 중국 공장은 예외 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 14:27",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ZG9xSXYtVHFxWDFQTHUyc1lhVXFnWFN3NXpoVmZIV2Fnc1NlS3Y4WFRnLWJqSGdPT1hITktsMWdfOVpqNGlpcnk1MmhyT3I5TDF4eThSNmJBdDJZaUhqNWF2LWNNMGZyc0JMelZVQQ?oc=5"
   },
   {
    "id": "69ed6448c7d8",
@@ -569,6 +589,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261209131002"
   },
   {
+   "id": "bc47da59f6b8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 불확실성에 각국 새 무역 파트너 물색 - 토큰포스트",
+   "desc": "미국 관세 불확실성에 각국 새 무역 파트너 물색 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 13:06",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwTGl0d0FMRVdKRTFrVjcwTE1CVEtYQXdKV3FBenNLRFB4bC1ZZlF3Q1RrQnNRU2lKMjMwN2wycjB0R2ZyREZqZms2LXkwSWhMUTBfYXE5c9IBXEFVX3lxTFBtMG9mRS1mUjA3RlgtUFFqVTdXbHNUNWpXRGpRVVNoV3NlX3lVQmdFTnI4TXNZWHcyeXZrbC1fMjdIR2tDOTQxYTZUSnV1NFVGWVgwT1hpcThPczNH?oc=5"
+  },
+  {
    "id": "5c21fa8b46f2",
    "cat": "업무",
    "tags": [],
@@ -631,6 +663,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 12:46",
    "url": "https://zdnet.co.kr/view/?no=20261209124544"
+  },
+  {
+   "id": "593a577219f3",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'아메리카 쇼크' 시청률 1.9%…미중 AI 패권 경쟁, 중국 로봇 수출통제 임박 - 톱스타뉴스",
+   "desc": "'아메리카 쇼크' 시청률 1.9%…미중 AI 패권 경쟁, 중국 로봇 수출통제 임박 톱스타뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 12:37",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vOHp1akpxZEFIYnlyVUlVLXVUYXBwTGlLNUM3UkhfSWtfTGZURDBmNF9iMUhmcE43WEpOeUI3c2tmbGppNmtRZzZsbHNsaEV1ZzU4T0xGZXVNRm1meW1SMEMyRlpFMm05OWgzb2lOajlPQQ?oc=5"
   },
   {
    "id": "9decd0678837",
@@ -42596,46 +42640,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-03 10:10",
    "url": "https://zdnet.co.kr/view/?no=20261203100955"
-  },
-  {
-   "id": "3b0b7ea9e5bf",
-   "cat": "일반",
-   "tags": [],
-   "title": "전기차 국내생산세액공제 국회 본회의 통과…車업계 “제조기반 유지 기대”",
-   "desc": "국내에서 생산·판매되는 전기차에 세액공제 혜택을 부여하는 조세특례제한법(조특법) 개정안이 국회 본회의를 통과하면서 자동차업계가 일제히 환영 입장을 밝혔다. 3일 국회와 업계에 따르면 국회는 전날 밤 본회의를 열고 전…",
-   "src": "전자신문",
-   "date": "2026-12-03 10:10",
-   "url": "https://www.etnews.com/20261203000107"
-  },
-  {
-   "id": "1d8e64e29d98",
-   "cat": "IT",
-   "tags": [],
-   "title": "안국약품, 중앙대 어준선 연구·장학 기금 수여",
-   "desc": "[지디넷코리아]안국약품은 최근 중앙대학교에서 2026년 2학기 ‘안국 어준선 연구·장학기금’ 수여식을 진행했다고 밝혔다.연구장학기금 수혜자는 중앙대 대학원 의학과 이연재, 정훈교, 김정은 학생 등 3명이며, 총 12…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 10:09",
-   "url": "https://zdnet.co.kr/view/?no=20261203100940"
-  },
-  {
-   "id": "4c5add5ab80a",
-   "cat": "국제",
-   "tags": [],
-   "title": "美 경제 'AI 엔진' 식나…월가 \"내년 성장 둔화, 금리 더 오른다\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-03 10:08",
-   "url": "https://www.hankyung.com/article/2026120365877"
-  },
-  {
-   "id": "2552c11e1be8",
-   "cat": "사회",
-   "tags": [],
-   "title": "출근길 한준호에 쏟아진 질문…'위장전입 의혹'에 입 열었다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 10:08",
-   "url": "https://www.hankyung.com/article/202612036626i"
   }
  ]
 }
