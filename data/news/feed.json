@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-09 19:30",
+ "updated": "2026-12-09 19:45",
  "count": 4000,
  "items": [
+  {
+   "id": "2d7c2dd96033",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"AI 투자사이클 근본동인 유지\"…월가,\"내년 S&P500 17% 오른다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 19:28",
+   "url": "https://www.hankyung.com/article/202612090255i"
+  },
   {
    "id": "528d2363303d",
    "cat": "연예",
@@ -97,6 +107,16 @@
    "src": "디일렉",
    "date": "2026-12-09 18:56",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66617"
+  },
+  {
+   "id": "3351387261e7",
+   "cat": "국제",
+   "tags": [],
+   "title": "'게이 사냥?' 日 중고생 4명, 동성애자 남성 유인해 폭행·강도질",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 18:50",
+   "url": "https://www.hankyung.com/article/2026120902327"
   },
   {
    "id": "14525d3616a1",
@@ -678,7 +698,7 @@
    "id": "11defeab9bdc",
    "cat": "경제",
    "tags": [],
-   "title": "“수출·수입은 경제의 두 날개”…한국수입협회 수입의 날 행사 열어",
+   "title": "\"수출·수입은 경제의 두 날개\"…한국수입협회 수입의 날 행사 열어",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 18:03",
@@ -912,7 +932,7 @@
    "id": "edcc759b08cd",
    "cat": "경제",
    "tags": [],
-   "title": "222조 쏟아붓고도 결국 터졌다…엔화 붕괴 '충격 시나리오'",
+   "title": "'220조' 쏟아붓고도 못 막았다…일본, 19년 만의 '굴욕'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 17:50",
@@ -942,7 +962,7 @@
    "id": "91b7745988b9",
    "cat": "경제",
    "tags": [],
-   "title": "'너 죽으면 나도 죽는다'…전세계 뒤흔들 5000조 '시한폭탄'",
+   "title": "'5200조' 공포 덮쳤다…\"한 곳만 무너져도 끝\" 섬뜩한 경고",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 17:48",
@@ -952,7 +972,7 @@
    "id": "ff812f5a633f",
    "cat": "증권",
    "tags": [],
-   "title": "\"개미·외국인·기관 다 던졌는데\"…코스피 떠받친 큰손 정체",
+   "title": "삼전닉스 '역대급 돈잔치'에…한국 증시 판이 바뀌었다",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-09 17:48",
@@ -1004,7 +1024,7 @@
    "id": "22de895bd775",
    "cat": "경제",
    "tags": [],
-   "title": "[단독] 매각 대신 합병…자산 10위 생보사 탄생하나",
+   "title": "[단독] 매각 대신 합병…자산 27조 국책보험사 생기나",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 17:44",
@@ -1105,6 +1125,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 17:41",
    "url": "https://www.hankyung.com/article/2026120999831"
+  },
+  {
+   "id": "ca2631a9d342",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\" - 연합뉴스",
+   "desc": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 17:41",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91OFJETm5KRm9xc0Znb3BKTkJZcGVadWgxRUVwbUxOWVRHZ05LbHVIRXhFQTZremt0aDdjdk9tWW1rUVNJbHh2dnJCLVAzdmotNlhWcHV1d1YzbFJEUEdUVtIBYEFVX3lxTE91OFJETm5KRm9xc0Znb3BKTkJZcGVadWgxRUVwbUxOWVRHZ05LbHVIRXhFQTZremt0aDdjdk9tWW1rUVNJbHh2dnJCLVAzdmotNlhWcHV1d1YzbFJEUEdUVg?oc=5"
   },
   {
    "id": "c4e12349518e",
@@ -42602,36 +42634,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-03 16:31",
    "url": "https://www.hankyung.com/article/202612037656g"
-  },
-  {
-   "id": "c3b6ee08f93e",
-   "cat": "증권",
-   "tags": [],
-   "title": "민간 자본시장 개혁기구 출범…행동주의·주주환원 방점",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 16:30",
-   "url": "https://www.hankyung.com/article/202612037904i"
-  },
-  {
-   "id": "8ad31a67c7b4",
-   "cat": "IT",
-   "tags": [],
-   "title": "33만 독자의 선택...예스24, '2026 올해의 책' 공개",
-   "desc": "[지디넷코리아]예스24가 '2026 올해의 책' 24권을 공개했다.3일 회사에 따르면, 올해 투표에는 총 32만9746명이 참여해 109만7070표를 기록하며 지난해에 이어 2년 연속 100만표를 돌파했다. 1위는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 16:29",
-   "url": "https://zdnet.co.kr/view/?no=20261203162911"
-  },
-  {
-   "id": "337220588ade",
-   "cat": "증권",
-   "tags": [],
-   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 3일)",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 16:27",
-   "url": "https://www.hankyung.com/article/202612037877i"
   }
  ]
 }
