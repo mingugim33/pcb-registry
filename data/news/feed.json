@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-09 11:00",
+ "updated": "2026-12-09 11:15",
  "count": 4000,
  "items": [
+  {
+   "id": "8e8db4ba2ef7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱 - 주요사항보고서(교환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000069"
+  },
+  {
+   "id": "b475869f3b09",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)프리티 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000074"
+  },
+  {
+   "id": "4492e2ca70d8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 관세 위협에…베트남, 1.2조원 ‘초고층 트럼프타워’ 짓는다 - 한국경제",
+   "desc": "美 관세 위협에…베트남, 1.2조원 ‘초고층 트럼프타워’ 짓는다 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 11:04",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nenhnUzJOcWt2MnRwUWJKeFVrY3VFWk05b0UwZzIydm5PYXF5ZnpiZjVNRy0xbE1pd2cxemxqbjdUUUUzdE9iWHBVQUpROTVibXdmSWNTV1NsQQ?oc=5"
+  },
+  {
+   "id": "c32814d03c00",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 국방수권법 합의안에 대중 반도체 수출통제 3법 모두 담겼다 - 경향신문",
+   "desc": "미 국방수권법 합의안에 대중 반도체 수출통제 3법 모두 담겼다 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 11:02",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByZXJxd0VSRFZtVEVJQnF2TVpUdXliZ1JSOVoyZFhWS2FsTllCeGliWEp4WWlHbjlpUG9jNk1LYVc2eGFwVV9EY1NoT3ZfZGtWNVhoV0lXYktQQQ?oc=5"
+  },
   {
    "id": "9915c1200c09",
    "cat": "IT",
@@ -91,6 +139,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209105119"
   },
   {
+   "id": "1551ed628280",
+   "cat": "업무",
+   "tags": [],
+   "title": "中에 갇힌 반도체 기술유출 제보자…석방 교섭 국정원 간부 숨져",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 10:51",
+   "url": "https://www.hankyung.com/article/2026120986707"
+  },
+  {
    "id": "c4d2b8f04d4d",
    "cat": "IT",
    "tags": [],
@@ -133,6 +191,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209092719"
   },
   {
+   "id": "ec9646baf805",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 경찰, '관급공사 입찰 비리 의혹' 양평군수 압수수색",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 10:47",
+   "url": "https://www.hankyung.com/article/2026120987577"
+  },
+  {
    "id": "0cc8d898e1ee",
    "cat": "IT",
    "tags": [
@@ -143,6 +211,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:46",
    "url": "https://zdnet.co.kr/view/?no=20261209104642"
+  },
+  {
+   "id": "a9ad6824e57d",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 세종 흉기살인 김건학 \"일방적으로 파면 결정돼 화 치밀어\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 10:46",
+   "url": "https://www.hankyung.com/article/2026120987537"
   },
   {
    "id": "7a96a1a77610",
@@ -721,7 +799,7 @@
    "id": "1de92256f4af",
    "cat": "증권",
    "tags": [],
-   "title": "박홍근 장관 \"국민배당·K보너스 검토 안해\"",
+   "title": "\"국민배당·K보너스 검토 안해\"…김민석 제안 일축한 박홍근",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-09 09:44",
@@ -42541,82 +42619,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-03 08:19",
    "url": "https://zdnet.co.kr/view/?no=20261203081917"
-  },
-  {
-   "id": "511444dfd305",
-   "cat": "업무",
-   "tags": [],
-   "title": "전력난에 멈춘 유럽 아연 제련소…中 공급망 장악력 확대",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 08:18",
-   "url": "https://www.hankyung.com/article/202612036153i"
-  },
-  {
-   "id": "cd142d63815c",
-   "cat": "IT",
-   "tags": [],
-   "title": "인벤티지랩, 월 1회 중독 치료제 임상 1상 결과 국제학술지 게재",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-03 08:18",
-   "url": "https://www.hankyung.com/article/202612036162i"
-  },
-  {
-   "id": "dba4d3903703",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"벌금 깎아줄게\"…유튜버에 30만원 받은 경찰, 직무 배제",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 08:18",
-   "url": "https://www.hankyung.com/article/2026120361547"
-  },
-  {
-   "id": "ef639831c13a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "캐나다 \"트럼프 車관세 50% 진지하게 본다\"…G20 담판 주목 - 이데일리",
-   "desc": "캐나다 \"트럼프 車관세 50% 진지하게 본다\"…G20 담판 주목 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 08:17",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSWN6Y0VtSWoxNXFuY3hrN3JRcldGdkUxMkRqOFB3RFhxTHNHWFRWbU1nZG9DWGNvc2xPOWxMaFNQZDlDOHRjaXBzel9makdheUg1RDIwaG9Ed3NORWJxYTNKck5odEZ4NHZfZ3hiTDAzTHJyejFrTHFPMWZuaDUyRg?oc=5"
-  },
-  {
-   "id": "337c65adaf92",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "캐나다 \"트럼프 車관세 50% 진지하게 본다\"…G20 담판 주목 - 마켓인",
-   "desc": "캐나다 \"트럼프 車관세 50% 진지하게 본다\"…G20 담판 주목 마켓인",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 08:17",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qTDBHUHNTWnhySWlITkVKZTB0aVJiUURCZVZObW1pR2pVdFBDODJyd2FLZmt3OUlxN2lwVWs4UHhoSWd5YkwwZVhiVllPNFBwcFh4ODlqVG5lZHlERy1YcVk0SW40YXg1aEs5SWZSLWtsWG8?oc=5"
-  },
-  {
-   "id": "7ee254f285c5",
-   "cat": "업무",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "젠슨 황, 美 의회 12시간 마라톤 청문회…“엔비디아 칩 中 우회 반출 인정”",
-   "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 미국 의회 청문회에 출석해 기존 입장을 선회하고 자사 반도체 일부가 중국으로 우회 반출됐다는 사실을 인정한 것으로 전해졌다. 장장 12시간에 걸쳐 진행된 이번 비공개 청문회에서…",
-   "src": "전자신문",
-   "date": "2026-12-03 08:12",
-   "url": "https://www.etnews.com/20261203000009"
-  },
-  {
-   "id": "72cd0fe10b67",
-   "cat": "경제",
-   "tags": [],
-   "title": "엔비디아 못 사게 막았더니…발등에 불 떨어진 中 베팅한 곳 [이슈+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 08:11",
-   "url": "https://www.hankyung.com/article/202612035906g"
   }
  ]
 }
