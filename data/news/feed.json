@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 00:15",
+ "updated": "2026-12-10 00:30",
  "count": 4000,
  "items": [
   {
@@ -169,6 +169,18 @@
    "src": "디일렉",
    "date": "2026-12-09 22:45",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66628"
+  },
+  {
+   "id": "ad6b70b80443",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AMD 프리마켓 1.79% 하락…미국 대중국 AI 반도체 수출 규제에 긴장 - 제민일보",
+   "desc": "AMD 프리마켓 1.79% 하락…미국 대중국 AI 반도체 수출 규제에 긴장 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 22:38",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVUEp6cWkzalh4QzZXSzlNNnQwU1NXZjRTM3NGM3JUaGtvQmhJTWhGZ19KRFhlRWtneGx6SGo1dlNYZmZ2X1U4alhQazFXWUpIR3RaRDhBSnFsaUxuOEtKOFB4azR3dw?oc=5"
   },
   {
    "id": "e523ff5840c7",
@@ -42637,16 +42649,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-03 17:17",
    "url": "https://zdnet.co.kr/view/?no=20261203171552"
-  },
-  {
-   "id": "800fae755006",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"숨길 게 없다!\" 큰소리치더니…엔비디아 의혹 증언 '비공개' [이상은의 워싱턴나우]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-03 17:17",
-   "url": "https://www.hankyung.com/article/202612038130i"
   }
  ]
 }
