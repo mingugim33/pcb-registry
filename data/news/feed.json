@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 12:30",
+ "updated": "2026-12-09 12:45",
  "count": 4000,
  "items": [
   {
@@ -41,6 +41,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 12:06",
    "url": "https://zdnet.co.kr/view/?no=20261209112817"
+  },
+  {
+   "id": "dde7d8b7238c",
+   "cat": "일반",
+   "tags": [],
+   "title": "경남 주력산업 맞춤형 솔루션으로 디지털 기초체력 높인다",
+   "desc": "인공지능(AI) 기술 발전으로 모든 산업구조가 디지털 기반으로 바뀌는 추세다. 특히 청년 인재 유출 등으로 부침에 직면한 지역에서 디지털 전환(DX)은 더 이상 선택이 아닌 필수다. 과학기술정보통신부와 정보통신산업진…",
+   "src": "전자신문",
+   "date": "2026-12-09 12:05",
+   "url": "https://www.etnews.com/20261209000207"
   },
   {
    "id": "9e803e6fad1a",
@@ -1110,6 +1120,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-09 10:04",
    "url": "https://www.hankyung.com/article/202612098555i"
+  },
+  {
+   "id": "fe00abd57258",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 \"美, 한국에 돈만 요구…투자하라며 관세로 발목 잡아\" - 시애틀코리안데일리",
+   "desc": "앤디 김 \"美, 한국에 돈만 요구…투자하라며 관세로 발목 잡아\" 시애틀코리안데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:03",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwNDhDWDM0aXMzR3hOb3hkRGpQa3ZvMnpaYl90SjRKaTZrRDUweWZPVDRRTnpwTzFzd0szR0E1ZFNrdXJISW9EcVlGNkZ0MFQ5aF9JalhkTkhNWTFtYjhGaFNUVG5BWlZNUDhHMTAzaw?oc=5"
   },
   {
    "id": "e272e74ca62b",
@@ -42618,26 +42640,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-03 09:06",
    "url": "https://www.hankyung.com/article/202612036269H"
-  },
-  {
-   "id": "23323d372c21",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"뭐가 나올까\" 뽑기 열풍…도쿄 디즈니도 전문점 연다",
-   "desc": "[지디넷코리아]일본에서 캡슐에 담긴 장난감을 무작위로 뽑는 ‘캡슐토이’가 인기를 끌면서 도쿄 디즈니리조트도 전문 매장을 연다. 저렴한 가격에 다양한 소품을 수집할 수 있다는 매력에 외국인 관광객 수요까지 더해지며 관…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 09:04",
-   "url": "https://zdnet.co.kr/view/?no=20261203090127"
-  },
-  {
-   "id": "c4dddaccab8a",
-   "cat": "IT",
-   "tags": [],
-   "title": "[김정현의 월드 인사이트]주사 횟수 줄이고 치료 효과 높이고… 망막질환 치료제 시장의 세대교체",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-03 09:01",
-   "url": "https://www.hankyung.com/article/202611308008i"
   }
  ]
 }
