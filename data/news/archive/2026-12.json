@@ -1,7 +1,201 @@
 {
  "month": "2026-12",
- "count": 5213,
+ "count": 5231,
  "items": [
+  {
+   "id": "66ca2a88b3db",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이노진 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900715"
+  },
+  {
+   "id": "f767c9637d45",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)씨티알모빌리티 - 투자유의안내 (관리종목지정 우려 예고)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800679"
+  },
+  {
+   "id": "c2690164ece8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동양 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800702"
+  },
+  {
+   "id": "9c49dacfcba3",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "AI 경영 진단부터 1대1 상담까지… 체육공단, 내년 지원 방향 공개",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-09 17:25",
+   "url": "https://www.hankyung.com/article/202612099939i"
+  },
+  {
+   "id": "788f141f6ab0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)녹십자 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800655"
+  },
+  {
+   "id": "465d68683ccc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비츠로시스 - [기재정정]주요사항보고서(감자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000489"
+  },
+  {
+   "id": "a94c8606db1b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엠젠솔루션 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000487"
+  },
+  {
+   "id": "ce62f1186fe3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔켐 - 주요사항보고서(회생절차개시신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000483"
+  },
+  {
+   "id": "aa548bc3eada",
+   "cat": "업무",
+   "tags": [],
+   "title": "SAP 제품서 10 만점 취약점 2건 발견...인증 없이 데이터 탈취",
+   "desc": "SAP 제품에서 별도의 인증 절차 없이 기업 시스템에 침투해 데이터를 탈취하거나 변조할 수 있는 치명적 보안 취약점이 발견됐다.SAP는 8일(현지 시각) 보안 권고문을 통해 7건의 신규 치명적(Critical) 취약…",
+   "src": "디일렉",
+   "date": "2026-12-09 17:16",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66598"
+  },
+  {
+   "id": "89edd0bb87d2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)드래곤플라이 - 기타시장안내 (상장폐지 관련 이의신청서 접수)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900699"
+  },
+  {
+   "id": "eed0f5a38ad4",
+   "cat": "IT",
+   "tags": [],
+   "title": "실리콘밸리 간 의대 졸업 98년생...'AI 병원' 창업 도전기",
+   "desc": "[지디넷코리아]서울과학고와 연세대 의대를 졸업한 1998년생 청년이 미국 실리콘밸리에서 인공지능(AI)으로 의료 서비스의 문턱을 낮추는 데 도전하고 있다. 첫 사업은 체중관리다. AI가 개인의 건강 상태와 생활습관에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:13",
+   "url": "https://zdnet.co.kr/view/?no=20261209164006"
+  },
+  {
+   "id": "61848ad29ec6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)폴라리스우노 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900656"
+  },
+  {
+   "id": "c240c0ef9d67",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하이퍼코퍼레이션 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000466"
+  },
+  {
+   "id": "8eb8ef0bf8ed",
+   "cat": "IT",
+   "tags": [],
+   "title": "허벌라이프 설문조사 결과: 아태 지역 창업 시장, AI 확산 속에서도 낙관적 전망",
+   "desc": "[지디넷코리아]홍콩, 2026년 12월 9일 /PRNewswire/ -- 건강 웰니스 기업 겸 커뮤니티 허벌라이프(Herbalife)가 12월 7일 아시아태평양 기업가의 회복탄력성 조사(Asia Pacific Ent…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:10",
+   "url": "https://zdnet.co.kr/view/?no=20261209171003"
+  },
+  {
+   "id": "8becd9e3f48e",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"방송 뉴스에 AI 영상 쓰면 송출 내내 화면에 표시해야\"",
+   "desc": "[지디넷코리아]방송사가 뉴스나 시사 프로그램에 실제 촬영물로 오인할 수 있는 AI 영상이나 이미지를 쓰면 해당 장면이 나오는 동안 화면에 AI 생성물임을 표시해야 한다. 사건·사고의 증거자료나 제보자의 일방적 주장을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:09",
+   "url": "https://zdnet.co.kr/view/?no=20261209163107"
+  },
+  {
+   "id": "e89f9bd89851",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KCC건설 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900681"
+  },
+  {
+   "id": "e11794a96904",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)루멘스바이오스 - 합병등종료보고서 (자산양수도)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000481"
+  },
   {
    "id": "3a8252e93c9e",
    "cat": "업무",
@@ -63,6 +257,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-09 17:00",
    "url": "https://www.hankyung.com/article/202612099866i"
+  },
+  {
+   "id": "ff51f338b977",
+   "cat": "IT",
+   "tags": [],
+   "title": "서울·대전 GPU 하나로 묶었다…망고부스트, AI 분산추론 기술 공개",
+   "desc": "[지디넷코리아]망고부스트가 지역별로 분산된 데이터센터 내 그래픽처리장치(GPU)를 하나로 연결해 인공지능(AI) 서비스를 운영하는 네트워크 기술을 선보인다.망고부스트는 인천 송도컨벤시아에서 열리는 '6G 비전 페스트…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 17:00",
+   "url": "https://zdnet.co.kr/view/?no=20261209170042"
   },
   {
    "id": "2c1fa6dba37a",
