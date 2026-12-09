@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 4915,
+ "count": 4932,
  "items": [
+  {
+   "id": "5565aac473a4",
+   "cat": "IT",
+   "tags": [],
+   "title": "고려아연, 이웃사랑 성금 30억원 전달…20년간 누적 427억원",
+   "desc": "[지디넷코리아]고려아연이 20년째 이웃사랑 성금을 기탁하며 취약계층의 생활과 교육·의료 지원을 이어갔다.고려아연은 지난 8일 서울 중구 사랑의열매회관에서 사회복지공동모금회에 성금 30억원을 전달했다고 9일 밝혔다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:28",
+   "url": "https://zdnet.co.kr/view/?no=20261209112823"
+  },
+  {
+   "id": "a2d68aa99ca8",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "비트코인 급락에 전문가들 \"과도한 패닉셀\"…문제는 ‘사토시 시대 물량’",
+   "desc": "[지디넷코리아]인공지능(AI)과 양자컴퓨팅 기술 발전에 따른 암호체계 무력화 우려로 비트코인 가격이 급락한 가운데 전문가들은 실제 기술적 위협에 비해 과도한 패닉셀(공포에 따른 매도)이 발생했다고 진단했다.다만 전문…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:17",
+   "url": "https://zdnet.co.kr/view/?no=20261209110732"
+  },
+  {
+   "id": "4588709293c7",
+   "cat": "IT",
+   "tags": [],
+   "title": "정기원 해수부 과장 \"수산도 AX전환…현장형 인력양성 속도\"",
+   "desc": "[지디넷코리아]\"스마트 수산 인력 양성 목표는 단순한 수료생 배출이 아니다. 현장 중심 교육으로 일자리와 창업 기회까지 연결하려 한다. 커리큘럼도 처음부터 이를 고려해 설계했다.\"정기원 해양수산부 어촌양식정책과장이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:17",
+   "url": "https://zdnet.co.kr/view/?no=20261209102553"
+  },
   {
    "id": "8e8db4ba2ef7",
    "cat": "공시",
@@ -13,6 +45,26 @@
    "src": "DART 공시",
    "date": "2026-12-09 11:15",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000069"
+  },
+  {
+   "id": "4d27c0d0da2d",
+   "cat": "경제",
+   "tags": [],
+   "title": "선배가 후배 CEO를 직접 멘토링하는 '행경 S-AMP' 1기 수료",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 11:14",
+   "url": "https://www.hankyung.com/article/202612098853i"
+  },
+  {
+   "id": "9fd02aa4b811",
+   "cat": "경제",
+   "tags": [],
+   "title": "매출 줄었는데 주가 14%↑…월가가 주목한 홀푸드 도매상 [오기자의 미주ㅊㅊ]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 11:11",
+   "url": "https://www.hankyung.com/article/202612098830i"
   },
   {
    "id": "b475869f3b09",
@@ -27,6 +79,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000074"
   },
   {
+   "id": "d2f5e7f1dcdf",
+   "cat": "IT",
+   "tags": [],
+   "title": "문을 닫은 나라는 반드시 졌다…제도와 지식의 개방성",
+   "desc": "[지디넷코리아]중세 베네치아는 세계에서 가장 부유한 도시 가운데 하나였다. 비결은 '코멘다'라는 계약이었다. 돈 있는 상인이 자본을 대고, 돈은 없지만 배짱 있는 젊은이가 배를 타고 나가 장사한 뒤 이익을 나누는 방…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:08",
+   "url": "https://zdnet.co.kr/view/?no=20261209102121"
+  },
+  {
    "id": "4492e2ca70d8",
    "cat": "업무",
    "tags": [
@@ -39,6 +101,28 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nenhnUzJOcWt2MnRwUWJKeFVrY3VFWk05b0UwZzIydm5PYXF5ZnpiZjVNRy0xbE1pd2cxemxqbjdUUUUzdE9iWHBVQUpROTVibXdmSWNTV1NsQQ?oc=5"
   },
   {
+   "id": "77b0407daf5f",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"뷰티업 공정경쟁 하자\"...무신사, 올리브영에 경고",
+   "desc": "[지디넷코리아]무신사가 CJ올리브영에 뷰티 브랜드 입점 방해 의혹을 제기하며 공식 대응에 나섰다. 오프라인 뷰티 사업을 확대하는 과정에서 일부 브랜드가 입점 협의를 일방적으로 중단하는 사례가 반복되자 CJ올리브영에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:04",
+   "url": "https://zdnet.co.kr/view/?no=20261209103402"
+  },
+  {
+   "id": "e32ffc9fe6b0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 관세 위협에…베트남, 1.2조원 '초고층 트럼프타워' 짓는다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 11:04",
+   "url": "https://www.hankyung.com/article/202612098516i"
+  },
+  {
    "id": "c32814d03c00",
    "cat": "업무",
    "tags": [
@@ -49,6 +133,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 11:02",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByZXJxd0VSRFZtVEVJQnF2TVpUdXliZ1JSOVoyZFhWS2FsTllCeGliWEp4WWlHbjlpUG9jNk1LYVc2eGFwVV9EY1NoT3ZfZGtWNVhoV0lXYktQQQ?oc=5"
+  },
+  {
+   "id": "c862a6bb6958",
+   "cat": "IT",
+   "tags": [],
+   "title": "[최홍석 칼럼] 2026년을 닫으며: 답은 ‘Open Line system(OLS)’에 있다",
+   "desc": "[지디넷코리아]\"신호를 만드는 장비는 세대마다 바뀌지만, 신호를 실어 나르는 OLS는 훨씬 오래 갑니다. 수명이 다른 두 자산을 한 공급사에 묶어 두는 것, 그것이 통신망에서 가장 비싼 선택입니다.\"올해 4월 Ope…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:02",
+   "url": "https://zdnet.co.kr/view/?no=20261209104833"
+  },
+  {
+   "id": "6ab08acfb78d",
+   "cat": "IT",
+   "tags": [],
+   "title": "윈드폴리 ‘입시캐스트’, 2027학년도 정시 합격예측 계산 11만회 넘어",
+   "desc": "[지디넷코리아]윈드폴리의 2027학년도 정시 합격예측 서비스 '입시캐스트' 누적 합격예측 계산이 지난 6일 오전 기준 11만97회를 기록했다. 수능 당일인 지난달 19일 출시 이후 대학 검색 상위 10곳에는 충북대·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 11:01",
+   "url": "https://zdnet.co.kr/view/?no=20261209110102"
   },
   {
    "id": "9915c1200c09",
@@ -303,6 +407,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261209104041"
   },
   {
+   "id": "8f2de370fc0d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 “한국에 투자 요구하며 관세로 발목…美 대한국 정책 착취적” - 세계일보",
+   "desc": "앤디 김 “한국에 투자 요구하며 관세로 발목…美 대한국 정책 착취적” 세계일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:43",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40TlJ0ODI1OGQxbVU5R1BlVzVMdFRJeXdCdnZkX2dVYlZCUmVqRzhIZ3pFa2wtbUpZNnRKLUJGak5kLUpBZjdEbTVoalkweFg2RU1EMjZRYXg3NEQyTTlTVVJOUmNsLTQ3dVJR0gFUQVVfeXFMTzBWWF8tLWFYdjFORGc5S0hfNWVkUTU0SzNVMUZ3RXZhZmFWdExtVnM2Z010RzdjTGdVVHBNLW9mQWNvVG5zMWJQWVhYTTZLX1lOUU5U?oc=5"
+  },
+  {
    "id": "bd2144b3c19c",
    "cat": "사회",
    "tags": [],
@@ -379,6 +495,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209103544"
   },
   {
+   "id": "f3c772bd82b5",
+   "cat": "경제",
+   "tags": [],
+   "title": "'중국산 막자니 공장 못 돌릴 판'…독일·일본도 속 타는 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 10:35",
+   "url": "https://www.hankyung.com/article/202612098660i"
+  },
+  {
    "id": "0fe457579f47",
    "cat": "공시",
    "tags": [
@@ -391,6 +517,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900126"
   },
   {
+   "id": "c593fc136d08",
+   "cat": "경제",
+   "tags": [],
+   "title": "피자·햄버거 배달앱 표시 점검…174곳 영양·알레르기 정보 미흡",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 10:34",
+   "url": "https://www.hankyung.com/article/202612098620g"
+  },
+  {
+   "id": "5bf8818231be",
+   "cat": "경제",
+   "tags": [],
+   "title": "씨엔티테크 벤처스튜디오 1호 뮤지컬 '닥터 두리틀', 한류 수출에 도전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 10:32",
+   "url": "https://www.hankyung.com/article/202612098649i"
+  },
+  {
    "id": "4bca4f3d1d78",
    "cat": "공시",
    "tags": [
@@ -401,6 +547,26 @@
    "src": "DART 공시",
    "date": "2026-12-09 10:31",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900132"
+  },
+  {
+   "id": "482d3fa3e839",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔트로픽의 보안시장 공습…살아남을 보안주는? [박신영의 월가 아나토미]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 10:31",
+   "url": "https://www.hankyung.com/article/202612098035i"
+  },
+  {
+   "id": "cf29acc6d455",
+   "cat": "경제",
+   "tags": [],
+   "title": "200만원어치 사는데 17만원 절약…연말 '특별 할인' 풀린다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 10:30",
+   "url": "https://www.hankyung.com/article/202612098672i"
   },
   {
    "id": "7d4cd0b89911",
@@ -487,6 +653,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:19",
    "url": "https://zdnet.co.kr/view/?no=20261209101352"
+  },
+  {
+   "id": "ee1863dae776",
+   "cat": "국제",
+   "tags": [],
+   "title": "아시안계 배우만 지나치고 포옹?…로다주 또 '인종차별' 논란",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 10:19",
+   "url": "https://www.hankyung.com/article/202612098588H"
   },
   {
    "id": "d0817732a81a",
