@@ -1,7 +1,77 @@
 {
  "month": "2026-12",
- "count": 4951,
+ "count": 4963,
  "items": [
+  {
+   "id": "7423bcbc78d4",
+   "cat": "IT",
+   "tags": [],
+   "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야",
+   "desc": "[지디넷코리아]그래픽처리장치(GPU)를 운영하는 미국 기업의 57%는 보유한 GPU 가동률이 절반 이하인 것으로 나타났다. 그런데도 전체 응답 기업 중 56%는 내년 신규 인공지능(AI) 컴퓨팅 플랫폼 도입을 계획하…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:20",
+   "url": "https://zdnet.co.kr/view/?no=20261209121947"
+  },
+  {
+   "id": "13484b914da9",
+   "cat": "IT",
+   "tags": [],
+   "title": "[신간] AI 시대, 인터넷 패러다임의 전환",
+   "desc": "[지디넷코리아]AI가 사람 대신 정보를 찾고 하루에도 수천 번씩 데이터를 요청한다면, 그 트래픽은 누구의 선택으로 봐야 할까. 사람이 쓰는 것을 전제로 만든 인터넷 규칙을 AI와 6G 시대에 맞춰 다시 따져보는 책이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:11",
+   "url": "https://zdnet.co.kr/view/?no=20261209121151"
+  },
+  {
+   "id": "f13e70bd06d9",
+   "cat": "경제",
+   "tags": [],
+   "title": "한국 노리는 中 빅테크…\"앞으로 스마트폰 꺼낼 일 없어진다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 12:10",
+   "url": "https://www.hankyung.com/article/202612097830i"
+  },
+  {
+   "id": "b48afd2e7126",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI가 판단하고 인간이 책임진다…솔트룩스가 그리는 국방 AI",
+   "desc": "[지디넷코리아]솔트룩스가 군 지휘관의 신속 정확한 의사결정을 지원하기 위한 기술로 '뉴로심볼릭 인공지능(AI)'을 제시했다.대규모 언어모델(LLM)과 온톨로지 기술을 결합해 흩어진 전장 데이터의 맥락을 파악하고 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:06",
+   "url": "https://zdnet.co.kr/view/?no=20261209112817"
+  },
+  {
+   "id": "9e803e6fad1a",
+   "cat": "IT",
+   "tags": [],
+   "title": "넷플릭스, 핑크퐁과 ‘아기상어 키즈 월드’ 게임 출시",
+   "desc": "[지디넷코리아]넷플릭스는 더핑크퐁컴퍼니와 키즈 전용 앱 넷플릭스 놀이터에 ‘아기상어 키즈 월드’ 게임을 선보인다고 9일 밝혔다.아기상어 키즈 월드는 더핑크퐁컴퍼니 대표 놀이학습 앱이다. 2021년 출시 이후 1만20…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:04",
+   "url": "https://zdnet.co.kr/view/?no=20261209114508"
+  },
+  {
+   "id": "df9e52c3b2a0",
+   "cat": "IT",
+   "tags": [],
+   "title": "티빙 \"KBO 중계 이용자 2년 새 42% 증가\"",
+   "desc": "[지디넷코리아]OTT 독점으로 한국프로야구(KBO)를 중계하는 티빙이 야구 중계 특화 기능과 팬 참여 콘텐츠를 강화하며 올해 경기당 평균 이용자 수가 중계 첫해인 2024년보다 42% 늘었다.티빙은 KBO 리그 중계…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:04",
+   "url": "https://zdnet.co.kr/view/?no=20261209113017"
+  },
+  {
+   "id": "b648112cba43",
+   "cat": "IT",
+   "tags": [],
+   "title": "통신 3사, AI 결합한 '6G 통신' 청사진 띄웠다",
+   "desc": "[지디넷코리아]SK텔레콤, KT, LG유플러스 등 이동통신 3사가 지난 8일부터 나흘간 인천 송도컨벤시아에서 열리는 6G 비전 페스트 2026에 참가해 AI와 통신을 결합한 차세대 네트워크 기술을 선보인다.6G 비전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 12:04",
+   "url": "https://zdnet.co.kr/view/?no=20261209110116"
+  },
   {
    "id": "0be3e562ece2",
    "cat": "공시",
@@ -101,6 +171,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209113131"
   },
   {
+   "id": "65fd3c48daa7",
+   "cat": "경제",
+   "tags": [],
+   "title": "무신사 \"올리브영이 뷰티 브랜드 입점 방해\" 주장…내용증명 발송",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 11:31",
+   "url": "https://www.hankyung.com/article/202612098723g"
+  },
+  {
    "id": "2efa1bc5e249",
    "cat": "일반",
    "tags": [],
@@ -119,6 +199,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-09 11:30",
    "url": "https://www.hankyung.com/article/202612098918i"
+  },
+  {
+   "id": "215b89851c28",
+   "cat": "경제",
+   "tags": [],
+   "title": "아마존 당일배송에 창고 합친 도매상…장보기의 숨은 수혜주 [오기자의 미주ㅊㅊ+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 11:30",
+   "url": "https://www.hankyung.com/article/202612098866i"
   },
   {
    "id": "5565aac473a4",
@@ -327,6 +417,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 11:02",
    "url": "https://zdnet.co.kr/view/?no=20261209104833"
+  },
+  {
+   "id": "93c909ff37ff",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 국방수권법 합의안에 대중 반도체 수출통제 3법 모두 담겼다 - 경향신문",
+   "desc": "미 국방수권법 합의안에 대중 반도체 수출통제 3법 모두 담겼다 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 11:02",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zdkNQeUFWY1RpVVp2MDZuSXNTd1ZaaUFqWTFfdjhKQ0toZXV3bVo1d2p0MWdwcDlpbENvNzlqSU1fWTN1Wm5qZDBhdVZyeTVyUnpLendTQUFPalZPd3Vj?oc=5"
   },
   {
    "id": "6ab08acfb78d",
@@ -783,6 +885,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 10:28",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rdV9qNkxpY2Vha19aT1h4cmpZWGdsVHdxY0RTWm9ER0FHZ2U4a2MyWk5NZVJ0U1RlNTJHdXdFUWsybUNUcXRkUW1ncE40X05oVW00WGRHanpQWndjZk04WHU5Skg3aWNxb092YldyaWfSAXRBVV95cUxOaEsycXBXeXFjeUJOcDVzWVRiX0h6dVZUUmlXNzVGNGNrOVRRUUtJMFRmZmdObmh3QXotYmNqVzRuRkdZaWhNdkpZbmhwampOUHhBQmh3dGNnbEF2UVRTRzVxd0hqQVlremJOVVRkdW1CY3VZcQ?oc=5"
+  },
+  {
+   "id": "5395f148e16d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "폴란드 총리 9년 만에 중국 방문…우크라이나 휴전·EU 관세 갈등 해법 모색 - 뉴스워커",
+   "desc": "폴란드 총리 9년 만에 중국 방문…우크라이나 휴전·EU 관세 갈등 해법 모색 뉴스워커",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:28",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oSzJxcFd5cWN5Qk5wNXNZVGJfSHp1VlRSaVc3NUY0Y2s5VFFRS0kwVGZmZ05uaHdBei1iY2pXNG5GR1lpaE12SlluaHBqak5QeEFCaHd0Y2dsQXZRVFNHNXF3SGpBWWt6Yk5VVGR1bUJjdVlx0gF0QVVfeXFMTmhLMnFwV3lxY3lCTnA1c1lUYl9IenVWVFJpVzc1RjRjazlUUVFLSTBUZmZnTm5od0F6LWJjalc0bkZHWWloTXZKWW5ocGpqTlB4QUJod3RjZ2xBdlFUU0c1cXdIakFZa3piTlVUZHVtQmN1WXE?oc=5"
   },
   {
    "id": "ff8c6a84bc37",
@@ -5656,6 +5770,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-08 16:44",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15cmZXSnNyTVpRWWVjNE5IMEpxc0pMRjAyRnIweVVBeUdTdzRmQnhNVGhXeEF2V1c0ZGgtN05Ob3ZVYlM3TldMdmttNmZZeG5icERNMUlMT0w3Xzg2N1V5aFZpMHBxYkli?oc=5"
+  },
+  {
+   "id": "520bb6b13b61",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“용인·호남에 1800조 쏟아 붓는데”…삼성·SK, 트럼프 ‘관세 300%’ 엄포에 대미 투자 부담↑ - CEO스코어데일리",
+   "desc": "“용인·호남에 1800조 쏟아 붓는데”…삼성·SK, 트럼프 ‘관세 300%’ 엄포에 대미 투자 부담↑ CEO스코어데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 16:44",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nU2FZdndRRjVFSUdDVFl6QV9ucjN0T056Ui1lalhTQmFzc1gwQzBGMzBYeE84blFIQUUyVUV6Q2YwMWhJdk9uX2FUdXdwbEtQc3ZkNjJWcEJORU44R01pTWhFTGhDaUgtX3JN?oc=5"
   },
   {
    "id": "bcb549be15d4",
