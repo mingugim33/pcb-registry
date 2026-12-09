@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-10 01:15",
+ "updated": "2026-12-10 01:30",
  "count": 4000,
  "items": [
+  {
+   "id": "d8f1d68ced8e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남이 미국과의 상호 무역 협상을 완료했습니다. - Vietnam.vn",
+   "desc": "베트남이 미국과의 상호 무역 협상을 완료했습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 01:25",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMU0yVlczNEJmMi05Xy0tcFdWakJJYjdQNm00M3JtZ1BoT1JMNUh4S01wVFVXLWNtYnVVYXJXN0R5bU14RndGcW1zR2JpcnZtUG5ZY25oMnVKZEQyTXpra0NvZldCaE45aDJBYmRvZTgyczBUSC1mS21uUk1aYWhiM3pLT2plcHdWb2c?oc=5"
+  },
   {
    "id": "b92c4352ca6e",
    "cat": "사회",
@@ -223,6 +235,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 22:38",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVUEp6cWkzalh4QzZXSzlNNnQwU1NXZjRTM3NGM3JUaGtvQmhJTWhGZ19KRFhlRWtneGx6SGo1dlNYZmZ2X1U4alhQazFXWUpIR3RaRDhBSnFsaUxuOEtKOFB4azR3dw?oc=5"
+  },
+  {
+   "id": "0428cf6918dd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AMD 프리마켓 1.79% 하락…미국 대중국 AI 반도체 수출 규제에 긴장 - 제민일보",
+   "desc": "AMD 프리마켓 1.79% 하락…미국 대중국 AI 반도체 수출 규제에 긴장 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 22:38",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qSV80MnV6S2RLRVNueHdkSU5HR19DN3FGeU9hb2hvUFVuYmJfTVhDVnFaNUxuRlQ4NTJrTmg0bTdMR3JtVDVCQ1FZaWNNaDc2dVR0UnpUajRQTy1yUHEtVkhpc1p5TEU?oc=5"
   },
   {
    "id": "e523ff5840c7",
@@ -925,9 +949,9 @@
   },
   {
    "id": "a630acc7cea5",
-   "cat": "경제",
+   "cat": "업무",
    "tags": [],
-   "title": "'마케팅 AX' 뛰어든 컨설턴트 \"이제 AI로 광고효과 분석\"",
+   "title": "물류 현장 누비던 컨설턴트 \"이제 AI로 광고효과 분석\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 18:33",
@@ -1019,7 +1043,7 @@
    "id": "a8b028fe4530",
    "cat": "경제",
    "tags": [],
-   "title": "포스코, 이웃돕기 성금 100억원 기탁",
+   "title": "포스코, 이웃사랑 성금 100억원 기탁",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 18:24",
@@ -1119,7 +1143,7 @@
    "id": "c9883ce985d9",
    "cat": "경제",
    "tags": [],
-   "title": "작년 태어난 아이, 84세까지 '장수'한다",
+   "title": "작년 태어난 아이, 평균 84세까지 산다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 18:13",
@@ -1873,7 +1897,7 @@
    "id": "ab7a36482808",
    "cat": "경제",
    "tags": [],
-   "title": "농식품 관련 기업 벤처캐피털과 연결",
+   "title": "농식품 관련 기업, 벤처캐피털과 연결",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 17:36",
@@ -1955,7 +1979,7 @@
    "id": "3e34fac2134a",
    "cat": "경제",
    "tags": [],
-   "title": "김한호 \"현장 중심 실용 연구로 한 단계 도약\"",
+   "title": "김한호 명예교수 \"현장 중심 실용 연구로 한 단계 도약\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 17:34",
@@ -42631,28 +42655,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-03 17:20",
    "url": "https://zdnet.co.kr/view/?no=20261203171953"
-  },
-  {
-   "id": "0531b75342b5",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"육아도 이별도, 판다에게 배웠다\"…'송바오'의 두 번째 작별인사",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 17:20",
-   "url": "https://www.hankyung.com/article/2026120381211"
-  },
-  {
-   "id": "833b7d20bd73",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)에스케이바이오팜 - 합병등종료보고서 (자산양수도)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:20",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000463"
   }
  ]
 }
