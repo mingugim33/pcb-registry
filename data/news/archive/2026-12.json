@@ -1,7 +1,103 @@
 {
  "month": "2026-12",
- "count": 5295,
+ "count": 5352,
  "items": [
+  {
+   "id": "3923d1479672",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)와이지-원 - 최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 18:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900729"
+  },
+  {
+   "id": "6b5d92891b40",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)와이지-원 - 최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 18:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900722"
+  },
+  {
+   "id": "a630acc7cea5",
+   "cat": "경제",
+   "tags": [],
+   "title": "'마케팅 AX' 뛰어든 컨설턴트 \"이제 AI로 광고효과 분석\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:33",
+   "url": "https://www.hankyung.com/article/2026120900531"
+  },
+  {
+   "id": "4a4053ddad3c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[이슈] 트럼프, 중간선거 참패에도 '관세 드라이브' G20 정상회의 분수령…美 민주, 관세 철폐 예고 - 폴리뉴스 Polinews",
+   "desc": "[이슈] 트럼프, 중간선거 참패에도 '관세 드라이브' G20 정상회의 분수령…美 민주, 관세 철폐 예고 폴리뉴스 Polinews",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 18:33",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UUFJjWXVPSUVZaXBUeC1ZSkhtTGJHWmR3cHZRTkFfQm8xajdGT0dwRVJIemZWX2xBTG5UZGc4VVZ5OWo4ajhWRmdYbGtCTVJHblZXMy0wYThJdktBR0ZSQWdiTlRSdlZ3dThFUnZR?oc=5"
+  },
+  {
+   "id": "507d6c832c88",
+   "cat": "업무",
+   "tags": [],
+   "title": "KT&G, 3600억원 규모 자사주 소각 완료",
+   "desc": "KT&G가 3600억원 규모의 자사주 매입과 소각을 마쳤다. 내년부터 2030년까지 총 5조원 규모의 주주환원을 실시할 계획이다.KT&G는 지난 1일 자사주 198만주 매입을 마무리하고 8일 전량 소각했다고 9일 밝…",
+   "src": "디일렉",
+   "date": "2026-12-09 18:32",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66606"
+  },
+  {
+   "id": "636f408f1ccf",
+   "cat": "업무",
+   "tags": [],
+   "title": "두산에너빌리티, 체코 원전 기자재 공급망 강화",
+   "desc": "두산에너빌리티가 체코 두코바니 원전 5, 6호기 기자재 공급을 위해 현지 기업과 협력 범위를 확대한다.두산에너빌리티는 9일 체코 원전 기자재 전문기업 스코다JS의 카렐 베드나르 최고경영자(CEO) 등 경영진이 창원…",
+   "src": "디일렉",
+   "date": "2026-12-09 18:32",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66611"
+  },
+  {
+   "id": "570bce3b8a51",
+   "cat": "업무",
+   "tags": [],
+   "title": "KAI, 美 레이더 전문 기업과 미르온 대드론 임무 검증",
+   "desc": "한국항공우주산업(KAI)이 미국 레이더 전문 기업 IMSAR과 국산 소형 무장 헬기 미르온의 대드론 임무 적용 가능성을 검증한다. KAI는 9일 킨텍스에서 열린 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 I…",
+   "src": "디일렉",
+   "date": "2026-12-09 18:32",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66612"
+  },
+  {
+   "id": "00f1e769e570",
+   "cat": "경제",
+   "tags": [],
+   "title": "HD현대·SK, 취약층 아동 주거 개선 확대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:32",
+   "url": "https://www.hankyung.com/article/2026120900561"
+  },
+  {
+   "id": "6c1c2f168b31",
+   "cat": "업무",
+   "tags": [],
+   "title": "가온전선, 수주잔고 1조원 육박...1년 새 5배 늘어",
+   "desc": "LS전선 자회사 가온전선의 수주잔고가 약 1조원으로 늘었다. 미국 인공지능(AI) 데이터센터용 전력기기 공급계약을 잇달아 확보하면서 지난해 말(약 2000억원) 대비 5배로 증가했다.가온전선은 미국 자회사 LSCUS…",
+   "src": "디일렉",
+   "date": "2026-12-09 18:31",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66613"
+  },
   {
    "id": "beef5a6b30a7",
    "cat": "IT",
@@ -11,6 +107,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 18:26",
    "url": "https://zdnet.co.kr/view/?no=20261209182427"
+  },
+  {
+   "id": "a8b028fe4530",
+   "cat": "경제",
+   "tags": [],
+   "title": "포스코, 이웃돕기 성금 100억원 기탁",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:24",
+   "url": "https://www.hankyung.com/article/2026120900571"
+  },
+  {
+   "id": "185d567b6920",
+   "cat": "경제",
+   "tags": [],
+   "title": "두산, 육군 21사단에 '사랑의 茶' 전달",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:23",
+   "url": "https://www.hankyung.com/article/2026120900581"
+  },
+  {
+   "id": "04cc11a72c24",
+   "cat": "업무",
+   "tags": [],
+   "title": "문혁수 LG이노텍 사장, 해동기술상 수상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:22",
+   "url": "https://www.hankyung.com/article/2026120900471"
   },
   {
    "id": "bfe556f2064b",
@@ -23,6 +149,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209181725"
   },
   {
+   "id": "0f6c325212d8",
+   "cat": "경제",
+   "tags": [],
+   "title": "부동산 알박기로 100억 '꿀꺽'…개발·정비사업 탈세 딱 걸렸다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:14",
+   "url": "https://www.hankyung.com/article/2026120901111"
+  },
+  {
    "id": "9014b12a4ecb",
    "cat": "IT",
    "tags": [],
@@ -31,6 +167,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-09 18:13",
    "url": "https://www.hankyung.com/article/2026120901151"
+  },
+  {
+   "id": "c9883ce985d9",
+   "cat": "경제",
+   "tags": [],
+   "title": "작년 태어난 아이, 84세까지 '장수'한다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:13",
+   "url": "https://www.hankyung.com/article/2026120901171"
   },
   {
    "id": "10df04e2cd14",
@@ -99,6 +245,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900741"
   },
   {
+   "id": "574d059f072d",
+   "cat": "경제",
+   "tags": [],
+   "title": "'허니버터 팝콘이 왜 여기서 나와?'…캐나다서 반응 터졌다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:06",
+   "url": "https://www.hankyung.com/article/2026120900361"
+  },
+  {
+   "id": "320168193def",
+   "cat": "경제",
+   "tags": [],
+   "title": "디지털 온누리상품권 할인, 10일부터 7%→10% 상향",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:06",
+   "url": "https://www.hankyung.com/article/2026120900401"
+  },
+  {
+   "id": "5c696186be62",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"책 사러 간 거 아니었어?\"…서점에서 불티난 '의외의 제품'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:06",
+   "url": "https://www.hankyung.com/article/2026120900391"
+  },
+  {
    "id": "525c566d0038",
    "cat": "IT",
    "tags": [],
@@ -107,6 +283,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 18:05",
    "url": "https://zdnet.co.kr/view/?no=20261209180310"
+  },
+  {
+   "id": "84ffb5a611ba",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"술 대신 식사만 하시죠\"…직장인 회식 몰린 '뜻밖의 장소'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:05",
+   "url": "https://www.hankyung.com/article/2026120900421"
+  },
+  {
+   "id": "46cfc81d2979",
+   "cat": "경제",
+   "tags": [],
+   "title": "휴머노이드 감속기, 주도권 경쟁 불붙었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:05",
+   "url": "https://www.hankyung.com/article/2026120901001"
   },
   {
    "id": "a77970a708a4",
@@ -141,6 +337,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261209170457"
   },
   {
+   "id": "8fbc580851c3",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"정부가 해도 해도 너무한다\"…기업인들 속 타는 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:04",
+   "url": "https://www.hankyung.com/article/2026120901011"
+  },
+  {
+   "id": "11defeab9bdc",
+   "cat": "경제",
+   "tags": [],
+   "title": "“수출·수입은 경제의 두 날개”…한국수입협회 수입의 날 행사 열어",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:03",
+   "url": "https://www.hankyung.com/article/202612090173i"
+  },
+  {
+   "id": "197ee6525700",
+   "cat": "경제",
+   "tags": [],
+   "title": "한앤코, '엑시트' 가뭄 속 올해 4조 회수",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:03",
+   "url": "https://www.hankyung.com/article/2026120901021"
+  },
+  {
    "id": "bcdbe8682d62",
    "cat": "IT",
    "tags": [],
@@ -169,6 +395,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-09 18:01",
    "url": "https://www.hankyung.com/article/2026120900301"
+  },
+  {
+   "id": "0992c720f0f6",
+   "cat": "경제",
+   "tags": [],
+   "title": "넥쏘, 수소 충전 한번에 1469㎞ 주행…기네스 기록",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 18:01",
+   "url": "https://www.hankyung.com/article/2026120900311"
   },
   {
    "id": "ae76221acf49",
@@ -213,6 +449,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000529"
   },
   {
+   "id": "9458ed25d917",
+   "cat": "경제",
+   "tags": [],
+   "title": "포스코 차기 회장에 전·현직 CEO 출사표",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:59",
+   "url": "https://www.hankyung.com/article/2026120900911"
+  },
+  {
+   "id": "0bfa669fa6f7",
+   "cat": "경제",
+   "tags": [],
+   "title": "'8만원 자동차세 86만원 된다' 발칵…거센 반발 터졌다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:59",
+   "url": "https://www.hankyung.com/article/2026120900961"
+  },
+  {
    "id": "3a2f9308bf92",
    "cat": "IT",
    "tags": [],
@@ -221,6 +477,78 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-09 17:58",
    "url": "https://www.hankyung.com/article/2026120900901"
+  },
+  {
+   "id": "88809b1b6af5",
+   "cat": "경제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김성식 \"예별손보 매각 빨리 끝내야\"…공정위의 OK금융 제재 문제 제기",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:58",
+   "url": "https://www.hankyung.com/article/2026120901081"
+  },
+  {
+   "id": "131f4eeb6af7",
+   "cat": "경제",
+   "tags": [],
+   "title": "SK이노, 인천석화 지분 50% 판다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:58",
+   "url": "https://www.hankyung.com/article/2026120900971"
+  },
+  {
+   "id": "51a82f0e04dd",
+   "cat": "경제",
+   "tags": [],
+   "title": "가온전선, 美에 1억弗 버스덕트 공급",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:57",
+   "url": "https://www.hankyung.com/article/2026120900941"
+  },
+  {
+   "id": "65907bd6bd8c",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"뱅크 아닌 테크기업\"…IT 솔루션 파는 은행들",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:57",
+   "url": "https://www.hankyung.com/article/2026120901061"
+  },
+  {
+   "id": "a2acafe62e28",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] '더 뉴 싼타페' 공개…3년 만에 앞뒤 확 달라졌네",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:57",
+   "url": "https://www.hankyung.com/article/2026120900931"
+  },
+  {
+   "id": "d8e8238a8519",
+   "cat": "경제",
+   "tags": [],
+   "title": "인터넷銀 직원 생산성 시중銀의 1.5배",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:56",
+   "url": "https://www.hankyung.com/article/2026120901071"
+  },
+  {
+   "id": "5eb20ed268c8",
+   "cat": "경제",
+   "tags": [],
+   "title": "신한은행, 생산적 금융액 전년 대비 40% 이상 증가",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:56",
+   "url": "https://www.hankyung.com/article/2026120901091"
   },
   {
    "id": "aaf5db6622f4",
@@ -233,6 +561,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209175522"
   },
   {
+   "id": "eee5c3b90c2c",
+   "cat": "경제",
+   "tags": [],
+   "title": "로템·HD현대·대한항공, 육해공 무인무기 AI동맹",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:55",
+   "url": "https://www.hankyung.com/article/2026120900951"
+  },
+  {
    "id": "1274427a0ed1",
    "cat": "국제",
    "tags": [],
@@ -241,6 +579,86 @@
    "src": "한국경제 국제",
    "date": "2026-12-09 17:50",
    "url": "https://www.hankyung.com/article/2026120900641"
+  },
+  {
+   "id": "edcc759b08cd",
+   "cat": "경제",
+   "tags": [],
+   "title": "222조 쏟아붓고도 결국 터졌다…엔화 붕괴 '충격 시나리오'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:50",
+   "url": "https://www.hankyung.com/article/2026120901351"
+  },
+  {
+   "id": "39ade0b872bd",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"1억대 회원권도 완판\"…3대 가족여행, 럭셔리 리조트로 몰린다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:50",
+   "url": "https://www.hankyung.com/article/202612090139i"
+  },
+  {
+   "id": "f0c7397553ed",
+   "cat": "경제",
+   "tags": [],
+   "title": "빅테크 한 곳만 흔들려도 '도미노 충격'…시험대 오른 AI 순환금융",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:48",
+   "url": "https://www.hankyung.com/article/2026120900751"
+  },
+  {
+   "id": "91b7745988b9",
+   "cat": "경제",
+   "tags": [],
+   "title": "'너 죽으면 나도 죽는다'…전세계 뒤흔들 5000조 '시한폭탄'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:48",
+   "url": "https://www.hankyung.com/article/2026120901331"
+  },
+  {
+   "id": "ff812f5a633f",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"개미·외국인·기관 다 던졌는데\"…코스피 떠받친 큰손 정체",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 17:48",
+   "url": "https://www.hankyung.com/article/2026120999901"
+  },
+  {
+   "id": "9c36351c143c",
+   "cat": "증권",
+   "tags": [],
+   "title": "주가 하락에…CB·우선주 자금조달 비상등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 17:46",
+   "url": "https://www.hankyung.com/article/2026120999871"
+  },
+  {
+   "id": "5ea493d3ff00",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼성, AI인프라 빅딜…북미 빅테크 고객·냉각 기술 한꺼번에 확보",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:45",
+   "url": "https://www.hankyung.com/article/2026120900851"
+  },
+  {
+   "id": "800aab9dac16",
+   "cat": "경제",
+   "tags": [],
+   "title": "계열사 역량 결집…'19조' 쏟아붓는 삼성의 '파격 프로젝트'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:45",
+   "url": "https://www.hankyung.com/article/2026120901371"
   },
   {
    "id": "56c711b0fd13",
@@ -255,6 +673,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900753"
   },
   {
+   "id": "22de895bd775",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 매각 대신 합병…자산 10위 생보사 탄생하나",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:44",
+   "url": "https://www.hankyung.com/article/2026120901041"
+  },
+  {
+   "id": "feb35118b98d",
+   "cat": "증권",
+   "tags": [],
+   "title": "[단독] 국책銀 보험 자회사 IBK연금·KDB생명 합친다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 17:44",
+   "url": "https://www.hankyung.com/article/2026120901381"
+  },
+  {
    "id": "23be9cd86112",
    "cat": "공시",
    "tags": [
@@ -267,6 +705,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000510"
   },
   {
+   "id": "7e5ae92a282e",
+   "cat": "경제",
+   "tags": [],
+   "title": "공정위 \"증권사 퇴직연금 수익률 담합 조사\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:43",
+   "url": "https://www.hankyung.com/article/2026120999841"
+  },
+  {
    "id": "0f5cd63c6741",
    "cat": "IT",
    "tags": [],
@@ -275,6 +723,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 17:42",
    "url": "https://zdnet.co.kr/view/?no=20261209174227"
+  },
+  {
+   "id": "363d6e3feb64",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성SDS·케이엔솔·GST…AI 냉각 인프라주 들썩",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 17:42",
+   "url": "https://www.hankyung.com/article/2026120999891"
   },
   {
    "id": "fcd1c84f28af",
@@ -301,6 +759,16 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMSEotMThrWXlnaEZPRXdONGNYZ1hCNHB5MjhZcTAxeFhTeWYwZnl5MmRBdEhfLVJOc201TjNqN0JTSi1JR0pHX2dtS3lVbmd2VEx3WmtpM1lVV0HSAWBBVV95cUxPdThSRE5uSkZvcXNGZ29wSk5CWXBlWnVoMUVFcG1MTllUR2dOS2x1SEV4RUE2a3prdGg3Y3ZPbVlta1FTSWx4dnZyQi1QM3ZqLTZYVnB1dXdWM2xSRFBHVFY?oc=5"
   },
   {
+   "id": "0cd808013bd1",
+   "cat": "증권",
+   "tags": [],
+   "title": "JP모간 \"韓 밸류업주 내년 다시 주목해야\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 17:41",
+   "url": "https://www.hankyung.com/article/2026120999831"
+  },
+  {
    "id": "c4e12349518e",
    "cat": "공시",
    "tags": [
@@ -323,6 +791,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261209174002"
   },
   {
+   "id": "e57d4c942f5b",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼성DX, 공조·로봇·의료기술 '3대 축' 재편",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:40",
+   "url": "https://www.hankyung.com/article/2026120900841"
+  },
+  {
+   "id": "fc051ab1fe0c",
+   "cat": "경제",
+   "tags": [],
+   "title": "한화오션, LNG운반선 10척 3.2조원에 수주…'창사 최대' 단일계약",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:40",
+   "url": "https://www.hankyung.com/article/2026120900861"
+  },
+  {
    "id": "a1e74c822d54",
    "cat": "사회",
    "tags": [],
@@ -333,6 +821,56 @@
    "url": "https://www.hankyung.com/article/202612099973i"
   },
   {
+   "id": "560b7dcbb57c",
+   "cat": "경제",
+   "tags": [],
+   "title": "농식품 투자조합 AI로 분석…\"정부 출자금 비중 과도\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:38",
+   "url": "https://www.hankyung.com/article/2026120900081"
+  },
+  {
+   "id": "fbc94b6ce55c",
+   "cat": "증권",
+   "tags": [],
+   "title": "'약한 고리' 소프트뱅크, 신용위험 17년來 최고",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 17:38",
+   "url": "https://www.hankyung.com/article/2026120900741"
+  },
+  {
+   "id": "ab7a36482808",
+   "cat": "경제",
+   "tags": [],
+   "title": "농식품 관련 기업 벤처캐피털과 연결",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:36",
+   "url": "https://www.hankyung.com/article/2026120900101"
+  },
+  {
+   "id": "cf65efe75b56",
+   "cat": "업무",
+   "tags": [],
+   "title": "韓수출 '엔저 충격' 없다…환율보다 업황이 좌우",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:36",
+   "url": "https://www.hankyung.com/article/2026120900671"
+  },
+  {
+   "id": "a0f1846048e5",
+   "cat": "경제",
+   "tags": [],
+   "title": "빚까지 끌어 돈 풀었는데…'중국만 노났다' 곳곳서 비명",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:36",
+   "url": "https://www.hankyung.com/article/2026120999781"
+  },
+  {
    "id": "da061bc27f7e",
    "cat": "국제",
    "tags": [],
@@ -341,6 +879,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-09 17:35",
    "url": "https://www.hankyung.com/article/2026120999791"
+  },
+  {
+   "id": "856b56b73a87",
+   "cat": "경제",
+   "tags": [],
+   "title": "왜 이 연구가 필요하지?…분석 기법보다 문제의식이 우선",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:35",
+   "url": "https://www.hankyung.com/article/2026120900121"
   },
   {
    "id": "e9326051e633",
@@ -373,6 +921,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-09 17:34",
    "url": "https://www.hankyung.com/article/2026120999751"
+  },
+  {
+   "id": "3e34fac2134a",
+   "cat": "경제",
+   "tags": [],
+   "title": "김한호 \"현장 중심 실용 연구로 한 단계 도약\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:34",
+   "url": "https://www.hankyung.com/article/2026120900131"
+  },
+  {
+   "id": "100e94a95241",
+   "cat": "경제",
+   "tags": [],
+   "title": "'원전 르네상스' 佛, 20기 더 짓는다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:34",
+   "url": "https://www.hankyung.com/article/2026120999771"
   },
   {
    "id": "80e216284a38",
@@ -425,6 +993,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-09 17:31",
    "url": "https://www.hankyung.com/article/2026120999691"
+  },
+  {
+   "id": "62190c45ec65",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"내년은 방어의 해…주식 줄여라\" [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 17:30",
+   "url": "https://www.hankyung.com/article/2026120999601"
   },
   {
    "id": "f767c9637d45",
