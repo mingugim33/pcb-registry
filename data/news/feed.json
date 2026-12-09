@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-10 06:45",
+ "updated": "2026-12-10 07:00",
  "count": 4000,
  "items": [
+  {
+   "id": "d4757b00dc10",
+   "cat": "IT",
+   "tags": [],
+   "title": "HP, AI PC용 도구 'HP IQ' 개선... 주변기기 연동 강화",
+   "desc": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP가 기업용 PC에 탑재되는 로컬 AI 기반 업무 도구 'HP IQ'의 연동 기능을 스마트폰과 복합기 등으로 확대할 예정이다.HP는 9일(현지시간) 미국 워싱턴 주 시애…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 06:36",
+   "url": "https://zdnet.co.kr/view/?no=20261210062537"
+  },
+  {
+   "id": "3e43333447bd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\" - MBC 뉴스",
+   "desc": "미국 국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\" MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 06:33",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOGMzQURNZDY2Y3ptc3dfWVBqekRWMlRtZGk4TVVmNEQxMGd3R2RCaVk0cmlCU0JaUFhKMFFuQktLSWpIeDl4czIyaVVKMmpUM2phY0FjOEVtOWtiSUQzR3lwdFpBZ0pSM1RtSGZQS3p5LWk20gF0QVVfeXFMUDNYVHRkRXhCN1VuNW9jLTFLNXlJNVBJczJMQ0h6RGhVY296c1RWU002QlJTWlpUZEF0SkloQkNxS0ZZeGNVR0hUcG5Md1YzNVk0Y2FQRE5IOFh6ZnRRXzVUMVFBZnZ6RnNmV3ZWblNINWJtUVA?oc=5"
+  },
   {
    "id": "2e7591873464",
    "cat": "국제",
@@ -13,6 +35,16 @@
    "url": "https://www.hankyung.com/article/202612100530i"
   },
   {
+   "id": "153b7a9c430c",
+   "cat": "경제",
+   "tags": [],
+   "title": "'40억 투자했는데 매출은 0원?'…사업도 못 해보고 문 닫았다 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 06:04",
+   "url": "https://www.hankyung.com/article/202612090308i"
+  },
+  {
    "id": "51e2e82fa764",
    "cat": "IT",
    "tags": [],
@@ -21,6 +53,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 06:03",
    "url": "https://zdnet.co.kr/view/?no=20261210055830"
+  },
+  {
+   "id": "f171bfdd15d1",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 뉴욕증시, 매파 연준에도 장 막판 반등…국채금리 5% 하회",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 06:02",
+   "url": "https://www.hankyung.com/article/2026121005247"
   },
   {
    "id": "240fca2fa3e8",
@@ -51,6 +93,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-10 06:00",
    "url": "https://www.hankyung.com/article/202612073695i"
+  },
+  {
+   "id": "3cb6b6204726",
+   "cat": "경제",
+   "tags": [],
+   "title": "6000원 국밥도 안 통했다…40년 맛집 결국 '눈물의 폐업'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 06:00",
+   "url": "https://www.hankyung.com/article/2026120999621"
+  },
+  {
+   "id": "a2ad3b1a4543",
+   "cat": "경제",
+   "tags": [],
+   "title": "'사업 능력부터 키워라?'…올리브영·무신사, 대놓고 맞붙었다 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 06:00",
+   "url": "https://www.hankyung.com/article/202612099457i"
   },
   {
    "id": "4d4904df343e",
@@ -42588,71 +42650,6 @@
    "src": "DART 공시",
    "date": "2026-12-03 17:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900779"
-  },
-  {
-   "id": "b22d5a55963d",
-   "cat": "업무",
-   "tags": [],
-   "title": "두나무 김형년 부회장 사의…\"거센 외풍에 네이버와 딜 완주 못해\"",
-   "desc": "두나무(업비트)의 공동창업자 김형년 부회장이 사의를 표명했다.네이버와 기업결합을 두고 공정거래위원회의 심사가 지연되고, 정부의 디지털자산 거래소 대주주 지분 제한 등으로 합병을 추진하는데 한계를 느낀 것으로 보인다.…",
-   "src": "디일렉",
-   "date": "2026-12-03 17:40",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66339"
-  },
-  {
-   "id": "3d9fc8456910",
-   "cat": "업무",
-   "tags": [],
-   "title": "SKC, ISC 신임 대표에 이상락 전 SK하이닉스 부사장",
-   "desc": "SKC가 반도체 테스트 소켓 투자사 ISC 신임 대표로 이상락 전 SK하이닉스 부사장을 선임했다.SKC는 핵심 사업 경쟁력 강화와 경영 성과 창출을 위해 2027년 조직개편과 정기 임원인사를 진행했다고 3일 밝혔다.…",
-   "src": "디일렉",
-   "date": "2026-12-03 17:39",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66330"
-  },
-  {
-   "id": "eb70dbcbad86",
-   "cat": "IT",
-   "tags": [
-    "신생·주목",
-    "공시"
-   ],
-   "title": "‘롯데 3세’ 신유열, 롯데지주 주식 7억원 어치 추가 매입",
-   "desc": "[지디넷코리아]신동빈 롯데그룹 회장의 장남인 신유열 롯데지주 경영전략실장(사장)이 약 1년 만에 지주사 주식을 추가 매입했다.3일 금융감독원 전자공시시스템에 따르면 신 사장은 2일부터 이틀간 롯데지주 주식 3만 17…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 17:38",
-   "url": "https://zdnet.co.kr/view/?no=20261203173739"
-  },
-  {
-   "id": "0a24e5e06412",
-   "cat": "증권",
-   "tags": [],
-   "title": "수요 조사도 안하고 학교시설 개선에 1조…예산 정해놓고 사업 끼워 맞춘 듯",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 17:38",
-   "url": "https://www.hankyung.com/article/2026120382461"
-  },
-  {
-   "id": "b1fe5d3f54c8",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)태영건설 - 투자판단관련주요경영사항",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:38",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203800763"
-  },
-  {
-   "id": "6a780285f0cd",
-   "cat": "경제",
-   "tags": [],
-   "title": "로봇 546대가 GV90 뚝딱 만든다…현대차의 '2.6조 승부수'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 17:37",
-   "url": "https://www.hankyung.com/article/2026120382381"
   }
  ]
 }

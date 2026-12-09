@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 5500,
+ "count": 5506,
  "items": [
+  {
+   "id": "d4757b00dc10",
+   "cat": "IT",
+   "tags": [],
+   "title": "HP, AI PC용 도구 'HP IQ' 개선... 주변기기 연동 강화",
+   "desc": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP가 기업용 PC에 탑재되는 로컬 AI 기반 업무 도구 'HP IQ'의 연동 기능을 스마트폰과 복합기 등으로 확대할 예정이다.HP는 9일(현지시간) 미국 워싱턴 주 시애…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 06:36",
+   "url": "https://zdnet.co.kr/view/?no=20261210062537"
+  },
+  {
+   "id": "3e43333447bd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\" - MBC 뉴스",
+   "desc": "미국 국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\" MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 06:33",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOGMzQURNZDY2Y3ptc3dfWVBqekRWMlRtZGk4TVVmNEQxMGd3R2RCaVk0cmlCU0JaUFhKMFFuQktLSWpIeDl4czIyaVVKMmpUM2phY0FjOEVtOWtiSUQzR3lwdFpBZ0pSM1RtSGZQS3p5LWk20gF0QVVfeXFMUDNYVHRkRXhCN1VuNW9jLTFLNXlJNVBJczJMQ0h6RGhVY296c1RWU002QlJTWlpUZEF0SkloQkNxS0ZZeGNVR0hUcG5Md1YzNVk0Y2FQRE5IOFh6ZnRRXzVUMVFBZnZ6RnNmV3ZWblNINWJtUVA?oc=5"
+  },
   {
    "id": "2e7591873464",
    "cat": "국제",
@@ -13,6 +35,16 @@
    "url": "https://www.hankyung.com/article/202612100530i"
   },
   {
+   "id": "153b7a9c430c",
+   "cat": "경제",
+   "tags": [],
+   "title": "'40억 투자했는데 매출은 0원?'…사업도 못 해보고 문 닫았다 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 06:04",
+   "url": "https://www.hankyung.com/article/202612090308i"
+  },
+  {
    "id": "51e2e82fa764",
    "cat": "IT",
    "tags": [],
@@ -21,6 +53,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 06:03",
    "url": "https://zdnet.co.kr/view/?no=20261210055830"
+  },
+  {
+   "id": "f171bfdd15d1",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 뉴욕증시, 매파 연준에도 장 막판 반등…국채금리 5% 하회",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 06:02",
+   "url": "https://www.hankyung.com/article/2026121005247"
   },
   {
    "id": "240fca2fa3e8",
@@ -51,6 +93,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-10 06:00",
    "url": "https://www.hankyung.com/article/202612073695i"
+  },
+  {
+   "id": "3cb6b6204726",
+   "cat": "경제",
+   "tags": [],
+   "title": "6000원 국밥도 안 통했다…40년 맛집 결국 '눈물의 폐업'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 06:00",
+   "url": "https://www.hankyung.com/article/2026120999621"
+  },
+  {
+   "id": "a2ad3b1a4543",
+   "cat": "경제",
+   "tags": [],
+   "title": "'사업 능력부터 키워라?'…올리브영·무신사, 대놓고 맞붙었다 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 06:00",
+   "url": "https://www.hankyung.com/article/202612099457i"
   },
   {
    "id": "4d4904df343e",
