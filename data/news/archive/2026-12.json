@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 5417,
+ "count": 5421,
  "items": [
+  {
+   "id": "ebc02d3df46b",
+   "cat": "IT",
+   "tags": [],
+   "title": "로블록스, 130만 명 쓴 AI 게임 제작 도구 '빌드' 미국 출시",
+   "desc": "[지디넷코리아]로블록스가 문장 입력만으로 게임을 제작하는 AI 도구 '빌드(Build)'를 미국의 이용 자격을 갖춘 전체 이용자에게 순차 제공하기 시작했다. 로블록스는 현지 시각 12월 8일 공식 뉴스룸에서 이 소식…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 21:58",
+   "url": "https://zdnet.co.kr/view/?no=20261209215841"
+  },
+  {
+   "id": "0e14ab8f562d",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "뉴욕타임스, 그록 학습에 기사 무단 사용했다며 스페이스X 고소",
+   "desc": "[지디넷코리아]뉴욕타임스가 AI 챗봇 그록 학습에 기사 수백만 건을 무단으로 복제했다며 일론 머스크의 스페이스X AI 부문 '스페이스X 슈퍼 인텔리전스(SpaceXSI)'를 고소했다. 소장은 현지 시각 12월 7일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 21:57",
+   "url": "https://zdnet.co.kr/view/?no=20261209215753"
+  },
+  {
+   "id": "2024dd916d9a",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[카드뉴스] 10년 뒤 정말 돈이 필요 없어질까요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 10년 뒤면 정말 돈이 필요 없어질까요? 일론 머스크가 '2036년이면 화폐가 사라진다'고 말해서 화제인데요. 로봇과 AI 덕분에 물건이 넘치게 많아지면 사고팔 이유…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 21:56",
+   "url": "https://zdnet.co.kr/view/?no=20261209093120"
+  },
   {
    "id": "5f9ad52f04a6",
    "cat": "IT",
@@ -47,6 +81,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 21:00",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jc3pzX1pXd2lFNDQyLV9NQzRGLTRSM0xPNWtjdkdINGk4cUNoWHFhb3hzTU1UdUpWZDFFUjRKVlUxTjdEUDNxOUZ3?oc=5"
+  },
+  {
+   "id": "5c93ef5fadac",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"커피 한 잔에 명품 에코백\"…비 오는 새벽에도 '오픈런' [박수림의 요즘 여기]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 21:00",
+   "url": "https://www.hankyung.com/article/202612099172g"
   },
   {
    "id": "df07bc8bdee6",
