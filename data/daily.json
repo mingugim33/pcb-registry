@@ -1,92 +1,89 @@
 {
- "date": "2026-12-09",
- "updated": "2026-12-09 07:10",
+ "date": "2026-12-10",
+ "updated": "2026-12-10 06:47",
  "weather": [
   {
    "place": "기흥",
-   "today": "흐리고 비, 낮 최고 8°C(수원 기준), 9~11일 경기남부 강수량 5~30mm",
-   "tomorrow": "흐리고 가끔 비(11일까지 이어짐)",
-   "dust": "좋음(전국 예보)"
+   "today": "흐리고 비(저녁께 그침), 3~7°C(수원 기준)",
+   "tomorrow": "비 그친 뒤 아침 기온 하강(전국 아침 0~7°C, 낮 7~13°C)"
   },
   {
    "place": "아산",
-   "today": "흐리고 비(새벽 소강), 7~8°C",
-   "tomorrow": "흐리고 가끔 비, 5~9°C",
-   "dust": "좋음(전국 예보)"
+   "today": "흐리고 밤까지 약한 비, 3~6/6~10°C(대전·충남 기준)",
+   "tomorrow": "아침 기온 하강(전국 아침 0~7°C, 낮 7~13°C)"
   },
   {
    "place": "천안",
-   "today": "흐리고 비(새벽 소강), 5~7°C",
-   "tomorrow": "흐리고 가끔 비, 5~8°C",
-   "dust": "좋음(전국 예보)"
+   "today": "흐리고 밤까지 약한 비, 4~7°C",
+   "tomorrow": "아침 기온 하강(전국 아침 0~7°C, 낮 7~13°C)"
   }
  ],
  "markets": [
   {
    "name": "원/달러",
-   "value": "1,320.2원",
-   "change": "+0.44%",
-   "asof": "12/8 15:30"
+   "value": "1,319.9원",
+   "change": "-0.02%",
+   "asof": "12/9 15:30"
   },
   {
    "name": "원/100엔",
-   "value": "822.50원",
-   "change": "+0.59%",
-   "asof": "12/8 15:30 매매기준율"
+   "value": "819.05원",
+   "change": "-0.42%",
+   "asof": "12/9 15:30 매매기준율"
   },
   {
    "name": "원/위안",
-   "value": "197.82원",
-   "change": "+0.34%",
-   "asof": "12/8 15:30 매매기준율"
+   "value": "197.72원",
+   "change": "-0.05%",
+   "asof": "12/9 15:30 매매기준율"
   },
   {
    "name": "코스피",
-   "value": "5,328.41",
-   "change": "+2.00%",
-   "asof": "12/8 종가"
+   "value": "5,260.88",
+   "change": "-1.27%",
+   "asof": "12/9 종가"
   },
   {
    "name": "코스닥",
-   "value": "729.53",
-   "change": "+3.15%",
-   "asof": "12/8 종가"
+   "value": "724.63",
+   "change": "-0.67%",
+   "asof": "12/9 종가"
   },
   {
    "name": "나스닥",
-   "value": "24,026.11",
-   "change": "+0.84%",
-   "asof": "12/8 종가(미국)"
+   "value": "24,063.38",
+   "change": "+0.16%",
+   "asof": "12/9 종가(미국)"
   },
   {
    "name": "구리(LME)",
-   "value": "12,200.5달러/톤",
-   "change": "+0.9%",
-   "asof": "12/8 LME 3개월물 장중(10:30 GMT)"
+   "value": "12,191.5달러/톤",
+   "change": "+0.21%",
+   "asof": "12/9 LME 3개월물 장중(03:00 GMT)"
   },
   {
    "name": "주석(LME)",
-   "value": "41,935달러/톤",
-   "change": "+1.9%",
-   "asof": "12/8 LME 장중"
+   "value": "42,200달러/톤",
+   "change": "확인 안 됨",
+   "asof": "12/8 LME 현물 공식정산가"
   },
   {
    "name": "금",
-   "value": "3,783.56달러/온스",
-   "change": "+0.2%",
-   "asof": "12/8 국제 현물(09:33 ET)"
+   "value": "3,726.48달러/온스",
+   "change": "-0.8%",
+   "asof": "12/9 국제 현물(14:17 ET, 연준 발표 후)"
   },
   {
    "name": "은",
-   "value": "45.33달러/온스",
-   "change": "+0.1%",
-   "asof": "12/8 국제 현물"
+   "value": "45.59달러/온스",
+   "change": "+1.39%",
+   "asof": "12/9 국제 현물(08:48 ET)"
   },
   {
    "name": "WTI",
-   "value": "82.29달러/배럴",
-   "change": "+0.9%",
-   "asof": "12/8 정산가"
+   "value": "82.01달러/배럴",
+   "change": "-0.3%",
+   "asof": "12/9 정산가"
   },
   {
    "name": "SCFI",
@@ -115,31 +112,31 @@
  ],
  "indexHistory": {
   "note": "코스피·코스닥 장기 추이(단위 pt). latest=최근 종가, changes=최근 종가의 기간별 등락률, yearEnd=연도별 마지막 거래일 종가(올해는 최근 종가), monthly=최근 12개월 월평균, highLow=2016년 이후 최고·최저 종가. 그날 시세는 markets를 보세요.",
-  "asof": "2026-12-08",
+  "asof": "2026-12-09",
   "latest": {
-   "kospi": 5328.41,
-   "kosdaq": 729.53
+   "kospi": 5260.88,
+   "kosdaq": 724.63
   },
   "changes": {
    "1년": {
-    "base": "2025-12-08",
-    "kospi": "+28.2%",
-    "kosdaq": "-21.4%"
+    "base": "2025-12-09",
+    "kospi": "+27.0%",
+    "kosdaq": "-22.2%"
    },
    "3년": {
     "base": "2023-12-08",
-    "kospi": "+111.6%",
-    "kosdaq": "-12.1%"
+    "kospi": "+108.9%",
+    "kosdaq": "-12.7%"
    },
    "5년": {
-    "base": "2021-12-08",
-    "kospi": "+77.5%",
-    "kosdaq": "-27.5%"
+    "base": "2021-12-09",
+    "kospi": "+73.7%",
+    "kosdaq": "-29.2%"
    },
    "10년": {
-    "base": "2016-12-08",
-    "kospi": "+162.3%",
-    "kosdaq": "+24.8%"
+    "base": "2016-12-09",
+    "kospi": "+159.8%",
+    "kosdaq": "+21.9%"
    }
   },
   "yearEnd": [
@@ -205,9 +202,9 @@
    },
    {
     "year": "2026",
-    "date": "2026-12-08",
-    "kospi": 5328.41,
-    "kosdaq": 729.53
+    "date": "2026-12-09",
+    "kospi": 5260.88,
+    "kosdaq": 724.63
    }
   ],
   "monthly": [
@@ -268,8 +265,8 @@
    },
    {
     "month": "2026-12 (진행 중)",
-    "kospi": 5324.27,
-    "kosdaq": 728.04
+    "kospi": 5315.21,
+    "kosdaq": 727.55
    }
   ],
   "highLow": {
@@ -564,115 +561,123 @@
  "news": [
   {
    "cat": "국제",
-   "title": "美 연준 오늘 금리 결정…0.25%p 인상 유력",
-   "summary": "미 연준이 현지시간 9일 올해 마지막 통화정책회의 결과를 발표한다. CME 페드워치 기준 시장은 0.25%p 인상 가능성을 약 95%로 보고 있다.",
-   "src": "El Fondo",
-   "date": "12/08",
-   "url": "https://www.el-fondo.com/en/news/us-stocks-rebound-as-nasdaq-climbs-067-ahead-of-fed"
+   "title": "美 연준 0.25%p 인상…내년 2회 추가 시사",
+   "summary": "미 연준이 9일(현지시간) 기준금리를 0.25%p 올려 4.00~4.25%로 정했다. 올해 두 번째 인상이며, 점도표상 내년에도 두 차례 추가 인상이 예상됐다.",
+   "src": "디지털타임스",
+   "date": "12/10",
+   "url": "https://www.dt.co.kr/article/12099903"
   },
   {
    "cat": "경제",
-   "title": "코스피 2% 올라 5,328 마감…코스닥 3%↑",
-   "summary": "8일 코스피는 기관 순매수(3,083억 원)에 힘입어 104.47p 오른 5,328.41에 마감했다. 외국인은 1조 원 넘게 팔았고, 코스닥은 3.15% 오른 729.53이었다.",
-   "src": "서울신문",
-   "date": "12/08",
-   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/08/20261208500239"
+   "title": "뉴욕증시 막판 반등…나스닥 0.16%↑",
+   "summary": "연준 발표 직후 3대 지수가 1% 넘게 밀렸다가 장 막판 낙폭을 되돌렸다. 나스닥 24,063.38(+0.16%), S&P500 보합, 다우 -0.01%로 마감했다.",
+   "src": "뉴스핌",
+   "date": "12/10",
+   "url": "https://www.newspim.com/news/view/20261210000024"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "美 반도체지수 3.29% 급등…마이크론 11%↑",
+   "summary": "매파적 연준에도 필라델피아 반도체지수가 3.29% 올랐다. 마이크론이 자사주 매입 기대로 11% 뛰었고, SK하이닉스 ADR도 4.7% 상승했다.",
+   "src": "뉴스1",
+   "date": "12/10",
+   "url": "https://www.news1.kr/world/international-economy/6381852"
   },
   {
    "cat": "경제",
-   "title": "뉴욕증시 기술주 반등…나스닥 0.84%↑",
-   "summary": "8일 뉴욕증시는 다우 0.63%, S&P500 0.48%, 나스닥 0.84% 올라 3대 지수가 모두 상승했다. 반면 필라델피아 반도체지수는 0.65% 내렸다.",
-   "src": "머니투데이방송",
+   "title": "코스피 1.27% 내린 5,260…외국인 1.1조 매도",
+   "summary": "9일 코스피는 FOMC 경계감과 반도체 약세로 5,260.88에 마감했다. 삼성전자 -2.46%, SK하이닉스 -3.23%였고 코스닥은 724.63(-0.67%)이었다.",
+   "src": "뉴스핌",
    "date": "12/09",
-   "url": "https://news.mtn.co.kr/article/2026120906254028626"
+   "url": "https://search.newspim.com/news/view/20261209000862"
   },
   {
-   "cat": "디스플레이·반도체",
-   "title": "中 CXMT HBM3E 양산…삼성·SK 세대교체 가속",
-   "summary": "모건스탠리는 중국 CXMT가 지난달 HBM3E 양산을 시작했고 초기 수율이 40% 안팎이라고 분석했다. 삼성전자·SK하이닉스는 HBM 세대교체 주기를 1년 정도로 줄이며 격차 유지에 나섰다.",
-   "src": "아주경제",
+   "cat": "통상·규제",
+   "title": "美 국방수권법에 대중 반도체 통제 3법 포함",
+   "summary": "미 의회 NDAA 합의안에 대중 반도체·장비 수출통제 법안 3건이 모두 담겼다. 동맹국에 장비 통제 동참을 압박하되 삼성·SK의 기존 중국 공장은 예외로 했다.",
+   "src": "경향신문",
+   "date": "12/09",
+   "url": "https://www.khan.co.kr/article/202612091102001/"
+  },
+  {
+   "cat": "통상·규제",
+   "title": "엔비디아 칩 중국 우회 반출 혐의 기소",
+   "summary": "미국에서 메가스피드 임원이 엔비디아 칩을 중국으로 빼돌린 혐의로 기소됐다. AI 칩 수출 통제 위반 단속이 이어지고 있다.",
+   "src": "BBC",
    "date": "12/08",
-   "url": "https://www.ajunews.com/view/20261208155334200"
+   "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo"
   },
   {
    "cat": "디스플레이·반도체",
-   "title": "HBM 증산 수혜…검사장비 업체 실적 급증",
-   "summary": "HBM 생산 확대로 디아이·유니테스트·엑시콘 등 메모리 검사장비 업체의 3분기 실적이 크게 늘었다. 디아이는 매출 2,177억 원으로 99% 증가했고, 업계는 호조가 내년까지 이어질 것으로 본다.",
+   "title": "삼성·SK 투자에 해외 반도체 기업 국내 투자↑",
+   "summary": "산업부 자료상 반도체 제조 외국인 직접투자 신고액이 2021년 4.6억 달러에서 2024년 13.3억 달러로 늘었다. 삼성전자·SK하이닉스의 올해 1~3분기 시설투자는 88.1조 원이다.",
+   "src": "뉴스핌",
+   "date": "12/10",
+   "url": "https://www.newspim.com/news/view/20261209000850"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "LGD 차량용 슬라이더블 OLED 국무총리상",
+   "summary": "LG디스플레이가 대시보드 안으로 말려 들어가는 차량용 슬라이더블 OLED로 대한민국 기술대상 국무총리상을 받았다. 플라스틱 기판 P-OLED를 썼다.",
    "src": "파이낸셜뉴스",
-   "date": "12/08",
-   "url": "https://www.fnnews.com/news/202612081812585820"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "12월 TV·모니터·노트북 패널값 보합",
-   "summary": "트렌드포스는 12월 TV·모니터·노트북 패널 가격이 전 사이즈에서 보합일 것으로 내다봤다. 노트북은 브랜드 재고 소진이 늦어 내년 초까지 수요가 약할 수 있다고 봤다.",
-   "src": "TrendForce",
-   "date": "12/07",
-   "url": "https://www.trendforce.com/news/2026/12/07/insights-early-december-panel-prices-tv-mnt-nb-prices-hold-steady-nb-demand-may-remain-weak-into-early-2027"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "삼성디스플레이 이주형 부사장 은탑산업훈장",
-   "summary": "2026 코리아테크페스티벌에서 삼성디스플레이 이주형 부사장이 OLED·폴더블 기술 개발 공로로 은탑산업훈장을 받았다. SK하이닉스 조주환 부사장도 HBM 개발 공로로 훈장을 받았다.",
-   "src": "연합뉴스(서플)",
    "date": "12/09",
-   "url": "https://supple.kr/news/cmxf7dgaf13njdgw0dwbwn9dl"
-  },
-  {
-   "cat": "통상·규제",
-   "title": "美 10월 무역적자 1,203억달러…19개월來 최대",
-   "summary": "미 상무부에 따르면 10월 무역적자는 전월보다 15% 늘어 19개월 만에 가장 컸다. AI 데이터센터 투자로 반도체·컴퓨터 부품 수입이 늘어난 것이 주요 원인이다.",
-   "src": "서울경제",
-   "date": "12/09",
-   "url": "https://m.sedaily.com/article/20124417"
-  },
-  {
-   "cat": "통상·규제",
-   "title": "EU, AWS·MS 애저 'DMA 게이트키퍼' 지정",
-   "summary": "EU 집행위원회가 아마존 AWS와 마이크로소프트 애저를 디지털시장법상 게이트키퍼로 처음 지정했다. 두 회사는 6개월 안에 의무를 지켜야 하며, 아마존은 법적 대응을 예고했다.",
-   "src": "Political.org",
-   "date": "12/08",
-   "url": "https://political.org/2026/12/08/eu-designates-amazon-and-microsoft-cloud-services-as-gatekeepers-under-digital-markets-act/"
+   "url": "https://www.fnnews.com/news/202612091456199146"
   },
   {
    "cat": "경제",
-   "title": "원/달러 1,320.2원…5.8원 올라",
-   "summary": "8일 서울 외환시장에서 원/달러 환율은 오후 3시 30분 기준 전 거래일보다 5.8원 오른 1,320.2원을 기록했다.",
-   "src": "아시아경제",
-   "date": "12/08",
-   "url": "https://view.asiae.co.kr/article/2026120815411557797"
+   "title": "원/달러 1,319.9원…0.3원 하락",
+   "summary": "9일 원/달러 환율은 FOMC를 앞두고 0.3원 내린 1,319.9원에 마감했다. 100엔당 819.05원, 위안당 197.72원이었다.",
+   "src": "철강금속신문",
+   "date": "12/09",
+   "url": "https://www.snmnews.com/news/articleView.html?idxno=578533"
   },
   {
    "cat": "경제",
-   "title": "국제유가 중동 공급 우려에 반등…WTI 82달러",
-   "summary": "8일 WTI 1월물은 0.9% 오른 배럴당 82.29달러, 브렌트유는 1.0% 오른 90.75달러에 마감했다. 중동발 공급 차질 우려가 다시 부각됐다.",
-   "src": "이투데이",
+   "title": "WTI 0.3% 내린 82.01달러",
+   "summary": "9일 WTI 1월물은 0.3% 내린 배럴당 82.01달러에 정산됐다. 브렌트유는 1.2% 하락한 89.70달러였다.",
+   "src": "Rigzone(Bloomberg)",
    "date": "12/09",
-   "url": "https://www.etoday.co.kr/news/view/2658497"
+   "url": "https://www.rigzone.com/news/oil_steadies_in_light_trading-09-dec-2026-185277-article"
   },
   {
    "cat": "물류",
-   "title": "호르무즈 피격 유조선, 국내 선사 소유 아냐",
-   "summary": "한국해운협회는 호르무즈 해협에서 드론 공격을 받은 유조선이 장금상선 소유가 아니며 선원도 모두 외국인이라고 밝혔다. 해협 일대 선박 피격이 이어지며 물류 불안은 계속되고 있다.",
-   "src": "아시아경제",
-   "date": "12/08",
-   "url": "https://view.asiae.co.kr/article/2026120818120278198"
+   "title": "해운주 강세…팬오션·HMM 상승",
+   "summary": "9일 장 초반 팬오션(+3.42%), HMM(+2.49%) 등 해운주가 물동량·운임 기대로 올랐다. 컨테이너선에 이어 LNG선 시황 개선 기대도 나왔다.",
+   "src": "핀포인트뉴스",
+   "date": "12/09",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512388"
   },
   {
-   "cat": "경제",
-   "title": "구리값 中 공급 부족에 반등",
-   "summary": "8일 LME 구리 3개월물은 중국 공급 부족과 수입 증가에 0.9% 오른 톤당 1만2,200달러대를 기록했다. 납땜 재료인 주석도 1.9% 올랐다.",
-   "src": "Business Recorder(로이터)",
+   "cat": "국제",
+   "title": "美, 이란 원유 수송망 제재·유조선 나포",
+   "summary": "미 재무부가 8일 이란산 원유 관련 해운망과 유조선 2척을 제재했고, 해안경비대는 북대서양에서 유조선을 나포했다. 호르무즈 봉쇄로 이란 원유 수출이 막히고 있다.",
+   "src": "글로벌이코노믹",
+   "date": "12/09",
+   "url": "https://www.g-enews.com/article/World/2026/12/202612091509205421fda4f5ab74_1"
+  },
+  {
+   "cat": "국제",
+   "title": "중·러, 베이징 회담서 안보 협력 강화",
+   "summary": "중국과 러시아가 베이징 회담에서 안보 분야 협력을 강화하기로 했다.",
+   "src": "Al Jazeera",
    "date": "12/08",
-   "url": "https://www.brecorder.com/news/40452631/copper-claws-back-ground-on-china-supply-squeeze-rising-imports"
+   "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks"
   },
   {
    "cat": "사회",
-   "title": "전국 비·강원 폭설…서울 12월 최장 연속 강수",
-   "summary": "9일 전국에 비가 오고 강원 산지에는 많은 눈이 예보됐다. 서울은 5일부터 이어진 비로 1973년 이후 12월 최장 연속 강수 기록을 넘어설 전망이다.",
-   "src": "서울경제",
-   "date": "12/09",
-   "url": "https://m.sedaily.com/article/20124384"
+   "title": "한은 내년 신입 57명…5년 내 최소",
+   "summary": "한국은행의 2027년 1월 입행 종합기획직 채용 인원이 57명으로 올해보다 24% 줄었다. 필기 경쟁률은 59대 1로 높아졌다.",
+   "src": "이데일리",
+   "date": "12/10",
+   "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01236566645677208"
+  },
+  {
+   "cat": "국제",
+   "title": "WHO \"콩고 동부 에볼라 악화 우려\"",
+   "summary": "세계보건기구가 무력 충돌이 이어지는 콩고민주공화국 동부에서 에볼라 확산이 악화할 수 있다고 경고했다.",
+   "src": "Al Jazeera",
+   "date": "12/08",
+   "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns"
   }
  ]
 }
