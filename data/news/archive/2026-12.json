@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 4837,
+ "count": 4841,
  "items": [
+  {
+   "id": "e272e74ca62b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디티앤씨알오 - 유상증자또는주식관련사채등의청약결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900123"
+  },
   {
    "id": "52807a637e45",
    "cat": "IT",
@@ -11,6 +23,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261207170843"
+  },
+  {
+   "id": "db57a5a52392",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI칩 수출 통제망, 싱가포르 메가스피드 기소로 제3국 우회 허점 드러나 - 유스연합",
+   "desc": "AI칩 수출 통제망, 싱가포르 메가스피드 기소로 제3국 우회 허점 드러나 유스연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:00",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wY0tVV3QxSHZUeTVOeFozMDM5S3N6SUhSRkhBQm9KbmoyWThQX2daenRpUmMxM2hEV19FLUpRLUJ5eUxCR2Nidk9jMk9qS2NwRlAw?oc=5"
   },
   {
    "id": "4777491df426",
@@ -31,6 +55,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 09:49",
    "url": "https://zdnet.co.kr/view/?no=20261209092536"
+  },
+  {
+   "id": "f74670ce2b89",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 “한국에 투자 요구하고 관세 장벽”…트럼프 정책 정면 비판 - 전남일보|진일보",
+   "desc": "앤디 김 “한국에 투자 요구하고 관세 장벽”…트럼프 정책 정면 비판 전남일보|진일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 09:48",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5Y1EwNEVXNkRja2x5b09BcEdRVDRxdVFIT0NYZ1NUbVJ4T08tT2ozSVJ5SUxHY040ZEY1S2tFMmIzT0xTc28tOXRtcU1GQ0I1aXlCNVpqSGlTNGdxOHJLRXU3d004eDc2MkVIQ19Mcw?oc=5"
   },
   {
    "id": "3ef5c636d458",
@@ -1520,6 +1556,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 06:05",
    "url": "https://www.hankyung.com/article/2026120978647"
+  },
+  {
+   "id": "570c0a8b5bd2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 대중국 관세·보복 대응 수단 대폭 강화 - 이코노믹포스트",
+   "desc": "EU, 대중국 관세·보복 대응 수단 대폭 강화 이코노믹포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 06:05",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUjBoUWE4aWJ6d3NuUUxHYi01YWU0cXVmamNDOGZ0T25hcEFqal8yUDN1MzUxUlhJNWFVLTVUcDFoUVdqQUNhRzdPT0wxZw?oc=5"
   },
   {
    "id": "94941f75f761",

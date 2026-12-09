@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-09 10:00",
+ "updated": "2026-12-09 10:09",
  "count": 4000,
  "items": [
+  {
+   "id": "e272e74ca62b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디티앤씨알오 - 유상증자또는주식관련사채등의청약결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 10:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900123"
+  },
   {
    "id": "52807a637e45",
    "cat": "IT",
@@ -11,6 +23,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261207170843"
+  },
+  {
+   "id": "db57a5a52392",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI칩 수출 통제망, 싱가포르 메가스피드 기소로 제3국 우회 허점 드러나 - 유스연합",
+   "desc": "AI칩 수출 통제망, 싱가포르 메가스피드 기소로 제3국 우회 허점 드러나 유스연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 10:00",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wY0tVV3QxSHZUeTVOeFozMDM5S3N6SUhSRkhBQm9KbmoyWThQX2daenRpUmMxM2hEV19FLUpRLUJ5eUxCR2Nidk9jMk9qS2NwRlAw?oc=5"
   },
   {
    "id": "4777491df426",
@@ -31,6 +55,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 09:49",
    "url": "https://zdnet.co.kr/view/?no=20261209092536"
+  },
+  {
+   "id": "f74670ce2b89",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 “한국에 투자 요구하고 관세 장벽”…트럼프 정책 정면 비판 - 전남일보|진일보",
+   "desc": "앤디 김 “한국에 투자 요구하고 관세 장벽”…트럼프 정책 정면 비판 전남일보|진일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 09:48",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5Y1EwNEVXNkRja2x5b09BcEdRVDRxdVFIT0NYZ1NUbVJ4T08tT2ozSVJ5SUxHY040ZEY1S2tFMmIzT0xTc28tOXRtcU1GQ0I1aXlCNVpqSGlTNGdxOHJLRXU3d004eDc2MkVIQ19Mcw?oc=5"
   },
   {
    "id": "3ef5c636d458",
@@ -192,7 +228,7 @@
    "id": "669a6c59276c",
    "cat": "국제",
    "tags": [],
-   "title": "감세하고 보조금 또 풀고…日, 식당에 7% 할인쿠폰 지원",
+   "title": "밥 먹으러 식당 가면 할인?…'외식 쿠폰' 풀겠다는 이 나라",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-09 09:30",
@@ -1522,6 +1558,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 06:05",
    "url": "https://www.hankyung.com/article/2026120978647"
+  },
+  {
+   "id": "570c0a8b5bd2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 대중국 관세·보복 대응 수단 대폭 강화 - 이코노믹포스트",
+   "desc": "EU, 대중국 관세·보복 대응 수단 대폭 강화 이코노믹포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 06:05",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUjBoUWE4aWJ6d3NuUUxHYi01YWU0cXVmamNDOGZ0T25hcEFqal8yUDN1MzUxUlhJNWFVLTVUcDFoUVdqQUNhRzdPT0wxZw?oc=5"
   },
   {
    "id": "94941f75f761",
@@ -42587,48 +42635,6 @@
    "src": "OLED-Info",
    "date": "2026-12-03 00:31",
    "url": "https://www.oled-info.com/apples-ipad-oled-panel-demand-reach-13-million-units-2027-samsung-display"
-  },
-  {
-   "id": "65375a637895",
-   "cat": "업무",
-   "tags": [],
-   "title": "BOE reportedly starts producing OLED panels for Apple's 2027 iPad Air, before receiving Apple's final approval",
-   "desc": "According to a new report from Korea, BOE has started producing 11-inch OLED panels for Apple's next iPad Air, even thou…",
-   "src": "OLED-Info",
-   "date": "2026-12-03 00:31",
-   "url": "https://www.oled-info.com/boe-reportedly-starts-producing-oled-panels-apples-2027-ipad-air-receiving"
-  },
-  {
-   "id": "984bbe3f539d",
-   "cat": "일반",
-   "tags": [],
-   "title": "'사상 최대' 825조원 내년 예산안 국회 통과…정부안보다 4.1조 순증",
-   "desc": "국회가 2일 본회의를 열고 사상 최대인 825조260억원 규모의 내년도 예산안을 의결했다. 국회 심사에서 정부안보다 총지출이 늘어난 것은 2022년도 예산안 이후 5년 만이다. 여야는 최대 쟁점이던 미래대응기금을 신…",
-   "src": "전자신문",
-   "date": "2026-12-03 00:31",
-   "url": "https://www.etnews.com/20261203000002"
-  },
-  {
-   "id": "cf1e12cc29c6",
-   "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "젠슨 황의 입에 달린 AI주 운명...국채금리, 리스크로 재부상[박신영의 개장전 요것만]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 00:16",
-   "url": "https://www.hankyung.com/article/202612025894i"
-  },
-  {
-   "id": "c7caa13ad735",
-   "cat": "업무",
-   "tags": [],
-   "title": "Meta Muse Charm",
-   "desc": "The Meta Muse Charm is a palm-sized, keychain-style device built around Meta's Muse personal AI agent. It sports a 2\" OL…",
-   "src": "OLED-Info",
-   "date": "2026-12-03 00:13",
-   "url": "https://www.oled-info.com/meta-muse-charm"
   }
  ]
 }
