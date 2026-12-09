@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 4932,
+ "count": 4938,
  "items": [
+  {
+   "id": "e0d60ad27b12",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대약품 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800193"
+  },
+  {
+   "id": "2efa1bc5e249",
+   "cat": "일반",
+   "tags": [],
+   "title": "마이클 잭슨 '스릴러' 재킷, 176억원에 낙찰… '문워크' 로퍼는 12억원에",
+   "desc": "'팝의 황제' 마이클 잭슨이 대표곡 '스릴러'(Thriller)의 뮤직비디오에서 착용했던 빨간색 가죽 재킷이 경매에서 약 176억원에 팔렸다. 2011년 경매 당시보다 7배가 넘게 뛴 고액에 판매돼 눈길을 끌고 있다…",
+   "src": "전자신문",
+   "date": "2026-12-09 11:30",
+   "url": "https://www.etnews.com/20261209000129"
+  },
   {
    "id": "5565aac473a4",
    "cat": "IT",
@@ -11,6 +33,42 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 11:28",
    "url": "https://zdnet.co.kr/view/?no=20261209112823"
+  },
+  {
+   "id": "894506007bcb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)신일전자 - [기재정정]주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000099"
+  },
+  {
+   "id": "25d72634ac22",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)미래산업 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800184"
+  },
+  {
+   "id": "607416dcaffe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)파이버프로 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900188"
   },
   {
    "id": "a2d68aa99ca8",
@@ -2263,6 +2321,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 07:18",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tVXk4M09fTTJ2MnRNMkxtbWk2R1RESFZLUjM0NVoyWFNydDZ0N0N4bTd5RVZ4M2FKeTRuZW9VTmNPMThDU0cwVFVvek8yVm04UFJDTDBTT1JhQ2JLNFZ0SERlUGcwZw?oc=5"
+  },
+  {
+   "id": "74d2bbb17535",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "美, AMD·인텔도 中 수출 금지…젠슨 황은 딥시크와 회동 - TradingView",
+   "desc": "美, AMD·인텔도 中 수출 금지…젠슨 황은 딥시크와 회동 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 07:16",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FRVFHWllUNGV6MHF2eGlTeUN2OFBDZm02YUxRYlZFcEFjY2ZQTlNWNnBYTlFER2VaUDRJcFdvNHpWdVVTTFk2NWxLaVB2NGYwSXBOVldPN09YclJUaklpQ0xqYVFjVzg3RkVKV2ZB?oc=5"
   },
   {
    "id": "a639a64252a1",

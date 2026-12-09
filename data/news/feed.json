@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-09 11:30",
+ "updated": "2026-12-09 11:45",
  "count": 4000,
  "items": [
+  {
+   "id": "e0d60ad27b12",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대약품 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800193"
+  },
+  {
+   "id": "2efa1bc5e249",
+   "cat": "일반",
+   "tags": [],
+   "title": "마이클 잭슨 '스릴러' 재킷, 176억원에 낙찰… '문워크' 로퍼는 12억원에",
+   "desc": "'팝의 황제' 마이클 잭슨이 대표곡 '스릴러'(Thriller)의 뮤직비디오에서 착용했던 빨간색 가죽 재킷이 경매에서 약 176억원에 팔렸다. 2011년 경매 당시보다 7배가 넘게 뛴 고액에 판매돼 눈길을 끌고 있다…",
+   "src": "전자신문",
+   "date": "2026-12-09 11:30",
+   "url": "https://www.etnews.com/20261209000129"
+  },
   {
    "id": "5565aac473a4",
    "cat": "IT",
@@ -11,6 +33,42 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 11:28",
    "url": "https://zdnet.co.kr/view/?no=20261209112823"
+  },
+  {
+   "id": "894506007bcb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)신일전자 - [기재정정]주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000099"
+  },
+  {
+   "id": "25d72634ac22",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)미래산업 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800184"
+  },
+  {
+   "id": "607416dcaffe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)파이버프로 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 11:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900188"
   },
   {
    "id": "a2d68aa99ca8",
@@ -975,7 +1033,7 @@
    "id": "1de92256f4af",
    "cat": "증권",
    "tags": [],
-   "title": "\"국민배당·K보너스 검토 안해\"…김민석 제안 일축한 박홍근",
+   "title": "박홍근 장관 \"국민배당·K보너스 검토 안해\"",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-09 09:44",
@@ -1849,7 +1907,7 @@
    "id": "1d861fed1551",
    "cat": "일반",
    "tags": [],
-   "title": "[2보]삼성전자, 美 모덱서스 19조원 인수…역대 최대 M&A",
+   "title": "[2보]삼성전자, 美 모덱서스 인수…19조원 빅딜",
    "desc": "삼성전자가 AI데이터센터 냉각 선도기업이자 상업용 냉난방 공조(HVAC) 전문기업인 미국 '모덱서스 솔루션스'(Modexus Solutions, 이하 모덱서스)를 인수한다. 삼성전자는 9일 임시 이사회를 열어 뉴욕증…",
    "src": "전자신문",
    "date": "2026-12-09 08:12",
@@ -2265,6 +2323,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 07:18",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tVXk4M09fTTJ2MnRNMkxtbWk2R1RESFZLUjM0NVoyWFNydDZ0N0N4bTd5RVZ4M2FKeTRuZW9VTmNPMThDU0cwVFVvek8yVm04UFJDTDBTT1JhQ2JLNFZ0SERlUGcwZw?oc=5"
+  },
+  {
+   "id": "74d2bbb17535",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "美, AMD·인텔도 中 수출 금지…젠슨 황은 딥시크와 회동 - TradingView",
+   "desc": "美, AMD·인텔도 中 수출 금지…젠슨 황은 딥시크와 회동 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 07:16",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FRVFHWllUNGV6MHF2eGlTeUN2OFBDZm02YUxRYlZFcEFjY2ZQTlNWNnBYTlFER2VaUDRJcFdvNHpWdVVTTFk2NWxLaVB2NGYwSXBOVldPN09YclJUaklpQ0xqYVFjVzg3RkVKV2ZB?oc=5"
   },
   {
    "id": "a639a64252a1",
@@ -42556,70 +42626,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-03 08:41",
    "url": "https://www.hankyung.com/article/2026120362236"
-  },
-  {
-   "id": "d753ee90388b",
-   "cat": "IT",
-   "tags": [],
-   "title": "올릭스, RNA 남성형 탈모 치료제 임상 2a상 첫 환자 투약",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-03 08:40",
-   "url": "https://www.hankyung.com/article/202612036217i"
-  },
-  {
-   "id": "fbb09622f48e",
-   "cat": "IT",
-   "tags": [],
-   "title": "엘앤에프, 해외 전환사채 발행 추진…교환사채 상환 재원 확보",
-   "desc": "[지디넷코리아]엘앤에프가 기존 해외 교환사채(EB) 상환 부담에 대응하고 중장기 재무안정성을 강화하기 위해 해외 전환사채(CB) 발행을 추진한다.엘앤에프는 지난 1일 이사회를 열고 이번 해외 CB 발행으로 기존 해외…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 08:39",
-   "url": "https://zdnet.co.kr/view/?no=20261203083927"
-  },
-  {
-   "id": "eb858ffdfeb6",
-   "cat": "업무",
-   "tags": [],
-   "title": "\"테슬라, 인텔 파운드리서 반도체 위탁생산 논의\"",
-   "desc": "[지디넷코리아]인텔이 '테라팹(TeraFab)' 생산 일정 지연에 대비해 테슬라의 AI 반도체를 자사 파운드리에서 위탁생산하는 방안을 논의한 것으로 알려졌다. 미국 IT매체 디인포메이션이 2일(현지시간) 관계자를 인…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 08:39",
-   "url": "https://zdnet.co.kr/view/?no=20261203014508"
-  },
-  {
-   "id": "42f5c5e8601e",
-   "cat": "업무",
-   "tags": [],
-   "title": "[825조 슈퍼예산]기후부 25.2조 확정…반도체 전력·용수 확충, 전기차 43만대 지원",
-   "desc": "내년 기후에너지환경부 예산·기금 총지출이 25조1986억원으로 확정됐다. 올해 본예산보다 3조4405억원(15.8%) 늘었다. 정부는 반도체 등 첨단산업에 필요한 전력·용수 인프라를 확충하고 전기차 재정지원 물량을…",
-   "src": "전자신문",
-   "date": "2026-12-03 08:37",
-   "url": "https://www.etnews.com/20261203000010"
-  },
-  {
-   "id": "105f26a44a82",
-   "cat": "IT",
-   "tags": [
-    "공시"
-   ],
-   "title": "HLB, ESG 공시우수성 인정…2년 연속 '마이클 포터상' 수상",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-03 08:37",
-   "url": "https://www.hankyung.com/article/202612036210i"
-  },
-  {
-   "id": "0c8b8e90fcaa",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "[밤 사이 해외뉴스] 젠슨 황, 美 의회서 12시간 가까이 조사… \"기밀 유출 없었다고 생각\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-03 08:36",
-   "url": "https://www.hankyung.com/article/202612036205i"
   }
  ]
 }
