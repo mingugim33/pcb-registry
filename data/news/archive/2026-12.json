@@ -1,7 +1,87 @@
 {
  "month": "2026-12",
- "count": 5231,
+ "count": 5261,
  "items": [
+  {
+   "id": "56c711b0fd13",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)오브젠 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900753"
+  },
+  {
+   "id": "23be9cd86112",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)링크솔루션 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000510"
+  },
+  {
+   "id": "fcd1c84f28af",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)계룡건설산업 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800730"
+  },
+  {
+   "id": "c4e12349518e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)마음AI - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900747"
+  },
+  {
+   "id": "a1e74c822d54",
+   "cat": "사회",
+   "tags": [],
+   "title": "한진家 장녀의 503억짜리 주식…경매 나왔는데 입찰자 '0명'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 17:39",
+   "url": "https://www.hankyung.com/article/202612099973i"
+  },
+  {
+   "id": "e9326051e633",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)인터엠 - [기재정정]매출액또는손익구조30%(대규모법인은15%)이상변동",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 17:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900723"
+  },
+  {
+   "id": "80e216284a38",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"1조 넘게 증발할 판\" 눈물…한국 기업들 또 '날벼락'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:33",
+   "url": "https://www.hankyung.com/article/2026120999701"
+  },
   {
    "id": "66ca2a88b3db",
    "cat": "공시",
@@ -13,6 +93,26 @@
    "src": "DART 공시",
    "date": "2026-12-09 17:31",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900715"
+  },
+  {
+   "id": "a5b2a9247d68",
+   "cat": "경제",
+   "tags": [],
+   "title": "명목GDP 증가율 47년 만에 최고인데…국민은 지갑 더 닫았다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:31",
+   "url": "https://www.hankyung.com/article/2026120999681"
+  },
+  {
+   "id": "d191b10cad01",
+   "cat": "사회",
+   "tags": [],
+   "title": "내년 취업자 17.8만명↑…4년째 20만명 밑돌 듯",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 17:31",
+   "url": "https://www.hankyung.com/article/2026120999691"
   },
   {
    "id": "f767c9637d45",
@@ -27,6 +127,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800679"
   },
   {
+   "id": "ae4fca146608",
+   "cat": "사회",
+   "tags": [],
+   "title": "K컬처의 힘…韓 출입국자 사상 첫 1억명",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 17:28",
+   "url": "https://www.hankyung.com/article/2026120999631"
+  },
+  {
    "id": "c2690164ece8",
    "cat": "공시",
    "tags": [
@@ -37,6 +147,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 17:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800702"
+  },
+  {
+   "id": "f0c0d9c4c347",
+   "cat": "경제",
+   "tags": [],
+   "title": "중견련 \"AI 시대, 산업 구조 재편으로 글로벌 경쟁력 높여야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:26",
+   "url": "https://www.hankyung.com/article/202612099882i"
   },
   {
    "id": "9c49dacfcba3",
@@ -61,6 +181,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800655"
   },
   {
+   "id": "0926db416c9a",
+   "cat": "경제",
+   "tags": [],
+   "title": "무신사 \"입점 방해 증언 있다\" vs 올리브영 \"일방적 주장\"…반박에 재반박 [종합]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 17:24",
+   "url": "https://www.hankyung.com/article/202612099910g"
+  },
+  {
    "id": "465d68683ccc",
    "cat": "공시",
    "tags": [
@@ -71,6 +201,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 17:23",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000489"
+  },
+  {
+   "id": "c60b663331ee",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '국비 1조' 제2우주센터 건립지 전남광주 고흥 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 17:23",
+   "url": "https://www.hankyung.com/article/2026120999337"
   },
   {
    "id": "a94c8606db1b",
@@ -95,6 +235,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 17:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000483"
+  },
+  {
+   "id": "c7c174848f78",
+   "cat": "사회",
+   "tags": [],
+   "title": "뉴욕 中 요리사 폭행 사망에…RM·닝닝 \"아시안 혐오 멈추라\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 17:20",
+   "url": "https://www.hankyung.com/article/2026120997527"
   },
   {
    "id": "aa548bc3eada",
@@ -161,6 +311,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 17:10",
    "url": "https://zdnet.co.kr/view/?no=20261209171003"
+  },
+  {
+   "id": "bc072296f1a9",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"악귀 물리쳐야\"…여중생 살해한 50대·내연녀 구속 기소",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 17:10",
+   "url": "https://www.hankyung.com/article/202612099886i"
   },
   {
    "id": "8becd9e3f48e",
@@ -269,6 +429,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261209170042"
   },
   {
+   "id": "b7d016a1f37c",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 코스피·코스닥 하락 마감",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 16:59",
+   "url": "https://www.hankyung.com/article/202612099846i"
+  },
+  {
+   "id": "f52e9e80f17f",
+   "cat": "사회",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "호재도 없는데 상한가 직행…주가 끌어올린 황당한 이유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 16:59",
+   "url": "https://www.hankyung.com/article/2026120996607"
+  },
+  {
    "id": "2c1fa6dba37a",
    "cat": "공시",
    "tags": [
@@ -291,6 +473,16 @@
    "url": "https://www.hankyung.com/article/202612099844i"
   },
   {
+   "id": "98e0ed34eb82",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 철도 노사, 오후 3시부터 실무교섭 중…이견 여전",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 16:57",
+   "url": "https://www.hankyung.com/article/2026120998547"
+  },
+  {
    "id": "32fe34507818",
    "cat": "IT",
    "tags": [],
@@ -299,6 +491,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 16:56",
    "url": "https://zdnet.co.kr/view/?no=20261209154812"
+  },
+  {
+   "id": "3e18318cc0fa",
+   "cat": "경제",
+   "tags": [],
+   "title": "HN상조, 중소자영업총연합회와 맞손…소상공인 장례 지원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-09 16:55",
+   "url": "https://www.hankyung.com/article/202612099829i"
   },
   {
    "id": "972d5363f6e7",
@@ -321,6 +523,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 16:53",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900630"
+  },
+  {
+   "id": "72756b185643",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"美로보틱스 청문회 유일 등장\"…현대모비스·그룹주 주가 '불기둥'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 16:52",
+   "url": "https://www.hankyung.com/article/202612099759i"
   },
   {
    "id": "111558ef56a1",
@@ -413,6 +625,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000430"
   },
   {
+   "id": "683ee200a0b5",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"내 청춘이 다 여기에\"…마지막 출근길에 받은 특별한 선물 [영상]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-09 16:45",
+   "url": "https://www.hankyung.com/article/202612099778H"
+  },
+  {
    "id": "e6c1cd13dde2",
    "cat": "IT",
    "tags": [],
@@ -421,6 +643,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 16:44",
    "url": "https://zdnet.co.kr/view/?no=20261209164356"
+  },
+  {
+   "id": "7d9c310c1e3b",
+   "cat": "증권",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "국회가 나서도 두 달째 '검토 중'…피 마르는 샌드박스 스타트업",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 16:44",
+   "url": "https://www.hankyung.com/article/202612099688i"
   },
   {
    "id": "1e301ca2d5f2",
@@ -479,6 +713,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261209163207"
   },
   {
+   "id": "f16aa9d6a3f2",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[마감시황] 반도체 약세에 코스피·코스닥 하락 마감…바이오는 강세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 16:37",
+   "url": "https://www.hankyung.com/article/202612099757i"
+  },
+  {
    "id": "f0f6e1c60fc4",
    "cat": "공시",
    "tags": [
@@ -501,6 +747,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 16:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900608"
+  },
+  {
+   "id": "2b13a6771756",
+   "cat": "일반",
+   "tags": [],
+   "title": "曺탄핵안 발의 후 본회의 보고…국힘, 필리버스터 돌입",
+   "desc": "조희대 대법원장 탄핵소추안이 9일 국회 본회의에 보고됐다. 국민의힘이 대법원장 탄핵 추진에 반발해 본회의에 상정된 모든 안건에 대해 필리버스터(무제한 토론을 통한 합법적 의사진행 방해)에 나서면서 정기국회 마지막 날…",
+   "src": "전자신문",
+   "date": "2026-12-09 16:35",
+   "url": "https://www.etnews.com/20261209000418"
   },
   {
    "id": "87c34543db01",
@@ -885,6 +1141,19 @@
    "url": "https://www.hankyung.com/article/202612099230i"
   },
   {
+   "id": "2f15f362bfcd",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] - 나우뉴스",
+   "desc": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] 나우뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 16:02",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SeVY1Wi11WTNLaGI5aGgzNjhyUTVTMHBodnlhQ21ZeXBJeE1wbHVDa0F1R1pJY2h2YmdnRjNMSTN4X0xXbWUtSDF0RHR1YUxYa21JdEplYUVYdF9wSFl1QlFMTkQ0NTQ3a0F1Wm52eVk?oc=5"
+  },
+  {
    "id": "0d3bab85c1ad",
    "cat": "IT",
    "tags": [],
@@ -1033,6 +1302,16 @@
    "src": "전자신문",
    "date": "2026-12-09 15:52",
    "url": "https://www.etnews.com/20261209000298"
+  },
+  {
+   "id": "c525006351e3",
+   "cat": "일반",
+   "tags": [],
+   "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정",
+   "desc": "공공 정보화 사업에 인공지능(AI) 코딩 에이전트의 개발 생산성을 수치로 측정하는 과업이 처음 반영됐다. 사업자가 AI로 개발 환경을 꾸리고, 개발에 든 인력과 기간, 코드 품질, 비용이 기준에 비해 얼마나 나아졌는…",
+   "src": "전자신문",
+   "date": "2026-12-09 15:52",
+   "url": "https://www.etnews.com/20261209000404"
   },
   {
    "id": "02d4b3cb68f5",
@@ -1843,6 +2122,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261209145746"
   },
   {
+   "id": "e5590c911277",
+   "cat": "일반",
+   "tags": [],
+   "title": "삼성전자, 美 모덱서스 19조원에 인수… 'AI 냉각' 사업에 '통 큰 투자'",
+   "desc": "삼성전자가 미국 인공지능(AI) 데이터센터 냉각 전문기업 모덱서스 솔루션스(모덱서스)를 인수한다. 인수가는 145억달러(약 19조원)으로, 2017년 하만(80억달러) 인수를 넘어서는 삼성전자 역대 최대 규모 인수합…",
+   "src": "전자신문",
+   "date": "2026-12-09 14:56",
+   "url": "https://www.etnews.com/20261209000357"
+  },
+  {
    "id": "11163c05c76f",
    "cat": "IT",
    "tags": [],
@@ -2021,6 +2310,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 14:27",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53ZG9xSXYtVHFxWDFQTHUyc1lhVXFnWFN3NXpoVmZIV2Fnc1NlS3Y4WFRnLWJqSGdPT1hITktsMWdfOVpqNGlpcnk1MmhyT3I5TDF4eThSNmJBdDJZaUhqNWF2LWNNMGZyc0JMelZVQQ?oc=5"
+  },
+  {
+   "id": "1f8cab6953fa",
+   "cat": "일반",
+   "tags": [],
+   "title": "벤처기업협회, 연기금 벤처투자 확대 환영…연 40조원 시장 기반 기대",
+   "desc": "벤처기업협회가 연기금 등 법정기금의 벤처투자 참여를 확대하는 정부 방안을 환영한다고 밝혔다. 협회는 연기금이 장기 자금을 공급하면 투자시장이 위축돼도 벤처기업이 연구개발과 사업화를 이어가고, 성장 단계에 맞춰 후속…",
+   "src": "전자신문",
+   "date": "2026-12-09 14:26",
+   "url": "https://www.etnews.com/20261209000323"
   },
   {
    "id": "69ed6448c7d8",
@@ -2465,6 +2764,16 @@
    "url": "https://www.hankyung.com/article/202612099136g"
   },
   {
+   "id": "e3532e3c2578",
+   "cat": "일반",
+   "tags": [],
+   "title": "네이버, AI 시대 '발품 콘텐츠' 가치 높인다…창작자 지원 '메이트' 6개월 연장",
+   "desc": "네이버가 인공지능(AI)으로 대체하기 어려운 실제 경험과 전문성을 갖춘 창작자 지원에 힘을 쏟는다. 매달 약 13억원을 지원하는 창작자 지원 프로그램 '네이버 메이트'의 베타 운영 기간을 내년 6월까지 연장한다. 창…",
+   "src": "전자신문",
+   "date": "2026-12-09 13:47",
+   "url": "https://www.etnews.com/20261209000262"
+  },
+  {
    "id": "797f190b9d76",
    "cat": "IT",
    "tags": [],
@@ -2503,6 +2812,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-09 13:42",
    "url": "https://www.hankyung.com/article/202612086639i"
+  },
+  {
+   "id": "06410e20c5a6",
+   "cat": "일반",
+   "tags": [],
+   "title": "울산정보산업진흥원, 동남권 'AI 특화 공동훈련센터' 가동",
+   "desc": "울산정보산업진흥원이 동남권 '인공지능(AI) 특화 공동훈련센터' 운영으로 동남권 주력산업 인공지능전환(AX)을 뒷받침한다. 울산정보산업진흥원은 올해 동남권 AI 특화 공동훈련센터 운영 결과, 협약기업 44개(핵심기업…",
+   "src": "전자신문",
+   "date": "2026-12-09 13:42",
+   "url": "https://www.etnews.com/20261209000154"
   },
   {
    "id": "f33a70f4b3a3",
