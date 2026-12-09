@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 06:30",
+ "updated": "2026-12-10 06:45",
  "count": 4000,
  "items": [
   {
@@ -280,6 +280,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 03:40",
    "url": "https://www.hankyung.com/article/202612100448i"
+  },
+  {
+   "id": "9b57de469299",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\" - 연합뉴스",
+   "desc": "美국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 03:22",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82YnVSLWtJcng0cEpETjR0akRRVVFuUS1HVmNjZi1ROVlGcm8tdjhPQjI3eDBDWmJ1cGxKejl1eDlSTkpLWjAxdXo3VEV2ZkR6eTFvUGcxVUQwUFnSAWBBVV95cUxNQjc4bXZoc01vS3RvUEl6ZFk0RGpqSWtZWm1NOHhOTlJ2UUZmSnZxc0FsMjZoUFlyMDQwMW1pbGRSelotUHVVT3VObzA4RUhIa1RhWWpHamhNd1BpQXhKQWo?oc=5"
   },
   {
    "id": "4896187e4c76",
@@ -42641,18 +42653,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-03 17:37",
    "url": "https://www.hankyung.com/article/2026120382381"
-  },
-  {
-   "id": "4f512370995e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)비츠로테크 - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 17:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203900667"
   }
  ]
 }
