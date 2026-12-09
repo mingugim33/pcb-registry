@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 21:30",
+ "updated": "2026-12-09 21:45",
  "count": 4000,
  "items": [
   {
@@ -11,6 +11,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 21:23",
    "url": "https://zdnet.co.kr/view/?no=20261209212354"
+  },
+  {
+   "id": "2f08aa707c15",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "SK하이닉스 '자사주 방파제' 곧 사라진다…“개미들, 누가 주가 받치나”",
+   "desc": "SK하이닉스의 약 20조원 규모 자사주 매입이 당초 계획보다 한 달 이상 앞당겨 종료될 전망이다. 외국인의 대규모 순매도 물량을 흡수하며 국내 증시의 하방을 지지해 온 핵심 매수 주체가 사라질 수 있다는 점에서 투자…",
+   "src": "전자신문",
+   "date": "2026-12-09 21:22",
+   "url": "https://www.etnews.com/20261209000527"
   },
   {
    "id": "63d4414e0007",
@@ -71,6 +83,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66620"
   },
   {
+   "id": "ea4638efdc3d",
+   "cat": "국제",
+   "tags": [],
+   "title": "17년 만에 결국 문 닫는다…유튜브서 친숙한 '이곳'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 20:37",
+   "url": "https://www.hankyung.com/article/2026120901817"
+  },
+  {
    "id": "36a1931d4b0e",
    "cat": "업무",
    "tags": [
@@ -81,6 +103,16 @@
    "src": "디일렉",
    "date": "2026-12-09 20:36",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66618"
+  },
+  {
+   "id": "a2720aff6e86",
+   "cat": "국제",
+   "tags": [],
+   "title": "日 치과서 총격으로 2명 사망…용의자 '한국 국적' 85세 남성",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 20:34",
+   "url": "https://www.hankyung.com/article/2026120903137"
   },
   {
    "id": "3921305faa8a",
@@ -1048,8 +1080,10 @@
   {
    "id": "88809b1b6af5",
    "cat": "경제",
-   "tags": [],
-   "title": "김성식 \"예별손보 매각 빨리 끝내야\"…OK금융 보험업 진출 지연 우려",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김성식 \"예별손보 매각 빨리 끝내야\"…공정위의 OK금융 제재 문제 제기",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 17:58",
@@ -3394,6 +3428,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 15:15",
    "url": "https://zdnet.co.kr/view/?no=20261209132846"
+  },
+  {
+   "id": "b5e7c6faeaed",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "삼성·SK 중국 공장은 피할 듯…美, AI 반도체 수출통제 강화 - 노컷뉴스",
+   "desc": "삼성·SK 중국 공장은 피할 듯…美, AI 반도체 수출통제 강화 노컷뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 15:15",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCam4tQVFHTmpWa3FOMDREV2lSQkw0d3VVYUR6cTdob04tYTMwczUwUWk1Y05DUmduc0VaVVpJVU9jaDhLNnVhcnNxbzJSZ0lOVmc?oc=5"
   },
   {
    "id": "5cad3315a5fc",
@@ -42599,46 +42645,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-03 16:52",
    "url": "https://zdnet.co.kr/view/?no=20261203122457"
-  },
-  {
-   "id": "9096d14c6b68",
-   "cat": "경제",
-   "tags": [],
-   "title": "한국수입협회, 美 가금류수출협회와 맞손",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 16:52",
-   "url": "https://www.hankyung.com/article/202612038029i"
-  },
-  {
-   "id": "64a9fdcc5e6b",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"이젠 김장 안 해요\" 5060마저 돌아서자…'9분 만에 완판'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 16:51",
-   "url": "https://www.hankyung.com/article/202612037402i"
-  },
-  {
-   "id": "8f29b2608e29",
-   "cat": "증권",
-   "tags": [],
-   "title": "정상혁 신한은행장, 증권 대표로…이선훈과 각자대표 체제",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 16:51",
-   "url": "https://www.hankyung.com/article/2026120379756"
-  },
-  {
-   "id": "8997fb6d8275",
-   "cat": "증권",
-   "tags": [],
-   "title": "외인·연기금 '폭풍 매수'에 코스피 불기둥…6000선이 분수령",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 16:51",
-   "url": "https://www.hankyung.com/article/202612037421i"
   }
  ]
 }
