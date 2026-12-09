@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-10 02:30",
+ "updated": "2026-12-10 02:45",
  "count": 4000,
  "items": [
+  {
+   "id": "2cdcb7310105",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"미국 의회에서 '칩 수출 통제' 대중 강경론 득세\" - YTN",
+   "desc": "\"미국 의회에서 '칩 수출 통제' 대중 강경론 득세\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 02:17",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fdlR6ME51aFVvRXg0WnZWV2FsV3RVdFNuMzVpRVpMaExvWmFWcEE1QzFTSm1GT1hnYjFaNFJ5MGlLNVBGdnBzRklCb2ZscTh1a1hnWXhJbFRpb0R1TUE?oc=5"
+  },
   {
    "id": "69bc45667616",
    "cat": "증권",
@@ -11,6 +23,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 02:08",
    "url": "https://www.hankyung.com/article/2026121004396"
+  },
+  {
+   "id": "13d8588abcf1",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG엔솔 글로벌 공장 15곳 모두 재가동",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 02:03",
+   "url": "https://www.hankyung.com/article/2026120903791"
   },
   {
    "id": "3850663832ad",
@@ -1413,7 +1435,7 @@
    "id": "197ee6525700",
    "cat": "경제",
    "tags": [],
-   "title": "한앤코, '엑시트' 가뭄 속 올해 4조 회수",
+   "title": "한앤코, '엑시트 가뭄' 속 올해 4조 회수",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-09 18:03",
@@ -42640,26 +42662,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-03 17:23",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIZk5rdjBPeXR6dFZwQmxVYUg3VW9rMFRFYldsZXk1SHlOWmlRaWNsM1F1S2ZXQVJtd0k2ZklfcU1nMGFnTnBFQkc1ZHpsdXRWQ1JTcG9HZ05HVEhMVTFyWWpVR2w?oc=5"
-  },
-  {
-   "id": "1a268c81aa87",
-   "cat": "IT",
-   "tags": [],
-   "title": "SKT, 따로 돌던 '성장기어' 하나로…통신-AI 묶어 성장 가속",
-   "desc": "[지디넷코리아]SK텔레콤이 통신(MNO)과 AI 사업을 각각 운영하던 양대 사내독립기업(CIC) 체제를 1년 만에 폐지하고, 두 사업을 하나로 묶는 ‘사업총괄’ 체제로 전환한다. 정재헌 CEO가 지난 10월 구성원…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 17:22",
-   "url": "https://zdnet.co.kr/view/?no=20261203171103"
-  },
-  {
-   "id": "866488e3ce65",
-   "cat": "IT",
-   "tags": [],
-   "title": "CJ ENM, 대한민국 인적자원개발 종합대상…2년 연속 수상",
-   "desc": "[지디넷코리아]CJ ENM은 ‘2026 대한민국 인적자원개발 대상’에서 종합대상을 받았다고 3일 밝혔다. 지난해에 이은 2년 연속 수상이다.한국HRD협회가 주관하고 고용노동부가 후원하는 이 상은 인적자원 개발과 교육…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 17:22",
-   "url": "https://zdnet.co.kr/view/?no=20261203172227"
   }
  ]
 }
