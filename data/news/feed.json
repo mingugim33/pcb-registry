@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-09 09:30",
+ "updated": "2026-12-09 09:45",
  "count": 4000,
  "items": [
+  {
+   "id": "749644d05ac5",
+   "cat": "업무",
+   "tags": [],
+   "title": "인피니언, 중대형 전기 상용차용 전력 모듈 출시",
+   "desc": "인피니언이 전기 트럭 등 중대형 전기 상용차의 모터 구동에 사용되는 전력 모듈을 출시했다. 장시간 운행과 진동 등 상용차의 가혹한 운행 환경에 대응할 수 있도록 내구성을 확보했다.인피니언은 8일 전기 상용차의 모터에…",
+   "src": "디일렉",
+   "date": "2026-12-09 09:34",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66546"
+  },
+  {
+   "id": "94f51422ed3d",
+   "cat": "업무",
+   "tags": [],
+   "title": "이주형 삼성디스플레이 부사장, 은탑산업훈장 수상",
+   "desc": "이주형 삼성디스플레이 중소형사업부장(부사장)이 유기발광다이오드(OLED) 기술 개발과 산업 경쟁력 강화에 기여한 공로로 은탑산업훈장을 받았다.삼성디스플레이는 이 부사장이 9일 서울 코엑스에서 열린 '2026 코리아…",
+   "src": "디일렉",
+   "date": "2026-12-09 09:34",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66564"
+  },
+  {
+   "id": "5a15dfc0744e",
+   "cat": "업무",
+   "tags": [],
+   "title": "LGD, 차량용 슬라이더블 OLED로 국무총리상",
+   "desc": "LG디스플레이가 차량용 슬라이더블 유기발광다이오드(OLED)로 대한민국 기술대상 국무총리상을 받았다.LG디스플레이는 9일 차량용 슬라이더블 OLED가 기술 우수성과 상용화 성과, 산업 파급효과 등을 인정받아 대한민국…",
+   "src": "디일렉",
+   "date": "2026-12-09 09:33",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66568"
+  },
   {
    "id": "2109198807a8",
    "cat": "IT",
@@ -11,6 +41,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 09:30",
    "url": "https://zdnet.co.kr/view/?no=20261209091046"
+  },
+  {
+   "id": "669a6c59276c",
+   "cat": "국제",
+   "tags": [],
+   "title": "감세하고 보조금 또 풀고…日, 식당에 7% 할인쿠폰 지원",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-09 09:30",
+   "url": "https://www.hankyung.com/article/202612087731i"
   },
   {
    "id": "055911fbb4c0",
@@ -97,6 +137,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 09:21",
    "url": "https://zdnet.co.kr/view/?no=20261209084619"
+  },
+  {
+   "id": "78907f6a8719",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화오션 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-09 09:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800092"
   },
   {
    "id": "ab2fc9b107a0",
@@ -354,7 +406,7 @@
    "id": "031eacf450b0",
    "cat": "증권",
    "tags": [],
-   "title": "삼성전자, 美 모덱서스 19조원 '빅딜'…주가 반응과 수혜주는?",
+   "title": "삼성전자 창사 이래 최대…美 모덱서스 19조원 '빅딜' 수혜주는?",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-09 08:39",
@@ -403,6 +455,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 08:34",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbE9CLW41YjBhZ3VVa0JfNkdKS3pmNkE0RlVVUkE1Vmp3b1FrSXZNUU1McXR3eHQyRmJxNERHMGZlMW1ZcVJrTkFocUw5NjVWaDBLcHFKNFNwSFBYTmNNbkZSdHk4WXhGZmRncmJjTVdxMDFNY3h2OVExUGdtWG9DbDZzQ19ZOGtYQWF1UW9qbUtJNGViSjN2NFRsbGJMZGpXVERQSjRHZEQyMW5TYm4zaFBjZEN4Yk9lQUphel94UnktSkRNMjFDd0U0LVM0VlZ4VzFyVDZxUV9JVEZtT1dXbllTZlNPUGZWVDdJTVhmV19kOFlfV1Q4bnB2SVFfWUloWk1R?oc=5"
+  },
+  {
+   "id": "25b03ac669fd",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "中, 3년간 틀어막은 갈륨 美 수출 승인…희토류 빗장 푸나 - 데일리안",
+   "desc": "中, 3년간 틀어막은 갈륨 美 수출 승인…희토류 빗장 푸나 데일리안",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 08:34",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVaXAtS2dLV1IxRV9BSDhhX1FEN3RiSEppejhJeHYxWHgxaXBWS3hJYlRlTFY3a0R1STg0ZW5XT3JRRmQtVjZMeVJieXY2RkxEUnRJ?oc=5"
   },
   {
    "id": "792a6364fd2b",
@@ -529,6 +593,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-09 08:15",
    "url": "https://www.hankyung.com/article/202612098073i"
+  },
+  {
+   "id": "1d861fed1551",
+   "cat": "일반",
+   "tags": [],
+   "title": "[2보]삼성전자, 美 모덱서스 19조원 인수…역대 최대 M&A",
+   "desc": "삼성전자가 AI데이터센터 냉각 선도기업이자 상업용 냉난방 공조(HVAC) 전문기업인 미국 '모덱서스 솔루션스'(Modexus Solutions, 이하 모덱서스)를 인수한다. 삼성전자는 9일 임시 이사회를 열어 뉴욕증…",
+   "src": "전자신문",
+   "date": "2026-12-09 08:12",
+   "url": "https://www.etnews.com/20261209000027"
   },
   {
    "id": "cfba08c90d80",
@@ -42561,78 +42635,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-02 22:05",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oMUpNOE1PalJYU3lNajNrSk5FbkZBUUNEUEhTY2tfTG1TWGwwenN2Z3pJa2VwT3JvdEVmNTlhM25BYW15em9tUUNQWHA2N24xeUE0MTlGUHhyRENoTVp3VHNBcWdPLVlaRWRtR3BB0gFyQVVfeXFMTXRwdXBvVlJKMjJmT3hQWmp4QWo5LVhwcmVvLXg0TTkyRzBlelVOczc2UW1yaldoeFVJdllDR0E5OW1WNXBqZ0VsQm9WTVlqMkdKcnVfdjM3OEtpLThOV1ZETGZKVGFlckR5TFdkSVo2UkhR?oc=5"
-  },
-  {
-   "id": "eadf0fbea8ea",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "도로공사, 경일대와 ‘미래 모빌리티 인재 양성 및 지역발전’ 맞손",
-   "desc": "[지디넷코리아]한국도로공사(사장 유정훈)는 2일 경일대학교와 ‘미래 모빌리티 및 지역사회 발전을 위한 산학협력 업무협약’을 체결했다.도로공사와 경일대는 각기 보유한 인적·물적 자원과 전문성을 결합해 협력 체계를 구축…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 22:04",
-   "url": "https://zdnet.co.kr/view/?no=20261202220427"
-  },
-  {
-   "id": "c24463347106",
-   "cat": "증권",
-   "tags": [],
-   "title": "기술주 대안으로 떠오른 암젠…웰스파고, 추가 상승 전망[월가 업&다운]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 22:03",
-   "url": "https://www.hankyung.com/article/202612025786i"
-  },
-  {
-   "id": "d239b9afb995",
-   "cat": "국제",
-   "tags": [],
-   "title": "英 이코노미스트, 올해의 단어 '맥싱(Maxxing)' 선정…\"극한에 집착\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-02 22:01",
-   "url": "https://www.hankyung.com/article/2026120257797"
-  },
-  {
-   "id": "eba64d582d81",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"맛은 진화하는 것\"…미쉐린 2스타 만난 닷사이 사케 [현장+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-02 22:00",
-   "url": "https://www.hankyung.com/article/202612023601g"
-  },
-  {
-   "id": "86d5a1e0bb67",
-   "cat": "증권",
-   "tags": [],
-   "title": "이번엔 절대 안 팔겠다는 개미들…\"태원이형 말이 맞았다\" [분석+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-02 22:00",
-   "url": "https://www.hankyung.com/article/2026120251666"
-  },
-  {
-   "id": "80fa9dbc277c",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"스마트폰으로 번호판 0.1초내 판독\"...네오와인, '누구차' 앱 개발",
-   "desc": "[지디넷코리아]인공지능(AI)을 돌리려면 GPU 서버가 있어야 한다는 통념과 달리, 스마트폰 한 대만으로 번호판을 0.1초 안에 읽어내는 앱이 나왔다.네오와인(대표 이효승)은 온디바이스 인공지능(AI) 번호판 인식·…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-02 21:54",
-   "url": "https://zdnet.co.kr/view/?no=20261202215423"
-  },
-  {
-   "id": "2a5a07da17b5",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 세계인이 반한 서울…외국인 관광객 역대 최다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-02 21:52",
-   "url": "https://www.hankyung.com/article/202612025775i"
   }
  ]
 }
