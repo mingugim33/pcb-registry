@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-09 17:00",
+ "updated": "2026-12-09 17:15",
  "count": 4000,
  "items": [
+  {
+   "id": "3a8252e93c9e",
+   "cat": "업무",
+   "tags": [],
+   "title": "랜섬웨어 조직, 고영테크놀러지 탈취 파일 목록 공개",
+   "desc": "랜섬웨어 조직 '에베레스트(Everest)'가 고영테크놀러지(이하 고영)에서 탈취한 파일의 일부 목록과 샘플을 공개하며 압박 수위를 높였다. 사이버 보안·위협 인텔리전스(CTI) 플랫폼 '쓰렛클러스터(ThreatCl…",
+   "src": "디일렉",
+   "date": "2026-12-09 17:08",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66596"
+  },
+  {
+   "id": "2318a2e23219",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "가온칩스, KAI·수퍼게이트와 방산용 AI 반도체 개발",
+   "desc": "가온칩스가 한국항공우주산업(KAI), 수퍼게이트와 항공우주 및 방산용 인공지능(AI) 반도체를 공동 개발한다.가온칩스는 9일 KAI, 수퍼게이트와 항공우주, 방산용 AI 시스템반도체 개발을 위한 업무협약(MOU)을…",
+   "src": "디일렉",
+   "date": "2026-12-09 17:07",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66594"
+  },
+  {
+   "id": "2232a122982a",
+   "cat": "업무",
+   "tags": [],
+   "title": "문혁수 LG이노텍 사장, 대한전자공학회 '해동기술상' 수상",
+   "desc": "LG이노텍은 문혁수 사장이 대한전자공학회로부터 제36회 해동기술상을 수상한다고 9일 밝혔다. 시상식은 오는 11일 열린다.해동기술상은 고(故) 김정식 대덕전자 회장이 전자공학 분야의 학문과 기술 발전에 기여한 인물에…",
+   "src": "디일렉",
+   "date": "2026-12-09 17:06",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66601"
+  },
+  {
+   "id": "58de13475625",
+   "cat": "업무",
+   "tags": [],
+   "title": "신재호 에스이에이 대표, 벤처와 창업 진흥 공로 '은탑산업훈장' 수훈",
+   "desc": "에스이에이(S.E.A.)는 신재호 대표가 지난 1일 JW 메리어트 호텔 서울에서 열린 2026 벤처, 창업진흥 유공 포상 시상식에서 은탑산업훈장을 수훈했다고 9일 밝혔다.신 대표는 태양광과 반도체 패키징 핵심 공정…",
+   "src": "디일렉",
+   "date": "2026-12-09 17:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66600"
+  },
+  {
+   "id": "c4fb47e4cde6",
+   "cat": "업무",
+   "tags": [],
+   "title": "실리콘랩스, 애플 '파인드 마이' 인증 획득",
+   "desc": "실리콘랩스가 애플의 위치찾기 서비스 '파인드 마이(Find My)' 네트워크 인증을 받은 블루투스 반도체와 개발 플랫폼을 내놨다. 구글의 '파인드 허브(Find Hub)'도 지원할 예정이다.실리콘랩스는 9일 위치 추…",
+   "src": "디일렉",
+   "date": "2026-12-09 17:01",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66599"
+  },
+  {
+   "id": "1b0afe9f49dd",
+   "cat": "IT",
+   "tags": [],
+   "title": "오픈AI, 한국 대표에 정기현 전 LG전자 부사장 선임",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 17:00",
+   "url": "https://www.hankyung.com/article/202612099866i"
+  },
   {
    "id": "2c1fa6dba37a",
    "cat": "공시",
@@ -13,6 +75,16 @@
    "src": "DART 공시",
    "date": "2026-12-09 16:58",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000414"
+  },
+  {
+   "id": "384da6169516",
+   "cat": "IT",
+   "tags": [],
+   "title": "SOOP 해킹에 668명 개인정보 유출…연동 토큰 무효화",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 16:58",
+   "url": "https://www.hankyung.com/article/202612099844i"
   },
   {
    "id": "32fe34507818",
@@ -57,6 +129,38 @@
    "src": "DART 공시",
    "date": "2026-12-09 16:51",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900628"
+  },
+  {
+   "id": "941448190b1b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"美가 원해서 투자했는데 관세로 비용 더 늘었다\" - 이데일리",
+   "desc": "\"美가 원해서 투자했는데 관세로 비용 더 늘었다\" 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 16:51",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmR5ZDlIV2c1WmdmZGVFenREYXJpZzhKMUxSeUtSd2pmVVBHX1hiQ3FSMm1lSjlBTWtzSk5Db2RFcUtPRW96UnFUUGpDZmZmekZBR3lRZ0NyWkI2M1JhVFo4aEZJNkI5Um5xY2NKTEZCbEtDa0NReE5yV1RuSWc0Vw?oc=5"
+  },
+  {
+   "id": "9e690bb017ae",
+   "cat": "IT",
+   "tags": [],
+   "title": "패러다임시프트, 혁신의숲 어워즈 미래성장상 수상",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 16:49",
+   "url": "https://www.hankyung.com/article/202612099818i"
+  },
+  {
+   "id": "0210982b50ae",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"나도 언니처럼 살 뺄래요\"…공구 한 번에 8000만원 '잭팟'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-09 16:49",
+   "url": "https://www.hankyung.com/article/202612099804g"
   },
   {
    "id": "ab8b91061432",
@@ -125,6 +229,18 @@
    "src": "DART 공시",
    "date": "2026-12-09 16:43",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209800607"
+  },
+  {
+   "id": "a336105c770a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 국방수권법에 대중 반도체 수출 규제 포함...삼성·하이닉스 중국 내 공장은 예외 - 생생비즈플러스",
+   "desc": "美 국방수권법에 대중 반도체 수출 규제 포함...삼성·하이닉스 중국 내 공장은 예외 생생비즈플러스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 16:43",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZTmtBbk9BOWdNOFMwcWRib0JkWnQ2NHNoN09rejJHZDZsZFNrMlZGQlNvbWFVZ3JwZWlSaTREX1JRLU1haGxfcXdqWWt6eHFUajkySndJemVaRFlkbGVqYk5XclVIcjBZN3RucA?oc=5"
   },
   {
    "id": "2e1f50c4a3e0",
@@ -1165,6 +1281,18 @@
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN0VkQm0wa2dPY0NBb29QRnE2VFIwRjZHSUVibVFMZk1DOWhZdVhHV1pVdTZKUXNrMm9EWEpSNXJyTFA5U3BEajl1TC1JMVlZdUJkUjhua3pxWFUzWTUtbDE1akJhaU80bDhwbDhtbm0yUnlkXzh3TVRtc0Y3alJDb2RVRlpPTEhmSHZIcXNyVnBXRUpBTk5qRTl4bnhJUdIBsgFBVV95cUxNNG9UNGdyRXlMOFc3QkxmUlAtTFgzNDNkU3pjQmRJODI2ZC03MlZzdzRsZGVfSFRfU2dBbGExTW82OV9RVE1QalZQdU5EeWpGangxaUFXbkh5ZVhFOUdDekk0ZHMyMjlMeUhOMUxhNlZkbGVqZ1QyRTdvWEZ5bXUydk1FWF8wWVFsdTRRQzRDYlZWVk50emJ2MFU1LXA2NVpXeU5FRVZyODdCYTd5OTZTcGF3?oc=5"
   },
   {
+   "id": "e6b7f6ec9a93",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미·인도 1단계 무역 협상 타결 임박…민감 쟁점은 2단계서 논의 전망 - 뉴스핌",
+   "desc": "미·인도 1단계 무역 협상 타결 임박…민감 쟁점은 2단계서 논의 전망 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 15:22",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44Z3NJY0tNejFUaTNoaFRxX1NNN2dQTVdjaVpOLVZONloyTHByejNkcW5fRkNMSVBoMVV5NGVyWmlWNVFkd0Zld3ZmRUVVX3h2a1VfX0pvZldoakRx?oc=5"
+  },
+  {
    "id": "df298f104268",
    "cat": "IT",
    "tags": [],
@@ -1245,6 +1373,16 @@
    "src": "전자신문",
    "date": "2026-12-09 15:14",
    "url": "https://www.etnews.com/20261209000350"
+  },
+  {
+   "id": "71047c6b3431",
+   "cat": "업무",
+   "tags": [],
+   "title": "[인사이트 뉴스] 美 국방수권법에 대중 반도체 통제 3법…삼성·SK 중국 공장 예외 - https://www.moneystorm.kr/",
+   "desc": "[인사이트 뉴스] 美 국방수권법에 대중 반도체 통제 3법…삼성·SK 중국 공장 예외 https://www.moneystorm.kr/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 15:13",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMM2ltcmRLd1ZkRVdwNXNmMzIwVnAwVmNXdHp6V01mWkpCQkVrcWxjQ29WSzM2bllHa1hKWG90TzNtZ1IyUmZxSEVjRUs0SHk2V1BJTW44YllKWEFhY0F5VFRCa2VLSEJnOFE?oc=5"
   },
   {
    "id": "f9e06c850bb7",
@@ -1411,6 +1549,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 15:04",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tS2syM2tJRGtCT0V5NUpQbldkZ285YTBWcVlIYXh1ZWpnQjUzWDZBbmNJeTNLWV9Ea1hCOWJPNmh5Y1hCaktmWkdTdndVcFdJQW5jSkRnSWpuMmNBWUZlZXRSeExMX3N2Z0V0NUdR0gFzQVVfeXFMT3VtQlhKbW9MYWJPQk0yWnp1OGhmeEQxTXEtUzZhWlFBODF2VnozMkVzUXNudWNOZDNPcmM0VzVvZDZmYXVpcG50cFozZ3dSNEJtOWpwVy1GQ2wzUXhmdXZ1TTVXSGdaQXFPQV9FbkRwSnlkWQ?oc=5"
+  },
+  {
+   "id": "1e99f6cd2e96",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 \"트럼프 정부, 韓에 투자 요구하며 관세로 발목… 착취적\" - 한국일보",
+   "desc": "앤디 김 \"트럼프 정부, 韓에 투자 요구하며 관세로 발목… 착취적\" 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 15:04",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91bUJYSm1vTGFiT0JNMlp6dThoZnhEMU1xLVM2YVpRQTgxdlZ6MzJFc1FzbnVjTmQzT3JjNFc1b2Q2ZmF1aXBudHBaM2d3UjRCbTlqcFctRkNsM1F4ZnV2dU01V0hnWkFxT0FfRW5EcEp5ZFnSAXNBVV95cUxPdW1CWEptb0xhYk9CTTJaenU4aGZ4RDFNcS1TNmFaUUE4MXZWejMyRXNRc251Y05kM09yYzRXNW9kNmZhdWlwbnRwWjNnd1I0Qm05anBXLUZDbDNReGZ1dnVNNVdIZ1pBcU9BX0VuRHBKeWRZ?oc=5"
   },
   {
    "id": "b10736dace69",
@@ -2032,7 +2182,7 @@
    "id": "d367db898d45",
    "cat": "국제",
    "tags": [],
-   "title": "\"여기 스키장 맞나요?\"…설원 점령한 300명 줄줄이 [영상]",
+   "title": "가오나시·치이카와·건담까지…코스프레 하면 스키장 무료 [영상]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-09 13:53",
@@ -11313,6 +11463,18 @@
    "src": "전자신문",
    "date": "2026-12-08 11:06",
    "url": "https://www.etnews.com/20261208000201"
+  },
+  {
+   "id": "d42e87832729",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대만, 첨단 반도체 수출통제 확대…美 대중국 규제 공조 - 씬짜오베트남",
+   "desc": "대만, 첨단 반도체 수출통제 확대…美 대중국 규제 공조 씬짜오베트남",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-08 11:06",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBVW1abk1tbFVQeUZQeWhwWFZfTFlyaXM2b1JlaV9lQ2VRbW9oTHVOaXpDMXJoeHUyVXZfS3RXemlXVWNUMXdieg?oc=5"
   },
   {
    "id": "6e7db89371c1",
@@ -42498,160 +42660,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-03 13:56",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Zd0tGUnFVODJmYUNtTVFGckw0WTk0V1B2YVh0Vnc3TmdLbk9RSXNNWGNUTkg3VERpWW9GSERjejRDOW5lRDM5NkxmQS1LSWMxTTUyTzVLTkphVHhfanhVYnJsMVBoaElLLU9QZjNqZWJsX1U?oc=5"
-  },
-  {
-   "id": "1cc837b1c96b",
-   "cat": "일반",
-   "tags": [],
-   "title": "신용보증기금, 내년 재창업 연대보증 폐지",
-   "desc": "신용보증기금이 내년부터 재도전·재창업 보증에 예외적으로 남겨둔 법인 대표 연대보증을 없앤다. 재창업 기업이 신보 보증을 받아 대출한 뒤 사업에 실패하더라도 대표가 연대보증인으로서 회사 빚을 개인 재산으로 갚아야 하는…",
-   "src": "전자신문",
-   "date": "2026-12-03 13:55",
-   "url": "https://www.etnews.com/20261203000267"
-  },
-  {
-   "id": "7bebe051a228",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-03 13:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203800290"
-  },
-  {
-   "id": "23cb28357023",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "제이인츠바이오, 올해 280억원 투자 유치…기업가치 2000억원 육박",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-03 13:54",
-   "url": "https://www.hankyung.com/article/202612037253i"
-  },
-  {
-   "id": "c57ad8b02615",
-   "cat": "IT",
-   "tags": [],
-   "title": "SK브로드밴드 2027년 임원 인사 명단",
-   "desc": "[지디넷코리아]▲지영호 영업인프라담당▲신제욱 서부담당▲김기형 중부담당▲정규택 기업고객담당▲이상철 Network운용담당▲서범석 DevOps담당▲이병득 사업개발실장▲권주원 ER실장",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:53",
-   "url": "https://zdnet.co.kr/view/?no=20261203135342"
-  },
-  {
-   "id": "457dd11321a8",
-   "cat": "업무",
-   "tags": [],
-   "title": "[2027 SK그룹 임원인사·조직개편]젊어진 SK, 반도체·AI 등 미래 사업 정조준",
-   "desc": "SK그룹이 반도체와 인공지능(AI) 등 미래 성장 조직을 강화하고 신규 임원 30%를 1980년대생으로 발탁하는 등 2027년 조직 개편과 임원 인사를 단행했다. SK그룹은 3일 수펙스추구협의회를 열고 각 사에서 결…",
-   "src": "전자신문",
-   "date": "2026-12-03 13:53",
-   "url": "https://www.etnews.com/20261203000262"
-  },
-  {
-   "id": "c5d848aa5bec",
-   "cat": "IT",
-   "tags": [],
-   "title": "탐욕과 AI 알고리즘 시대…'오마하의 현인'이 남긴 상식의 유산",
-   "desc": "[지디넷코리아]'오마하의 현인' 워렌 버핏 버크셔 해서웨이 명예회장이 1일(현지시간) 향년 96세로 별세했다. 자본주의 역사에서 가장 따뜻한 이름을 가졌던 거인이 이젠 역사의 한 페이지가 됐다.버핏은 1958년 3만…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:52",
-   "url": "https://zdnet.co.kr/view/?no=20261203134517"
-  },
-  {
-   "id": "c294f64e8e98",
-   "cat": "IT",
-   "tags": [],
-   "title": "[보안칼럼] 제로트러스트 확산, 정책을 넘어 실행으로",
-   "desc": "[지디넷코리아]최근 AI를 활용한 사이버공격이 자동화·지능화되면서 금융권을 비롯한 주요 산업의 피해 확산에 대한 우려가 커지고 있다. 동시에 금융권의 망분리 규제 완화와 공공부문의 국가망보안체계(N²SF) 도입 등…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:51",
-   "url": "https://zdnet.co.kr/view/?no=20261203124002"
-  },
-  {
-   "id": "783cac4f2024",
-   "cat": "IT",
-   "tags": [],
-   "title": "주스페인한국문화원, 임윤찬 국립음악당 공연 지원…K클래식 유럽 진출 확대",
-   "desc": "[지디넷코리아]피아니스트 임윤찬이 생애 첫 해외 독주회를 열었던 스페인 마드리드에서 다시 현지 관객과 만난다. 7년 전 임윤찬을 스페인에 처음 소개한 주스페인한국문화원도 공연 지원에 나선다.주스페인한국문화원은 3일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:51",
-   "url": "https://zdnet.co.kr/view/?no=20261203135121"
-  },
-  {
-   "id": "7105bb7870a0",
-   "cat": "업무",
-   "tags": [],
-   "title": "SK스퀘어, AI·반도체 투자 ‘실행력’ 강화...하이닉스와 핵심 인력 맞교환",
-   "desc": "[지디넷코리아]SK스퀘어가 SK하이닉스와 핵심 인력을 맞바꾸고 미국 투자법인을 샌프란시스코로 옮기는 등 글로벌 AI·반도체 투자에 초점을 맞춘 조직개편을 단행했다.SK스퀘어는 글로벌 AI·반도체 투자 실행력 강화를…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:50",
-   "url": "https://zdnet.co.kr/view/?no=20261203135024"
-  },
-  {
-   "id": "dd3f80ba09f6",
-   "cat": "IT",
-   "tags": [],
-   "title": "SKC 2027년 정기 임원인사 명단",
-   "desc": "[지디넷코리아]SKC는 핵심사업 경쟁력을 강화하고 실질적인 경영 성과를 창출하기 위해 2027년 조직개편 및 정기 임원인사를 단행했다고 3일 밝혔다. [SKC 2027년 임원 인사] △ 투자사 대표▲ 이상락 ISC…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:48",
-   "url": "https://zdnet.co.kr/view/?no=20261203134807"
-  },
-  {
-   "id": "79caa1cc1d52",
-   "cat": "IT",
-   "tags": [],
-   "title": "SK스퀘어 2027년 임원 인사 명단",
-   "desc": "[지디넷코리아]◇ 관계사 전입 임원 (3명)▲한은석 전략투자부문장 (SK하이닉스 코퍼레이트 디벨롭먼트 담당)▲박지수 HR담당 (SK이노베이션 E&S 기업문화실장)▲최동욱 SK스퀘어 아메리카스 대표 (SK차이나 공동대…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:47",
-   "url": "https://zdnet.co.kr/view/?no=20261203134706"
-  },
-  {
-   "id": "a52987aa2de0",
-   "cat": "업무",
-   "tags": [],
-   "title": "라온시큐어 \"우리가 오펜시브 보안 원조\"... '화이트햇' 연 매출 100억 '눈앞'",
-   "desc": "라온시큐어가 취약점 진단·보안 컨설팅(이하 화이트햇 서비스) 사업에서 7분기 연속 전년 동기 대비 두 자릿수 매출 성장률을 기록했다. 올해 연간 관련 매출은 최대 97억원으로 100억원에 근접할 전망이다.2일 금융감…",
-   "src": "디일렉",
-   "date": "2026-12-03 13:45",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66275"
-  },
-  {
-   "id": "065d7e9939ee",
-   "cat": "업무",
-   "tags": [],
-   "title": "SK그룹, 반도체·AI·에너지에 조직 역량 집중…신규 임원 112명",
-   "desc": "[지디넷코리아]SK그룹이 반도체와 인공지능(AI) 인프라, 에너지 솔루션을 중심으로 성장 조직을 보강하고 차세대 리더 발탁을 확대했다.SK그룹은 3일 수펙스추구협의회에서 각 계열사가 결정한 2027년 조직개편과 임원…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 13:45",
-   "url": "https://zdnet.co.kr/view/?no=20261203134532"
-  },
-  {
-   "id": "ccce322b3f65",
-   "cat": "경제",
-   "tags": [],
-   "title": "엔화값이 19년 만에…일본 가려던 여행객들 '화들짝' 놀란 이유",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 13:45",
-   "url": "https://www.hankyung.com/article/2026120371987"
-  },
-  {
-   "id": "0ac97de7eb86",
-   "cat": "사회",
-   "tags": [],
-   "title": "'졸리면 책상 바꿨다'…오정태 딸, 카이스트 조기입학 비결",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 13:45",
-   "url": "https://www.hankyung.com/article/202612037174H"
   }
  ]
 }
