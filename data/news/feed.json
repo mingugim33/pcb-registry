@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-09 21:15",
+ "updated": "2026-12-09 21:30",
  "count": 4000,
  "items": [
+  {
+   "id": "5f9ad52f04a6",
+   "cat": "IT",
+   "tags": [],
+   "title": "국토부, 철도파업 대비 비상수송대책 점검…비상수송체계 돌입",
+   "desc": "[지디넷코리아]국토부와 한국철도공사(코레일)가 10일로 예고된 철도파업에 대비해 24시간 비상대책본부를 운영, 비상수송체계에 돌입했다.국토교통부는 9일 방현하 철도국장 주재로 코레일·서울시·경기도·인천시 등 관계기관…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-09 21:23",
+   "url": "https://zdnet.co.kr/view/?no=20261209212354"
+  },
+  {
+   "id": "63d4414e0007",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 국방수권법안 ‘대중국 수출통제 3법’ 포함…삼전닉스 현지 반도체 기존 시설엔 예외 적용 - 경향신문",
+   "desc": "미 국방수권법안 ‘대중국 수출통제 3법’ 포함…삼전닉스 현지 반도체 기존 시설엔 예외 적용 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 21:18",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14LU1PQmZIaFhiM1ZKeFh1bFJIU0JsLXhLYXFIeFBjNm95TXdDNVFoQi0zVGZKUXVFdThfSXVnVFFFOTN5UEVZQ2NkWHJJWXlXZ010YWRJZG9UQQ?oc=5"
+  },
   {
    "id": "444af83e6626",
    "cat": "업무",
@@ -82,6 +104,18 @@
    "src": "전자신문",
    "date": "2026-12-09 20:32",
    "url": "https://www.etnews.com/20261209000523"
+  },
+  {
+   "id": "b6c13303eb04",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "총리: 베트남은 미국과의 상호 관세 협상을 완료했습니다. - Vietnam.vn",
+   "desc": "총리: 베트남은 미국과의 상호 관세 협상을 완료했습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 20:14",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODNOcGFwRXlrcDdFU29GcXVzeXFtaEFkR3ZOU3Y5c0s4MXB0VHM5UVFEOEo5VEM1OGtlWkZ4N1NGc0doMEhqQjhzeUJFMUVBVzUtVU1zWDNnQjc0TXRyLWdtY2thdEViczllY0tsajlVZF92bElvclgxazZ1VHQ0ZjZWM3NVS3B0VWRMVkNhdw?oc=5"
   },
   {
    "id": "0f6e1625e1ed",
@@ -42605,36 +42639,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-03 16:51",
    "url": "https://www.hankyung.com/article/202612037421i"
-  },
-  {
-   "id": "0a0601318f02",
-   "cat": "IT",
-   "tags": [],
-   "title": "정부가 AI로봇 첫 구매자로…경제·산업계 \"초기 시장 창출 기대\"",
-   "desc": "[지디넷코리아]경제·산업계가 정부의 인공지능(AI) 로봇 공공보급을 상용화의 기회로 평가하며 현장 성능 개선과 안전관리 강화에 나서겠다고 밝혔다.대한상공회의소·한국경제인협회·한국무역협회·중소기업중앙회·한국경영자총협회…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 16:50",
-   "url": "https://zdnet.co.kr/view/?no=20261203165025"
-  },
-  {
-   "id": "0eb5815af408",
-   "cat": "IT",
-   "tags": [],
-   "title": "호요버스 '쁘띠플래닛', 출시 앞두고 글로벌 제작진과 창작 교류",
-   "desc": "[지디넷코리아]호요버스가 쁘띠플래닛 정식 출시를 앞두고 국내외 이용자에게 게임 세계관과 창작 방향을 소개한다. 글로벌 게임·애니메이션 제작진과 교류하며 각 작품이 지향하는 이상적인 세계를 일러스트로 표현했다.호요버스…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 16:50",
-   "url": "https://zdnet.co.kr/view/?no=20261203162150"
-  },
-  {
-   "id": "2123f2cb001c",
-   "cat": "IT",
-   "tags": [],
-   "title": "마이리얼트립, 크리에이트립 자회사로 품어… \"인바운드 여행 본격 공략\"",
-   "desc": "[지디넷코리아]마이리얼트립이 인바운드 여행 플랫폼 크리에이트립을 100% 자회사로 편입하고 외국인의 한국 여행 시장 공략에 나선다. 이번 편입으로 마이리얼트립은 한국인의 해외·국내 여행을, 크리에이트립은 외국인의 한…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 16:47",
-   "url": "https://zdnet.co.kr/view/?no=20261203164719"
   }
  ]
 }
