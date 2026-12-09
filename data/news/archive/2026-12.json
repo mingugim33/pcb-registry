@@ -1,7 +1,60 @@
 {
  "month": "2026-12",
- "count": 5483,
+ "count": 5491,
  "items": [
+  {
+   "id": "6412adf28486",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[美특징주]ASML홀딩, 美 대중국 반도체 수출 규제 강화 우려에 주가 3%↓ - 이데일리",
+   "desc": "[美특징주]ASML홀딩, 美 대중국 반도체 수출 규제 강화 우려에 주가 3%↓ 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 05:19",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQklFMGRKV3p1b3ZVdEZUanNqY2ZqdjZoOWZNMzlrUEpNQ1Z4UW1LT1RLSXhsOUJ0OHE3V2ZQaktMZnZodzJkSWtpTVRDX2VXNjk5a1ZOcnh4U01rbUNBQkJaakhiT19oM2xMakd6NmtOOUZKRk5jT1ZISjBoU3J6YQ?oc=5"
+  },
+  {
+   "id": "90cdc5bf2d4c",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] 케빈 워시 \"월가는 값싼 돈 원하지만, 국민에게 필요한 건 물가 안정\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 05:08",
+   "url": "https://www.hankyung.com/article/202612100489i"
+  },
+  {
+   "id": "09b580be8ebd",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] 케빈 워시, 주가 하락에 \"주식 시장 자체에 특별히 집중하지 않는다\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 05:02",
+   "url": "https://www.hankyung.com/article/202612100487i"
+  },
+  {
+   "id": "05d164004bd0",
+   "cat": "증권",
+   "tags": [],
+   "title": "케빈 워시 \"美 물가 여전히 높아…금융 여건 긴축적이지 않아\" [FOMC 모두발언]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 04:57",
+   "url": "https://www.hankyung.com/article/202612100479i"
+  },
+  {
+   "id": "df7a27169b0d",
+   "cat": "증권",
+   "tags": [],
+   "title": "케빈 워시, 트럼프 이메일에 \"통화정책 의견 표명 가능하지만 Fed는 독립적\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 04:53",
+   "url": "https://www.hankyung.com/article/202612100475i"
+  },
   {
    "id": "383c10d53b80",
    "cat": "국제",
@@ -11,6 +64,36 @@
    "src": "한국경제 국제",
    "date": "2026-12-10 04:43",
    "url": "https://www.hankyung.com/article/202612100472i"
+  },
+  {
+   "id": "caf47e708785",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 Fed 고강도 긴축 예고에 뉴욕증시 하락세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 04:39",
+   "url": "https://www.hankyung.com/article/202612100467i"
+  },
+  {
+   "id": "d7e336be51d8",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 Fed, 기준금리 0.25%P 인상…내년 두 차례 더 올린다 [Fed 워치]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 04:24",
+   "url": "https://www.hankyung.com/article/202612100464i"
+  },
+  {
+   "id": "bce62b334da2",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] FOMC 위원 18명 중 8명은 내년 '0.75%포인트' 인상 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 04:16",
+   "url": "https://www.hankyung.com/article/202612100463i"
   },
   {
    "id": "cde40823502d",
