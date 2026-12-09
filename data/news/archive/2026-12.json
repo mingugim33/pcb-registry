@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 5445,
+ "count": 5449,
  "items": [
+  {
+   "id": "66400abaf2ee",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 금리 인상 앞두고 뉴욕증시 기술주 약세 출발…AI 투자 위축 우려 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 23:42",
+   "url": "https://www.hankyung.com/article/202612090398i"
+  },
   {
    "id": "a1b670a7a90f",
    "cat": "업무",
@@ -45,6 +57,26 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66621"
   },
   {
+   "id": "5eeca8229b85",
+   "cat": "증권",
+   "tags": [],
+   "title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 23:31",
+   "url": "https://www.hankyung.com/article/202612090394i"
+  },
+  {
+   "id": "c4f8eb4cbf2f",
+   "cat": "증권",
+   "tags": [],
+   "title": "금리 인상 앞둔 Fed…트럼프, 이메일로 인하 압박",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 23:19",
+   "url": "https://www.hankyung.com/article/202612090391i"
+  },
+  {
    "id": "64df2a49a3e3",
    "cat": "IT",
    "tags": [],
@@ -63,6 +95,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 23:10",
    "url": "https://zdnet.co.kr/view/?no=20261209231002"
+  },
+  {
+   "id": "4d55ff10f563",
+   "cat": "증권",
+   "tags": [],
+   "title": "증시 운명 가를 12월 FOMC",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-09 23:10",
+   "url": "https://www.hankyung.com/article/202612090383i"
   },
   {
    "id": "581084906462",
