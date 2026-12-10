@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-10 09:30",
+ "updated": "2026-12-10 09:45",
  "count": 4000,
  "items": [
+  {
+   "id": "f1bed3acffc0",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "에이디테크놀로지, 삼성 투자 유럽 AI 팹리스서 274억 수주",
+   "desc": "에이디테크놀로지가 삼성전자가 투자한 네덜란드 인공지능(AI) 반도체 스타트업 유클리드로부터 274억원 규모의 주문형 반도체(ASIC) 개발 사업을 수주했다.에이디테크놀로지는 10일 유클리드와 273억원 규모의 ASI…",
+   "src": "디일렉",
+   "date": "2026-12-10 09:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66635"
+  },
+  {
+   "id": "fc49c7e70507",
+   "cat": "업무",
+   "tags": [],
+   "title": "시높시스, 삼성SDI와 배터리 제조 시뮬레이션 협력",
+   "desc": "시높시스가 삼성SDI와 배터리 제조 공정에 시뮬레이션 기술을 적용한다. 실제 생산에 들어가기 전에 설비 설계와 공정 조건을 가상 환경에서 검증해 시행착오를 줄이는 것이 목표다.시높시스는 지난달 27일 삼성SDI와 배…",
+   "src": "디일렉",
+   "date": "2026-12-10 09:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66634"
+  },
+  {
+   "id": "5334091317a5",
+   "cat": "업무",
+   "tags": [],
+   "title": "칩스앤미디어, AI 화질개선 IP 'PIE' 공개",
+   "desc": "칩스앤미디어가 인공지능(AI)을 활용해 영상 화질을 높이는 반도체 설계자산(IP) 'PIE'를 공개했다. 기존 비디오 코덱을 수정하지 않고 영상 입력 단계에서 화질을 개선하는 방식이다.칩스앤미디어는 10일 AI 기반…",
+   "src": "디일렉",
+   "date": "2026-12-10 09:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66633"
+  },
+  {
+   "id": "ea482268129a",
+   "cat": "연예",
+   "tags": [],
+   "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-10 09:35",
+   "url": "https://www.hankyung.com/article/202612101010H"
+  },
   {
    "id": "1b057718f4e5",
    "cat": "IT",
@@ -71,6 +113,26 @@
    "url": "https://www.hankyung.com/article/202612100820i"
   },
   {
+   "id": "84f05a2cee2f",
+   "cat": "연예",
+   "tags": [],
+   "title": "비밀 모임 폭로했다가 유튜브 중단?…타일러, 직접 입 열었다",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-10 09:21",
+   "url": "https://www.hankyung.com/article/202612100928H"
+  },
+  {
+   "id": "204faa7fcc57",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아, 대만 출하 '과징금 폭탄' 경고… 내부 통제 '중대 결함'까지 시인 - 파이낸셜포스트",
+   "desc": "엔비디아, 대만 출하 '과징금 폭탄' 경고… 내부 통제 '중대 결함'까지 시인 파이낸셜포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 09:21",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBubTgwdG90bzRRVVFrRm44OEkzSDhHWHo0SXN1bkRUekpwaXRCTHpIWnduWXczRjVmQUNPY1V2WnVIdm9XNUREU3JCLWJ1N2JfUHZFNXBhM1ZXMU1NSWpMZnZwbzNLZzY4d1kyd2RuNzgyM1ZJ?oc=5"
+  },
+  {
    "id": "864d9a882b7e",
    "cat": "IT",
    "tags": [],
@@ -89,6 +151,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 09:20",
    "url": "https://zdnet.co.kr/view/?no=20261210092027"
+  },
+  {
+   "id": "93d827ad6af4",
+   "cat": "연예",
+   "tags": [],
+   "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-10 09:20",
+   "url": "https://www.hankyung.com/article/2026121009267"
   },
   {
    "id": "43fccf67b7ae",
@@ -423,6 +495,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 08:58",
    "url": "https://zdnet.co.kr/view/?no=20261210085851"
+  },
+  {
+   "id": "441067b6b1fc",
+   "cat": "일반",
+   "tags": [],
+   "title": "산업은행 해킹에 17개국 IP 동원…인증 우회 취약점 뚫렸다",
+   "desc": "지난 3일 발생한 한국산업은행 해킹 공격에 국내외 17개국의 인터넷 프로토콜(IP)이 동원된 것으로 나타났다. 10일 국회 정무위원회 소속 박대출 국민의힘 의원실이 산업은행에서 제출받은 자료에 따르면 이번 공격에는…",
+   "src": "전자신문",
+   "date": "2026-12-10 08:58",
+   "url": "https://www.etnews.com/20261210000043"
   },
   {
    "id": "a39227175c9d",
@@ -1689,8 +1771,8 @@
    "id": "e36148bc195e",
    "cat": "업무",
    "tags": [],
-   "title": "SK하이닉스, 말레이시아 페낭에 대규모 후공정 거점 짓는다",
-   "desc": "SK하이닉스가 말레이시아 페낭에 대규모 메모리 후공정 거점을 짓는다.2027년 이후 늘어나는 웨이퍼 생산에 대응해 후공정 생산능력을 대폭 확충하기 위해서다. 중국에 집중된 해외 범용 메모리 후공정 역량을 동남아시아로…",
+   "title": "SK하이닉스, 말레이시아에 대규모 후공정 거점 짓는다",
+   "desc": "SK하이닉스가 말레이시아에 대규모 메모리 후공정 거점을 짓는다.2027년 이후 늘어나는 웨이퍼 생산에 대응해 후공정 생산능력을 대폭 확충하기 위해서다. 중국에 집중된 해외 범용 메모리 후공정 역량을 동남아시아로 분산…",
    "src": "디일렉",
    "date": "2026-12-09 23:34",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66621"
@@ -42561,88 +42643,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-03 20:11",
    "url": "https://www.hankyung.com/article/2026120384657"
-  },
-  {
-   "id": "41cc58017a8c",
-   "cat": "IT",
-   "tags": [],
-   "title": "2026 헝친 국제 모차르트 청년 음악가 콩쿠르 폐막, 헝친과 마카오 주민의 문화생활 한층 풍성해져",
-   "desc": "[지디넷코리아]중국 헝친 및 마카오 2026년 12월 3일 /PRNewswire/ -- 17개 국가 및 지역에서 온 76명의 젊은 피아니스트가 참가한 2026 헝친 국제 모차르트 청년 음악가 콩쿠르(2026 Heng…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 20:10",
-   "url": "https://zdnet.co.kr/view/?no=20261203201004"
-  },
-  {
-   "id": "de54986f7641",
-   "cat": "국제",
-   "tags": [],
-   "title": "네덜란드 의회, 미국에 ASML 대중 수출 제한 법안 중단 촉구｜Global Money Club - 중앙일보",
-   "desc": "네덜란드 의회, 미국에 ASML 대중 수출 제한 법안 중단 촉구｜Global Money Club 중앙일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 20:04",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82VC1reDNUYmkzQXFiRXRwRjFkaWo4c0NFLWNraHBsQlF4Yjdubzl5ZUw4V1Q2c0N5NXFHMm5UbWp4WFhEcF9QU1lCMm1UTDlKek13cFB5YUNIRnM?oc=5"
-  },
-  {
-   "id": "8c7660b0061b",
-   "cat": "증권",
-   "tags": [],
-   "title": "스페이스X·방산 기대감…최근 한달간 58% 오른 RFHIC",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 20:02",
-   "url": "https://www.hankyung.com/article/202612038454i"
-  },
-  {
-   "id": "c943db5b1455",
-   "cat": "경제",
-   "tags": [],
-   "title": "10만원이나 더 비싼데 불티…한국인들 지갑 연 '이 가전'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 20:00",
-   "url": "https://www.hankyung.com/article/202612037796g"
-  },
-  {
-   "id": "0c6536420d55",
-   "cat": "증권",
-   "tags": [],
-   "title": "추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 20:00",
-   "url": "https://www.hankyung.com/article/2026120378416"
-  },
-  {
-   "id": "259235e584d0",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "베트남-미국 무역: 관세 변동 속 경쟁력 유지 - Vietnam.vn",
-   "desc": "베트남-미국 무역: 관세 변동 속 경쟁력 유지 Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 19:55",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbENOdE1PbGRHQjJtRTRIR1lFdy1yN1ZIbkRsbGFzZkk4YnZwOHZTSHNZRmpSNEZtQ1FsTGFtbnZVWjljS3ZHeHNON1dvOGYzdzlPRjdQd0c2SnN5cVZ3dVNDa0lmNW1wRTdQWUE2RDZrMFFNU2trTkh5VXVyam1oa2wydkNoUFFZMWc3N082cGdJcnFMVnVSY1pabw?oc=5"
-  },
-  {
-   "id": "26cf46dd82be",
-   "cat": "경제",
-   "tags": [],
-   "title": "GV90 직접 올라타더니 \"너무 좋다\"…한성숙 총리도 '감탄' [영상]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 19:43",
-   "url": "https://www.hankyung.com/article/202612038391H"
-  },
-  {
-   "id": "b19bc47dd076",
-   "cat": "IT",
-   "tags": [],
-   "title": "영풍·MBK \"고려아연 펀드 투자 '타이드스퀘어' 사실상 전액 손실\"",
-   "desc": "[지디넷코리아]고려아연 최대 주주인 영풍·MBK파트너스는 최윤범 회장 체제에서 고려아연이 자금을 투입한 원아시아파트너스의 투자처 중 한 곳인 타이드스퀘어의 기업가치가 100분의 1 수준으로 줄어들었다고 3일 주장했다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 19:41",
-   "url": "https://zdnet.co.kr/view/?no=20261203194111"
   }
  ]
 }

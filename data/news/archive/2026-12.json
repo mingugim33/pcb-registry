@@ -1,7 +1,49 @@
 {
  "month": "2026-12",
- "count": 5610,
+ "count": 5618,
  "items": [
+  {
+   "id": "f1bed3acffc0",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "에이디테크놀로지, 삼성 투자 유럽 AI 팹리스서 274억 수주",
+   "desc": "에이디테크놀로지가 삼성전자가 투자한 네덜란드 인공지능(AI) 반도체 스타트업 유클리드로부터 274억원 규모의 주문형 반도체(ASIC) 개발 사업을 수주했다.에이디테크놀로지는 10일 유클리드와 273억원 규모의 ASI…",
+   "src": "디일렉",
+   "date": "2026-12-10 09:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66635"
+  },
+  {
+   "id": "fc49c7e70507",
+   "cat": "업무",
+   "tags": [],
+   "title": "시높시스, 삼성SDI와 배터리 제조 시뮬레이션 협력",
+   "desc": "시높시스가 삼성SDI와 배터리 제조 공정에 시뮬레이션 기술을 적용한다. 실제 생산에 들어가기 전에 설비 설계와 공정 조건을 가상 환경에서 검증해 시행착오를 줄이는 것이 목표다.시높시스는 지난달 27일 삼성SDI와 배…",
+   "src": "디일렉",
+   "date": "2026-12-10 09:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66634"
+  },
+  {
+   "id": "5334091317a5",
+   "cat": "업무",
+   "tags": [],
+   "title": "칩스앤미디어, AI 화질개선 IP 'PIE' 공개",
+   "desc": "칩스앤미디어가 인공지능(AI)을 활용해 영상 화질을 높이는 반도체 설계자산(IP) 'PIE'를 공개했다. 기존 비디오 코덱을 수정하지 않고 영상 입력 단계에서 화질을 개선하는 방식이다.칩스앤미디어는 10일 AI 기반…",
+   "src": "디일렉",
+   "date": "2026-12-10 09:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66633"
+  },
+  {
+   "id": "ea482268129a",
+   "cat": "연예",
+   "tags": [],
+   "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-10 09:35",
+   "url": "https://www.hankyung.com/article/202612101010H"
+  },
   {
    "id": "1b057718f4e5",
    "cat": "IT",
@@ -71,6 +113,26 @@
    "url": "https://www.hankyung.com/article/202612100820i"
   },
   {
+   "id": "84f05a2cee2f",
+   "cat": "연예",
+   "tags": [],
+   "title": "비밀 모임 폭로했다가 유튜브 중단?…타일러, 직접 입 열었다",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-10 09:21",
+   "url": "https://www.hankyung.com/article/202612100928H"
+  },
+  {
+   "id": "204faa7fcc57",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아, 대만 출하 '과징금 폭탄' 경고… 내부 통제 '중대 결함'까지 시인 - 파이낸셜포스트",
+   "desc": "엔비디아, 대만 출하 '과징금 폭탄' 경고… 내부 통제 '중대 결함'까지 시인 파이낸셜포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 09:21",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBubTgwdG90bzRRVVFrRm44OEkzSDhHWHo0SXN1bkRUekpwaXRCTHpIWnduWXczRjVmQUNPY1V2WnVIdm9XNUREU3JCLWJ1N2JfUHZFNXBhM1ZXMU1NSWpMZnZwbzNLZzY4d1kyd2RuNzgyM1ZJ?oc=5"
+  },
+  {
    "id": "864d9a882b7e",
    "cat": "IT",
    "tags": [],
@@ -89,6 +151,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 09:20",
    "url": "https://zdnet.co.kr/view/?no=20261210092027"
+  },
+  {
+   "id": "93d827ad6af4",
+   "cat": "연예",
+   "tags": [],
+   "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-10 09:20",
+   "url": "https://www.hankyung.com/article/2026121009267"
   },
   {
    "id": "43fccf67b7ae",
@@ -423,6 +495,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 08:58",
    "url": "https://zdnet.co.kr/view/?no=20261210085851"
+  },
+  {
+   "id": "441067b6b1fc",
+   "cat": "일반",
+   "tags": [],
+   "title": "산업은행 해킹에 17개국 IP 동원…인증 우회 취약점 뚫렸다",
+   "desc": "지난 3일 발생한 한국산업은행 해킹 공격에 국내외 17개국의 인터넷 프로토콜(IP)이 동원된 것으로 나타났다. 10일 국회 정무위원회 소속 박대출 국민의힘 의원실이 산업은행에서 제출받은 자료에 따르면 이번 공격에는…",
+   "src": "전자신문",
+   "date": "2026-12-10 08:58",
+   "url": "https://www.etnews.com/20261210000043"
   },
   {
    "id": "a39227175c9d",
