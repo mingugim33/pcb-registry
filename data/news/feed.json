@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-10 23:00",
+ "updated": "2026-12-10 23:15",
  "count": 4000,
  "items": [
+  {
+   "id": "dcbb7fc472e7",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[미국 특징주] 中 암시장 엔비디아 칩 가격 30% 폭등...美 수출 규제 역풍 - 뉴스핌",
+   "desc": "[미국 특징주] 中 암시장 엔비디아 칩 가격 30% 폭등...美 수출 규제 역풍 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 23:06",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40cUNRV2hWS1RPbGRrUmdOdHd0ZVhYUjNwdkVnUHRaRExkOUxNMzhrUDVYUWpwY1BQWkd3Qm1sQ3BvT0hLV1VJWEZNLV9NMm5hVXdhSllZdUdhcnhR?oc=5"
+  },
   {
    "id": "575601fa3d99",
    "cat": "IT",
@@ -42647,18 +42660,6 @@
    "src": "전자신문",
    "date": "2026-12-04 17:55",
    "url": "https://www.etnews.com/20261204000321"
-  },
-  {
-   "id": "8a13ab5a294d",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)라닉스 - 주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 17:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000645"
   }
  ]
 }
