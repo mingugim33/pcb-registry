@@ -1,7 +1,81 @@
 {
- "updated": "2026-12-10 09:45",
+ "updated": "2026-12-10 10:00",
  "count": 4000,
  "items": [
+  {
+   "id": "ee11162402ac",
+   "cat": "IT",
+   "tags": [],
+   "title": "[기고] 레거시 시스템 현대화, 고치기 전에 먼저 읽어야 한다",
+   "desc": "[지디넷코리아]\"이 시스템, 어디부터 나누면 됩니까?\"시스템 전환을 논의하는 회의에서 자주 듣는 질문이다. 십수 년 동안 수정하며 확장해 온 업무 시스템을 여러 서비스로 나누거나, 오래된 기술을 새 기술로 바꾸기로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:59",
+   "url": "https://zdnet.co.kr/view/?no=20261210095555"
+  },
+  {
+   "id": "c2b954786e16",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버, 내년 말까지 서울 전역 새벽배송",
+   "desc": "[지디넷코리아]네이버가 내년 말까지 서울 전역으로 오늘배송과 새벽배송 서비스 지역을 확대한다. 새벽배송은 밤 12시까지, 오늘배송은 낮 12시까지 주문할 수 있도록 마감 시간을 늦추고 배송에 걸리는 시간도 30~40…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:59",
+   "url": "https://zdnet.co.kr/view/?no=20261210095626"
+  },
+  {
+   "id": "3560b2a12635",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)휴비츠 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 09:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000066"
+  },
+  {
+   "id": "611d9e6f3150",
+   "cat": "IT",
+   "tags": [],
+   "title": "아우디코리아, 배우 박진영 브랜드 홍보대사 선정",
+   "desc": "[지디넷코리아]아우디코리아가 배우 박진영을 브랜드 홍보대사로 선정하고 고객과의 소통 확대에 나선다.아우디코리아는 10일 박진영을 브랜드 홍보대사로 선정했다고 밝혔다.이번 선정은 아우디 브랜드 가치를 보다 폭넓은 고객…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:50",
+   "url": "https://zdnet.co.kr/view/?no=20261210095048"
+  },
+  {
+   "id": "d18ec9deef30",
+   "cat": "IT",
+   "tags": [],
+   "title": "인크로스, 개인정보 일부 유출...NHN클라우드 사고 뒤 자체점검",
+   "desc": "[지디넷코리아]SK네트웍스의 통합 마케팅 자회사 인크로스가 T딜 가입자 개인정보 일부가 유출된 사실을 확인하고 사고 경위를 조사하고 있다.인크로스는 10일 안내문을 통해 유출 항목이 T딜 가입자 내부 식별값과 포인트…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:50",
+   "url": "https://zdnet.co.kr/view/?no=20261210094116"
+  },
+  {
+   "id": "0690e659e9c6",
+   "cat": "IT",
+   "tags": [],
+   "title": "제네시스, 5년 만에 G90 부분변경…'윙 페이스' 적용",
+   "desc": "[지디넷코리아]제네시스가 브랜드 대표 플래그십 세단 G90의 부분변경 모델 디자인을 공개했다. 라디에이터 그릴을 없애고 전면을 가로지르는 헤드램프를 적용하는 등 외관을 미래지향적으로 바꿨으며, 실내에는 클래식한 감성…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:46",
+   "url": "https://zdnet.co.kr/view/?no=20261210084213"
+  },
+  {
+   "id": "3caae7a59432",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "주유소가 직접 전기차 충전사업…SK시그넷, 인프라 구축 지원",
+   "desc": "[지디넷코리아]SK시그넷이 한국주유소협회와 손잡고 주유소 사업자가 전기차 충전사업에 직접 참여할 수 있는 사업모델을 추진한다.SK시그넷은 지난 9일 한국주유소협회와 주유소 부지를 활용한 전기차 충전 인프라 및 서비스…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:45",
+   "url": "https://zdnet.co.kr/view/?no=20261210094504"
+  },
   {
    "id": "f1bed3acffc0",
    "cat": "업무",
@@ -35,6 +109,38 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66633"
   },
   {
+   "id": "864799a6cf28",
+   "cat": "업무",
+   "tags": [],
+   "title": "갤럭시S28, 배터리 얼마나 향상되나…6000mAh 탑재설",
+   "desc": "[지디넷코리아]삼성전자가 2028년 초 출시할 갤럭시S28 시리즈에 탑재될 배터리 용량에 대한 소식이 벌써부터 전해졌다.IT매체 폰아레나는 9일(현지시간) 노키아몹(Nokiamob) 보도를 인용해 삼성전자가 갤럭시S…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:39",
+   "url": "https://zdnet.co.kr/view/?no=20261210085235"
+  },
+  {
+   "id": "d14400eef477",
+   "cat": "IT",
+   "tags": [],
+   "title": "와디즈, 유그린 AI 나스 ‘NASync iDX 시리즈’ 국내 단독 출시",
+   "desc": "[지디넷코리아]와디즈가 유그린의 AI 네트워크 스토리지 신제품 'NASync iDX 시리즈'를 10일 한국 시장에 단독 출시한다. 기존 세 차례의 나스(NAS) 펀딩으로 누적 약 27억원을 모은 유그린의 후속작으로,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:38",
+   "url": "https://zdnet.co.kr/view/?no=20261210093802"
+  },
+  {
+   "id": "a54d4248f032",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "전기차 분리막 시장 27% 성장…SKIET는 20% 감소",
+   "desc": "[지디넷코리아]글로벌 전기차용 배터리 분리막 시장이 확대되는 가운데 중국계 공급사의 강세가 이어지고, SK아이이테크놀로지는 적재량과 점유율이 모두 하락했다.SNE리서치는 2026년 1~10월 세계 전기차용 배터리에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:36",
+   "url": "https://zdnet.co.kr/view/?no=20261210093611"
+  },
+  {
    "id": "ea482268129a",
    "cat": "연예",
    "tags": [],
@@ -43,6 +149,18 @@
    "src": "한국경제 연예",
    "date": "2026-12-10 09:35",
    "url": "https://www.hankyung.com/article/202612101010H"
+  },
+  {
+   "id": "58abc36f39cc",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "법무법인 세종, 미국 국방조달 진출 돕는다",
+   "desc": "[지디넷코리아]법무법인 세종이 미국 국방조달 시장에 진출하려는 국내 방산기업에 사이버보안 인증과 계약 자문을 함께 제공한다. 한국우주항공산업협회와도 협력해 우주항공 기업의 수출통제와 해외 진출 등에 필요한 법률 지원…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 09:33",
+   "url": "https://zdnet.co.kr/view/?no=20261210093310"
   },
   {
    "id": "1b057718f4e5",
@@ -42523,126 +42641,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-03 21:53",
    "url": "https://www.hankyung.com/article/202612038505i"
-  },
-  {
-   "id": "2fd12c71011a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "기업들은 새로운 미국 관세 정책에 선제적으로 대응하고 있습니다. - Vietnam.vn",
-   "desc": "기업들은 새로운 미국 관세 정책에 선제적으로 대응하고 있습니다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 21:33",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbWRVR3NsZ2hMMVlIRGFkUjlaOHQyNUo0a3o5UUNvOWtJV0llZktjV1BYV0J2V3haN0VTbEh5WDMtNGRQZUV1WV8xdVFablp3eGxacnd0SFp5WGx2SnNfNXdja0R6U2JCbzlmbW52Sk12V3FrME9nY2pBZWgxdWtHZVJuajBCTXhMbm1pSy1nazBmb18wbWc?oc=5"
-  },
-  {
-   "id": "b66734d4fb0c",
-   "cat": "국제",
-   "tags": [],
-   "title": "베트남 미인대회서 일냈다…한국 이름 고집한 21세 여대생",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-03 21:19",
-   "url": "https://www.hankyung.com/article/2026120384677"
-  },
-  {
-   "id": "ac1fe71d9143",
-   "cat": "증권",
-   "tags": [],
-   "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-03 21:14",
-   "url": "https://www.hankyung.com/article/2026120384817"
-  },
-  {
-   "id": "8e05c7368228",
-   "cat": "IT",
-   "tags": [],
-   "title": "에노비, 중국에 기술혁신센터 개소 및 인도 첸나이 제조 시설 확장",
-   "desc": "[지디넷코리아]에노비가 미화 1700만 달러를 투자해 중국에 기술 혁신 허브를 열고 인도에서 생산 역량을 확대하며 아시아 사업 기반을 강화한다. 싱가포르, 2026년 12월 3일 /PRNewswire/ -- 맞춤형…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-03 21:10",
-   "url": "https://zdnet.co.kr/view/?no=20261203211003"
-  },
-  {
-   "id": "d3eb62058010",
-   "cat": "경제",
-   "tags": [],
-   "title": "금융위원회 신임 사무처장에 전요섭 금융정책국장",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 21:08",
-   "url": "https://www.hankyung.com/article/202612038479i"
-  },
-  {
-   "id": "722970e61b05",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"김치 담그는 데 딱 10분이면 끝\"…美 대형마트도 뚫었다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 21:00",
-   "url": "https://www.hankyung.com/article/202612037318g"
-  },
-  {
-   "id": "c05faa05a7e6",
-   "cat": "사회",
-   "tags": [],
-   "title": "부모 폭행·흉기 위협한 중학생 체포…'담배·용돈 안 줘서'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 20:55",
-   "url": "https://www.hankyung.com/article/2026120384777"
-  },
-  {
-   "id": "edfd83517175",
-   "cat": "경제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "AI가 만약 코인 암호 풀면?…비트코인 11% 급락한 5만2000달러로",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-03 20:50",
-   "url": "https://www.hankyung.com/article/202612038472i"
-  },
-  {
-   "id": "1ecbc83e9a82",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "젠슨 황 \"AI 반도체 수출통제 준수 강화하겠다\" - 지디넷코리아",
-   "desc": "젠슨 황 \"AI 반도체 수출통제 준수 강화하겠다\" 지디넷코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 20:45",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbEVDM0xRMlJ4X09hQkNHYUhGdVdxR2JzejUzNlB0VnVid2ZJeG42dDdzNVU5R0prbUktNHlwNEVkSC1aM2p0dWNfUWtLQkxsTEZ4YWtn?oc=5"
-  },
-  {
-   "id": "7c7c9c7853a0",
-   "cat": "국제",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "엔비디아 ‘수출 통제’ 누가 맡았나…젠슨 황·법무책임자 진술 엇갈려 - 한겨레",
-   "desc": "엔비디아 ‘수출 통제’ 누가 맡았나…젠슨 황·법무책임자 진술 엇갈려 한겨레",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-03 20:15",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tUkMtYkh6cjA4T2RQZV81dUNEdDlIMEVOTjBjUUtqVkRMOEVrZDViM1dmZXMzdFVDU2x5ZWc4THItNEduZ05ZTkJ5di1xN1QxX3k2OG4zY21TcXNHMjBZS2pHUmMydDhHQ2RDTVdBcw?oc=5"
-  },
-  {
-   "id": "876f1cc8b3d3",
-   "cat": "사회",
-   "tags": [],
-   "title": "세무사 수석 구속영장 기각…\"증거인멸 염려 적어\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-03 20:11",
-   "url": "https://www.hankyung.com/article/2026120384657"
   }
  ]
 }
