@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 00:30",
+ "updated": "2026-12-11 00:45",
  "count": 4000,
  "items": [
   {
@@ -23,6 +23,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-10 23:41",
    "url": "https://www.hankyung.com/article/2026121031157"
+  },
+  {
+   "id": "7bb5575d0d90",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"병원장에 불만\" 주사액에 락스 섞은 방사선사…\"도주 우려\" 구속",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 23:40",
+   "url": "https://www.hankyung.com/article/2026121031067"
   },
   {
    "id": "681f8f5f5df3",
@@ -42651,16 +42661,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-04 18:03",
    "url": "https://www.hankyung.com/article/2026120406111"
-  },
-  {
-   "id": "3ceea3ee1edd",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"AI 해킹 현실적 대안은 '양자내성암호'로의 전환\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-04 18:03",
-   "url": "https://www.hankyung.com/article/2026120406031"
   }
  ]
 }
