@@ -1,7 +1,47 @@
 {
  "month": "2026-12",
- "count": 5787,
+ "count": 5794,
  "items": [
+  {
+   "id": "74da6e3596ba",
+   "cat": "업무",
+   "tags": [],
+   "title": "하시코프 HCP 테라폼 클라우드 침해 확인…서비스 중단",
+   "desc": "IBM 자회사 하시코프(HashiCorp)가 자사 클라우드 호스팅 서비스 'HCP 테라폼(HCP Terraform)'에 공격자의 무단 접근을 확인하고 서비스 운영을 중단했다.하시코프는 테라폼(Terraform), 볼…",
+   "src": "디일렉",
+   "date": "2026-12-10 13:27",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66647"
+  },
+  {
+   "id": "330db2949e70",
+   "cat": "업무",
+   "tags": [],
+   "title": "MS 보안 패치 공개 36시간 만에 서버 1579대 해킹",
+   "desc": "마이크로소프트(MS)가 치명적 보안 취약점의 패치를 공개한 지 36시간 만에 전 세계 1437개 조직의 서버 1579대가 해킹당했다. 보안 패치와 함께 취약점 분석 자료가 공개되자 공격자들이 기업의 패치 적용에 앞서…",
+   "src": "디일렉",
+   "date": "2026-12-10 13:20",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66644"
+  },
+  {
+   "id": "61af7348cce2",
+   "cat": "IT",
+   "tags": [],
+   "title": "장애 탐지부터 복구까지 AI로…HPE, '자율주행 네트워크' 구현",
+   "desc": "[지디넷코리아]HPE가 인공지능(AI)을 기반으로 장애 탐지부터 원인 분석, 복구까지 스스로 수행하는 '자율주행 네트워크' 구현에 나섰다.기존 장비 중심 네트워크 관리 체계를 사용자 경험 중심으로 전환하고 AI 적용…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 13:18",
+   "url": "https://zdnet.co.kr/view/?no=20261210131348"
+  },
+  {
+   "id": "935c69ce5eeb",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 국회 정문서 차량 화재…\"폭발음과 함께 불타\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 13:17",
+   "url": "https://www.hankyung.com/article/2026121017497"
+  },
   {
    "id": "62be925d2544",
    "cat": "공시",
@@ -13,6 +53,18 @@
    "src": "DART 공시",
    "date": "2026-12-10 13:13",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000216"
+  },
+  {
+   "id": "c712f53c7cde",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "ASML, 첨단 반도체 對中 수출 통제 “중국만 이롭게 할 것” - 전자신문",
+   "desc": "ASML, 첨단 반도체 對中 수출 통제 “중국만 이롭게 할 것” 전자신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 13:11",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qTjFXWFhKaUxrQVE3YzkxWjN6NGZnQVo0TldYc2pQQmJsZW9MRjlValJ3UjNJVkxIOHF2OWxFd3czc3R2a1FKN0RJNExmZw?oc=5"
   },
   {
    "id": "26ffcb5e4686",
@@ -93,6 +145,16 @@
    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOTnpkU1piaUNpOExleEFPdm81UXhKZ1RtLWtPQnBpd0FSdmgxTmhtNk5xUFNUSVhNUG82c0xBWlZSXzVHdElqT0FVbnVtcE5mbGFURmpTZElRUUI3V09ESVdYRzk5S3Z6anBXY01jTmtjMVoySDd2R0JhMGRTZHU5ODJST0NJaEUzc2VtRDdpU1NYR0F3ellWVk8zLWgxTFhzbjBFN2xkMmVvejIwcjhXOHp5RlVycnFfWkduMERONXdTdFJKbUYyaldOTkpTX0lqSmF4bTZfRUxPZnFsOFdjRVF4SWdJd0N2cGdXNURkV3F4UEhqX0c5VUpTVkRvZUZyVTV4bTdkUzVuSzdyZjkxRUpTS0FMeTRiVDRyTl9xaDJWSkZIN1FNR3ZyeEQzLVVPaFBF?oc=5"
   },
   {
+   "id": "a66435cc615a",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 국민성장펀드 출범 1주년 기념행사 및 제3차 전략위원회",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 12:34",
+   "url": "https://www.hankyung.com/article/202612101709i"
+  },
+  {
    "id": "3a99d8dfc060",
    "cat": "IT",
    "tags": [],
@@ -101,6 +163,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 12:24",
    "url": "https://zdnet.co.kr/view/?no=20261210121744"
+  },
+  {
+   "id": "d12fb29d1ad2",
+   "cat": "경제",
+   "tags": [],
+   "title": "아이 1명에 노인 7명이라니…50년 뒤 대한민국 충격적 모습 [남정민의 정책레시피]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 12:23",
+   "url": "https://www.hankyung.com/article/202612101206i"
   },
   {
    "id": "fc9e5c9a44ba",
