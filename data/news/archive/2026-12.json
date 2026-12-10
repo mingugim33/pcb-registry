@@ -1,7 +1,99 @@
 {
  "month": "2026-12",
- "count": 6067,
+ "count": 6085,
  "items": [
+  {
+   "id": "03d0d84b3c3d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)금양그린파워 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900935"
+  },
+  {
+   "id": "63b3343928a9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)금호건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800925"
+  },
+  {
+   "id": "9f7f7eb159d7",
+   "cat": "IT",
+   "tags": [],
+   "title": "[부음] 남주현 뉴시스 산업부 팀장 빙부상",
+   "desc": "[지디넷코리아]▲이봉희씨 별세, 이재우(LG에너지솔루션 팀장)·경진(가톨릭관동대 국제성모병원 건강증진센터 교수)씨 부친상, 배지영씨 시부상, 남주현씨(뉴시스 산업부 팀장) 빙부상 = 10일, 대구가톨릭대학교병원 장례…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:27",
+   "url": "https://zdnet.co.kr/view/?no=20261210172719"
+  },
+  {
+   "id": "7dddcd180ccb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)젠큐릭스 - 투자판단관련주요경영사항 (GenesWell BCT의 일본 IP 양수도계약 체결)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900877"
+  },
+  {
+   "id": "019f057e42dc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)샘표식품 - [기재정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000688"
+  },
+  {
+   "id": "55ae9b8c37c4",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"배달 수수료 15% 상한제 도입 신중해야\"",
+   "desc": "[지디넷코리아]배달플랫폼의 수수료 상한제 도입에 앞서, 현행 상생요금제가 외식업주의 실질적인 수익 개선으로 이어졌는지 검증해야 한다는 학계 주장이 나왔다. 또 일률적인 가격 규제가 소비자 부담 증가와 배달종사자 보상…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:21",
+   "url": "https://zdnet.co.kr/view/?no=20261210171538"
+  },
+  {
+   "id": "928914f03f53",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)포톤 - 유상증자최종발행가액확정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900896"
+  },
+  {
+   "id": "27d19dd7b023",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)제리코파트너스 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000710"
+  },
   {
    "id": "7997a5a27453",
    "cat": "공시",
@@ -39,6 +131,56 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000667"
   },
   {
+   "id": "feebd519ff11",
+   "cat": "업무",
+   "tags": [],
+   "title": "SuperALD opens a $75 million display ALD equipment base in Foshan",
+   "desc": "Chinese atomic layer deposition (ALD) equipment maker SuperALD (also known as Yuansu Technology) has opened its new disp…",
+   "src": "OLED-Info",
+   "date": "2026-12-10 17:11",
+   "url": "https://www.oled-info.com/superald-opens-75-million-display-ald-equipment-base-foshan"
+  },
+  {
+   "id": "cf488d7a4de6",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부, 공공 클라우드 수요 늘린다…민간 투자 촉진",
+   "desc": "[지디넷코리아]정부가 인공지능(AI) 경쟁력 강화를 위해 클라우드 산업 육성에 속도를 낸다. 공공기관의 민간 클라우드 이용을 확대해 시장 수요를 창출하고 AI 데이터센터 구축과 기업 투자를 지원한다는 전략이다.권은태…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:10",
+   "url": "https://zdnet.co.kr/view/?no=20261210170620"
+  },
+  {
+   "id": "66275ffe8616",
+   "cat": "IT",
+   "tags": [],
+   "title": "화웨이 저우하오제, 중국-아프리카 에너지 협력의 새로운 기회 모색",
+   "desc": "[지디넷코리아]요하네스버그, 2026년 12월 10일 /PRNewswire/ -- 2026년 11월 후난성 웨양에서 제3회 중국-아프리카 에너지 협력 프로젝트 홍보 콘퍼런스(third China-Africa Ener…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:10",
+   "url": "https://zdnet.co.kr/view/?no=20261210171014"
+  },
+  {
+   "id": "c450b0f3e603",
+   "cat": "IT",
+   "tags": [],
+   "title": "Xinhua Silk Road: 산둥성 린이시, 한국에서 무역 및 투자 협력 추진",
+   "desc": "[지디넷코리아]베이징, 2026년 12월 10일 /PRNewswire/ -- 중국 동부 산둥성 린이시(Linyi City) 대표단이 11월 24일부터 27일까지 무역과 경제 협력을 증진하고 투자를 유치하기 위해 한국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:10",
+   "url": "https://zdnet.co.kr/view/?no=20261210171004"
+  },
+  {
+   "id": "967ad1017bd5",
+   "cat": "IT",
+   "tags": [],
+   "title": "배터리산업협회 \"직원 20여명 비위 연루\"…조직 쇄신 추진",
+   "desc": "[지디넷코리아]한국배터리산업협회가 외부 전문기관 조사에서 연구비 부정사용 등 비위행위를 확인하고 인사 조치와 조직 개편에 나선다.협회는 지난 7월부터 외부 독립 전문기관을 통해 자체조사를 진행한 결과, 연구비 부정사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:07",
+   "url": "https://zdnet.co.kr/view/?no=20261210170701"
+  },
+  {
    "id": "8121dfa2b387",
    "cat": "공시",
    "tags": [
@@ -49,6 +191,16 @@
    "src": "DART 공시",
    "date": "2026-12-10 17:03",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900851"
+  },
+  {
+   "id": "95213f48eb61",
+   "cat": "IT",
+   "tags": [],
+   "title": "메가존클라우드, AWS 컨설팅 역량 입증…글로벌 파트너 어워드 3관왕",
+   "desc": "[지디넷코리아]메가존클라우드가 아마존웹서비스(AWS) 파트너 어워드에서 3관왕에 오르며 인공지능(AI)과 클라우드 기반 기업 디지털 전환 지원 역량을 인정받았다.메가존클라우드는 미국 라스베이거스에서 열린 'AWS 리…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:03",
+   "url": "https://zdnet.co.kr/view/?no=20261210170227"
   },
   {
    "id": "c43b33181537",
@@ -205,6 +357,18 @@
    "src": "DART 공시",
    "date": "2026-12-10 16:51",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000619"
+  },
+  {
+   "id": "ccd108123f5f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남, 美 무역협상 완료…최대 35% 관세안 공청회 예정 - 토큰포스트",
+   "desc": "베트남, 美 무역협상 완료…최대 35% 관세안 공청회 예정 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 16:51",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90cFRGR0pNVEt2Z0tXUFNmUEFkSjRUZHRJbDZDVktJa0g1Qm91UzY1cTJveWNEZ2pjbk5IOG92Q2VVUHJKdU90UnczUHFPQTVyTWdqdU90QdIBXEFVX3lxTE9vNE85VW9QTW5yVzEtWnhXNVBtVUk3bWRPQ1BkQnFXUG9fVkRwODlOemo5QTI5WUc0YktDd0tpelk4MV9HVG10eVV5bUlIOURVTk5ZSDdLRTlyeV9l?oc=5"
   },
   {
    "id": "ba3b775948f3",
@@ -532,6 +696,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000547"
   },
   {
+   "id": "1c61f6911556",
+   "cat": "IT",
+   "tags": [],
+   "title": "입셀·가톨릭의대, AI가 다음 실험 설계하는 줄기세포 자율실험실 개발",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 16:28",
+   "url": "https://www.hankyung.com/article/202612102420i"
+  },
+  {
    "id": "4c14763166b6",
    "cat": "IT",
    "tags": [],
@@ -658,6 +832,18 @@
    "src": "DART 공시",
    "date": "2026-12-10 16:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000536"
+  },
+  {
+   "id": "87844f326897",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "차바이오텍, 자이스와 손잡고 바이오 스타트업 연구 지원",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 16:20",
+   "url": "https://www.hankyung.com/article/202612102397i"
   },
   {
    "id": "a8c98abd0083",
@@ -6307,6 +6493,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 02:17",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fdlR6ME51aFVvRXg0WnZWV2FsV3RVdFNuMzVpRVpMaExvWmFWcEE1QzFTSm1GT1hnYjFaNFJ5MGlLNVBGdnBzRklCb2ZscTh1a1hnWXhJbFRpb0R1TUE?oc=5"
+  },
+  {
+   "id": "807dfe911322",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"미국 의회에서 '칩 수출 통제' 대중 강경론 득세\" - YTN",
+   "desc": "\"미국 의회에서 '칩 수출 통제' 대중 강경론 득세\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 02:17",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tMkpCQWtmTU5XWnFVQVZRTGplMXROeDYwM3dBMV9uOFA5cGFUclhJWTluMnJWakQ3MUJRU3ZLbF84U2piQzZzVjlKa01ZN1FvOFNNNlVoa3NhVVlUMWt4MnU4TjV3TGJYbmo0VTRHeFdfZ0s2WlE?oc=5"
   },
   {
    "id": "5bb144c95c99",
