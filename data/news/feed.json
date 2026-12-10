@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-11 08:24",
+ "updated": "2026-12-11 08:30",
  "count": 4000,
  "items": [
+  {
+   "id": "42e276425302",
+   "cat": "IT",
+   "tags": [],
+   "title": "오브젠, CRM 넘어 AI 데이터 보안으로…'제트' 앞세워 사업 확대",
+   "desc": "[지디넷코리아]오브젠이 기업 데이터 관리 기술을 바탕으로 인공지능(AI) 데이터 보안 시장에 진출한다.생성형 AI 확산에 따라 기업 내부 정보의 외부 유출 우려가 커지는 가운데 민감한 데이터를 보호하면서도 AI를 업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20261211081258"
+  },
+  {
+   "id": "df2d1cd30922",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "옵토닉스, 대한민국 기술대상 수상",
+   "desc": "옵토닉스는 지난 9일 서울 코엑스 2026 코리아 테크 페스티벌에서 대한민국 기술대상 산업통상부 장관상을 받았다고 10일 밝혔다. 대한민국 기술대상은 기술적 성과가 뛰어나고 국내 산업에 미치는 파급효과가 큰 우수 기…",
+   "src": "디일렉",
+   "date": "2026-12-11 08:28",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66690"
+  },
+  {
+   "id": "389b8a467323",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "KAI-LIG D&A, SIGINT 분야 공동 수출 협력",
+   "desc": "한국항공우주산업(KAI)와 LIG 디펜스&에어로스페이스(D&A)가 신호정보(SIGINT) 분야의 글로벌 시장 진출을 위해 전략적 협업을 추진한다. KAI와 LIG D&A는 10일 킨텍스의 대한민국 국제지상방위산업전(…",
+   "src": "디일렉",
+   "date": "2026-12-11 08:28",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66691"
+  },
+  {
+   "id": "6657de5212fd",
+   "cat": "업무",
+   "tags": [],
+   "title": "한화에어로, 노르웨이에 K9 포탑 시뮬레이터 수출",
+   "desc": "한화에어로스페이스가 K9 자주포 고정형 포탑 시뮬레이터 수출로 전 주기 방산 사업 모델을 확대한다. 한화에어로스페이스는 지난 9일 킨텍스의 대한민국 국제지상군방위산업전(K-DEX) 현장에서 노르웨이 국방물자청(NDM…",
+   "src": "디일렉",
+   "date": "2026-12-11 08:28",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66689"
+  },
+  {
+   "id": "b2cec01464a1",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "한화오션, 4724억 규모 FSRU 수주",
+   "desc": "한화오션이 아시아 지역 선주로부터 부유식 저장·재기화 설비(FSRU) 1척을 수주했다고 10일 공시를 통해 밝혔다. 계약 금액은 4724억원으로 지난해 매출의 3.7%다. 선박은 한화오션 거제사업장에서 건조돼 202…",
+   "src": "디일렉",
+   "date": "2026-12-11 08:28",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66688"
+  },
+  {
+   "id": "f2d3851e37e2",
+   "cat": "업무",
+   "tags": [],
+   "title": "아이폰 듀오, 100만 번 접었다 폈다…\"화면은 아직 멀쩡\"",
+   "desc": "[지디넷코리아]애플의 폴더블 아이폰 ‘아이폰 듀오’의 내구성을 확인하기 위해 한 달 넘게 진행한 화면 반복 접기 테스트에서 100만 회 접기에 성공했다고 미국 IT매체 씨넷이 10일(현지시간) 보도했다.보도에 따르면…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 08:26",
+   "url": "https://zdnet.co.kr/view/?no=20261211080000"
+  },
   {
    "id": "1a2467292546",
    "cat": "경제",
@@ -12013,6 +12079,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-09 16:55",
    "url": "https://www.hankyung.com/article/202612099829i"
+  },
+  {
+   "id": "ee68b08e54f3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 美 'AI칩 수출규제' 국방수권법안 반발…\"과학기술 무기화\" - 뉴스1",
+   "desc": "中, 美 'AI칩 수출규제' 국방수권법안 반발…\"과학기술 무기화\" 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 16:55",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ITWVRNUNtSktQc0IyVDR1dVpaSGY3eHM1RzhOMUFreExzaGd2NHBJcldMXzJvQnpTUWdFVjl5Q1E0aFY4UmRfTG13THdnWHZ0cnk2WG94MExuR0tXeHc?oc=5"
   },
   {
    "id": "972d5363f6e7",
@@ -42598,82 +42676,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-05 00:10",
    "url": "https://www.hankyung.com/article/202612050907i"
-  },
-  {
-   "id": "1a5cc9973e69",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] '선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-05 00:01",
-   "url": "https://www.hankyung.com/article/2026120509027"
-  },
-  {
-   "id": "650b909b62b6",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "엔비디아 7% 급락…오픈AI 성장 둔화 우려에 뉴욕증시 출렁[월가 업&다운]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 23:54",
-   "url": "https://www.hankyung.com/article/202612040894i"
-  },
-  {
-   "id": "f6501af3418b",
-   "cat": "경제",
-   "tags": [],
-   "title": "SK하닉 '60조' 美 공장 왜 철회했나…ADR 주가 7%대 하락",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 23:42",
-   "url": "https://www.hankyung.com/article/202612040890i"
-  },
-  {
-   "id": "085e5e9df3da",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"SK하이닉스, 美 뉴욕 낸드공장 건설 계획 철회⋯대중 수출규제 발목\" - 엠투데이",
-   "desc": "\"SK하이닉스, 美 뉴욕 낸드공장 건설 계획 철회⋯대중 수출규제 발목\" 엠투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 23:28",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkRG52VXdFWUJubUk3aU5zT3NIU0dQUkMta0FKVE45V0thdlhlaXNiZ0JxR3JqNWhsODA4c1hwZ1RudmdDR05xQ25VVGdzMHVlOXBSTXJSV083RjNmR2hwbjZyZDZidWhtTWw2ejJObw?oc=5"
-  },
-  {
-   "id": "476131edf537",
-   "cat": "국제",
-   "tags": [],
-   "title": "[속보] 트럼프, 中·北 정상과 회담 질문에 \"만나게 될 것\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 23:13",
-   "url": "https://www.hankyung.com/article/2026120408847"
-  },
-  {
-   "id": "1ff3e53f33fc",
-   "cat": "IT",
-   "tags": [],
-   "title": "EY 설문조사: 연결된 AI 에이전트 통제 체인을 갖춘 조직에서 비용 절감과 성장 재투자 보고 가능성 높아",
-   "desc": "[지디넷코리아] 조사 대상 조직 10곳 중 4곳 이상(41%)이 AI 에이전트에 중대한 비즈니스 의사결정 또는 승인 허용 거의 모든 조직(99%)이 지난 1년간 개입이나 시정 조치가 필요한 AI 에이전트 문제 또는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 23:10",
-   "url": "https://zdnet.co.kr/view/?no=20261204231003"
-  },
-  {
-   "id": "8614bd0be5e4",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "SK하이닉스 美 자회사, 뉴욕 낸드 공장 건설 계획 철회…美 대중 수출통제에 발목 - 뉴스핌",
-   "desc": "SK하이닉스 美 자회사, 뉴욕 낸드 공장 건설 계획 철회…美 대중 수출통제에 발목 뉴스핌",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 22:53",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SaF9FRmlZQXd0Y1l3ZHlsb1BJcVJ5Uy1UMWZVZFc2TzhtMHM1blZRSW1fT1ctT2dQRGZrUXRSd2tmLTJuclZ3Tk55MWdQaHFwM2Y4dUVTaGJKb2sz?oc=5"
   }
  ]
 }
