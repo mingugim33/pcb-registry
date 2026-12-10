@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 19:30",
+ "updated": "2026-12-10 19:45",
  "count": 4000,
  "items": [
   {
@@ -21,6 +21,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 19:22",
    "url": "https://zdnet.co.kr/view/?no=20261210095037"
+  },
+  {
+   "id": "fc34fb8dd004",
+   "cat": "경제",
+   "tags": [],
+   "title": "조원태 \"누가 '준비됐는지'가 중요\"…통합 D-7, 호반 겨냥 견제구",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 19:20",
+   "url": "https://www.hankyung.com/article/202612102689g"
   },
   {
    "id": "7d9394c7e84f",
@@ -175,6 +185,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261210182524"
   },
   {
+   "id": "6a204fc29266",
+   "cat": "경제",
+   "tags": [],
+   "title": "호반 직격한 조원태 \"꿈꾸는 사람·준비된 사람 달라\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 18:29",
+   "url": "https://www.hankyung.com/article/2026121028501"
+  },
+  {
    "id": "0e0adeb72ce0",
    "cat": "경제",
    "tags": [],
@@ -289,6 +309,18 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iTXBMZDVjazlwbkRMaFplX3Yyc0kzRkxJNVFOM1Y5UUdtdERBa2o5RzdrMllnSzN3MUw0TTBsRFlsbmk5OHF3OHAydlp1UklBcHpIN0RxQmpNNkRQdkVUYW9RVWVTYWNjakxz0gFUQVVfeXFMUG5xZF9NMVA0dkNMNlpHT1l2NENBbHZLR3g2eXBnVjRGNC12R3FiWFdwYVF6Tzh6cW81NmliMXBqYzVLc0ptSkR5OVF2cTYzcGRWeERU?oc=5"
   },
   {
+   "id": "2f77aeaf1f18",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 ‘반도체 3법’ 동맹국도 대중수출 통제 압박 - 세계일보",
+   "desc": "美 ‘반도체 3법’ 동맹국도 대중수출 통제 압박 세계일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 18:24",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yRzhhWlM2OU1Ldi1oRnBXY3A1ZnN5UVI4OE9sRl9nVkhoakEtNmJuYVBnZEFUVVhyUE5iOUNIS1pvMFEzSXQzWnFSTU1wY3lI?oc=5"
+  },
+  {
    "id": "77bea8c58cd3",
    "cat": "IT",
    "tags": [],
@@ -317,6 +349,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 18:20",
    "url": "https://zdnet.co.kr/view/?no=20261210182018"
+  },
+  {
+   "id": "ec4989043785",
+   "cat": "일반",
+   "tags": [],
+   "title": "'조희대 탄핵안' 국회 통과…사상 초유 대법원장 탄핵심판 절차 개시",
+   "desc": "조희대 대법원장에 대한 탄핵소추안이 10일 국회 본회의를 통과했다. 현직 대법원장에 대한 탄핵소추안이 국회에서 가결된 것은 헌정사상 처음이다. 이에 따라 조 대법원장은 탄핵소추 의결서가 전달되는 즉시 직무가 정지되며…",
+   "src": "전자신문",
+   "date": "2026-12-10 18:20",
+   "url": "https://www.etnews.com/20261210000508"
   },
   {
    "id": "3a5450475d76",
@@ -366,7 +408,7 @@
    "id": "a64bc3e17bf1",
    "cat": "경제",
    "tags": [],
-   "title": "'5대 시한폭탄' 한꺼번에 터질라…한국 대기업들 '초긴장'",
+   "title": "'시한폭탄' 언제 터질지 모른다…한국 대기업들 '초긴장'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 18:13",
@@ -466,7 +508,7 @@
    "id": "a4fccec41558",
    "cat": "경제",
    "tags": [],
-   "title": "슈퍼 엘니뇨, 방산업계엔 되레 기회?",
+   "title": "[단독] 슈퍼 엘니뇨, 방산업계엔 되레 기회?",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 18:04",
@@ -42606,50 +42648,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-04 17:29",
    "url": "https://www.hankyung.com/article/2026120405261"
-  },
-  {
-   "id": "373a4e8d8fb0",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "\"이렇게까지 폭격하는 경우 없었다\"…3시간 난타 당한 젠슨 황 [이상은의 워싱턴나우]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 17:29",
-   "url": "https://www.hankyung.com/article/202612040473i"
-  },
-  {
-   "id": "f0fd09c7c12c",
-   "cat": "사회",
-   "tags": [],
-   "title": "대화 복귀냐, 강경 투쟁이냐…민주노총 위원장 '결선 투표'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-04 17:29",
-   "url": "https://www.hankyung.com/article/2026120405021"
-  },
-  {
-   "id": "d82425c87937",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 세상에 불 밝힐 백의의 천사들",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-04 17:29",
-   "url": "https://www.hankyung.com/article/2026120405071"
-  },
-  {
-   "id": "ab6eadd04c27",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)육일씨엔에쓰 - 주요사항보고서(소송등의제기)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 17:28",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000631"
   }
  ]
 }
