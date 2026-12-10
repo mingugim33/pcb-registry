@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-10 11:45",
+ "updated": "2026-12-10 12:00",
  "count": 4000,
  "items": [
+  {
+   "id": "6fa55c3def2e",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"매장 규모 차별\"…공정위, 아디다스에 과징금 2억5500만원",
+   "desc": "[지디넷코리아]아디다스코리아가 대리점 매장의 규모와 상권 등에 따라 등급을 나누고 주문할 수 있는 상품을 제한하다 공정거래위원회의 제재를 받았다.공정위는 아디다스코리아의 대리점법 위반 행위에 대해 시정명령과 과징금…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261210090814"
+  },
+  {
+   "id": "300c5930319a",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "ASML \"美 수출 통제 강화, 기술 우위 훼손·中보복 초래\" - 이데일리",
+   "desc": "ASML \"美 수출 통제 강화, 기술 우위 훼손·中보복 초래\" 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 11:52",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWZrc2UxLWctYzFqYUM4N09JLW9IWEhSS2V3bDF4SWxINGlqbk9TNEhrMUdwYVRZSUlIT2Uwam96YmFfc1VseXNqVXRIZjRFTTg4NENFcTN3LXZhZm1haVBWZjZub2JZc0RxMXVtd2E5TFlHUjhYeTh4WnNtQnBnYw?oc=5"
+  },
+  {
+   "id": "2887aee02b71",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI에 매달 수십억 쓰던 뉴타닉스…자체 인프라로 돌파구",
+   "desc": "[지디넷코리아]외부 인공지능(AI) 모델 사용료로 매달 15억~25억원을 지출하던 뉴타닉스가 자체 AI 인프라 구축을 통해 토큰당 비용을 대폭 낮췄다. 외부 AI 서비스 의존도를 낮춰 운영 비용 예측 가능성을 높이고…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 11:48",
+   "url": "https://zdnet.co.kr/view/?no=20261210111549"
+  },
+  {
+   "id": "32d72f2776c6",
+   "cat": "IT",
+   "tags": [],
+   "title": "엑셈, 금융 IT 이노베이션 콘퍼런스 참여...‘엑스튜너 AI’ 소개",
+   "desc": "[지디넷코리아]AI 및 IT 인프라 성능 관리 솔루션 전문 기업 엑셈(대표 조종암, 고평석)이 9일 더그랜드롯데 서울에서 열린 ‘제22회 금융 IT 이노베이션 콘퍼런스’에 참여했다. 행사에서 엑셈은 전시 부스를 운영…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 11:46",
+   "url": "https://zdnet.co.kr/view/?no=20261210114621"
+  },
+  {
+   "id": "f6e999c22cd7",
+   "cat": "IT",
+   "tags": [],
+   "title": "제미나이서 앤트로픽·오픈AI 모델도 쓴다…구글 클라우드 AI 생태계 확장",
+   "desc": "[지디넷코리아]구글 클라우드가 기업용 인공지능(AI) 에이전트에 자체 모델 제미나이뿐 아니라 앤트로픽과 오픈AI 모델까지 도입한다.기업이 특정 AI 모델이나 클라우드 환경에 종속되지 않고 업무 특성에 맞는 기술을 활…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 11:44",
+   "url": "https://zdnet.co.kr/view/?no=20261210114343"
+  },
   {
    "id": "02e29abd3afe",
    "cat": "공시",
@@ -13,6 +67,16 @@
    "src": "DART 공시",
    "date": "2026-12-10 11:39",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000190"
+  },
+  {
+   "id": "6448c6bcfb26",
+   "cat": "IT",
+   "tags": [],
+   "title": "한화에어로, 노르웨이에 727억원 규모 K9 훈련장비 공급",
+   "desc": "[지디넷코리아]한화에어로스페이스가 실제 자주포 내부를 재현한 모의 훈련장비를 노르웨이에 공급하며 방산 사업을 장비 수출에서 교육과 정비로 넓힌다.한화에어로스페이스는 노르웨이 국방물자청(NDMA)과 727억원 규모 K…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 11:35",
+   "url": "https://zdnet.co.kr/view/?no=20261210113531"
   },
   {
    "id": "3a788d602424",
@@ -45,6 +109,26 @@
    "src": "디일렉",
    "date": "2026-12-10 11:30",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66641"
+  },
+  {
+   "id": "c306c142824a",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT나스미디어, 넥슨 FC 캠페인으로 네이버 어워즈 수상",
+   "desc": "[지디넷코리아]월드컵을 향한 축구 팬 관심을 게임 브랜드로 연결한 KT나스미디어 디지털 마케팅 전략이 성과를 인정받았다.KT나스미디어는 넥슨 FC 온라인 캠페인으로 2026 네이버 파트너 어워즈 브랜딩 캠페인 부문을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 11:30",
+   "url": "https://zdnet.co.kr/view/?no=20261210111927"
+  },
+  {
+   "id": "9ff1d7ad3fea",
+   "cat": "IT",
+   "tags": [],
+   "title": "넷플릭스, 자살예방 캠페인 알리기 나선다",
+   "desc": "[지디넷코리아]넷플릭스가 정부 자살예방 캠페인 확산에 동참하며 생명 존중 문화 조성에 힘을 보탠다.넷플릭스는 국무조정실 범정부 생명지킴추진본부 자살예방 캠페인 영상 확산에 동참한다고 10일 밝혔다.천명지킴 프로젝트는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 11:30",
+   "url": "https://zdnet.co.kr/view/?no=20261210110138"
   },
   {
    "id": "188ac8106cd6",
@@ -294,6 +378,19 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 11:06",
    "url": "https://zdnet.co.kr/view/?no=20261210110621"
+  },
+  {
+   "id": "19bbed7a6e5e",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "엔비디아, 복귀한 젠슨 황 연봉 1달러로…타이완 수출규제 위반 벌금 경고 - 뉴스웍스",
+   "desc": "엔비디아, 복귀한 젠슨 황 연봉 1달러로…타이완 수출규제 위반 벌금 경고 뉴스웍스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 11:06",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WN2Q4UzFTcWF2N3Y5OTFXd2l1MDk4ejlHaVAtUVlKaFk3SHJMQjZQQkVTZXFDTU91clZaNXduVmZreWpNUUo5WngyRXBlbmVJZEJVbTRNOUY3MHRpYWhCU3VNSC1ockgzc2F0dXdpMNIBc0FVX3lxTE1jRnF0cFNFNzRwVFlPTGlRTUVIQUtUOG92ZzNVcmtkaWVfaEdvZkZWM0VBZ04yaXRqTnJ3dWdibGNnSFNyeVVRaW9fTGNIbXJYSERJblVuNzljU1hwdlVWZWx1aG5NVEcyd0lKNTRVam5XS00?oc=5"
   },
   {
    "id": "0e240f380cf4",
@@ -4124,6 +4221,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-09 18:20",
    "url": "https://www.hankyung.com/article/2026120902091"
+  },
+  {
+   "id": "3150cc47a2dd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“트럼프 최대 300% 관세 경고”…안도걸 “한국산 부품 없인 美 제조업도 부담” - KNS뉴스통신",
+   "desc": "“트럼프 최대 300% 관세 경고”…안도걸 “한국산 부품 없인 美 제조업도 부담” KNS뉴스통신",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 18:18",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iTlhmTS1uU3F2V0FWei14aVRhTy1kWk1GcWZrN2dlVGV0eWFxMDd0NHF1YlB3eWJQZ0xYNGZTbDdZakFpblB3dWxMYTNwa3UzdVZ6bW1LYTNHVzd1Z1BfT1pVNGE?oc=5"
   },
   {
    "id": "bfe556f2064b",
@@ -42513,108 +42622,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 08:54",
    "url": "https://www.hankyung.com/article/2026120489106"
-  },
-  {
-   "id": "b66c558f6ec5",
-   "cat": "경제",
-   "tags": [],
-   "title": "프랑스 오크통 임대업체 파산…와인 업계 자금난 가중",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 08:53",
-   "url": "https://www.hankyung.com/article/202612048895i"
-  },
-  {
-   "id": "138ad6f6e3ae",
-   "cat": "IT",
-   "tags": [],
-   "title": "대웅제약, 나보타 쿠웨이트 출시…중동 7개국 진출",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-04 08:51",
-   "url": "https://www.hankyung.com/article/202612048904i"
-  },
-  {
-   "id": "e0fba2d4f430",
-   "cat": "IT",
-   "tags": [],
-   "title": "전액 국비 지원에 대기업 채용 연계까지…연말 교육생 모집 총정리",
-   "desc": "[지디넷코리아]진학사 캐치가 12월 첫째 주를 맞아 넥스트러너스·다쏘시스템코리아·윈스테크넷·케이비에스미디어·서울대학교산학협력단·앤시스코리아·NHN클라우드·한화로보틱스·SK쉴더스 등 9개 기업·기관의 교육생 모집 일정…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 08:48",
-   "url": "https://zdnet.co.kr/view/?no=20261204084806"
-  },
-  {
-   "id": "3e55a20f125e",
-   "cat": "일반",
-   "tags": [],
-   "title": "삭발에 흰 죄수복, 손발엔 족쇄…갱단원 563명 집단재판 나선 엘살바도르",
-   "desc": "강력한 갱단 소탕 정책을 펼치고 있는 중미 엘살바도르에서 갱단 조직원으로 지목된 563명에 대한 집단재판이 시작됐다. 살인과 테러 등 각종 범죄 혐의를 받는 피고인들은 손과 발에 수갑과 족쇄를 찬 채 교도소에서 화상…",
-   "src": "전자신문",
-   "date": "2026-12-04 08:45",
-   "url": "https://www.etnews.com/20261203000322"
-  },
-  {
-   "id": "4f17f832e6d9",
-   "cat": "IT",
-   "tags": [],
-   "title": "보로노이 'VRN11', 국내 임상 1b/2상 승인…1차 치료 환자까지 확대",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-04 08:42",
-   "url": "https://www.hankyung.com/article/202612048870i"
-  },
-  {
-   "id": "a060d8bf7c42",
-   "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "파라다이스세가사미, 영종구와 손잡고 문화예술·관광 활성화 나선다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 08:40",
-   "url": "https://www.hankyung.com/article/202612048839g"
-  },
-  {
-   "id": "51ca42d4fbaa",
-   "cat": "증권",
-   "tags": [],
-   "title": "[오늘의 증권가 콜] AI 스마트사업 구체화에...현대오토에버, 코나아이 등 '웃음'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 08:35",
-   "url": "https://www.hankyung.com/article/202612048761i"
-  },
-  {
-   "id": "4b5f19536278",
-   "cat": "업무",
-   "tags": [],
-   "title": "\"아이폰20 프로, 티타늄 프레임 채택…3D 프린팅 활용\"",
-   "desc": "[지디넷코리아]애플이 내년 가을 출시할 것으로 예상되는 20주년 기념 아이폰 ‘아이폰20 프로’(가칭)에 티타늄 소재를 다시 적용할 가능성이 제기됐다.IT매체 맥루머스는 3일(현지시간) 유명 IT 팁스터 픽스드포커스…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 08:35",
-   "url": "https://zdnet.co.kr/view/?no=20261204081255"
-  },
-  {
-   "id": "ba76a63531f7",
-   "cat": "사회",
-   "tags": [],
-   "title": "'부산병' 무섭네…이대로 가면 '역대급 기록' 쓴다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-04 08:35",
-   "url": "https://www.hankyung.com/article/202612048825H"
-  },
-  {
-   "id": "6de05c08f07d",
-   "cat": "증권",
-   "tags": [],
-   "title": "美 NSA 경고에 테크기업까지 '보안' 비상…주목할만한 국내 보안주는",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 08:32",
-   "url": "https://www.hankyung.com/article/202612048832i"
   }
  ]
 }
