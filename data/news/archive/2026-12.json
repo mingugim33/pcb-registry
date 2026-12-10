@@ -1,7 +1,135 @@
 {
  "month": "2026-12",
- "count": 6116,
+ "count": 6139,
  "items": [
+  {
+   "id": "d70734aeee0f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK스퀘어 - 주요사항보고서(자기주식처분결정) (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 18:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210801005"
+  },
+  {
+   "id": "b2c56e126787",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL - 타법인주식및출자증권취득결정 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 18:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800995"
+  },
+  {
+   "id": "6cad8839b38e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화솔루션 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800980"
+  },
+  {
+   "id": "98772423eb8a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK하이닉스 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000762"
+  },
+  {
+   "id": "e6f3652de9f8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에스케이임업 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000770"
+  },
+  {
+   "id": "173611677874",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000755"
+  },
+  {
+   "id": "efc37bb436ee",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)샘표 - [첨부추가]주요사항보고서(회사합병결정) (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261030801011"
+  },
+  {
+   "id": "a22395561e37",
+   "cat": "업무",
+   "tags": [],
+   "title": "파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 개발",
+   "desc": "파네시아가 미국 고성능컴퓨팅 기업 OSS와 인공지능(AI) 데이터센터용 CXL 스위치 트레이를 공동 개발한다.파네시아는 10일 자체 개발한 'PCIe 6.4-CXL 3.2 퓨전 스위치'를 OSS의 확장 시스템 설계·…",
+   "src": "디일렉",
+   "date": "2026-12-10 17:48",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66661"
+  },
+  {
+   "id": "82aee323cd97",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "자이스, 차바이오텍과 '이미징 센터' 구축 MOU 체결",
+   "desc": "글로벌 광학 솔루션 기업 자이스가 국내 바이오 기업 차바이오텍과 전략적 업무협약(MOU)을 체결했다고 10일 밝혔다. 차바이오텍이 조성하는 판교 제2테크노밸리 CGB(Cell Gene Bioplatform) K-바이…",
+   "src": "디일렉",
+   "date": "2026-12-10 17:47",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66660"
+  },
+  {
+   "id": "9de203babad9",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 시대, 브랜드 성공전략...\"자사 차별점 일관되게 설명해야\"",
+   "desc": "[지디넷코리아]자사의 차별점을 일관되게 설명할 수 있는 브랜드가 인공지능(AI) 시대에 소비자의 선택을 받을 것이라는 전망이 나왔다. 이런 선택을 지속하려면 소비자에게 각인할 수 있는 브랜드를 만들고, 소구할 수 있…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:47",
+   "url": "https://zdnet.co.kr/view/?no=20261210172135"
+  },
+  {
+   "id": "3363629da6dc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서울전자통신 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:46",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900915"
+  },
   {
    "id": "8301fd940689",
    "cat": "공시",
@@ -75,6 +203,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800962"
   },
   {
+   "id": "49f8959eca8c",
+   "cat": "IT",
+   "tags": [],
+   "title": "국가안보실 \"국가주요기반시설 디지털 자산 전부 파악\"",
+   "desc": "[지디넷코리아]정부가 사이버 침해 이전에 위협을 탐지, 식별, 추적, 차단하기 위해 세계 수준의 보안 인공지능(AI) 모델 개발을 진행한다. 에너지, 통신, 금융 등 국가주요기반시설의 디지털 자산 전수조사를 추진한다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:42",
+   "url": "https://zdnet.co.kr/view/?no=20261210160154"
+  },
+  {
    "id": "22f7e0d8582f",
    "cat": "증권",
    "tags": [],
@@ -145,6 +283,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000717"
   },
   {
+   "id": "d8ca3e240587",
+   "cat": "국제",
+   "tags": [],
+   "title": "'매파 본색' 워시 \"물가 안정이 우선\"…고금리 터널 길어지나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 17:39",
+   "url": "https://www.hankyung.com/article/2026121027111"
+  },
+  {
+   "id": "21b802ee15b7",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'불륜' 젠슨 황 연봉 1달러 됐다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 17:38",
+   "url": "https://www.hankyung.com/article/2026121027121"
+  },
+  {
    "id": "131cb16cd6db",
    "cat": "증권",
    "tags": [],
@@ -201,6 +361,16 @@
    "src": "DART 공시",
    "date": "2026-12-10 17:31",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000730"
+  },
+  {
+   "id": "d5894dce5463",
+   "cat": "IT",
+   "tags": [],
+   "title": "[부음] 박준규(에이디테크놀로지 대표이사) 씨 부친상",
+   "desc": "[지디넷코리아]▲박성조씨 별세, 박준규(에이디테크놀로지 대표이사)·영선씨 부친상, 박미희·박미경씨 부친상, 김효정씨 시부상, 조양주·전지홍씨 장인상 = 9일, 연세대학교 용인장례식장 특실, 발인 11일 오전 7시,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 17:31",
+   "url": "https://zdnet.co.kr/view/?no=20261210173117"
   },
   {
    "id": "50be44a25ebb",
@@ -271,6 +441,16 @@
    "url": "https://www.hankyung.com/article/2026121026431"
   },
   {
+   "id": "af8ffbacea83",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"돈도 그만큼 많이 벌 줄 알았는데\"…속 빈 호황에 '한숨'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 17:27",
+   "url": "https://www.hankyung.com/article/2026121026531"
+  },
+  {
    "id": "019f057e42dc",
    "cat": "공시",
    "tags": [
@@ -281,6 +461,26 @@
    "src": "DART 공시",
    "date": "2026-12-10 17:26",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000688"
+  },
+  {
+   "id": "d312684caa69",
+   "cat": "국제",
+   "tags": [],
+   "title": "中, HBM 개발 차질…빨라야 2년 뒤 양산",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 17:26",
+   "url": "https://www.hankyung.com/article/2026121026551"
+  },
+  {
+   "id": "a9b62c34bf63",
+   "cat": "국제",
+   "tags": [],
+   "title": "美·中·러 우주전쟁…지구 궤도 '핵 위성' 쏜다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 17:25",
+   "url": "https://www.hankyung.com/article/2026121026541"
   },
   {
    "id": "f7b84e8fc4e5",
@@ -301,6 +501,36 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 17:24",
    "url": "https://www.hankyung.com/article/2026121026481"
+  },
+  {
+   "id": "5aec399208a8",
+   "cat": "국제",
+   "tags": [],
+   "title": "주택난 해결 나선 美…AI로 건설기간 단축",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 17:24",
+   "url": "https://www.hankyung.com/article/2026121026511"
+  },
+  {
+   "id": "87551aec407a",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 봉쇄 강화…이란, 가스·의약품 수입 꽉 막혔다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 17:24",
+   "url": "https://www.hankyung.com/article/2026121026521"
+  },
+  {
+   "id": "1dbb08fee0cc",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 후티반군 폭격 맞은 사우디의 상징 '킹덤타워'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 17:24",
+   "url": "https://www.hankyung.com/article/2026121026501"
   },
   {
    "id": "60be1d998c7e",
@@ -577,6 +807,16 @@
    "src": "DART 공시",
    "date": "2026-12-10 16:58",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900836"
+  },
+  {
+   "id": "75197428d55f",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"뇌에 전선 꽂아 원격 조종\"…살아있는 '비둘기 드론'에 술렁",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 16:58",
+   "url": "https://www.hankyung.com/article/2026121024517"
   },
   {
    "id": "672a77867257",
@@ -2972,6 +3212,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 14:03",
    "url": "https://zdnet.co.kr/view/?no=20261210111353"
+  },
+  {
+   "id": "80c6a4f57172",
+   "cat": "국제",
+   "tags": [],
+   "title": "하이닉스는 글로벌 사업 확장을 위해 미국의 수출 제한과 지정학적 정책 리스크에 어떻게 대응할 수 있을까요? - Traders Union",
+   "desc": "하이닉스는 글로벌 사업 확장을 위해 미국의 수출 제한과 지정학적 정책 리스크에 어떻게 대응할 수 있을까요? Traders Union",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 14:01",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMVdTZ2VZcHZEdmtJaWtteURFejhXLU9aeDVVWmJUNHN3ZW5PSk5TS2swVWJISVdaUFUydlhaRHVwYlBhZl9rQTVzd2dqX0JUUFBSY2k3aXlQeDNkY2x5SUEtcUZKWThNVkRXUVI0eVlCWGVhZVBSMDBzYXJ6NHZYWFI4NVo?oc=5"
   },
   {
    "id": "ce7d0d7428b1",
