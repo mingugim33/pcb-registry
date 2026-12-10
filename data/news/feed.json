@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-10 21:30",
+ "updated": "2026-12-10 21:45",
  "count": 4000,
  "items": [
+  {
+   "id": "de2d92c56502",
+   "cat": "업무",
+   "tags": [],
+   "title": "고점서 30% 넘게 추락한 금값…내년에 5천달러 회복할까?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 21:27",
+   "url": "https://www.hankyung.com/article/202612103039i"
+  },
+  {
+   "id": "bb9d0d283411",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"대체 무슨 맛이야?\"…한국 상륙한 '보라색 술' 정체 [현장+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 21:00",
+   "url": "https://www.hankyung.com/article/202612101833g"
+  },
   {
    "id": "6770a782a9bb",
    "cat": "사회",
@@ -52,7 +72,7 @@
    "id": "565f18edfeec",
    "cat": "경제",
    "tags": [],
-   "title": "\"생일선물 고르기 어려웠는데\"…요즘 뜨는 '대세 선물' [트렌드+]",
+   "title": "\"옷 선물하느니 이게 낫지\"…요즘 뜨는 카톡 선물 정체 [트렌드+]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 20:00",
@@ -1455,7 +1475,7 @@
    "id": "390f91e65aff",
    "cat": "경제",
    "tags": [],
-   "title": "[단독] \"왜 뷰티에 손 대냐\"…올영-무신사 2년 전 그날 '공방'",
+   "title": "[단독] 무신사 \"올영이 뷰티사업 하지말라 회유\"…올영 \"사실 아냐\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 17:29",
@@ -2368,7 +2388,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "4면 벤딩 넣고 빼고…새 아이폰 4종 나온다",
+   "title": "4면 벤딩 넣고 빼고… 내년 새 아이폰 4종 나온다",
    "desc": "애플이 내년 아이폰 출시 20주년을 맞아 선보일 프리미엄 라인업 '프로'와 '프로맥스' 모델을 차세대 디스플레이 기술인 '4면 벤딩' 적용과 미적용 모델 두 가지 버전으로 나눠 출시한다. 반도체 원가 급등에 따른 '…",
    "src": "전자신문",
    "date": "2026-12-10 16:30",
@@ -6623,6 +6643,18 @@
    "src": "한국경제 연예",
    "date": "2026-12-10 09:35",
    "url": "https://www.hankyung.com/article/202612101010H"
+  },
+  {
+   "id": "35808094b2ec",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[단독] 삼성중공업 '원자력 LNG선' 상용화 장애물 제거...美 파트너사 군사 수출통제 제외 - 더구루",
+   "desc": "[단독] 삼성중공업 '원자력 LNG선' 상용화 장애물 제거...美 파트너사 군사 수출통제 제외 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 09:35",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1RmstLVNuUnpZSVRuWHdUdnRfd2Rmal85S2JQaEtyY3lIYzdRajdoOTFrb2w3LUo0bzBLRWlKQ196ZW1yZ2FBY1BnelphemdaVTB2VGRxNUttcGp0Wnc?oc=5"
   },
   {
    "id": "58abc36f39cc",
@@ -42631,36 +42663,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 17:42",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZ19wRDgwUWFLYUMtdW5iWHVYM2pGWWMyeTR2Q0xjaVg2QWp4X21hVjlIV3g3YWdWQm5WaEcxcERiMFNVWFJDeHlDTlJFVGg2aWdSaVZrZl9FYTBDTWpCV9IBeEFVX3lxTE5nQU1hNUhIelRRcnZWbzdUWjJ1bDVpQlJQYTVLMWNWU28xUFVIV0l0akxMWmdTVW9jZEJLb2tvOGcxTEIyRUZQaVZGcG0zQWtnV2FxN0YyeXM5eUJhdm54aEVmNTlYN2xSMk5IMEZFaGdseVA2cy1YNw?oc=5"
-  },
-  {
-   "id": "cee1c1327bdb",
-   "cat": "증권",
-   "tags": [],
-   "title": "하나증권이 '옛 라이벌' 출신을 대표로 낙점한 까닭",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 17:41",
-   "url": "https://www.hankyung.com/article/2026120405861"
-  },
-  {
-   "id": "15b86c9f5d48",
-   "cat": "증권",
-   "tags": [],
-   "title": "전기차 세액공제 호재, 현대차·기아 재평가 기대",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 17:41",
-   "url": "https://www.hankyung.com/article/2026120405891"
-  },
-  {
-   "id": "b2366289a26c",
-   "cat": "IT",
-   "tags": [],
-   "title": "일단 파업 멈췄지만…효성중공업, 4400만원 임금 격차 좁힐까",
-   "desc": "[지디넷코리아]효성중공업 사무기술직 노동조합이 약 3주간 이어온 전면파업을 종료하고 사측과 집중교섭에 나선다. 노사 갈등은 일단 진정 국면에 접어들었지만 경쟁사 대비 낮은 보상 수준과 사내 처우 격차 등 핵심 쟁점이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 17:40",
-   "url": "https://zdnet.co.kr/view/?no=20261204172600"
   }
  ]
 }
