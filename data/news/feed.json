@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-11 00:45",
+ "updated": "2026-12-11 01:00",
  "count": 4000,
  "items": [
+  {
+   "id": "ebe12c161ad7",
+   "cat": "업무",
+   "tags": [],
+   "title": "US appeals court upholds Samsung's key OLED pixel layout patent, in a challenge started by BOE, CSOT, Tianma and Visionox",
+   "desc": "The US Court of Appeals for the Federal Circuit has ruled on the challenge that several Chinese display makers filed aga…",
+   "src": "OLED-Info",
+   "date": "2026-12-11 01:00",
+   "url": "https://www.oled-info.com/us-appeals-court-upholds-samsungs-key-oled-pixel-layout-patent-challenge-started-boe"
+  },
+  {
+   "id": "3075c2267ac4",
+   "cat": "경제",
+   "tags": [],
+   "title": "국내 '1호 쥐 박사' 전순표 세스코 총회장 별세",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 00:34",
+   "url": "https://www.hankyung.com/article/2026121030771"
+  },
+  {
+   "id": "8e8834fa7c23",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "연봉 1달러로 돌아온 젠슨황…엔비디아는 그래도 건재했다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 00:22",
+   "url": "https://www.hankyung.com/article/202612113123i"
+  },
   {
    "id": "1577b8c0e52a",
    "cat": "업무",
@@ -1159,7 +1191,7 @@
    "id": "d0bb6e8bbe0e",
    "cat": "경제",
    "tags": [],
-   "title": "발 연구 외길 30년…\"충격 흡수 열쇠는 뒤꿈치\"",
+   "title": "발 연구 30년…\"충격 흡수 열쇠는 뒤꿈치\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 17:56",
@@ -1189,7 +1221,7 @@
    "id": "0d168939bbd1",
    "cat": "경제",
    "tags": [],
-   "title": "동서·동서식품, 이웃돕기 성금 8억 기탁",
+   "title": "동서·동서식품, 이웃돕기 8억 기탁",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 17:55",
@@ -1231,7 +1263,7 @@
    "id": "1bca42d522e2",
    "cat": "경제",
    "tags": [],
-   "title": "기아·맥도날드, 지역 상생 공로로 대통령 표창",
+   "title": "'지역 기업과의 상생' 공로…기아·맥도날드 대통령 표창",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 17:53",
@@ -42629,38 +42661,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-04 18:04",
    "url": "https://www.hankyung.com/article/2026120406131"
-  },
-  {
-   "id": "0c43c137ab4b",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "\"이번엔 진짜 반등인 줄\"…삼전닉스 급락에 개미들 '멘붕' [분석+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 18:03",
-   "url": "https://www.hankyung.com/article/2026120406586"
-  },
-  {
-   "id": "6196ab65b5e0",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"내 연락처 외부에 흘리면 어쩌나\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-04 18:03",
-   "url": "https://www.hankyung.com/article/2026120406121"
-  },
-  {
-   "id": "d9bdbf4c6781",
-   "cat": "IT",
-   "tags": [],
-   "title": "네카오의 반격…이달 AI 비서 출시",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-04 18:03",
-   "url": "https://www.hankyung.com/article/2026120406111"
   }
  ]
 }

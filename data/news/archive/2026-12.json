@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 6282,
+ "count": 6285,
  "items": [
+  {
+   "id": "ebe12c161ad7",
+   "cat": "업무",
+   "tags": [],
+   "title": "US appeals court upholds Samsung's key OLED pixel layout patent, in a challenge started by BOE, CSOT, Tianma and Visionox",
+   "desc": "The US Court of Appeals for the Federal Circuit has ruled on the challenge that several Chinese display makers filed aga…",
+   "src": "OLED-Info",
+   "date": "2026-12-11 01:00",
+   "url": "https://www.oled-info.com/us-appeals-court-upholds-samsungs-key-oled-pixel-layout-patent-challenge-started-boe"
+  },
+  {
+   "id": "3075c2267ac4",
+   "cat": "경제",
+   "tags": [],
+   "title": "국내 '1호 쥐 박사' 전순표 세스코 총회장 별세",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 00:34",
+   "url": "https://www.hankyung.com/article/2026121030771"
+  },
+  {
+   "id": "8e8834fa7c23",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "연봉 1달러로 돌아온 젠슨황…엔비디아는 그래도 건재했다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 00:22",
+   "url": "https://www.hankyung.com/article/202612113123i"
+  },
   {
    "id": "1577b8c0e52a",
    "cat": "업무",
