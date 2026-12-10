@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 5695,
+ "count": 5715,
  "items": [
+  {
+   "id": "ee80d05bf0d7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한솔아이원스 - 유상증자1차발행가액결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 11:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900210"
+  },
+  {
+   "id": "91268693e39c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)티로보틱스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 11:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900192"
+  },
+  {
+   "id": "95a8e3279d38",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“韓 관세 15% 유지되겠지만…대미 통상 전략 다시 짜야” - 이데일리",
+   "desc": "“韓 관세 15% 유지되겠지만…대미 통상 전략 다시 짜야” 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 11:08",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGZJVzc0cHBhVnFWS1oyT2g1OVJPaTc4S3JVWkhhZFRDMFY1VjRBNGRRbDEzemNsM3ZpT0VLa1hGZWpvajh5RWx0djlZNzV4S0t0dnpyaXR2ckotMnBoalRRV0pLd2Fqalh4OUNoTVN3a2RKNlkxSWItZWNnNVhXXw?oc=5"
+  },
   {
    "id": "2558c369e4c4",
    "cat": "IT",
@@ -33,6 +69,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:58",
    "url": "https://zdnet.co.kr/view/?no=20261210093204"
+  },
+  {
+   "id": "249bebadf8e3",
+   "cat": "국제",
+   "tags": [],
+   "title": "美, 주택 건설 인허가 절차에 AI 도입…주택난 완화할까?",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 10:57",
+   "url": "https://www.hankyung.com/article/202612101037i"
   },
   {
    "id": "80f530498f36",
@@ -67,6 +113,36 @@
    "src": "DART 공시",
    "date": "2026-12-10 10:54",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800165"
+  },
+  {
+   "id": "df3c2597929e",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 Fed, 내년 최대 3회 인상 열어놨다… 경기 둔화 우려에 장기물 금리 하락 [심성미의 중앙은행 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:53",
+   "url": "https://www.hankyung.com/article/202612101322i"
+  },
+  {
+   "id": "c72d1a2ad18c",
+   "cat": "일반",
+   "tags": [],
+   "title": "기술자립 이끈 대·중소기업 상생…국산화 넘어 글로벌 시장으로",
+   "desc": "전량 수입에 의존하던 전자여권 핵심소재가 국산화되면서 구매단가는 30% 가까이 낮아지고 납기는 4개월에서 1개월로 줄었다. 제철 부산물과 폐플라스틱은 고내구성 철도 침목으로 재탄생했다. 20년 넘게 이어진 원전 기자…",
+   "src": "전자신문",
+   "date": "2026-12-10 10:51",
+   "url": "https://www.etnews.com/20261210000191"
+  },
+  {
+   "id": "c1b97ffc4ec0",
+   "cat": "경제",
+   "tags": [],
+   "title": "국민성장펀드 내년 40조원 공급…해외 창업기업에도 첫 투자 검토",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:51",
+   "url": "https://www.hankyung.com/article/2026121013796"
   },
   {
    "id": "30357653039b",
@@ -149,6 +225,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261210100632"
   },
   {
+   "id": "4596bd5e1740",
+   "cat": "경제",
+   "tags": [],
+   "title": "양병내 KTC 원장 \"K전력기기 수출 호황…시험·인증 인프라도 늘려야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:40",
+   "url": "https://www.hankyung.com/article/202612101046i"
+  },
+  {
    "id": "49c9e7c4aceb",
    "cat": "IT",
    "tags": [],
@@ -181,6 +267,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261210103857"
   },
   {
+   "id": "633d9c8441f1",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "자동차 부품강자 코렌스, 한화에어로와 손잡고 美 방산시장 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:37",
+   "url": "https://www.hankyung.com/article/202612101351i"
+  },
+  {
    "id": "6c4954ec0c43",
    "cat": "IT",
    "tags": [],
@@ -191,6 +289,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261210103608"
   },
   {
+   "id": "9efeeb832d00",
+   "cat": "일반",
+   "tags": [],
+   "title": "다이애나의 '복수 드레스' 95억원에 팔렸다…예상가 24배 뛰어",
+   "desc": "고(故) 다이애나 영국 왕세자비가 착용해 세계적인 화제를 모았던 일명 '복수의 드레스'(Revenge Dress)가 미국 뉴욕 소더비 경매에서 약 95억원에 팔렸다. 역대 의상 경매 사상 최고액이다. 10일(현지시간…",
+   "src": "전자신문",
+   "date": "2026-12-10 10:36",
+   "url": "https://www.etnews.com/20261210000163"
+  },
+  {
    "id": "4a38551bcbcb",
    "cat": "IT",
    "tags": [],
@@ -199,6 +307,46 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:35",
    "url": "https://zdnet.co.kr/view/?no=20261210103507"
+  },
+  {
+   "id": "c1b8da2a467a",
+   "cat": "국제",
+   "tags": [],
+   "title": "이렇게 안 팔릴 수가…16만병 쌓이자 결국 '결혼식'까지 열었다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 10:34",
+   "url": "https://www.hankyung.com/article/202612101163i"
+  },
+  {
+   "id": "30b340fc0809",
+   "cat": "일반",
+   "tags": [],
+   "title": "국민성장펀드, 내년 40조원 공급…우주항공·양자 등 14대 산업 지원",
+   "desc": "정부가 내년 국민성장펀드 공급 규모를 40조원으로 10조원 늘리고, 지원 대상을 우주항공·양자까지 포함한 14대 첨단전략산업으로 확대한다. 피지컬 인공지능(AI)·로봇·핵심광물 등 6대 분야 '3차 주력 프로젝트'도…",
+   "src": "전자신문",
+   "date": "2026-12-10 10:30",
+   "url": "https://www.etnews.com/20261210000061"
+  },
+  {
+   "id": "9d7bf2a37f08",
+   "cat": "경제",
+   "tags": [],
+   "title": "국민성장펀드, 해외 창업기업·광산에도 투자한다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:30",
+   "url": "https://www.hankyung.com/article/202612101305i"
+  },
+  {
+   "id": "b8d5531c6bb0",
+   "cat": "경제",
+   "tags": [],
+   "title": "화재보험협회, 소방·방재·보험 위험관리 세미나 개최",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:29",
+   "url": "https://www.hankyung.com/article/202612101244i"
   },
   {
    "id": "3ee25c454062",
@@ -257,6 +405,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800139"
   },
   {
+   "id": "a78e52c87731",
+   "cat": "경제",
+   "tags": [],
+   "title": "美·유럽 방산 전문가 서울에 모인다…K방산 발전 방향 모색",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:24",
+   "url": "https://www.hankyung.com/article/202612101088i"
+  },
+  {
+   "id": "b84a27e73947",
+   "cat": "경제",
+   "tags": [],
+   "title": "뷰웍스, AI로 엑스레이 화질 높인다…글로벌 의료·수의 시장 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:24",
+   "url": "https://www.hankyung.com/article/202612101092i"
+  },
+  {
    "id": "ad7e9ef278e1",
    "cat": "IT",
    "tags": [],
@@ -285,6 +453,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:20",
    "url": "https://zdnet.co.kr/view/?no=20261210101313"
+  },
+  {
+   "id": "8c7f41589bb8",
+   "cat": "업무",
+   "tags": [],
+   "title": "볼트크리에이션, 글로벌 기업과 고해상도 OLED 마스크 독점계약",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:20",
+   "url": "https://www.hankyung.com/article/202612101277i"
   },
   {
    "id": "4839f2f830cd",
@@ -317,6 +495,16 @@
    "url": "https://www.hankyung.com/article/2026121011956"
   },
   {
+   "id": "550f47a6a7da",
+   "cat": "경제",
+   "tags": [],
+   "title": "GPU 버리고 국산 칩 품었다…브이원텍 AI 로봇 양산",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:16",
+   "url": "https://www.hankyung.com/article/202612101253i"
+  },
+  {
    "id": "ded6c38540e7",
    "cat": "IT",
    "tags": [],
@@ -325,6 +513,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-10 10:13",
    "url": "https://www.hankyung.com/article/202612101214i"
+  },
+  {
+   "id": "371e7c370788",
+   "cat": "일반",
+   "tags": [],
+   "title": "제네시스, 5년 만에 부분변경 '더 뉴 G90' 디자인 공개",
+   "desc": "제네시스는 10일 플래그십 세단 '더 뉴 G90'의 내·외장 디자인을 처음 공개했다. 약 5년 만에 선보이는 부분변경 모델로, 기존 모델 대비 상품성을 강화하고 미래지향적 외관과 클래식한 실내 디자인을 결합한 것이…",
+   "src": "전자신문",
+   "date": "2026-12-10 10:12",
+   "url": "https://www.etnews.com/20261210000131"
   },
   {
    "id": "f9f8d36deb03",
@@ -389,6 +587,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 10:04",
    "url": "https://www.hankyung.com/article/2026121010486"
+  },
+  {
+   "id": "af58bc8757ab",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"얇고 가볍다\" 샤오미 '액세서리' 공개…'귀걸이·시계' 상륙",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:04",
+   "url": "https://www.hankyung.com/article/202612100971g"
   },
   {
    "id": "be6e2f9b5dc9",

@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-10 11:00",
+ "updated": "2026-12-10 11:15",
  "count": 4000,
  "items": [
+  {
+   "id": "ee80d05bf0d7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한솔아이원스 - 유상증자1차발행가액결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 11:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900210"
+  },
+  {
+   "id": "91268693e39c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)티로보틱스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 11:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900192"
+  },
+  {
+   "id": "95a8e3279d38",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“韓 관세 15% 유지되겠지만…대미 통상 전략 다시 짜야” - 이데일리",
+   "desc": "“韓 관세 15% 유지되겠지만…대미 통상 전략 다시 짜야” 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 11:08",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGZJVzc0cHBhVnFWS1oyT2g1OVJPaTc4S3JVWkhhZFRDMFY1VjRBNGRRbDEzemNsM3ZpT0VLa1hGZWpvajh5RWx0djlZNzV4S0t0dnpyaXR2ckotMnBoalRRV0pLd2Fqalh4OUNoTVN3a2RKNlkxSWItZWNnNVhXXw?oc=5"
+  },
   {
    "id": "2558c369e4c4",
    "cat": "IT",
@@ -33,6 +69,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:58",
    "url": "https://zdnet.co.kr/view/?no=20261210093204"
+  },
+  {
+   "id": "249bebadf8e3",
+   "cat": "국제",
+   "tags": [],
+   "title": "美, 주택 건설 인허가 절차에 AI 도입…주택난 완화할까?",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 10:57",
+   "url": "https://www.hankyung.com/article/202612101037i"
   },
   {
    "id": "80f530498f36",
@@ -67,6 +113,36 @@
    "src": "DART 공시",
    "date": "2026-12-10 10:54",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800165"
+  },
+  {
+   "id": "df3c2597929e",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 Fed, 내년 최대 3회 인상 열어놨다… 경기 둔화 우려에 장기물 금리 하락 [심성미의 중앙은행 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:53",
+   "url": "https://www.hankyung.com/article/202612101322i"
+  },
+  {
+   "id": "c72d1a2ad18c",
+   "cat": "일반",
+   "tags": [],
+   "title": "기술자립 이끈 대·중소기업 상생…국산화 넘어 글로벌 시장으로",
+   "desc": "전량 수입에 의존하던 전자여권 핵심소재가 국산화되면서 구매단가는 30% 가까이 낮아지고 납기는 4개월에서 1개월로 줄었다. 제철 부산물과 폐플라스틱은 고내구성 철도 침목으로 재탄생했다. 20년 넘게 이어진 원전 기자…",
+   "src": "전자신문",
+   "date": "2026-12-10 10:51",
+   "url": "https://www.etnews.com/20261210000191"
+  },
+  {
+   "id": "c1b97ffc4ec0",
+   "cat": "경제",
+   "tags": [],
+   "title": "국민성장펀드 내년 40조원 공급…해외 창업기업에도 첫 투자 검토",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:51",
+   "url": "https://www.hankyung.com/article/2026121013796"
   },
   {
    "id": "30357653039b",
@@ -149,6 +225,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261210100632"
   },
   {
+   "id": "4596bd5e1740",
+   "cat": "경제",
+   "tags": [],
+   "title": "양병내 KTC 원장 \"K전력기기 수출 호황…시험·인증 인프라도 늘려야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:40",
+   "url": "https://www.hankyung.com/article/202612101046i"
+  },
+  {
    "id": "49c9e7c4aceb",
    "cat": "IT",
    "tags": [],
@@ -181,6 +267,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261210103857"
   },
   {
+   "id": "633d9c8441f1",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "자동차 부품강자 코렌스, 한화에어로와 손잡고 美 방산시장 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:37",
+   "url": "https://www.hankyung.com/article/202612101351i"
+  },
+  {
    "id": "6c4954ec0c43",
    "cat": "IT",
    "tags": [],
@@ -191,6 +289,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261210103608"
   },
   {
+   "id": "9efeeb832d00",
+   "cat": "일반",
+   "tags": [],
+   "title": "다이애나의 '복수 드레스' 95억원에 팔렸다…예상가 24배 뛰어",
+   "desc": "고(故) 다이애나 영국 왕세자비가 착용해 세계적인 화제를 모았던 일명 '복수의 드레스'(Revenge Dress)가 미국 뉴욕 소더비 경매에서 약 95억원에 팔렸다. 역대 의상 경매 사상 최고액이다. 10일(현지시간…",
+   "src": "전자신문",
+   "date": "2026-12-10 10:36",
+   "url": "https://www.etnews.com/20261210000163"
+  },
+  {
    "id": "4a38551bcbcb",
    "cat": "IT",
    "tags": [],
@@ -199,6 +307,46 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:35",
    "url": "https://zdnet.co.kr/view/?no=20261210103507"
+  },
+  {
+   "id": "c1b8da2a467a",
+   "cat": "국제",
+   "tags": [],
+   "title": "이렇게 안 팔릴 수가…16만병 쌓이자 결국 '결혼식'까지 열었다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-10 10:34",
+   "url": "https://www.hankyung.com/article/202612101163i"
+  },
+  {
+   "id": "30b340fc0809",
+   "cat": "일반",
+   "tags": [],
+   "title": "국민성장펀드, 내년 40조원 공급…우주항공·양자 등 14대 산업 지원",
+   "desc": "정부가 내년 국민성장펀드 공급 규모를 40조원으로 10조원 늘리고, 지원 대상을 우주항공·양자까지 포함한 14대 첨단전략산업으로 확대한다. 피지컬 인공지능(AI)·로봇·핵심광물 등 6대 분야 '3차 주력 프로젝트'도…",
+   "src": "전자신문",
+   "date": "2026-12-10 10:30",
+   "url": "https://www.etnews.com/20261210000061"
+  },
+  {
+   "id": "9d7bf2a37f08",
+   "cat": "경제",
+   "tags": [],
+   "title": "국민성장펀드, 해외 창업기업·광산에도 투자한다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:30",
+   "url": "https://www.hankyung.com/article/202612101305i"
+  },
+  {
+   "id": "b8d5531c6bb0",
+   "cat": "경제",
+   "tags": [],
+   "title": "화재보험협회, 소방·방재·보험 위험관리 세미나 개최",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:29",
+   "url": "https://www.hankyung.com/article/202612101244i"
   },
   {
    "id": "3ee25c454062",
@@ -257,6 +405,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800139"
   },
   {
+   "id": "a78e52c87731",
+   "cat": "경제",
+   "tags": [],
+   "title": "美·유럽 방산 전문가 서울에 모인다…K방산 발전 방향 모색",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:24",
+   "url": "https://www.hankyung.com/article/202612101088i"
+  },
+  {
+   "id": "b84a27e73947",
+   "cat": "경제",
+   "tags": [],
+   "title": "뷰웍스, AI로 엑스레이 화질 높인다…글로벌 의료·수의 시장 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:24",
+   "url": "https://www.hankyung.com/article/202612101092i"
+  },
+  {
    "id": "ad7e9ef278e1",
    "cat": "IT",
    "tags": [],
@@ -285,6 +453,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:20",
    "url": "https://zdnet.co.kr/view/?no=20261210101313"
+  },
+  {
+   "id": "8c7f41589bb8",
+   "cat": "업무",
+   "tags": [],
+   "title": "볼트크리에이션, 글로벌 기업과 고해상도 OLED 마스크 독점계약",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:20",
+   "url": "https://www.hankyung.com/article/202612101277i"
   },
   {
    "id": "4839f2f830cd",
@@ -317,6 +495,16 @@
    "url": "https://www.hankyung.com/article/2026121011956"
   },
   {
+   "id": "550f47a6a7da",
+   "cat": "경제",
+   "tags": [],
+   "title": "GPU 버리고 국산 칩 품었다…브이원텍 AI 로봇 양산",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:16",
+   "url": "https://www.hankyung.com/article/202612101253i"
+  },
+  {
    "id": "ded6c38540e7",
    "cat": "IT",
    "tags": [],
@@ -325,6 +513,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-10 10:13",
    "url": "https://www.hankyung.com/article/202612101214i"
+  },
+  {
+   "id": "371e7c370788",
+   "cat": "일반",
+   "tags": [],
+   "title": "제네시스, 5년 만에 부분변경 '더 뉴 G90' 디자인 공개",
+   "desc": "제네시스는 10일 플래그십 세단 '더 뉴 G90'의 내·외장 디자인을 처음 공개했다. 약 5년 만에 선보이는 부분변경 모델로, 기존 모델 대비 상품성을 강화하고 미래지향적 외관과 클래식한 실내 디자인을 결합한 것이…",
+   "src": "전자신문",
+   "date": "2026-12-10 10:12",
+   "url": "https://www.etnews.com/20261210000131"
   },
   {
    "id": "f9f8d36deb03",
@@ -391,6 +589,16 @@
    "url": "https://www.hankyung.com/article/2026121010486"
   },
   {
+   "id": "af58bc8757ab",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"얇고 가볍다\" 샤오미 '액세서리' 공개…'귀걸이·시계' 상륙",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 10:04",
+   "url": "https://www.hankyung.com/article/202612100971g"
+  },
+  {
    "id": "be6e2f9b5dc9",
    "cat": "공시",
    "tags": [
@@ -426,7 +634,7 @@
    "id": "8906293c0b3e",
    "cat": "경제",
    "tags": [],
-   "title": "야당 땐 \"정부 재정으로 책임지라\"더니...한전에 청구서 떠넘기나",
+   "title": "야당 땐 \"정부 재정으로 책임지라\"더니…한전에 청구서 떠넘기나",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 10:00",
@@ -508,7 +716,7 @@
    "id": "4fe01fdd6495",
    "cat": "경제",
    "tags": [],
-   "title": "다이소 신제품이 디자인 무단도용? '고양이 단추' 판매 중단",
+   "title": "'고양이 단추' 논란에 고개 숙인 다이소…결국 판매 중단",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 09:59",
@@ -1200,7 +1408,7 @@
    "id": "2d3e27ae559b",
    "cat": "경제",
    "tags": [],
-   "title": "중국차에 로고만 바꿔 달았다고?…신형 렉스턴의 승부수 [현장+]",
+   "title": "중국차 '택갈이' 아니냐고?…작정하고 내놓은 신차 정체 [현장+]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 09:00",
@@ -42399,218 +42607,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 07:44",
    "url": "https://www.hankyung.com/article/202612048694i"
-  },
-  {
-   "id": "1b663cb5d54f",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"현대오토에버, 그룹 피지컬AI 투자의 최대 수혜주…목표가↑\"-삼성",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 07:40",
-   "url": "https://www.hankyung.com/article/2026120486986"
-  },
-  {
-   "id": "e55b8d25a291",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"편리한 줄 알았는데\"…AI 노린 해킹 무려 9배 쑥",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-04 07:38",
-   "url": "https://www.hankyung.com/article/202612048685H"
-  },
-  {
-   "id": "15f2029a0b89",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한화에어로스페이스 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 07:34",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204800005"
-  },
-  {
-   "id": "b3d409f628fa",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "'탈 엔비디아' 가속과 수출통제 봉쇄 충돌…AI 칩 공급망 3대 분기점 - 파이낸셜포스트",
-   "desc": "'탈 엔비디아' 가속과 수출통제 봉쇄 충돌…AI 칩 공급망 3대 분기점 파이낸셜포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 07:33",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mSVA4S3M4UEFCb1NVYkFDaXNLdWdhQTFiQ1RmcVdsckV1ZFNkSE5Qa3c2S05oRGJHY2VFY0JpaWZaOXJzWFZURjNGRnBaWmdxME5tRTFfNzdHenZFbGd0X2d0bk9ITlBUaUpWQUdKTkVXVXh6?oc=5"
-  },
-  {
-   "id": "b4acebf58240",
-   "cat": "IT",
-   "tags": [],
-   "title": "[인터뷰] AWS \"AI가 데이터 슈퍼유저 됐다…기존 분석 방식 바꿀 때\"",
-   "desc": "[지디넷코리아][라스베이거스(미국)=한정호 기자] \"인공지능(AI) 에이전트는 사람보다 10~100배 많은 데이터 조회 요청을 생성합니다. AI가 데이터의 새로운 슈퍼유저가 되는 상황에서 지금이 데이터 분석 인프라를…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 07:33",
-   "url": "https://zdnet.co.kr/view/?no=20261204072820"
-  },
-  {
-   "id": "9b60499e56ed",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)신한지주 - 주요사항보고서(상각형조건부자본증권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 07:30",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261203000500"
-  },
-  {
-   "id": "1ff0db510e1b",
-   "cat": "증권",
-   "tags": [],
-   "title": "'李 대표 정책' 지역화폐 예산 폭풍 증액…주가 '무더기' 불기둥",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 07:30",
-   "url": "https://www.hankyung.com/article/202612038237i"
-  },
-  {
-   "id": "04ed1f3c1bf1",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "LG씨엔에스 하루 만에 20% 급등…양자컴퓨팅·앤트로픽 타고 기대감 '쑥'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 07:30",
-   "url": "https://www.hankyung.com/article/202612038266i"
-  },
-  {
-   "id": "a407cf5f2fbe",
-   "cat": "사회",
-   "tags": [],
-   "title": "법원장 46명 오늘 한자리에…사법부 옥죄기 공동 대응 나설까",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-04 07:24",
-   "url": "https://www.hankyung.com/article/202612048677H"
-  },
-  {
-   "id": "2f2240ba1ac6",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"HD현대중공업, 상선 부문 수주목표 초과 달성…본업 순항 중\"-대신",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 07:22",
-   "url": "https://www.hankyung.com/article/2026120486826"
-  },
-  {
-   "id": "6e375db497c4",
-   "cat": "IT",
-   "tags": [],
-   "title": "경남 김해, 서울 서초 등 8곳 2026년 스마트도시 ‘인증’",
-   "desc": "[지디넷코리아]국토교통부는 경남 김해시·경기 고양시(대도시), 경남 양산시·대구 달서구·경기 오산시·서울 강동구·서초구·도봉구(중소도시) 등 8곳을 2026년 스마트도시로 신규 인증했다고 밝혔다.스마트도시 인증은 지…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 07:20",
-   "url": "https://zdnet.co.kr/view/?no=20261204072009"
-  },
-  {
-   "id": "2139e6c7a00a",
-   "cat": "증권",
-   "tags": [],
-   "title": "AI 암호 해독 우려 속 혼조 마감…SK하닉 ADR 6.88%↑ [뉴욕증시 브리핑]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 07:20",
-   "url": "https://www.hankyung.com/article/2026120486686"
-  },
-  {
-   "id": "9190fa688923",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "美 은행위, 엔비디아 이사회·행정부로 조사 확대 추진",
-   "desc": "[지디넷코리아]엔비디아 GPU의 중국 우회 수출 의혹을 둘러싼 미국 의회의 조사는 이달을 시작으로 앞으로 수개월간 이어질 전망이다.젠슨 황 엔비디아 CEO가 1일과 3일(현지시간) 양일에 걸쳐 비공개 증언과 공개청문…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 07:06",
-   "url": "https://zdnet.co.kr/view/?no=20261204070514"
-  },
-  {
-   "id": "dbd90232f750",
-   "cat": "국제",
-   "tags": [],
-   "title": "'오다 주웠다'…리설주, 김정은이 건넨 빨간색 쇼핑백에 '활짝'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 07:01",
-   "url": "https://www.hankyung.com/article/2026120486477"
-  },
-  {
-   "id": "a6460215af34",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"코스피 빠질만큼 빠져…진짜 랠리는 내년 하반기에 올 것\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 07:00",
-   "url": "https://www.hankyung.com/article/202611197819i"
-  },
-  {
-   "id": "fc2b58d38cd2",
-   "cat": "증권",
-   "tags": [],
-   "title": "SK하이닉스 바닥 쳤나…컨센서스 변화 살펴보니",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 07:00",
-   "url": "https://www.hankyung.com/article/202612038012i"
-  },
-  {
-   "id": "950c50bbf212",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"우리 한 번만 다시 만나보면 안 될까?\"…성수동 걷다가 '당황'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 07:00",
-   "url": "https://www.hankyung.com/article/2026120381841"
-  },
-  {
-   "id": "d4b2e4379c80",
-   "cat": "경제",
-   "tags": [],
-   "title": "기름때 묻은 車공장은 옛말…GV90 제조 현장 '대변신' [현장+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 07:00",
-   "url": "https://www.hankyung.com/article/202612037489g"
-  },
-  {
-   "id": "b717dbd47ff8",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"사랑의 불시착 보고 왔어요\"…외국인 41만명 몰린 '핫플' [전선의 손익계산서]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 07:00",
-   "url": "https://www.hankyung.com/article/202612011788H"
-  },
-  {
-   "id": "65a6c25e76be",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[밤사이 세계는] \"트럼프 정부 관세 정책은 완전한 실패\" 外 - 파이낸셜포스트",
-   "desc": "[밤사이 세계는] \"트럼프 정부 관세 정책은 완전한 실패\" 外 파이낸셜포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 06:54",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtNExqdFphQkV3SlZVbFJzWjd0WEtuR0x0b21JX01KTi1OVDhwTzVFc1ZQYnJFbnFRODIwcV83ZUtaaE1GalJId3ZoX0d6OTF5blI0ajJxdFBGaW4tN3p5a0N1OFJDcktMdGlZcjBWV2dDbFQx?oc=5"
   }
  ]
 }
