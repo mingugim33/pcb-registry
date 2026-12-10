@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 5658,
+ "count": 5676,
  "items": [
+  {
+   "id": "6affee1ef97d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에스케이에어코어 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 10:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000131"
+  },
   {
    "id": "3ee25c454062",
    "cat": "IT",
@@ -11,6 +23,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:28",
    "url": "https://zdnet.co.kr/view/?no=20261210102859"
+  },
+  {
+   "id": "29bd1c799ab8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)신흥 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 10:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000109"
   },
   {
    "id": "3ba69f20fac8",
@@ -23,6 +47,30 @@
    "url": "https://zdnet.co.kr/view/?no=20261210101725"
   },
   {
+   "id": "9309b882b0a1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화오션 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 10:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800145"
+  },
+  {
+   "id": "1a8802fa30a8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 10:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800139"
+  },
+  {
    "id": "ad7e9ef278e1",
    "cat": "IT",
    "tags": [],
@@ -31,6 +79,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:21",
    "url": "https://zdnet.co.kr/view/?no=20261210094727"
+  },
+  {
+   "id": "4744f7431774",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"우리도 새벽배송\" 네이버 '도전장'…물류센터 10여곳 늘린다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 10:21",
+   "url": "https://www.hankyung.com/article/202612101237g"
   },
   {
    "id": "5e04ad4225a5",
@@ -63,6 +121,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261210101516"
   },
   {
+   "id": "832117f8d563",
+   "cat": "증권",
+   "tags": [],
+   "title": "'엉덩이 무거워야 돈 번다'…뜻밖의 반등에 벌써부터 들썩 [종목+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 10:18",
+   "url": "https://www.hankyung.com/article/2026121011956"
+  },
+  {
+   "id": "ded6c38540e7",
+   "cat": "IT",
+   "tags": [],
+   "title": "로킷헬스케어, NMN 제품 순도 99% 이상 확인…외부 검증 결과 공개",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 10:13",
+   "url": "https://www.hankyung.com/article/202612101214i"
+  },
+  {
    "id": "f9f8d36deb03",
    "cat": "업무",
    "tags": [],
@@ -85,6 +163,48 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800127"
   },
   {
+   "id": "8ebd1de4145e",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "디앤디파마텍, 화이자에 경구용 비만약 기술수출 계약 해지권 행사…급락",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 10:08",
+   "url": "https://www.hankyung.com/article/202612101154i"
+  },
+  {
+   "id": "32dbe0e63990",
+   "cat": "사회",
+   "tags": [],
+   "title": "'사토 히데오' 박진영, '유퀴즈' 상금+5000만원…독립유공자 후손에 기부",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 10:08",
+   "url": "https://www.hankyung.com/article/202612101191H"
+  },
+  {
+   "id": "a89f6ef5aae0",
+   "cat": "증권",
+   "tags": [],
+   "title": "NH투자증권 조직개편…'AI&테크부문'에 AX본부 신설",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 10:05",
+   "url": "https://www.hankyung.com/article/2026121010986"
+  },
+  {
+   "id": "fc4da76ac988",
+   "cat": "증권",
+   "tags": [],
+   "title": "지니언스, 3분기 누적 EDR 공공 조달 점유율 49.6% 1위",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 10:04",
+   "url": "https://www.hankyung.com/article/2026121010486"
+  },
+  {
    "id": "be6e2f9b5dc9",
    "cat": "공시",
    "tags": [
@@ -95,6 +215,16 @@
    "src": "DART 공시",
    "date": "2026-12-10 10:03",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900124"
+  },
+  {
+   "id": "1c27acfaa851",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "308억에 떠나는 구자욱, 팬들에 작별인사…\"15년 믿어주셔서 감사\"",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-10 10:03",
+   "url": "https://www.hankyung.com/article/2026121011027"
   },
   {
    "id": "abdb376602be",
@@ -157,6 +287,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261210095352"
+  },
+  {
+   "id": "9e1fe543a30c",
+   "cat": "IT",
+   "tags": [],
+   "title": "HEM파마, CES 2027에서 AI 장 건강 관리 플랫폼 첫 공개",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 10:00",
+   "url": "https://www.hankyung.com/article/202612101147i"
   },
   {
    "id": "ee11162402ac",
@@ -239,6 +379,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 09:50",
    "url": "https://zdnet.co.kr/view/?no=20261210094116"
+  },
+  {
+   "id": "b6034d8f1de0",
+   "cat": "일반",
+   "tags": [],
+   "title": "EU 회원국, 韓부품 등 '메이드 인 유럽' 인정 합의 불발",
+   "desc": "유럽연합(EU) 회원국이 한국·일본산 자동차 부품 등을 '메이드 인 유럽(Made in Europe)' 역내산 범위에 포함할 지에 대해 합의에 실패했다. EU 27개 회원국은 9일(현지시간) '산업가속화법(IAA)'…",
+   "src": "전자신문",
+   "date": "2026-12-10 09:50",
+   "url": "https://www.etnews.com/20261210000100"
   },
   {
    "id": "0690e659e9c6",
@@ -333,6 +483,36 @@
    "src": "전자신문",
    "date": "2026-12-10 09:43",
    "url": "https://www.etnews.com/20261210000088"
+  },
+  {
+   "id": "e2359434865b",
+   "cat": "증권",
+   "tags": [],
+   "title": "Fed, 내년 금리 두 번 더 올린다…증권가 \"다음은 3월\" [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 09:42",
+   "url": "https://www.hankyung.com/article/2026121008526"
+  },
+  {
+   "id": "9b8bf185f7fb",
+   "cat": "증권",
+   "tags": [],
+   "title": "코오롱티슈진, 이틀 연속 반등…\"'TG-C' 임상 재도전\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 09:42",
+   "url": "https://www.hankyung.com/article/2026121009356"
+  },
+  {
+   "id": "50231f8ad338",
+   "cat": "증권",
+   "tags": [],
+   "title": "엔비디아 반등·브로드컴 깜짝 실적…반도체 기판주 불붙었다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 09:40",
+   "url": "https://www.hankyung.com/article/2026121010636"
   },
   {
    "id": "864799a6cf28",
@@ -455,6 +635,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 09:22",
    "url": "https://www.hankyung.com/article/2026121009636"
+  },
+  {
+   "id": "77fe47f89c78",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울 지하철 5호선 광나루역 선로서 연기…한때 열차 운행 중단",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 09:22",
+   "url": "https://www.hankyung.com/article/202612100897i"
   },
   {
    "id": "944ae6ac9c23",
