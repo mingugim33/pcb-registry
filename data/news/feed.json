@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-11 07:15",
+ "updated": "2026-12-11 07:30",
  "count": 4000,
  "items": [
+  {
+   "id": "2df82a599b3c",
+   "cat": "IT",
+   "tags": [],
+   "title": "어렵게 찾아 채용한 인재가 금세 떠나는 이유",
+   "desc": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관련 최신 트렌드와 인사이트를 전달합니다.[편집자 주]지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 07:30",
+   "url": "https://zdnet.co.kr/view/?no=20261210213625"
+  },
   {
    "id": "b54958e1b40f",
    "cat": "업무",
@@ -65,6 +75,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 06:38",
    "url": "https://www.hankyung.com/article/2026121132367"
+  },
+  {
+   "id": "34e250f56ed1",
+   "cat": "IT",
+   "tags": [],
+   "title": "앤트로픽 사장 \"중국에 칩을 팔지 않는 것이 옳은 길\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 06:35",
+   "url": "https://www.hankyung.com/article/2026121132337"
   },
   {
    "id": "7f7fa9a3d53f",
@@ -8995,6 +9015,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 03:55",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGxNUXpWOEUtclFrMzJyb0J5cW5OMVlZdnFtZHFVd0c5S2pxVHdBN0hDTkVRLTBFM2hMaGRoaUVjbWZQNkN3LUJTX3ZRMzRDb3cza0x4NDJ1YS15YXZrZ05wRU1jaFR4MnRkX0dEWXhMejBXdWQ2bHRRSExjOWMyZnVB?oc=5"
+  },
+  {
+   "id": "fe99863f5c20",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 국무 \"반도체 유출·수출통제 위반 철저히 조사\" - YTN",
+   "desc": "미 국무 \"반도체 유출·수출통제 위반 철저히 조사\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 03:55",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad01VNnE1RFo3eHFsVzZwLTJwMDFUT2dzSWVmZzk1VW44NDJ3b1JmSmM5X094VXhEaTM5djc4SEszVjlSc1g5QWR5Sm12UU9veldQT25KMzZXWmV5RVE?oc=5"
   },
   {
    "id": "facaca7aa818",
@@ -42634,38 +42666,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-04 20:23",
    "url": "https://zdnet.co.kr/view/?no=20261204201656"
-  },
-  {
-   "id": "fba5c3bed63b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "한국 콕 집은 트럼프 “미국에 공장 안 지으면 관세 300%” - 헤럴드경제 미주판",
-   "desc": "한국 콕 집은 트럼프 “미국에 공장 안 지으면 관세 300%” 헤럴드경제 미주판",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 20:19",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kcXFyWEN4aHB3QnlzOU9xRnZ4S2JSR1FSQndTV3NkaV9UUFQtbHprR081OXdyTDBLRF9tTWJ4S2J2OWJOSlFPS1pmRV96V0wtNTEzNUZXcEpOWlE3M0VoZA?oc=5"
-  },
-  {
-   "id": "d28c630a41b8",
-   "cat": "사회",
-   "tags": [],
-   "title": "'제자 성폭행' 남경주 1심 징역 1년 6개월에…공소청 항소",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-04 20:18",
-   "url": "https://www.hankyung.com/article/2026120408067"
-  },
-  {
-   "id": "f06d7ea9c743",
-   "cat": "IT",
-   "tags": [],
-   "title": "홈플러스익스프레스 \"딸기 500g 9900원·한우 등심 반값\"",
-   "desc": "[지디넷코리아]홈플러스 익스프레스가 연말 홈파티 수요를 겨냥해 제철 딸기부터 한우, 연어, 간편식, 디저트까지 다양한 먹거리를 할인 판매한다.홈플러스 익스프레스는 연말 장보기 물가 부담을 낮추기 위한 '베리베리 맛잇…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 20:15",
-   "url": "https://zdnet.co.kr/view/?no=20261204201417"
   }
  ]
 }
