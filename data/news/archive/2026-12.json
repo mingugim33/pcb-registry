@@ -1,7 +1,103 @@
 {
  "month": "2026-12",
- "count": 6337,
+ "count": 6357,
  "items": [
+  {
+   "id": "1a2467292546",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼표그룹, 미래 건설 인재 육성…대학생 대상 산업현장 견학",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 08:12",
+   "url": "https://www.hankyung.com/article/202612113416i"
+  },
+  {
+   "id": "c8be99aaf293",
+   "cat": "경제",
+   "tags": [],
+   "title": "시장은 2029년까지 고금리 베팅…경제학자들은 인하 전망",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 08:12",
+   "url": "https://www.hankyung.com/article/202612113395i"
+  },
+  {
+   "id": "345c85917e78",
+   "cat": "경제",
+   "tags": [],
+   "title": "화석연료·엘니뇨 겹친다…2027년 역대 가장 더운 해",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 08:03",
+   "url": "https://www.hankyung.com/article/202612113353i"
+  },
+  {
+   "id": "a432b3877a76",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤트로픽 사장 “개인적 추문보다 반도체 수출통제가 본질” - M이코노미뉴스",
+   "desc": "앤트로픽 사장 “개인적 추문보다 반도체 수출통제가 본질” M이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 08:02",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RSkxDdHk4SlBILVYzOXVweG81d2ZtT0dyTnpPYS1US05kSW5VWTM1OHl0Y1paWGliakdSWjJSb3FNNnZHWlBmaEgzaUxzTFlUMWEza1J2VUhOVTVINUNWd1AxWHlSRXM?oc=5"
+  },
+  {
+   "id": "9f472c486730",
+   "cat": "경제",
+   "tags": [],
+   "title": "[밤 사이 해외뉴스 영상] 규제 칼 빼 든 미국·유럽 vs AI 비서 쟁탈전 불붙은 미·중 빅테크",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 07:59",
+   "url": "https://www.hankyung.com/article/202612113341i"
+  },
+  {
+   "id": "cf0f140c5586",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"첫 월급 150만원\"…50세에 9급 된 '늦깎이 신입' 117만뷰",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 07:53",
+   "url": "https://www.hankyung.com/article/202612113335H"
+  },
+  {
+   "id": "77b7e7e0b4e1",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[밤 사이 해외뉴스] 스페이스X 합병 무산된 머스크, 1조 달러 보상 시험대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 07:51",
+   "url": "https://www.hankyung.com/article/202612113328i"
+  },
+  {
+   "id": "03ccf841e20e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아미코젠 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 07:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000003"
+  },
+  {
+   "id": "7a0103e47a61",
+   "cat": "경제",
+   "tags": [],
+   "title": "이란 전쟁에 흔들리는 사우디·러시아 10년 석유동맹",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 07:48",
+   "url": "https://www.hankyung.com/article/202612113310i"
+  },
   {
    "id": "4115e66546aa",
    "cat": "IT",
@@ -11,6 +107,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 07:47",
    "url": "https://zdnet.co.kr/view/?no=20261211074739"
+  },
+  {
+   "id": "7e6b71c6f820",
+   "cat": "사회",
+   "tags": [],
+   "title": "스토킹·데이트폭력 신고한 여성 사망 잇따라…\"전건송치 빈틈\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 07:47",
+   "url": "https://www.hankyung.com/article/2026121133117"
   },
   {
    "id": "34b609122c81",
@@ -25,6 +131,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261210182729"
   },
   {
+   "id": "80f49431f1b5",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 운명 가를 헌재 절차 시작…오늘 주심 배당",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 07:42",
+   "url": "https://www.hankyung.com/article/202612113312H"
+  },
+  {
+   "id": "3340344617de",
+   "cat": "증권",
+   "tags": [],
+   "title": "690억달러 데이터센터의 경고… 흔들리는 AI 투자심리 [오늘 아침 당신이 알아야 할 7가지]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 07:42",
+   "url": "https://www.hankyung.com/article/202612113301i"
+  },
+  {
    "id": "fbfb9b7a3489",
    "cat": "공시",
    "tags": [
@@ -37,6 +163,38 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900004"
   },
   {
+   "id": "4ff0072edaba",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "美 시민권까지 포기하더니…이재용 장남, 또 뜻밖의 선택",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 07:37",
+   "url": "https://www.hankyung.com/article/2026121133097"
+  },
+  {
+   "id": "7ea0d339e133",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성·현대차는 쟁탈전, 미국은 中 배제…몸값 뛰는 로봇 부품주",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 07:37",
+   "url": "https://www.hankyung.com/article/202612102524i"
+  },
+  {
+   "id": "7b411dd54fc3",
+   "cat": "증권",
+   "tags": [],
+   "title": "미국 vs 한국, 어디 주식 사야할까…\"분산 효과 높이려면 '미국'\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 07:32",
+   "url": "https://www.hankyung.com/article/202612102489i"
+  },
+  {
    "id": "2df82a599b3c",
    "cat": "IT",
    "tags": [],
@@ -45,6 +203,50 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 07:30",
    "url": "https://zdnet.co.kr/view/?no=20261210213625"
+  },
+  {
+   "id": "33fd865e4c6f",
+   "cat": "경제",
+   "tags": [],
+   "title": "연봉 16억 줘도 사람이 없다…중국이 애타게 찾는 인재 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 07:22",
+   "url": "https://www.hankyung.com/article/202612102958i"
+  },
+  {
+   "id": "4801b0a1219d",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "데이터센터 공사 중단 소식에…美반도체지수 4.69% 급락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 07:19",
+   "url": "https://www.hankyung.com/article/2026121132897"
+  },
+  {
+   "id": "30ff026bcda2",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI 투자 불안·추가 긴축 우려에 급락…나스닥 3.03% 밀려 [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 07:16",
+   "url": "https://www.hankyung.com/article/2026121132936"
+  },
+  {
+   "id": "29be5a7ff194",
+   "cat": "사회",
+   "tags": [],
+   "title": "수능 성적표 오늘 배부…국어·영어 쉬워 정시 변수는 수학·탐구",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 07:14",
+   "url": "https://www.hankyung.com/article/2026121132867"
   },
   {
    "id": "ff16675d4ff4",
@@ -101,6 +303,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 07:00",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqVVg1RkFpYlpxd1V2UzgySmxpRzA4RUNMYjM2QUtwU0FuSUsyeFhEeUVDTnVuLWM3Y1ZsU3RDWUN3ZzV5VXY1d1c1cw?oc=5"
+  },
+  {
+   "id": "8d626f1ed73a",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"아이 겨울방학 어쩌나\"…직장인들 2주 쉬고 113만원 받는다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 07:00",
+   "url": "https://www.hankyung.com/article/202612113134i"
   },
   {
    "id": "47987ccd21b5",
