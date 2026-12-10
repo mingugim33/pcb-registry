@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 6266,
+ "count": 6274,
  "items": [
+  {
+   "id": "25a8fa929da4",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 시리아 ‘테러지원국 수출통제’ 풀었다…일반 상용품은 허가 없이, 외국산 제품 속 미국 부품 한도 10%→25% - https://www.sisaworld.kr/",
+   "desc": "미국, 시리아 ‘테러지원국 수출통제’ 풀었다…일반 상용품은 허가 없이, 외국산 제품 속 미국 부품 한도 10%→25% https://www.sisaworld.kr/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 23:18",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJMlZjNHE3cVYwdE5rZk9iLVVrallrcW05a2FGSldZS2E1ZmczdGNYeGtmT1lTVXNEZEVWcThlYktrTUgzUjZCSW5HbnNaT0ZvUzVkSUlmZ2JjU0dWakVWclJxcVZ2QkNxblE?oc=5"
+  },
+  {
+   "id": "ee718962a7cb",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국정보시스템감사통제협회, 창립 40주년...17대 새 회장 이성중 박사",
+   "desc": "[지디넷코리아]한국정보시스템감사통제협회(ISACA Korea, 회장 나재훈)는 9일 오후 서울 한국프레스센터에서 ‘창립 40주년 기념행사 및 2026년 정기총회’를 개최했다. 특히 이날 ISACA는 차기 17대 회장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 23:14",
+   "url": "https://zdnet.co.kr/view/?no=20261210231419"
+  },
+  {
+   "id": "5dadb979e0d1",
+   "cat": "IT",
+   "tags": [],
+   "title": "캐나다, 국가 주도 기후 행동 가속화 위해 600만 캐나다달러 지원 발표",
+   "desc": "[지디넷코리아]캐나다 정부가 각국이 주도하는 기후 행동과 개발 노력을 강화하기 위해 NDC 파트너십에 최대 600만 캐나다달러 지원 약속 워싱턴, 2026년 12월 9일 /PRNewswire/ -- 캐나다 정부가 국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 23:10",
+   "url": "https://zdnet.co.kr/view/?no=20261210231003"
+  },
   {
    "id": "dcbb7fc472e7",
    "cat": "업무",
@@ -14,6 +46,36 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 23:06",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40cUNRV2hWS1RPbGRrUmdOdHd0ZVhYUjNwdkVnUHRaRExkOUxNMzhrUDVYUWpwY1BQWkd3Qm1sQ3BvT0hLV1VJWEZNLV9NMm5hVXdhSllZdUdhcnhR?oc=5"
+  },
+  {
+   "id": "bc6940c61c9f",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 열풍에도 싸늘한 美 여론…52% \"인류에 해롭다\"",
+   "desc": "[지디넷코리아]글로벌 빅테크 기업들이 인공지능(AI)에 막대한 자금을 쏟아붓고 있지만 정작 미국인들의 시선은 싸늘한 것으로 나타났다. AI가 인류에 해롭다고 생각하는 미국인이 절반을 넘어섰으며 AI가 경제와 사회에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 23:05",
+   "url": "https://zdnet.co.kr/view/?no=20261210230508"
+  },
+  {
+   "id": "ad36bd6bd8c9",
+   "cat": "사회",
+   "tags": [],
+   "title": "양경수, 민노총 첫 3선 위원장 사회적 대화 복귀 탄력 받나",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 22:58",
+   "url": "https://www.hankyung.com/article/2026121030841"
+  },
+  {
+   "id": "af1941224de0",
+   "cat": "사회",
+   "tags": [],
+   "title": "중수청 수사관 경력 채용 경쟁률 5.84 대 1",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 22:57",
+   "url": "https://www.hankyung.com/article/2026121030851"
   },
   {
    "id": "575601fa3d99",
@@ -44,6 +106,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-10 22:33",
    "url": "https://www.hankyung.com/article/202612103087i"
+  },
+  {
+   "id": "351685fd9dcd",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"아기 탯줄도 못 잘랐다\"…새벽에 걸려온 '다급한 신고'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 22:31",
+   "url": "https://www.hankyung.com/article/2026121030797"
   },
   {
    "id": "82e6a358b760",
@@ -449,6 +521,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-10 18:48",
    "url": "https://www.hankyung.com/article/202612102918i"
+  },
+  {
+   "id": "837b63491191",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[기획-ASEAN 트레이드] 캄보디아 교역 710억 달러 돌파…수출 44% 쏠린 美 관세가 변수 - 국제통상신문",
+   "desc": "[기획-ASEAN 트레이드] 캄보디아 교역 710억 달러 돌파…수출 44% 쏠린 美 관세가 변수 국제통상신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 18:46",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oSnFfemcwWmNtX1FmbTZ3Rzd5S1pyd0pDdTFsR05zV0I0YTYyWVBtbmRma0VXVkJZUGpsYmppSG5TMjdJN20zNVBzdFE5Zk1vOXBRZzYxVEpTZTZVRWluOV8zQldGT29q?oc=5"
   },
   {
    "id": "7ac255082a2c",
