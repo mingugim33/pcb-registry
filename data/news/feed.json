@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-10 13:30",
+ "updated": "2026-12-10 13:45",
  "count": 4000,
  "items": [
+  {
+   "id": "27bceb999ae7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)멕아이씨에스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 13:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900325"
+  },
+  {
+   "id": "4db1a0038e5c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)보령 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 13:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000275"
+  },
+  {
+   "id": "9408dc67d455",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)이마트 - 주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 13:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000272"
+  },
+  {
+   "id": "e1aa553ddeb8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)이마트 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 13:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800287"
+  },
+  {
+   "id": "44c0d6707f29",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)앱클론 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 13:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900276"
+  },
   {
    "id": "74da6e3596ba",
    "cat": "업무",
@@ -11,6 +71,18 @@
    "src": "디일렉",
    "date": "2026-12-10 13:27",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66647"
+  },
+  {
+   "id": "01d69cdd3ed7",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[데스크라인]정년 연장 공약은 어디 가고 청년 일자리 핑계인가",
+   "desc": "정년 연장을 둘러싼 정부 태도가 가관이다. 고령화와 국민연금 수급 연령 사이 소득 공백을 해소하고, 숙련 노동자의 경험을 활용하기 위해 정년 연장이 필요하다고 강조할 때는 언제이고 이제 와서 청년 고용을 걱정하며 세…",
+   "src": "전자신문",
+   "date": "2026-12-10 13:26",
+   "url": "https://www.etnews.com/20261210000273"
   },
   {
    "id": "330db2949e70",
@@ -43,6 +115,16 @@
    "url": "https://www.hankyung.com/article/2026121017497"
   },
   {
+   "id": "b6c2054c50b7",
+   "cat": "업무",
+   "tags": [],
+   "title": "“새해 서울 전역 오늘·새벽배송”…네이버, AI·피지컬 기술로 배송 판도 뒤집는다",
+   "desc": "네이버가 새해 서울 전역으로 '오늘·새벽배송' 서비스 권역을 확대한다. 2030년까지 약 1조원을 투입해 10여개 메가 풀필먼트 센터를 구축하는 등 물류 인프라 투자도 본격화한다. 인공지능(AI)과 인프라를 결합한…",
+   "src": "전자신문",
+   "date": "2026-12-10 13:15",
+   "url": "https://www.etnews.com/20261210000261"
+  },
+  {
    "id": "62be925d2544",
    "cat": "공시",
    "tags": [
@@ -55,6 +137,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000216"
   },
   {
+   "id": "deb381f2809c",
+   "cat": "일반",
+   "tags": [],
+   "title": "2009년 유행 '신종플루'의 후손, 美 캘리포니아 덮쳤다… 198명 사망",
+   "desc": "미국 캘리포니아주에서 예년보다 일찍 시작된 인플루엔자(독감) 유행으로 200명에 가까운 사망자가 발생하고 9400명 이상이 병원에 입원한 것으로 나타났다. 연말을 앞두고 여행과 실내 모임이 늘어날 것으로 예상되면서…",
+   "src": "전자신문",
+   "date": "2026-12-10 13:13",
+   "url": "https://www.etnews.com/20261210000260"
+  },
+  {
    "id": "c712f53c7cde",
    "cat": "업무",
    "tags": [
@@ -65,6 +157,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 13:11",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qTjFXWFhKaUxrQVE3YzkxWjN6NGZnQVo0TldYc2pQQmJsZW9MRjlValJ3UjNJVkxIOHF2OWxFd3czc3R2a1FKN0RJNExmZw?oc=5"
+  },
+  {
+   "id": "af57ca929861",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "ASML, 첨단 반도체 對中 수출 통제 “중국만 이롭게 할 것”",
+   "desc": "ASML이 미국의 대(對) 중국 첨단 반도체 수출 규제가 통상 분쟁을 촉발할 수 있으며 중국만 이롭게 할 것이라고 비판했다. 블룸버그 통신에 따르면, 세바스티안 레인 ASML홀딩 지정학·글로벌 대외협력 담당 부사장은…",
+   "src": "전자신문",
+   "date": "2026-12-10 13:11",
+   "url": "https://www.etnews.com/20261210000257"
   },
   {
    "id": "26ffcb5e4686",
@@ -87,6 +191,16 @@
    "src": "디일렉",
    "date": "2026-12-10 13:08",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66643"
+  },
+  {
+   "id": "dcff3b02a98a",
+   "cat": "일반",
+   "tags": [],
+   "title": "[단독] 러시아 1위 통신사 MTS “한국 6G·AI 방향 인상적…삼성·SKT·KT 협력 의지”",
+   "desc": "“5G가 널리 보급되면 어떤 제품과 비즈니스 모델이 등장할지, 인공지능(AI)이 통신사의 네트워크 운영 과 고객 서비스 방식을 어떻게 바꾸고 있는지 살펴보고자 한국을 찾았습니다. 삼성전자와 SK텔레콤, KT 등을 만…",
+   "src": "전자신문",
+   "date": "2026-12-10 13:08",
+   "url": "https://www.etnews.com/20261210000256"
   },
   {
    "id": "b5a0d7288fd8",
@@ -183,6 +297,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 12:14",
    "url": "https://zdnet.co.kr/view/?no=20261210121441"
+  },
+  {
+   "id": "6733858382e0",
+   "cat": "일반",
+   "tags": [],
+   "title": "[속보] 오늘 오후 4시 국회 본회의…'조희대 탄핵소추안' 표결 예정",
+   "desc": "[속보] 오늘 오후 4시 국회 본회의…'조희대 탄핵소추안' 표결 예정",
+   "src": "전자신문",
+   "date": "2026-12-10 12:14",
+   "url": "https://www.etnews.com/20261210000245"
   },
   {
    "id": "2a6fd3ed478b",
@@ -555,6 +679,16 @@
    "src": "DART 공시",
    "date": "2026-12-10 11:17",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000110"
+  },
+  {
+   "id": "10bb83383f85",
+   "cat": "일반",
+   "tags": [],
+   "title": "한준호 행안부 장관 후보자, 학력·경력 논란에 사과…“국민께 충분히 설명하지 못해”",
+   "desc": "한준호 행정안전부 장관 후보자가 자신의 학력과 경력에 대한 논란과 관련해 국민에게 사과의 뜻을 밝혔다. 한 후보자는 10일 국회 행정안전위원회에서 열린 인사청문회 모두발언을 통해 “공직자로서 학력과 경력을 국민께 보…",
+   "src": "전자신문",
+   "date": "2026-12-10 11:17",
+   "url": "https://www.etnews.com/20261210000221"
   },
   {
    "id": "967fb3bbc893",
@@ -42494,140 +42628,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-04 09:40",
    "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOYV80MjlLWkxvRnJnRU5rdFF2dGhpa3NHLVZqdkxRbWpxeGpmdmtHbjNHWXVvaThHR0MtbGJkMERCSDJkYU9qalVsV1k0bmtwRDdaV1h3UWtXUXdDanNkMVRWYUhHUV9DWFMwc2hNTE5tdnZkTVdwb2plenliVlhsRmdVc0g0WEFkTXoxQ2ItWUE2Q3JZMUljdHBkZTJWbm05eGE1WnpiUFJwd3FYWDFBb3VuNFJjVTE1em1IVlZMSFd2Ukl3Rld0Z3NfYXh6OVRnLUFGanF6cGpKNDBQci1neUMzMGdiNUs0UFlhZ016UGRaLUFYcHJJUnV6eE9IVkppeW00S01YNFJId3hDNUdJNVlBNHF2T2I0QVlkdUYxVUl3THktYXd2VzJ6enp0R0QwNXhRTDl1NC13ejdpNmJkTDFzVlV3UHMwbU5wRThlX0xDRU5NcUdqWlRYcjA3dHRydmQtXzFvLU93YmV0Ymg5bXVGOUplZw?oc=5"
-  },
-  {
-   "id": "eb874d21a841",
-   "cat": "일반",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "NYT “트럼프, 젠슨황 지지 철회 가능성 시사”",
-   "desc": "도널드 트럼프 미국 대통령이 3일(현지시간) 젠슨 황 엔비디아 최고경영자(CEO) 지지를 바꿀 수 있다고 시사해 주목된다. 미국 뉴욕타임스(NYT)에 따르면, 트럼프 대통령은 황 CEO의 미 연방 상원 은행위원회의…",
-   "src": "전자신문",
-   "date": "2026-12-04 09:40",
-   "url": "https://www.etnews.com/20261204000050"
-  },
-  {
-   "id": "617d9c3e79c1",
-   "cat": "업무",
-   "tags": [],
-   "title": "엔비디아 안보 논란…쿠다 장벽 허무는 빅테크",
-   "desc": "[지디넷코리아]엔비디아를 둘러싼 미국 국가안보 논란으로 특정 반도체에 의존하지 않는 인공지능(AI) 인프라 구축 전략이 다시 부각되고 있다. 글로벌 AI 기업은 반도체 공급망을 다변화하고 다양한 반도체에서 AI 서비…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 09:39",
-   "url": "https://zdnet.co.kr/view/?no=20261204092842"
-  },
-  {
-   "id": "e337f5549131",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[개장시황] 코스피 7거래일째 상승 시도...양자보안 테마 급부상에 엑스게이트 또 '상한가'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 09:38",
-   "url": "https://www.hankyung.com/article/202612049049i"
-  },
-  {
-   "id": "a8ff29c2315e",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "앤트로픽 상장 하루 만에 900억원 세수 확보…뉴욕시 'AI 특수'",
-   "desc": "[지디넷코리아]미국 뉴욕시가 앤트로픽 기업공개(IPO) 하루 만에 임직원 주식 보상에 따른 개인소득세로 6000만 달러(약 900억원) 이상을 확보했다.인공지능(AI) 산업 성장이 금융·부동산 시장 활성화에 이어 지…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 09:38",
-   "url": "https://zdnet.co.kr/view/?no=20261204082548"
-  },
-  {
-   "id": "8a1a7695b6f5",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "오픈AI, 머스크와 다시 손잡았다…AI 모델 공급 중단 철회",
-   "desc": "[지디넷코리아]오픈AI가 일론 머스크 측 인공지능(AI) 코딩 서비스에 모델 공급을 중단하려던 방침을 뒤집었다. 기존 모델 공급을 유지하는 데 그치지 않고 고성능 AI 모델 이용 범위도 넓히기로 했다.2일(현지시간)…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 09:38",
-   "url": "https://zdnet.co.kr/view/?no=20261204081942"
-  },
-  {
-   "id": "ddcb249ee3d8",
-   "cat": "IT",
-   "tags": [],
-   "title": "국방 기술 개발 10년서 2년으로…성남·판교가 이끈다",
-   "desc": "[지디넷코리아]성남·판교에 밀집한 인공지능(AI) 기업과 군이 국방 기술 개발 혁신에 나선다. 민간 기업과 군이 기술 개발과 실증을 함께 진행해 기존 10~15년 걸리던 개발 기간을 1년 6개월~2년으로 단축한다는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 09:38",
-   "url": "https://zdnet.co.kr/view/?no=20261203163905"
-  },
-  {
-   "id": "5b85cfbc71a5",
-   "cat": "업무",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "[K-국방 AX] 젠슨 황 사퇴와 복귀…AI 패권 향한 미·중의 보이지 않는 전쟁",
-   "desc": "[지디넷코리아]21세기 글로벌 패권 경쟁의 중심에 인공지능(AI)이 있다. 과거 강대국들이 석유와 에너지 자원을 확보하기 위해 경쟁했다면 오늘날에는 첨단 반도체와 데이터, 글로벌 공급망의 주도권을 놓고 경쟁하고 있다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 09:38",
-   "url": "https://zdnet.co.kr/view/?no=20261203122917"
-  },
-  {
-   "id": "0f3e9dbe81a7",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"버스 번호가 호텔 가격으로\"…트립닷컴, '대한민국광고대상' OOH부문 대상",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 09:36",
-   "url": "https://www.hankyung.com/article/202612049061g"
-  },
-  {
-   "id": "2a7cbcaf34ad",
-   "cat": "경제",
-   "tags": [],
-   "title": "올겨울 남자들이 꽂힌 '이 브랜드'…매출 180% 뛰었다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 09:34",
-   "url": "https://www.hankyung.com/article/202612048864g"
-  },
-  {
-   "id": "e73c4dd99ceb",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"사람 아닌게 전화를 걸어왔다\"…구직자 비서 등장에 '당혹'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-04 09:33",
-   "url": "https://www.hankyung.com/article/202612049016H"
-  },
-  {
-   "id": "a6a6f6beb0ce",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "이란이 산 중국 위성에 엔비디아 AI칩…수출통제 허점 논란 - شبكة تواصل الإخبارية",
-   "desc": "이란이 산 중국 위성에 엔비디아 AI칩…수출통제 허점 논란 شبكة تواصل الإخبارية",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 09:33",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtMk1QTS1pN0l1ZGt1NW5sYUpDTlRlNzgzdzVDWHV2c3JnRVRkVnZhaWdsa09TUnc4THhHbXprd3VaUnBZbTh2bm9mbEp1RnhyRVZF?oc=5"
-  },
-  {
-   "id": "480b47404464",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "코스피, 美 반도체주 강세에 장 초반 5600 돌파",
-   "desc": "코스피가 장 초반 5600선을 돌파하며 7거래일 연속 상승을 시도하고 있다. 4일 한국거래소에 따르면 이날 코스피는 전장 대비 1.83% 상승한 5619.51에 장을 시작했다. 코스닥은 0.35% 오른 758.77에…",
-   "src": "전자신문",
-   "date": "2026-12-04 09:33",
-   "url": "https://www.etnews.com/20261204000044"
   }
  ]
 }
