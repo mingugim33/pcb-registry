@@ -1,7 +1,159 @@
 {
- "updated": "2026-12-10 15:15",
+ "updated": "2026-12-10 15:30",
  "count": 4000,
  "items": [
+  {
+   "id": "3fab9ad7d61a",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "문체부, 암표 근절법 시행 100일…신고 24만건·294명 수사 의뢰",
+   "desc": "[지디넷코리아]공연·스포츠 암표 부정거래를 금지하는 개정법 시행 이후 100일간 약 24만건의 암표 신고가 접수됐다. 일평균 신고 건수는 지난해보다 약 21배 증가했다. 정부는 부정거래 의심자에 대한 수사 의뢰를 확…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:29",
+   "url": "https://zdnet.co.kr/view/?no=20261210152914"
+  },
+  {
+   "id": "e9219a131fe9",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨, '서든어택' 2026 파이널시즌 돌입…역대 시즌 무기 재등장",
+   "desc": "[지디넷코리아]넥슨은 온라인 일인칭슈팅게임(FPS) '서든어택'에 올해 마지막 시즌인 '2026 파이널시즌' 업데이트를 적용했다고 10일 밝혔다.내년 1월 1일까지 진행하는 이번 시즌에서는 지난 2024년부터 올해까…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:25",
+   "url": "https://zdnet.co.kr/view/?no=20261210152556"
+  },
+  {
+   "id": "f382d45b099a",
+   "cat": "IT",
+   "tags": [],
+   "title": "카카오게임즈, '오딘' 서비스 2천일 기념…이용자 기부챌린지 성료",
+   "desc": "[지디넷코리아]카카오게임즈는 '오딘: 발할라 라이징(이하 오딘)' 서비스 2천일을 기념해 진행한 이용자 참여형 기부 이벤트를 마무리하고 초록우산 어린이재단에 기부금 2천만원을 전달했다고 10일 밝혔다.기부금 전달식은…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:23",
+   "url": "https://zdnet.co.kr/view/?no=20261210152359"
+  },
+  {
+   "id": "46a7e77ef228",
+   "cat": "IT",
+   "tags": [],
+   "title": "코웨이도 고객 개인정보 7만8천건 유출...\"긴급 조치 완료\"",
+   "desc": "[지디넷코리아]코웨이의 판매인용 모바일 주문서비스에서 외부의 비정상적인 접근으로 인해 약 7만8000명의 고객 개인정보가 유출됐다.코웨이는 지난 9일 오전 0시 14분경 외부의 비정상적인 접근으로 판매인이 사용하는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:22",
+   "url": "https://zdnet.co.kr/view/?no=20261210145449"
+  },
+  {
+   "id": "d50e010044a2",
+   "cat": "IT",
+   "tags": [],
+   "title": "컴투스, '제우스: 오만의 신' AI 콘텐츠 공모전 개최…총상금 1천만원",
+   "desc": "[지디넷코리아]컴투스는 에이버튼이 개발하고 자사가 퍼블리싱하는 다중접속역할수행게임(MMORPG) '제우스: 오만의 신'에서 이용자 참여형 이벤트 '아르콘의 AI디어 어워즈'를 개최한다고 10일 밝혔다.이번 이벤트는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:21",
+   "url": "https://zdnet.co.kr/view/?no=20261210152147"
+  },
+  {
+   "id": "dea08959b7d0",
+   "cat": "사회",
+   "tags": [],
+   "title": "배달기사 출입막는 청담동 아파트에 \"차별입니다\" 공개서한",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 15:20",
+   "url": "https://www.hankyung.com/article/2026121021417"
+  },
+  {
+   "id": "9c4e3afba6e4",
+   "cat": "업무",
+   "tags": [],
+   "title": "獨 'EUV 광원' 트럼프, 차세대 AI 광패키징 시장 공략 본격화",
+   "desc": "[지디넷코리아]독일 산업용 레이저·공작기계 기업 트럼프(TRUMPF)가 차세대 인공지능(AI) 반도체 시대의 핵심 돌파구로 광패키징(CPO·NPO)을 제시하고 관련 레이저 가공·정렬 기술을 앞세워 시장 공략에 나섰다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:19",
+   "url": "https://zdnet.co.kr/view/?no=20261210143413"
+  },
+  {
+   "id": "0f885df54edb",
+   "cat": "업무",
+   "tags": [],
+   "title": "브로드컴 \"반도체 부품 확보 위해 공급업체에 선급금 지급\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 15:19",
+   "url": "https://www.hankyung.com/article/202612102050i"
+  },
+  {
+   "id": "98813d02b952",
+   "cat": "IT",
+   "tags": [],
+   "title": "유원골프재단, 유소년 골프 유망주 20명 선발…장학금 6천만원 지원",
+   "desc": "[지디넷코리아]유원골프재단은 전국 초등학생 골프 유망주를 대상으로 '2027년도 유소년 성적우수 장학생' 20명을 선발했다고 10일 밝혔다.유소년 성적우수 장학사업은 국내 골프 인재 육성을 목표로 지난 2016년 시…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:18",
+   "url": "https://zdnet.co.kr/view/?no=20261210151831"
+  },
+  {
+   "id": "7a146cbb23d8",
+   "cat": "업무",
+   "tags": [],
+   "title": "獨 반도체 장비사 트럼프 \"'전담 기술 팀' 강화해 현지 대응력 높일 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 15:18",
+   "url": "https://www.hankyung.com/article/202612101820i"
+  },
+  {
+   "id": "f20d51cfb600",
+   "cat": "업무",
+   "tags": [],
+   "title": "로옴, 온디바이스 AI 솔루션 '솔리스트-AI' 평가용 스타터 키트 출시",
+   "desc": "[지디넷코리아]반도체 기업 로옴(ROHM)이 엣지 디바이스 자체에서 인공지능(AI) 학습과 추론을 실행하는 온디바이스 AI 솔루션 ‘솔리스트(Solist)-AI’의 초기 성능 평가를 간소화한 스타터 키트를 선보였다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:17",
+   "url": "https://zdnet.co.kr/view/?no=20261210144202"
+  },
+  {
+   "id": "46ae1fa98f81",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 시대 SaaS 가치 더 커진다\"…세일즈포스의 자신감",
+   "desc": "[지디넷코리아]세일즈포스가 별도 업무 시스템에 접속하지 않고도 챗GPT나 클로드 등 인공지능(AI) 서비스에서 영업과 고객 관리 업무를 처리하도록 지원한다. AI를 경쟁 상대가 아닌 자사 소프트웨어(SW) 활용 범위…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:17",
+   "url": "https://zdnet.co.kr/view/?no=20261210143847"
+  },
+  {
+   "id": "567ba0d7c3f1",
+   "cat": "IT",
+   "tags": [],
+   "title": "올해 콘텐츠산업 매출 174조원 추산…내년 성장 화두는 '연결력'",
+   "desc": "[지디넷코리아]국내 콘텐츠산업이 영화와 음악, 게임 등 주요 장르 성과에 힘입어 올해 174조원대 매출을 기록할 것으로 추산됐다. K콘텐츠가 글로벌 시장에서 영향력을 확대하고 있는 가운데, 내년에는 산업 간 경계를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:16",
+   "url": "https://zdnet.co.kr/view/?no=20261210151310"
+  },
+  {
+   "id": "f70f77083a32",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부, 지역 AX 연구개발 본격화…4개 권역 2조 3000억원 규모",
+   "desc": "[지디넷코리아]정부가 광주·대구·경남·전북 4개 권역에서 총 2조 3000억원 규모로 추진하는 인공지능(AI) 전환 연구개발 사업을 내년 본격화한다.과학기술정보통신부와 정보통신산업진흥원(NIPA)은 10일 부산 시그…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:15",
+   "url": "https://zdnet.co.kr/view/?no=20261210145441"
+  },
+  {
+   "id": "cfd0bb674922",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"검색하지 않아도 사고 싶은 상품 발견\"…틱톡샵이 내세운 차별점은",
+   "desc": "[지디넷코리아]틱톡이 내년 3월 이커머스 서비스 '틱톡샵'을 국내에 출시하고 한국 쇼핑 시장에 본격적으로 뛰어든다. 이용자가 평소 즐겨 보는 콘텐츠를 통해 기존에 알지 못했던 브랜드와 상품을 발견하고 구매까지 할 수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:15",
+   "url": "https://zdnet.co.kr/view/?no=20261210140710"
+  },
   {
    "id": "8019ecd80388",
    "cat": "공시",
@@ -15,6 +167,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000445"
   },
   {
+   "id": "cfe5dab54ac7",
+   "cat": "업무",
+   "tags": [],
+   "title": "에이직랜드, 디노티시아와 218억 규모 AI 반도체 개발 계약",
+   "desc": "[지디넷코리아]국내 유일 TSMC 밸류체인 협력사(VCA) 에이직랜드가 디노티시아와 약 218억원 규모의 인공지능(AI) 반도체 개발 계약을 맺었다.에이직랜드는 디노티시아와 약 1650만 달러(한화 약 218억원)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:12",
+   "url": "https://zdnet.co.kr/view/?no=20261210145910"
+  },
+  {
+   "id": "f8bede90a51d",
+   "cat": "IT",
+   "tags": [],
+   "title": "국가유산청, 한지 유네스코 등재 기념행사 개최…전통 기술부터 현대 공예까지",
+   "desc": "[지디넷코리아]국가유산청이 한지의 유네스코 인류무형유산 대표목록 등재를 기념해 전통 제작 기술과 현대적 활용 사례를 소개하는 행사를 마련했다.국가유산청은 국가유산진흥원과 함께 오는 16일부터 18일까지 서울 강남구…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:12",
+   "url": "https://zdnet.co.kr/view/?no=20261210151209"
+  },
+  {
    "id": "475a4c55ef52",
    "cat": "공시",
    "tags": [
@@ -25,6 +197,38 @@
    "src": "DART 공시",
    "date": "2026-12-10 15:10",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000422"
+  },
+  {
+   "id": "96940cfc4163",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "엑셀에 갇힌 기업 데이터…Odoo-신한회계법인이 꺼낸 해법은",
+   "desc": "[지디넷코리아]기업들이 전사적자원관리(ERP) 시스템을 구축하고도 여전히 엑셀을 활용해 데이터를 취합하는 가운데 글로벌 오픈소스 ERP 기업 Odoo가 신한회계법인과 손잡고 국내 기업 인공지능 전환(AX) 시장 공략…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:08",
+   "url": "https://zdnet.co.kr/view/?no=20261210150529"
+  },
+  {
+   "id": "4a0138aa02ce",
+   "cat": "경제",
+   "tags": [],
+   "title": "아디다스 '핫아이템' 강남 매장엔 있고, 지방엔 없던 이유 있었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 15:08",
+   "url": "https://www.hankyung.com/article/202612102042i"
+  },
+  {
+   "id": "b76c7ab9958a",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 상미당홀딩스",
+   "desc": "[지디넷코리아]◇ 삼립전무 ▲김진억상무보 ▲추연승 ▲지상훈 ▲이중훈◇ 샤니상무보 ▲임승대 ▲박현호◇ 파리크라상상무 ▲김학재상무보 ▲조장현◇ 비알코리아상무 ▲김미강 ▲한윤석 ▲김은경상무보 ▲유재권◇ SPC GFS상무…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 15:07",
+   "url": "https://zdnet.co.kr/view/?no=20261210145208"
   },
   {
    "id": "f83d2d182e69",
@@ -129,6 +333,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000350"
   },
   {
+   "id": "2f594b7f1c36",
+   "cat": "업무",
+   "tags": [],
+   "title": "에이직랜드, 디노티시아서 AI 반도체 개발 218억 수주",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 14:52",
+   "url": "https://www.hankyung.com/article/202612102034i"
+  },
+  {
    "id": "34e387dff18a",
    "cat": "국제",
    "tags": [
@@ -205,6 +419,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 14:38",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0VlQklpVU0tSGJkMFNLQmlzVVpuWUFCZlVXUWxoQU0wOTFWVExla1BuVUpLTlNDbW9LSEtYa1h3bzUwZFFWb1I1WUwyN1RrWXd1TkxnQ0ZoQQ?oc=5"
+  },
+  {
+   "id": "8caa6e97da47",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 14:38",
+   "url": "https://www.hankyung.com/article/202612101997i"
   },
   {
    "id": "948211107834",
@@ -421,6 +647,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000338"
   },
   {
+   "id": "562071fa10f2",
+   "cat": "사회",
+   "tags": [],
+   "title": "영어 1등급만 4만7000명…올해 대입 당락은 '이 과목'에 달렸다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 14:20",
+   "url": "https://www.hankyung.com/article/2026121019077"
+  },
+  {
    "id": "2df7d2d7440c",
    "cat": "사회",
    "tags": [],
@@ -464,7 +700,7 @@
    "id": "cc3eb5c470c2",
    "cat": "경제",
    "tags": [],
-   "title": "[단독]내주 韓·페루 방산협약…최대 2조 잠수함 수출",
+   "title": "[단독] 내주 韓·페루 방산협약…최대 2조 잠수함 수출",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 14:14",
@@ -524,11 +760,11 @@
   },
   {
    "id": "42ab188cfdb3",
-   "cat": "경제",
+   "cat": "국제",
    "tags": [],
-   "title": "삼성·SK 따라잡기 힘드네…中 HBM 대량 공급 빨라야 2028년 이후 [차이나 워치]",
+   "title": "'이제 한국 비켜?'…中 HBM 뚜껑 열자 삼전닉스 개미들 '깜짝' [차이나 워치]",
    "desc": "",
-   "src": "한국경제 경제",
+   "src": "한국경제 국제",
    "date": "2026-12-10 14:07",
    "url": "https://www.hankyung.com/article/202612101831i"
   },
@@ -964,7 +1200,7 @@
    "id": "68d99b8798f4",
    "cat": "경제",
    "tags": [],
-   "title": "\"겨울 스커트 추천해줘\"…메타 AI 비서에 올라탄 유통사들 [트렌드+]",
+   "title": "'골라줘' 한마디만 했을 뿐인데…1000만명 몰린 이유 있었다 [트렌드+]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-10 13:36",
@@ -42374,262 +42610,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-04 11:36",
    "url": "https://www.hankyung.com/article/202612049605i"
-  },
-  {
-   "id": "af5a3167a050",
-   "cat": "경제",
-   "tags": [],
-   "title": "AI發 보안 공포에 비트코인 '패닉셀'…7000만원 선도 위협",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 11:36",
-   "url": "https://www.hankyung.com/article/202612049431i"
-  },
-  {
-   "id": "11af29de59db",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)씨앤지하이테크 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 11:35",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900213"
-  },
-  {
-   "id": "fe8d79c7e4e6",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"260만원 벌려다 벌금 3억 낼 판\"…페북 장터에 뜬 황당 매물",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 11:35",
-   "url": "https://www.hankyung.com/article/2026120495287"
-  },
-  {
-   "id": "c9045f285d9f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 국무부 \"민감도 낮은 무기기술 韓 수출 규제 완화, 내달 시행 기대\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 11:35",
-   "url": "https://www.hankyung.com/article/202612049600i"
-  },
-  {
-   "id": "b128aa151375",
-   "cat": "사회",
-   "tags": [],
-   "title": "'루이비통 리폼 소송' 또 뒤집혔다…전문업자 \"대법원 가겠다\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-04 11:35",
-   "url": "https://www.hankyung.com/article/202612049273g"
-  },
-  {
-   "id": "bc489c01259f",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"AI칩 대중국 수출통제 부실\"…美공화당, 러트닉 상무 사임 압박 - 뉴스1",
-   "desc": "\"AI칩 대중국 수출통제 부실\"…美공화당, 러트닉 상무 사임 압박 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 11:34",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WQXFMbm5naTVEMENkRjFWTms3b1dkSk9WS0Y5MHRGckJFMmU5RDJhUElDZUw4NDlxSUdmdnBnWXJpZmRRX0c3UHN4ejFtRU8yTm5vWDlWNjM?oc=5"
-  },
-  {
-   "id": "654d640e2554",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)코메론 - 주요사항보고서(자기주식취득신탁계약체결결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 11:34",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000150"
-  },
-  {
-   "id": "0cd49d5239cb",
-   "cat": "업무",
-   "tags": [],
-   "title": "이와이엘, 인도 양자보안 시장 진출…\"공급 준비중\"",
-   "desc": "[지디넷코리아]양자보안 반도체 기업 이와이엘(EYL, 대표 정부석)은 인도 아라브글로벌그룹(Aarav Global Group, 회장 Nitin Tiwari)과 인도 양자보안 시장 공동 진출 협역을 위한 전략적 협약을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 11:33",
-   "url": "https://zdnet.co.kr/view/?no=20261204113303"
-  },
-  {
-   "id": "e563a20c846e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)대정화금 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 11:32",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900207"
-  },
-  {
-   "id": "7d5703ae98f5",
-   "cat": "경제",
-   "tags": [],
-   "title": "20억 모은 40대 사업가…해외주식에 5억, 나머지 어디에?",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 11:30",
-   "url": "https://www.hankyung.com/article/202612049297i"
-  },
-  {
-   "id": "2f70a7cd0850",
-   "cat": "사회",
-   "tags": [],
-   "title": "李 정부 초대 국민통합위원장도 \"曺 탄핵, 명백한 헌법 위반\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-04 11:29",
-   "url": "https://www.hankyung.com/article/202612049435H"
-  },
-  {
-   "id": "e7a376479fae",
-   "cat": "국제",
-   "tags": [],
-   "title": "미국의 대규모 부의 이동 [이번주 WSJ]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 11:27",
-   "url": "https://www.hankyung.com/article/202612049592i"
-  },
-  {
-   "id": "e6a8e6f7824c",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, '다리 달린 로봇' 수출 통제…군사 전용 우려(종합) - 국민기자뉴스",
-   "desc": "中, '다리 달린 로봇' 수출 통제…군사 전용 우려(종합) 국민기자뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 11:27",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wMXlTOElrenR5LW9DWUh5Qmg2OFU3Ymg5RlNtcGc4NzdXTHkwUVoxWWhHbEU3WDk0d3pmeThoZ1J6Q2VIZ0Z4aEo4WUk3NnZXLUNFYzdzeUVvaTVJejhhWUpPQ2tidzTSAWdBVV95cUxOMDF5UzhJa3p0eS1vQ1lIeUJoNjhVN2JoOUZTbXBnODc3V0x5MFFaMVloR2xFN1g5NHd6Znk4aGdSekNlSGdGeGhKOFlJNzZ2Vy1DRWM3c3lFb2k1SXo4YVlKT0NrYnc0?oc=5"
-  },
-  {
-   "id": "bd26de902ea7",
-   "cat": "IT",
-   "tags": [],
-   "title": "백종원 더본코리아 대표, 美 푸드트럭서 피자 굽는다",
-   "desc": "[지디넷코리아]더본코리아 백종원 대표가 미국 로스앤젤레스(LA)에서 직접 푸드트럭을 운영하며 한국식 피자의 현지 시장 경쟁력을 검증한다.더본코리아는 지난 3일 백 대표의 유튜브 채널을 통해 ‘빽보이피자 푸드트럭 프로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 11:26",
-   "url": "https://zdnet.co.kr/view/?no=20261204110051"
-  },
-  {
-   "id": "ff47521e0a98",
-   "cat": "경제",
-   "tags": [],
-   "title": "에어프레미아, 인천~호치민 노선 재개…미주 노선 연계 강화",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-04 11:23",
-   "url": "https://www.hankyung.com/article/202612049513g"
-  },
-  {
-   "id": "d61f2a294f1d",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아 칩 탑재 中 위성, 이란 손에…수출 통제 구멍 논란 - 아주경제",
-   "desc": "엔비디아 칩 탑재 中 위성, 이란 손에…수출 통제 구멍 논란 아주경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 11:22",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yd1kzS3VXMkVJeVdlMnJrTmhNS1Byb0hjb0RMekZFam1qY1JCYTlxdnNPVWNDYnJVWnVDSkpsUmFTU1BQcl9JZEFteVFRYUxIU2tmSnpET09MQdIBWEFVX3lxTE1VRU1fVXF0Skx5RGVjVVFFQU5raDUxYTI4NmNmNHBUNkh4cVF5Y1VJU2I5SGpfVkViRXgwcHNUM0hBa0wwMmFnT2I5Wkc5VzM3NTZVMmsta3M?oc=5"
-  },
-  {
-   "id": "b1fa33be0ae9",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "워런 버핏은 나를 투자자로 만들었다 [이번주 WSJ]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 11:20",
-   "url": "https://www.hankyung.com/article/202612049567i"
-  },
-  {
-   "id": "fd71c2f29d9e",
-   "cat": "IT",
-   "tags": [],
-   "title": "KRX, 오늘 LoL팀 로스터 공개할 듯...'해루스바듀'가 유력 [이주현의 로그인 e스포츠]",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-04 11:10",
-   "url": "https://www.hankyung.com/article/202612049430i"
-  },
-  {
-   "id": "f4c63ab270f7",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)플리토 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 11:03",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204900188"
-  },
-  {
-   "id": "68e38061be03",
-   "cat": "IT",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "바커케미칼코리아, '한-글로벌 혁신투자 얼라이언스' MOU 체결",
-   "desc": "[지디넷코리아]글로벌 화학·바이오 기업 바커(WACKER)의 한국법인 바커케미칼코리아는 산업통상부, 한국산업기술기획평가원, 외국기업협회, 4대 과학기술원과 ‘제3차 한-글로벌 혁신투자 얼라이언스’ 업무협약(MOU)을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 11:03",
-   "url": "https://zdnet.co.kr/view/?no=20261204105712"
-  },
-  {
-   "id": "a63f739bdbb3",
-   "cat": "일반",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "젠슨 황, 엔비디아 제재 중에도 앨리스 황과 성관계…“사랑은 믿어주겠다” 말하자 “사랑 아냐” 발끈",
-   "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 중국 정보기관과의 연계 의혹을 받는 앨리스 황 전 메가스피드 임원과 2024년 하반기부터 올해 초까지 부적절한 관계를 맺었다고 밝혔다. 3일(현지시간) 미 상원 은행위원회 청문…",
-   "src": "전자신문",
-   "date": "2026-12-04 11:01",
-   "url": "https://www.etnews.com/20261204000129"
-  },
-  {
-   "id": "3119bfdfaf9a",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "젠슨 황, 美 의회에서 시험대에 오르다 [이번주 WSJ]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 11:01",
-   "url": "https://www.hankyung.com/article/202612049494i"
-  },
-  {
-   "id": "c3a8d4526c98",
-   "cat": "국제",
-   "tags": [],
-   "title": "이웃 편지에 손글씨 답장…고향 오마하가 기억하는 버핏",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 11:01",
-   "url": "https://www.hankyung.com/article/202612049077i"
   }
  ]
 }
