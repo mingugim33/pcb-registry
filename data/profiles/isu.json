@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "summary": "이수그룹 계열의 코스피 상장(007660) PCB 회사로, AI 가속기·서버·네트워크 장비에 들어가는 18층 이상 고다층 MLB를 주력으로 만들어요. 2026년 3분기 영업이익이 전년보다 60% 넘게 늘었고, 대구에 5천억 원 규모 7공장 투자를 약속했어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "엔비디아 반등·브로드컴 깜짝 실적에 기판주 장 초반 강세",
+   "src": "한국경제",
+   "date": "2026-12-10",
+   "url": "https://www.hankyung.com/article/2026121010636",
+   "text": "브로드컴의 분기 매출(354억 달러, 전년 대비 97% 증가)이 시장 예상을 넘고 엔비디아 주가가 반등하자, 이수페타시스를 포함한 국내 기판주가 장 초반 일제히 올랐습니다(이수페타시스 오전 9시 20분께 3.5% 상승). 회사 자체의 새 공시는 아닌 시장 소식입니다."
+  },
+  {
    "title": "대구국가산단 신규 공장 투자금액 검토 중, 3개월 안에 재공시",
    "src": "파이낸스투데이",
    "date": "2026-12-01",
@@ -61,13 +68,6 @@
    "date": "2026-08-29",
    "url": "https://magazine.hankyung.com/business/article/202608201528b",
    "text": "2분기부터 고객별로 판가를 올리기 시작했고, 고부가 제품 덕에 원재료 비율이 업계보다 낮다는 분석이에요."
-  },
-  {
-   "title": "6공장에 1천억 원대 중반 추가 투자 검토",
-   "src": "벤처스퀘어",
-   "date": "2026-08-19",
-   "url": "https://www.venturesquare.net/1106862/",
-   "text": "적층·도금 같은 병목 공정 설비를 늘리는 투자를 검토 중이에요. 이사회 승인 전이라 확정된 건 아니에요."
   }
  ],
  "relation": "대형·IT 디스플레이 PCB 직접 거래 대상은 아니에요. 고급 CCL·동박을 많이 쓰는 큰 수요처라, 소재 수급과 가격 흐름을 볼 때 참고하면 돼요.",
@@ -116,6 +116,10 @@
   {
    "title": "MarketScreener, Isu Petasys Hunan 지분 인수",
    "url": "https://marketscreener.com/quote/stock/ISU-PETASYS-CO-LTD-6494761/news/ISU-Petasys-Co-Ltd-agreed-to-acquire-additional-57-6-stake-in-Isu-Petasys-Hunan-Limited-for-KRW-35066718"
+  },
+  {
+   "title": "엔비디아 반등·브로드컴 깜짝 실적에 기판주 장 초반 강세",
+   "url": "https://www.hankyung.com/article/2026121010636"
   }
  ],
  "largeIt": {

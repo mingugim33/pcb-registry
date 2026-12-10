@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "summary": "영풍그룹 계열 코스피 상장사(007810)로 스마트폰 메인보드용 HDI, 메모리 모듈 기판, FC-CSP·FC-BGA 등 반도체 기판을 만들어요. 삼성디스플레이 FPCB 공급사로 알려진 인터플렉스의 최대주주라서 디스플레이 FPCB와 간접적으로 연결돼 있어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "AI 데이터센터 기대에 기판주 강세, 코리아써키트 5% 상승",
+   "src": "스페셜타임스",
+   "date": "2026-12-10",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496782",
+   "text": "브로드컴 실적 호조와 AI 데이터센터 투자 확대 기대로 기판주가 올랐고, 코리아써키트는 장 초반 8%대까지 오른 뒤 5.46% 상승으로 마감했습니다. 회사 자체의 새 공시는 아닌 시장 소식입니다."
+  },
+  {
    "title": "반도체 기판 3사, 올해만 1조 원대 증설",
    "src": "시사저널e",
    "date": "2026-11-30",
@@ -61,13 +68,6 @@
    "date": "2026-08-29",
    "url": "https://magazine.hankyung.com/business/article/202608201528b",
    "text": "SoCAMM처럼 단가가 높은 제품 수주가 본격화되면서 수주잔고가 빠르게 늘었다고 분석했어요."
-  },
-  {
-   "title": "FC-BGA와 SoCAMM 기판을 둘 다 공급할 수 있는 국내 유일 업체로 평가",
-   "src": "전자신문",
-   "date": "2026-05-29",
-   "url": "https://www.etnews.com/20260529000206",
-   "text": "메리츠증권이 목표주가를 16만 원으로 올리며 2027년 PCB 업사이클 수혜를 기대했어요."
   }
  ],
  "relation": "디스플레이용 리지드 HDI를 만들고 자회사 인터플렉스가 OLED용 FPCB를 만들어서, 노트북·태블릿 패널용 HDI나 IT OLED FPCB의 신규 후보로 검토해 볼 만해요. 다만 IT 패널 공급 실적은 공개 자료로 확인되지 않았어요.",
@@ -120,6 +120,10 @@
   {
    "title": "ETF쇼핑, 코리아써키트 분기 실적",
    "url": "https://etfshopping.com/stock/007810/earnings"
+  },
+  {
+   "title": "AI 데이터센터 기대에 기판주 강세, 코리아써키트 5% 상승",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496782"
   }
  ],
  "largeIt": {
