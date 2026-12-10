@@ -1,7 +1,219 @@
 {
  "month": "2026-12",
- "count": 6085,
+ "count": 6116,
  "items": [
+  {
+   "id": "8301fd940689",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)CJ - 주요사항보고서(전환사채권발행결정) (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800977"
+  },
+  {
+   "id": "0e234ae166f0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)롯데지주 - 투자판단관련주요경영사항 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800982"
+  },
+  {
+   "id": "031f84f680ff",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL - 투자판단관련주요경영사항 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800957"
+  },
+  {
+   "id": "6f42b40af6f7",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "보안주 급등에도…'빅쇼트' 버리, 하락 베팅",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 17:43",
+   "url": "https://www.hankyung.com/article/2026121027301"
+  },
+  {
+   "id": "e0bcc77da13d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)샘표식품 - [첨부추가]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261030000482"
+  },
+  {
+   "id": "2435621d2e14",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)롯데케미칼 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800962"
+  },
+  {
+   "id": "22f7e0d8582f",
+   "cat": "증권",
+   "tags": [],
+   "title": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 17:41",
+   "url": "https://www.hankyung.com/article/2026121027131"
+  },
+  {
+   "id": "e7c8a57a71b7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화솔루션 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800950"
+  },
+  {
+   "id": "05d4c39cc748",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)샘표 - [기재정정]주요사항보고서(회사합병결정) (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800945"
+  },
+  {
+   "id": "baeb805747d4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동양 - 투자유의안내 (동양1우선주 관리종목지정 우려 예고)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800939"
+  },
+  {
+   "id": "027fe75c2bbc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)CJ CGV - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000721"
+  },
+  {
+   "id": "71dbf7c2fcd9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)샘표 - [기재정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000717"
+  },
+  {
+   "id": "131cb16cd6db",
+   "cat": "증권",
+   "tags": [],
+   "title": "美민주 대승에도 AI 성장은 지속 [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 17:34",
+   "url": "https://www.hankyung.com/article/2026121026911"
+  },
+  {
+   "id": "45c26ee5a37a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)샘표식품 - [기재정정]증권신고서(합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000740"
+  },
+  {
+   "id": "ceec76eab1b2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티아이즈 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000713"
+  },
+  {
+   "id": "7dc48d0a0f8f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한울소재과학 - 유상증자최종발행가액확정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900920"
+  },
+  {
+   "id": "3825871c56a9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)DL케미칼 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 17:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000730"
+  },
+  {
+   "id": "50be44a25ebb",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "포스코 후판, 美 반덤핑 마진 0%→0.60%…상무부 최종판정 - 뉴스저널리즘",
+   "desc": "포스코 후판, 美 반덤핑 마진 0%→0.60%…상무부 최종판정 뉴스저널리즘",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 17:30",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14Ukt1SWJrdFJSWUhacW81WDB2VXJEbmRYbVdGUzlHZlN5YkxmZDB3MVAxNlpnUXpHR2kyUzI5ZGJVeGFBR3YwUDFLemk0U0xncE1KYXNhYmQ4QzZZNGVmeVVOa190Z1QxTWFF?oc=5"
+  },
   {
    "id": "03d0d84b3c3d",
    "cat": "공시",
@@ -49,6 +261,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900877"
   },
   {
+   "id": "4a367eb33802",
+   "cat": "증권",
+   "tags": [],
+   "title": "[P전송금지]대주주보다 소액주주에 더 주는 차등배당 기업 늘었다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 17:27",
+   "url": "https://www.hankyung.com/article/2026121026431"
+  },
+  {
    "id": "019f057e42dc",
    "cat": "공시",
    "tags": [
@@ -59,6 +281,36 @@
    "src": "DART 공시",
    "date": "2026-12-10 17:26",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000688"
+  },
+  {
+   "id": "f7b84e8fc4e5",
+   "cat": "증권",
+   "tags": [],
+   "title": "주가 누르기 방지법 '진짜 수혜주'는 배당확대 기업",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 17:24",
+   "url": "https://www.hankyung.com/article/2026121026461"
+  },
+  {
+   "id": "abe4913f740e",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼전닉스 순익 증가세…2028년 급속 둔화\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 17:24",
+   "url": "https://www.hankyung.com/article/2026121026481"
+  },
+  {
+   "id": "60be1d998c7e",
+   "cat": "증권",
+   "tags": [],
+   "title": "와이즈버즈, 한달 새 81% 껑충…AI로 광고 만들자 영업익 급증",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-10 17:23",
+   "url": "https://www.hankyung.com/article/2026121026441"
   },
   {
    "id": "55ae9b8c37c4",
@@ -93,6 +345,38 @@
    "src": "DART 공시",
    "date": "2026-12-10 17:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000710"
+  },
+  {
+   "id": "0ad25a2d0c87",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 패션과 AI의 만남…젠틀몬스터 '인텔리전트 아이웨어' 출시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 17:19",
+   "url": "https://www.hankyung.com/article/202612102581i"
+  },
+  {
+   "id": "8429f3b7ee55",
+   "cat": "경제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "페인트 회사가 전고체전지 핵심 소재를?…29곳 뽑힌 '세계일류기업' 어디",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 17:16",
+   "url": "https://www.hankyung.com/article/202612102586i"
+  },
+  {
+   "id": "fb06c394765c",
+   "cat": "경제",
+   "tags": [],
+   "title": "배터리協 \"비위행위 직원 20여명 적발…조직 쇄신할 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 17:16",
+   "url": "https://www.hankyung.com/article/202612102574i"
   },
   {
    "id": "7997a5a27453",
@@ -171,6 +455,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261210171004"
   },
   {
+   "id": "b50ea59ef21b",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체가 채운 곳간…나라살림 45조 '역대급 흑자'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 17:09",
+   "url": "https://www.hankyung.com/article/202612102517i"
+  },
+  {
    "id": "967ad1017bd5",
    "cat": "IT",
    "tags": [],
@@ -179,6 +473,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 17:07",
    "url": "https://zdnet.co.kr/view/?no=20261210170701"
+  },
+  {
+   "id": "9fc9c9af37b9",
+   "cat": "일반",
+   "tags": [],
+   "title": "“밀크티가 1ℓ라고?”… 中서 난리 난 초대형 음식 열풍",
+   "desc": "중국 젊은 세대를 중심으로 초대형 먹거리가 새로운 트랜드로 떠오르고 있다. 7일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)는 중국 내 초대형 먹거리 소비가 인기를 끌면서 젊은 층의 외식 문화에도 새로운 흐름이…",
+   "src": "전자신문",
+   "date": "2026-12-10 17:05",
+   "url": "https://www.etnews.com/20261209000469"
   },
   {
    "id": "8121dfa2b387",
@@ -371,6 +675,18 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90cFRGR0pNVEt2Z0tXUFNmUEFkSjRUZHRJbDZDVktJa0g1Qm91UzY1cTJveWNEZ2pjbk5IOG92Q2VVUHJKdU90UnczUHFPQTVyTWdqdU90QdIBXEFVX3lxTE9vNE85VW9QTW5yVzEtWnhXNVBtVUk3bWRPQ1BkQnFXUG9fVkRwODlOemo5QTI5WUc0YktDd0tpelk4MV9HVG10eVV5bUlIOURVTk5ZSDdLRTlyeV9l?oc=5"
   },
   {
+   "id": "80d70c205137",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남, 美 무역협상 완료…최대 35% 관세안 공청회 예정 - 토큰포스트",
+   "desc": "베트남, 美 무역협상 완료…최대 35% 관세안 공청회 예정 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 16:51",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vNE85VW9QTW5yVzEtWnhXNVBtVUk3bWRPQ1BkQnFXUG9fVkRwODlOemo5QTI5WUc0YktDd0tpelk4MV9HVG10eVV5bUlIOURVTk5ZSDdLRTlyeV9l0gFcQVVfeXFMT280TzlVb1BNbnJXMS1aeFc1UG1VSTdtZE9DUGRCcVdQb19WRHA4OU56ajlBMjlZRzRiS0N3S2l6WTgxX0dUbXR5VXltSUg5RFVOTllIN0tFOXJ5X2U?oc=5"
+  },
+  {
    "id": "ba3b775948f3",
    "cat": "IT",
    "tags": [
@@ -439,6 +755,16 @@
    "src": "전자신문",
    "date": "2026-12-10 16:48",
    "url": "https://www.etnews.com/20261210000472"
+  },
+  {
+   "id": "acdf5b367181",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"새로운 '홈택스 앱'으로 편리하게 세금 신고\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-10 16:48",
+   "url": "https://www.hankyung.com/article/202612102502i"
   },
   {
    "id": "5192e22b4fb2",
@@ -2082,6 +2408,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 14:55",
    "url": "https://www.hankyung.com/article/2026121020337"
+  },
+  {
+   "id": "80c9025cd878",
+   "cat": "일반",
+   "tags": [],
+   "title": "'제작할수록 손해' 넘자…콘진원 “내년 경쟁력은 연결·수익 전환”",
+   "desc": "한국콘텐츠진흥원이 내년 콘텐츠산업을 관통할 키워드로 '비즈 매트릭스'를 제시했다. 지식재산(IP)을 중심으로 팬덤, 플랫폼 등 수익창출 요소를 연결해 상호작용하는 산업구조를 만드는 일이 콘텐츠 산업 경쟁력과 수익을…",
+   "src": "전자신문",
+   "date": "2026-12-10 14:55",
+   "url": "https://www.etnews.com/20261210000409"
   },
   {
    "id": "e5198f701f55",
@@ -4620,6 +4956,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-10 09:59",
    "url": "https://www.hankyung.com/article/202612100911g"
+  },
+  {
+   "id": "d16c29973e20",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 중국산 바이오디젤 이어 SAF도 반덤핑 관세 부과 검토 - 에너지플랫폼뉴스",
+   "desc": "EU, 중국산 바이오디젤 이어 SAF도 반덤핑 관세 부과 검토 에너지플랫폼뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 09:59",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jWldvdmtFaVJMQ2Y3d3BhQzVOeThaTjEyMzhrX2h2c3d1TmxNZ0lpdzhKaDQzdTlwSWlvSDVKaXhrMjYzUnFSOXoyV0g1LUF3NzhBcEdEdVBrMWVRX0tRcE9DQl9kblJoWDBhNdIBcEFVX3lxTE41aVhGcjVCclNWcjBIOEFGZE1yUVNqMHFxakpCejJWN3EtbmJRSWpVWmEwRURKMDdMYU5sbFlvY09KU01jY1RtclduaWhlUl9wdjhaWDE4RmY1YkFqd3ktcHhQOVl2VVVqRGFvZVNYZzg?oc=5"
   },
   {
    "id": "a7c2ba0f04c9",
