@@ -1,7 +1,89 @@
 {
  "month": "2026-12",
- "count": 5870,
+ "count": 5885,
  "items": [
+  {
+   "id": "1790276810e6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한솔홀딩스 - [기재정정]유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 15:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800478"
+  },
+  {
+   "id": "89b718b7fba9",
+   "cat": "업무",
+   "tags": [],
+   "title": "센시리온, 샤오미 스마트 온습도계에 CO₂ 센서 공급",
+   "desc": "스위스 센서 전문기업 센시리온이 샤오미 스마트홈 기기에 초소형 이산화탄소(CO₂) 센서를 공급했다.센시리온은 샤오미의 신제품 '미지아 스마트 온습도계 3 프로'에 자사 이산화탄소 센서 STCC4와 온습도 센서를 탑재…",
+   "src": "디일렉",
+   "date": "2026-12-10 14:58",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66645"
+  },
+  {
+   "id": "2c8c26dba292",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한전KPS - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800462"
+  },
+  {
+   "id": "11d6b96e42cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)프리티 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000390"
+  },
+  {
+   "id": "e5198f701f55",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000357"
+  },
+  {
+   "id": "639e9d86419a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000350"
+  },
+  {
+   "id": "060a488d6692",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)현대엔지니어링 - [기재정정]주요사항보고서(영업정지)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000397"
+  },
   {
    "id": "a339aeed269d",
    "cat": "업무",
@@ -15,6 +97,16 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkVINWU2ZVNtQk9oekFLNG9WeTFadXZsZ25fUmMzTnBhSUFYWURWcDhDejBweHMwcGNKQXE5akxfYVRzN3Fnd3dhdU0wT1lfRmZXcnA5ZGJvdlpZNEYyTjdhRUhKaWFwZjBlajNYMk5FUi13dGdGNUQ2eTV6VVJ0T1N1MHd4RU1MZzVnWmtFbVhhOFlBcFpteXNIck50cW9TT2lodFpiZFpoMTBJ?oc=5"
   },
   {
+   "id": "ae4ff75ff536",
+   "cat": "IT",
+   "tags": [],
+   "title": "데이터이쿠 \"AI 에이전트 무한 증식 시대…경쟁력은 관리 역량\"",
+   "desc": "[지디넷코리아]기업이 인공지능(AI) 에이전트 도입에 속도를 내고 있는 가운데 이를 체계적으로 관리하고 통제하는 역량이 AI 전환(AX) 성패를 가를 핵심 요소로 떠오르고 있다. AI 에이전트 생성 속도가 기업 관리…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 14:40",
+   "url": "https://zdnet.co.kr/view/?no=20261210143009"
+  },
+  {
    "id": "2f2952861182",
    "cat": "업무",
    "tags": [
@@ -25,6 +117,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 14:38",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0VlQklpVU0tSGJkMFNLQmlzVVpuWUFCZlVXUWxoQU0wOTFWVExla1BuVUpLTlNDbW9LSEtYa1h3bzUwZFFWb1I1WUwyN1RrWXd1TkxnQ0ZoQQ?oc=5"
+  },
+  {
+   "id": "948211107834",
+   "cat": "IT",
+   "tags": [],
+   "title": "코스트코 장바구니가 곳곳에…‘트레이더스 의정부점’ 가보니",
+   "desc": "[지디넷코리아]10일 오전 9시께 경기 의정부시 트레이더스 의정부점. 개점 한 시간을 앞두고 입구 안쪽은 수백 명으로 붐볐다. 생과일 그릭요거트 찹쌀떡과 한정 위스키, 코베아 캠프1·파이넬 N7 플러스 등 상품별로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 14:37",
+   "url": "https://zdnet.co.kr/view/?no=20261210130024"
+  },
+  {
+   "id": "5c79a135238e",
+   "cat": "IT",
+   "tags": [],
+   "title": "25년간 화성 누빈 최장수 탐사선 '마스 오디세이' 임무 종료 [우주로 간다]",
+   "desc": "[지디넷코리아]25년 넘게 화성 궤도를 돌며 탐사 임무를 수행해 온 최장수 화성 탐사선 '마스 오디세이(Mars Odyssey)'가 임무를 종료했다. 우주과학매체 스페이스닷컴 등 외신은 9일(현지시간) 미국 항공우주…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 14:36",
+   "url": "https://zdnet.co.kr/view/?no=20261210133749"
   },
   {
    "id": "d4f0773fef01",
@@ -51,6 +163,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800443"
   },
   {
+   "id": "c24e97a4b3c4",
+   "cat": "IT",
+   "tags": [],
+   "title": "이마트, 최저배당 3000원으로 20% 상향…내년부터 연 4회 배당",
+   "desc": "[지디넷코리아]이마트가 주당 최저배당금을 3000원으로 높이고 배당 횟수를 연 1회에서 4회로 늘린다. 본업의 수익성 개선을 배당 재원 확대로 연결해 주주환원을 강화한다는 방침이다.이마트는 10일 이사회에서 주당 최…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 14:32",
+   "url": "https://zdnet.co.kr/view/?no=20261210142113"
+  },
+  {
    "id": "0907942b66d6",
    "cat": "국제",
    "tags": [],
@@ -69,6 +191,16 @@
    "src": "전자신문",
    "date": "2026-12-10 14:27",
    "url": "https://www.etnews.com/20261210000367"
+  },
+  {
+   "id": "1dde25ab37c9",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY⑥ COMPANY]큐리바이오 '적중률' 높은 전임상 CRO 서비스 “빅파마와 비만 치료제 부작용 연구”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 14:27",
+   "url": "https://www.hankyung.com/article/202611308637i"
   },
   {
    "id": "6735c72d645a",
@@ -99,6 +231,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 14:25",
    "url": "https://zdnet.co.kr/view/?no=20261210142449"
+  },
+  {
+   "id": "0d62a5b2d75b",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY⑤ MISSION]견고한 검증과 제조 품질 관리가 연구와 투자의 선순환을 만든다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 14:25",
+   "url": "https://www.hankyung.com/article/202611308569i"
   },
   {
    "id": "b0126d2b6941",
@@ -263,6 +405,16 @@
    "url": "https://www.etnews.com/20261210000084"
   },
   {
+   "id": "b47f0a718e1b",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "\"현장 체감 청렴 문화 조성\"… 체육공단, 제4차 윤리경영 위원회 열어",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-10 14:10",
+   "url": "https://www.hankyung.com/article/202612101912i"
+  },
+  {
    "id": "42ab188cfdb3",
    "cat": "경제",
    "tags": [],
@@ -387,6 +539,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 14:00",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uTWVnZTY3bzA1ZEFXMlA4cnBVTkRtZFI0alAzT2Z6Sm14Y3RpS0ktYlhGbE5uMi1oZldFQUxUNWZ1VTlaLUN1Ny0xY1dLNFVoc3V5WlhNU05tYWRGdnpDZHE4Q2FrcHVWSWJBVDJDbm1DUdIBdkFVX3lxTE1SR1FNZjJkRjRRdTdjV05FcTM0SzN5aWRMUFNMLUJlbDR0TjVxb2Q1VGpzT2VTTm0xS2FncDhZRDQ3SlBIVGdmYnBsU3Y2VjhFSnM3a0x3bVVzemNwS0VEa044eVhBR25VanhXam41S0RMMXJ1a2c?oc=5"
+  },
+  {
+   "id": "eea6fbd3e889",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "붉은 유니폼 입은 '308억 사나이'…구자욱 \"우승 2회 목표\"",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-10 14:00",
+   "url": "https://www.hankyung.com/article/2026121018167"
   },
   {
    "id": "c6db7d372993",

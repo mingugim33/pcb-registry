@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-10 14:45",
+ "updated": "2026-12-10 15:00",
  "count": 4000,
  "items": [
+  {
+   "id": "1790276810e6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한솔홀딩스 - [기재정정]유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 15:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800478"
+  },
+  {
+   "id": "89b718b7fba9",
+   "cat": "업무",
+   "tags": [],
+   "title": "센시리온, 샤오미 스마트 온습도계에 CO₂ 센서 공급",
+   "desc": "스위스 센서 전문기업 센시리온이 샤오미 스마트홈 기기에 초소형 이산화탄소(CO₂) 센서를 공급했다.센시리온은 샤오미의 신제품 '미지아 스마트 온습도계 3 프로'에 자사 이산화탄소 센서 STCC4와 온습도 센서를 탑재…",
+   "src": "디일렉",
+   "date": "2026-12-10 14:58",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66645"
+  },
+  {
+   "id": "2c8c26dba292",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한전KPS - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800462"
+  },
+  {
+   "id": "11d6b96e42cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)프리티 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000390"
+  },
+  {
+   "id": "e5198f701f55",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000357"
+  },
+  {
+   "id": "639e9d86419a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000350"
+  },
+  {
+   "id": "060a488d6692",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)현대엔지니어링 - [기재정정]주요사항보고서(영업정지)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 14:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000397"
+  },
   {
    "id": "a339aeed269d",
    "cat": "업무",
@@ -15,6 +97,16 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkVINWU2ZVNtQk9oekFLNG9WeTFadXZsZ25fUmMzTnBhSUFYWURWcDhDejBweHMwcGNKQXE5akxfYVRzN3Fnd3dhdU0wT1lfRmZXcnA5ZGJvdlpZNEYyTjdhRUhKaWFwZjBlajNYMk5FUi13dGdGNUQ2eTV6VVJ0T1N1MHd4RU1MZzVnWmtFbVhhOFlBcFpteXNIck50cW9TT2lodFpiZFpoMTBJ?oc=5"
   },
   {
+   "id": "ae4ff75ff536",
+   "cat": "IT",
+   "tags": [],
+   "title": "데이터이쿠 \"AI 에이전트 무한 증식 시대…경쟁력은 관리 역량\"",
+   "desc": "[지디넷코리아]기업이 인공지능(AI) 에이전트 도입에 속도를 내고 있는 가운데 이를 체계적으로 관리하고 통제하는 역량이 AI 전환(AX) 성패를 가를 핵심 요소로 떠오르고 있다. AI 에이전트 생성 속도가 기업 관리…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 14:40",
+   "url": "https://zdnet.co.kr/view/?no=20261210143009"
+  },
+  {
    "id": "2f2952861182",
    "cat": "업무",
    "tags": [
@@ -25,6 +117,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 14:38",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0VlQklpVU0tSGJkMFNLQmlzVVpuWUFCZlVXUWxoQU0wOTFWVExla1BuVUpLTlNDbW9LSEtYa1h3bzUwZFFWb1I1WUwyN1RrWXd1TkxnQ0ZoQQ?oc=5"
+  },
+  {
+   "id": "948211107834",
+   "cat": "IT",
+   "tags": [],
+   "title": "코스트코 장바구니가 곳곳에…‘트레이더스 의정부점’ 가보니",
+   "desc": "[지디넷코리아]10일 오전 9시께 경기 의정부시 트레이더스 의정부점. 개점 한 시간을 앞두고 입구 안쪽은 수백 명으로 붐볐다. 생과일 그릭요거트 찹쌀떡과 한정 위스키, 코베아 캠프1·파이넬 N7 플러스 등 상품별로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 14:37",
+   "url": "https://zdnet.co.kr/view/?no=20261210130024"
+  },
+  {
+   "id": "5c79a135238e",
+   "cat": "IT",
+   "tags": [],
+   "title": "25년간 화성 누빈 최장수 탐사선 '마스 오디세이' 임무 종료 [우주로 간다]",
+   "desc": "[지디넷코리아]25년 넘게 화성 궤도를 돌며 탐사 임무를 수행해 온 최장수 화성 탐사선 '마스 오디세이(Mars Odyssey)'가 임무를 종료했다. 우주과학매체 스페이스닷컴 등 외신은 9일(현지시간) 미국 항공우주…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 14:36",
+   "url": "https://zdnet.co.kr/view/?no=20261210133749"
   },
   {
    "id": "d4f0773fef01",
@@ -51,6 +163,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800443"
   },
   {
+   "id": "c24e97a4b3c4",
+   "cat": "IT",
+   "tags": [],
+   "title": "이마트, 최저배당 3000원으로 20% 상향…내년부터 연 4회 배당",
+   "desc": "[지디넷코리아]이마트가 주당 최저배당금을 3000원으로 높이고 배당 횟수를 연 1회에서 4회로 늘린다. 본업의 수익성 개선을 배당 재원 확대로 연결해 주주환원을 강화한다는 방침이다.이마트는 10일 이사회에서 주당 최…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-10 14:32",
+   "url": "https://zdnet.co.kr/view/?no=20261210142113"
+  },
+  {
    "id": "0907942b66d6",
    "cat": "국제",
    "tags": [],
@@ -69,6 +191,16 @@
    "src": "전자신문",
    "date": "2026-12-10 14:27",
    "url": "https://www.etnews.com/20261210000367"
+  },
+  {
+   "id": "1dde25ab37c9",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY⑥ COMPANY]큐리바이오 '적중률' 높은 전임상 CRO 서비스 “빅파마와 비만 치료제 부작용 연구”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 14:27",
+   "url": "https://www.hankyung.com/article/202611308637i"
   },
   {
    "id": "6735c72d645a",
@@ -99,6 +231,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 14:25",
    "url": "https://zdnet.co.kr/view/?no=20261210142449"
+  },
+  {
+   "id": "0d62a5b2d75b",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY⑤ MISSION]견고한 검증과 제조 품질 관리가 연구와 투자의 선순환을 만든다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-10 14:25",
+   "url": "https://www.hankyung.com/article/202611308569i"
   },
   {
    "id": "b0126d2b6941",
@@ -263,6 +405,16 @@
    "url": "https://www.etnews.com/20261210000084"
   },
   {
+   "id": "b47f0a718e1b",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "\"현장 체감 청렴 문화 조성\"… 체육공단, 제4차 윤리경영 위원회 열어",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-10 14:10",
+   "url": "https://www.hankyung.com/article/202612101912i"
+  },
+  {
    "id": "42ab188cfdb3",
    "cat": "국제",
    "tags": [],
@@ -387,6 +539,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 14:00",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uTWVnZTY3bzA1ZEFXMlA4cnBVTkRtZFI0alAzT2Z6Sm14Y3RpS0ktYlhGbE5uMi1oZldFQUxUNWZ1VTlaLUN1Ny0xY1dLNFVoc3V5WlhNU05tYWRGdnpDZHE4Q2FrcHVWSWJBVDJDbm1DUdIBdkFVX3lxTE1SR1FNZjJkRjRRdTdjV05FcTM0SzN5aWRMUFNMLUJlbDR0TjVxb2Q1VGpzT2VTTm0xS2FncDhZRDQ3SlBIVGdmYnBsU3Y2VjhFSnM3a0x3bVVzemNwS0VEa044eVhBR25VanhXam41S0RMMXJ1a2c?oc=5"
+  },
+  {
+   "id": "eea6fbd3e889",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "붉은 유니폼 입은 '308억 사나이'…구자욱 \"우승 2회 목표\"",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-10 14:00",
+   "url": "https://www.hankyung.com/article/2026121018167"
   },
   {
    "id": "c6db7d372993",
@@ -42474,166 +42636,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-04 10:56",
    "url": "https://www.hankyung.com/article/2026120494806"
-  },
-  {
-   "id": "fc996ac415fb",
-   "cat": "IT",
-   "tags": [],
-   "title": "여행도 맞춤형 컨시어지 서비스로…놀유니버스, 'AI노리' 정식 출시",
-   "desc": "[지디넷코리아]놀유니버스는 NOL이 인공지능(AI) 기반 맞춤형 여행 컨시어지 서비스 'AI노리'를 정식으로 선보인다고 4일 밝혔다.AI노리 이용자는 대화형 인터페이스에서 ▲목적지 ▲볼거리 ▲음식점 ▲이동 수단 등을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:55",
-   "url": "https://zdnet.co.kr/view/?no=20261204103955"
-  },
-  {
-   "id": "687e74c74682",
-   "cat": "IT",
-   "tags": [],
-   "title": "삼양식품, ‘10억불 수출의 탑’ 수상…\"국내 식품기업 최초\"",
-   "desc": "[지디넷코리아]삼양식품이 불닭 브랜드의 해외 판매 확대에 힘입어 국내 식품기업 최초로 연간 수출액 10억 달러(약 1조 3154억원)를 넘어섰다.삼양식품은 4일 서울 강남구 코엑스에서 열린 ‘제63회 무역의 날’ 기…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:55",
-   "url": "https://zdnet.co.kr/view/?no=20261204103710"
-  },
-  {
-   "id": "58a18e7ceaec",
-   "cat": "업무",
-   "tags": [],
-   "title": "강태욱 LG디스플레이 상무, 무역의 날 철탑산업훈장 수훈",
-   "desc": "[지디넷코리아]강태욱 LG디스플레이 상무가 4일 서울 코엑스에서 열린 제63회 무역의 날 기념식에서 철탑산업훈장을 수훈했다. 강태욱 상무는 25년간 LG디스플레이 해외영업을 담당하며 유기발광다이오드(OLED)와 하이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:55",
-   "url": "https://zdnet.co.kr/view/?no=20261204105504"
-  },
-  {
-   "id": "6d35b6ad9692",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)한국전구체 - 유상증자결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 10:55",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000138"
-  },
-  {
-   "id": "4819bd847353",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "인도는 미국과의 무역 협상에서 관세 우위를 확보하려 한다. - Vietnam.vn",
-   "desc": "인도는 미국과의 무역 협상에서 관세 우위를 확보하려 한다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-04 10:55",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaHNlODlaa2Z4bE83UjdFMVlSaS0tZC1LSmJrMXJYNHVZYXNEdEdVUC1wTmhhVXY2bW5RTWtWbVdwY0FqNG5XU3M3dkdUMm9SbTlFWnl1YjFxempLTWJzekRaZ2ctUms1My1DQmV2UXFkelJIaXpXbnB4SkdESVhLVnlrMUZDSjI0OTZHTDI4M2xVb1hPekE?oc=5"
-  },
-  {
-   "id": "e8fb35cd010d",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"어른도 아이도 신나네\"…젤리캣 현대백화점 판교점 가보니",
-   "desc": "[지디넷코리아]가방에 달고 다닐 앙증맞은 인형부터 두 팔로 안기에도 버거운 초대형 인형, 아기에게 선물하기 좋은 베이비 라인까지. 애착인형으로 잘 알려진 영국 프리미엄 인형 브랜드 젤리캣이 현대백화점 판교점에 어른과…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:54",
-   "url": "https://zdnet.co.kr/view/?no=20261204100630"
-  },
-  {
-   "id": "cce34eac35bc",
-   "cat": "IT",
-   "tags": [],
-   "title": "[기자수첩] 가상자산 거래소 지분 규제 '34% 예외'의 역설",
-   "desc": "[지디넷코리아]“당신이 아무도 관심 갖지 않는 분야에서 사업을 시작해 성공을 이끌어냈다. 그러던 어느날 나라에서 지분을 20%까지 줄이라고 하고, 이를 지키지 않을 경우 인가 취소뿐만 아니라 강제 해산된다고 하면 어…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:54",
-   "url": "https://zdnet.co.kr/view/?no=20261204104824"
-  },
-  {
-   "id": "3e783a05da59",
-   "cat": "일반",
-   "tags": [],
-   "title": "“즉시 출근 가능, 신입·인턴·계약직 상관 없음”…피켓 들고 거리 나선 20대女 개발자",
-   "desc": "게임 개발 경력 3년과 각종 자격증을 내세워 직접 거리에서 일자리를 찾은 20대 여성의 사연이 온라인에서 화제다. 40곳이 넘는 회사에 지원하고도 면접 기회를 거의 얻지 못하자 거리로 나선 그의 용기에 응원이 이어지…",
-   "src": "전자신문",
-   "date": "2026-12-04 10:54",
-   "url": "https://www.etnews.com/20261204000121"
-  },
-  {
-   "id": "1c9d76100445",
-   "cat": "IT",
-   "tags": [],
-   "title": "쿠팡이츠, 장거리 배달 ‘옆동네 맛집’ 전국 확대…고객 배달비 별도 적용",
-   "desc": "[지디넷코리아]쿠팡이츠가 배달 가능 권역을 넓혀 기존 배달 거리 제한으로 주문하기 어려웠던 음식점의 메뉴까지 이용할 수 있도록 서비스를 확대한다.쿠팡이츠는 장거리 배달 서비스 ‘옆동네 맛집’의 시범 운영 지역을 전국…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:53",
-   "url": "https://zdnet.co.kr/view/?no=20261204102653"
-  },
-  {
-   "id": "6b8e0918bf7d",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "카페24, '크리에이터 마케팅' 개편…브랜드·크리에이터 협업 대상 확대",
-   "desc": "[지디넷코리아]카페24는 '카페24 크리에이터 마케팅' 서비스를 브랜드와 크리에이터 간 협업 대상과 방식을 확대하는 방향으로 개편한다고 4일 밝혔다.이번 개편으로 실제 구매가 발생한 경우에만 광고주가 수수료를 부담하…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:52",
-   "url": "https://zdnet.co.kr/view/?no=20261204102512"
-  },
-  {
-   "id": "61bc4d638809",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "워런 버핏은 부를 나눴다 [이번주 WSJ]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-04 10:52",
-   "url": "https://www.hankyung.com/article/202612049456i"
-  },
-  {
-   "id": "bd5e8fd8f070",
-   "cat": "증권",
-   "tags": [],
-   "title": "한화시스템, 3350억 규모 SAR 군집위성 개발 본계약",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-04 10:52",
-   "url": "https://www.hankyung.com/article/2026120494576"
-  },
-  {
-   "id": "ba69bf29e2ac",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코넥스)원포유 - 주요사항보고서(자기주식취득신탁계약해지결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-04 10:51",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261204000123"
-  },
-  {
-   "id": "f0c182d10f21",
-   "cat": "IT",
-   "tags": [],
-   "title": "IT서비스 3사, 경영진 유지하고 현장 중심 AX 조직 재편",
-   "desc": "[지디넷코리아]국내 주요 IT서비스 3사가 기존 대표 체제를 유지하면서 고객 현장 중심으로 인공지능(AI) 전환(AX) 사업 조직을 재편한다.기존 AX 중심 경영 전략을 이어가되 고객 확보와 사업 이행 역량을 갖춘…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:47",
-   "url": "https://zdnet.co.kr/view/?no=20261204104448"
-  },
-  {
-   "id": "f17affde4312",
-   "cat": "IT",
-   "tags": [],
-   "title": "세일즈포스-오픈AI, '챗GPT포스' 공개…닷츠로 기업 업무 자동화",
-   "desc": "[지디넷코리아]챗GPT에서 고객 정보를 확인하고 영업 현황을 분석하며 후속 업무까지 처리하는 길이 열렸다. 세일즈포스와 오픈AI가 기업 고객관계관리(CRM) 시스템을 챗GPT에 연결해 인공지능(AI) 에이전트가 실제…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-04 10:46",
-   "url": "https://zdnet.co.kr/view/?no=20261204103102"
   }
  ]
 }
