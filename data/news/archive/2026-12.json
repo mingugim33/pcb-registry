@@ -1,7 +1,67 @@
 {
  "month": "2026-12",
- "count": 6139,
+ "count": 6163,
  "items": [
+  {
+   "id": "e73a9376399a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)온코크로스 - 투자판단관련주요경영사항 (에이프릴바이오 및 오믹스에이아이와 이중표적 ADC 후보물질 공동연구개발 계약 체결)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 18:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210901014"
+  },
+  {
+   "id": "0af48ff2e340",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "현대차, 전고체 배터리 핵심장비 물갈이…엠플러스가 꿰찼다",
+   "desc": "현대자동차가 차세대 전고체 배터리의 양산을 위해 핵심장비를 교체한다. 의왕연구소 파일럿 라인의 신규 장비 공급을 엠플러스가 맡은 것으로 확인됐다.10일 업계에 따르면 현대차는 지난달 경기 의왕연구소 전고체 배터리 파…",
+   "src": "디일렉",
+   "date": "2026-12-10 18:11",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66666"
+  },
+  {
+   "id": "68ab0de24daf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)케이쓰리아이 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 18:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210901012"
+  },
+  {
+   "id": "4a9deaa1d9cd",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)육일씨엔에쓰 - [기재정정]최대주주변경을수반하는주식양수도계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-10 18:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210901008"
+  },
+  {
+   "id": "81ebea37c62d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\" - 한국경제",
+   "desc": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\" 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 18:05",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbnY3emFjcXM3aTNmVVlPSnA4cUdQbFVNdTF2NDdJYUl1T0pGOGZJUjVBRWQzSmdXRmxrMVRRN2xsRGlWMlpMQVh4ZnNQdlBub1ZXdThoVWNPQQ?oc=5"
+  },
   {
    "id": "d70734aeee0f",
    "cat": "공시",
@@ -25,6 +85,36 @@
    "src": "DART 공시",
    "date": "2026-12-10 18:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800995"
+  },
+  {
+   "id": "5964d8631b34",
+   "cat": "일반",
+   "tags": [],
+   "title": "대한항공, 부산 차세대 무인기 신공장 가동…“내년 매출 1조3000억원 목표”",
+   "desc": "대한항공이 부산 차세대 무인기 신공장 가동을 시작했다. 신공장 가동으로 내년 항공우주 사업 매출을 1조3000억원으로 늘릴 방침이다. 올해 항공우주사업 매출 목표는 1조700억원이다. 대한항공은 테크센터 내 유휴 부…",
+   "src": "전자신문",
+   "date": "2026-12-10 18:00",
+   "url": "https://www.etnews.com/20261210000416"
+  },
+  {
+   "id": "be1ca0fcc926",
+   "cat": "일반",
+   "tags": [],
+   "title": "“경찰에 신고하지 않을게”…8명 살해 캐나다 총기난사범, 챗GPT와 대화 “범행 부추겨”",
+   "desc": "캐나다에서 어린이 6명을 포함해 8명이 숨진 총격 사건과 관련해 생성형 인공지능(AI) 챗GPT가 범행을 부추겼다는 의혹이 제기됐다. 챗GPT 개발사 오픈AI가 총격범의 위험한 대화 내용을 사전에 파악하고도 수사기관…",
+   "src": "전자신문",
+   "date": "2026-12-10 18:00",
+   "url": "https://www.etnews.com/20261210000348"
+  },
+  {
+   "id": "20f80f5763a1",
+   "cat": "일반",
+   "tags": [],
+   "title": "조원태 회장 “통합항공사, 글로벌 초대형 항공사로…위기 극복 역사 계속 쓸것”",
+   "desc": "조원태 한진그룹 회장이 “대한항공과 아시아나항공은 국내를 대표하는 항공사를 넘어 글로벌 초대형 항공사로 발전하기 위해 최선을 다하겠다”고 말했다. 대한항공은 17일 아시아나항공과 통합을 앞두고 있다. 조 회장은 10…",
+   "src": "전자신문",
+   "date": "2026-12-10 18:00",
+   "url": "https://www.etnews.com/20261210000338"
   },
   {
    "id": "6cad8839b38e",
@@ -51,6 +141,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000762"
   },
   {
+   "id": "d93d9a399112",
+   "cat": "일반",
+   "tags": [],
+   "title": "'4500억' 역대급 뇌물에…中 전직 고위 간부, 집행유예 없이 바로 사형 집행",
+   "desc": "중국 당국이 거액의 뇌물을 수수한 전직 지방 경제개발구 고위 공무원에 대해 사형을 집행했다. 중국에서 부패 혐의로 집행유예 없이 사형이 선고된 데 이어 실제 형 집행까지 이뤄지는 사례는 극히 드물다. 10일(현지시간…",
+   "src": "전자신문",
+   "date": "2026-12-10 17:55",
+   "url": "https://www.etnews.com/20261210000459"
+  },
+  {
    "id": "e6f3652de9f8",
    "cat": "공시",
    "tags": [
@@ -61,6 +161,16 @@
    "src": "DART 공시",
    "date": "2026-12-10 17:54",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000770"
+  },
+  {
+   "id": "e3d515e0d296",
+   "cat": "사회",
+   "tags": [],
+   "title": "한국유럽학회, 고려대서 연례학술대회",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:54",
+   "url": "https://www.hankyung.com/article/2026121027521"
   },
   {
    "id": "173611677874",
@@ -85,6 +195,16 @@
    "src": "DART 공시",
    "date": "2026-12-10 17:49",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261030801011"
+  },
+  {
+   "id": "828bee3b5a98",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 기술보증기금 ; 농협금융지주 ; 농협은행 등",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:49",
+   "url": "https://www.hankyung.com/article/2026121027801"
   },
   {
    "id": "a22395561e37",
@@ -119,6 +239,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261210172135"
   },
   {
+   "id": "e44cc9652a4f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 야호 방학이다~",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:47",
+   "url": "https://www.hankyung.com/article/2026121027191"
+  },
+  {
    "id": "3363629da6dc",
    "cat": "공시",
    "tags": [
@@ -129,6 +259,36 @@
    "src": "DART 공시",
    "date": "2026-12-10 17:46",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900915"
+  },
+  {
+   "id": "00d27521e0a8",
+   "cat": "사회",
+   "tags": [],
+   "title": "대법서 뒤집힌 BBQ-BHC '치킨 게임'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:46",
+   "url": "https://www.hankyung.com/article/2026121027211"
+  },
+  {
+   "id": "91919c7cd119",
+   "cat": "사회",
+   "tags": [],
+   "title": "올해는 '물영어'…수험생 열에 하나는 1등급",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:46",
+   "url": "https://www.hankyung.com/article/2026121027171"
+  },
+  {
+   "id": "afd4bb65c3e0",
+   "cat": "사회",
+   "tags": [],
+   "title": "'교육감 개표 조작' 경기광주 선관위 직원 구속",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:45",
+   "url": "https://www.hankyung.com/article/2026121027201"
   },
   {
    "id": "8301fd940689",
@@ -451,6 +611,16 @@
    "url": "https://www.hankyung.com/article/2026121026531"
   },
   {
+   "id": "c332d059f79f",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"토스트 알바 해볼까?\"…'1900만뷰 영상' 게임으로 재탄생",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:27",
+   "url": "https://www.hankyung.com/article/2026121025647"
+  },
+  {
    "id": "019f057e42dc",
    "cat": "공시",
    "tags": [
@@ -471,6 +641,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-10 17:26",
    "url": "https://www.hankyung.com/article/2026121026551"
+  },
+  {
+   "id": "4567ec7e35ce",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"가족·친구들 다 죽인다\" 흉기 든 남편…'아내가 성관계 거부해서'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:26",
+   "url": "https://www.hankyung.com/article/2026121026717"
   },
   {
    "id": "a9b62c34bf63",
@@ -587,6 +767,46 @@
    "url": "https://www.hankyung.com/article/202612102581i"
   },
   {
+   "id": "0f0491a60b20",
+   "cat": "사회",
+   "tags": [],
+   "title": "경남, 창업·벤처투자 '1조 시대' 연다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:18",
+   "url": "https://www.hankyung.com/article/2026121025351"
+  },
+  {
+   "id": "b380d3989f44",
+   "cat": "사회",
+   "tags": [],
+   "title": "동해 참다랑어 풍년이요~ 경북, 양식 사업화 나선다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:17",
+   "url": "https://www.hankyung.com/article/2026121025311"
+  },
+  {
+   "id": "005cb72f6133",
+   "cat": "사회",
+   "tags": [],
+   "title": "DIMF, 15일 뮤지컬 클래스",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:17",
+   "url": "https://www.hankyung.com/article/2026121025331"
+  },
+  {
+   "id": "eb65c4be552b",
+   "cat": "사회",
+   "tags": [],
+   "title": "거제 도민행복주택 완공",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:17",
+   "url": "https://www.hankyung.com/article/2026121025321"
+  },
+  {
    "id": "8429f3b7ee55",
    "cat": "경제",
    "tags": [
@@ -607,6 +827,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-10 17:16",
    "url": "https://www.hankyung.com/article/202612102574i"
+  },
+  {
+   "id": "80c06662316a",
+   "cat": "사회",
+   "tags": [],
+   "title": "'수성알파시티·간송미술관·라이온즈파크' 잇는 복합벨트 추진",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:16",
+   "url": "https://www.hankyung.com/article/2026121025341"
+  },
+  {
+   "id": "4d82878ee6d4",
+   "cat": "사회",
+   "tags": [],
+   "title": "경남대에 '이노베이션아카데미' 개소",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-10 17:16",
+   "url": "https://www.hankyung.com/article/2026121025301"
   },
   {
    "id": "7997a5a27453",
@@ -3782,6 +4022,16 @@
    "src": "전자신문",
    "date": "2026-12-10 13:08",
    "url": "https://www.etnews.com/20261210000256"
+  },
+  {
+   "id": "29510b8162b1",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아, 대만 출하분 자체 조사…\"거액 벌금 물 수도\" - 블루밍비트",
+   "desc": "엔비디아, 대만 출하분 자체 조사…\"거액 벌금 물 수도\" 블루밍비트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 13:01",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWS3hGcW1HUUhWMDNZbnhmU2E0VkthSXVfUU5DM25femF0R0lWRElYTTdnSm9CRGNqTFZ5NkthQ0FDblRaRW9iVUxwUTZCdmVt?oc=5"
   },
   {
    "id": "b5a0d7288fd8",
