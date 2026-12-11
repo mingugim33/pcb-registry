@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-12 00:30",
+ "updated": "2026-12-12 00:45",
  "count": 4000,
  "items": [
+  {
+   "id": "c4a4f10ec36e",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-12 00:29",
+   "url": "https://www.hankyung.com/article/202612125431i"
+  },
+  {
+   "id": "4d75510d0447",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나 - 연합뉴스",
+   "desc": "\"영국, 중국산 전기차 관세 인상으로 가닥\"…EU와 발맞추나 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-12 00:23",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fcmYyR1lHTzBwaC1jYWlxX1pWdl9Db0pGTDdCOHJGQTdQdk1XMk1qbDEwWXNHWERaN3N4emo4NEU0aXJGcm1LOWc2YXNhc3NkR21XV3dob25GaGvSAWBBVV95cUxPdWZiRWF4RXZZV1U2Ul9Ud2VGWWVBOEpBNU5fZmx5bmxYbF9ldlR1cjhIU2RpaE9URFJ5VmFZSnMwa29qd2VFWEpxbE9feUJHcEhtbVZ4czlLWjdWendQWGk?oc=5"
+  },
+  {
+   "id": "3dab63f7a0ef",
+   "cat": "증권",
+   "tags": [],
+   "title": "웰스파고 “S&P500 7400선 돌파 전까지 매도세 지속”",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-12 00:03",
+   "url": "https://www.hankyung.com/article/202612125429i"
+  },
+  {
+   "id": "5d127015db51",
+   "cat": "증권",
+   "tags": [],
+   "title": "엔비디아, 지금 살 때?…테슬라 로보택시 2030년 긍정 전망 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-12 00:02",
+   "url": "https://www.hankyung.com/article/202612125426i"
+  },
   {
    "id": "33dbf63537dc",
    "cat": "국제",
@@ -80,6 +124,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 22:55",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mRUo5d29xbnR4Nm1rRnlCQ2cxX3ZmbW4xNlZDSGFmUjV5OUQwT2lsVkEwb3ljNHJaZTR4clpGTVRqNVRtU2t3Nmg2TUlIU0g0MUNTSjdOTnNxUjM5Sk5mZDZYVTNDZw?oc=5"
+  },
+  {
+   "id": "9b56fd4fd9a4",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "엔비디아, 준법감시 수장 인선 난항…젠슨 황 수출 규제 대응 시험대 - 제민일보",
+   "desc": "엔비디아, 준법감시 수장 인선 난항…젠슨 황 수출 규제 대응 시험대 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 22:55",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUlBYQ2M5T01yeUtlN1VYbzNneHBBWGFkSGRaM2dXcVRHWTlMeWFqek5FSXVPeTcxdWJWQ2xBRWgwV3ZxVVNzNXo1ZjJxamU0aVM3TC1NVjBVcjdRY21CYVJHNElGUEk?oc=5"
   },
   {
    "id": "e9dd93398d91",
@@ -828,7 +885,7 @@
    "id": "d59f501238be",
    "cat": "경제",
    "tags": [],
-   "title": "[포토] 쌍둥이 판다 \"이젠 안녕\"",
+   "title": "[포토] 쌍둥이 판다 “이젠 안녕”",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-11 18:05",
@@ -42583,58 +42640,6 @@
    "src": "전자신문",
    "date": "2026-12-07 06:00",
    "url": "https://www.etnews.com/20261206000101"
-  },
-  {
-   "id": "94e1e636a0b2",
-   "cat": "일반",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "눈 대신 뇌로 세상 본다?…머스크 “첫 이식 임박”",
-   "desc": "선천적 시각장애인에게도 시각을 제공하기 위한 뇌 임플란트가 개발되고 있습니다. 일론 머스크는 지난 3일 자신의 SNS를 통해 뉴럴링크가 개발한 '블라인드사이트(Blindsight)'의 첫 이식이 조만간 이뤄질 것이라…",
-   "src": "전자신문",
-   "date": "2026-12-07 06:00",
-   "url": "https://www.etnews.com/20261204000332"
-  },
-  {
-   "id": "f16a1e322627",
-   "cat": "경제",
-   "tags": [],
-   "title": "'회장 아들' 꼬리표 뗄까…3040 오너들 본게임 시작됐다 [오너도 MZ세대가 온다 上]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 06:00",
-   "url": "https://www.hankyung.com/article/202612038097g"
-  },
-  {
-   "id": "de2aedf7cd5c",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"2박 먼저 받아요\" 콧대 높았는데…텅텅 비더니 '폐업 위기' [프라이스&]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 06:00",
-   "url": "https://www.hankyung.com/article/202612062651i"
-  },
-  {
-   "id": "c0075b311d32",
-   "cat": "사회",
-   "tags": [],
-   "title": "입원 중에도 \"아니요\"…1억원 보험사기 가려낸 가입 당시 녹취록 [판결문 속의 세상]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 06:00",
-   "url": "https://www.hankyung.com/article/202612036624i"
-  },
-  {
-   "id": "2ed400d92f23",
-   "cat": "사회",
-   "tags": [],
-   "title": "입사 6일 만에 괴롭힘 18건 신고…\"업무 마비될 지경\" [사장님 고충백서]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 06:00",
-   "url": "https://www.hankyung.com/article/202612012168i"
   }
  ]
 }
