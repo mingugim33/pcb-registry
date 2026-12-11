@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-11 12:15",
+ "updated": "2026-12-11 12:30",
  "count": 4000,
  "items": [
+  {
+   "id": "7c220451982f",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "SGA솔루션즈 \"AI로 빨라진 공격, ‘패치 공백’ 노려\"",
+   "desc": "[지디넷코리아]올해 하반기 금융권의 연쇄 침해사고를 시작으로 업무·협업 플랫폼과 대학 등에서도 개인정보 유출 사고가 하루가 멀다하고 터졌다. 외부 소프트웨어와 위탁 서비스를 함께 쓰는 기업·기관으로 피해가 번질 수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 12:27",
+   "url": "https://zdnet.co.kr/view/?no=20261211122715"
+  },
+  {
+   "id": "361a9a99af6a",
+   "cat": "IT",
+   "tags": [],
+   "title": "센트럴 파타나, 태국을 넘어 글로벌 브랜드를 위한 새로운 성장 기회 넓혀",
+   "desc": "[지디넷코리아]방콕, 2026년 12월 11일 /PRNewswire/ -- 태국을 대표하는 상장 부동산 개발사이자 센트럴 그룹(Central Group) 계열사인 센트럴 파타나(Central Pattana Plc.)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 12:10",
+   "url": "https://zdnet.co.kr/view/?no=20261211121003"
+  },
   {
    "id": "d55e8aec1acf",
    "cat": "업무",
@@ -21,6 +43,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 12:03",
    "url": "https://www.hankyung.com/article/2026121142317"
+  },
+  {
+   "id": "9ee2ad3a0111",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"영업정지 5일이라니\"…가뜩이나 힘든 사장님들 부담 덜었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 12:00",
+   "url": "https://www.hankyung.com/article/202612113855i"
   },
   {
    "id": "641129e75511",
@@ -171,6 +203,16 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PNEdmRnlYRlZHeXNtdUFwLUlBS003a3NYRmNNRVRreHotaFJJYWJ1VDV0c2hDTTZVZng4a09sbVFMd25xNjBwaVJfdjB3OWhvNHBRY204YkhxTVhSRlpLaEd3?oc=5"
   },
   {
+   "id": "9f2697f0486b",
+   "cat": "경제",
+   "tags": [],
+   "title": "롯데온 개인정보 유출...\"외부에서 불법 접근\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 11:25",
+   "url": "https://www.hankyung.com/article/202612114127g"
+  },
+  {
    "id": "90d0cda49155",
    "cat": "IT",
    "tags": [],
@@ -179,6 +221,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 11:24",
    "url": "https://zdnet.co.kr/view/?no=20261211111357"
+  },
+  {
+   "id": "1e7251fab741",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대차그룹, 미래차 산업 강화 위해 8조5000억원 규모 상생 지원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 11:24",
+   "url": "https://www.hankyung.com/article/202612114016g"
   },
   {
    "id": "0e5a2a3e84ff",
@@ -42503,64 +42555,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 14:16",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95a2d3R0Ffckowazl0UEJRSVNDN1ZLZUxDdVJIajdNT1ZuT3FLdGVNeFd2TXJYN1YxWk9CdVlFWVhxX2JvblA3azIteGhWejlNQmxiam0tNmVfZFk?oc=5"
-  },
-  {
-   "id": "ab5cd69cb1cc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"관세 최대 300%\" 트럼프, 한국 콕 집어 경고...美 공장 생산 압박 - 이코노미스트",
-   "desc": "\"관세 최대 300%\" 트럼프, 한국 콕 집어 경고...美 공장 생산 압박 이코노미스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:16",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kVUVxemJqYldFUGt2eFlDa3NwbE1PNHZmby1LeHQ3NEpoWnR5c05jMm83a3dabjZHYmtiSl90YzVVVVVCTDU3dFBoM2ZEdTNQLVlPclhyYmhzYWkxQmloQXNR?oc=5"
-  },
-  {
-   "id": "31e16f50ebcf",
-   "cat": "국제",
-   "tags": [],
-   "title": "美 ICE, 쇼핑센터서 추격하던 이민자에 총격…\"피격자 '위중'\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-05 14:14",
-   "url": "https://www.hankyung.com/article/2026120512707"
-  },
-  {
-   "id": "dcfbab05ce91",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고 - 더팩트",
-   "desc": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고 더팩트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:13",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KVk1MU2lRbVktNGplN1FuZXhQenJ6ajdZc1pQR0RGNkJuVHMyT0tqU2V3SGpnOTB0cjI2SFg1aENLQTZMQ05ibUlyMnNHS0NrSWh3ZkFjWdIBUkFVX3lxTE9Pb2wwQS1ObEZKd1NZWDZUUnRRaGpVVnREX1VhSnJ0LWI2NWZjdmFpQjNOdnFTbjB4S1NYS211YVpqVnU5TjNqRHd6TExZU2xpaEE?oc=5"
-  },
-  {
-   "id": "0066bb4bd9d9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고 - 더팩트",
-   "desc": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고 더팩트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:13",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Pb2wwQS1ObEZKd1NZWDZUUnRRaGpVVnREX1VhSnJ0LWI2NWZjdmFpQjNOdnFTbjB4S1NYS211YVpqVnU5TjNqRHd6TExZU2xpaEHSAVJBVV95cUxPT29sMEEtTmxGSndTWVg2VFJ0UWhqVVZ0RF9VYUpydC1iNjVmY3ZhaUIzTnZxU24weEtTWEttdWFaalZ1OU4zakR3ekxMWVNsaWhB?oc=5"
-  },
-  {
-   "id": "8fc8e91b6515",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고 - 더팩트",
-   "desc": "트럼프 \"美서 생산 안하는 외국 기업에 300% 관세 부과\" 경고 더팩트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:13",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3REtqZUd1Sm1jMS14a2Z6VldObXNIQ0E3WUF4c0FUQzU0ZnpEUWZiV1JwczlOem9WSEJub2ZqZzVqeU9OY1JGVG56UkZqaHFZZjR4WktkY2lSVmpTLUVJWTFabUJrVzBh0gFnQVVfeXFMTUlXX2ZxOUtZbjBSSkd5eVhxM1VWSTUxSEZaeEh4NUNLaHpFRUloQnNJdDhsa1FxeGJ5NlhUMUpjaWU3by1NVTF0R2ViSWlUMDlHLTNBWWJMU2hZTlcxM0Y2a05ObnlYbw?oc=5"
   }
  ]
 }

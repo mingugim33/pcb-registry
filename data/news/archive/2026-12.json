@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 6565,
+ "count": 6570,
  "items": [
+  {
+   "id": "7c220451982f",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "SGA솔루션즈 \"AI로 빨라진 공격, ‘패치 공백’ 노려\"",
+   "desc": "[지디넷코리아]올해 하반기 금융권의 연쇄 침해사고를 시작으로 업무·협업 플랫폼과 대학 등에서도 개인정보 유출 사고가 하루가 멀다하고 터졌다. 외부 소프트웨어와 위탁 서비스를 함께 쓰는 기업·기관으로 피해가 번질 수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 12:27",
+   "url": "https://zdnet.co.kr/view/?no=20261211122715"
+  },
+  {
+   "id": "361a9a99af6a",
+   "cat": "IT",
+   "tags": [],
+   "title": "센트럴 파타나, 태국을 넘어 글로벌 브랜드를 위한 새로운 성장 기회 넓혀",
+   "desc": "[지디넷코리아]방콕, 2026년 12월 11일 /PRNewswire/ -- 태국을 대표하는 상장 부동산 개발사이자 센트럴 그룹(Central Group) 계열사인 센트럴 파타나(Central Pattana Plc.)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 12:10",
+   "url": "https://zdnet.co.kr/view/?no=20261211121003"
+  },
   {
    "id": "d55e8aec1acf",
    "cat": "업무",
@@ -21,6 +43,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 12:03",
    "url": "https://www.hankyung.com/article/2026121142317"
+  },
+  {
+   "id": "9ee2ad3a0111",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"영업정지 5일이라니\"…가뜩이나 힘든 사장님들 부담 덜었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 12:00",
+   "url": "https://www.hankyung.com/article/202612113855i"
   },
   {
    "id": "641129e75511",
@@ -171,6 +203,16 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PNEdmRnlYRlZHeXNtdUFwLUlBS003a3NYRmNNRVRreHotaFJJYWJ1VDV0c2hDTTZVZng4a09sbVFMd25xNjBwaVJfdjB3OWhvNHBRY204YkhxTVhSRlpLaEd3?oc=5"
   },
   {
+   "id": "9f2697f0486b",
+   "cat": "경제",
+   "tags": [],
+   "title": "롯데온 개인정보 유출...\"외부에서 불법 접근\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 11:25",
+   "url": "https://www.hankyung.com/article/202612114127g"
+  },
+  {
    "id": "90d0cda49155",
    "cat": "IT",
    "tags": [],
@@ -179,6 +221,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 11:24",
    "url": "https://zdnet.co.kr/view/?no=20261211111357"
+  },
+  {
+   "id": "1e7251fab741",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대차그룹, 미래차 산업 강화 위해 8조5000억원 규모 상생 지원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 11:24",
+   "url": "https://www.hankyung.com/article/202612114016g"
   },
   {
    "id": "0e5a2a3e84ff",
