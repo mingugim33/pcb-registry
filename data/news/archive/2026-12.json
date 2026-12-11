@@ -1,7 +1,80 @@
 {
  "month": "2026-12",
- "count": 6637,
+ "count": 6645,
  "items": [
+  {
+   "id": "193656dfb0c1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)에쓰씨엔지니어링 - 주요사항보고서(타법인주식및출자증권양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000290"
+  },
+  {
+   "id": "e258777540e3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유아이디 - 주요사항보고서(영업정지)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000300"
+  },
+  {
+   "id": "f2a93c5d44a0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)님블뉴런 - 특수관계인에대한전환사채발행의결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000311"
+  },
+  {
+   "id": "d85c5582e0be",
+   "cat": "공시",
+   "tags": [
+    "통상·관세",
+    "공시"
+   ],
+   "title": "(코스닥)링크솔루션 - 투자판단관련주요경영사항 ([국체과제 선정] 산업통상부 주관 우주·방산 부품용 600mm급 면조사 금속 적층제조)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900507"
+  },
+  {
+   "id": "dacebf76f412",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 - 더구루",
+   "desc": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LSGRJYWRwTGgwSkVwMWEtQVFVakZtdHItYzVMRUN3bzNrMTFfc2pKcVRHMmM5Y3JjMXZMZXFYY0o4V0twczA0Q0RYTEJxaXVkV0NFRlJzcUVmOWNieVhaOQ?oc=5"
+  },
+  {
+   "id": "24bcd70cfbad",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디바이스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900512"
+  },
   {
    "id": "d67ada010274",
    "cat": "업무",
@@ -327,6 +400,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 13:45",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1QRDE3WFV2S1FZQkpkOV82X1MyZDlkQzJDdmcyYTVYWUZ5MmdRQmNuZWI1ekFaRGRWZ2Uw?oc=5"
+  },
+  {
+   "id": "f894ef6d1a39",
+   "cat": "경제",
+   "tags": [],
+   "title": "막 오른 중통령 선거…중기중앙회, 제28대 회장 선거 공고",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 13:44",
+   "url": "https://www.hankyung.com/article/202612114360i"
   },
   {
    "id": "037a81812982",
@@ -12639,6 +12722,18 @@
    "src": "OLED-Info",
    "date": "2026-12-09 23:00",
    "url": "https://www.oled-info.com/tsinghua-researchers-double-lifetime-sensitizer-free-deep-blue-oleds-new-tadf"
+  },
+  {
+   "id": "2489ff55dcc8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\" - 코인리더스",
+   "desc": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\" 코인리더스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 23:00",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lZFVncHd1V0xnWFo4eEE0dTUySzlLX2tTVDVBZHZ1ZWVfNEJDMmxVLU1xUXdULUNIQ2tWdk9QeTl5bWdteDBhSFJn?oc=5"
   },
   {
    "id": "eb16601ffa7e",
