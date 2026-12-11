@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-11 20:00",
+ "updated": "2026-12-11 20:30",
  "count": 4000,
  "items": [
+  {
+   "id": "21adb58c1139",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)CG인바이츠 - 최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 20:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901431"
+  },
+  {
+   "id": "7374a57701aa",
+   "cat": "IT",
+   "tags": [],
+   "title": "화웨이, 와이든 더 와우 글로벌 발표회에서 신제품 공개하며 스마트 경험 확대 나서",
+   "desc": "[지디넷코리아]이스탄불 2026년 12월 11일 /PRNewswire/ -- 화웨이(Huawei)가 12월 10일 튀르키예 이스탄불에서 '와이든 더 와우(Widen the Wow)'를 주제로 글로벌 혁신 제품 발표회…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 20:10",
+   "url": "https://zdnet.co.kr/view/?no=20261211201013"
+  },
+  {
+   "id": "7c2d2f5fdb2d",
+   "cat": "IT",
+   "tags": [],
+   "title": "FP 마켓츠, FxScouts Forex Awards 2026 최우수 고객 지원 부문 수상",
+   "desc": "[지디넷코리아] 글로벌 다중자산 외환 및 CFD 중개업체 FP 마켓츠가 'FxScouts Forex Awards 2026'에서 최우수 고객 지원상을 수상했다. 리마솔, 키프로스, 2026년 12월 11일 /PRNew…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 20:10",
+   "url": "https://zdnet.co.kr/view/?no=20261211201003"
+  },
   {
    "id": "0bbab70e0f07",
    "cat": "IT",
@@ -43,6 +75,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 19:37",
    "url": "https://www.hankyung.com/article/2026121152991"
+  },
+  {
+   "id": "ebc9574dbcd0",
+   "cat": "IT",
+   "tags": [],
+   "title": "손상혁 DGIST 석좌교수 국제 학회서 최고 권위상",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 19:34",
+   "url": "https://www.hankyung.com/article/2026121153061"
+  },
+  {
+   "id": "f81d55e359d1",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 쓰면 일 편해진다더니\"…Z세대 '사표' 고민에 빠졌다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 19:33",
+   "url": "https://www.hankyung.com/article/2026121152987"
   },
   {
    "id": "847507a50192",
@@ -666,7 +718,7 @@
    "id": "13396c07d61f",
    "cat": "IT",
    "tags": [],
-   "title": "이해진 \"네이버, 쇼핑도 1등 해야\"",
+   "title": "이해진 \"네이버, 쿠팡을 이겨라\"",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-11 17:47",
@@ -910,7 +962,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "딥시크 \"몸값 332조원 목표\"…中 사상 최대 IPO 막 올라",
+   "title": "딥시크 \"몸값 332조원 목표\" 中 사상 최대 IPO 막 올라",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-11 17:39",
@@ -42588,56 +42640,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-06 18:09",
    "url": "https://www.hankyung.com/article/2026120624111"
-  },
-  {
-   "id": "171690d77853",
-   "cat": "증권",
-   "tags": [],
-   "title": "내 퇴직연금 지킬 세 가지 원칙 [한경 프리미엄9 TODAY]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 18:06",
-   "url": "https://www.hankyung.com/article/2026120624211"
-  },
-  {
-   "id": "d7eb63ddda01",
-   "cat": "경제",
-   "tags": [],
-   "title": "최근 5년 실질임금…20대 '나홀로' 감소",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 18:05",
-   "url": "https://www.hankyung.com/article/2026120623671"
-  },
-  {
-   "id": "ed8c8c800626",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"韓은 아시아의 전략시장…AI·K컬처의 나라에 투자 늘릴 것\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 18:04",
-   "url": "https://www.hankyung.com/article/2026120623751"
-  },
-  {
-   "id": "ac244d8381f3",
-   "cat": "국제",
-   "tags": [],
-   "title": "[포토] 황금삽 든 트럼프·TSMC 회장",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-06 18:03",
-   "url": "https://www.hankyung.com/article/2026120623861"
-  },
-  {
-   "id": "23e8693bf5cd",
-   "cat": "증권",
-   "tags": [],
-   "title": "싱가포르 재정 버팀목은 국부펀드…번 돈 절반 '미래 곳간' 채운다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 18:03",
-   "url": "https://www.hankyung.com/article/2026120623741"
   }
  ]
 }
