@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-11 14:00",
+ "updated": "2026-12-11 14:15",
  "count": 4000,
  "items": [
+  {
+   "id": "b634efb7bfc6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국정밀기계 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900485"
+  },
+  {
+   "id": "76de30664134",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제일엠앤에스 - [기재정정]주요사항보고서(감자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000269"
+  },
+  {
+   "id": "df7117f8d0c0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)SFA넥셀 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900445"
+  },
+  {
+   "id": "0e8cba373495",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)쎄노텍 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000284"
+  },
+  {
+   "id": "40bc9bfa721c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프레스티지바이오로직스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900483"
+  },
+  {
+   "id": "b686bece8442",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)금화피에스시 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 14:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900459"
+  },
   {
    "id": "d9f251879f08",
    "cat": "공시",
@@ -97,6 +169,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 13:36",
    "url": "https://zdnet.co.kr/view/?no=20261211133308"
+  },
+  {
+   "id": "ba1c9c9a09de",
+   "cat": "일반",
+   "tags": [],
+   "title": "아이브의 매혹적 초대… 'SHOW WHAT I AM' 앙코르 포스터",
+   "desc": "아이브(IVE)가 두 번째 월드 투어의 마지막 장을 열 앙코르 콘서트 포스터로 강렬한 존재감을 드러냈다. 소속사 스타쉽엔터테인먼트는 10일 아이브(안유진, 가을, 레이, 장원영, 리즈, 이서) 공식 SNS에 'IVE…",
+   "src": "전자신문",
+   "date": "2026-12-11 13:36",
+   "url": "https://www.etnews.com/20261211000226"
+  },
+  {
+   "id": "3f292bb06f0a",
+   "cat": "일반",
+   "tags": [],
+   "title": "한국예탁결제원, 해킹으로 주주 63명 개인정보 유출",
+   "desc": "한국예탁결제원이 앞서 지난 8일 발생한 해킹 사고로 주주 63명의 개인정보가 유출된 것을 확인했다고 11일 밝혔다. 예탁결제원은 8일 '증권대행 홈페이지'에 시스템 오류가 많이 발생한 것을 이상징후로 판단해 조사에…",
+   "src": "전자신문",
+   "date": "2026-12-11 13:34",
+   "url": "https://www.etnews.com/20261211000224"
   },
   {
    "id": "d0d2aeee69d0",
@@ -246,6 +338,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 13:15",
    "url": "https://www.hankyung.com/article/2026121142937"
+  },
+  {
+   "id": "fdfc27f82944",
+   "cat": "일반",
+   "tags": [],
+   "title": "전입신고 도중 “YES24” 언급한 李…“정부24” 답변에 한바탕 웃음",
+   "desc": "전입신고를 하던 이재명 대통령이 '정부24'를 온라인 서점 'YES24'로 잘못 말해 한바탕 웃음을 터뜨렸다. 이 대통령은 11일 오전 청와대 전입신고를 위해 서울 종로구 청운효자동주민센터를 찾았다. 이 대통령은 이…",
+   "src": "전자신문",
+   "date": "2026-12-11 13:14",
+   "url": "https://www.etnews.com/20261211000202"
   },
   {
    "id": "a2e665dee903",
@@ -42420,110 +42522,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 15:33",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Gem5yVUVHaHNDX05KTDZfYVI2YU9hQnNrTDZ5dmpEbnFUa0g0bGhoeUU5cUQ4Zm04SFJOVFlyUkFfMTlWeGwwLXd1M3d1SWIzNjVVOFk0QWJFdUFQYUVORWZ1Y2NtUzA?oc=5"
-  },
-  {
-   "id": "d234fcfa0cad",
-   "cat": "국제",
-   "tags": [],
-   "title": "기업들이 아연 도금 강판 수출 사업에 대해 긴급히 재검토하고 있다. - Vietnam.vn",
-   "desc": "기업들이 아연 도금 강판 수출 사업에 대해 긴급히 재검토하고 있다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 15:31",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGJYQkhVVFBXUjdlQ3dfNzNRLThiU1FxdWVJVXRKV1JuNDRlWVlVODBqdUZHVVhyZjlaVGl4c1FRbUxmVW1GUWRUT0xzOXVzUXN6dENfOXhuN3lEWTdWOWl1SVRQUnFsWEFJbkhKcXNLaFZTR29KTmx0ME5VVmxKS2hfQkxtVFVQNG9UZkgtMA?oc=5"
-  },
-  {
-   "id": "b331e51ffaed",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 최대 300% 관세 다시 꺼냈다…마이크 왈츠 백악관 대변인 지명 - CBC뉴스",
-   "desc": "트럼프, 최대 300% 관세 다시 꺼냈다…마이크 왈츠 백악관 대변인 지명 CBC뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 15:30",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yOWhvdEh2eVg0czFoTmtBUFdJNXB4Z0NyWFQ3RUxaMUlRN1VyUm00bEpfbHc0elB2RHg3aGZlS3FyODhsdDdQMjhCUGJ0LU5wUktrTlBuUFhpMTN6QnQ2cW9zbklVa2VO?oc=5"
-  },
-  {
-   "id": "b8ebac042c77",
-   "cat": "경제",
-   "tags": [],
-   "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-05 15:30",
-   "url": "https://www.hankyung.com/article/2026120513217"
-  },
-  {
-   "id": "8a40a76a2996",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%” - 주간조선",
-   "desc": "트럼프 또 한국 콕 집었다…“美에 공장 안 지으면 관세 300%” 주간조선",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 15:27",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cUs0cGp2V0l0M2ZmUUpUNk9rdGdkaC1aMlJDTWxvcVhpLVVmTHI2Y2ZQdVFZYW5EbXRLdFhNanF3RWxtOHdtbDllNEpNN01wNTdBbkd1TU92TEJLc21zUkhWMnpSX2VxRWhv?oc=5"
-  },
-  {
-   "id": "f958abb70b0a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…한국도 거론 - 한스경제",
-   "desc": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…한국도 거론 한스경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 15:27",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0d1ktQUpGdzhRQmxveDBHc2JUalMyRktWSDRxZGZEQ0w0NFhIeGhGSHBsMDlLeEsyd05IV181ZUJSN0NPS3BzYnhQZlVXSjB6LXpzRnNJcHUzS1g4ZUh3N3pkVU5IOGdUdkxB?oc=5"
-  },
-  {
-   "id": "e83642c0796f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\" - KB Think",
-   "desc": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\" KB Think",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 15:24",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkbHFFQlBoLWVSTEVJWk1aZmUtSDlXeGNmbjdhdlJYbl9sT1U3a3dtbmt4endNUzF2RTZveTBLdXAyQm5Ca2J2OHFwbzFRWEhUakhfcWFrOXQyOU9zUWZoaFhPS2pueUVQNXF0bjlCZk11Zw?oc=5"
-  },
-  {
-   "id": "73187b451920",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"각국 관세에 美 피해…美에 공장 안지으면 300% 관세\" - www.ebn.co.kr",
-   "desc": "트럼프 \"각국 관세에 美 피해…美에 공장 안지으면 300% 관세\" www.ebn.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 15:24",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPNG55NExSVFZPUFdMeUZxXzFFMkVoOGpXMkhlUVQ1SmJGVUtmOGJycnRNZ3JiV0dPTnA4RlJHa3ZMZEtTZXllMlFUalo5dVljV0FfWmhkWFpqclFGTmZ3U2xRQTc3V0tk?oc=5"
-  },
-  {
-   "id": "2c68804892a5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 한중일 거론하며 “美에 공장 안 지으면 300% 관세” 엄포 - 문화일보",
-   "desc": "트럼프, 한중일 거론하며 “美에 공장 안 지으면 300% 관세” 엄포 문화일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 15:20",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JMGFOczdKU0JVZm41ZS1qQ1k4QjhlODg1UTNfaEU2TlNxMEd5TnhHRURMNXlUY08wR1l4NXllNjlHWHZzT3FHcmcwSFhhZURN?oc=5"
-  },
-  {
-   "id": "e905f7bbfe70",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"미국에 공장 안 지으면 업종 따라 최대 300% 관세 부과\" - 블루밍비트",
-   "desc": "트럼프 \"미국에 공장 안 지으면 업종 따라 최대 300% 관세 부과\" 블루밍비트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 15:19",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NYnZBYmEwMXcwYmY3SHB4QzFmc21URmZEeGJieVlYSFVIcDE2dlRfZENSTXpRbEQtQXdMNmRwcU9TVzd0bzNTRlZGVzNSVnU0?oc=5"
   }
  ]
 }
