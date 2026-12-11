@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-11 22:45",
+ "updated": "2026-12-11 23:00",
  "count": 4000,
  "items": [
+  {
+   "id": "e9dd93398d91",
+   "cat": "IT",
+   "tags": [],
+   "title": "앤트로픽, 클로드 일탈 행동 원인으로 사전학습 데이터 지목",
+   "desc": "[지디넷코리아]앤트로픽이 AI 모델의 일탈 행동 일부가 사전학습 데이터에서 비롯된다는 연구 결과를 공개했다. 앤트로픽 연구진은 현지 시각 12월 9일 정렬 과학 블로그에 '사전학습 데이터가 정렬 실패에 큰 역할을 할…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 22:49",
+   "url": "https://zdnet.co.kr/view/?no=20261211224922"
+  },
+  {
+   "id": "008342460a2a",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"대기업 가고 싶은데…\" 신입 뽑는 곳 따로 있었다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 22:34",
+   "url": "https://www.hankyung.com/article/2026121153997"
+  },
   {
    "id": "608056cf8a5c",
    "cat": "일반",
@@ -11,6 +31,16 @@
    "src": "전자신문",
    "date": "2026-12-11 22:30",
    "url": "https://www.etnews.com/20261211000300"
+  },
+  {
+   "id": "c595833f5546",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"혹시 간호사냐\"…쓰러진 70대 CPR로 살린 여중생 3명",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 22:01",
+   "url": "https://www.hankyung.com/article/2026121153937"
   },
   {
    "id": "2391d6cd5c34",
@@ -115,8 +145,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 - 한겨레",
-   "desc": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 한겨레",
+   "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도 - 한겨레",
+   "desc": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도 한겨레",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 21:26",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5"
@@ -995,7 +1025,7 @@
    "id": "13396c07d61f",
    "cat": "IT",
    "tags": [],
-   "title": "이해진 \"네이버, 쿠팡을 이겨라\"",
+   "title": "이해진 \"네이버 쇼핑도 1등해야\"",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-11 17:47",
@@ -1944,9 +1974,11 @@
   {
    "id": "0ef804e83570",
    "cat": "업무",
-   "tags": [],
-   "title": "DB하이텍, 정부·지자체의 '공공 파운드리팹' 투자제안 거절",
-   "desc": "[지디넷코리아]DB하이텍이 한 지방자치단체의 반도체 공공 파운드리팹 투자 제안을 거절했다. 삼성전자의 2030년 8인치 파운드리 사업 철수 이후 국내 팹리스 업계 사업 불확실성을 해소할 대책이 필요하다는 목소리는 여…",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "DB하이텍, 정부·지자체의 '상생 파운드리팹' 투자제안 거절",
+   "desc": "[지디넷코리아]DB하이텍이 한 지방자치단체의 반도체 상생 파운드리팹 투자 제안을 거절했다. 산업통상부가 지난해 12월 삼성전자, SK키파운드리, DB하이텍 등과 국가 1호 팹리스-파운드리 상생팹 설립을 협의하겠다고…",
    "src": "ZDNet Korea",
    "date": "2026-12-11 17:06",
    "url": "https://zdnet.co.kr/view/?no=20261211161850"
@@ -42597,38 +42629,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-06 21:59",
    "url": "https://www.hankyung.com/article/2026120626367"
-  },
-  {
-   "id": "a5729948cb11",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 관세 부과가 새로운 긴장 고조의 '촉발'이 될까요? - Vietnam.vn",
-   "desc": "미국의 관세 부과가 새로운 긴장 고조의 '촉발'이 될까요? Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 21:40",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3eV9aS0F1NGl6YS1zVkdRM2xzaURGa2Y3Tk8zNjhNbnpwbXlFU2h4QmVTNWtwcWhxMV9jYXQwMjhSZFExUlZrWWxMWV9XWWVuQldpdmtEaFhrWGdGSXBpUlB0amtmWk1Ga2gwSkJBcGpDbkVqNld0bE5pWFNmdw?oc=5"
-  },
-  {
-   "id": "fb973a735b7b",
-   "cat": "국제",
-   "tags": [],
-   "title": "한 달 만에 겨우 잡았는데…동물원서 사라진 '식인 호랑이'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-06 21:23",
-   "url": "https://www.hankyung.com/article/2026120626217"
-  },
-  {
-   "id": "c5019d60b3b0",
-   "cat": "IT",
-   "tags": [],
-   "title": "[안광섭 AI 진테제] FDE와 SI 차이...'K-FDE'는 성공할까",
-   "desc": "[지디넷코리아]요즘 AI 업계에서 가장 각광받는 직군을 하나 꼽으라면 FDE다. 포워드 디플로이드 엔지니어(Forward Deployed Engineer)의 약자로, 고객 현장에 들어가 문제를 직접 해결하는 개발자를…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 20:56",
-   "url": "https://zdnet.co.kr/view/?no=20261206205628"
   }
  ]
 }
