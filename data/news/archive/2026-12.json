@@ -1,7 +1,99 @@
 {
  "month": "2026-12",
- "count": 6399,
+ "count": 6418,
  "items": [
+  {
+   "id": "2e7c2f3a1c5d",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 안전 규범도 주도권 경쟁…영국, 국제 기준 마련 시동",
+   "desc": "[지디넷코리아]영국이 인공지능(AI) 안전에 관한 국제 기준 마련에 나섰다. 미국과 중국이 AI 기술 주도권을 놓고 경쟁하는 가운데 영국은 안전성 평가 역량을 앞세워 국제 AI 규범 수립을 주도한다는 구상이다.10일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 09:28",
+   "url": "https://zdnet.co.kr/view/?no=20261211082735"
+  },
+  {
+   "id": "c76edaec3ec7",
+   "cat": "업무",
+   "tags": [],
+   "title": "한진 ‘디지털이지오더’, 라이브커머스 전환 후 주문 87%↑",
+   "desc": "[지디넷코리아]한진이 소상공인 온라인 판매 지원 서비스 ‘디지털이지오더’를 라이브커머스 중심으로 개편한 뒤 주문과 거래액이 늘었다. 개별 온라인몰을 구축해 주던 방식에서 판매·마케팅·물류를 함께 지원하는 모델로 전환…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 09:28",
+   "url": "https://zdnet.co.kr/view/?no=20261211090847"
+  },
+  {
+   "id": "36962580bdf1",
+   "cat": "IT",
+   "tags": [],
+   "title": "신라젠, 항암바이러스 면역 회피 기술 일본 특허 등록 결정",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 09:28",
+   "url": "https://www.hankyung.com/article/202612113714i"
+  },
+  {
+   "id": "6b42cb48e869",
+   "cat": "IT",
+   "tags": [],
+   "title": "나스닥, 토큰화 주식 거래 시장 연다…내년 2분기 플랫폼 출범 목표",
+   "desc": "[지디넷코리아]나스닥이 내년 2분기 토큰화 주식 전용 거래 플랫폼 출시를 추진한다. 상장기업이 직접 토큰화 여부와 방식을 결정하고 투자자는 기존 주주 권리를 유지할 수 있도록 하는 것이 특징이다. 블록체인 기술을 활…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 09:25",
+   "url": "https://zdnet.co.kr/view/?no=20261211073845"
+  },
+  {
+   "id": "aa4503a91b2e",
+   "cat": "IT",
+   "tags": [],
+   "title": "GTA6, 출시 21일 만에 6000만 장 판매 추정",
+   "desc": "[지디넷코리아]락스타게임즈의 ‘GTA6’가 출시 21일 만에 약 6000만장 팔린 것으로 추정된다고 게임스팟이 10일(현지시간) 보도했다.보도에 따르면 알리네아 애널리틱스는 ‘GTA6’의 출시 후 21일간 누적 판매…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 09:25",
+   "url": "https://zdnet.co.kr/view/?no=20261211090758"
+  },
+  {
+   "id": "01212beb015c",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "넥스트롬, 대만 진출해 ITRI와의 파트너십 체결로 2D 반도체 기술의 파운드리 도입 추진",
+   "desc": "[지디넷코리아] 1200만 달러 규모의 시드 투자 유치를 발표한 지 3개월이 채 지나지 않아 넥스트롬의 첫 해외 장비 설치 싱가포르, 2026년 12월 11일 /PRNewswire/ -- 최초의 2D 반도체 소재용…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 09:10",
+   "url": "https://zdnet.co.kr/view/?no=20261211091003"
+  },
+  {
+   "id": "1575c9d4d433",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"이번 역은 무신사·토스·라이너입니다\"…지하철에 꽂힌 IT기업들",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 09:09",
+   "url": "https://www.hankyung.com/article/202612113590i"
+  },
+  {
+   "id": "9a917a949565",
+   "cat": "IT",
+   "tags": [],
+   "title": "부여 ‘굿뜨래’ 농산물, GS25·GS더프레시서 판매 확대",
+   "desc": "[지디넷코리아]GS리테일이 충남 부여군 농산물의 매입과 판매를 늘린다. 편의점 GS25와 슈퍼마켓 GS더프레시의 유통망을 활용하고 지자체·산지 협력사와 품질 및 공급 관리에 협력한다.GS리테일은 지난 10일 부여군청…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 09:07",
+   "url": "https://zdnet.co.kr/view/?no=20261211085420"
+  },
+  {
+   "id": "cb76981ee21b",
+   "cat": "IT",
+   "tags": [],
+   "title": "올해 내 차가 향한 ‘단골 목적지’ 티맵이 뽑아준다",
+   "desc": "[지디넷코리아]매일 출근한 회사와 주말마다 들른 카페. 올해 내 차가 가장 자주 향한 곳은 어디였는지 티맵에서 올해 가장 많이 찾은 목적지 세 곳과 가장 운전점수가 높았던 달을 확인할 수 있다.티맵모빌리티는 ‘202…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 09:05",
+   "url": "https://zdnet.co.kr/view/?no=20261211090546"
+  },
   {
    "id": "3f32484b2bc1",
    "cat": "업무",
@@ -21,6 +113,16 @@
    "src": "디일렉",
    "date": "2026-12-11 09:04",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66671"
+  },
+  {
+   "id": "2db17590c2eb",
+   "cat": "업무",
+   "tags": [],
+   "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-11 09:02",
+   "url": "https://www.hankyung.com/article/202612113563H"
   },
   {
    "id": "abe017296115",
@@ -73,6 +175,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261211085045"
   },
   {
+   "id": "509fb68e90c9",
+   "cat": "경제",
+   "tags": [],
+   "title": "서울역 마트 라면매출 4개월째 1위…외국인 홀렸다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 08:55",
+   "url": "https://www.hankyung.com/article/202612113499g"
+  },
+  {
    "id": "6b028a767818",
    "cat": "업무",
    "tags": [
@@ -115,6 +227,16 @@
    "url": "https://www.hankyung.com/article/202612113516H"
   },
   {
+   "id": "85ef9f16cbde",
+   "cat": "IT",
+   "tags": [],
+   "title": "HLB이노베이션, CAR-T 치료제 미국혈액암학회 10대 연구 선정",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 08:51",
+   "url": "https://www.hankyung.com/article/202612113544i"
+  },
+  {
    "id": "bed378493e3f",
    "cat": "국제",
    "tags": [
@@ -126,6 +248,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 08:45",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45Rzd1MjVBbWI0bTNER2hBMktfNk12SnQxRXdwZ3JkVmNBNUgxWFpfTU40T0xDMmg5T0hDcVdoam5lRXdZVEZDanQwdFVxbFV5NTU2SXpha2FRUlJ3Qk45dHFNM18?oc=5"
+  },
+  {
+   "id": "3634bc5111a4",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"30일 안에 실적 내\" 압박 했더니…AI의 소름 돋는 행동",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 08:44",
+   "url": "https://www.hankyung.com/article/2026121135207"
   },
   {
    "id": "2617c509e5af",
@@ -170,6 +302,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66696"
   },
   {
+   "id": "af1c9d38dde1",
+   "cat": "경제",
+   "tags": [],
+   "title": "日 소비자 사로잡은 K뷰티…롬앤, 큐텐 뷰티 어워즈 2관왕",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 08:35",
+   "url": "https://www.hankyung.com/article/202612113404g"
+  },
+  {
    "id": "2f7856b3b9d7",
    "cat": "IT",
    "tags": [],
@@ -188,6 +330,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 08:33",
    "url": "https://zdnet.co.kr/view/?no=20261211082613"
+  },
+  {
+   "id": "c6f2ac19d6da",
+   "cat": "IT",
+   "tags": [],
+   "title": "제이엘케이, 알츠하이머 치료제 부작용 분석 AI 특허 획득",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 08:32",
+   "url": "https://www.hankyung.com/article/202612113477i"
   },
   {
    "id": "34fb1e95cd26",
@@ -276,6 +428,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66688"
   },
   {
+   "id": "47f00c4c8625",
+   "cat": "IT",
+   "tags": [],
+   "title": "알지노믹스, 아론티어와 RNA 치료제 개발 협력…AI 설계 기술 적용",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 08:28",
+   "url": "https://www.hankyung.com/article/202612113457i"
+  },
+  {
    "id": "f2d3851e37e2",
    "cat": "업무",
    "tags": [],
@@ -340,6 +502,26 @@
    "url": "https://www.etnews.com/20261211000008"
   },
   {
+   "id": "2039e536f826",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아 사태 후폭풍…美 민주당, AI 규제 칼날 확대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 08:18",
+   "url": "https://www.hankyung.com/article/202612113418i"
+  },
+  {
+   "id": "02b73eb0778c",
+   "cat": "경제",
+   "tags": [],
+   "title": "모건스탠리 \"유럽 증시 내년 말까지 17% 상승 여력\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 08:18",
+   "url": "https://www.hankyung.com/article/202612113422i"
+  },
+  {
    "id": "9d5db1e2db30",
    "cat": "국제",
    "tags": [],
@@ -348,6 +530,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-11 08:16",
    "url": "https://www.hankyung.com/article/202612113423H"
+  },
+  {
+   "id": "002059b5dff9",
+   "cat": "경제",
+   "tags": [],
+   "title": "'혼자서 40개 싹쓸이'…맥도날드 새벽부터 마비 된 이유 [현장+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 08:16",
+   "url": "https://www.hankyung.com/article/202612113171g"
   },
   {
    "id": "1a2467292546",
