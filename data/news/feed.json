@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 06:15",
+ "updated": "2026-12-12 06:30",
  "count": 4000,
  "items": [
   {
@@ -13,6 +13,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-12 06:07",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPa2hncExQNlFrSjdZU2pRdFhYd2RUVHowallCd0ZBY2gtSzVLeDZuSXRTR3h4OTFiMFJ2RXpTc3d5aFQtOF9SZHFCaUZhRGwtWjRid2NpMkhYM1k?oc=5"
+  },
+  {
+   "id": "d6a621278e0c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\" - YTN",
+   "desc": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-12 06:03",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xX0JNTUtrN2pvcmx5QV81Qmk2ZmZtNzdvUVdOR091V21zZmFXTkhKZXowSWJOcXVZd25nZlBFazh1N0wxWEFLQjdBdDkwSjE5U3dTSXJyLVNiS0tPRHc?oc=5"
   },
   {
    "id": "8cc3a59b615b",
@@ -35,6 +47,26 @@
    "src": "전자신문",
    "date": "2026-12-12 06:00",
    "url": "https://www.etnews.com/20261209000427"
+  },
+  {
+   "id": "9bf5b7bd9244",
+   "cat": "경제",
+   "tags": [],
+   "title": "'입증' 없어도 산재로 인정",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-12 06:00",
+   "url": "https://www.hankyung.com/article/2026121151001"
+  },
+  {
+   "id": "674ba87b538a",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"감자 좀 외상으로 될까요\"…통장에 20만원 있던 청년의 반전 [권용훈의 직업불만족(族)]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-12 06:00",
+   "url": "https://www.hankyung.com/article/202612090202i"
   },
   {
    "id": "b70f5958880c",
@@ -42626,38 +42658,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 07:49",
    "url": "https://www.hankyung.com/article/2026120728496"
-  },
-  {
-   "id": "c70baf405de6",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "젠슨 황 조사하는 한국계 '권력자 저승사자'…난처한 이유",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-07 07:46",
-   "url": "https://www.hankyung.com/article/202612072846H"
-  },
-  {
-   "id": "fd56ee2aad4f",
-   "cat": "경제",
-   "tags": [],
-   "title": "'지금 일본서 털어와야 할 것'…한국인 계산기 바빠진 이유",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 07:41",
-   "url": "https://www.hankyung.com/article/2026120728457"
-  },
-  {
-   "id": "ebbd80a7216c",
-   "cat": "증권",
-   "tags": [],
-   "title": "연말 증시 운명 가를 '슈퍼위크'의 시작 [오늘 아침 당신이 알아야 할 7가지]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 07:41",
-   "url": "https://www.hankyung.com/article/202612062661i"
   }
  ]
 }
