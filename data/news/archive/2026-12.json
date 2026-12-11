@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 6957,
+ "count": 6971,
  "items": [
+  {
+   "id": "1ad75d5cc359",
+   "cat": "IT",
+   "tags": [],
+   "title": "KISA, F5 AI·APM 취약점 2건 패치 권고",
+   "desc": "[지디넷코리아]F5 AI 가드레일, F5 AI 레드팀에서 서버 측 요청 위조(SSRF) 취약점이 발견됐다. BIG-IP 액세스 정책 매니저(APM)에서는 평가 주입 취약점이 나왔다. 해당 버전을 쓰는 이용자는 업데이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 18:39",
+   "url": "https://zdnet.co.kr/view/?no=20261211131004"
+  },
   {
    "id": "a5241936dd6d",
    "cat": "업무",
@@ -69,6 +79,48 @@
    "url": "https://www.hankyung.com/article/2026121152447"
   },
   {
+   "id": "814a0b05e94a",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'美 국적 포기' 이재용 장남 이지호…이번엔 UAE 파병 자원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:13",
+   "url": "https://www.hankyung.com/article/2026121151751"
+  },
+  {
+   "id": "c02ba7473d06",
+   "cat": "경제",
+   "tags": [],
+   "title": "조원태, 한 달 만에 한진칼 최대주주 탈환…호반과 격차 0.36%p",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:13",
+   "url": "https://www.hankyung.com/article/202612115056g"
+  },
+  {
+   "id": "4b0b87716a09",
+   "cat": "경제",
+   "tags": [],
+   "title": "韓로날드맥도날드하우스 이사에 조원태",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:12",
+   "url": "https://www.hankyung.com/article/2026121151691"
+  },
+  {
+   "id": "233553260f0c",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG공익재단 이사장에 이명관 前원장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:12",
+   "url": "https://www.hankyung.com/article/2026121151901"
+  },
+  {
    "id": "e020b237f697",
    "cat": "공시",
    "tags": [
@@ -103,6 +155,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261211174341"
   },
   {
+   "id": "ffac4ba1e0de",
+   "cat": "경제",
+   "tags": [],
+   "title": "BBQ, K치킨 세계화 공로 대통령 표창",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:10",
+   "url": "https://www.hankyung.com/article/2026121151721"
+  },
+  {
    "id": "c226cdecd3d1",
    "cat": "공시",
    "tags": [
@@ -125,6 +187,18 @@
    "url": "https://www.hankyung.com/article/2026121151801"
   },
   {
+   "id": "8280f77cdec5",
+   "cat": "경제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 산업통상부 장관, 자원경제학회 '에너지대상'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:08",
+   "url": "https://www.hankyung.com/article/2026121151761"
+  },
+  {
    "id": "61908e3c9a74",
    "cat": "증권",
    "tags": [],
@@ -133,6 +207,38 @@
    "src": "한국경제 증권",
    "date": "2026-12-11 18:07",
    "url": "https://www.hankyung.com/article/202612102319i"
+  },
+  {
+   "id": "1bb71b9bede0",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'최태원의 질문…' 16일 출간, AI시대 한국경제 방향 제시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:07",
+   "url": "https://www.hankyung.com/article/2026121151821"
+  },
+  {
+   "id": "268d2bbf440c",
+   "cat": "국제",
+   "tags": [],
+   "title": "'아메리칸 파이' '빈센트'…돈 매클레인 별세, 향년 81세",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 18:06",
+   "url": "https://www.hankyung.com/article/2026121151841"
+  },
+  {
+   "id": "d59f501238be",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 쌍둥이 판다 \"이젠 안녕\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:05",
+   "url": "https://www.hankyung.com/article/2026121151791"
   },
   {
    "id": "530a35317ccc",
@@ -165,6 +271,16 @@
    "url": "https://www.hankyung.com/article/2026121152117"
   },
   {
+   "id": "2398074c1b56",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] \"'퇴사'하니까 기분 끝내주네\"…2030 직장인은 달랐다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:01",
+   "url": "https://www.hankyung.com/article/2026121151251"
+  },
+  {
    "id": "cfdfac8785a8",
    "cat": "일반",
    "tags": [],
@@ -173,6 +289,16 @@
    "src": "전자신문",
    "date": "2026-12-11 18:00",
    "url": "https://www.etnews.com/20261211000319"
+  },
+  {
+   "id": "6bebc6c8ddb1",
+   "cat": "경제",
+   "tags": [],
+   "title": "12일부터 L당 휘발유 1724원·경유 1713원…60원씩 싸진다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 18:00",
+   "url": "https://www.hankyung.com/article/2026121151981"
   },
   {
    "id": "882f5af74e83",
@@ -273,6 +399,18 @@
    "src": "디일렉",
    "date": "2026-12-11 17:54",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66738"
+  },
+  {
+   "id": "fa3ab647aa03",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "최태원 \"대학 등 AI시티 지정해 실험 계속해야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 17:54",
+   "url": "https://www.hankyung.com/article/2026121151551"
   },
   {
    "id": "9ff82df269ca",
@@ -407,6 +545,18 @@
    "src": "DART 공시",
    "date": "2026-12-11 17:49",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000658"
+  },
+  {
+   "id": "1e42be842aeb",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "머스크 \"데이터센터 부채 위기? 이미 왔다\"…AI 생태계 위축 경고",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 17:49",
+   "url": "https://www.hankyung.com/article/2026121151071"
   },
   {
    "id": "08f1b29f736f",
