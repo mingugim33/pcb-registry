@@ -1,7 +1,127 @@
 {
- "updated": "2026-12-11 17:30",
+ "updated": "2026-12-11 17:45",
  "count": 4000,
  "items": [
+  {
+   "id": "f9c8b8746d6d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)바이오플러스 - 주요사항보고서(타법인주식및출자증권양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000661"
+  },
+  {
+   "id": "8fadbf8333e5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)세화피앤씨 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901315"
+  },
+  {
+   "id": "5e27ba4e7fd2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)신테카바이오 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000592"
+  },
+  {
+   "id": "4c4a1b1bfecc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL - [기재정정]회사분할결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801340"
+  },
+  {
+   "id": "50747921cce9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901266"
+  },
+  {
+   "id": "6013d4193a5a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000643"
+  },
+  {
+   "id": "7c6b5193b1ff",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코스맥스 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801239"
+  },
+  {
+   "id": "abd7908917c9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000600"
+  },
+  {
+   "id": "22ef0d19d134",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼호개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801236"
+  },
+  {
+   "id": "b8314b661f07",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)캐리 - 기타시장안내 (상장폐지 관련 이의신청서 접수)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 17:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901312"
+  },
   {
    "id": "0cb1b9247d3d",
    "cat": "업무",
@@ -23,6 +143,16 @@
    "src": "DART 공시",
    "date": "2026-12-11 17:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801230"
+  },
+  {
+   "id": "9cb549abe9ed",
+   "cat": "증권",
+   "tags": [],
+   "title": "스페이스X ETF 광고했다가…한투운용 '120억 과징금' 위기",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 17:27",
+   "url": "https://www.hankyung.com/article/202612115031i"
   },
   {
    "id": "9dca0226fca3",
@@ -59,6 +189,16 @@
    "src": "DART 공시",
    "date": "2026-12-11 17:25",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000648"
+  },
+  {
+   "id": "2bbbdc6405dd",
+   "cat": "일반",
+   "tags": [],
+   "title": "“45억에 새 주인 찾았다”…나폴레옹이 직접 사용한 200년 된 검의 정체",
+   "desc": "나폴레옹 보나파르트가 이탈리아 마렝고 전투에서 착용했던 것으로 전해지는 검이 경매에서 약 45억원에 낙찰됐다. 이 검은 200년 이상 보나파르트 가문의 대를 이어 보존돼 온 역사적 유물이다. 10일(현지시간) 유로뉴…",
+   "src": "전자신문",
+   "date": "2026-12-11 17:25",
+   "url": "https://www.etnews.com/20261211000320"
   },
   {
    "id": "434e532ecfb3",
@@ -117,6 +257,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 17:23",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2VG5zTjJjMDJvWFRxeW45SC1JUEVHRmpTMnoxWG1QLTIzSTVrLXk3eUZQcGpMVWlLS0Rhd3JyUTRHTTJpZWY4QTBvQkhxbmFhdER4Zw?oc=5"
+  },
+  {
+   "id": "47ffdac7c0a1",
+   "cat": "사회",
+   "tags": [],
+   "title": "가발 쓰고 여고생 위장한 10대 男…학교 무단 침입, 5시간 뭐 했나",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 17:23",
+   "url": "https://www.hankyung.com/article/2026121150267"
   },
   {
    "id": "92dd7769dd0f",
@@ -187,6 +337,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801183"
   },
   {
+   "id": "ce91b382732c",
+   "cat": "사회",
+   "tags": [],
+   "title": "'DMZ 수색대 출신' 김수현, 지뢰 부상 장병에 3억 기부",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 17:20",
+   "url": "https://www.hankyung.com/article/202612115001H"
+  },
+  {
    "id": "e7b3d01669e9",
    "cat": "공시",
    "tags": [
@@ -221,6 +381,16 @@
    "src": "DART 공시",
    "date": "2026-12-11 17:14",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901241"
+  },
+  {
+   "id": "92a459eb0145",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 대한적십자사 32대 회장에 이재정 성공회대 이사 선출",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 17:13",
+   "url": "https://www.hankyung.com/article/2026121150187"
   },
   {
    "id": "70512c85d0e9",
@@ -355,6 +525,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 17:04",
    "url": "https://zdnet.co.kr/view/?no=20261211163226"
+  },
+  {
+   "id": "b724db4efee0",
+   "cat": "증권",
+   "tags": [],
+   "title": "아이 둘 낳으면 비수도권 아파트 특공 두 번 혜택",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 17:04",
+   "url": "https://www.hankyung.com/article/202612114983i"
   },
   {
    "id": "344400350cc3",
@@ -582,6 +762,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900987"
   },
   {
+   "id": "2a39a1b06cce",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "한화갤러리아, '파이브가이즈' 운영사 매각에 장중 12% 급등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 16:43",
+   "url": "https://www.hankyung.com/article/202612114874i"
+  },
+  {
    "id": "1e9b62c20cb7",
    "cat": "IT",
    "tags": [],
@@ -698,6 +890,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 16:36",
    "url": "https://zdnet.co.kr/view/?no=20261211163602"
+  },
+  {
+   "id": "0ee2c6a68f4e",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 11일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 16:36",
+   "url": "https://www.hankyung.com/article/202612114863i"
   },
   {
    "id": "8f6a45be912b",
@@ -11955,6 +12157,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 11:05",
    "url": "https://zdnet.co.kr/view/?no=20261210110536"
+  },
+  {
+   "id": "3691c0637255",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\" - 씬짜오베트남",
+   "desc": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\" 씬짜오베트남",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 11:03",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tMEItM1RqYXRSZjBxX2FNalBmeWJGSFozT0NtM293M0tYM1ZMQW0zd1N4YUR0TWphOHBUZXJGTVZtZlFrR3lFaQ?oc=5"
   },
   {
    "id": "2558c369e4c4",
@@ -42417,198 +42631,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-06 16:02",
    "url": "https://www.hankyung.com/article/2026120618471"
-  },
-  {
-   "id": "db7dd610273a",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
-   "desc": "저마진 구조로 '찬밥' 신세였던 범용 D램 기판의 위상이 달라졌다. 국내 양대 메모리 기업이 지난 상반기 일제히 범용 D램 기판 값을 올린 데 이어 최근 추가 인상에 나섰다. 고대역폭메모리(HBM) 등 첨단 제품에…",
-   "src": "전자신문",
-   "date": "2026-12-06 16:00",
-   "url": "https://www.etnews.com/20261204000269"
-  },
-  {
-   "id": "a0309c5aab3f",
-   "cat": "일반",
-   "tags": [],
-   "title": "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구축",
-   "desc": "헬스케어 업계가 위탁생산과 단일 생산기지 의존 구조에서 벗어나 의료기기·장비 제조 인프라 확충에 속도를 내고 있다. 6일 관련업계에 따르면 GC녹십자웰빙·시지바이오·제이브이엠은 각각 메디컬 에스테틱 생산 내재화, 원…",
-   "src": "전자신문",
-   "date": "2026-12-06 16:00",
-   "url": "https://www.etnews.com/20261204000168"
-  },
-  {
-   "id": "d6130d8a6774",
-   "cat": "경제",
-   "tags": [],
-   "title": "롯데, 한·일 청년 대상 첫 디자인 공모전",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 16:00",
-   "url": "https://www.hankyung.com/article/202612062189i"
-  },
-  {
-   "id": "2084f6e589c2",
-   "cat": "경제",
-   "tags": [],
-   "title": "[단독] '여수 1호' 석유화학 사업재편 실타래 풀렸다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 15:53",
-   "url": "https://www.hankyung.com/article/202612061918i"
-  },
-  {
-   "id": "54558a841b99",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"어제 동지 오늘 적\"…로봇개 시장서 맞붙은 두 방산기업",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 15:51",
-   "url": "https://www.hankyung.com/article/202612062164i"
-  },
-  {
-   "id": "69d8915fa23c",
-   "cat": "업무",
-   "tags": [],
-   "title": "네이버, 'N배송' 물류 경제성 재설계…FBN 이용자 1만곳 확보 눈앞",
-   "desc": "네이버가 새해 N배송 풀필먼트 서비스(FBN)의 물류비 체계를 전면 개편한다. 출고량이 많은 판매자에게 낮은 단가를 적용해 물동량을 확대하고, 장기 재고에는 보관료 부담을 높여 물류센터 회전율을 끌어올린다. 물류 운…",
-   "src": "전자신문",
-   "date": "2026-12-06 15:51",
-   "url": "https://www.etnews.com/20261204000210"
-  },
-  {
-   "id": "a8d530ef3f92",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI 가상 주민이 대피 문자 미리 읽는다…행안부 재난안전 해커톤 대상",
-   "desc": "[지디넷코리아]대피명령 문자를 보내기 전에 인공지능(AI) 가상 주민이 문구를 읽고 대피 대상에서 빠질 수 있는 주민을 찾아내는 서비스가 행정안전부 재난안전 해커톤에서 대상을 받았다.행정안전부는 지난 3일 정부세종청…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 15:49",
-   "url": "https://zdnet.co.kr/view/?no=20261206154617"
-  },
-  {
-   "id": "23da87273e6b",
-   "cat": "IT",
-   "tags": [],
-   "title": "행안부, 방재 자격시험서 AI 안경 부정행위 차단…전파탐지기 도입",
-   "desc": "[지디넷코리아]행정안전부가 방재전문인력 인증시험에 전파탐지기를 도입하고 응시생의 안경과 옷소매를 전수 검사했다. 인공지능(AI) 스마트안경과 초소형 카메라 등 전자기기를 이용한 부정행위를 막기 위해서다.김광용 행안부…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 15:38",
-   "url": "https://zdnet.co.kr/view/?no=20261206153844"
-  },
-  {
-   "id": "e8bb949c886f",
-   "cat": "증권",
-   "tags": [],
-   "title": "불닭·초코파이·맥심…한국에서 '버핏의 코카콜라'를 찾는다면",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 15:35",
-   "url": "https://www.hankyung.com/article/202612049780i"
-  },
-  {
-   "id": "53579d5d0512",
-   "cat": "증권",
-   "tags": [],
-   "title": "고점 대비 44% 빠진 코스피…버핏이라면 한국 주식 담았을까",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 15:34",
-   "url": "https://www.hankyung.com/article/202612040261i"
-  },
-  {
-   "id": "75ee755a7d9c",
-   "cat": "사회",
-   "tags": [],
-   "title": "공소청도 뚫렸다…직원 전용 사이트서 '1.4만명' 정보 유출",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-06 15:19",
-   "url": "https://www.hankyung.com/article/2026120621537"
-  },
-  {
-   "id": "f54ce6aa0928",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "\"이건 노다지\"…청문회 젠슨황의 '말말말' 주주 집단소송 무기됐다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-06 15:19",
-   "url": "https://www.hankyung.com/article/2026120621337"
-  },
-  {
-   "id": "0a210555d1b3",
-   "cat": "IT",
-   "tags": [],
-   "title": "공무원이 AI로 만든 폭발 사고 분석 도구…행안부 경진대회 최우수상",
-   "desc": "[지디넷코리아]재난안전 업무를 맡은 공무원들이 생성형 인공지능(AI)을 활용해 폭발 사고 현장을 재구성하고 드론 영상에서 구조 대상을 찾는 업무 도구를 직접 만들었다. 행정안전부는 중앙부처와 지방정부 등이 제출한 3…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 15:18",
-   "url": "https://zdnet.co.kr/view/?no=20261206151811"
-  },
-  {
-   "id": "0abd5877abcb",
-   "cat": "IT",
-   "tags": [],
-   "title": "컴투스, e스포츠 더 키운다…IP 수명 늘리기에 집중 [정지은의 테크킥]",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-06 15:08",
-   "url": "https://www.hankyung.com/article/202612062031i"
-  },
-  {
-   "id": "4851ad2ce264",
-   "cat": "IT",
-   "tags": [],
-   "title": "[단독] 틱톡, 내년 韓 라이브 쇼핑 진출…한국판 '왕홍' 키운다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-06 15:05",
-   "url": "https://www.hankyung.com/article/202612062129i"
-  },
-  {
-   "id": "23cc668b27c5",
-   "cat": "IT",
-   "tags": [],
-   "title": "행안부·세계은행, 개발도상국 공무원에 공공 AI 도입 교육",
-   "desc": "[지디넷코리아]행정안전부가 세계은행과 함께 개발도상국 공무원에게 인공지능(AI)을 행정에 적용하는 방법을 교육한다. 한국 공공기관의 AI 활용 사례를 소개하고, 참가국이 추진 중인 사업에 맞춰 도입 단계별 과제를 구…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 15:03",
-   "url": "https://zdnet.co.kr/view/?no=20261206150246"
-  },
-  {
-   "id": "c59b864cc83d",
-   "cat": "경제",
-   "tags": [],
-   "title": "비는 막고 땀은 내보내고…성수동에 문 연 기능성 소재 체험장 [강윤지의 유통 체크인]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 15:00",
-   "url": "https://www.hankyung.com/article/202612040147i"
-  },
-  {
-   "id": "6060beb7c36a",
-   "cat": "증권",
-   "tags": [],
-   "title": "버핏 관점에서 본 삼전닉스…\"애플에도 투자\" vs \"선호하지 않는 유형\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 15:00",
-   "url": "https://www.hankyung.com/article/202612049939i"
-  },
-  {
-   "id": "f84bfb8e9c39",
-   "cat": "국제",
-   "tags": [],
-   "title": "미군 \"중국, 위성으로 지상발사 미사일 요격 시험\" 공식 확인",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-06 14:58",
-   "url": "https://www.hankyung.com/article/2026120621017"
   }
  ]
 }
