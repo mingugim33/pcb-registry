@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 7048,
+ "count": 7050,
  "items": [
+  {
+   "id": "e27d7493d58d",
+   "cat": "경제",
+   "tags": [],
+   "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-12 05:02",
+   "url": "https://www.hankyung.com/article/202612125454i"
+  },
   {
    "id": "774f1cf0595a",
    "cat": "업무",
@@ -13,6 +23,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-12 04:43",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBJTHRoVi1CblgwZ3lWcVdnOEllelJBbU5RWmRsTUw2S2Nwa2FBRDNBQ3hfcmlWQnhHdmotendERWpzRW42?oc=5"
+  },
+  {
+   "id": "290c52520fec",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "허술한 미국 수출 통제에 엔비디아 첨단 AI 칩 중국 유입 - 토큰포스트",
+   "desc": "허술한 미국 수출 통제에 엔비디아 첨단 AI 칩 중국 유입 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-12 04:23",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZUHFCd2JNSXJvMWdOOWo3cGxtdkJGdURjbmxMXzNRRG03cExDVXlLOVZDcUhvbEE3bFdCOVg2dl9DcUltai1jdmRkcjFPVTRLSVRQdzAwZ9IBXEFVX3lxTE81YndoOTZkLUlmRGExRHN3U1J6dHgxMUVqRkhOQlBCcl9TeTZNRmNRb3ExejBYeVZkdGZxMlBoQnAweUpWWUYyVFRXYVVubWdiblA4NWNiUGFDbG9P?oc=5"
   },
   {
    "id": "353c8f93833d",
