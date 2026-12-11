@@ -1,7 +1,109 @@
 {
  "month": "2026-12",
- "count": 6700,
+ "count": 6716,
  "items": [
+  {
+   "id": "f1df6a632ea5",
+   "cat": "업무",
+   "tags": [],
+   "title": "후성, 불화수소 세계 1위 日스텔라케미파에 원료 5년간 공급",
+   "desc": "후성이 세계 1위 고순도 불화수소 업체인 일본 스텔라케미파에 무수불산(AHF:Anhydrous Hydrogen Fluoride)을 5년간 공급하기로 했다. 2019년 일본 정부가 한국 수출을 규제했던 불화수소의 원료…",
+   "src": "디일렉",
+   "date": "2026-12-11 15:44",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66726"
+  },
+  {
+   "id": "cefcac08d32b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)여천NCC - 주요사항보고서(영업양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000418"
+  },
+  {
+   "id": "c6a4cd49ff90",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)자이에스앤디 - [기재정정]주요사항보고서(유형자산양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000397"
+  },
+  {
+   "id": "cbdf00f42fae",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 232조 시행세칙 발효…OCI·한화, '차액관세·사후관리' 비상 - www.ebn.co.kr",
+   "desc": "美 232조 시행세칙 발효…OCI·한화, '차액관세·사후관리' 비상 www.ebn.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 15:34",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DZkIyOElBc2VNbW5XUWNSbm96TFgxeUwyZzZxcm9VUmNONlRUVTBRVC0xc0VKV1MzX1UwZEw1S1hCbVZSMVdEazl3V3JwUmdLaHo0dkdHaU8yeU1MX1hJeEh5d0lnVU55?oc=5"
+  },
+  {
+   "id": "ffc5deb597af",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)남화토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900681"
+  },
+  {
+   "id": "ed4e1810c431",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유비온 - [기재정정]매출액또는손익구조30%(대규모법인은15%)이상변동",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900650"
+  },
+  {
+   "id": "41fb6cc37ef6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)태성 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900646"
+  },
+  {
+   "id": "8a2199f25e9f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 천대엽 \"국민 여러분께 심려 끼쳐 송구…사법부 책무 다하겠다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:32",
+   "url": "https://www.hankyung.com/article/2026121147097"
+  },
+  {
+   "id": "ece75dc81d14",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 천대엽 대법원장 권한대행 \"전합 운영방안 추가 검토·논의\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:31",
+   "url": "https://www.hankyung.com/article/2026121147077"
+  },
   {
    "id": "9f2af00d8422",
    "cat": "IT",
@@ -11,6 +113,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 15:30",
    "url": "https://zdnet.co.kr/view/?no=20261211151139"
+  },
+  {
+   "id": "6dc471bfeaa0",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 천대엽 대법원장 권한대행 \"권한범위 논의 거쳐 정하겠다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:30",
+   "url": "https://www.hankyung.com/article/2026121147067"
+  },
+  {
+   "id": "27aa04fe1c03",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 천대엽 대법원장 권한대행 오늘 오전 긴급 대법관회의 소집",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:30",
+   "url": "https://www.hankyung.com/article/2026121147057"
   },
   {
    "id": "772da697478d",
@@ -31,6 +153,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 15:25",
    "url": "https://zdnet.co.kr/view/?no=20261211145724"
+  },
+  {
+   "id": "2365f03b6563",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"두 달간 장터 13번 뛰어…좋은 제품도 팔려야 의미 있잖아요\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 15:24",
+   "url": "https://www.hankyung.com/article/202612114575i"
   },
   {
    "id": "7f3e9692e8bf",
@@ -81,6 +213,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 15:18",
    "url": "https://zdnet.co.kr/view/?no=20261211145916"
+  },
+  {
+   "id": "d819c09a6005",
+   "cat": "경제",
+   "tags": [],
+   "title": "'오너 2세' 원익IPS 이규민 부사장 승진…이민경 원익H&X 대표는 전무로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 15:18",
+   "url": "https://www.hankyung.com/article/202612114651i"
   },
   {
    "id": "e5c704c9ee99",
@@ -145,6 +287,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 15:15",
    "url": "https://www.hankyung.com/article/2026121146647"
+  },
+  {
+   "id": "f4b8cab69729",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"하이닉스 납품 위해 가짜 명함도…\" 대형 로펌 대표 '구속기소'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 15:13",
+   "url": "https://www.hankyung.com/article/202612114593g"
   },
   {
    "id": "a41b65403c86",
@@ -423,6 +575,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900552"
   },
   {
+   "id": "26bafd933f97",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오후시황] 개미 1.9조 순매수도 역부족...코스피 5100선도 뚫려",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 14:54",
+   "url": "https://www.hankyung.com/article/202612114538i"
+  },
+  {
    "id": "4de4775a15fc",
    "cat": "업무",
    "tags": [],
@@ -451,6 +615,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 14:47",
    "url": "https://zdnet.co.kr/view/?no=20261211144714"
+  },
+  {
+   "id": "83f4cca2e984",
+   "cat": "증권",
+   "tags": [],
+   "title": "로베코 \"삼성닉스 여전히 싸다…美 증시로 갈 때 아냐\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 14:47",
+   "url": "https://www.hankyung.com/article/202612114439i"
   },
   {
    "id": "c6fc37d1d030",

@@ -1,7 +1,109 @@
 {
- "updated": "2026-12-11 15:30",
+ "updated": "2026-12-11 15:45",
  "count": 4000,
  "items": [
+  {
+   "id": "f1df6a632ea5",
+   "cat": "업무",
+   "tags": [],
+   "title": "후성, 불화수소 세계 1위 日스텔라케미파에 원료 5년간 공급",
+   "desc": "후성이 세계 1위 고순도 불화수소 업체인 일본 스텔라케미파에 무수불산(AHF:Anhydrous Hydrogen Fluoride)을 5년간 공급하기로 했다. 2019년 일본 정부가 한국 수출을 규제했던 불화수소의 원료…",
+   "src": "디일렉",
+   "date": "2026-12-11 15:44",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66726"
+  },
+  {
+   "id": "cefcac08d32b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)여천NCC - 주요사항보고서(영업양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000418"
+  },
+  {
+   "id": "c6a4cd49ff90",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)자이에스앤디 - [기재정정]주요사항보고서(유형자산양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000397"
+  },
+  {
+   "id": "cbdf00f42fae",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 232조 시행세칙 발효…OCI·한화, '차액관세·사후관리' 비상 - www.ebn.co.kr",
+   "desc": "美 232조 시행세칙 발효…OCI·한화, '차액관세·사후관리' 비상 www.ebn.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 15:34",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DZkIyOElBc2VNbW5XUWNSbm96TFgxeUwyZzZxcm9VUmNONlRUVTBRVC0xc0VKV1MzX1UwZEw1S1hCbVZSMVdEazl3V3JwUmdLaHo0dkdHaU8yeU1MX1hJeEh5d0lnVU55?oc=5"
+  },
+  {
+   "id": "ffc5deb597af",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)남화토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900681"
+  },
+  {
+   "id": "ed4e1810c431",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유비온 - [기재정정]매출액또는손익구조30%(대규모법인은15%)이상변동",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900650"
+  },
+  {
+   "id": "41fb6cc37ef6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)태성 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900646"
+  },
+  {
+   "id": "8a2199f25e9f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 천대엽 \"국민 여러분께 심려 끼쳐 송구…사법부 책무 다하겠다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:32",
+   "url": "https://www.hankyung.com/article/2026121147097"
+  },
+  {
+   "id": "ece75dc81d14",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 천대엽 대법원장 권한대행 \"전합 운영방안 추가 검토·논의\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:31",
+   "url": "https://www.hankyung.com/article/2026121147077"
+  },
   {
    "id": "9f2af00d8422",
    "cat": "IT",
@@ -11,6 +113,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 15:30",
    "url": "https://zdnet.co.kr/view/?no=20261211151139"
+  },
+  {
+   "id": "6dc471bfeaa0",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 천대엽 대법원장 권한대행 \"권한범위 논의 거쳐 정하겠다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:30",
+   "url": "https://www.hankyung.com/article/2026121147067"
+  },
+  {
+   "id": "27aa04fe1c03",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 천대엽 대법원장 권한대행 오늘 오전 긴급 대법관회의 소집",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:30",
+   "url": "https://www.hankyung.com/article/2026121147057"
   },
   {
    "id": "772da697478d",
@@ -31,6 +153,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 15:25",
    "url": "https://zdnet.co.kr/view/?no=20261211145724"
+  },
+  {
+   "id": "2365f03b6563",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"두 달간 장터 13번 뛰어…좋은 제품도 팔려야 의미 있잖아요\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 15:24",
+   "url": "https://www.hankyung.com/article/202612114575i"
   },
   {
    "id": "7f3e9692e8bf",
@@ -81,6 +213,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 15:18",
    "url": "https://zdnet.co.kr/view/?no=20261211145916"
+  },
+  {
+   "id": "d819c09a6005",
+   "cat": "경제",
+   "tags": [],
+   "title": "'오너 2세' 원익IPS 이규민 부사장 승진…이민경 원익H&X 대표는 전무로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 15:18",
+   "url": "https://www.hankyung.com/article/202612114651i"
   },
   {
    "id": "e5c704c9ee99",
@@ -145,6 +287,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 15:15",
    "url": "https://www.hankyung.com/article/2026121146647"
+  },
+  {
+   "id": "f4b8cab69729",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"하이닉스 납품 위해 가짜 명함도…\" 대형 로펌 대표 '구속기소'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 15:13",
+   "url": "https://www.hankyung.com/article/202612114593g"
   },
   {
    "id": "a41b65403c86",
@@ -423,6 +575,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900552"
   },
   {
+   "id": "26bafd933f97",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오후시황] 개미 1.9조 순매수도 역부족...코스피 5100선도 뚫려",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 14:54",
+   "url": "https://www.hankyung.com/article/202612114538i"
+  },
+  {
    "id": "4de4775a15fc",
    "cat": "업무",
    "tags": [],
@@ -451,6 +615,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 14:47",
    "url": "https://zdnet.co.kr/view/?no=20261211144714"
+  },
+  {
+   "id": "83f4cca2e984",
+   "cat": "증권",
+   "tags": [],
+   "title": "로베코 \"삼성닉스 여전히 싸다…美 증시로 갈 때 아냐\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 14:47",
+   "url": "https://www.hankyung.com/article/202612114439i"
   },
   {
    "id": "c6fc37d1d030",
@@ -42334,178 +42508,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-06 07:30",
    "url": "https://www.hankyung.com/article/202612040197g"
-  },
-  {
-   "id": "47f9929afc39",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "코그니션, 3조 9,527억 원 유치…기업가치 102조 원",
-   "desc": "[지디넷코리아]AI 코딩 에이전트 '데빈'을 개발한 미국 스타트업 코그니션이 기업가치 780억 달러(약 102조 7,708억 원)를 인정받고 30억 달러(약 3조 9,527억 원) 이상을 유치했다고 현지 시각 12월…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 07:28",
-   "url": "https://zdnet.co.kr/view/?no=20261206072811"
-  },
-  {
-   "id": "bf5b0331ebbe",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"탄압\" vs \"규제 필요\"…'만 14세 미만' SNS 규제 가능할까 [이정우의 중대사안]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-06 07:25",
-   "url": "https://www.hankyung.com/article/202612037111H"
-  },
-  {
-   "id": "45679f6944bc",
-   "cat": "경제",
-   "tags": [],
-   "title": "현대차, 미국서 또 일냈다…'7만대 판매' 신기록 예고한 車",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 07:24",
-   "url": "https://www.hankyung.com/article/2026120616407"
-  },
-  {
-   "id": "c639d9507daa",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"AI 위험은 현실\"…MI6, 대규모 사이버 교란 가능성 경고",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-06 07:16",
-   "url": "https://www.hankyung.com/article/2026120616057"
-  },
-  {
-   "id": "a51ad69427d8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "01화 25% 자동차 관세의 존속과 부담 - 브런치",
-   "desc": "01화 25% 자동차 관세의 존속과 부담 브런치",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 07:02",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Sc3NQLXZOdFpfSkhiYkx3cWdxaGxZcncwSXdZVU5lUS03OGZXbjFsLThlX0FrNm1zeTBRZUhxUlB3WFl1YzRHNjRZRUpxZw?oc=5"
-  },
-  {
-   "id": "981d6e7632f5",
-   "cat": "경제",
-   "tags": [],
-   "title": "상장사 합병가액 산정방식의 변화와 이사회의 과제 [디엘지 기업법무 핵심노트]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 07:00",
-   "url": "https://www.hankyung.com/article/202611300023i"
-  },
-  {
-   "id": "e890f1548fb4",
-   "cat": "경제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "한국에 푹 빠졌다…\"가격 10배 폭등\" 러시아 MZ 홀린 '핫템' [권용훈의 트렌드워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 07:00",
-   "url": "https://www.hankyung.com/article/202612048939i"
-  },
-  {
-   "id": "21a21cf7542d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "삼성·SK ‘과잉생산’ 낙인에 300% 관세까지…美 대선 앞두고 투자 압박 더 세진다 - 헤럴드경제",
-   "desc": "삼성·SK ‘과잉생산’ 낙인에 300% 관세까지…美 대선 앞두고 투자 압박 더 세진다 헤럴드경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 06:30",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LLXlaSnp5TExjRTNSeHRLZHVoVFd2SnliQmtvd19LN2pSM2U1eTVwUTc1SmZUNUdNY2ZKQXVIZUctdG1vekhYNGdIYkJEZGx3N3M3ZVpR?oc=5"
-  },
-  {
-   "id": "9261ea53eab3",
-   "cat": "일반",
-   "tags": [],
-   "title": "52년 묵은 크리스마스 푸딩 먹겠다는 가족…할머니 손맛 그리워 식중독도 감수?",
-   "desc": "영국의 한 가족이 반세기 넘게 보관해 온 크리스마스 푸딩을 함께 맛보기로 해 관심을 모으고 있다. 이 푸딩은 1974년 할머니가 직접 만든 것으로, 가족들은 별도의 식품 안전 검사를 거치지 않고 고인의 추억이 깃든…",
-   "src": "전자신문",
-   "date": "2026-12-06 06:00",
-   "url": "https://www.etnews.com/20261204000295"
-  },
-  {
-   "id": "043838154ff0",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"4개월 일찍 왔어요\" 육아휴직자 복귀에…발칵 뒤집힌 사연 [곽용희의 인사노무노트]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-06 06:00",
-   "url": "https://www.hankyung.com/article/202612025217i"
-  },
-  {
-   "id": "88059fc1845f",
-   "cat": "경제",
-   "tags": [],
-   "title": "주식 접고 싶을 때 읽어라…흔들리는 계좌 지켜낼 생존법",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 06:00",
-   "url": "https://www.hankyung.com/article/202612049993i"
-  },
-  {
-   "id": "897469fcc248",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 수출통제 전방위 압박에 中 빅테크 ‘국산 AI 칩’ 전환 총력전 - 글로벌이코노믹",
-   "desc": "美 수출통제 전방위 압박에 中 빅테크 ‘국산 AI 칩’ 전환 총력전 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 05:45",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUVUxaGQxa01yaEU5SldEV2JNc3N5TDJMYlM0TnNvRWluU1VZVzUtWmhmd0JDYjRsUGt2eUhfendMM1JhM3M2dVd0QzFYOHpsOEJyNEJ5Vy00UGEydnNDNU1nT2lpSHE5aFQ0cFZma0t3M2t0YkVhVTEzN1c4NEJ0alln?oc=5"
-  },
-  {
-   "id": "c87ad1f15416",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中 텅스텐 수출통제 역풍… 日行 中 초경 절삭공구 수출 1년 새 2배 급증 - 글로벌이코노믹",
-   "desc": "中 텅스텐 수출통제 역풍… 日行 中 초경 절삭공구 수출 1년 새 2배 급증 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 05:25",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZWo3ZXA5Q0VlMUcyQm5NcUNYYXFiaHh2MUZIb0JzTkV5M2ROZ3QyVkdVQ3pSTUZHUGQxSy1RRTAwSVZWckZGRHBaYXlRSTZXbEpaNUt6YXZxMzl6VmtHeHBvR1M0VGNRM09hV3VfNWxqV0dZVjR3ckcwT3lQM3pnMVBB?oc=5"
-  },
-  {
-   "id": "47c70af5deff",
-   "cat": "일반",
-   "tags": [],
-   "title": "카카오맵, 내년 서울서도 1초 단위 '초정밀 버스' 도입…구글과 경쟁 승부수",
-   "desc": "카카오가 내년 1분기 서울에서 '초정밀 버스' 공식 서비스를 개시한다. 이용자는 수초 단위로 갱신되는 버스 위치를 카카오맵에서 실시간으로 확인할 수 있다. 내년 구글의 국내 길찾기 서비스 진출을 앞두고 정밀한 교통…",
-   "src": "전자신문",
-   "date": "2026-12-06 05:00",
-   "url": "https://www.etnews.com/20261204000275"
-  },
-  {
-   "id": "6bd94188b7c1",
-   "cat": "국제",
-   "tags": [],
-   "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대 - 연합뉴스",
-   "desc": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 00:27",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyU094TDhqU3NTVGdxUmlrVnoxWURJUmtmTnpWbTFSRlROWjk2OXlBY3RNRUE0ak56YTlQdFRXUXBwT21IZXZqZngwVHlzY1lBelQ5VDVOM1lGUXJJcEhNT9IBYEFVX3lxTFAyU094TDhqU3NTVGdxUmlrVnoxWURJUmtmTnpWbTFSRlROWjk2OXlBY3RNRUE0ak56YTlQdFRXUXBwT21IZXZqZngwVHlzY1lBelQ5VDVOM1lGUXJJcEhNTw?oc=5"
-  },
-  {
-   "id": "0f079754675f",
-   "cat": "업무",
-   "tags": [],
-   "title": "'OLED 소재업체' 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생",
-   "desc": "[지디넷코리아]유기발광다이오드(OLED) 소재 합성·정제가 주력인 에스켐이 3분기 처음으로 반도체 공정 소재 매출을 올렸다. 5일 업계에 따르면 에스켐은 3분기 보고서에서 반도체 공정 첨가제 '스핀온 하드마스크'(S…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 23:34",
-   "url": "https://zdnet.co.kr/view/?no=20261205232938"
   }
  ]
 }
