@@ -1,7 +1,151 @@
 {
  "month": "2026-12",
- "count": 6519,
+ "count": 6537,
  "items": [
+  {
+   "id": "b0eda7f45ea9",
+   "cat": "IT",
+   "tags": [],
+   "title": "김일동 방사청장 \"AI·드론 신속 전력화…한미 협력 전방위 확대\"",
+   "desc": "[지디넷코리아]김일동 신임 방위사업청장이 인공지능(AI)과 드론 등 첨단기술의 신속한 전력화와 미국 시장 협력 확대를 방위산업의 새 도약 과제로 제시했다.김 청장은 11일 정부과천청사에서 열린 제15대 방위사업청장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:28",
+   "url": "https://zdnet.co.kr/view/?no=20261211112816"
+  },
+  {
+   "id": "90d0cda49155",
+   "cat": "IT",
+   "tags": [],
+   "title": "라이엇게임즈, 리프트바운드 두 번째 세트 '스피릿포지드' 선보여",
+   "desc": "[지디넷코리아]라이엇 게임즈는 실물 트레이딩 카드 게임(Trading Card Game, 이하 TCG) ‘리프트바운드’의 두 번째 세트인 ‘스피릿포지드(Spiritforged)’를 국내에 정식 출시했다고 11일 밝혔…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:24",
+   "url": "https://zdnet.co.kr/view/?no=20261211111357"
+  },
+  {
+   "id": "0e5a2a3e84ff",
+   "cat": "경제",
+   "tags": [],
+   "title": "예탁결제원 해킹 피해 확인…주주 63명 이름·주소 유출",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 11:20",
+   "url": "https://www.hankyung.com/article/2026121141037"
+  },
+  {
+   "id": "33642e1f1479",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전 - 뉴스워커",
+   "desc": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전 뉴스워커",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 11:19",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ybzhURkhtMDJxbzVqUE9udGlDUUk3VjFVMjR2MUxnRGxPR3ZJLVBpVHBFSFo1TDhDNHJORklta0U1ZXFfNlZXY0QtcXExVURsb2VYaFlYSG1pUFV5Q1RaQXpWZnp6ekNiNDRnMHBSeV_SAXRBVV95cUxPTkFUbXY1aXNvRWNtUzBORF9VUlV5S192UkVjRWxaNVdUczdSLUMwRjB0RHFwMGh4M283V0RYSHZvRGVWX0phV2l3S2FzM1BYelF3NkZqWkowZDY1ekIyRWQzcnhpc3B1QnYwUHQtUlBzazZIcw?oc=5"
+  },
+  {
+   "id": "cc89c6459182",
+   "cat": "IT",
+   "tags": [],
+   "title": "[단독] 롯데케미칼, 여수 이어 울산도 4조 2교대 추진",
+   "desc": "[지디넷코리아]롯데케미칼이 여수에 이어 울산 사업장에서도 4조 2교대 근무제 도입을 추진한다. 일과 삶의 균형을 중시하는 근로자들의 요구가 커지면서 정유업계에 이어 석유화학업계에서도 교대근무 체계 개편이 확산하는 추…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:18",
+   "url": "https://zdnet.co.kr/view/?no=20261210180245"
+  },
+  {
+   "id": "90dc703cf7eb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)POSCO홀딩스 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 11:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800322"
+  },
+  {
+   "id": "e79b93dc5910",
+   "cat": "경제",
+   "tags": [],
+   "title": "33만잔 팔린 꾸덕라떼 잇는다…소비자 레시피 5종 출시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 11:16",
+   "url": "https://www.hankyung.com/article/202612113988g"
+  },
+  {
+   "id": "09da81c68c49",
+   "cat": "IT",
+   "tags": [],
+   "title": "GPU를 넘어 인프라로… 팬듀이트, 한국 AI 확장 이면의 인프라 과제 조명",
+   "desc": "[지디넷코리아] 팬듀이트 AI 세미나, 1.6T 네트워크와 고전력 환경으로 진화하는 AI 인프라의 고밀도 연결성과 전력 인프라 안정성 강조 서울, 한국, 2026년 12월 11일 /PRNewswire/ -- AI가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:10",
+   "url": "https://zdnet.co.kr/view/?no=20261211111003"
+  },
+  {
+   "id": "51092a4ea55b",
+   "cat": "경제",
+   "tags": [],
+   "title": "YG플러스, PLVS+로 사명 변경 추진…\"연결·확장 의미\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 11:10",
+   "url": "https://www.hankyung.com/article/202612114092H"
+  },
+  {
+   "id": "e3c4ef2b5d0d",
+   "cat": "IT",
+   "tags": [],
+   "title": "SOOP, 리그오브레전드 대회 'Whiff 2026 SLL WINTER' 마련",
+   "desc": "[지디넷코리아]SOOP(각자 대표 최영우, 이민원)은 오는 12일 잠실 DN 콜로세움에서 열리는 조지명식을 시작으로 ‘Whiff 2026 SLL WINTER’를 개최한다고 밝혔다. 회사 측에 따르면 이날 참가팀 투표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:09",
+   "url": "https://zdnet.co.kr/view/?no=20261211110937"
+  },
+  {
+   "id": "8ac0cc831697",
+   "cat": "IT",
+   "tags": [],
+   "title": "미 사이버사령부 내부망 2곳 해킹",
+   "desc": "[지디넷코리아]미국 사이버사령부 내부 업무용 네트워크 2곳이 외국 적대 세력에 침입당한 것으로 확인됐다.로이터, NBC 등 여러 외신은 이 같은 내용을 11일 보도했다.NBC는 사안에 정통한 두 소식통을 인용해 외국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:08",
+   "url": "https://zdnet.co.kr/view/?no=20261211105707"
+  },
+  {
+   "id": "d98fb368b51b",
+   "cat": "IT",
+   "tags": [],
+   "title": "[AI 고속도로] AI 데이터센터 투자 봇물…다음 승부처는 '토큰 생산'",
+   "desc": "[지디넷코리아]국내 인공지능 데이터센터(AIDC) 구축 사업이 잇따르면서 그래픽처리장치(GPU)를 직접 운영해 AI 서비스를 판매하는 '토큰 생산' 경쟁력이 새로운 화두로 떠오르고 있다. 시설 건설·임대에 그치지 않…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:07",
+   "url": "https://zdnet.co.kr/view/?no=20261211103957"
+  },
+  {
+   "id": "8289bffcc319",
+   "cat": "IT",
+   "tags": [],
+   "title": "메타넷디지털, 702억원규모 우체국금융 운영 용역 수주 가시권",
+   "desc": "[지디넷코리아]메타넷디지털이 우체국금융시스템을 3년간 유지·운영하는 사업의 수주 가시권에 들어섰다.11일 조달청 나라장터에 따르면 메타넷디지털은 전날 '우체국금융시스템 프로그램 유지·운영관리 용역' 전자시담에 단독…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:06",
+   "url": "https://zdnet.co.kr/view/?no=20261211110542"
+  },
+  {
+   "id": "0cfa270918df",
+   "cat": "IT",
+   "tags": [],
+   "title": "美 민주당, 의회 내 AI 규제 전담 특별위원회 신설 추진",
+   "desc": "[지디넷코리아]미국 민주당이 인공지능(AI) 산업에 대한 규제와 감독을 전담하는 의회 특별위원회 신설을 추진한다. AI 기술 발전에 따른 일자리 감소와 국가안보 위험 등에 대응하기 위해 입법 권한을 갖춘 상·하원 합…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:06",
+   "url": "https://zdnet.co.kr/view/?no=20261211080114"
+  },
   {
    "id": "ed05da146096",
    "cat": "업무",
@@ -235,6 +379,26 @@
    "url": "https://www.etnews.com/20261211000118"
   },
   {
+   "id": "cc5f8115516d",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"무조건 매장 늘리는 시대 끝\"…플랫폼 5곳이 낸 해답",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 10:34",
+   "url": "https://www.hankyung.com/article/202612113915g"
+  },
+  {
+   "id": "3054a029606d",
+   "cat": "경제",
+   "tags": [],
+   "title": "정용진 \"이마트, 최저배당 20% 올린다…연 4회 배당도\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 10:34",
+   "url": "https://www.hankyung.com/article/202612113912g"
+  },
+  {
    "id": "1aae5eeec451",
    "cat": "IT",
    "tags": [],
@@ -243,6 +407,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 10:32",
    "url": "https://zdnet.co.kr/view/?no=20261211103227"
+  },
+  {
+   "id": "0730474c9218",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"비싼 돈 들여 AI 깔아놓으면 뭐 하나\"…벼랑 끝 中企, 공동 대응 나섰다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-11 10:31",
+   "url": "https://www.hankyung.com/article/202612113895i"
   },
   {
    "id": "457641f3c207",
@@ -10015,6 +10189,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 08:49",
    "url": "https://www.hankyung.com/article/202612100804i"
+  },
+  {
+   "id": "fc6382ef2de7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 대중국 관세·보복 대응 수단 대폭 강화 - 시사주간",
+   "desc": "EU, 대중국 관세·보복 대응 수단 대폭 강화 시사주간",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 08:46",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUNHJEc01yOWlQZU9CRFVzdjZsQjcyTEhBY2NWSDlNeWtfN0lwSk12alBwU1ZDUmYtQk5VbnVTTXFNeDVtSl9IQVBuVlRrUGtrVHNZdGVJWGRJYndJZURzSDdYdHhsVjNOUFkySg?oc=5"
   },
   {
    "id": "dd45269ed53f",
