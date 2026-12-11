@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-11 21:00",
+ "updated": "2026-12-11 21:15",
  "count": 4000,
  "items": [
+  {
+   "id": "4f6a0a903e4b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 무역대표 \"한국이 중국산 부품 세탁\"…\"표적 관세 필요\" - 공감신문",
+   "desc": "미국 무역대표 \"한국이 중국산 부품 세탁\"…\"표적 관세 필요\" 공감신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 21:08",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11LWlTVTcxeVhYTHlqejhmRzF5SjdTS1AxdGs2ZzNBQmNNMTB3OEE4d3NDcnFTY0QyeHlOX2IyRjBwQnNpcDVRdXRWeEp5RDZvaUFpaW5FUTYyN0ZMT3NOQ1VJbDNsZTBu?oc=5"
+  },
   {
    "id": "84372504b12e",
    "cat": "국제",
@@ -359,6 +371,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 18:10",
    "url": "https://www.hankyung.com/article/2026121151721"
+  },
+  {
+   "id": "d636e6afd42b",
+   "cat": "일반",
+   "tags": [],
+   "title": "빗썸, 양자컴퓨터 위협에 비트코인 지갑 교체…내년 1월까지 이전",
+   "desc": "빗썸이 양자컴퓨터 등 암호 해독 기술 발전에 대비해 고객 비트코인을 새로운 지갑으로 옮긴다. 암호 공격의 표적이 될 수 있는 공개키가 노출된 지갑에서 공개키가 드러나지 않은 지갑으로 자산을 이전해 보안을 강화한다.…",
+   "src": "전자신문",
+   "date": "2026-12-11 18:10",
+   "url": "https://www.etnews.com/20261211000368"
   },
   {
    "id": "c226cdecd3d1",
@@ -42612,30 +42634,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-06 18:44",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UYUowN3RXZF9LbkVhQnJjT2NjUUdfY0xwb1dBYXlYWlZDYzFzQXZnLUhWUDlFVzhQTDE2bUNfT192Rngxa0t2dkJmMlh4YTdLUjV2V1ZlN3LSAVRBVV95cUxNU0d3WWI3MG5BemxQNEVsTWhzYzFJYTVNWTVqU1hBT1c1Y2tTdDA1X0ZwT080UWxGTHZkejRsb2l3TVdObzY1NWc1UVVkcm0zQWktcWI?oc=5"
-  },
-  {
-   "id": "482d06fb081c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, TSMC 애리조나 5공장 기공식 참석…“관세 정책 성과” 강조 - 전자신문",
-   "desc": "트럼프, TSMC 애리조나 5공장 기공식 참석…“관세 정책 성과” 강조 전자신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 18:29",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00Zk1ZRDhPdVNMYUlrVGJfamtkaEJ6cEpsT1FDbWZ0aVpKZ2pxTUNfVjNaaHFvUVdlaW5KbXhPN2xYb2FUV2c5dDVFSEx5dw?oc=5"
-  },
-  {
-   "id": "39c7f20c7699",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, TSMC 애리조나 5공장 기공식 참석…“관세 정책 성과” 강조",
-   "desc": "도널드 트럼프 미국 대통령이 대만 TSMC의 미국 애리조나주 제5공장(Fab 5) 기공식에 직접 참석해 자국 반도체 제조업 부활과 관세 정책의 성과를 대대적으로 과시했다. 로이터통신과 블룸버그통신 등에 따르면 트럼프…",
-   "src": "전자신문",
-   "date": "2026-12-06 18:29",
-   "url": "https://www.etnews.com/20261206000096"
   }
  ]
 }
