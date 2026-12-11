@@ -1,7 +1,158 @@
 {
  "month": "2026-12",
- "count": 6487,
+ "count": 6507,
  "items": [
+  {
+   "id": "9a779e23185f",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "현대차그룹, 부품사 미래차 전환 돕는다…2030년까지 8.5조 지원",
+   "desc": "[지디넷코리아]현대차그룹이 협력사의 미래차·인공지능(AI) 전환을 뒷받침하기 위해 2030년까지 8조 5000억원 규모 상생 지원에 나선다.현대차그룹은 11일 서울 서초구 양재 본사에서 산업통상부, 중소벤처기업부,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:00",
+   "url": "https://zdnet.co.kr/view/?no=20261211095910"
+  },
+  {
+   "id": "98dbf94e33ff",
+   "cat": "업무",
+   "tags": [],
+   "title": "원스토어-中 줘위안, 숏드라마 협력...원드라마 콘텐츠 공급망 확대",
+   "desc": "[지디넷코리아]원스토어가 게임에 이어 디지털 엔터테인먼트 사업 확대에 나선 가운데, 원드라마 콘텐츠 경쟁력 강화를 시도한다.앱·게임 콘텐츠 기업 원스토어(CEO 장현국)는 중국 콘텐츠 공급사 줘위안(卓渊影视)과 숏드…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 10:59",
+   "url": "https://zdnet.co.kr/view/?no=20261211105909"
+  },
+  {
+   "id": "e32fa80054b1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한미반도체 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 10:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000130"
+  },
+  {
+   "id": "d5c5024f43f7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한화모멘텀 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 10:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000135"
+  },
+  {
+   "id": "249efb1eae34",
+   "cat": "IT",
+   "tags": [],
+   "title": "국가유산진흥원, 경주읍성 6구간 발굴조사 이달 말 1차 완료",
+   "desc": "[지디넷코리아]국가유산진흥원이 경주읍성 북성벽 6구간의 1차 발굴조사를 이달 말 마무리하고, 새로 확인한 성벽과 방어시설을 시민과 학계에 공개한다.국가유산진흥원은 경주시와 함께 진행한 경주읍성 6구간 발굴조사 성과를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 10:56",
+   "url": "https://zdnet.co.kr/view/?no=20261211105620"
+  },
+  {
+   "id": "e61b85e90429",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "클라이온-텐, AIDC 풀스택 사업 본격화…GPU부터 품질까지 통합 운영",
+   "desc": "[지디넷코리아]클라이온이 텐(TEN)과 업무협약(MOU) 및 파트너 계약을 맺고 AI 데이터센터(AIDC) 풀스택 사업에 본격 나선다. 텐의 GPU 인프라 운영 기술과 클라이온의 AI 전환(AX) 솔루션을 결합해 G…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 10:54",
+   "url": "https://zdnet.co.kr/view/?no=20261211105402"
+  },
+  {
+   "id": "d25d2103b52b",
+   "cat": "사회",
+   "tags": [],
+   "title": "정년 65세 찬성 70%…일자리 정책은 청년 고용 우선 73% [갤럽]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 10:50",
+   "url": "https://www.hankyung.com/article/2026121140317"
+  },
+  {
+   "id": "a59356791406",
+   "cat": "IT",
+   "tags": [],
+   "title": "혼란을 다스리는 나라가 다음 시대를 연다",
+   "desc": "[지디넷코리아]산업혁명은 인류를 가난에서 구했다. 그러나 그 첫 60년을 산 영국 노동자에게는 다른 이야기였다. 경제사학자 로버트 앨런의 추정에 따르면 1780년부터 1840년까지 노동자 1인당 생산은 46% 늘었지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 10:44",
+   "url": "https://zdnet.co.kr/view/?no=20261211104456"
+  },
+  {
+   "id": "57ed99e4d54b",
+   "cat": "사회",
+   "tags": [],
+   "title": "노경필 법원행정처장, 조희대 탄핵에 \"비통한 심정\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 10:44",
+   "url": "https://www.hankyung.com/article/2026121139357"
+  },
+  {
+   "id": "d7659b3c1a11",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아 스캔들에 유럽의 딜레마…美 요구도 中 공세도 부담 - 뉴시스",
+   "desc": "엔비디아 스캔들에 유럽의 딜레마…美 요구도 中 공세도 부담 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 10:42",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Mc2RDcHpSWjExWWJVMlpVSnhuMC0yZEhBTHNkMWdqQ0owaE4zR0FiY1ZLa3lrQ2ZoV21JRG5qOHI4bDN3SXdWTXhzTmI4NEhvZ3RqS0d4elVfV1lWYk1XddIBeEFVX3lxTE9xSnJ4bXp0Y3pGT0F3ODY1VjQtZUxSNjRFN2lEUmJaaUlOYkZOYVE1X3R6SnZWWjhua0QyV1N0VTlzQkhGdHF0UG5YSzFPM3U0MDBvaU5sQk9HMTBlU0J6MU9OTVM2LU9jejFPSjdsQ3dXaXlDVnVudA?oc=5"
+  },
+  {
+   "id": "27f9d45ff202",
+   "cat": "IT",
+   "tags": [],
+   "title": "맥킨지 \"신약 발굴, AI로 최대 80% 단축 가능\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 10:41",
+   "url": "https://www.hankyung.com/article/202612113941i"
+  },
+  {
+   "id": "7839183d6361",
+   "cat": "IT",
+   "tags": [],
+   "title": "TTA, 공공 도입 민간 클라우드 품질점검 744건",
+   "desc": "[지디넷코리아]한국정보통신기술협회는 공공기관이 이용하는 민간 클라우드 등 디지털서비스의 품질점검을 올해 744건 완료했다고 11일 밝혔다. 이는 2022년 244건의 약 3배다. 같은 기간 디지털서비스 누적 계약금액…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 10:36",
+   "url": "https://zdnet.co.kr/view/?no=20261211103626"
+  },
+  {
+   "id": "1aae5eeec451",
+   "cat": "IT",
+   "tags": [],
+   "title": "LGU+, 스타벅스 1+1·배민 치킨 할인 쿠폰 닷새간 푼다",
+   "desc": "[지디넷코리아]LG유플러스가 오는 14일부터 18일까지 멤버십 행사 ‘플러스 위크’를 운영한다. 스타벅스 아메리카노 1+1, 배달의민족 자담치킨 9500원 할인, 다이소 최대 4000원 금액권 등 연말 모임과 쇼핑에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 10:32",
+   "url": "https://zdnet.co.kr/view/?no=20261211103227"
+  },
+  {
+   "id": "457641f3c207",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "앤트로픽 사장, 젠슨 황 논란에 中 AI 반도체 수출 통제 필요성 재강조 - 중앙이코노미뉴스",
+   "desc": "앤트로픽 사장, 젠슨 황 논란에 中 AI 반도체 수출 통제 필요성 재강조 중앙이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 10:30",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LY20xeGpXZHZ0Qm14VFpvTlVGdS0zT25nY3Y5czNqdmc4cG54b3g4NEYtZjR2N1Exd3BFLUU5MlJoaXVJZE84ZTV5OGRORWxaU01lOGdyMWY4T0FUS1R5bE9qNWNVd3J6UkNOdFFFejNJQQ?oc=5"
+  },
   {
    "id": "7037b8fe091c",
    "cat": "공시",
@@ -91,6 +242,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261211100036"
   },
   {
+   "id": "1fdfed9c618f",
+   "cat": "IT",
+   "tags": [],
+   "title": "바야다홈헬스케어, 글로벌 임상 AI 플랫폼 하이디와 협약…간호사 업무 줄인다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 10:26",
+   "url": "https://www.hankyung.com/article/202612113875i"
+  },
+  {
    "id": "ff905b5973f6",
    "cat": "공시",
    "tags": [
@@ -167,6 +328,26 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNU9fSlpWaXhlcDNQZS1ydDBXVmdod3N4S3d1a3Y0am9oSVkwZjRkOTdUYmhRUHhuNXZ3R1FrUmpxVW9VbzB6eGpOVmxlN0FoM3c5WGQ0c3JlMVkzekVYVjRHMmhnV0hTRzMwZm1Md2hPVENEdFRqRFZkcWtob19lNnQ2cmtld9IBmgFBVV95cUxOc3NEeldYeFdPYjM4dWZVTDh3VEZJLUJvM3JmMHdIeW1mdDYwS1ZnaU1OTmptZU1jRUFHeUVtejM5cWpSQWJiSUtXanA2QURfZnJSMjA4ZGlWQjZRS19nMHhxWTFJM3dpTEF5RF92LVF3ekNKWmxtcmxWR1k0bUk3Mm4wYTBUaGpnLU1GSmtnS1pGMi01NFJ4ODVB?oc=5"
   },
   {
+   "id": "6d9a4b89cd18",
+   "cat": "사회",
+   "tags": [],
+   "title": "가출 지적장애인 데려가 성폭행한 40대, 징역 3년·법정구속",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 10:14",
+   "url": "https://www.hankyung.com/article/2026121138707"
+  },
+  {
+   "id": "279250bf1391",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재, 오늘 오후 3시 조희대 탄핵심판 첫 브리핑",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 10:13",
+   "url": "https://www.hankyung.com/article/2026121139087"
+  },
+  {
    "id": "ff7db9e0be3f",
    "cat": "경제",
    "tags": [],
@@ -175,6 +356,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 10:12",
    "url": "https://www.hankyung.com/article/202612113890i"
+  },
+  {
+   "id": "ed2d9d057f7d",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 탄핵심판에 헌재 게시판 글 100여건…평소의 10배",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 10:11",
+   "url": "https://www.hankyung.com/article/2026121138677"
   },
   {
    "id": "ed97c21e9e6a",
@@ -237,6 +428,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 10:05",
    "url": "https://zdnet.co.kr/view/?no=20261211100521"
+  },
+  {
+   "id": "7ba551d4c257",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"경제교육 공백이 자산 격차 키운다…선택 아닌 필수로\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 10:05",
+   "url": "https://www.hankyung.com/article/202612113703i"
   },
   {
    "id": "7ab2f6e3862e",
@@ -1209,6 +1410,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-11 08:25",
    "url": "https://www.hankyung.com/article/202612113265i"
+  },
+  {
+   "id": "b4f80c818020",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI 관세 면제가 트럼프 무역적자 축소 발목 - 토큰포스트",
+   "desc": "AI 관세 면제가 트럼프 무역적자 축소 발목 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 08:21",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByVkJoNTVZVW9kY1NaVnBmTFAyanRhM3JuRFVmOUw5blNzNnUzNnFjQ2U0alFqSnh0alplN1FXcEhmMjY2c1hoZzluTFJhQlFyNGI0dDZrLUQ1LTFq0gFcQVVfeXFMUHJWQmg1NVlVb2RjU1pWcGZMUDJqdGEzcm5EVWY5TDluU3M2dTM2cWNDZTRqUWpKeHRqWmU3UVdwSGYyNjZzWGhnOW5MUmFCUXI0YjR0NmstRDUtMWo?oc=5"
   },
   {
    "id": "8b94b8073461",
