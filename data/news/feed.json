@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-11 18:00",
+ "updated": "2026-12-11 18:15",
  "count": 4000,
  "items": [
+  {
+   "id": "e020b237f697",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)TS트릴리온 - 최대주주인명목회사·조합등의최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 18:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901326"
+  },
+  {
+   "id": "fff4b81b0b3b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대우건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 18:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801339"
+  },
+  {
+   "id": "c226cdecd3d1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동성제약 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 18:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801376"
+  },
+  {
+   "id": "3ee3ec44d489",
+   "cat": "IT",
+   "tags": [],
+   "title": "국제 촉각기술 학술대회…KAIST, 7개 부문 수상",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 18:08",
+   "url": "https://www.hankyung.com/article/2026121151801"
+  },
   {
    "id": "c615a3d16918",
    "cat": "IT",
@@ -125,6 +171,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261211175248"
   },
   {
+   "id": "a1c5ac50d58d",
+   "cat": "업무",
+   "tags": [],
+   "title": "검색 시대는 갔다…이해진이 꺼낸 '물류·AI팩토리' 카드",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:52",
+   "url": "https://www.hankyung.com/article/2026121151521"
+  },
+  {
+   "id": "0aac6657aac5",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI의 일자리 침탈…게임사에 먼저 온 미래",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:52",
+   "url": "https://www.hankyung.com/article/2026121150981"
+  },
+  {
+   "id": "91a6422d8057",
+   "cat": "IT",
+   "tags": [],
+   "title": "'억대 연봉 부러웠는데'…신입은커녕 현직 개발자도 '멘붕'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:52",
+   "url": "https://www.hankyung.com/article/2026121151131"
+  },
+  {
    "id": "adc50ffab687",
    "cat": "IT",
    "tags": [],
@@ -145,6 +221,16 @@
    "src": "DART 공시",
    "date": "2026-12-11 17:49",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000658"
+  },
+  {
+   "id": "13396c07d61f",
+   "cat": "IT",
+   "tags": [],
+   "title": "이해진 \"네이버, 쿠팡을 이겨라\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:47",
+   "url": "https://www.hankyung.com/article/2026121150991"
   },
   {
    "id": "67ba912d9cfa",
@@ -233,6 +319,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901315"
   },
   {
+   "id": "ec836aaa8791",
+   "cat": "IT",
+   "tags": [],
+   "title": "[단독] 카카오 자율주행 트럭, 내년 제주서 달린다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:41",
+   "url": "https://www.hankyung.com/article/2026121150841"
+  },
+  {
    "id": "5e27ba4e7fd2",
    "cat": "공시",
    "tags": [
@@ -309,6 +405,28 @@
    "url": "https://www.hankyung.com/article/2026121150731"
   },
   {
+   "id": "8ac24e0ec66b",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "딥시크 \"몸값 332조원 목표\"…中 사상 최대 IPO 막 올라",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:39",
+   "url": "https://www.hankyung.com/article/2026121150881"
+  },
+  {
+   "id": "80186184f3f0",
+   "cat": "IT",
+   "tags": [],
+   "title": "IBM, 양자컴 수익 자신감…\"10년 내 매출 300억弗\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:39",
+   "url": "https://www.hankyung.com/article/2026121150861"
+  },
+  {
    "id": "8086bc0dd3e0",
    "cat": "IT",
    "tags": [
@@ -339,6 +457,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 17:38",
    "url": "https://www.hankyung.com/article/2026121150751"
+  },
+  {
+   "id": "2775f2925550",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI직원이 업무 척척…한컴 '노마디안' 공개",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:38",
+   "url": "https://www.hankyung.com/article/2026121150851"
+  },
+  {
+   "id": "d8cf403e19bf",
+   "cat": "IT",
+   "tags": [],
+   "title": "LGU+, 연말 멤버십 이벤트…스벅 커피 쿠폰 받아볼까",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:38",
+   "url": "https://www.hankyung.com/article/2026121150871"
   },
   {
    "id": "6013d4193a5a",
@@ -1447,6 +1585,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 16:26",
    "url": "https://zdnet.co.kr/view/?no=20261211162640"
+  },
+  {
+   "id": "fc328e3234ca",
+   "cat": "일반",
+   "tags": [],
+   "title": "“국민 70%, 법정 정년 65세 연장 찬성”…20대도 67% 지지",
+   "desc": "현재 60세인 법정 정년을 65세로 연장하는 방안에 국민 10명 중 7명이 찬성한다는 여론조사 결과가 나왔다. 청년층에서도 찬성 여론이 높아 정년 연장 논의에 힘이 실릴지 주목된다. 한국갤럽이 지난 8~10일 전국…",
+   "src": "전자신문",
+   "date": "2026-12-11 16:25",
+   "url": "https://www.etnews.com/20261211000332"
   },
   {
    "id": "ffcd8ce3afc4",
@@ -42481,154 +42629,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-06 17:30",
    "url": "https://www.hankyung.com/article/2026120623301"
-  },
-  {
-   "id": "1086dc81e6c2",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "환율·채권, 연말까지 원화강세 지속 가능성",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 17:27",
-   "url": "https://www.hankyung.com/article/2026120623291"
-  },
-  {
-   "id": "3b561c32d0c0",
-   "cat": "증권",
-   "tags": [],
-   "title": "뉴욕·상하이 증시…올 마지막 FOMC, 점도표에 쏠린 눈",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 17:27",
-   "url": "https://www.hankyung.com/article/2026120623321"
-  },
-  {
-   "id": "7819a9d3b232",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"질문하고 답 찾는 과정이 배움의 본질\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-06 17:26",
-   "url": "https://www.hankyung.com/article/2026120623251"
-  },
-  {
-   "id": "58c38d6e7ffb",
-   "cat": "사회",
-   "tags": [],
-   "title": "'취업률 전국 1위' 한기대…\"한학기는 기업 실전 훈련\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-06 17:25",
-   "url": "https://www.hankyung.com/article/2026120623241"
-  },
-  {
-   "id": "bb5a04f8e6d7",
-   "cat": "사회",
-   "tags": [],
-   "title": "작년 대학 신입생 중 삼수 이상 '장수생' 10년 만에 최다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-06 17:25",
-   "url": "https://www.hankyung.com/article/2026120623261"
-  },
-  {
-   "id": "b4e359f24831",
-   "cat": "IT",
-   "tags": [],
-   "title": "이제 난제는 AI의 몫…인간은 증명 파헤치는 '수학 고고학자' 된다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-06 17:22",
-   "url": "https://www.hankyung.com/article/2026120623081"
-  },
-  {
-   "id": "063dcc59597d",
-   "cat": "IT",
-   "tags": [],
-   "title": "수학, 두뇌싸움 아닌 '자본싸움'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-06 17:20",
-   "url": "https://www.hankyung.com/article/2026120623071"
-  },
-  {
-   "id": "9fecb1064be8",
-   "cat": "국제",
-   "tags": [],
-   "title": "정치자금으로 '메이크업' 비용 7000만원…다카이치 \"화장 못한단 지적\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-06 17:17",
-   "url": "https://www.hankyung.com/article/2026120622847"
-  },
-  {
-   "id": "1e4c3c204baa",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中 과잉생산 막으려다 동맹국 때려…美서도 301조 관세 비판 잇따라 - 파이낸셜뉴스",
-   "desc": "中 과잉생산 막으려다 동맹국 때려…美서도 301조 관세 비판 잇따라 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 17:16",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYOG00Z2ZDTG9lT3BaUXZFSDg4VTlPbVBIQXRoUS01UnJfLXNDZGFJRm9FU2daRUlTNmkwQ3duZnBPSVNrWHpzWFRSd1Z3NmFhbGJyMUluUGZzQQ?oc=5"
-  },
-  {
-   "id": "99d88953e72b",
-   "cat": "국제",
-   "tags": [],
-   "title": "美 백악관 새 대변인에 마이크 왈츠 주 유엔대사",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-06 17:13",
-   "url": "https://www.hankyung.com/article/2026120622941"
-  },
-  {
-   "id": "e65eed49b1c3",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[이슈] SK하닉, 美뉴욕주 낸드공장 건설 철회…뉴욕주지사 \"트럼프 때문\", 트럼프 \"300%관세\" 으름장 - 폴리뉴스 Polinews",
-   "desc": "[이슈] SK하닉, 美뉴욕주 낸드공장 건설 철회…뉴욕주지사 \"트럼프 때문\", 트럼프 \"300%관세\" 으름장 폴리뉴스 Polinews",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 17:12",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JMmlybThjUnFVLVVyeHdYZ1doWlpTOTZwazBNRGxXeWNzOFpDVU9MLXd2WWRFWF93VHdtN1RraFNKQ1BKV1ZocUpxZEJiR2MxRTFKSHZfNWRXM0FLOFFrRkhzUFZaVk5QT2VLOWFB?oc=5"
-  },
-  {
-   "id": "4e4b5d6a1522",
-   "cat": "IT",
-   "tags": [],
-   "title": "CCTV+, 제14회 글로벌 영상 미디어 포럼, 중국 중부 창사에서 개막",
-   "desc": "[지디넷코리아]창사, 중국, 2026년 12월 6일 /PRNewswire/ -- 제14회 글로벌 영상 미디어 포럼(Global Video Media Forum, VMF)이 토요일 중국 중부 후난성 창사에서 개막하면서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 17:10",
-   "url": "https://zdnet.co.kr/view/?no=20261206171004"
-  },
-  {
-   "id": "76ee63f7ab09",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[이슈&경제] 미국 중간선거에서 민주당이 승리했어도 트럼프의 통상정책을 견제하지는 못한다 - 경기일보",
-   "desc": "[이슈&경제] 미국 중간선거에서 민주당이 승리했어도 트럼프의 통상정책을 견제하지는 못한다 경기일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-06 17:03",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9USnVGN3IySTVOWmFxa1JaakJuSkdKOGRwZ1hOZUdMZmNjWjNfSlNLNVhhSUktYWNrWW9kejZ0d2ZrYUEyUU9CbWc1LVpNUHhPMXZDelVXbzZVanc?oc=5"
-  },
-  {
-   "id": "733bd80d1d6d",
-   "cat": "일반",
-   "tags": [],
-   "title": "[영풍·MBK-고려아연 경영권분쟁 새국면]주총 직전 지분 샀다…영풍·MBK, 이사회 정상화 '반격'",
-   "desc": "2년 넘게 이어진 영풍·MBK파트너스와 고려아연의 경영권 분쟁이 새 국면을 맞았다. 법원이 고려아연의 경영권 방어를 위한 영풍 의결권 제한에 제동을 걸면서다. 그간 의결권 행사에 제약을 받았던 영풍·MBK는 법원 판…",
-   "src": "전자신문",
-   "date": "2026-12-06 17:00",
-   "url": "https://www.etnews.com/20261204000235"
   }
  ]
 }

@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 6913,
+ "count": 6927,
  "items": [
+  {
+   "id": "e020b237f697",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)TS트릴리온 - 최대주주인명목회사·조합등의최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 18:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901326"
+  },
+  {
+   "id": "fff4b81b0b3b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대우건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 18:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801339"
+  },
+  {
+   "id": "c226cdecd3d1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동성제약 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 18:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801376"
+  },
+  {
+   "id": "3ee3ec44d489",
+   "cat": "IT",
+   "tags": [],
+   "title": "국제 촉각기술 학술대회…KAIST, 7개 부문 수상",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 18:08",
+   "url": "https://www.hankyung.com/article/2026121151801"
+  },
   {
    "id": "c615a3d16918",
    "cat": "IT",
@@ -125,6 +171,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261211175248"
   },
   {
+   "id": "a1c5ac50d58d",
+   "cat": "업무",
+   "tags": [],
+   "title": "검색 시대는 갔다…이해진이 꺼낸 '물류·AI팩토리' 카드",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:52",
+   "url": "https://www.hankyung.com/article/2026121151521"
+  },
+  {
+   "id": "0aac6657aac5",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI의 일자리 침탈…게임사에 먼저 온 미래",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:52",
+   "url": "https://www.hankyung.com/article/2026121150981"
+  },
+  {
+   "id": "91a6422d8057",
+   "cat": "IT",
+   "tags": [],
+   "title": "'억대 연봉 부러웠는데'…신입은커녕 현직 개발자도 '멘붕'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:52",
+   "url": "https://www.hankyung.com/article/2026121151131"
+  },
+  {
    "id": "adc50ffab687",
    "cat": "IT",
    "tags": [],
@@ -145,6 +221,16 @@
    "src": "DART 공시",
    "date": "2026-12-11 17:49",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000658"
+  },
+  {
+   "id": "13396c07d61f",
+   "cat": "IT",
+   "tags": [],
+   "title": "이해진 \"네이버, 쿠팡을 이겨라\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:47",
+   "url": "https://www.hankyung.com/article/2026121150991"
   },
   {
    "id": "67ba912d9cfa",
@@ -233,6 +319,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901315"
   },
   {
+   "id": "ec836aaa8791",
+   "cat": "IT",
+   "tags": [],
+   "title": "[단독] 카카오 자율주행 트럭, 내년 제주서 달린다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:41",
+   "url": "https://www.hankyung.com/article/2026121150841"
+  },
+  {
    "id": "5e27ba4e7fd2",
    "cat": "공시",
    "tags": [
@@ -309,6 +405,28 @@
    "url": "https://www.hankyung.com/article/2026121150731"
   },
   {
+   "id": "8ac24e0ec66b",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "딥시크 \"몸값 332조원 목표\"…中 사상 최대 IPO 막 올라",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:39",
+   "url": "https://www.hankyung.com/article/2026121150881"
+  },
+  {
+   "id": "80186184f3f0",
+   "cat": "IT",
+   "tags": [],
+   "title": "IBM, 양자컴 수익 자신감…\"10년 내 매출 300억弗\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:39",
+   "url": "https://www.hankyung.com/article/2026121150861"
+  },
+  {
    "id": "8086bc0dd3e0",
    "cat": "IT",
    "tags": [
@@ -339,6 +457,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 17:38",
    "url": "https://www.hankyung.com/article/2026121150751"
+  },
+  {
+   "id": "2775f2925550",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI직원이 업무 척척…한컴 '노마디안' 공개",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:38",
+   "url": "https://www.hankyung.com/article/2026121150851"
+  },
+  {
+   "id": "d8cf403e19bf",
+   "cat": "IT",
+   "tags": [],
+   "title": "LGU+, 연말 멤버십 이벤트…스벅 커피 쿠폰 받아볼까",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 17:38",
+   "url": "https://www.hankyung.com/article/2026121150871"
   },
   {
    "id": "6013d4193a5a",
@@ -1447,6 +1585,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 16:26",
    "url": "https://zdnet.co.kr/view/?no=20261211162640"
+  },
+  {
+   "id": "fc328e3234ca",
+   "cat": "일반",
+   "tags": [],
+   "title": "“국민 70%, 법정 정년 65세 연장 찬성”…20대도 67% 지지",
+   "desc": "현재 60세인 법정 정년을 65세로 연장하는 방안에 국민 10명 중 7명이 찬성한다는 여론조사 결과가 나왔다. 청년층에서도 찬성 여론이 높아 정년 연장 논의에 힘이 실릴지 주목된다. 한국갤럽이 지난 8~10일 전국…",
+   "src": "전자신문",
+   "date": "2026-12-11 16:25",
+   "url": "https://www.etnews.com/20261211000332"
   },
   {
    "id": "ffcd8ce3afc4",
