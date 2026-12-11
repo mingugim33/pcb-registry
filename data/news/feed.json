@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-11 13:00",
+ "updated": "2026-12-11 13:15",
  "count": 4000,
  "items": [
+  {
+   "id": "22ce8cc3d225",
+   "cat": "업무",
+   "tags": [],
+   "title": "거래소, 파두 상장 전 '두 달 매출 1600만원' 자료 받았었다",
+   "desc": "한국거래소가 파두 상장 두 달여 전에 파두의 두 달 매출이 1600만원이라는 자료를 받았던 것으로 확인됐다. 거래소는 그 뒤 파두의 그해 예상 매출을 1150억원으로 적어 상장위원회에 보고했다.당시 파두 상장 심사를…",
+   "src": "디일렉",
+   "date": "2026-12-11 13:11",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66705"
+  },
   {
    "id": "fbbf820ab49c",
    "cat": "업무",
@@ -21,6 +31,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 12:47",
    "url": "https://zdnet.co.kr/view/?no=20261211124443"
+  },
+  {
+   "id": "d29b07f5dbf7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 국방수권법 절차 표결 부결…대중 반도체 통제 3법 연내 입법 불투명",
+   "desc": "미국 국방수권법(NDAA)이 하원 본회의 심의를 위한 절차 표결에서 부결됐다. 법안 자체에 대한 최종 표결은 아니다. NDAA에 담긴 대중국 반도체 수출통제 강화 조항 등의 연내 입법 여부도 불투명해졌다. 10일(현…",
+   "src": "전자신문",
+   "date": "2026-12-11 12:42",
+   "url": "https://www.etnews.com/20261211000183"
   },
   {
    "id": "7c220451982f",
@@ -3207,6 +3229,18 @@
    "src": "전자신문",
    "date": "2026-12-10 22:30",
    "url": "https://www.etnews.com/20261209000377"
+  },
+  {
+   "id": "48edce146e74",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "07화 현대차 분기 이익의 관세 외 변수 - 브런치",
+   "desc": "07화 현대차 분기 이익의 관세 외 변수 브런치",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 22:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QZVlqVFpyMWxKeENISnNtb18yWDFuSEs3ajNaeGVNVlRfLXRwREI4UVhzWXJNbnYwZXFEV2lvNThURkJEdnpOcjF1c3VoZw?oc=5"
   },
   {
    "id": "72710a15f967",
@@ -42515,38 +42549,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-05 14:36",
    "url": "https://www.hankyung.com/article/2026120512827"
-  },
-  {
-   "id": "985053451898",
-   "cat": "사회",
-   "tags": [],
-   "title": "전국 음주운전 일제 단속서 646건 적발…면허취소 382건",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-05 14:35",
-   "url": "https://www.hankyung.com/article/2026120512847"
-  },
-  {
-   "id": "5649d69c46b3",
-   "cat": "일반",
-   "tags": [],
-   "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
-   "desc": "삼성전자가 미국 데이터센터 냉각시스템 기업 모덱서스 솔루션스 인수를 위한 막바지 협상을 벌이고 있다. 거래가 성사되면 2017년 하만(80억달러) 인수를 넘어 삼성전자 역대 최대 규모 인수합병(M&A)이 될 전망이다…",
-   "src": "전자신문",
-   "date": "2026-12-05 14:34",
-   "url": "https://www.etnews.com/20261205000074"
-  },
-  {
-   "id": "0f99e3619c66",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 한·일 등 거론 \"美에 공장 안지으면 최대 300% 관세 부과\" - 뉴스1",
-   "desc": "트럼프, 한·일 등 거론 \"美에 공장 안지으면 최대 300% 관세 부과\" 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:33",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OYjFVa1ZMaFNZLWFqaEF0UXRkdVlabG0zcWdYWlVKRFliR1lPOFVzSzlXY1h5NWxpUHlkNUItMkxBQUZHV1hyRDAwRExyZDBYWDNpSW1hdkk?oc=5"
   }
  ]
 }
