@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-11 10:00",
+ "updated": "2026-12-11 10:15",
  "count": 4000,
  "items": [
+  {
+   "id": "ed97c21e9e6a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)다스코 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 10:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800170"
+  },
+  {
+   "id": "7ab2f6e3862e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KC그린홀딩스 - [기재정정]주요사항보고서(채권은행등의관리절차개시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 10:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000081"
+  },
+  {
+   "id": "55ea84f867fa",
+   "cat": "국제",
+   "tags": [],
+   "title": "中외교부장 \"상호 의존은 위협이 아니다\"…프랑스산 수입 확대 의향",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 10:00",
+   "url": "https://www.hankyung.com/article/2026121138037"
+  },
   {
    "id": "3e47fdfa403d",
    "cat": "IT",
@@ -55,6 +89,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261211093010"
   },
   {
+   "id": "462f42a79ccf",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "골프티켓 플랫폼 '유니틱스', 초록우산에 558만원 기부",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-11 09:43",
+   "url": "https://www.hankyung.com/article/202612113776i"
+  },
+  {
    "id": "88fb312fe215",
    "cat": "IT",
    "tags": [],
@@ -73,6 +117,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 09:41",
    "url": "https://www.hankyung.com/article/202612113709H"
+  },
+  {
+   "id": "6e06aa20f03b",
+   "cat": "증권",
+   "tags": [],
+   "title": "[개장시황] 코스피, 4% 하락에 매도 사이드카…SK하이닉스 6%대 밀려",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:41",
+   "url": "https://www.hankyung.com/article/202612113605i"
+  },
+  {
+   "id": "1f4890afe0b6",
+   "cat": "증권",
+   "tags": [],
+   "title": "엔비디아 경고 현실로?…잘나가던 종목 줄줄이 '날벼락'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:40",
+   "url": "https://www.hankyung.com/article/2026121137566"
   },
   {
    "id": "4c13e7c36d77",
@@ -197,14 +261,49 @@
    "url": "https://zdnet.co.kr/view/?no=20261211090758"
   },
   {
+   "id": "c5113930b7ad",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전닉스만 당한 게 아니다…주가 '와르르' 개미 피마른다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:22",
+   "url": "https://www.hankyung.com/article/2026121136846"
+  },
+  {
    "id": "1b829e4b51d9",
    "cat": "국제",
    "tags": [],
-   "title": "'집 보러 오는 사람이 없어요'…7% 이자에 질린 미국인 결국",
+   "title": "'집 보러 오는 사람이 없어요'…7% 이자에 질린 미국인들 결국",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-11 09:16",
    "url": "https://www.hankyung.com/article/202612113576i"
+  },
+  {
+   "id": "49ba0c478d79",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 4%대 급락해 5100선으로 밀려…삼전닉스 5~6%대↓",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:16",
+   "url": "https://www.hankyung.com/article/2026121135556"
+  },
+  {
+   "id": "397e5a4b00d3",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주",
+    "신생·주목"
+   ],
+   "title": "'보안 새내기주' 엔키화이트햇, 상장 첫날 184% 급등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:13",
+   "url": "https://www.hankyung.com/article/2026121136336"
   },
   {
    "id": "2698deff8079",
@@ -251,6 +350,18 @@
    "url": "https://www.hankyung.com/article/202612113590i"
   },
   {
+   "id": "8735e82db175",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 코스피 급락에 매도 사이드카 발동",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:09",
+   "url": "https://www.hankyung.com/article/2026121136266"
+  },
+  {
    "id": "9caf8d6bd2d4",
    "cat": "국제",
    "tags": [],
@@ -259,6 +370,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-11 09:08",
    "url": "https://www.hankyung.com/article/2026121135547"
+  },
+  {
+   "id": "e034c555e664",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마켓라이브] 12월 11일 증시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:08",
+   "url": "https://www.hankyung.com/article/202612103040i"
   },
   {
    "id": "9a917a949565",
@@ -309,6 +430,18 @@
    "src": "디일렉",
    "date": "2026-12-11 09:04",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66671"
+  },
+  {
+   "id": "662950daf1c5",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 코스피, 美 증시 급락에 3.95% 하락 출발",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:03",
+   "url": "https://www.hankyung.com/article/2026121135756"
   },
   {
    "id": "2db17590c2eb",
@@ -1672,8 +1805,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로 - 한국경제",
-   "desc": "美물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로 한국경제",
+   "title": "美 물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로 - 한국경제",
+   "desc": "美 물가 끌어올리는 주범 바뀌었다…관세에서 AI·에너지로 한국경제",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 23:29",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84d2Z5Z1JuSE1UM2FqNnhIaEQ4NTJTcTcyNEloTWtMeGY2Y3lGekJBazlhNVJ5clVqd2tzVTE1ZXNsdzBkc252MGptZjVLQlViOWxtYkM4b0w3dw?oc=5"
@@ -42536,130 +42669,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-05 10:34",
    "url": "https://zdnet.co.kr/view/?no=20261205103443"
-  },
-  {
-   "id": "342ff05c8f51",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[동북아 정세 브리핑] 中군용기 15대 대만해협 중간선 넘어·한일 정상회담 추진·유럽 정상급 인사 잇단 방중·미중 반도체 수출통제 공방 - kor.theasian.asia",
-   "desc": "[동북아 정세 브리핑] 中군용기 15대 대만해협 중간선 넘어·한일 정상회담 추진·유럽 정상급 인사 잇단 방중·미중 반도체 수출통제 공방 kor.theasian.asia",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 10:30",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZ2RaWWh4V0thR1BHMWFiSGhhNG81b2VqOGhrNElERG9RS3FqUmFfUXdGNmxXTHREUkR6UEwyTlZjR2Y3UGNycTBYQjQ5MmRTRFNJ?oc=5"
-  },
-  {
-   "id": "cf0940c09af7",
-   "cat": "사회",
-   "tags": [],
-   "title": "원광보건대 빠지고 연세대 입학연도 틀리고…한준호 중수청 고발",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-05 10:29",
-   "url": "https://www.hankyung.com/article/2026120511617"
-  },
-  {
-   "id": "1e294b78fcde",
-   "cat": "IT",
-   "tags": [],
-   "title": "[최경진 未來法道] 피클이 쏘아올린 질문...AI를 무엇으로 믿을까",
-   "desc": "[지디넷코리아]출시 한 달 남짓 만에 40만 명이 일을 맡겼다. 식당 예약 전화도, 쇼핑몰 결제도 이제 사람이 직접 하지 않아도 된다. AI 에이전트 '피클' 이야기다. 열풍만큼 반작용도 빨랐다. AI 비서의 전화는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 10:25",
-   "url": "https://zdnet.co.kr/view/?no=20261205102539"
-  },
-  {
-   "id": "3cdc525922a8",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"한국보다 싸다\" 日까지 몰려가더니…'스시자로' 제동 걸리나",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-05 10:23",
-   "url": "https://www.hankyung.com/article/2026120511547"
-  },
-  {
-   "id": "2d55f7379489",
-   "cat": "IT",
-   "tags": [],
-   "title": "성인 특별관에 신작 '오즈'…위메이드커넥트, AGF서 서브컬처 3종 선봬",
-   "desc": "[지디넷코리아]위메이드커넥트가 'AGF 2026'에서 서브컬처 팬들과 만났다. 기존 서비스 작품부터 미출시 신작까지 총 3종을 출품하고 각 게임의 특색을 살린 체험형 콘텐츠와 굿즈를 선보였다.이달 4일 경기 고양시…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 10:21",
-   "url": "https://zdnet.co.kr/view/?no=20261204171207"
-  },
-  {
-   "id": "49874d962e5f",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "美 하원 정보위 \"젠슨 황, 10일 비공개 청문회 출석\"",
-   "desc": "[지디넷코리아]최근 미국 상·하원 청문회에 출석한 젠슨 황 엔비디아 CEO가 다음 주 하원 정보위원회 청문회에도 다시 출석한다. 4일(현지시간) 미국 하원 정보위원회는 젠슨 황 엔비디아 CEO가 비공개 청문회에 참석…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 10:10",
-   "url": "https://zdnet.co.kr/view/?no=20261205090858"
-  },
-  {
-   "id": "9ffa0ab86260",
-   "cat": "IT",
-   "tags": [],
-   "title": "청년 과학기술 인재, 산업 전환의 원동력으로 부상",
-   "desc": "[지디넷코리아]난징, 중국 2026년 12월 5일 /PRNewswire/ -- 노벨상 수상자 2명이 난징 장베이신구에서 열린 청년과학자포럼(난징)(Young Scientists Forum (Nanjing)) 개막식에…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 10:10",
-   "url": "https://zdnet.co.kr/view/?no=20261205101003"
-  },
-  {
-   "id": "0bf33a9feaf9",
-   "cat": "국제",
-   "tags": [],
-   "title": "도쿄 여대생 사망 반중 시위에…中 \"비열한 정치 수법\" [도쿄나우]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-05 10:09",
-   "url": "https://www.hankyung.com/article/202612051129i"
-  },
-  {
-   "id": "59f1ad450246",
-   "cat": "IT",
-   "tags": [],
-   "title": "RE100 산단, 전력만 바꿔서는 부족...탄소 데이터 요건 담아야",
-   "desc": "[지디넷코리아]정부가 국정과제로 내건 RE100(Renewable Electricity 100%) 산업단지가 구체화하고 있다. 관련 특별법안들은 국회에 발의돼 병합 심사 단계에 있다. 재생에너지가 풍부한 지역에 전력…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 10:08",
-   "url": "https://zdnet.co.kr/view/?no=20261205100616"
-  },
-  {
-   "id": "c606cfe9bfab",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"여성이면 누구든…\" 19세 대학생 숨지게 한 유학생 진술",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-05 10:08",
-   "url": "https://www.hankyung.com/article/2026120511317"
-  },
-  {
-   "id": "785bd94d9a55",
-   "cat": "업무",
-   "tags": [],
-   "title": "에스피지, 美 빅테크 3사에 휴머노이드 액추에이터 샘플 공급",
-   "desc": "[지디넷코리아]정밀 제어용 모터 및 감속기 전문기업 에스피지가 북미 빅테크 기업 3곳에 휴머노이드 로봇용 액추에이터 샘플을 공급하며 글로벌 공급망 진입을 모색하고 있다. 최근 인천 남동구 에스피지 본사에서 만난 여영…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 10:00",
-   "url": "https://zdnet.co.kr/view/?no=20261204160349"
-  },
-  {
-   "id": "a1d6da2dddf4",
-   "cat": "일반",
-   "tags": [],
-   "title": "[세종만사]너도나도 '역대 최대'…세종 관가의 연말 성적표",
-   "desc": "○…너도나도 '역대 최대'…세종 관가의 연말 성적표 825조원 규모의 내년도 국가 예산이 국회 문턱을 넘으면서 세종 관가에 '역대 최대'라는 수식어가 넘쳐나. 흥미로운 것은 부처마다 자랑하는 성적표가 제각각이라는 점…",
-   "src": "전자신문",
-   "date": "2026-12-05 10:00",
-   "url": "https://www.etnews.com/20261204000164"
   }
  ]
 }

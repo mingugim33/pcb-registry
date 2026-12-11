@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 6442,
+ "count": 6454,
  "items": [
+  {
+   "id": "ed97c21e9e6a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)다스코 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 10:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800170"
+  },
+  {
+   "id": "7ab2f6e3862e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KC그린홀딩스 - [기재정정]주요사항보고서(채권은행등의관리절차개시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 10:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000081"
+  },
+  {
+   "id": "55ea84f867fa",
+   "cat": "국제",
+   "tags": [],
+   "title": "中외교부장 \"상호 의존은 위협이 아니다\"…프랑스산 수입 확대 의향",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 10:00",
+   "url": "https://www.hankyung.com/article/2026121138037"
+  },
   {
    "id": "3e47fdfa403d",
    "cat": "IT",
@@ -55,6 +89,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261211093010"
   },
   {
+   "id": "462f42a79ccf",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "골프티켓 플랫폼 '유니틱스', 초록우산에 558만원 기부",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-11 09:43",
+   "url": "https://www.hankyung.com/article/202612113776i"
+  },
+  {
    "id": "88fb312fe215",
    "cat": "IT",
    "tags": [],
@@ -73,6 +117,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 09:41",
    "url": "https://www.hankyung.com/article/202612113709H"
+  },
+  {
+   "id": "6e06aa20f03b",
+   "cat": "증권",
+   "tags": [],
+   "title": "[개장시황] 코스피, 4% 하락에 매도 사이드카…SK하이닉스 6%대 밀려",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:41",
+   "url": "https://www.hankyung.com/article/202612113605i"
+  },
+  {
+   "id": "1f4890afe0b6",
+   "cat": "증권",
+   "tags": [],
+   "title": "엔비디아 경고 현실로?…잘나가던 종목 줄줄이 '날벼락'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:40",
+   "url": "https://www.hankyung.com/article/2026121137566"
   },
   {
    "id": "4c13e7c36d77",
@@ -197,6 +261,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261211090758"
   },
   {
+   "id": "c5113930b7ad",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전닉스만 당한 게 아니다…주가 '와르르' 개미 피마른다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:22",
+   "url": "https://www.hankyung.com/article/2026121136846"
+  },
+  {
    "id": "1b829e4b51d9",
    "cat": "국제",
    "tags": [],
@@ -205,6 +279,31 @@
    "src": "한국경제 국제",
    "date": "2026-12-11 09:16",
    "url": "https://www.hankyung.com/article/202612113576i"
+  },
+  {
+   "id": "49ba0c478d79",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 4%대 급락해 5100선으로 밀려…삼전닉스 5~6%대↓",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:16",
+   "url": "https://www.hankyung.com/article/2026121135556"
+  },
+  {
+   "id": "397e5a4b00d3",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주",
+    "신생·주목"
+   ],
+   "title": "'보안 새내기주' 엔키화이트햇, 상장 첫날 184% 급등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:13",
+   "url": "https://www.hankyung.com/article/2026121136336"
   },
   {
    "id": "2698deff8079",
@@ -251,6 +350,18 @@
    "url": "https://www.hankyung.com/article/202612113590i"
   },
   {
+   "id": "8735e82db175",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 코스피 급락에 매도 사이드카 발동",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:09",
+   "url": "https://www.hankyung.com/article/2026121136266"
+  },
+  {
    "id": "9caf8d6bd2d4",
    "cat": "국제",
    "tags": [],
@@ -259,6 +370,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-11 09:08",
    "url": "https://www.hankyung.com/article/2026121135547"
+  },
+  {
+   "id": "e034c555e664",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마켓라이브] 12월 11일 증시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:08",
+   "url": "https://www.hankyung.com/article/202612103040i"
   },
   {
    "id": "9a917a949565",
@@ -309,6 +430,18 @@
    "src": "디일렉",
    "date": "2026-12-11 09:04",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66671"
+  },
+  {
+   "id": "662950daf1c5",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 코스피, 美 증시 급락에 3.95% 하락 출발",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 09:03",
+   "url": "https://www.hankyung.com/article/2026121135756"
   },
   {
    "id": "2db17590c2eb",
