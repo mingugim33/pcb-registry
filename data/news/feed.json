@@ -1,7 +1,93 @@
 {
- "updated": "2026-12-11 16:00",
+ "updated": "2026-12-11 16:15",
  "count": 4000,
  "items": [
+  {
+   "id": "55b35374bc39",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)에넥스 - [기재정정]투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800834"
+  },
+  {
+   "id": "1957be8f392c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)PS일렉트로닉스 - 주요사항보고서(전환주식매수선택권행사자지정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000495"
+  },
+  {
+   "id": "041852bb9a08",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이녹스 - 타법인주식및출자증권취득결정 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900847"
+  },
+  {
+   "id": "315c8745987e",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)이녹스첨단소재 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900861"
+  },
+  {
+   "id": "2c49496ca4b3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)바이브컴퍼니 - 투자판단관련주요경영사항 (경영지배인 선임의 건)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900815"
+  },
+  {
+   "id": "73c796d0a3d9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)큐리언트 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000450"
+  },
+  {
+   "id": "ce5c2b0636e3",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)이녹스첨단소재 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900777"
+  },
   {
    "id": "5b8ff44287f2",
    "cat": "IT",
@@ -357,6 +443,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 15:30",
    "url": "https://www.hankyung.com/article/2026121147057"
+  },
+  {
+   "id": "a15fd2fe0026",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"진짜 저 맞아요?\"…김종국도 놀란 정부의 '특별한 러브콜'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 15:27",
+   "url": "https://www.hankyung.com/article/202612114682g"
   },
   {
    "id": "772da697478d",
@@ -1025,6 +1121,18 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYnBtMXY2SnlGb2FiWHJhS2N2SnFBZEtkd05lbk1kY2dzT0RzNnljZVZvZEZVdGh2X19MZ1RMcTBLaG5Zb09NSU9kQlFlREhhMFZ5Y1ZNejlrclRUeG1xQzdrYw?oc=5"
   },
   {
+   "id": "a60d6a0a8255",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 - 더구루",
+   "desc": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oYmNmSTNRSUVQRVFPTHZNSmw2bTdoTDV2SUFzY3lTTUpJS1M1ck1VWWxham5kQVJCdko2WEhuRlEwVHM4Z3dWd2N2N1BVS3N3V2dwdGoySHNrUG1vWDBzWS1IbHJLUQ?oc=5"
+  },
+  {
    "id": "89de086ca87f",
    "cat": "IT",
    "tags": [],
@@ -1083,6 +1191,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 14:20",
    "url": "https://www.hankyung.com/article/2026121143867"
+  },
+  {
+   "id": "ca6f52de21f5",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 중국 수출통제 위반 조사로 재무 리스크 확대 - Traders Union",
+   "desc": "엔비디아, 중국 수출통제 위반 조사로 재무 리스크 확대 Traders Union",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 14:19",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXFHZGhHak5zTjd2ZThmRG5FYzBiZG40bmppTjRoNXZWdlpRVkxrTkNON1Q2bm1iMDFpZEd1Yk1GV3lERl9yUGprcWxjSjY5VXNqU3VieHBUQVZsd0tzM1phVDE0a3pyaVBaRm40N3lWTXQ3dUJveThtdnF5QU1vRkFjS3lhV1JVS19YMVRicTVUaUJSWWJKODRwU0dvU08xdGsxN244S203UlN2SXJfQzhYRQ?oc=5"
   },
   {
    "id": "730efe78ccf1",
@@ -7642,6 +7762,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 16:19",
    "url": "https://www.hankyung.com/article/202612102271i"
+  },
+  {
+   "id": "8cc551f53c22",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 '관세유예' 당일 반도체 3배 ETF 베팅한 FBI국장…내부거래 의혹 - 뉴스1",
+   "desc": "트럼프 '관세유예' 당일 반도체 3배 ETF 베팅한 FBI국장…내부거래 의혹 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 16:19",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yOXg5U0JSeGhsX0VybnRFd1ZlQjRqUGE0ZmtFYzZQZ0RCTGdzdS1renc3RDFkWDFYMllaUkNtN2JibFl4SXhrRG4xSWJvZkFjMFVUWmN3ZEM?oc=5"
   },
   {
    "id": "b9d35aca261e",
@@ -42405,123 +42537,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-06 09:51",
    "url": "https://www.hankyung.com/article/2026120617767"
-  },
-  {
-   "id": "683776eac035",
-   "cat": "IT",
-   "tags": [],
-   "title": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려",
-   "desc": "[지디넷코리아]호주 최대 슈퍼마켓 운영업체 울워스가 약 1400만명의 고객 정보가 담긴 데이터베이스를 해킹당했다. 호주 전체 인구의 절반에 해당하는 규모다.4일(현지시간) 블룸버그 통신에 따르면 울워스는 해커들이 고…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 09:42",
-   "url": "https://zdnet.co.kr/view/?no=20261206084636"
-  },
-  {
-   "id": "620a04b8a98a",
-   "cat": "IT",
-   "tags": [],
-   "title": "[글로벌 줍줍] 몸 깨우고 마음 채우는 과학의 발견",
-   "desc": "[지디넷코리아]'글로벌 줍줍'은 정신없이 지나간 한 주, 쏟아지는 뉴스 속에서 놓치면 후회할 글로벌 테크·산업 이슈를 정리한 코너입니다. 일요일, 커피 한 잔과 함께 글로벌 소식을 쉽고 재미있게 만나보세요. 여러분의…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 09:35",
-   "url": "https://zdnet.co.kr/view/?no=20261206092156"
-  },
-  {
-   "id": "b2cdb3cabb29",
-   "cat": "경제",
-   "tags": [],
-   "title": "이자 쏠쏠하네…2억원 넣어도 고금리 주는 파킹통장",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 09:31",
-   "url": "https://www.hankyung.com/article/202612040537i"
-  },
-  {
-   "id": "9ec1264db5d3",
-   "cat": "IT",
-   "tags": [],
-   "title": "넥슨, 서브컬처 라인업 넓힌다...아주르 프로밀리아에 파레이돌리아",
-   "desc": "[지디넷코리아]넥슨이 ‘아주르 프로밀리아’에 이어 ‘파레이돌리아’를 준비하며 서브컬처 게임 라인업을 넓히고 있다. 만쥬게임즈가 개발한 ‘아주르 프로밀리아’가 신비한 생명체와 함께 판타지 대륙을 탐험하는 게임이라면,…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 09:30",
-   "url": "https://zdnet.co.kr/view/?no=20261204234420"
-  },
-  {
-   "id": "13bf47277150",
-   "cat": "IT",
-   "tags": [],
-   "title": "앤트로픽·오픈AI, 양자내성암호 전환 내년 상반기로 앞당긴다",
-   "desc": "[지디넷코리아]앤트로픽과 오픈AI가 당초 수년 뒤로 잡았던 자체 시스템의 양자내성암호(PQC) 전환을 2027년 상반기까지 마치기로 했다. 핵심 시스템은 이보다 먼저 전환한다.두 회사는 5일 공동성명에서 미공개 인공…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 09:29",
-   "url": "https://zdnet.co.kr/view/?no=20261206092005"
-  },
-  {
-   "id": "9a700a361eb1",
-   "cat": "사회",
-   "tags": [],
-   "title": "취업 스펙 된 '이것'…정부 200억 들여 대학생 지원",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-06 09:28",
-   "url": "https://www.hankyung.com/article/2026120617647"
-  },
-  {
-   "id": "7befb2facd3d",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "한 달도 안 돼 100만개…CU ‘원이 도시락’ 매출 60억원",
-   "desc": "[지디넷코리아]CU가 걸그룹 리센느 멤버 원이와 협업한 도시락으로 출시 한 달도 되기 전에 매출 60억원을 달성했다. 두 상품이 나란히 도시락 판매량 상위에 오르면서 관련 상품 구매가 모바일 앱 이용으로도 이어지고…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 09:22",
-   "url": "https://zdnet.co.kr/view/?no=20261206090350"
-  },
-  {
-   "id": "fe602ad56850",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "美 하원 외교위·중국특위, 젠슨 황 증언 공개...\"트럼프와 페북 소통\"",
-   "desc": "[지디넷코리아]젠슨 황 엔비디아 CEO가 1일(현지시간) 미국 하원 외교위원회·중국공산당 특별위원회에 출석해 11시간동안 증언한 내용이 4일(현지시간) 저녁 공개됐다.두 위원회가 공동으로 공개한 녹취록은 총 253페…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 09:21",
-   "url": "https://zdnet.co.kr/view/?no=20261205224230"
-  },
-  {
-   "id": "cfe0aafddab3",
-   "cat": "IT",
-   "tags": [],
-   "title": "신한금융, ‘부장 AI 에이전트’로 현장 노하우 자산화…내년 계열사로 확대",
-   "desc": "[지디넷코리아]신한금융그룹이 숙련된 부서장의 판단 기준과 현장 노하우를 인공지능(AI) 에이전트에 이식하는 ‘부장 페르소나 에이전트’를 전 계열사로 넓힌다. 신한금융은 지난 4일 서울 중구 본사에서 임직원 약 150…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-06 09:14",
-   "url": "https://zdnet.co.kr/view/?no=20261206091408"
-  },
-  {
-   "id": "c2368274a5ab",
-   "cat": "경제",
-   "tags": [],
-   "title": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 09:10",
-   "url": "https://www.hankyung.com/article/2026120617177"
-  },
-  {
-   "id": "daecea95c6af",
-   "cat": "일반",
-   "tags": [
-    "거래량·특징주",
-    "신생·주목"
-   ],
-   "title": "\"주식·ETF로 돈 좀 만졌다\"…10억 부자 첫 50만명 넘어 \"금융자산 3436조\"",
-   "desc": "국내 부자 수가 사상 처음으로 50만명을 넘어 전체 인구의 1%를 돌파했다. 증시 강세에 힘입어 금융자산이 크게 불어난 가운데 부자들은 저축에서 투자로 자금을 옮기며 인공지능(AI)과 인간 전문가가 결합한 협업형 자…",
-   "src": "전자신문",
-   "date": "2026-12-06 09:10",
-   "url": "https://www.etnews.com/20261206000003"
   }
  ]
 }

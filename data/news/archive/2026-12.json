@@ -1,7 +1,93 @@
 {
  "month": "2026-12",
- "count": 6736,
+ "count": 6747,
  "items": [
+  {
+   "id": "55b35374bc39",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)에넥스 - [기재정정]투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800834"
+  },
+  {
+   "id": "1957be8f392c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)PS일렉트로닉스 - 주요사항보고서(전환주식매수선택권행사자지정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000495"
+  },
+  {
+   "id": "041852bb9a08",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이녹스 - 타법인주식및출자증권취득결정 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900847"
+  },
+  {
+   "id": "315c8745987e",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)이녹스첨단소재 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900861"
+  },
+  {
+   "id": "2c49496ca4b3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)바이브컴퍼니 - 투자판단관련주요경영사항 (경영지배인 선임의 건)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900815"
+  },
+  {
+   "id": "73c796d0a3d9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)큐리언트 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000450"
+  },
+  {
+   "id": "ce5c2b0636e3",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)이녹스첨단소재 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 16:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900777"
+  },
   {
    "id": "5b8ff44287f2",
    "cat": "IT",
@@ -357,6 +443,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 15:30",
    "url": "https://www.hankyung.com/article/2026121147057"
+  },
+  {
+   "id": "a15fd2fe0026",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"진짜 저 맞아요?\"…김종국도 놀란 정부의 '특별한 러브콜'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 15:27",
+   "url": "https://www.hankyung.com/article/202612114682g"
   },
   {
    "id": "772da697478d",
@@ -1025,6 +1121,18 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYnBtMXY2SnlGb2FiWHJhS2N2SnFBZEtkd05lbk1kY2dzT0RzNnljZVZvZEZVdGh2X19MZ1RMcTBLaG5Zb09NSU9kQlFlREhhMFZ5Y1ZNejlrclRUeG1xQzdrYw?oc=5"
   },
   {
+   "id": "a60d6a0a8255",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 - 더구루",
+   "desc": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oYmNmSTNRSUVQRVFPTHZNSmw2bTdoTDV2SUFzY3lTTUpJS1M1ck1VWWxham5kQVJCdko2WEhuRlEwVHM4Z3dWd2N2N1BVS3N3V2dwdGoySHNrUG1vWDBzWS1IbHJLUQ?oc=5"
+  },
+  {
    "id": "89de086ca87f",
    "cat": "IT",
    "tags": [],
@@ -1083,6 +1191,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 14:20",
    "url": "https://www.hankyung.com/article/2026121143867"
+  },
+  {
+   "id": "ca6f52de21f5",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 중국 수출통제 위반 조사로 재무 리스크 확대 - Traders Union",
+   "desc": "엔비디아, 중국 수출통제 위반 조사로 재무 리스크 확대 Traders Union",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 14:19",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXFHZGhHak5zTjd2ZThmRG5FYzBiZG40bmppTjRoNXZWdlpRVkxrTkNON1Q2bm1iMDFpZEd1Yk1GV3lERl9yUGprcWxjSjY5VXNqU3VieHBUQVZsd0tzM1phVDE0a3pyaVBaRm40N3lWTXQ3dUJveThtdnF5QU1vRkFjS3lhV1JVS19YMVRicTVUaUJSWWJKODRwU0dvU08xdGsxN244S203UlN2SXJfQzhYRQ?oc=5"
   },
   {
    "id": "730efe78ccf1",
@@ -7644,6 +7764,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 16:19",
    "url": "https://www.hankyung.com/article/202612102271i"
+  },
+  {
+   "id": "8cc551f53c22",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 '관세유예' 당일 반도체 3배 ETF 베팅한 FBI국장…내부거래 의혹 - 뉴스1",
+   "desc": "트럼프 '관세유예' 당일 반도체 3배 ETF 베팅한 FBI국장…내부거래 의혹 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 16:19",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yOXg5U0JSeGhsX0VybnRFd1ZlQjRqUGE0ZmtFYzZQZ0RCTGdzdS1renc3RDFkWDFYMllaUkNtN2JibFl4SXhrRG4xSWJvZkFjMFVUWmN3ZEM?oc=5"
   },
   {
    "id": "b9d35aca261e",
