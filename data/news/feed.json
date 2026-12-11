@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 03:00",
+ "updated": "2026-12-12 03:15",
  "count": 4000,
  "items": [
   {
@@ -424,6 +424,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 21:00",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiNURHVm1LNUtIZ3JMTDFZaThOSXpQTkV2TVBfYnhjbk5Nbl96cDNnRGJvQjRPZDNybWp1dFFDeXp6ekJUUlJoNFlkYw?oc=5"
+  },
+  {
+   "id": "096173221532",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 무역대표, 한국차 중국산 부품 사용 겨냥…표적 관세 필요성 강조 - 아주경제",
+   "desc": "美 무역대표, 한국차 중국산 부품 사용 겨냥…표적 관세 필요성 강조 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 20:58",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SWTRycG1DOUZRRFVSWmFwV3JvQlItazUtS3NWcXdHb2ZOUTlZOHBhZTFnRHVZWWw4SDZnVTlwdVNZcXVRSHhabG9DZVBpN0dRWkM3Q0xMRlRlUdIBWEFVX3lxTE14T0E4bFk5QmVYX3NkdXVJNzJ2ZkhqUkJFNE9FYmlOM3VjZnJLckhDZ1JrY0Qta2U3LW80NllOVVVTNHAxVVVQZFBoaXc5QmlVVHh1S1JqSDE?oc=5"
   },
   {
    "id": "db3bdf37a711",
@@ -979,7 +991,7 @@
    "id": "6bebc6c8ddb1",
    "cat": "경제",
    "tags": [],
-   "title": "12일부터 L당 휘발유 1724원·경유 1713원…60원씩 싸진다",
+   "title": "오늘부터 L당 휘발유 1724원·경유 1713원…60원씩 싸진다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-11 18:00",
@@ -1749,7 +1761,7 @@
    "id": "972d6ce255fb",
    "cat": "경제",
    "tags": [],
-   "title": "제대로 열 받은 지구 \"내년 역대 가장 덥다\"",
+   "title": "제대로 열 받은 지구…\"내년 역대 가장 덥다\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-11 17:33",
@@ -42632,16 +42644,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 06:34",
    "url": "https://www.hankyung.com/article/2026120727687"
-  },
-  {
-   "id": "9f08954a3b44",
-   "cat": "증권",
-   "tags": [],
-   "title": "목표주가 '177번' 칼질하더니…증권가 '매수' 추천한 종목 [한경우의 돈 되는 데이터]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 06:30",
-   "url": "https://www.hankyung.com/article/2026120621856"
   }
  ]
 }
