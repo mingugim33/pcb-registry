@@ -1,7 +1,47 @@
 {
  "month": "2026-12",
- "count": 6551,
+ "count": 6559,
  "items": [
+  {
+   "id": "641129e75511",
+   "cat": "IT",
+   "tags": [],
+   "title": "카카오게임즈, '패스 오브 엑자일 2' 12일 정식 출시…무료로 즐긴다",
+   "desc": "[지디넷코리아]카카오게임즈(공동대표 김태환, 이시우)는 그라인딩 기어 게임즈가 개발한 액션슬래시 PC 온라인 게임 ‘패스 오브 엑자일 2(Path of Exile 2)’를 오는 12일 오전 4시(한국시간 기준) 정식…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:55",
+   "url": "https://zdnet.co.kr/view/?no=20261211113427"
+  },
+  {
+   "id": "63cae436dbb9",
+   "cat": "IT",
+   "tags": [],
+   "title": "배경훈 부총리 \"국민 모두가 AI 활용해야 진정한 AI 강국\"",
+   "desc": "[지디넷코리아]배경훈 부총리 겸 과학기술정보통신부 장관이 대국민 인공지능(AI) 서비스 '모두의 AI' 출시를 앞두고 국민 AI 활용 역량을 높여야 한다고 강조했다.배 부총리는 11일 서울 동대문디자인플라자(DDP)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:55",
+   "url": "https://zdnet.co.kr/view/?no=20261211114038"
+  },
+  {
+   "id": "f77763215e46",
+   "cat": "IT",
+   "tags": [],
+   "title": "앤트로픽, 韓 AI 에이전트 시장 공략…'클로드 듀엣' 출시",
+   "desc": "[지디넷코리아]앤트로픽이 사용자 지시 없이도 필요한 업무를 파악하고 수행하는 인공지능(AI) 에이전트를 국내 시장에 선보이며 개인 업무용 AI 서비스 공략에 나섰다.앤트로픽은 10일(현지시간) 공식 블로그를 통해 한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:51",
+   "url": "https://zdnet.co.kr/view/?no=20261211115141"
+  },
+  {
+   "id": "f2ff44a06839",
+   "cat": "IT",
+   "tags": [],
+   "title": "[시론] 모두의 AI가 성공해야 하는 이유",
+   "desc": "[지디넷코리아]오는 15일 정식 출시를 앞둔 대국민 AI 서비스 ‘모두의 AI’를 둘러싸고 논쟁이 뜨겁다. 불씨를 당긴 것은 KTX 열차 승차권 예매였다. 과기정통부와 코레일이 SK텔레콤, KT, 카카오 등 모두의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:45",
+   "url": "https://zdnet.co.kr/view/?no=20261211114510"
+  },
   {
    "id": "da07b86eebda",
    "cat": "업무",
@@ -23,6 +63,26 @@
    "src": "DART 공시",
    "date": "2026-12-11 11:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800354"
+  },
+  {
+   "id": "eb8f73eb41ab",
+   "cat": "IT",
+   "tags": [],
+   "title": "스마일게이트 희망스튜디오, 'AI 촉진자 양성 프로젝트 결과 공유회' 실시",
+   "desc": "[지디넷코리아]스마일게이트 희망스튜디오(이사장 권혁빈)는 9일 경기도경제과학진흥원(원장 김현곤)에서 ‘AI 촉진자 양성 프로젝트 결과 공유회’ 행사를 실시했다고 밝혔다. 이날 행사에는 경과원 관계자, 스마일게이트 김…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:39",
+   "url": "https://zdnet.co.kr/view/?no=20261211112512"
+  },
+  {
+   "id": "311eb1dc905e",
+   "cat": "IT",
+   "tags": [],
+   "title": "더피치, 사격 훈련용 종이드론 2종 개발…주한미군과 납품 계약",
+   "desc": "[지디넷코리아]골판지 드론으로 시장을 공략중인 더피치(대표 송문섭)가 2종류의 훈련·시험용 표적 종이드론을 공개했다.더피치는 일산 킨텍스에서 열리는 'K-DEX'에서 종이 복합소재로 만든 고정익 드론 파피드론-800…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 11:31",
+   "url": "https://zdnet.co.kr/view/?no=20261211113119"
   },
   {
    "id": "b0eda7f45ea9",
@@ -996,6 +1056,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 09:49",
    "url": "https://www.hankyung.com/article/2026121137817"
+  },
+  {
+   "id": "2061f8954228",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 업계의 거물이 공황 상태에 빠졌다. - Vietnam.vn",
+   "desc": "반도체 업계의 거물이 공황 상태에 빠졌다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 09:48",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14a204VTVpOGl3ZVdLQ1VwYkxtRHZaWW5vUEdHVUhuTmNsV0VXLW02cWRzdEVKNHJ5OU5HR1pLUkVFSzF0M2x1c2gxaUFic0REclFNdWdHM0NySFl3MHRIN3gyWXpmclk?oc=5"
   },
   {
    "id": "b380ea006506",
@@ -4640,6 +4710,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-10 17:25",
    "url": "https://www.hankyung.com/article/2026121026541"
+  },
+  {
+   "id": "b6b30bbe2147",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한·미부터 미·중까지…'관세·핵잠·전작권' 시험대 - 뉴스토마토",
+   "desc": "한·미부터 미·중까지…'관세·핵잠·전작권' 시험대 뉴스토마토",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 17:25",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qYlFVY2trbzJSekRyelpMakdsVEc0M25yTlpYWUpuQnZudXcyRzV6T0JERjEzRDh4UEx5V2MwVGNzQkRCVUpzTzZkNEo0VnQxaWRWQ3JQcGtaemM5Y01LLQ?oc=5"
   },
   {
    "id": "f7b84e8fc4e5",
