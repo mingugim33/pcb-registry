@@ -1,7 +1,151 @@
 {
- "updated": "2026-12-11 15:15",
+ "updated": "2026-12-11 15:30",
  "count": 4000,
  "items": [
+  {
+   "id": "9f2af00d8422",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국만화영상진흥원, 청렴·갑질 근절 포스터 2종 공개",
+   "desc": "[지디넷코리아]한국만화영상진흥원이 임직원이 제안한 청렴과 상호존중 메시지를 포스터로 제작했다.한국만화영상진흥원은 애니메이션 기획·제작사 스튜디오애니멀과 함께 청렴 포스터 2종을 제작해 공개했다고 11일 밝혔다. 두…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:30",
+   "url": "https://zdnet.co.kr/view/?no=20261211151139"
+  },
+  {
+   "id": "772da697478d",
+   "cat": "IT",
+   "tags": [],
+   "title": "라이트체이서, 서울 디자인 AI 영상 공모전 최우수상…DDP서 수상작 상영",
+   "desc": "[지디넷코리아]공간 스토리텔링 미디어아트 전문 기업 라이트체이서가 제작한 미디어파사드 작품 '숨쉬는 DDP - 한국을 차경(借景)하다'가 서울디자인재단이 주최한 ‘서울 디자인 AI 영상 공모전’에서 최우수상을 수상했…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:26",
+   "url": "https://zdnet.co.kr/view/?no=20261211152653"
+  },
+  {
+   "id": "5992a133027c",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성·세메스 반도체 이송기술 빼돌린 전직 대형로펌 대표 구속기소",
+   "desc": "[지디넷코리아]삼성전자와 자회사 세메스의 반도체 무인이송시스템(OHT) 핵심기술을 빼돌려 국내 경쟁사에 납품하려 한 전직 대형로펌 대표변호사가 구속 상태로 재판에 넘겨졌다.11일 뉴스1에 따르면 서울중앙지방공소청 중…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:25",
+   "url": "https://zdnet.co.kr/view/?no=20261211145724"
+  },
+  {
+   "id": "7f3e9692e8bf",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI의 설계도에 내 이름 써도 될까…AI 발명품의 주인은 누구",
+   "desc": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 여러분, 최근 인공지능(AI)이 만들어내는 결과물들을 보면 가끔 소름이 돋을 때가 있지 않나요? 그림이나 글을 넘어, 이제는 복잡한 기계 장치나 새로운 화학 물질의 설…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:23",
+   "url": "https://zdnet.co.kr/view/?no=20261211100144"
+  },
+  {
+   "id": "4cc778d0b0ba",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"조희대에 답변서 요청…재판관 기피 신청 아직 없어\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:22",
+   "url": "https://www.hankyung.com/article/2026121146837"
+  },
+  {
+   "id": "37401bda4166",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔씨 ‘신더시티’, TGA서 전투 영상 공개…내년 3월 글로벌 CBT",
+   "desc": "[지디넷코리아]엔씨가 오픈월드 택티컬 슈터 신작 ‘신더시티’의 협동 전투를 담은 트레일러를 공개하고 내년 3월 글로벌 비공개 베타 테스트(CBT) 참가자 모집을 시작했다.엔씨는 빅파이어게임즈가 개발 중인 ‘신더시티’…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:20",
+   "url": "https://zdnet.co.kr/view/?no=20261211150134"
+  },
+  {
+   "id": "2f65748018eb",
+   "cat": "IT",
+   "tags": [],
+   "title": "대기업 임원, AX 교육 받았더니...AI 역량 50→80점",
+   "desc": "[지디넷코리아]팀스파르타가 올해 기업 교육 현장에서 축적한 1만9028건의 설문 데이터와 교육 교안을 분석해 '2027 기업 AX 교육 백서'를 발간했다. 지난 6월 'AX 교육 트렌드 리포트'와 지난 8월 'AX…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:19",
+   "url": "https://zdnet.co.kr/view/?no=20261211151141"
+  },
+  {
+   "id": "67aae46aebb3",
+   "cat": "IT",
+   "tags": [],
+   "title": "[현장] 국산 AI 키우는 국민…'모두의 AI' 첫걸음",
+   "desc": "[지디넷코리아]국산 인공지능(AI) 경쟁력을 높이는 주체가 기술 개발사를 넘어 국민으로 넓어지고 있다.11일 서울 동대문디자인플라자(DDP)에서 열린 '전국민 AI 페스티벌'에서는 국민이 직접 국산 AI 모델을 활용…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:18",
+   "url": "https://zdnet.co.kr/view/?no=20261211145916"
+  },
+  {
+   "id": "e5c704c9ee99",
+   "cat": "IT",
+   "tags": [],
+   "title": "케이사인, ‘PQC 전환 성과공유회’서 우주 분야 시범전환 성과 공유",
+   "desc": "[지디넷코리아]정보보안 전문기업 케이사인(대표 구자동, 최현철)은 9일 서울 시그니엘 서울 그랜드볼룸에서 열린 ‘2026 양자내성암호 전환 성과공유회’에서 우주 분야 양자내성암호(PQC) 시범전환 사업의 성과를 발표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:17",
+   "url": "https://zdnet.co.kr/view/?no=20261211151713"
+  },
+  {
+   "id": "b6b99a80c084",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨 '퍼스트디센던트', 육성 격차 없는 3대3 경쟁 콘텐츠 도입",
+   "desc": "[지디넷코리아]넥슨이 퍼스트 디센던트에 캐릭터 육성 수준과 관계없이 동일한 조건에서 경쟁할 수 있는 3대3 콘텐츠를 선보인다. 첫 초월 등급 근접 무기를 추가하고 근접 전투 시스템도 개편했다.넥슨코리아(공동대표 강대…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:17",
+   "url": "https://zdnet.co.kr/view/?no=20261211151344"
+  },
+  {
+   "id": "1869f5841ce8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)샘표식품 - [첨부정정]증권신고서(합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000384"
+  },
+  {
+   "id": "5c8beb80f3f9",
+   "cat": "업무",
+   "tags": [],
+   "title": "더블유게임즈, 7800억 현금 쌓인 美 자회사 상장폐지 추진",
+   "desc": "더블유게임즈가 7800억원대 현금성 금융자산을 보유한 미국 자회사 더블다운인터액티브의 나스닥 상장폐지를 추진한다. 2021년 상장 이후 5년 만이다. 잔여 지분을 사들이는 데 최대 3561억원을 투입한다.더블유게임즈…",
+   "src": "디일렉",
+   "date": "2026-12-11 15:16",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66716"
+  },
+  {
+   "id": "078ef62a77c2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피스피스스튜디오 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000382"
+  },
+  {
+   "id": "f383779992c4",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"조희대 직무정지 관련 가처분 들어오면 재판부서 판단\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:15",
+   "url": "https://www.hankyung.com/article/2026121146647"
+  },
   {
    "id": "a41b65403c86",
    "cat": "공시",
@@ -27,6 +171,56 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000375"
   },
   {
+   "id": "2278cab41eec",
+   "cat": "IT",
+   "tags": [],
+   "title": "펄어비스 ‘붉은사막 인핸스드’, TGA서 ‘최고의 커뮤니티 지원’ 수상",
+   "desc": "[지디넷코리아]펄어비스의 ‘붉은사막 인핸스드’가 출시 이후 이용자 소통과 업데이트 성과를 평가하는 ‘더 게임 어워드(TGA)’ 커뮤니티 지원 부문에서 수상했다.펄어비스는 ‘붉은사막 인핸스드’가 ‘더 게임 어워드 20…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:10",
+   "url": "https://zdnet.co.kr/view/?no=20261211145646"
+  },
+  {
+   "id": "e76828942128",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"사건 접수 동시에 전원재판부서 사건 검토 착수\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:10",
+   "url": "https://www.hankyung.com/article/2026121146537"
+  },
+  {
+   "id": "24801b3c3b1c",
+   "cat": "IT",
+   "tags": [],
+   "title": "워게이밍 ‘월드 오브 워쉽’, 진주만 공격 85주년 이벤트 진행",
+   "desc": "[지디넷코리아]워게이밍이 해상 전투 게임 ‘월드 오브 워쉽’에서 진주만 공격 85주년을 맞아 당시 기록을 살펴보고 역사 속 함선을 운용할 수 있는 이벤트를 진행한다.워게이밍은 ‘월드 오브 워쉽’ 15.11 업데이트를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:09",
+   "url": "https://zdnet.co.kr/view/?no=20261211150943"
+  },
+  {
+   "id": "c57406c05b9e",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"6월8일 24시까지가 180일 기간 말일…훈시규정\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:09",
+   "url": "https://www.hankyung.com/article/2026121146487"
+  },
+  {
+   "id": "0ba41e574704",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"일부 재판관 이해충돌, 재판부서 종합적 고려할 사항\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:09",
+   "url": "https://www.hankyung.com/article/2026121146447"
+  },
+  {
    "id": "c69ef99ed491",
    "cat": "공시",
    "tags": [
@@ -37,6 +231,16 @@
    "src": "DART 공시",
    "date": "2026-12-11 15:08",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261030000485"
+  },
+  {
+   "id": "d6f77a88b058",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"조희대 탄핵심판 사건, 신속·공정하게 심리 진행\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:06",
+   "url": "https://www.hankyung.com/article/2026121146397"
   },
   {
    "id": "eca130006a64",
@@ -51,6 +255,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000348"
   },
   {
+   "id": "1bb5198a13a4",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"조희대 탄핵심판 14일 재판관회의…전담연구팀 구성 논의\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:05",
+   "url": "https://www.hankyung.com/article/2026121146367"
+  },
+  {
    "id": "0916a3405c52",
    "cat": "공시",
    "tags": [
@@ -63,6 +277,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000346"
   },
   {
+   "id": "379c1cdab05e",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"조희대 탄핵심판, 주심·재판장 비공개 배당\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:04",
+   "url": "https://www.hankyung.com/article/2026121146347"
+  },
+  {
+   "id": "6aaaf427c5a5",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"곧 사법부 탄핵\"…2년 전 담화, 조희대 직무정지로 현실화 [영상]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:03",
+   "url": "https://www.hankyung.com/article/202612114584H"
+  },
+  {
    "id": "72ef099fb1ba",
    "cat": "공시",
    "tags": [
@@ -73,6 +307,26 @@
    "src": "DART 공시",
    "date": "2026-12-11 15:02",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900594"
+  },
+  {
+   "id": "d095caf40871",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 전환, 기술보다 목표와 현장 문제 파악이 우선\"",
+   "desc": "[지디넷코리아][시애틀(미국)=권봉석 기자] \"AI 전환에서 중요한 것은 구성원이 AI에 맞추는 것이 아니라 직원이 일하는 방식을 바탕으로 기술이 따라가야 한다.\"10일(현지시간) 오전 미국 워싱턴 주 시애틀에서 열…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 15:01",
+   "url": "https://zdnet.co.kr/view/?no=20261211145310"
+  },
+  {
+   "id": "7278f5de35bf",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '가습기살균제' 파기환송심서 SK케미칼·애경 前대표들 '무죄'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 15:00",
+   "url": "https://www.hankyung.com/article/2026121146077"
   },
   {
    "id": "06f6450af629",
@@ -548,7 +802,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "버켄스탁 주가 23% 급락…'보스턴 클로그' 인기 너무 높기 때문?",
+   "title": "\"너무 많이 팔려서 주가 폭락\"…톱스타도 사던 '핫템'의 배신",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-11 14:10",
@@ -42252,286 +42506,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-05 23:34",
    "url": "https://zdnet.co.kr/view/?no=20261205232938"
-  },
-  {
-   "id": "adbc2bab23a5",
-   "cat": "업무",
-   "tags": [],
-   "title": "Sidtek's 12-inch OLED microdisplay fab in Nanchong to start equipment move-in by the end of 2026",
-   "desc": "China-based OLED microdisplay maker Sidtek announced that the lithography tool for its upcoming 12-inch OLED microdispla…",
-   "src": "OLED-Info",
-   "date": "2026-12-05 23:31",
-   "url": "https://www.oled-info.com/sidteks-12-inch-oled-microdisplay-fab-nanchong-start-equipment-move-end-2026"
-  },
-  {
-   "id": "ad8f43acae4e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "수출 규제·낸드 둔화·상장 중단 '3중고'…SK하이닉스 美 투자 공장 백지화 - 시애틀코리안데일리",
-   "desc": "수출 규제·낸드 둔화·상장 중단 '3중고'…SK하이닉스 美 투자 공장 백지화 시애틀코리안데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 23:11",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ISVNvNEdZRGtHRFVrVDVvSmtRRC1JVFBtZDExa0JBVGdrTmZleEdTSFZobEllVTBUVU5KOE55aVBTTkkwckZZVlctTFhobzNOVm9uQzdMRVpXYll6V0FKRE9KZ2QzNDhRaGJyUkV2Y9IBc0FVX3lxTFBUclhHVzBaYmVKMS0taXNpWmFiZk5BOV9DYjl3dVBOanU5aWI0V1FYdU9LRU40Z0hMTW1lQU9TOFpXUWJfblpYMnhXQkQ2MnFuSHB2X2RsUTMtU1BsWVZFbzYweGZuZEpaeDRndFBPc3lvNnM?oc=5"
-  },
-  {
-   "id": "adeb8f728b46",
-   "cat": "IT",
-   "tags": [],
-   "title": "시간 멈춰 단서 찾고, 추리 따라 결말 달라져…엘리멘타, '실버팰리스' 주요 콘텐츠 공개",
-   "desc": "[지디넷코리아]엘리멘타가 오픈월드 추리 어드벤처 액션 RPG '실버 팰리스'의 정식 출시를 앞두고 프리뷰 방송을 열어 수사 시스템과 첫 장 이야기를 공개했다.엘리멘타는 5일 방송에서 탐정이 시간을 멈춰 현장을 살피고…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 23:00",
-   "url": "https://zdnet.co.kr/view/?no=20261205225100"
-  },
-  {
-   "id": "7eebefdb04c8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출규제의 역설…SK하이닉스 60조 투자 구상에 제동 - 중소기업투데이",
-   "desc": "美 반도체 수출규제의 역설…SK하이닉스 60조 투자 구상에 제동 중소기업투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 22:58",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aTS1Sb09HTDVHakJTNlFTQnBGb1VYTXJzR05YRTN5b2FrbmFPSFdWSHdzMFhQU09faldwTUhWY2JieEY1R3ZNQVBEeE04a1VjWHhqVjVkWUt1RmJTeVJkUUhWaEJ4cjdr0gFsQVVfeXFMT1UyM2Z1YmhjTFpQb2l5dm8xdE15WXRqS2loLWdIWnctZ0I4TEZvQkIyT1g4Ri1tdm5fd2RpeVpKSDN4dnRWamtGWGp5UkpDMDBDY0hjYkNMNVFSN0YxNFVxN1NrZXI1UE1uVjlR?oc=5"
-  },
-  {
-   "id": "2e029ebe562c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "‘매드독 모드’ 제대로 발동한 트럼프...“최대 300% 관세” 협박 또 시작 - STN SPORTS",
-   "desc": "‘매드독 모드’ 제대로 발동한 트럼프...“최대 300% 관세” 협박 또 시작 STN SPORTS",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 22:34",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02Z045ckx4SVZySlFZcWZUNTRZUnNkQ2s2Z0dWZnJ0N1o5YVV4UzVLMWdxMG1JdUp3eUNGdWlIZmNxaWdLNElreVVlNTBKbFAwOC1SSDNqWmRRaHdNYTgtRlk5Z1FKVnhIOExCYVMtVQ?oc=5"
-  },
-  {
-   "id": "51e5f52818fb",
-   "cat": "IT",
-   "tags": [],
-   "title": "로블록스 멀티 로그인 해준다더니…신용카드 정보·암호화폐 지갑 털린다",
-   "desc": "[지디넷코리아]유튜브에서 로블록스(Roblox) 계정 여럿으로 게임을 동시 실행할 수 있게 해준다는 프로그램 소개 영상을 시청하고 해당 프로그램을 설치했던 이용자들이 신용카드, 암호화폐 지갑, 인공지능(AI) 서비스…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 22:32",
-   "url": "https://zdnet.co.kr/view/?no=20261205164939"
-  },
-  {
-   "id": "ddc9f3603150",
-   "cat": "일반",
-   "tags": [],
-   "title": "터널서 화물차 불났다고 본인만 도망…뒤따르던 버스에 고립된 26명 사망",
-   "desc": "중국 남동부 푸젠성의 고속도로 터널에서 발생한 화물차 화재로 26명이 숨지고 10명이 다쳤다. 타이어에서 시작된 불이 화물차 트레일러에 실린 플라스틱 제품으로 번지면서 짙은 연기가 터널 내부에 확산됐고, 뒤따르던 버…",
-   "src": "전자신문",
-   "date": "2026-12-05 22:30",
-   "url": "https://www.etnews.com/20261205000121"
-  },
-  {
-   "id": "141748e48e98",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"한국도 우리를 괴롭혀\"…美에 공장 안 지으면 최대 300% 관세 - 매일신문",
-   "desc": "트럼프 \"한국도 우리를 괴롭혀\"…美에 공장 안 지으면 최대 300% 관세 매일신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 22:24",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2S2xNSjZUTzMtRzJFWnBNejNmUmFTck01QkZRZHRyV3k0NFBUQzVjSDdSSzhHaU1mSzZiX3EtQ1VEQnh2LTdIZG1hMlRUYjVMMjNhV1ppQ1JNWE9HSFAzLVd3?oc=5"
-  },
-  {
-   "id": "5763bba7d736",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[이슈/ SK하이닉스, 美 뉴욕주 60조 낸드 공장 철회] ‘관세 압박 vs 대중 장비 규제’ 엇박자 속 실리 택했나 - 코리아포스트 한글판",
-   "desc": "[이슈/ SK하이닉스, 美 뉴욕주 60조 낸드 공장 철회] ‘관세 압박 vs 대중 장비 규제’ 엇박자 속 실리 택했나 코리아포스트 한글판",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 22:15",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41UDYyTUhab0UwOUhuSXhnaUhUY1A2YS1tcFdNN1ZwdTU5a3RvLW1QaG54UFR4anVaNmNkTGk5OGMySVRnSHctNUg4Y2k5WDExTzBtWXpvWjFXcUozcGVKdGtZOEh3alFzNUJNOFJB?oc=5"
-  },
-  {
-   "id": "d7b12a66fbb6",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "살아있는 비둘기로 만드는 사이보그 생체 드론 등장",
-   "desc": "[지디넷코리아]러시아의 한 신경기술 스타트업이 신경 임플란트를 장착한 비둘기를 대여해 광범위한 지역을 감시·조사할 수 있는 서비스를 선보여 주목받고 있다.과학기술매체 뉴아틀라스는 3일(현지시간) 모스크바에 본사를 둔…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 22:13",
-   "url": "https://zdnet.co.kr/view/?no=20261205075222"
-  },
-  {
-   "id": "4673127ba403",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 美 공장 안 지으면 최대 300% 관세…한국 등 겨냥 - 파이낸스투데이",
-   "desc": "트럼프, 美 공장 안 지으면 최대 300% 관세…한국 등 겨냥 파이낸스투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 21:35",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxN1dEQ0l4XzNQeUpqSTdfcXBtbGl1TVRQQXhndzZrUUFIVmxLRGdqbHplMUZISEJuUXcyQWxvZUVnZ1RNZUFmUDdWbWlUeEk1MTdCa2o1d2k5RWtJU1JHYmk2Q2NZVllfOHdv?oc=5"
-  },
-  {
-   "id": "183b036fc894",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 美 공장 안 지으면 최대 300% 관세…한국 등 겨냥 - 파이낸스투데이",
-   "desc": "트럼프, 美 공장 안 지으면 최대 300% 관세…한국 등 겨냥 파이낸스투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 21:35",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjOWJMWDBzS3Fvamp6SW1NVVRTY1FqR28xTEZhcU4yYWgtd0NtTVJMaEJLUC1aQUdkNzl2ZktXcVcycTcyNE9UUEoxb2hJOV83Q2huTk1IU25UYnplZzJiWmVqdmRiUEhmNWlubg?oc=5"
-  },
-  {
-   "id": "dc5d50d44ecb",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 美 공장 안 지으면 최대 300% 관세…한국 등 겨냥 - 파이낸스투데이",
-   "desc": "트럼프, 美 공장 안 지으면 최대 300% 관세…한국 등 겨냥 파이낸스투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 21:35",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xa2t2MWxLaEsxRXNPZHdYNzRNX0VpeThkQzMwQlZwcms4SVRIUnBPNnBFaXpsOTRNT2NQUFd5WXdjNS1UblRhekk3YjJ4WnEwcnBkV1Z2NUZpNjRvWW0wQzdQZ2JOTVE?oc=5"
-  },
-  {
-   "id": "d72608e78aea",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"삼성전자, 美냉각업체 모덱서스 인수 막바지\"…역대 최대 규모 M&A",
-   "desc": "[지디넷코리아]삼성전자가 미국 냉각 시스템 제조업체 모덱서스 솔루션스(Modexus Solutions)를 인수하기 위한 협상이 막바지 단계에 왔다고 블룸버그 통신이 5일(현지시간) 보도했다. 구체적인 인수 금액은 확…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-05 21:25",
-   "url": "https://zdnet.co.kr/view/?no=20261205163358"
-  },
-  {
-   "id": "179148fe39f5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[인사이트 뉴스] 트럼프 \"美에 공장 안 지으면 300% 관세\"…SK하이닉스 美공장 계획은 무산 - https://www.moneystorm.kr/",
-   "desc": "[인사이트 뉴스] 트럼프 \"美에 공장 안 지으면 300% 관세\"…SK하이닉스 美공장 계획은 무산 https://www.moneystorm.kr/",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 21:23",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wZnZiZVU1cnRpRWRBM1d5VzJiUkJ5NnBoWG1VNDFESkt5YldvR3JsM0xnOXd0MEF4eUZQVHZpZ01JWEg4STRnVmhHdlNnb0tkZGtQUW1xZnU1Ml9EbENET0RsbXhCT2dJS2c?oc=5"
-  },
-  {
-   "id": "3119836ada87",
-   "cat": "국제",
-   "tags": [],
-   "title": "'공쿠르상' 우엘벡 신작 보류…佛국민배우와 집단성폭행 혐의 받아",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-05 21:07",
-   "url": "https://www.hankyung.com/article/2026120514797"
-  },
-  {
-   "id": "93b0742e179a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 또 압박…“미국에 공장 안 지으면 300% 관세” - KBS 뉴스",
-   "desc": "트럼프 또 압박…“미국에 공장 안 지으면 300% 관세” KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 21:07",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Nd1R3NFA3M0ZfOXh4S2V2a1RTckcwNmFCeHRqTmFpT3UzWW9SSXp4bHhXOGoyQ1hOTk1JWjdoRFUxVS04QjRpYlhQOGs2cXNJRVN1SlFPY0lJXzg?oc=5"
-  },
-  {
-   "id": "d3c963a9c1df",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 또 압박…“미국에 공장 안 지으면 300% 관세” - KBS 뉴스",
-   "desc": "트럼프 또 압박…“미국에 공장 안 지으면 300% 관세” KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 21:07",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vUWxpTGVlbkxYY3k0ZmFSeWVtQjdnQ3VaMzZ1YkZBbl9EOG1UYmwyOUp0cy0tXy0tUmxGeE11UHZpRGd0Z2NUWTYyR0RYS3lWcFBqcXIwaWE1MjdhNTdoNmwwX1dwZw?oc=5"
-  },
-  {
-   "id": "3c425313f6ea",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “미국에 공장 안 지으면 300% 관세 경고”…한국 기업 또 압박 - 뉴스에듀신문",
-   "desc": "트럼프 “미국에 공장 안 지으면 300% 관세 경고”…한국 기업 또 압박 뉴스에듀신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 21:01",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUSU1RWkZTMlJOUTVNZkEwY092bVM1X1J0bjEteEVRdnZEZ0w3NnBhWXRlWS1DbWU0bWQ1bTZueUE1Q3ZFSDR4YW1BdHZzWTh1VER4a2MwWGxPSUJMaHNUV0h1RWJDcjkyTnU0T9IBcEFVX3lxTE55Q2RZbTJIamh3d0pZcE5UTEp5OE9sa1Z3VEhiekhpRXY4QmVaVEtmeGgzYklVdld0aGZCWUdIZ08xa3N3THctU0RQdEgycDcyV09YYTNhbHJBOTJZUXdhYnZ2eENnM0x5NkdNS1UwNjc?oc=5"
-  },
-  {
-   "id": "4aa334b1d177",
-   "cat": "사회",
-   "tags": [],
-   "title": "연고전서 여학생 폭행한 연세체육회 前 임원…\"나도 맞았다\" 맞고소",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-05 20:50",
-   "url": "https://www.hankyung.com/article/2026120514737"
-  },
-  {
-   "id": "e004838cb923",
-   "cat": "경제",
-   "tags": [],
-   "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-05 20:48",
-   "url": "https://www.hankyung.com/article/2026120514747"
-  },
-  {
-   "id": "0a5e8e998408",
-   "cat": "국제",
-   "tags": [],
-   "title": "생산 거점 재배치와 기술 거래 - 브런치",
-   "desc": "생산 거점 재배치와 기술 거래 브런치",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 20:16",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JZEotMk80SXhSQkpEakU3b1V2bmJ3TlUwaUpzUnZzc243WE55RWtjYXQxSWpRX2ZMSUlfM3QtbWVoSm5xY2hxRWJ2ZkcxUjZFcHFiag?oc=5"
-  },
-  {
-   "id": "cb4d50a272f6",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "젠슨 황 전화 한 통에 뒤집혔던 對中 칩 규제안…美 여야, 트럼프 압박 - 뉴시스",
-   "desc": "젠슨 황 전화 한 통에 뒤집혔던 對中 칩 규제안…美 여야, 트럼프 압박 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 20:14",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DQkQyTnpIR3VrOWxhUTlwZmxDMWd6d0JzYjFjbi1YQnpWbmVjcU4wSTktRy1iQnRJOFRuOVNYOXVYcnF5SXJiakt0OHlvQmh4aDcyOG4xSVdhelExN3hyUNIBeEFVX3lxTE9MR25PSzlsYzFXMXN5Q3d1QXZiamx4ZEJmOTFkR2phd054M0o4clVfcVNaeGRvMGprM0pSbWdBSDRYYjlyRWVYNVVtOGIxQ01EME5sMVQwczkxN3hMN2hIRU4yQlNGb2FKYWFsSVE3ODd5NzRHeUdPNg?oc=5"
-  },
-  {
-   "id": "08f13e3ceb93",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"미국에 공장 안 지으면 300% 관세\" - OBS경인TV",
-   "desc": "트럼프 \"미국에 공장 안 지으면 300% 관세\" OBS경인TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 20:04",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95WEhPUEdFTFBNWU4tZnZEXy1rQnI3WmRNaDNFMVpIRkt1c0drdjdJR2pmTHdVVEtEQzV2czBMbkZKR2R5Z0U3ckNTNkhnS3F1SG1vUUlrSFpoSDdMTURrT19haksxc24zZWRvcVVR?oc=5"
-  },
-  {
-   "id": "6dd5952fdd94",
-   "cat": "경제",
-   "tags": [],
-   "title": "'물 반 참치 반'이면 뭐하나…손도 못 대던 어민들 '희소식'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-05 20:03",
-   "url": "https://www.hankyung.com/article/2026120514387"
   }
  ]
 }
