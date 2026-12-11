@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 6537,
+ "count": 6551,
  "items": [
+  {
+   "id": "da07b86eebda",
+   "cat": "업무",
+   "tags": [],
+   "title": "'만년 적자' 시지트로닉스, 화장품 업체에 경영권 매각",
+   "desc": "시지트로닉스의 최대주주가 화장품 제조업체로 바뀌었다. 창업자 심규환 대표는 코스닥 상장 3년여 만에 경영권을 팔면서 지분 일부 매각 대금으로 20억원을 쥐게 됐다. 시지트로닉스는 상장 이후 연간 영업흑자를 한 차례도…",
+   "src": "디일렉",
+   "date": "2026-12-11 11:44",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66701"
+  },
+  {
+   "id": "5a6a4a39e44c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)S-Oil - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 11:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800354"
+  },
   {
    "id": "b0eda7f45ea9",
    "cat": "IT",
@@ -11,6 +33,30 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 11:28",
    "url": "https://zdnet.co.kr/view/?no=20261211112816"
+  },
+  {
+   "id": "3a6cac8638f0",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨황 불륜 상태 회사, 中밀반출 피고인 측과 거래 정황 드러나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 11:27",
+   "url": "https://www.hankyung.com/article/2026121141207"
+  },
+  {
+   "id": "88399f8a8c4b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[오늘의 삼전닉스] 美수출규제 강화에 '메모리 공급 부족 장기화' 가능성 - 이코노미스트",
+   "desc": "[오늘의 삼전닉스] 美수출규제 강화에 '메모리 공급 부족 장기화' 가능성 이코노미스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 11:26",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PNEdmRnlYRlZHeXNtdUFwLUlBS003a3NYRmNNRVRreHotaFJJYWJ1VDV0c2hDTTZVZng4a09sbVFMd25xNjBwaVJfdjB3OWhvNHBRY204YkhxTVhSRlpLaEd3?oc=5"
   },
   {
    "id": "90d0cda49155",
@@ -147,6 +193,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261211080114"
   },
   {
+   "id": "2ed3d405dfa3",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황은 中 스파이·불륜 파문, 저커버그는 중국계 아내와 넷째 임신…억만장자의 엇갈린 사생활",
+   "desc": "메타 최고경영자(CEO) 마크 저커버그(42)가 중국계 미국인 아내 프리실라 챈(41)의 넷째 임신 소식을 공개했다. 엔비디아 CEO 젠슨 황(64)이 혼외관계를 인정하며 논란에 휩싸인 가운데 두 실리콘밸리 거물의…",
+   "src": "전자신문",
+   "date": "2026-12-11 11:04",
+   "url": "https://www.etnews.com/20261211000142"
+  },
+  {
    "id": "ed05da146096",
    "cat": "업무",
    "tags": [],
@@ -191,6 +249,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261211095910"
   },
   {
+   "id": "a618719cb673",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "현대차그룹, 미래차 생태계 전환에 2030년까지 8조5000억원 투입",
+   "desc": "현대자동차그룹이 정부 및 유관기관과 손잡고 국내 자동차 부품업계의 미래차 전환과 경쟁력 강화를 위해 2030년까지 약 8조5000억원 규모의 상생협력 프로그램을 추진한다. 현대차그룹은 11일 서울 서초구 양재 본사에…",
+   "src": "전자신문",
+   "date": "2026-12-11 11:00",
+   "url": "https://www.etnews.com/20261211000103"
+  },
+  {
    "id": "98dbf94e33ff",
    "cat": "업무",
    "tags": [],
@@ -223,6 +293,18 @@
    "url": "https://www.hankyung.com/article/202612102402i"
   },
   {
+   "id": "594ae72bcf3d",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"AI 이해 못 하는 사람\"…앤트로픽 CEO '젠슨 황' 때린 이유",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 10:58",
+   "url": "https://www.hankyung.com/article/2026121140367"
+  },
+  {
    "id": "d5c5024f43f7",
    "cat": "공시",
    "tags": [
@@ -235,6 +317,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000135"
   },
   {
+   "id": "b1c083771bb2",
+   "cat": "국제",
+   "tags": [],
+   "title": "美하원, 이란전 종식 결의안 또 통과…공화 이탈 4명뿐",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 10:57",
+   "url": "https://www.hankyung.com/article/2026121140287"
+  },
+  {
    "id": "249efb1eae34",
    "cat": "IT",
    "tags": [],
@@ -243,6 +335,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 10:56",
    "url": "https://zdnet.co.kr/view/?no=20261211105620"
+  },
+  {
+   "id": "438cb927e63e",
+   "cat": "일반",
+   "tags": [],
+   "title": "앤트로픽, AI 에이전트 '클로드 듀엣' 한국 등 150개국 개시",
+   "desc": "앤트로픽이 사용자 지시 없이도 필요한 업무를 파악하고 수행하는 능동형 인공지능(AI) 에이전트 '클로드 듀엣'을 정식 출시했다. 오픈AI '닷츠'에 이어 앤트로픽도 상시 작동하는 AI 에이전트 상용화에 나서며 개인…",
+   "src": "전자신문",
+   "date": "2026-12-11 10:56",
+   "url": "https://www.etnews.com/20261211000135"
   },
   {
    "id": "e61b85e90429",
@@ -255,6 +357,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 10:54",
    "url": "https://zdnet.co.kr/view/?no=20261211105402"
+  },
+  {
+   "id": "8e7e2d89484a",
+   "cat": "업무",
+   "tags": [],
+   "title": "中, 美국방수권법에 \"단호히 대응\"…EU 공급망 정책도 비판",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 10:54",
+   "url": "https://www.hankyung.com/article/2026121139277"
   },
   {
    "id": "d25d2103b52b",
@@ -275,6 +387,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-11 10:49",
    "url": "https://www.hankyung.com/article/2026121140336"
+  },
+  {
+   "id": "b576a697d8ec",
+   "cat": "국제",
+   "tags": [],
+   "title": "'AI 투자 어쩌나' 공포 덮친 이유가…미국서 또 악재 터졌다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 10:49",
+   "url": "https://www.hankyung.com/article/2026121138777"
   },
   {
    "id": "e9c9defecbb6",
@@ -542,6 +664,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000085"
   },
   {
+   "id": "606bcbc775d0",
+   "cat": "업무",
+   "tags": [],
+   "title": "美 항소법원, 삼성D·中 패널 4사 특허 분쟁서 '2025년 특허 유효 결정' 유지",
+   "desc": "미국 연방순회항소법원 재판부가 최근 삼성디스플레이 미국 유기발광다이오드(OLED) 특허 3건에 대해 유효성을 인정한 미국 특허심판원(PTAB)이 지난해 1월 내린 최종 결정을 인용했다. 특허심판원이 BOE, CSOT…",
+   "src": "전자신문",
+   "date": "2026-12-11 10:25",
+   "url": "https://www.etnews.com/20261211000107"
+  },
+  {
    "id": "73aaafdfd977",
    "cat": "IT",
    "tags": [],
@@ -614,6 +746,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 10:15",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNU9fSlpWaXhlcDNQZS1ydDBXVmdod3N4S3d1a3Y0am9oSVkwZjRkOTdUYmhRUHhuNXZ3R1FrUmpxVW9VbzB6eGpOVmxlN0FoM3c5WGQ0c3JlMVkzekVYVjRHMmhnV0hTRzMwZm1Md2hPVENEdFRqRFZkcWtob19lNnQ2cmtld9IBmgFBVV95cUxOc3NEeldYeFdPYjM4dWZVTDh3VEZJLUJvM3JmMHdIeW1mdDYwS1ZnaU1OTmptZU1jRUFHeUVtejM5cWpSQWJiSUtXanA2QURfZnJSMjA4ZGlWQjZRS19nMHhxWTFJM3dpTEF5RF92LVF3ekNKWmxtcmxWR1k0bUk3Mm4wYTBUaGpnLU1GSmtnS1pGMi01NFJ4ODVB?oc=5"
+  },
+  {
+   "id": "d5dc5b1aa6bd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[경제 포커스] 최고 1731% 美 관세 피하려 ‘한국산 둔갑’ 우회 수출한 中 매트리스 - Chosunbiz",
+   "desc": "[경제 포커스] 최고 1731% 美 관세 피하려 ‘한국산 둔갑’ 우회 수출한 中 매트리스 Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 10:15",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc3NEeldYeFdPYjM4dWZVTDh3VEZJLUJvM3JmMHdIeW1mdDYwS1ZnaU1OTmptZU1jRUFHeUVtejM5cWpSQWJiSUtXanA2QURfZnJSMjA4ZGlWQjZRS19nMHhxWTFJM3dpTEF5RF92LVF3ekNKWmxtcmxWR1k0bUk3Mm4wYTBUaGpnLU1GSmtnS1pGMi01NFJ4ODVB0gGaAUFVX3lxTE5zc0R6V1h4V09iMzh1ZlVMOHdURkktQm8zcmYwd0h5bWZ0NjBLVmdpTU5Oam1lTWNFQUd5RW16MzlxalJBYmJJS1dqcDZBRF9mclIyMDhkaVZCNlFLX2cweHFZMUkzd2lMQXlEX3YtUXd6Q0pabG1ybFZHWTRtSTcybjBhMFRoamctTUZKa2dLWkYyLTU0Ung4NUE?oc=5"
   },
   {
    "id": "6d9a4b89cd18",
@@ -1413,6 +1557,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 08:53",
    "url": "https://zdnet.co.kr/view/?no=20261211085343"
+  },
+  {
+   "id": "d6f765e22f48",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "KB증권, 미국 반도체 수출규제 강화에 중국 증설 차질·공급부족 장기화 전망 - 데일리바이트",
+   "desc": "KB증권, 미국 반도체 수출규제 강화에 중국 증설 차질·공급부족 장기화 전망 데일리바이트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 08:52",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEtuc1hNeU5wSEVkdXRqT1dsMWtUdDV5MWo0eTFUT3Z4UmVXb1gtSmhqVlUzNFhHdVlBVzlkaTFSSEJjTGQ0eHFsMXo1bUNPcTNQdGYtSjJicHhTNEkybmJDR2RrWUVHTDJjZjVqTWRoSjh2TG1IVGwtZV9tb3lCR1JZZWRWcTEwR1BlYUM0dkRMdTA?oc=5"
   },
   {
    "id": "1f8f0338f0e8",
