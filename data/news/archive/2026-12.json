@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "count": 6481,
+ "count": 6487,
  "items": [
   {
    "id": "7037b8fe091c",
@@ -13,6 +13,18 @@
    "src": "DART 공시",
    "date": "2026-12-11 10:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900230"
+  },
+  {
+   "id": "0a37a59c5371",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국행 AI 반도체 막으려는 美 의회…셧다운 정국에 수출통제안도 흔들 - 디지털투데이",
+   "desc": "중국행 AI 반도체 막으려는 美 의회…셧다운 정국에 수출통제안도 흔들 디지털투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 10:29",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1maVFYUzF4NWpSWWV3Z3NWekVKbWZUZGo1d3d1c254WkZaRmtVYktLWmU3Z1MwQm5xUXk2bnNYUUhKN3JqMVZJb2pEYTlYRm5qTWhZVGhyQkswQ2pGM0ZudW1FQ1ZrR0pQZ1VoMkhKTmM5Zms?oc=5"
   },
   {
    "id": "68d8715ed98d",
@@ -143,6 +155,18 @@
    "url": "https://www.hankyung.com/article/202612113845i"
   },
   {
+   "id": "7e672b5c191a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[경제 포커스] 최고 1731% 美 관세 피하려 ‘한국산 둔갑’ 우회 수출한 中 매트리스 - Chosunbiz",
+   "desc": "[경제 포커스] 최고 1731% 美 관세 피하려 ‘한국산 둔갑’ 우회 수출한 中 매트리스 Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 10:15",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNU9fSlpWaXhlcDNQZS1ydDBXVmdod3N4S3d1a3Y0am9oSVkwZjRkOTdUYmhRUHhuNXZ3R1FrUmpxVW9VbzB6eGpOVmxlN0FoM3c5WGQ0c3JlMVkzekVYVjRHMmhnV0hTRzMwZm1Md2hPVENEdFRqRFZkcWtob19lNnQ2cmtld9IBmgFBVV95cUxOc3NEeldYeFdPYjM4dWZVTDh3VEZJLUJvM3JmMHdIeW1mdDYwS1ZnaU1OTmptZU1jRUFHeUVtejM5cWpSQWJiSUtXanA2QURfZnJSMjA4ZGlWQjZRS19nMHhxWTFJM3dpTEF5RF92LVF3ekNKWmxtcmxWR1k0bUk3Mm4wYTBUaGpnLU1GSmtnS1pGMi01NFJ4ODVB?oc=5"
+  },
+  {
    "id": "ff7db9e0be3f",
    "cat": "경제",
    "tags": [],
@@ -195,6 +219,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261211095618"
   },
   {
+   "id": "2bac23b94a3e",
+   "cat": "일반",
+   "tags": [],
+   "title": "전쟁 속 정권 교체 택한 이스라엘… 네타냐후 밀어낸 군 참모총장 출신 신임 총리",
+   "desc": "지난 30년간 총 19년간 이스라엘을 이끌어 온 베냐민 네타냐후 총리가 자리에서 물러났다. 군 참모총장 출신인 가디 아이젠코트가 신임 총리로 취임하면서 이스라엘은 네타냐후 재집권 4년 만에 정권 교체를 맞았다. 10…",
+   "src": "전자신문",
+   "date": "2026-12-11 10:06",
+   "url": "https://www.etnews.com/20261211000079"
+  },
+  {
    "id": "0ad888e5b51a",
    "cat": "IT",
    "tags": [],
@@ -227,6 +261,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 10:02",
    "url": "https://zdnet.co.kr/view/?no=20261211095736"
+  },
+  {
+   "id": "877e1a6431ed",
+   "cat": "일반",
+   "tags": [],
+   "title": "'개그콘서트', 추억의 '10년 후' 소환 예고",
+   "desc": "'개그콘서트'의 추억의 코너 '10년 후'가 유행어 옷을 입고 돌아온다. 13일 밤 10시 35분 방송하는 KBS2 '개그콘서트'에서는 '유행유행유'와 '아는 노래'가 전파를 탄다. '유행유행유'는 2014년 10월…",
+   "src": "전자신문",
+   "date": "2026-12-11 10:02",
+   "url": "https://www.etnews.com/20261211000074"
+  },
+  {
+   "id": "0b4399f9ead4",
+   "cat": "일반",
+   "tags": [],
+   "title": "카카오, 온디바이스 옴니모달 AI 모델 오픈소스 공개…상업 라이선스 허용",
+   "desc": "카카오가 텍스트·이미지·음성을 함께 이해하는 경량 인공지능(AI) 모델을 오픈소스로 공개했다. 한국어 지식과 음성 인식이 우수한 모델로 상업 활용도 허용해 개발 접근성을 높였다. 카카오는 텍스트와 이미지, 음성을 함…",
+   "src": "전자신문",
+   "date": "2026-12-11 10:01",
+   "url": "https://www.etnews.com/20261211000071"
   },
   {
    "id": "55ea84f867fa",
@@ -339,6 +393,18 @@
    "src": "한국경제 스포츠",
    "date": "2026-12-11 09:43",
    "url": "https://www.hankyung.com/article/202612113776i"
+  },
+  {
+   "id": "2888f0143d0e",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 4% 급락해 매도 사이드카…SK하이닉스 6.7% 하락",
+   "desc": "코스피가 장 초반 4% 가까이 하락했다. 미국에서 인공지능(AI) 데이터센터 자금 조달 우려가 불거지면서 삼성전자와 SK하이닉스가 동반 하락했고, 유가증권시장에서는 개장 7분 만에 매도 사이드카가 발동됐다. 한국거래…",
+   "src": "전자신문",
+   "date": "2026-12-11 09:42",
+   "url": "https://www.etnews.com/20261211000054"
   },
   {
    "id": "88fb312fe215",
