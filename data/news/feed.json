@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-11 19:15",
+ "updated": "2026-12-11 19:30",
  "count": 4000,
  "items": [
+  {
+   "id": "847507a50192",
+   "cat": "IT",
+   "tags": [],
+   "title": "고준위 방사성 폐기물 처분위한 안전성 평가 데이터 웹DB로 공개",
+   "desc": "[지디넷코리아]한국원자력연구원은 고준위 방사성 폐기물 처분을 위한 안전성 평가 데이터인 ‘KAERI 핵종거동 지화학 통합 DB(KAERI-TDB·SDB·DDB)’를 구축, 일반에 웹으로 오픈한다고 11일 밝혔다.핵종…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 19:12",
+   "url": "https://zdnet.co.kr/view/?no=20261211191219"
+  },
   {
    "id": "e5486d37473d",
    "cat": "업무",
@@ -31,6 +41,18 @@
    "src": "디일렉",
    "date": "2026-12-11 19:06",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66742"
+  },
+  {
+   "id": "ff284a75367d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 관세로 ‘팰’ 줄만 알았지, 中을 이길 ‘패’는 안보여[북스&] - 서울경제",
+   "desc": "美, 관세로 ‘팰’ 줄만 알았지, 中을 이길 ‘패’는 안보여[북스&] 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 19:04",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rSnpqMmVaMElrMEMwanJDWVQyUVp5MlBzWklabGZ3TU5MMXRZSDVtMzBOaktzVEQwa1pXVE9RVzRQM0k4TWE0dkpaQ2tKUElmTGfSAVNBVV95cUxQWi03T0ZLSW03V0Q4V00wN2xUQ2pEcWV1eEVaLTliM3JJcGxpSlFMMjNUWVN6NjJqUkI3TFdQeXFELU5ya2k1RUJIV19XS0s2RWpuZw?oc=5"
   },
   {
    "id": "1ad75d5cc359",
@@ -538,7 +560,7 @@
    "id": "91a6422d8057",
    "cat": "IT",
    "tags": [],
-   "title": "'억대 연봉 부러웠는데'…신입은커녕 현직 개발자도 '멘붕'",
+   "title": "앞으로 뭐 해먹고 사나…'버텨봤자 권고사직' 지옥문 열렸다",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-11 17:52",
@@ -602,7 +624,7 @@
    "id": "13396c07d61f",
    "cat": "IT",
    "tags": [],
-   "title": "이해진 \"네이버, 쿠팡을 이겨라\"",
+   "title": "이해진 \"네이버, 쇼핑도 1등 해야\"",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-11 17:47",
@@ -42614,26 +42636,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-06 18:01",
    "url": "https://www.hankyung.com/article/2026120623871"
-  },
-  {
-   "id": "8f4b9476bc6c",
-   "cat": "증권",
-   "tags": [],
-   "title": "버핏이라면 한국서 뭘 샀을까…종목 추려보니 '뜻밖의 결과'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-06 18:01",
-   "url": "https://www.hankyung.com/article/2026120623691"
-  },
-  {
-   "id": "b40ff03f87e8",
-   "cat": "경제",
-   "tags": [],
-   "title": "옛 동지에서 적으로…로템·LIG '로봇개' 격돌",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-06 18:00",
-   "url": "https://www.hankyung.com/article/2026120624301"
   }
  ]
 }
