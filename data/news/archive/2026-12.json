@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 6570,
+ "count": 6577,
  "items": [
+  {
+   "id": "fbbf820ab49c",
+   "cat": "업무",
+   "tags": [],
+   "title": "Visionox's latest green pTSF OLED devices offer 31% higher efficiency and 57% longer lifetime than a production phosphorescent green",
+   "desc": "At the IDW'26 conference on December 4, Visionox presented new results from its green pTSF (phosphor-assisted TADF-sensi…",
+   "src": "OLED-Info",
+   "date": "2026-12-11 13:00",
+   "url": "https://www.oled-info.com/visionoxs-latest-green-ptsf-oled-devices-offer-31-higher-efficiency-and-57"
+  },
+  {
+   "id": "944ab1fee43d",
+   "cat": "IT",
+   "tags": [],
+   "title": "엑스엘게임즈 '아키에이지 크로니클', 신규 레이드·격투 클래스 업데이트",
+   "desc": "[지디넷코리아]엑스엘게임즈가 아키에이지 크로니클에 신규 레이드와 격투 클래스 콘텐츠를 선보인다. 계정 단위 아이템 및 하우징 부지 공유 등 이용자 의견을 반영한 편의 기능도 도입한다.엑스엘게임즈는 자사가 개발하고 직…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-11 12:47",
+   "url": "https://zdnet.co.kr/view/?no=20261211124443"
+  },
   {
    "id": "7c220451982f",
    "cat": "IT",
@@ -35,6 +55,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66706"
   },
   {
+   "id": "3881b7122360",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프·시진핑 다음주 G20 정상회의서 대면…북미대화 물꼬 트일까",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 12:05",
+   "url": "https://www.hankyung.com/article/2026121142387"
+  },
+  {
    "id": "b13e533d2c2d",
    "cat": "사회",
    "tags": [],
@@ -53,6 +83,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 12:00",
    "url": "https://www.hankyung.com/article/202612113855i"
+  },
+  {
+   "id": "f236cd9a6fcd",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다. - Vietnam.vn",
+   "desc": "트럼프 대통령은 중국과의 무역 휴전을 연장하겠다고 밝혔습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 11:58",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3gySkF5UmZESzBJbENacUtILVUxUmJTVTREMTltY1ZrbE5pRTM3NkNMdXFWSUZrTzloUUVwNXZjTlo2ekZFc3UydFNnOUZFczFCR0NMc1RMbm9zV1VoVU80VW9qTnhiMWhMSmtOR296U3lQYWFvYjczcFREaV9ONXYzeVNJS0VuQlhFY05RRnBhMzlBeUd2SWxB?oc=5"
   },
   {
    "id": "641129e75511",
@@ -253,6 +293,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 11:19",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ybzhURkhtMDJxbzVqUE9udGlDUUk3VjFVMjR2MUxnRGxPR3ZJLVBpVHBFSFo1TDhDNHJORklta0U1ZXFfNlZXY0QtcXExVURsb2VYaFlYSG1pUFV5Q1RaQXpWZnp6ekNiNDRnMHBSeV_SAXRBVV95cUxPTkFUbXY1aXNvRWNtUzBORF9VUlV5S192UkVjRWxaNVdUczdSLUMwRjB0RHFwMGh4M283V0RYSHZvRGVWX0phV2l3S2FzM1BYelF3NkZqWkowZDY1ekIyRWQzcnhpc3B1QnYwUHQtUlBzazZIcw?oc=5"
+  },
+  {
+   "id": "74dace8bf0f6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전 - 뉴스워커",
+   "desc": "미중 정상회담 앞두고 트럼프, 관세 휴전 연장 예고…반도체 갈등은 여전 뉴스워커",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 11:19",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQVRtdjVpc29FY21TME5EX1VSVXlLX3ZSRWNFbFo1V1RzN1ItQzBGMHREcXAwaHgzbzdXRFhIdm9EZVZfSmFXaXdLYXMzUFh6UXc2RmpaSjBkNjV6QjJFZDNyeGlzcHVCdjBQdC1SUHNrNkhz0gF0QVVfeXFMT05BVG12NWlzb0VjbVMwTkRfVVJVeUtfdlJFY0VsWjVXVHM3Ui1DMEYwdERxcDBoeDNvN1dEWEh2b0RlVl9KYVdpd0thczNQWHpRdzZGalpKMGQ2NXpCMkVkM3J4aXNwdUJ2MFB0LVJQc2s2SHM?oc=5"
   },
   {
    "id": "cc89c6459182",
@@ -633,6 +685,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-11 10:42",
    "url": "https://www.hankyung.com/article/2026121139216"
+  },
+  {
+   "id": "7ae9fe90417f",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아 스캔들에 유럽의 딜레마…美 요구도 中 공세도 부담 - 뉴시스",
+   "desc": "엔비디아 스캔들에 유럽의 딜레마…美 요구도 中 공세도 부담 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 10:42",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xSnJ4bXp0Y3pGT0F3ODY1VjQtZUxSNjRFN2lEUmJaaUlOYkZOYVE1X3R6SnZWWjhua0QyV1N0VTlzQkhGdHF0UG5YSzFPM3U0MDBvaU5sQk9HMTBlU0J6MU9OTVM2LU9jejFPSjdsQ3dXaXlDVnVudNIBeEFVX3lxTE9xSnJ4bXp0Y3pGT0F3ODY1VjQtZUxSNjRFN2lEUmJaaUlOYkZOYVE1X3R6SnZWWjhua0QyV1N0VTlzQkhGdHF0UG5YSzFPM3U0MDBvaU5sQk9HMTBlU0J6MU9OTVM2LU9jejFPSjdsQ3dXaXlDVnVudA?oc=5"
   },
   {
    "id": "27f9d45ff202",
@@ -8189,6 +8251,18 @@
    "src": "전자신문",
    "date": "2026-12-10 13:11",
    "url": "https://www.etnews.com/20261210000257"
+  },
+  {
+   "id": "26d09b71c709",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中섬유·의류, 美관세 피해 ‘유럽으로’ - TIN뉴스",
+   "desc": "中섬유·의류, 美관세 피해 ‘유럽으로’ TIN뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-10 13:11",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kTklUSW1QWDJsTGdOVWlBeF9laFlGWlBBNUVTdWlFREZwX2F0b01JUDBGWlI5SnNreVJMdmhPYlg2Uzkyc3c?oc=5"
   },
   {
    "id": "26ffcb5e4686",
