@@ -1,7 +1,79 @@
 {
  "month": "2026-12",
- "count": 6664,
+ "count": 6675,
  "items": [
+  {
+   "id": "a41b65403c86",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피스피스스튜디오 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000363"
+  },
+  {
+   "id": "7a30d2bc3391",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)여천NCC - 주요사항보고서(영업양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000375"
+  },
+  {
+   "id": "c69ef99ed491",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)샘표 - [정정명령부과][첨부추가]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261030000485"
+  },
+  {
+   "id": "eca130006a64",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)핌스 - [기재정정]주요사항보고서(유형자산양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000348"
+  },
+  {
+   "id": "0916a3405c52",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)GRT - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000346"
+  },
+  {
+   "id": "72ef099fb1ba",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디바이스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-11 15:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900594"
+  },
   {
    "id": "06f6450af629",
    "cat": "공시",
@@ -161,6 +233,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000290"
   },
   {
+   "id": "3f87c51337ce",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코오롱티슈진, 인보사 美 3상 잇단 실패 여파에 약세 지속",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 14:39",
+   "url": "https://www.hankyung.com/article/202612114513i"
+  },
+  {
    "id": "e258777540e3",
    "cat": "공시",
    "tags": [
@@ -194,6 +278,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 14:37",
    "url": "https://zdnet.co.kr/view/?no=20261211143247"
+  },
+  {
+   "id": "f26de05a53a6",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "메모리 값 오른 탓에... 하이퍼엑셀, 베르다 출시가 최대 50% 인상",
+   "desc": "하이퍼엑셀이 1세대 인공지능(AI) 추론용 반도체 '베르다(Bertha)'의 출시 가격을 당초 계획보다 최대 50% 높일 전망이다. 메모리 반도체 가격 급등으로 원가 부담이 커진 영향이다.11일 업계에 따르면 하이퍼…",
+   "src": "디일렉",
+   "date": "2026-12-11 14:36",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66699"
   },
   {
    "id": "955c0efad62b",
@@ -263,6 +359,18 @@
    "src": "DART 공시",
    "date": "2026-12-11 14:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211900512"
+  },
+  {
+   "id": "448c2d340937",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 - 더구루",
+   "desc": "트럼프, 美·中 무역 휴전 연장 선언…희토류·대두 협상 변수 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYnBtMXY2SnlGb2FiWHJhS2N2SnFBZEtkd05lbk1kY2dzT0RzNnljZVZvZEZVdGh2X19MZ1RMcTBLaG5Zb09NSU9kQlFlREhhMFZ5Y1ZNejlrclRUeG1xQzdrYw?oc=5"
   },
   {
    "id": "89de086ca87f",
@@ -513,6 +621,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 14:00",
    "url": "https://zdnet.co.kr/view/?no=20261211102846"
+  },
+  {
+   "id": "5abb1c52bd0b",
+   "cat": "업무",
+   "tags": [],
+   "title": "딥엑스, IP-R&D 우수기관 최우수상 수상",
+   "desc": "딥엑스가 글로벌 반도체, IT 기업의 특허를 분석해 차세대 인공지능(AI) 반도체 개발 전략에 활용한 성과로 '2026년 IP-R&D 우수기관' 최우수상을 받았다.딥엑스는 11일 열린 2026 IP-R&D 컨퍼런스에…",
+   "src": "디일렉",
+   "date": "2026-12-11 14:00",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66709"
   },
   {
    "id": "a188c51bd97c",
@@ -13121,6 +13239,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 21:56",
    "url": "https://zdnet.co.kr/view/?no=20261209093120"
+  },
+  {
+   "id": "e1ccf7ce6d27",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘첩첩산중’ 엔비디아, 칩 수출 통제 위반으로 거액 벌금도 예고 - 헤럴드경제 미주판",
+   "desc": "‘첩첩산중’ 엔비디아, 칩 수출 통제 위반으로 거액 벌금도 예고 헤럴드경제 미주판",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-09 21:52",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BOFQxTnR0UnZMUjVJVFBUb0xTZXlmUFVhSEdteFY2ZlFBOElDTkluVnlXMTF4TGJtNk11UHltX3duMUszdFlDY0hqSVUxaE9GSXdrVi02ZndvaHFGRG5BUQ?oc=5"
   },
   {
    "id": "2810abed3e38",
