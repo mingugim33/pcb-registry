@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 6559,
+ "count": 6565,
  "items": [
+  {
+   "id": "d55e8aec1acf",
+   "cat": "업무",
+   "tags": [],
+   "title": "MS IIS 또 취약점 발견…2700여 기업·3000대 서버 침해",
+   "desc": "마이크로소프트(MS)가 지난 8일 공개한 취약점 '네메스IIS(NemesIIS, CVE-2026-142748)'의 공격 사례를 조사하는 과정에서 또 다른 취약점을 발견하고 긴급 보안 패치를 배포했다. MS가 정기 보…",
+   "src": "디일렉",
+   "date": "2026-12-11 12:07",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66706"
+  },
+  {
+   "id": "b13e533d2c2d",
+   "cat": "사회",
+   "tags": [],
+   "title": "종로학원 \"서울 의대 가려면 413~414점…전년比 최대 10점↓\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 12:03",
+   "url": "https://www.hankyung.com/article/2026121142317"
+  },
   {
    "id": "641129e75511",
    "cat": "IT",
@@ -31,6 +51,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 11:51",
    "url": "https://zdnet.co.kr/view/?no=20261211115141"
+  },
+  {
+   "id": "ebe7b3481931",
+   "cat": "국제",
+   "tags": [],
+   "title": "이란 안보수장, 네타냐후 실각에 \"망상과 범죄에 기반한 정책 끝나\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 11:47",
+   "url": "https://www.hankyung.com/article/2026121142067"
+  },
+  {
+   "id": "2ffee385149e",
+   "cat": "국제",
+   "tags": [],
+   "title": "블랙록 CIO \"美 기준금리 인상, AI 과열 냉각 효과 미미…서민만 부담\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 11:46",
+   "url": "https://www.hankyung.com/article/2026121142057"
   },
   {
    "id": "f2ff44a06839",
@@ -63,6 +103,18 @@
    "src": "DART 공시",
    "date": "2026-12-11 11:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800354"
+  },
+  {
+   "id": "b6ae3eeee00e",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오전시황] 코스피 1.6조 던지는 외국인...로봇株는 강세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 11:40",
+   "url": "https://www.hankyung.com/article/202612114162i"
   },
   {
    "id": "eb8f73eb41ab",
@@ -181,6 +233,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 11:16",
    "url": "https://www.hankyung.com/article/202612113988g"
+  },
+  {
+   "id": "1e900751e1e8",
+   "cat": "IT",
+   "tags": [],
+   "title": "“한올바이오파마, 자가면역 신약 출시 전망 앞당겨…내년 임상 관건”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 11:16",
+   "url": "https://www.hankyung.com/article/202612114117i"
   },
   {
    "id": "09da81c68c49",

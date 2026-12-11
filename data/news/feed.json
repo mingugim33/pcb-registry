@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-11 12:00",
+ "updated": "2026-12-11 12:15",
  "count": 4000,
  "items": [
+  {
+   "id": "d55e8aec1acf",
+   "cat": "업무",
+   "tags": [],
+   "title": "MS IIS 또 취약점 발견…2700여 기업·3000대 서버 침해",
+   "desc": "마이크로소프트(MS)가 지난 8일 공개한 취약점 '네메스IIS(NemesIIS, CVE-2026-142748)'의 공격 사례를 조사하는 과정에서 또 다른 취약점을 발견하고 긴급 보안 패치를 배포했다. MS가 정기 보…",
+   "src": "디일렉",
+   "date": "2026-12-11 12:07",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66706"
+  },
+  {
+   "id": "b13e533d2c2d",
+   "cat": "사회",
+   "tags": [],
+   "title": "종로학원 \"서울 의대 가려면 413~414점…전년比 최대 10점↓\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-11 12:03",
+   "url": "https://www.hankyung.com/article/2026121142317"
+  },
   {
    "id": "641129e75511",
    "cat": "IT",
@@ -31,6 +51,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 11:51",
    "url": "https://zdnet.co.kr/view/?no=20261211115141"
+  },
+  {
+   "id": "ebe7b3481931",
+   "cat": "국제",
+   "tags": [],
+   "title": "이란 안보수장, 네타냐후 실각에 \"망상과 범죄에 기반한 정책 끝나\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 11:47",
+   "url": "https://www.hankyung.com/article/2026121142067"
+  },
+  {
+   "id": "2ffee385149e",
+   "cat": "국제",
+   "tags": [],
+   "title": "블랙록 CIO \"美 기준금리 인상, AI 과열 냉각 효과 미미…서민만 부담\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-11 11:46",
+   "url": "https://www.hankyung.com/article/2026121142057"
   },
   {
    "id": "f2ff44a06839",
@@ -63,6 +103,18 @@
    "src": "DART 공시",
    "date": "2026-12-11 11:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211800354"
+  },
+  {
+   "id": "b6ae3eeee00e",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오전시황] 코스피 1.6조 던지는 외국인...로봇株는 강세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-11 11:40",
+   "url": "https://www.hankyung.com/article/202612114162i"
   },
   {
    "id": "eb8f73eb41ab",
@@ -181,6 +233,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 11:16",
    "url": "https://www.hankyung.com/article/202612113988g"
+  },
+  {
+   "id": "1e900751e1e8",
+   "cat": "IT",
+   "tags": [],
+   "title": "“한올바이오파마, 자가면역 신약 출시 전망 앞당겨…내년 임상 관건”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-11 11:16",
+   "url": "https://www.hankyung.com/article/202612114117i"
   },
   {
    "id": "09da81c68c49",
@@ -346,7 +408,7 @@
    "id": "778f13e569be",
    "cat": "증권",
    "tags": [],
-   "title": "여전히 물려있는 이차전지 투자자들…탈출 전략 짜보니",
+   "title": "여전히 물려있는 이차전지 개미들…탈출 전략 짜보니",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-11 10:58",
@@ -511,10 +573,8 @@
   {
    "id": "6de4b1dd636d",
    "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "코스피 '매도 사이드카' 울렸는데…되레 장중 8% 급등한 달바 [종목+]",
+   "tags": [],
+   "title": "코스피 '매도 사이드카' 울렸는데…8% 치솟은 '이 회사' [종목+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-11 10:42",
@@ -727,8 +787,8 @@
    "id": "606bcbc775d0",
    "cat": "업무",
    "tags": [],
-   "title": "美 항소법원, 삼성D·中 패널 4사 특허 분쟁서 '2025년 특허 유효 결정' 유지",
-   "desc": "미국 연방순회항소법원 재판부가 최근 삼성디스플레이 미국 유기발광다이오드(OLED) 특허 3건에 대해 유효성을 인정한 미국 특허심판원(PTAB)이 지난해 1월 내린 최종 결정을 인용했다. 특허심판원이 BOE, CSOT…",
+   "title": "美 항소법원, 삼성D·中 패널 3사 특허 분쟁서 '2025년 특허 유효 결정' 유지",
+   "desc": "미국 연방순회항소법원 재판부가 최근 삼성디스플레이 미국 유기발광다이오드(OLED) 특허 3건에 대해 유효성을 인정한, 미국 특허심판원(PTAB)의 지난해 1월 최종 결정을 인용했다. 특허심판원이 BOE, CSOT,…",
    "src": "전자신문",
    "date": "2026-12-11 10:25",
    "url": "https://www.etnews.com/20261211000107"
@@ -42501,78 +42561,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-05 14:13",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3REtqZUd1Sm1jMS14a2Z6VldObXNIQ0E3WUF4c0FUQzU0ZnpEUWZiV1JwczlOem9WSEJub2ZqZzVqeU9OY1JGVG56UkZqaHFZZjR4WktkY2lSVmpTLUVJWTFabUJrVzBh0gFnQVVfeXFMTUlXX2ZxOUtZbjBSSkd5eVhxM1VWSTUxSEZaeEh4NUNLaHpFRUloQnNJdDhsa1FxeGJ5NlhUMUpjaWU3by1NVTF0R2ViSWlUMDlHLTNBWWJMU2hZTlcxM0Y2a05ObnlYbw?oc=5"
-  },
-  {
-   "id": "595bb2163d1f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 한국 거론하며 관세 압박…“美 공장 없으면 최대 300%” - 메트로신문",
-   "desc": "트럼프, 한국 거론하며 관세 압박…“美 공장 없으면 최대 300%” 메트로신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:09",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aN25mSmRSS0NRQURydTZ5Rko4MTBRSVk4MFVIQmVoY1ZTbDd2aGhHNXhueS1JcERHcWE3NDM5YnVwZEV6SmY0N2hJSnNTTWlNcnRQaXc2SnNFbjlDQXVSbA?oc=5"
-  },
-  {
-   "id": "f9db0d06ad8f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "“美에 공장 안 지으면 관세 300%”…트럼프, 또 관세 압박 - 매일경제",
-   "desc": "“美에 공장 안 지으면 관세 300%”…트럼프, 또 관세 압박 매일경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:08",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5EdXZ3dFFnT2ExNVlIZ0pQeGFLMEY2ZWRPSFJYRjl3WE1sN1pBbXlVdTc2MHVqRDZld05MeW1RRDhJNy1TVXc?oc=5"
-  },
-  {
-   "id": "8e844e9bcf9b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "또 한국 콕 짚어 경고한 트럼프…“미국에 공장 안 지으면 관세 300%” - 매일경제",
-   "desc": "또 한국 콕 짚어 경고한 트럼프…“미국에 공장 안 지으면 관세 300%” 매일경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:08",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fTmlkWkcwVE5KNXVmUXFfZXBaQmVUNVN1RzE1QlRCaEpWMEFpSWQyVVN6TDZneDZVQWxiWFJLZ3luMzd5dnEtQkZ1LXVPeW85Qnc?oc=5"
-  },
-  {
-   "id": "d187b7bc7db5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 또 \"미국에 공장 안 지으면 300% 관세\" - SBS 뉴스",
-   "desc": "트럼프, 또 \"미국에 공장 안 지으면 300% 관세\" SBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:07",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkTXhjdjMxN0Jld1g1QVFXcmp6UGpWb3IxNWdxNFdWY3BRX2E1ZlJkQm9kem5FTDVsT1dFN3pWNUF0Zjk3eUZ0NzhwQ0FzSDJhMnUtZWozdGNmRGtHRXhsS1JYZEg4cEN0MHc?oc=5"
-  },
-  {
-   "id": "9f021db666d4",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세를 외교·안보 협상 무기로 - 프리진뉴스",
-   "desc": "트럼프 \"美에 공장 안 지으면 최대 300% 관세\"…관세를 외교·안보 협상 무기로 프리진뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:07",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PV2JMZ2RDdHRtdEdMZnJaSDBlZjJlSTMzdWJaQzVhVjZTaVNaR1IyTmI1UGkxZW14U09uRHQ0RkRFZGMzZk1YcU5WaXJxYmZwdnNuXzVWaHJTMXZXa0Z0X3M5QXByY19TRk84QTVMTQ?oc=5"
-  },
-  {
-   "id": "a09eec173a3d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 또 \"미국에 공장 안 지으면 300% 관세\" - news.sbs.co.kr",
-   "desc": "트럼프, 또 \"미국에 공장 안 지으면 300% 관세\" news.sbs.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-05 14:07",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZVkxxNXRKX0k3a2xiVFRka1JOcmxubUZqcjlvYWM0SjNZQVJzNXZvcG13MzVhWWFPbUw2dUFuTkZoakxFbTE0SXlkT1N5NWROSU8xQkpFQUxOX1RLamNLTUhfVW52Zw?oc=5"
   }
  ]
 }
