@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-12 18:00",
+ "updated": "2026-12-12 18:30",
  "count": 4000,
  "items": [
+  {
+   "id": "ff2d5dfb8427",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI에게 어디까지 자율성을 허용할 것인가",
+   "desc": "[지디넷코리아]1994년 2월, 미국 연방수사국(FBI)은 중앙정보국(CIA)에서 30년 넘게 근무한 앨드리치 에임스(Aldrich Ames)를 간첩 혐의로 체포했다. 미국 정보기관의 핵심 기밀에 접근할 수 있었던…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-12 18:10",
+   "url": "https://zdnet.co.kr/view/?no=20261212181028"
+  },
   {
    "id": "2c412504570e",
    "cat": "IT",
@@ -33,6 +43,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-12 17:00",
    "url": "https://zdnet.co.kr/view/?no=20261212170015"
+  },
+  {
+   "id": "bb8c0a5020d2",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"아빠가 이런 것까지\"…'600억 광주 유지' 김가연 학창시절",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-12 16:57",
+   "url": "https://www.hankyung.com/article/2026121258627"
   },
   {
    "id": "9bf56106899b",
@@ -42675,26 +42695,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 10:01",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nUDFzc2g0VmMtYXBxVExoS05CeGxfX3FLMDFZMFJRWE5zZW1RV2gyWVJ5TFpaUm9GeVE1dGh4VU9ZRW8xemFTQlNEM3c?oc=5"
-  },
-  {
-   "id": "844a150047f8",
-   "cat": "IT",
-   "tags": [],
-   "title": "LG전자, 내년 CES서 에이전틱 AI TV·오디오·IT 기기 공개",
-   "desc": "[지디넷코리아]LG전자가 세계 최대 가전·정보기술(IT) 전시회 CES 2027 개막에 앞서 에이전틱 인공지능(AI)을 탑재한 차세대 미디어 엔터테인먼트 신제품을 공개한다.LG전자는 내년 1월 4일(현지시간) 미국…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 10:00",
-   "url": "https://zdnet.co.kr/view/?no=20261207084625"
-  },
-  {
-   "id": "735b6e5d44a7",
-   "cat": "업무",
-   "tags": [],
-   "title": "LG전자, CES 2027 앞두고 '더 프리뷰' 개최",
-   "desc": "LG전자가 CES 2027 개막에 앞서 2027년형 TV, 오디오, IT 신제품을 공개한다.LG전자는 내년 1월 4일 미국 라스베이거스 퐁텐블로 호텔에서 단독 행사 '더 프리뷰'를 열고 8일까지 관련 전시를 진행한다…",
-   "src": "디일렉",
-   "date": "2026-12-07 10:00",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66427"
   }
  ]
 }
