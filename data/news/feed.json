@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 16:30",
+ "updated": "2026-12-12 16:45",
  "count": 4000,
  "items": [
   {
@@ -13,6 +13,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261212162701"
   },
   {
+   "id": "a80c4f30257c",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 탄핵 반발 고교까지 번졌다…대구과학고 첫 시국선언",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-12 16:27",
+   "url": "https://www.hankyung.com/article/2026121258507"
+  },
+  {
    "id": "ce4f41f6fab5",
    "cat": "IT",
    "tags": [],
@@ -21,6 +31,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-12 16:04",
    "url": "https://zdnet.co.kr/view/?no=20261212160444"
+  },
+  {
+   "id": "f814d0fe2560",
+   "cat": "증권",
+   "tags": [],
+   "title": "'매도의 신' 조윤남 \"삼전 최저점 부근…진짜 매수는 내년 1분기부터\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-12 16:00",
+   "url": "https://www.hankyung.com/article/202612087347i"
   },
   {
    "id": "caa52de5dfde",
@@ -43,6 +63,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-12 15:49",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZY2V4Um51S0lYQjFtdmN3VDI2T0JxWHNZLU9WcGNoLUxfSWlOVkNxYTdwV1NiNHN1aFMxTEJFODctNmw5NGQ4YWFUeUdWWDRZU25sVmpUcDdud0xJamUwZNIBeEFVX3lxTE1DeTh4QWM4X0kxc1UyWkRzTm1Dck92RXdEcEFHVU10LUVFV1UyLTNZeHpram1xLVVMOHZXbVlUSDk5RXN6U2hGQV85aGJkYjJDOU1FanZDYXFwNGZVN3JNMGNpbHh1ZVdoVEh0TnpuVnhUcFVtbkdfTw?oc=5"
+  },
+  {
+   "id": "7f650f883ff3",
+   "cat": "사회",
+   "tags": [],
+   "title": "2년 전 계엄 규탄했던 대학생들…이번엔 \"조희대 탄핵 반대\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-12 15:48",
+   "url": "https://www.hankyung.com/article/2026121258387"
   },
   {
    "id": "a470a7b9613e",
@@ -102,7 +132,7 @@
    "id": "2b8f06cf29c1",
    "cat": "증권",
    "tags": [],
-   "title": "110조 증발한 ETF 시장…상장폐지 몰린 '이 상품' [이수의 ETF줌인]",
+   "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-12 15:00",
@@ -42663,38 +42693,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 09:50",
    "url": "https://zdnet.co.kr/view/?no=20261207091019"
-  },
-  {
-   "id": "0ea6727478f3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한신공영 - 주요사항보고서(자기주식취득신탁계약체결결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 09:50",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000015"
-  },
-  {
-   "id": "3525294eac90",
-   "cat": "증권",
-   "tags": [],
-   "title": "코스피 5340선 찍고 상승분 반납…외국인 매도에 보합권 후퇴",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 09:49",
-   "url": "https://www.hankyung.com/article/2026120733696"
-  },
-  {
-   "id": "2f1f0785c04c",
-   "cat": "경제",
-   "tags": [],
-   "title": "신세계까사 '마테라소', 'RO 레스트 오브젝트'로 바꿨다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 09:48",
-   "url": "https://www.hankyung.com/article/202612073361i"
   }
  ]
 }
