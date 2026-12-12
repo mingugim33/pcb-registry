@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 13:45",
+ "updated": "2026-12-12 14:00",
  "count": 4000,
  "items": [
   {
@@ -13,6 +13,26 @@
    "src": "전자신문",
    "date": "2026-12-12 13:08",
    "url": "https://www.etnews.com/20261212000031"
+  },
+  {
+   "id": "d2b79850690f",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"이게 된다고?\" 열일 영상 찍었을 뿐인데…4년차 알바의 '기적' [김소연의 얼굴전략]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-12 13:00",
+   "url": "https://www.hankyung.com/article/202612114294g"
+  },
+  {
+   "id": "ecfc782f4738",
+   "cat": "경제",
+   "tags": [],
+   "title": "무역전쟁이 기업의 미래를 빼앗는 방식 [경제학 산책]﻿",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-12 13:00",
+   "url": "https://www.hankyung.com/article/202612099722i"
   },
   {
    "id": "dd80016aab3d",
@@ -42669,30 +42689,6 @@
    "src": "DART 공시",
    "date": "2026-12-07 09:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800227"
-  },
-  {
-   "id": "628022cc8692",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 관세 위험, 기업은 공급망을 어떻게 관리해야 하는가? - 한국세정신문",
-   "desc": "미국의 관세 위험, 기업은 공급망을 어떻게 관리해야 하는가? 한국세정신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 09:29",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BcGtYWHhHalRsV2E1OHRLZmNBcm9oNEFpTWpTNXVXS00tamt1eTB0c3gxNnpoRXpOdVhrZkRNUmo4aERGWHpJZ0ZtU1hIYUhuSVJyaHk5YmxXZTBSOW9na3VMSE9TczA?oc=5"
-  },
-  {
-   "id": "65664fca2863",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 관세 위험, 기업은 공급망을 어떻게 관리해야 하는가? - 한국세정신문",
-   "desc": "미국의 관세 위험, 기업은 공급망을 어떻게 관리해야 하는가? 한국세정신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 09:29",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11X2lleGZld0liT255aVdyRDQ0bFFaLWdHQm1JUml6bVZDdWJrTml4bVhsV2xpY05HamV5c19lYk9uTmJkbGtleG9xa2ZvUmsxMlhmZXNzSUFrV0tHWGNLSEREbTQ?oc=5"
   }
  ]
 }
