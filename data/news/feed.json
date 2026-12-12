@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-13 07:00",
+ "updated": "2026-12-13 07:30",
  "count": 4000,
  "items": [
+  {
+   "id": "a86360f51ce6",
+   "cat": "IT",
+   "tags": [],
+   "title": "파이토치로 기운 AI 개발 생태계…구글, 텐서플로 신기능 개발 중단",
+   "desc": "[지디넷코리아]구글이 오픈소스 머신러닝 프레임워크 '텐서플로'의 신기능 개발을 중단하고 유지보수 지원으로 전환한다. 파이토치로 AI 개발 생태계가 기울며 지원을 최소화하는 모양새다.구글은 텐서플로 2.22를 공개하며…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 07:20",
+   "url": "https://zdnet.co.kr/view/?no=20261212204516"
+  },
   {
    "id": "6e5ca5fb4e52",
    "cat": "IT",
@@ -11,6 +21,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 07:00",
    "url": "https://zdnet.co.kr/view/?no=20261211130900"
+  },
+  {
+   "id": "4164dfe89b29",
+   "cat": "증권",
+   "tags": [],
+   "title": "12월 1~10일 잠정수출 실적 공개…업종별 투자전략은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-13 07:00",
+   "url": "https://www.hankyung.com/article/202612114837i"
   },
   {
    "id": "6ad5fd4c7773",
@@ -37,7 +57,7 @@
    "cat": "업무",
    "tags": [],
    "title": "화웨이, 올해 AI칩 '어센드' 출하량 100만개 돌파…연매출 첫 1조 위안 달성 전망",
-   "desc": "[지디넷코리아]중국 통신·반도체 기업 화웨이(Huawei)의 자체 인공지능(AI) 컴퓨팅 제품군 '어센드(Ascend)' 출하량이 올해 시장 기대치를 웃돌며 100만 개를 돌파했다. 화웨이는 AI 반도체를 핵심 동력…",
+   "desc": "[지디넷코리아]중국 통신장비·반도체 기업 화웨이의 자체 인공지능(AI) 컴퓨팅 제품군 '어센드(Ascend)' 출하량이 올해 시장 기대치를 웃돌며 100만 개를 돌파했다. 화웨이는 AI 반도체를 핵심 동력으로 삼아…",
    "src": "ZDNet Korea",
    "date": "2026-12-13 06:30",
    "url": "https://zdnet.co.kr/view/?no=20261212224222"
@@ -42691,28 +42711,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 11:01",
    "url": "https://www.hankyung.com/article/202612073648g"
-  },
-  {
-   "id": "cadb39781e2a",
-   "cat": "IT",
-   "tags": [],
-   "title": "류제명 차관, 폴란드 의원단과 AI 정책 협력 논의",
-   "desc": "[지디넷코리아]한국과 폴란드가 AI 정책, 입법 경험을 공유하고 안전한 AI 생태계 조성을 위한 협력에 나선다.과학기술정보통신부는 류제명 차관이 폴란드 하원 AI 알고리즘 투명성 상설소위원회 의원단과 면담하고, 양국…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 11:00",
-   "url": "https://zdnet.co.kr/view/?no=20261204191131"
-  },
-  {
-   "id": "578290cbe3b2",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[이효성 주필의 시사 나침반] 다시 시작된 트럼프 대통령의 관세 전쟁 - 한양경제",
-   "desc": "[이효성 주필의 시사 나침반] 다시 시작된 트럼프 대통령의 관세 전쟁 한양경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 11:00",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0Q0QyRi1vaF9zZTJhS01rUHdTT1pUMUptMFZsMDlLaDN2cE5WWjJlZ2pZVHVWX3pkcnc3TWdkR1QzNzZ3bE5WRC1Lb19jem5DVkRtMHl2ZHJaRThoVkpPZWxSdFBrWjI1cENheUJaN3JOdw?oc=5"
   }
  ]
 }
