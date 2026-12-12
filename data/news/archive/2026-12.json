@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 7077,
+ "count": 7080,
  "items": [
+  {
+   "id": "34e1ca40d279",
+   "cat": "IT",
+   "tags": [],
+   "title": "강아지도 MBTI 있다…\"5가지 성격유형 지녀\"",
+   "desc": "[지디넷코리아]견종과 관계없이 개의 성격이 크게 5가지 유형으로 나뉜다는 연구 결과가 나왔다.과학매체 사이언스얼럿은 11일(현지시간) 영국 이스트런던대학교(UEL)와 미국 펜실베이니아대학교 연구진이 반려견의 성격을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-12 08:58",
+   "url": "https://zdnet.co.kr/view/?no=20261211172125"
+  },
   {
    "id": "74517b580294",
    "cat": "업무",
@@ -45,6 +55,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-12 08:00",
    "url": "https://www.hankyung.com/article/202612115131i"
+  },
+  {
+   "id": "a6f6c893c242",
+   "cat": "IT",
+   "tags": [],
+   "title": "바이오시밀러 시장 키우는 선진국…삼성에피스·셀트리온 '기대'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-12 08:00",
+   "url": "https://www.hankyung.com/article/202612114013i"
   },
   {
    "id": "ec754f619f20",
@@ -123,6 +143,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-12 07:18",
    "url": "https://www.hankyung.com/article/2026121255167"
+  },
+  {
+   "id": "4be4bffee94d",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "엔비디아 젠슨 황, 미 의회 비공개 회의…중국 AI 반도체 불법 유통 의혹 쟁점 - 제민일보",
+   "desc": "엔비디아 젠슨 황, 미 의회 비공개 회의…중국 AI 반도체 불법 유통 의혹 쟁점 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-12 07:06",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90T3NLb3ZHOXZzUGdUVHAtVkg1bDZnaTF4djZqb2tiejdXVWt5NnBBSHlHTlp3NmRPTTdOcm1UMmp5NWRaUkUxWDk5NjZfVVZKTFdMdFRyN3BIOHd4SkQ5U2tjVjlGc1E?oc=5"
   },
   {
    "id": "029aef4b2b2f",
