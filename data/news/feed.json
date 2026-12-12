@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-13 06:15",
+ "updated": "2026-12-13 06:30",
  "count": 4000,
  "items": [
+  {
+   "id": "ed15548d0c98",
+   "cat": "업무",
+   "tags": [],
+   "title": "화웨이, 올해 AI칩 '어센드' 출하량 100만개 돌파…연매출 첫 1조 위안 달성 전망",
+   "desc": "[지디넷코리아]중국 통신·반도체 기업 화웨이(Huawei)의 자체 인공지능(AI) 컴퓨팅 제품군 '어센드(Ascend)' 출하량이 올해 시장 기대치를 웃돌며 100만 개를 돌파했다. 화웨이는 AI 반도체를 핵심 동력…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 06:30",
+   "url": "https://zdnet.co.kr/view/?no=20261212224222"
+  },
   {
    "id": "0b666182e667",
    "cat": "업무",
@@ -8345,6 +8355,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 09:25",
    "url": "https://zdnet.co.kr/view/?no=20261211090758"
+  },
+  {
+   "id": "2103f39e8a33",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한국 대기업 절반 이상 “내년 최대 위험은 미중 갈등”…관세부터 원가 상승까지 - 재경일보",
+   "desc": "한국 대기업 절반 이상 “내년 최대 위험은 미중 갈등”…관세부터 원가 상승까지 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-11 09:23",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02MGNVX1hVZ0NQQ0V6VDV5XzNISlR4SmhnWFZFVDBMdWFaME9hU2h0c2cwSWFod1JZR0UwSHliZmNYSjJUTlE5S1A2dw?oc=5"
   },
   {
    "id": "c5113930b7ad",
@@ -42691,30 +42713,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 10:56",
    "url": "https://www.hankyung.com/article/202612073631g"
-  },
-  {
-   "id": "b5862b430382",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)코닉오토메이션 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 10:53",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900292"
-  },
-  {
-   "id": "eecc92f89bf5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)일월지엠엘 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 10:53",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000055"
   }
  ]
 }
