@@ -1,7 +1,91 @@
 {
  "month": "2026-12",
- "count": 7112,
+ "count": 7120,
  "items": [
+  {
+   "id": "7fcc2917a310",
+   "cat": "IT",
+   "tags": [],
+   "title": "기지국 끊겨도 위성으로 전환...LTE 음성통화 핸드오버 첫 시연",
+   "desc": "[지디넷코리아]미국 AT&T와 AST스페이스모바일이 일반 스마트폰으로 통화하던 중 연결을 지상 기지국에서 저궤도 위성으로 넘겼다가 다시 지상망으로 돌리는 데 성공했다. 기지국 신호가 닿지 않는 곳으로 이동할 때 전화…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-12 11:22",
+   "url": "https://zdnet.co.kr/view/?no=20261212112242"
+  },
+  {
+   "id": "9dfc6993ba77",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 수입배터리 등 국가안보 조사 착수…대중국 추가관세 포석 - KBS 뉴스",
+   "desc": "미국, 수입배터리 등 국가안보 조사 착수…대중국 추가관세 포석 KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-12 11:14",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xajBZVkRiQWpOUWdXeDVHcDZuaXNzTEtOMTFkczBpMEdxVm1Bd1paYWFGVV9uYTFudVVEbGZERERObk5Kc1ZrTDlkMUlyOU5lSGxNZDliMmwxV2M?oc=5"
+  },
+  {
+   "id": "2e1e9e86b562",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨 ‘마비노기 모바일’ 시즌3…\"콘텐츠 더 자주, 반복 파밍 부담은 낮게\"",
+   "desc": "[지디넷코리아]넥슨이 ‘마비노기 모바일’ 시즌3부터 전투 콘텐츠를 선보이는 간격을 줄이고 반복 파밍 부담을 낮춘다. 신규 어비스와 레이드를 비롯한 전투 콘텐츠 8종을 순차적으로 선보이는 한편, 쉬는 시간에 쌓인 보너…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-12 11:11",
+   "url": "https://zdnet.co.kr/view/?no=20261212002955"
+  },
+  {
+   "id": "a78f38f1e563",
+   "cat": "IT",
+   "tags": [],
+   "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다",
+   "desc": "[지디넷코리아]내년 전 세계 기업용 로봇 시장 규모가 71조원을 넘어설 것이라는 전망이 나왔다.글로벌 시장조사업체 가트너는 2027년 기업용 로봇 매출이 540억 달러(약 71조 1000억원)에 달할 것으로 12일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-12 11:10",
+   "url": "https://zdnet.co.kr/view/?no=20261211150254"
+  },
+  {
+   "id": "f5772c890390",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석 - 연합뉴스",
+   "desc": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-12 11:09",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNFhwNXBRVFcwbHdJM29mYU9fWHYzWFFjTDlSazlvQVFmS2t5SUNPY0pIWWJIeGFTVlNGbUZ1NEw2YXdNS25yNTVCRXcwRnZlSjBFbHQ5bzkxUkHSAWBBVV95cUxORmJxNnZIblY1MnhqRWcxZllMRDdmaFJrMzM3a29BT1hsNmNYUGh6UVU3b2x6NWVpR3l3cTBFLWNKd1I5cVZYRi1kUnlYNjhlZGtBMWVRdjBmRG5PWkt6OUw?oc=5"
+  },
+  {
+   "id": "ec28496ca2ea",
+   "cat": "업무",
+   "tags": [],
+   "title": "아이폰 에어2가 마지막…초슬림 아이폰 단종설 솔솔",
+   "desc": "[지디넷코리아]애플이 내년 초 아이폰 에어2를 출시한 뒤 후속 모델인 아이폰 에어3를 내놓지 않고 초슬림 아이폰 라인업을 중단할 수 있다는 전망이 나왔다.IT매체 폰아레나는 11일(현지시간) 중국 IT 팁스터 픽스드…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-12 11:07",
+   "url": "https://zdnet.co.kr/view/?no=20261212073226"
+  },
+  {
+   "id": "ff9f4cd68956",
+   "cat": "IT",
+   "tags": [],
+   "title": "[AI 리더스] 데이터브릭스 \"토큰 맥싱보다 업무당 비용 따져야\"",
+   "desc": "[지디넷코리아]\"최근 기업들이 토큰을 얼마나 썼는지, 충분히 쓰고 있는지에 지나치게 집중하는 경향이 있습니다. 같은 결과를 내는 데도 모델마다 쓰는 토큰의 양과 걸리는 시간은 다릅니다. 토큰 사용량만으로 AI 성과를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-12 11:04",
+   "url": "https://zdnet.co.kr/view/?no=20261211145354"
+  },
+  {
+   "id": "99975329b471",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 경쟁력, 데이터센터 용량보다 운영이 좌우\"",
+   "desc": "[지디넷코리아]AI 데이터센터 경쟁력으로 연산 처리 용량보다 전력과 냉각, 구축 속도, 운영 안정성을 하나로 묶는 통합 인프라 역량이란 의견이 이목을 끈다.폴 타이어 슈나이더일렉트릭 AI 에코시스템 부사장 최근 SK…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-12 11:02",
+   "url": "https://zdnet.co.kr/view/?no=20261212110241"
+  },
   {
    "id": "3691103dee84",
    "cat": "업무",
