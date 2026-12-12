@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-12 23:45",
+ "updated": "2026-12-13 00:15",
  "count": 4000,
  "items": [
+  {
+   "id": "1f5ed8431905",
+   "cat": "업무",
+   "tags": [],
+   "title": "엔비디아, AI 서버 안 팔고 빌려준다",
+   "desc": "엔비디아가 일부 클라우드 기업에 인공지능(AI) 반도체를 판매하는 대신 이를 탑재한 서버를 빌려주는 방식으로 사업 모델을 바꾼다. 장비의 소유권을 직접 갖고 어디에서 누가 사용하는지 관리하겠다는 것이다.미국의 수출…",
+   "src": "디일렉",
+   "date": "2026-12-13 00:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66735"
+  },
+  {
+   "id": "f939799f174b",
+   "cat": "업무",
+   "tags": [],
+   "title": "태성, 심텍 소캠 기판용 도금장비 첫 공급",
+   "desc": "태성이 심텍에 소캠(SOCAMM) 기판용 비아 필(Via Fill) 동도금장비를 첫 공급한다. 기존 습식(WET) 공정 장비 사업을 도금 공정까지 확대한 것이다.태성은 심텍으로부터 소캠 기판 양산라인용 동도금장비를…",
+   "src": "디일렉",
+   "date": "2026-12-13 00:04",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66736"
+  },
+  {
+   "id": "0fe0c1aae129",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고]김태정(삼성글로벌리서치 부사장)씨 모친상",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-12 23:35",
+   "url": "https://www.hankyung.com/article/202612125984i"
+  },
   {
    "id": "3587128c585d",
    "cat": "업무",
@@ -42674,36 +42704,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 10:30",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5X2JSRkEzdlc1QktUR2NrQ3c4OUVMeVZGdC1jc3oyaXNzRHh5Snl5ODRfcEpjc2I0N1ZRZnFGMnYwcHo5WkQ3QlRFU3lybmU0Y1lz?oc=5"
-  },
-  {
-   "id": "4e1ba80f93c2",
-   "cat": "IT",
-   "tags": [],
-   "title": "LG엔솔, 글로벌 생산 중단…해킹 피해 확산 방지",
-   "desc": "[지디넷코리아]LG에너지솔루션이 사이버공격 피해 확산을 막기 위해 전체 글로벌 생산 활동을 중단했다.LG에너지솔루션은 지난 6일 새벽 외부로부터의 사이버 공격을 확인하고, 추가 피해 확산을 막기 위해 국내외 시스템을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 10:28",
-   "url": "https://zdnet.co.kr/view/?no=20261207101851"
-  },
-  {
-   "id": "1389d1736cd4",
-   "cat": "IT",
-   "tags": [],
-   "title": "카카오·카이스트 공동 연구 MTM 논문…'뉴립스 2026' 채택",
-   "desc": "[지디넷코리아]카카오는 카이스트와 공동 연구한 MTM 관련 논문이 세계적인 인공지능(AI) 학회 '뉴립스 2026'에 채택됐다고 7일 밝혔다.논문 제목은 'Mixture-Trained Merging for Unifi…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 10:27",
-   "url": "https://zdnet.co.kr/view/?no=20261207095336"
-  },
-  {
-   "id": "5381ff122100",
-   "cat": "IT",
-   "tags": [],
-   "title": "지마켓, '오뚜기' 원데이 기획전…진라면 20개 9900원",
-   "desc": "[지디넷코리아]지마켓은 7일 단 하루 진라면 20개를 9900원에 판매하는 등 오뚜기 인기 먹거리를 최대 60% 할인 판매하는 원데이 기획전을 실시한다고 밝혔다.이번 행사는 특정 협력사 한 곳에 하루 동안 마케팅 역…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 10:26",
-   "url": "https://zdnet.co.kr/view/?no=20261207094307"
   }
  ]
 }
