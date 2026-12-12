@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-12 22:30",
+ "updated": "2026-12-12 22:45",
  "count": 4000,
  "items": [
+  {
+   "id": "13c3ba6592ba",
+   "cat": "일반",
+   "tags": [],
+   "title": "영국서 북한까지 '히치하이킹'으로 가려는 남성…왜?",
+   "desc": "키 2m가 넘고 50kg 이상의 물체를 운반할 수 있는 휴머노이드 로봇이 등장했습니다. 지난 7일(현지시간) 중국 청두 휴머노이드 로봇 혁신센터는 산업 현장에 특화된 로봇 '훙후 2호(Honghu-2)'를 공개했습니…",
+   "src": "전자신문",
+   "date": "2026-12-12 22:30",
+   "url": "https://www.etnews.com/20261210000443"
+  },
   {
    "id": "345de769488c",
    "cat": "IT",
@@ -11,6 +21,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-12 22:22",
    "url": "https://zdnet.co.kr/view/?no=20261211172924"
+  },
+  {
+   "id": "18d93f845d2b",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"입사 후 처음으로 지각했어요\"…맥도날드 오픈런 터진 이유 [덕질경제학]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-12 22:00",
+   "url": "https://www.hankyung.com/article/202612114041H"
   },
   {
    "id": "26a3005de0ab",
@@ -26,7 +46,7 @@
    "id": "f1af7dbe9dc3",
    "cat": "경제",
    "tags": [],
-   "title": "물 달라는 승객에 '따뜻한 물'…中노선서 빛나는 베테랑 승무원들",
+   "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-12 21:00",
@@ -65,6 +85,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-12 20:08",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5N3BwRGgwZm1SdmRYWGdnSW5GYnpwQklpU3BnS1JzcTlTQ2oyMGNNMzlvYjFXR0Fua0k1Unk4UW42M1oweDVsSjVqU0J6T0RtVFFhV0pVWGNrM0p6Y2FwMEo0SHU0SWYyOF9WaUNhbFBqWG1FZ09FSU5B0gF6QVVfeXFMTWZmZ1NBNUQyYUFyTzRaTmVyMG15NjRId1FHRExmUW1HYWU2YlU4anpyb19LZkNDX2lKcENzZm1SU0tHWTFYRm9FdG42WUI2RnMyeVFPdy1SSXNQcnNPQXB5aE00d2pGU1Y4R2wtclNwazEtUkVGWFZaNnc?oc=5"
+  },
+  {
+   "id": "640f8e480c75",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 - 브레이크뉴스",
+   "desc": "트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 브레이크뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-12 20:08",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1pcWlFRkc1cm5iekd4cE54TzVlSmpRdG01SG5OMGpmay1lbE1icXo0TFJzUnJNTl9nb3BpNDRUVGQtUQ?oc=5"
   },
   {
    "id": "b3c9797f8253",
@@ -944,7 +976,7 @@
    "id": "5d242d0bd641",
    "cat": "경제",
    "tags": [],
-   "title": "글로벌 방산 전문가들 서울 집결…“유럽 재무장에 K방산 역할 커질 것”",
+   "title": "글로벌 방산 전문가들 서울 집결…\"유럽 재무장에 K방산 역할 커질 것\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-12 09:14",
@@ -42667,36 +42699,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-07 10:25",
    "url": "https://www.hankyung.com/article/2026120735617"
-  },
-  {
-   "id": "07ea8059f3df",
-   "cat": "IT",
-   "tags": [],
-   "title": "[속보] LG엔솔, 사이버 공격에 글로벌 생산 중단",
-   "desc": "[지디넷코리아]LG에너지솔루션은 지난 6일 새벽 외부로부터의 사이버 공격을 확인하고, 추가 피해 확산을 막기 위해 국내외 시스템을 선제적으로 차단했다고 7일 밝혔다.",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 10:24",
-   "url": "https://zdnet.co.kr/view/?no=20261207102410"
-  },
-  {
-   "id": "a827f3fe0fdb",
-   "cat": "IT",
-   "tags": [],
-   "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-07 10:24",
-   "url": "https://www.hankyung.com/article/202612073527i"
-  },
-  {
-   "id": "1c690e0330ae",
-   "cat": "증권",
-   "tags": [],
-   "title": "홍진경, 김치 팔아 3000억 벌더니…'주식 수익률' 깜짝 고백",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 10:21",
-   "url": "https://www.hankyung.com/article/202612073312H"
   }
  ]
 }
