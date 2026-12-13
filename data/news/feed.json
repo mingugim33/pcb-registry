@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 16:30",
+ "updated": "2026-12-13 16:45",
  "count": 4000,
  "items": [
   {
@@ -36,7 +36,7 @@
    "id": "2467438e1067",
    "cat": "일반",
    "tags": [],
-   "title": "양자내성암호 전환 빨라진다…보안·네트워크 장비 교체 수요 확대",
+   "title": "양자암호 전환 물결…보안장비 교체 가속",
    "desc": "인공지능(AI)이 기존 암호체계를 무력화할 수 있다는 우려가 커지면서 양자내성암호(PQC) 전환이 보안·네트워크 장비 시장의 새로운 성장 변수로 떠오르고 있다. PQC는 양자컴퓨터의 연산 능력으로도 해독하기 어렵도록…",
    "src": "전자신문",
    "date": "2026-12-13 16:00",
@@ -167,6 +167,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-13 15:37",
    "url": "https://www.hankyung.com/article/2026121365967"
+  },
+  {
+   "id": "da6790bd74f9",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "KIA 김도영, 연봉 8억 계약…이정후 넘어 6년차 최고액",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-13 15:32",
+   "url": "https://www.hankyung.com/article/202612136604i"
   },
   {
    "id": "c3b96f0aa537",
@@ -547,6 +557,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-13 12:00",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoX09MNjNtRjFweEF6S1AwMUNMWUVRdlJwR2lJMFl1SGFHM0F4V3VUOVdJYTBtcjdONXZHWHdrWllpRlZTR3VEcXhmUDJzTXAzTVp2NUpYNmN0WlNxeXpIVHZaSGE?oc=5"
+  },
+  {
+   "id": "4da5dfb60a05",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "LNG 열병합발전소 1.3GW 새로 짓는다",
+   "desc": "이재명 정부가 제11차 전력수급기본계획에 담긴 신규 액화천연가스(LNG) 열병합발전 잔여 물량 1.3GW를 계획대로 추진한다. 기후에너지환경부는 이달 설명회를 열어 이해관계자 의견을 수렴한 뒤 내년 1월 본입찰을 공…",
+   "src": "전자신문",
+   "date": "2026-12-13 12:00",
+   "url": "https://www.etnews.com/20261212000035"
   },
   {
    "id": "9e61f0c0dc3b",
@@ -42645,28 +42667,6 @@
    "src": "DART 공시",
    "date": "2026-12-07 14:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900421"
-  },
-  {
-   "id": "86d97c9d3fa6",
-   "cat": "경제",
-   "tags": [],
-   "title": "놀유니버스, 소방공무원 재충전 돕는다…4000만원 상당 포인트 후원",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 14:30",
-   "url": "https://www.hankyung.com/article/202612074125g"
-  },
-  {
-   "id": "a4b2712d4fc2",
-   "cat": "경제",
-   "tags": [
-    "신소재"
-   ],
-   "title": "디아이씨·인천대, 中 중희토류 뺀 전기차 모터 만든다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 14:29",
-   "url": "https://www.hankyung.com/article/202612074174i"
   }
  ]
 }
