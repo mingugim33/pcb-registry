@@ -1,12 +1,34 @@
 {
- "updated": "2026-12-13 20:45",
+ "updated": "2026-12-13 21:00",
  "count": 4000,
  "items": [
+  {
+   "id": "16822e4cc2f4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 무역휴전·엔비디아 칩 규제·관세전쟁…G20 정상회의 관전 포인트는 - 헤럴드경제",
+   "desc": "미중 무역휴전·엔비디아 칩 규제·관세전쟁…G20 정상회의 관전 포인트는 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 20:54",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RSjlBb2xUOE1Iak9fS0pOUTJoeHFjNDNFS1hmcTNsSTAyQUMtaXlCV1pnZXdJeFJ1VUZpU055TTRqWFNrX1ZmTE54QU9sczBkRHpFblp3?oc=5"
+  },
+  {
+   "id": "aca9a7c2363e",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"2600억짜리 경기였는데\"…지루했던 심판도 \"제발 싸워라\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-13 20:52",
+   "url": "https://www.hankyung.com/article/2026121369157"
+  },
   {
    "id": "bfb70c3682a2",
    "cat": "국제",
    "tags": [],
-   "title": "'스캔들' 후 자취 감췄던 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
+   "title": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-13 20:39",
@@ -19,10 +41,20 @@
     "신생·주목"
    ],
    "title": "삼성전자, K-팹리스 리벨리온에 2억달러 투자 검토",
-   "desc": "[지디넷코리아]삼성전자가 국내 인공지능(AI) 반도체 기업 리벨리온에 약 2억 달러(약 2655억원) 규모 투자를 검토한다.리벨리온은 AI 연산에 특화된 신경망처리장치(NPU)를 설계하는 국내 팹리스 스타트업이다.1…",
+   "desc": "[지디넷코리아]삼성전자가 국내 인공지능(AI) 반도체 기업 리벨리온에 2억 달러(약 2655억원) 규모 투자를 검토한다.리벨리온은 AI 연산에 특화한 신경망처리장치(NPU)를 설계하는 국내 팹리스 스타트업이다. 13…",
    "src": "ZDNet Korea",
    "date": "2026-12-13 20:28",
    "url": "https://zdnet.co.kr/view/?no=20261213201725"
+  },
+  {
+   "id": "b7b4d48e89e2",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"택배비 4000원 결제 눌렀더니 270만원 빠져나가\"…가짜 결제창 주의",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 20:28",
+   "url": "https://www.hankyung.com/article/2026121369097"
   },
   {
    "id": "f9e9cf74cdf2",
@@ -37,6 +69,16 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DcXhFaVRBWWo3anpqSGlFT2p0dmd6dldMTndzUEEycHMzN3lOQzAwQnlXVVM2Qk05MVU4QkZWZ2tWcDI1QUVzSk5jYUdnTlNWbjFKYndiYm9xQV9xcjRPRnAyRTVTQ1Bzd2c?oc=5"
   },
   {
+   "id": "142d751fae64",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-13 20:22",
+   "url": "https://www.hankyung.com/article/2026121368947"
+  },
+  {
    "id": "54d7a662b072",
    "cat": "국제",
    "tags": [],
@@ -47,6 +89,18 @@
    "url": "https://www.hankyung.com/article/2026121368657"
   },
   {
+   "id": "d2a745b17179",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-13 20:00",
+   "url": "https://www.hankyung.com/article/2026121151996"
+  },
+  {
    "id": "baaddffdb594",
    "cat": "IT",
    "tags": [],
@@ -55,6 +109,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 19:53",
    "url": "https://zdnet.co.kr/view/?no=20261213195329"
+  },
+  {
+   "id": "1d8113658c0b",
+   "cat": "경제",
+   "tags": [],
+   "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 19:52",
+   "url": "https://www.hankyung.com/article/2026121368677"
   },
   {
    "id": "c7d1b47d597c",
@@ -240,7 +304,7 @@
    "id": "6b9f49d298f4",
    "cat": "경제",
    "tags": [],
-   "title": "연회비 내고 발품까지 파는데…한국서 '8조 대박' 난 이유",
+   "title": "\"연회비 아깝지 않아요\"…배송 시대에도 단골 몰리는 이유",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-13 18:11",
@@ -525,8 +589,10 @@
   {
    "id": "88da29392cc3",
    "cat": "증권",
-   "tags": [],
-   "title": "11조 날리고도 \"월급 타면 또 물타기\"…개미들의 아찔한 베팅",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"월급으로 계속 물탑니다\"…88% 폭락에도 못 놓는 '이 종목'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-13 17:48",
@@ -42586,70 +42652,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 15:48",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMjIteE1FRW5pYURlS2dyLU5kV3JzNVZMVUlaRFJBNDFGb2NlY1dNQWI0T3lFRTNDMVhFSW03RUFnUzFZUWl1VDJJSVAwdEM5Mmk1Ymt5OXpSSXPSAWBBVV95cUxQQlR1alNyQmpxZ1JwbTJLUnhVamNVbGttdnlWelhpUF9LY0lDZC1mTkRMNFpXdU1teVNKSWF6REFJUEJvalQ3NTE4c1F6U0RJMDN5YV9qSHQzanM4RVc1NWo?oc=5"
-  },
-  {
-   "id": "32d5b45d1eb4",
-   "cat": "증권",
-   "tags": [],
-   "title": "반등하나 싶더니 곤두박질…'롤러코스터' 탄 코스피 어디로",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 15:47",
-   "url": "https://www.hankyung.com/article/2026120744376"
-  },
-  {
-   "id": "ce9424317a0e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, '300% 관세' 거론하며 삼전닉스 압박...美 추가투자 카드 필요 - 자유일보",
-   "desc": "트럼프, '300% 관세' 거론하며 삼전닉스 압박...美 추가투자 카드 필요 자유일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 15:47",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Gajh4cElDNFpzY2FlM0YtRTlWRUxaTXNJQ2d3SS1iMW9BRGstcjN4THowdU83elBxSnUyS3hLWFRuZmdWU2VWcnRZYkNyazE1YUc3YmpkYS1UN1Z2VDZIT28wWEJ5WTZCaXJV0gFvQVVfeXFMUFVlV1BUMTFpQ3c1THozVGVHcHRxZEljZUVhdHItQzF3QmgwaXJ1SExNdXVWYjNSN2dZNTIzMnVwTVBiY3BJcTRadG9OVWxITVNHX0U1UmNZVTBaZHA3Qjhlb0MxSS1aQzM0X1NmWjlN?oc=5"
-  },
-  {
-   "id": "cdc0cb66bda9",
-   "cat": "일반",
-   "tags": [],
-   "title": "코스피 9000서 5000으로 빠질때…눈치 빠른 개미들 '33조', 어디로 향했나 봤더니",
-   "desc": "국내 증시가 급격한 변동성을 보이는 사이 개인투자자들의 투자 방향은 미국으로 향했다. 미국 주식은 물론 채권까지 매수 대상에 올리면서 달러 자산에 대한 투자 규모를 역대 최대 수준으로 늘렸다. 국내 증시의 불확실성이…",
-   "src": "전자신문",
-   "date": "2026-12-07 15:46",
-   "url": "https://www.etnews.com/20261207000389"
-  },
-  {
-   "id": "000a57dffd6e",
-   "cat": "IT",
-   "tags": [],
-   "title": "이상중 전 KISA 원장 해임 효력 정지",
-   "desc": "[지디넷코리아]법원이 경력 기재와 업무추진비 집행 문제 등을 이유로 해임된 이상중 전 한국인터넷진흥원(KISA) 원장의 해임처분 효력을 정지했다. 이재명 대통령이 해임을 재가한 10월28일 이후 40일 만이며, 이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 15:45",
-   "url": "https://zdnet.co.kr/view/?no=20261207154530"
-  },
-  {
-   "id": "5d9adeb5e5ad",
-   "cat": "경제",
-   "tags": [],
-   "title": "최대 지상군 방산전 8일 개막…보름새 13곳 늘어난 581개사 참가",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 15:44",
-   "url": "https://www.hankyung.com/article/202612074349i"
-  },
-  {
-   "id": "09eccce51b14",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "K반도체 초호황 속 짙어지는 그림자…美 관세 압박·中 거센 추격 - https://www.2news.co.kr/",
-   "desc": "K반도체 초호황 속 짙어지는 그림자…美 관세 압박·中 거센 추격 https://www.2news.co.kr/",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 15:43",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1remlzQWNpWmdVU0I1WkhlcHFFbXRBa1ZZYWxFbEU5bklYb3MtRzM2Uml2RlNjbUt6Z2dLemhNUlRSNENHQl9pSEdHbzVETWFUZno5b0FvN1hTSUZpdnF1Uks2NzBzU0JR?oc=5"
   }
  ]
 }

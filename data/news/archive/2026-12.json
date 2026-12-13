@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 7450,
+ "count": 7456,
  "items": [
+  {
+   "id": "16822e4cc2f4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 무역휴전·엔비디아 칩 규제·관세전쟁…G20 정상회의 관전 포인트는 - 헤럴드경제",
+   "desc": "미중 무역휴전·엔비디아 칩 규제·관세전쟁…G20 정상회의 관전 포인트는 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 20:54",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RSjlBb2xUOE1Iak9fS0pOUTJoeHFjNDNFS1hmcTNsSTAyQUMtaXlCV1pnZXdJeFJ1VUZpU055TTRqWFNrX1ZmTE54QU9sczBkRHpFblp3?oc=5"
+  },
+  {
+   "id": "aca9a7c2363e",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"2600억짜리 경기였는데\"…지루했던 심판도 \"제발 싸워라\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-13 20:52",
+   "url": "https://www.hankyung.com/article/2026121369157"
+  },
   {
    "id": "bfb70c3682a2",
    "cat": "국제",
@@ -25,6 +47,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261213201725"
   },
   {
+   "id": "b7b4d48e89e2",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"택배비 4000원 결제 눌렀더니 270만원 빠져나가\"…가짜 결제창 주의",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 20:28",
+   "url": "https://www.hankyung.com/article/2026121369097"
+  },
+  {
    "id": "f9e9cf74cdf2",
    "cat": "국제",
    "tags": [
@@ -37,6 +69,16 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DcXhFaVRBWWo3anpqSGlFT2p0dmd6dldMTndzUEEycHMzN3lOQzAwQnlXVVM2Qk05MVU4QkZWZ2tWcDI1QUVzSk5jYUdnTlNWbjFKYndiYm9xQV9xcjRPRnAyRTVTQ1Bzd2c?oc=5"
   },
   {
+   "id": "142d751fae64",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-13 20:22",
+   "url": "https://www.hankyung.com/article/2026121368947"
+  },
+  {
    "id": "54d7a662b072",
    "cat": "국제",
    "tags": [],
@@ -47,6 +89,18 @@
    "url": "https://www.hankyung.com/article/2026121368657"
   },
   {
+   "id": "d2a745b17179",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-13 20:00",
+   "url": "https://www.hankyung.com/article/2026121151996"
+  },
+  {
    "id": "baaddffdb594",
    "cat": "IT",
    "tags": [],
@@ -55,6 +109,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 19:53",
    "url": "https://zdnet.co.kr/view/?no=20261213195329"
+  },
+  {
+   "id": "1d8113658c0b",
+   "cat": "경제",
+   "tags": [],
+   "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 19:52",
+   "url": "https://www.hankyung.com/article/2026121368677"
   },
   {
    "id": "c7d1b47d597c",
