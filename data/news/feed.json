@@ -1,7 +1,99 @@
 {
- "updated": "2026-12-13 15:15",
+ "updated": "2026-12-13 16:00",
  "count": 4000,
  "items": [
+  {
+   "id": "f2e98e8f74e1",
+   "cat": "IT",
+   "tags": [],
+   "title": "현대차 넥쏘, 수소 한 번 충전에 1469㎞…기네스 신기록",
+   "desc": "[지디넷코리아]현대자동차 수소전기차 넥쏘가 수소를 한 번 충전해 국내 공인 주행거리의 두 배가 넘는 1468.95㎞를 달렸다. 토요타 미라이가 보유했던 기네스 세계기록을 108㎞ 이상 앞당겼다. 현대차는 연료전지와…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 15:50",
+   "url": "https://zdnet.co.kr/view/?no=20261213155043"
+  },
+  {
+   "id": "4a5fdca05ed6",
+   "cat": "IT",
+   "tags": [],
+   "title": "현대차·기아 '셔클'로 무인택시 부른다…15일 상암서 운행",
+   "desc": "[지디넷코리아]현대자동차·기아가 인공지능(AI) 기반 모빌리티 플랫폼 '셔클'을 앞세워 무인 자율주행택시 시장에 진출한다. 기존 수요응답형 교통(DRT) 서비스에서 자율주행 차량 호출과 배차, 실시간 관제까지 사업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 15:47",
+   "url": "https://zdnet.co.kr/view/?no=20261213154752"
+  },
+  {
+   "id": "33d3752dcba6",
+   "cat": "IT",
+   "tags": [],
+   "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
+   "desc": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 15:47",
+   "url": "https://zdnet.co.kr/view/?no=20261213154751"
+  },
+  {
+   "id": "1c0e99960d48",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국은 수입 배터리에 대한 관세 인상을 검토하고 있다. - Vietnam.vn",
+   "desc": "미국은 수입 배터리에 대한 관세 인상을 검토하고 있다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 15:45",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SRXM0WUxGQjJIQVJBc3ZNbGNGQU4yV1FtdGxKRXlrZXdfRlBOY3FORXpVMjZ5R1dpR0I0RTFXR2l2VVgwQXZtWUVJZ01LbW4tVWYzbmkxV3dZVDBpRnVoYllRTGtvLUFzdFhnbQ?oc=5"
+  },
+  {
+   "id": "9edf346c1b64",
+   "cat": "IT",
+   "tags": [],
+   "title": "이병선 위원 \"지역 자율 R&D, 기업투자· 사업화 중심으로\"",
+   "desc": "[지디넷코리아]국가과학기술연구회(NST)는 9일부터 11일까지 전남 고흥썬밸리리조트에서 '2026년 출연연 지역조직 역량 강화 워크숍'을 개최했다.정부 5극3특 국가균형성장 전략 등에 대응해 출연연 지역조직 역할과…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 15:42",
+   "url": "https://zdnet.co.kr/view/?no=20261213154238"
+  },
+  {
+   "id": "9abecc9e6a04",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 15:38",
+   "url": "https://www.hankyung.com/article/202612136369i"
+  },
+  {
+   "id": "48a2a0a3f256",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"죗값 18개월\" 트럼프도 분노…불붙은 미국 촉법소년 처벌법",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-13 15:37",
+   "url": "https://www.hankyung.com/article/2026121365967"
+  },
+  {
+   "id": "c3b96f0aa537",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"신음은 대화 아냐\" 발뺌에도…성관계 녹음한 20대 징역형 집유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 15:12",
+   "url": "https://www.hankyung.com/article/2026121365887"
+  },
+  {
+   "id": "7f2e98c6c8f3",
+   "cat": "업무",
+   "tags": [],
+   "title": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 15:02",
+   "url": "https://www.hankyung.com/article/202612136507i"
+  },
   {
    "id": "469c64dd5865",
    "cat": "업무",
@@ -35,6 +127,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-13 14:49",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HWU5iVWFFVHRwb05IMXVvTFpWMzByUVlPYkxwRjN0Qjg0dmVjU2RmNnZuZVB3TVVicUF1dWpNYVJDbEFfSjB4clBRcDQ2UElDTlBtMkR4X1JONDg5RFQ5VmZfb096LVRpOXJkVW50cw?oc=5"
+  },
+  {
+   "id": "fbd828711b2b",
+   "cat": "사회",
+   "tags": [],
+   "title": "약수역 사고 급발진 아니었어?…운전자 진술 번복",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 14:34",
+   "url": "https://www.hankyung.com/article/2026121365487"
   },
   {
    "id": "e468c4bd96d2",
@@ -42567,112 +42669,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 14:21",
    "url": "https://zdnet.co.kr/view/?no=20261207141847"
-  },
-  {
-   "id": "cb8c76b91ada",
-   "cat": "증권",
-   "tags": [],
-   "title": "iM증권, 미국 주식 하루 23시간 거래 서비스 개시",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 14:21",
-   "url": "https://www.hankyung.com/article/2026120741406"
-  },
-  {
-   "id": "1bfee33bd125",
-   "cat": "IT",
-   "tags": [],
-   "title": "이스트소프트, PC 직접 조작하는 AI 비서 출시…14일 베타 공개",
-   "desc": "[지디넷코리아]이스트소프트가 이용자 대신 PC와 웹에서 업무를 수행하는 인공지능(AI) 에이전트 시장에 진출한다. 기존 AI 서비스 계정을 연동하는 방식으로 접근성을 높이고 개인정보 활용과 결제 과정에 이용자가 직접…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:20",
-   "url": "https://zdnet.co.kr/view/?no=20261207141957"
-  },
-  {
-   "id": "7193a9db0e23",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)GS건설 - 투자판단관련주요경영사항",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 14:20",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800415"
-  },
-  {
-   "id": "1571eaefc20f",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "유진證 '주주권 보호 시사'에…다올證 장중 16%대 급등",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 14:18",
-   "url": "https://www.hankyung.com/article/2026120741106"
-  },
-  {
-   "id": "64a440dfdb3f",
-   "cat": "IT",
-   "tags": [],
-   "title": "덱스터스튜디오, VFX 기술력 기반 IP 사업 확장…中 애니메이션 시장 공략",
-   "desc": "[지디넷코리아]덱스터스튜디오가 시각특수효과(VFX) 용역 중심의 중국 사업을 지식재산권(IP) 기반 사업으로 확대한다. 영화 신과함께의 극장용 애니메이션 리메이크를 추진하고 콘텐츠 공동기획·공동제작 사업 모델도 모색…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:17",
-   "url": "https://zdnet.co.kr/view/?no=20261207140857"
-  },
-  {
-   "id": "c30f2b3fd9f2",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 대한상의, '2026 청년 커리어 페어' 개최",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 14:17",
-   "url": "https://www.hankyung.com/article/202612074130i"
-  },
-  {
-   "id": "e2a11f533449",
-   "cat": "경제",
-   "tags": [],
-   "title": "청호나이스, '5000만불 수출의 탑' 수상…미국 매출 8년 새 70배",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 14:17",
-   "url": "https://www.hankyung.com/article/202612074135i"
-  },
-  {
-   "id": "6ebedac039d5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)LG씨엔에스 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 14:16",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800394"
-  },
-  {
-   "id": "66a8067fbe8b",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"대주주만 비싸게?\" 논란에…유진證 \"일반주주 보호하겠다\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 14:15",
-   "url": "https://www.hankyung.com/article/2026120741287"
-  },
-  {
-   "id": "abc983d89722",
-   "cat": "업무",
-   "tags": [],
-   "title": "조현민 한진 사장 \"푸드 수출, 아직 갈 곳 많아…더 집중할 것\"",
-   "desc": "[지디넷코리아]조현민 한진 사장이 식품 수출 물류를 강화하겠다는 뜻을 밝혔다. K뷰티와 K패션 등으로 물류 서비스의 범위를 넓혀온 가운데 상대적으로 약한 식품 분야에 집중해 해외 사업을 확대하겠다는 구상이다.조 사장…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:14",
-   "url": "https://zdnet.co.kr/view/?no=20261207135611"
   }
  ]
 }
