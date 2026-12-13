@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-13 10:15",
+ "updated": "2026-12-13 10:30",
  "count": 4000,
  "items": [
+  {
+   "id": "5756d700c6dd",
+   "cat": "IT",
+   "tags": [],
+   "title": "박천오 피앤피시큐어 대표, 정보보호산업 발전 유공 과기정통부 장관 표창",
+   "desc": "[지디넷코리아]통합 접근제어 및 계정관리 전문기업 피앤피시큐어는 박천오 대표가 ‘2026 정보보호산업인의 밤’ 행사에서 정보보호산업 발전에 기여한 공로로 과학기술정보통신부 장관 표창을 받았다고 13일 밝혔다.박 대표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 10:22",
+   "url": "https://zdnet.co.kr/view/?no=20261213102232"
+  },
+  {
+   "id": "446579160d82",
+   "cat": "IT",
+   "tags": [],
+   "title": "5000만 국민이 키운다…'모두의 AI' 성공 방정식",
+   "desc": "[지디넷코리아]정부가 추진하는 전 국민 인공지능(AI) 서비스 '모두의 AI'를 두고 비판의 목소리가 적지 않습니다. 글로벌 빅테크 기업들이 AI 시장을 선점한 가운데 \"성능이 부족한 뒷북 투자\"라는 것이 비판의 골…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 10:06",
+   "url": "https://zdnet.co.kr/view/?no=20261210115007"
+  },
+  {
+   "id": "c0e54b52bb4f",
+   "cat": "IT",
+   "tags": [],
+   "title": "세계 AI 석학도 지지한 '모두의 AI'…성공 열쇠는",
+   "desc": "[지디넷코리아]정부가 추진하는 전 국민 인공지능(AI) 서비스 '모두의 AI'를 두고 비판의 목소리가 적지 않습니다. 글로벌 빅테크 기업들이 AI 시장을 선점한 가운데 \"성능이 부족한 뒷북 투자\"라는 것이 비판의 골…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 10:03",
+   "url": "https://zdnet.co.kr/view/?no=20261210092031"
+  },
   {
    "id": "20f01c19fca9",
    "cat": "IT",
@@ -21,6 +51,26 @@
    "src": "전자신문",
    "date": "2026-12-13 10:00",
    "url": "https://www.etnews.com/20261213000005"
+  },
+  {
+   "id": "76c0675a70e5",
+   "cat": "IT",
+   "tags": [],
+   "title": "실패 허락해야 혁신 온다…정부가 밀고 민간이 뛰는 AI 생태계",
+   "desc": "[지디넷코리아]정부가 추진하는 전 국민 인공지능(AI) 서비스 '모두의 AI'를 두고 비판의 목소리가 적지 않습니다. 글로벌 빅테크 기업들이 AI 시장을 선점한 가운데 \"성능이 부족한 뒷북 투자\"라는 것이 비판의 골…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 10:00",
+   "url": "https://zdnet.co.kr/view/?no=20261210171307"
+  },
+  {
+   "id": "e3a717f4f059",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG전자, TV 아트 서비스에 인도 전통문화 컬렉션 추가",
+   "desc": "[지디넷코리아]LG전자가 LG TV 아트 콘텐츠 서비스 LG 갤러리 플러스에 인도 전통문화를 담은 인도 컬렉션 35점을 선보였다고 13일 밝혔다. 조선왕실 문화에 이어 지역 맞춤형 디지털 아트 콘텐츠를 강화한다는 전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 10:00",
+   "url": "https://zdnet.co.kr/view/?no=20261213084756"
   },
   {
    "id": "68a87d7c0228",
@@ -42649,58 +42699,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 11:38",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hQ2FlV2YwNy1xaW9wZ3NRTXlWLTNFeERsVzVMYjd5ckFDNGZvb1FjY3U5R0ZuSGxzWkZsZDFyTzZ2TGpBMFQ1ZEE4dw?oc=5"
-  },
-  {
-   "id": "60bd11485f37",
-   "cat": "IT",
-   "tags": [],
-   "title": "'제2의 불닭 만들자'…농식품 초기 기업 CEO-투자자 만남의 장 열린다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-07 11:38",
-   "url": "https://www.hankyung.com/article/202612073762i"
-  },
-  {
-   "id": "6f2b4ae5a8a7",
-   "cat": "일반",
-   "tags": [],
-   "title": "LG엔솔 사이버공격에…LG전자도 긴급 보안 점검 착수",
-   "desc": "LG전자가 사내 전산 시스템에 대한 긴급 보안 점검에 들어갔다. LG에너지솔루션이 외부 사이버 공격으로 국내외 생산시설 가동이 중단되자 LG그룹 차원의 확산을 막기 위한 사전 점검에 들어갔다. 7일 업계에 따르면 L…",
-   "src": "전자신문",
-   "date": "2026-12-07 11:38",
-   "url": "https://www.etnews.com/20261207000199"
-  },
-  {
-   "id": "b1562bc3da35",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"출퇴근도 안 하는데 왜\"…은퇴 전엔 몰랐던 '뜻밖의 지출'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 11:34",
-   "url": "https://www.hankyung.com/article/2026120737957"
-  },
-  {
-   "id": "4b84f89d4bbd",
-   "cat": "경제",
-   "tags": [],
-   "title": "유진그룹, 뉴스타파에 15억원 손해배상 소송…징벌적 배상도 청구",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 11:33",
-   "url": "https://www.hankyung.com/article/202612073807i"
-  },
-  {
-   "id": "d40644024555",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나 - 연합뉴스",
-   "desc": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 11:32",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAySUdWbDVIQXVhLS0yWDZnZVBZWHBEUjQ1SVBmZm9KWkg2TjEwWThITzJZZW5BeEJhdHEtRzVKZmtCbEdiUVFoQURBc0t1QjYzNzN6VlhSSEYyVHfSAWBBVV95cUxOVTZ0SGtXUHRKWGNwSHUxZWo0dm10bEthRjRwaEJFcUpPNUg0cVlsdFpheE5LSXFVVy1jM2Zwa2ZZRUNRQncyT2FTX2tURVZ0ejYzdVhFc09uWFYtRUpCaGE?oc=5"
   }
  ]
 }
