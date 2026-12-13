@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 12:30",
+ "updated": "2026-12-13 12:45",
  "count": 4000,
  "items": [
   {
@@ -61,6 +61,26 @@
    "src": "전자신문",
    "date": "2026-12-13 12:00",
    "url": "https://www.etnews.com/20261211000141"
+  },
+  {
+   "id": "315e00244d2d",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"오피스텔 비상\"…카리프트 지하 전기차 충전 막는다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 12:00",
+   "url": "https://www.hankyung.com/article/202612136344i"
+  },
+  {
+   "id": "8321c55da2a7",
+   "cat": "경제",
+   "tags": [],
+   "title": "일회용컵 규제 포기한 정부…다회용기에 200억 푼다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 12:00",
+   "url": "https://www.hankyung.com/article/202612136331i"
   },
   {
    "id": "be134c03dbb0",
@@ -159,6 +179,16 @@
    "url": "https://www.hankyung.com/article/2026121363437"
   },
   {
+   "id": "f2f550b63d38",
+   "cat": "일반",
+   "tags": [],
+   "title": "운전석 비운 '무인 자율주행택시' 서울 달린다…세계 3번째",
+   "desc": "서울 상암 디지털미디어시티(DMC)에서 무인 자율주행택시가 달린다. 서울시는 무인 자율주행택시 운행 지역을 단계적으로 확대하고 2030년까지 1억㎞ 규모 자율주행 학습데이터 공유를 추진해 국내 자율주행 산업 기술 경…",
+   "src": "전자신문",
+   "date": "2026-12-13 11:15",
+   "url": "https://www.etnews.com/20261211000377"
+  },
+  {
    "id": "e8a59d741428",
    "cat": "업무",
    "tags": [],
@@ -182,7 +212,7 @@
    "id": "26df2901d80e",
    "cat": "경제",
    "tags": [],
-   "title": "올겨울 과일 실컷 먹나…겨울비에 우박 쏟아졌는데 '반전' [박상경의 영수증 리뷰]",
+   "title": "\"작년엔 딸기 가격 보고 내려놨는데…\" 마트 갔더니 '반전' [박상경의 영수증 리뷰]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-13 11:00",
@@ -219,6 +249,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-13 10:48",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFY2Y4VHhqbTVBLW1sQzdDY0g0ZHVzSXhIRFJ5Y0MyTWxLQzZWTl81Q2syMHJzZ091TnZTV1lJcUJSaEw3cVR4WnVOUjJEN3NTUjlMSFNGdkVxNkg4QVVBSTF2Zw?oc=5"
+  },
+  {
+   "id": "0334ac9e360b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] - YTN",
+   "desc": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 10:48",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNFFDQmxpS3RTYkg2SUV5bktSVm91TkVnazZpLUh6Q1RBMzYybHl3aVBDVlY2d0FmX1J4a2hCWTJfaS1CN1dDdEFqY0s5bC1LYXI4QTNleTE5cnBURHJGN25IUW5wcU1zVll4NUo0QTFQSHZDT0E?oc=5"
   },
   {
    "id": "94f92d28bf25",
@@ -294,7 +336,7 @@
    "id": "d197d14d895b",
    "cat": "경제",
    "tags": [],
-   "title": "2억 넘는 SUV 내놓더니…제네시스가 확 바꾼 '파격 신차' [최수진의 모빌리티톡]",
+   "title": "제네시스가 작정하고 바꾼 車 뭐길래…5년 만의 '파격 변신' [최수진의 모빌리티톡]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-13 10:30",
@@ -42646,48 +42688,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 13:38",
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1MdWp3SjJXWDdYUnl0TG04enNjWWEwNXY1U2FYNFhmVXBYTm1sbG9FalJqTDJlOVh3NWhsTllVSE9OLTQ?oc=5"
-  },
-  {
-   "id": "912dfbbea112",
-   "cat": "경제",
-   "tags": [],
-   "title": "편의점 갈 때마다 사 먹었는데…CU '연세우유빵' 판매 중단",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 13:37",
-   "url": "https://www.hankyung.com/article/202612073982g"
-  },
-  {
-   "id": "177f7b6af329",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 '최대 300% 관세' 압박…삼성·SK, 미국 추가투자 저울질 - M이코노미뉴스",
-   "desc": "트럼프 '최대 300% 관세' 압박…삼성·SK, 미국 추가투자 저울질 M이코노미뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 13:36",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mbGQxdDg1OHYxcG43empWUnZOTzNkOHdUREozNm9QcVZzZDdsQ2dGM1p1b0VzWGVNSGZVVHpudGtoZ1V4MVpUNTItVkF3X0pDeTZ4Wjl5d19Pb2h4TFdIMUhFX3ZfVGM?oc=5"
-  },
-  {
-   "id": "3d0c777e2fad",
-   "cat": "IT",
-   "tags": [],
-   "title": "한국공학한림원, 제5회 원익 차세대 공학도상 수상자 선정",
-   "desc": "[지디넷코리아]한국공학한림원은 '제5회 원익 차세대 공학도상' 수상자로 최우수상 1명과 우수상 6명 등 총 7명을 선정했다고 7일 밝혔다. 시상식은 오는 15일 그랜드 워커힐 호텔에서 개최될 예정이다.원익 차세대 공…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 13:34",
-   "url": "https://zdnet.co.kr/view/?no=20261207111311"
-  },
-  {
-   "id": "3db6fa759640",
-   "cat": "일반",
-   "tags": [],
-   "title": "與, 한준호 엄호 총력전…“삶의 과정·의정활동 객관적으로 평가해야”",
-   "desc": "더불어민주당이 7일 학력·이력 논란에 휩싸인 한준호 행정안전부 장관 후보자에 대한 엄호에 나섰다. 국민의힘의 의혹 제기를 정치 공세로 규정하고, 한 후보자에게는 청문회에서 의혹을 투명하게 소명할 것을 주문했다. 김민…",
-   "src": "전자신문",
-   "date": "2026-12-07 13:31",
-   "url": "https://www.etnews.com/20261207000261"
   }
  ]
 }
