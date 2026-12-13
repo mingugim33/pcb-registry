@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-13 16:45",
+ "updated": "2026-12-13 17:00",
  "count": 4000,
  "items": [
+  {
+   "id": "0f97579f52b9",
+   "cat": "IT",
+   "tags": [],
+   "title": "한컴그룹 청리움, 가평 이웃에 김장김치 1500kg 나눈다",
+   "desc": "[지디넷코리아]한컴그룹이 운영하는 복합문화공간 청리움이 임직원과 주민이 함께 담근 김장김치 1500kg을 경기도 가평군 설악면 이웃에게 전달한다.청리움은 가평군 설악면 청리움 잔디마당에서 김장 나눔 행사를 열었다고…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 16:58",
+   "url": "https://zdnet.co.kr/view/?no=20261213165754"
+  },
   {
    "id": "b4af91345eb5",
    "cat": "사회",
@@ -21,6 +31,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-13 16:25",
    "url": "https://www.hankyung.com/article/202612136647i"
+  },
+  {
+   "id": "c310ef28174b",
+   "cat": "경제",
+   "tags": [],
+   "title": "AI 전력 수요 감당못하는 한국…\"데이터센터 건설 여건 최하위권\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 16:17",
+   "url": "https://www.hankyung.com/article/202612136620i"
   },
   {
    "id": "3784f82b7bc2",
@@ -85,6 +105,16 @@
    "src": "전자신문",
    "date": "2026-12-13 16:00",
    "url": "https://www.etnews.com/20261211000095"
+  },
+  {
+   "id": "46359d4cc20e",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"1만피는 간다더니 왜 이래\"…갑자기 말 바꾼 증권가 [투자톡]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.hankyung.com/article/2026121151936"
   },
   {
    "id": "f758f494151b",
@@ -308,7 +338,7 @@
    "id": "df1f37aa87e6",
    "cat": "경제",
    "tags": [],
-   "title": "[단독] 텔레그램 믿고 썼는데…방산업체 소통방까지 당했다",
+   "title": "[단독] 텔레그램 믿고 썼는데…방산업체 소통방까지 우려",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-13 14:06",
@@ -540,7 +570,7 @@
    "id": "8321c55da2a7",
    "cat": "경제",
    "tags": [],
-   "title": "일회용컵 규제 포기한 정부…다회용기에 200억 푼다",
+   "title": "일회용컵 규제 대신에…다회용기에 200억 푼다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-13 12:00",
@@ -42631,42 +42661,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 14:32",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pVVIxcGhRTGpZX1FNMHdOMWY4ZzItclFzOGJFb0dVYWVxOGZPMF9Ta0ljQ19VQnE0MGFpQjJEdmFVX0UtWWxxSW5ObzVEaXVTSXBoNDJhWU03MkdWNnAxNm9mem54RUlVS3c?oc=5"
-  },
-  {
-   "id": "f7295bb11f92",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "넷이즈게임즈 '연운', 양자경과 협업…2027년 글로벌 게임 3종과도 맞손",
-   "desc": "[지디넷코리아]넷이즈게임즈가 무협 게임 연운에 영화 '와호장룡' 주요 제작진과 협업한 대규모 확장팩을 선보인다. 내년에는 글로벌 유명 게임 3종과의 크로스오버 콘텐츠도 공개한다.넷이즈게임즈와 산하 개발사 에버스톤 스…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:30",
-   "url": "https://zdnet.co.kr/view/?no=20261207142825"
-  },
-  {
-   "id": "80f59b85c2b8",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)알리익스프레스코리아 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 14:30",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000176"
-  },
-  {
-   "id": "63787f7ace67",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)인스웨이브 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 14:30",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900421"
   }
  ]
 }
