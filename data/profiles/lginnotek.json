@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "summary": "LG 계열 코스피 상장사(011070)로 아이폰용 카메라 모듈이 매출의 대부분이고, RF-SiP·FC-CSP·FC-BGA 같은 반도체 기판과 디스플레이용 테이프 기판(COF)도 만들어요. 2026년 3분기 매출은 3분기 기준 최대였지만 환율 영향으로 영업이익은 절반 넘게 줄었어요.",
  "facts": [
   {
@@ -35,6 +35,20 @@
  ],
  "news": [
   {
+   "title": "베트남 하이퐁 반도체 기판 공장(약 10억 달러), 2027년 3분기 가동 예정",
+   "src": "TechNode Global",
+   "date": "2026-12-11",
+   "url": "https://technode.global/2026/12/11/lg-innoteks-1b-vietnam-factory-to-operate-from-q3-2027-recruit-all-staff-locally/",
+   "text": "하노이과기대 발표에 따르면 하이퐁 DEEP C 2 산업단지의 기판 공장이 2027년 3분기 가동을 목표로 하며, RF 모듈용·모바일 메모리-프로세서 연결용·CPU/GPU/서버용 고부가 기판 3개 라인을 갖출 계획입니다. 국외 첫 대규모 반도체 기판 생산 거점입니다."
+  },
+  {
+   "title": "북미 빅테크에 PC CPU용 FC-BGA 기판 양산 공급, 2027년 AI 서버용 목표",
+   "src": "TrendForce",
+   "date": "2026-12-09",
+   "url": "https://www.trendforce.com/news/2026/12/09/news-lg-innotek-reportedly-supplies-pc-cpu-fc-bga-substrates-to-a-u-s-tech-giant-targets-ai-servers-in-2027",
+   "text": "회사는 2026년 3분기부터 PC CPU용 FC-BGA 기판을 구미 드림팩토리에서 양산 중이라고 밝혔고, 고객사는 공개하지 않았습니다(일부 중국 매체는 인텔로 추정). AI 서버용 기판은 2027년 양산이 목표입니다."
+  },
+  {
    "title": "브로드컴 호실적·엔비디아 반등에 기판주 강세, 주가 8% 상승",
    "src": "스페셜타임스",
    "date": "2026-12-10",
@@ -54,20 +68,6 @@
    "date": "2026-12-03",
    "url": "https://www.fnnews.com/news/202612031809082390",
    "text": "프랑스 결제·보안 기업 IDEMIA에 스마트카드용 IC 기판을 공급한다는 소식이에요. 팔라듐·금 도금 없이 만들어 제조 탄소배출을 약 절반으로 줄였다고 해요. 디스플레이와는 관계없는 기판 사업 소식이에요."
-  },
-  {
-   "title": "1~9월 매출의 80% 이상이 한 고객…기판으로 의존도 낮추기 과제",
-   "src": "비즈워치",
-   "date": "2026-11-25",
-   "url": "https://news.bizwatch.co.kr/article/industry/2026/11/24/0045",
-   "text": "3분기 보고서 기준 최대 고객 비중이 80.4%로 더 커졌어요. 기판 부문은 2030년 매출 3조 원 이상이 목표예요."
-  },
-  {
-   "title": "패키지솔루션사업부장 부사장 승진",
-   "src": "헤럴드경제",
-   "date": "2026-11-19",
-   "url": "https://biz.heraldcorp.com/article/10943036",
-   "text": "2027년 임원 인사에서 기판 사업을 이끄는 사업부장이 부사장으로 올랐어요. 더 큰 FC-BGA 투자 계획이 나올 수 있다고 보도됐어요."
   }
  ],
  "relation": "소스 PCB나 T-con 같은 일반 PCB 업체는 아니지만, 구동칩을 패널에 붙이는 COF 테이프 기판을 만들어 TV·모니터·노트북 패널 구매와 직접 닿아 있어요. HDI·RF-PCB 사업은 2019년에 접었고, 삼성디스플레이 직접 공급 여부는 공개 자료로 확인되지 않았어요.",
@@ -124,6 +124,14 @@
   {
    "title": "브로드컴 호실적·엔비디아 반등에 기판주 강세, 주가 8% 상승",
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496782"
+  },
+  {
+   "title": "베트남 하이퐁 반도체 기판 공장(약 10억 달러), 2027년 3분기 가동 예정",
+   "url": "https://technode.global/2026/12/11/lg-innoteks-1b-vietnam-factory-to-operate-from-q3-2027-recruit-all-staff-locally/"
+  },
+  {
+   "title": "북미 빅테크에 PC CPU용 FC-BGA 기판 양산 공급, 2027년 AI 서버용 목표",
+   "url": "https://www.trendforce.com/news/2026/12/09/news-lg-innotek-reportedly-supplies-pc-cpu-fc-bga-substrates-to-a-u-s-tech-giant-targets-ai-servers-in-2027"
   }
  ],
  "largeIt": {

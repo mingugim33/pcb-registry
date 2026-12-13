@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "summary": "일본 기후현 오가키에 본사를 둔 도쿄증권거래소 상장(4062) 회사로, AI 서버·CPU용 IC 패키지 기판(FC-BGA)이 주력이에요. 2026년 4~9월 상반기에 이익이 크게 늘어 연간 전망을 두 번 올렸고, 엔비디아가 오노 공장 증설에 선급금을 대기로 했어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "미국 반도체주 급락 여파로 주가 8.4% 하락",
+   "src": "aktiencheck",
+   "date": "2026-12-11",
+   "url": "https://aktiencheck.de/artikel/ibiden-aktie-nikkei-225-verlierer-11-dezember",
+   "text": "AI 데이터센터 자금 조달 우려와 미국 반도체주 약세로 닛케이225가 3.76% 내린 날 이비덴은 5,379엔으로 8.43% 떨어졌습니다. 회사 고유의 발표는 없었습니다."
+  },
+  {
    "title": "이사회, 오노 공장 GPU용 기판 증설에 약 1,715억 엔 투자 결의",
    "src": "MarketScreener(S&P Capital IQ)",
    "date": "2026-11-30",
@@ -61,13 +68,6 @@
    "date": "2026-10-29",
    "url": "https://s.kabutan.jp/news/n202610290993/",
    "text": "가와마 공장 Cell6와 해외 공장에 투자하고, 2029년도부터 단계적으로 양산할 계획이에요."
-  },
-  {
-   "title": "엔비디아, 오노 공장 증설에 생산능력 예약 선급금",
-   "src": "I-Connect007(엔비디아 발표)",
-   "date": "2026-10-21",
-   "url": "https://iconnect007.com/article/152086/nvidia-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout/152083/smt",
-   "text": "오노 공장 능력을 지금의 3배로 늘리는 계획이고, 늘어난 물량은 2028년 1분기부터 올라와요."
   }
  ],
  "relation": "패널용 소스·T-con 보드나 IT 패널용 HDI·FPCB 공급사가 아니어서 직접 거래 가능성은 낮아요. 대규모 AI 기판 증설이 유리섬유·장비 같은 공통 자원 수요를 키우는 점만 간접적으로 챙기면 돼요.",
