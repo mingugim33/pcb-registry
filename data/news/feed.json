@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-13 17:45",
+ "updated": "2026-12-13 18:00",
  "count": 4000,
  "items": [
+  {
+   "id": "2fe5deb04f67",
+   "cat": "IT",
+   "tags": [],
+   "title": "펄어비스, '검은사막 모바일' 15일 신규 클래스 '에이전트' 추가",
+   "desc": "[지디넷코리아]펄어비스가 오는 15일 '검은사막 모바일'에 신규 클래스 '에이전트'를 전 세계에 동시 출시한다. 같은 날 전투력 12만 이상 이용자가 도전할 수 있는 신규 지역 '울루키타'를 열고 신성 등급 장비를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 18:00",
+   "url": "https://zdnet.co.kr/view/?no=20261213154025"
+  },
   {
    "id": "3c6f895e988d",
    "cat": "IT",
@@ -323,6 +333,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-13 14:49",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HWU5iVWFFVHRwb05IMXVvTFpWMzByUVlPYkxwRjN0Qjg0dmVjU2RmNnZuZVB3TVVicUF1dWpNYVJDbEFfSjB4clBRcDQ2UElDTlBtMkR4X1JONDg5RFQ5VmZfb096LVRpOXJkVW50cw?oc=5"
+  },
+  {
+   "id": "60c565cdc448",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 무역대표 “中 부품 ‘세탁’, 한국서 흔한 일”…표적 관세 필요성 역설 - 프리진경제",
+   "desc": "美 무역대표 “中 부품 ‘세탁’, 한국서 흔한 일”…표적 관세 필요성 역설 프리진경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 14:49",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uV09GZzlnTFJJNS1qYWxxSzF5ckNtaWZucTBXQk83b1NxcGZxVFUtWTYxRk9lYnpxbURFQ0NDYWtNOWpxaWNXVWpGRFF4NjNJVzFnaTRmQy1wbklMY0NvaWFpSlRJTEJWajluVA?oc=5"
   },
   {
    "id": "fbd828711b2b",
@@ -2527,6 +2549,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-12 10:58",
    "url": "https://www.hankyung.com/article/2026121257037"
+  },
+  {
+   "id": "caa04a729080",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "WTO 가입 25년...中, 경제 규모 세계 2위 도약...관세 7.3%로 낮아져-Xinhua - 신화망",
+   "desc": "WTO 가입 25년...中, 경제 규모 세계 2위 도약...관세 7.3%로 낮아져-Xinhua 신화망",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-12 10:47",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUklaVElmZExCNnM5LXVWeFV4eVgwcnhaVWgxbEhUanlucVZuVFRzR1M3am1KMlZKVFZLODZZdm0xOFpxeV9xNGNzMzhiQVZWci00MHZQTlV3eTkwbU9DTFR1QklOREstSUxlS1pyZU5RWU13bFE?oc=5"
   },
   {
    "id": "3691103dee84",
@@ -42629,36 +42663,6 @@
    "src": "DART 공시",
    "date": "2026-12-07 14:40",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900427"
-  },
-  {
-   "id": "0be8fc48647e",
-   "cat": "IT",
-   "tags": [],
-   "title": "1억개 팔린 CU '연세우유 생크림빵'서 식중독균 검출",
-   "desc": "[지디넷코리아]누적 판매량 1억개를 넘긴 편의점 CU의 인기 디저트 시리즈 ‘연세우유 생크림빵’의 대표 상품에서 식중독균이 검출됐다.7일 서울시 식품안전정보에 따르면 ‘연세우유 우유생크림빵’은 식품의약품안전처의 검사…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:40",
-   "url": "https://zdnet.co.kr/view/?no=20261207143541"
-  },
-  {
-   "id": "ab2a5a07ee80",
-   "cat": "증권",
-   "tags": [],
-   "title": "뉴욕 야간거래서 AI·반도체·암호화폐주 집중 거래…기관은 '미온적'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 14:40",
-   "url": "https://www.hankyung.com/article/202612074056i"
-  },
-  {
-   "id": "aa8df2f57b32",
-   "cat": "IT",
-   "tags": [],
-   "title": "영풍, '6억불 수출의 탑'…고순도 아연·유가금속 수출 확대",
-   "desc": "[지디넷코리아]영풍이 고순도 아연과 유가금속의 해외 판로를 넓히며 '6억불 수출의 탑'을 받았다.영풍은 지난 4일 서울 강남구 코엑스에서 열린 제63회 무역의 날 기념식에서 수출 확대 성과를 인정받아 수상했다고 7일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:39",
-   "url": "https://zdnet.co.kr/view/?no=20261207143901"
   }
  ]
 }
