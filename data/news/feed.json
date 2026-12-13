@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-13 14:15",
+ "updated": "2026-12-13 14:30",
  "count": 4000,
  "items": [
+  {
+   "id": "207c25ee4f8a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[미중 관세전쟁] 트럼프, 무역휴전 연장에도 반도체 갈등에 관계 시험대 - 넘버스",
+   "desc": "[미중 관세전쟁] 트럼프, 무역휴전 연장에도 반도체 갈등에 관계 시험대 넘버스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 14:21",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NWXNBaFBoMGZzQzRSWC1ZTWhGOGZqZjZZaWZJem9HTjF4d3FXczQ5UUVMNFpPd01wd2V0OThFMTFpbEFJblVYM2ZCUjBKYThiUkhSREdBRGcyMHlCSkpKcTlOazdRQTk5OXEw?oc=5"
+  },
+  {
+   "id": "91413b138502",
+   "cat": "사회",
+   "tags": [],
+   "title": "직장인 32.8% \"1년 내 구조조정 대상 될 수도\"…20대서 최다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 14:13",
+   "url": "https://www.hankyung.com/article/2026121365157"
+  },
   {
    "id": "c489460577a2",
    "cat": "일반",
@@ -21,6 +43,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-13 14:00",
    "url": "https://www.hankyung.com/article/202612102939i"
+  },
+  {
+   "id": "e1c7c42787b7",
+   "cat": "사회",
+   "tags": [],
+   "title": "오세훈 \"대법원장 탄핵은 사실상 내란…李정권 몰락 시작\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 13:57",
+   "url": "https://www.hankyung.com/article/202612136512i"
+  },
+  {
+   "id": "e9d92d813aff",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울대도 나섰다…\"민주주의는 절제 위에 선다\" 시국 성명",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 13:30",
+   "url": "https://www.hankyung.com/article/2026121364877"
   },
   {
    "id": "5810c72974bb",
@@ -121,6 +163,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 12:23",
    "url": "https://zdnet.co.kr/view/?no=20261213101641"
+  },
+  {
+   "id": "a0ce20656c07",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"中, 수출 통제 도입 3년여만에 처음 미국행 갈륨 선적 승인\" | - 국민기자뉴스",
+   "desc": "\"中, 수출 통제 도입 3년여만에 처음 미국행 갈륨 선적 승인\" | 국민기자뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 12:22",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Dc0owRWpVNXNwd0ptZlBtY0hFZ2RES0pHeXAyTU52WmRSUzNnTUROUGxVZU9NT2VCTmxzOG5lUFBfaVl1ampUUlpuNnJNd0I5QVpneEk3dlI3NElNVjZHQjhCcFZxaTQ?oc=5"
   },
   {
    "id": "dd9f33f3236e",
@@ -42623,60 +42677,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 14:02",
    "url": "https://zdnet.co.kr/view/?no=20261207134809"
-  },
-  {
-   "id": "32afa984cafb",
-   "cat": "일반",
-   "tags": [],
-   "title": "국힘, 청문회 '슈퍼위크' 앞두고 강금실·한준호 정조준…“두 후보자 임명 반대”",
-   "desc": "국민의힘이 7일 이번 주 인사청문회 '슈퍼위크'를 앞두고 강금실 국가정보원장 후보자와 한준호 행정안전부 장관 후보자를 '낙마 1순위'로 꼽았다. 강 후보자에 대해선 중국 옌볜조선족자치주 경제특별고문 경력과 공직을 이…",
-   "src": "전자신문",
-   "date": "2026-12-07 14:02",
-   "url": "https://www.etnews.com/20261207000298"
-  },
-  {
-   "id": "8b5472846ba5",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "日 키옥시아, 2.2조엔 자사주 매입에 장중 10%이상 급등",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 14:01",
-   "url": "https://www.hankyung.com/article/202612074058i"
-  },
-  {
-   "id": "05b3e813d987",
-   "cat": "업무",
-   "tags": [],
-   "title": "파네시아, 신임 CPO에 KETI 출신 김병수 박사 영입",
-   "desc": "[지디넷코리아]인공지능(AI) 인터커넥트 전문기업 파네시아가 한국전자기술연구원(KETI) 출신 AI 반도체 전문가를 최고제품책임자(CPO)로 영입하며 차세대 연결 솔루션의 상용화에 속도를 낸다.파네시아는 KETI 시…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:00",
-   "url": "https://zdnet.co.kr/view/?no=20261207131223"
-  },
-  {
-   "id": "f987ffed1b70",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)코오롱글로벌 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 14:00",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800379"
-  },
-  {
-   "id": "b1c634a81346",
-   "cat": "일반",
-   "tags": [],
-   "title": "연쇄 해킹, 국책은행까지 뚫었다…산은 보안인력 시중은행 5분의 1 '정원 족쇄'",
-   "desc": "국책은행인 한국산업은행이 해킹을 당해 퇴직연금 고객의 실명번호와 계좌번호, 직장 정보까지 유출했다. 정부의 정원·총인건비 통제에 묶여 보안 인력이 시중은행의 5분의 1에도 못 미치는 구조를 바꾸지 않으면 국책은행의…",
-   "src": "전자신문",
-   "date": "2026-12-07 14:00",
-   "url": "https://www.etnews.com/20261207000149"
   }
  ]
 }
