@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-13 12:15",
+ "updated": "2026-12-13 12:30",
  "count": 4000,
  "items": [
+  {
+   "id": "a1bec3d0f0d0",
+   "cat": "업무",
+   "tags": [],
+   "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고",
+   "desc": "[지디넷코리아]영국 중앙은행인 영란은행(BoE)과 금융행위감독청(FCA)이 금융권의 인공지능(AI) 도입 확산과 함께 소수 빅테크 모델 및 인프라로의 쏠림 현상이 금융 시스템 전체를 흔드는 시스템 리스크를 초래할 수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 12:23",
+   "url": "https://zdnet.co.kr/view/?no=20261213101641"
+  },
   {
    "id": "dd9f33f3236e",
    "cat": "일반",
@@ -73,6 +83,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261213101114"
   },
   {
+   "id": "72d107a305c6",
+   "cat": "사회",
+   "tags": [],
+   "title": "정부가 발주한 NYT 광고에 '남한 대통령'…감수 부실 논란",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 11:33",
+   "url": "https://www.hankyung.com/article/2026121363707"
+  },
+  {
    "id": "8bf7ffa97eaa",
    "cat": "업무",
    "tags": [],
@@ -127,6 +147,16 @@
    "src": "전자신문",
    "date": "2026-12-13 11:18",
    "url": "https://www.etnews.com/20261213000056"
+  },
+  {
+   "id": "4031a698513c",
+   "cat": "사회",
+   "tags": [],
+   "title": "눈썹 멀쩡·눈동자만 4도 화상…친오빠 둘러싼 8억 보험 미스터리",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 11:15",
+   "url": "https://www.hankyung.com/article/2026121363437"
   },
   {
    "id": "e8a59d741428",
@@ -42658,38 +42688,6 @@
    "src": "전자신문",
    "date": "2026-12-07 13:31",
    "url": "https://www.etnews.com/20261207000261"
-  },
-  {
-   "id": "a50004e61f4e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美에 공장 안 지으면 관세 300%?…트럼프 압박에 삼성·SK 어쩌나 [핫이슈] - 나우뉴스",
-   "desc": "美에 공장 안 지으면 관세 300%?…트럼프 압박에 삼성·SK 어쩌나 [핫이슈] 나우뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 13:30",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6QS04dktxRDFuRTRPLXczMzVCeTd3b0lRRDFYLTRrdnRoM2VDTkR5bmVMdTVFTVZ4a3E3bVhScjFLTl9fVzBNNXphQUZwZEItLUR5WUl4eDdnOE9xTzVWYUR3bDNjMHNVWk1WOUIyT1Y?oc=5"
-  },
-  {
-   "id": "204ab97f1920",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼전닉스 개미들 겨우 한숨 돌렸는데…다가오는 '운명의 날'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 13:27",
-   "url": "https://www.hankyung.com/article/2026120739566"
-  },
-  {
-   "id": "8164203d3919",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"올해는 글렀다\" 물 탈 돈도 없는 개미들…이렇게 하라는데",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 13:26",
-   "url": "https://www.hankyung.com/article/2026120739687"
   }
  ]
 }
