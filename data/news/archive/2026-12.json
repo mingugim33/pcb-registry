@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 7339,
+ "count": 7341,
  "items": [
+  {
+   "id": "469c64dd5865",
+   "cat": "업무",
+   "tags": [],
+   "title": "[ET시선] 수출 1조 달러 잔치, 초대받은 기업은 단 10곳",
+   "desc": "올해 한국 수출이 미국·중국·독일에 이어 세계 네 번째로 1조달러 고지를 밟았다. 11월 한 달 수출은 1216억달러로 1년 전 두 배를 넘겼고, 두 달 만에 월간 최대 기록을 다시 썼다. 반도체를 뺀 수출도 35%…",
+   "src": "전자신문",
+   "date": "2026-12-13 15:00",
+   "url": "https://www.etnews.com/20261211000315"
+  },
+  {
+   "id": "ac222936a2eb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[초점] \"한국차, 중국 부품 세탁\"…미국 관세 압박 확대 - 자본시장뉴스",
+   "desc": "[초점] \"한국차, 중국 부품 세탁\"…미국 관세 압박 확대 자본시장뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 15:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKVld1bGJBU0c3VTgyTW1ST29RSUljY083UHBBbnN1YWllcmpzU0tnWDVVeEVzOXlnUnBoZHI0dGVmbUJSdWZYamlDNFMya3RCc1NHZ0QtV09nQkhULXBPRjQxT2xmUkU?oc=5"
+  },
   {
    "id": "30db16fb5124",
    "cat": "업무",
