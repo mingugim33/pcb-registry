@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 7366,
+ "count": 7371,
  "items": [
+  {
+   "id": "40042ea94a7f",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피",
+   "desc": "브로드컴과 일본 소재부품기업 토판이 내년 반도체 유리기판 시생산 라인을 구축한다. 차세대 인공지능(AI) 반도체 기판 수요에 대응하려는 포석이다. 삼성전기에 이어 토판과의 협력으로 공급망 다변화를 시도하는 것으로 분…",
+   "src": "전자신문",
+   "date": "2026-12-13 17:00",
+   "url": "https://www.etnews.com/20261213000087"
+  },
+  {
+   "id": "70b86dfc064c",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
+   "desc": "인공지능(AI) 에이전트가 기업에 양날의 칼이 되고 있다. 이용자 편의성을 높이고 새로운 거래 기회를 창출하는 반면 거래 사고와 운영 비용 증가 등 새로운 부담을 안기고 있다. 국내외 기업이 잇따라 외부 AI 에이전…",
+   "src": "전자신문",
+   "date": "2026-12-13 17:00",
+   "url": "https://www.etnews.com/20261213000046"
+  },
   {
    "id": "0f97579f52b9",
    "cat": "IT",
@@ -11,6 +33,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 16:58",
    "url": "https://zdnet.co.kr/view/?no=20261213165754"
+  },
+  {
+   "id": "eafec9377b5b",
+   "cat": "사회",
+   "tags": [],
+   "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 16:39",
+   "url": "https://www.hankyung.com/article/2026121366587"
+  },
+  {
+   "id": "f0e2262656e5",
+   "cat": "업무",
+   "tags": [],
+   "title": "스마트가전 팔고 끝 아니다…EU, 앱·AI까지 책임 확대",
+   "desc": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서비스 중심으로 사업…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:37",
+   "url": "https://www.etnews.com/20261213000103"
   },
   {
    "id": "b4af91345eb5",
@@ -801,6 +843,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-13 10:48",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNFFDQmxpS3RTYkg2SUV5bktSVm91TkVnazZpLUh6Q1RBMzYybHl3aVBDVlY2d0FmX1J4a2hCWTJfaS1CN1dDdEFqY0s5bC1LYXI4QTNleTE5cnBURHJGN25IUW5wcU1zVll4NUo0QTFQSHZDT0E?oc=5"
+  },
+  {
+   "id": "28f90757d4ee",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] - YTN",
+   "desc": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 10:48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXRWNNMXRpY3V0SW9Oci1RTy03WDFjdWRJb0F3amVSWHN4WEhsNUhDUy1ZV2VKYnRKeG01T1pfdXZlUkR5RndBdWZncks1S3AtUlpEUTc5SmVyc2F2Mmc?oc=5"
   },
   {
    "id": "94f92d28bf25",

@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-13 17:00",
+ "updated": "2026-12-13 17:15",
  "count": 4000,
  "items": [
+  {
+   "id": "40042ea94a7f",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "브로드컴·日 토판 합작사, 반도체 유리기판 파일럿 라인 구축…삼성전기 경쟁 불가피",
+   "desc": "브로드컴과 일본 소재부품기업 토판이 내년 반도체 유리기판 시생산 라인을 구축한다. 차세대 인공지능(AI) 반도체 기판 수요에 대응하려는 포석이다. 삼성전기에 이어 토판과의 협력으로 공급망 다변화를 시도하는 것으로 분…",
+   "src": "전자신문",
+   "date": "2026-12-13 17:00",
+   "url": "https://www.etnews.com/20261213000087"
+  },
+  {
+   "id": "70b86dfc064c",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상",
+   "desc": "인공지능(AI) 에이전트가 기업에 양날의 칼이 되고 있다. 이용자 편의성을 높이고 새로운 거래 기회를 창출하는 반면 거래 사고와 운영 비용 증가 등 새로운 부담을 안기고 있다. 국내외 기업이 잇따라 외부 AI 에이전…",
+   "src": "전자신문",
+   "date": "2026-12-13 17:00",
+   "url": "https://www.etnews.com/20261213000046"
+  },
   {
    "id": "0f97579f52b9",
    "cat": "IT",
@@ -13,10 +35,30 @@
    "url": "https://zdnet.co.kr/view/?no=20261213165754"
   },
   {
+   "id": "eafec9377b5b",
+   "cat": "사회",
+   "tags": [],
+   "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 16:39",
+   "url": "https://www.hankyung.com/article/2026121366587"
+  },
+  {
+   "id": "f0e2262656e5",
+   "cat": "업무",
+   "tags": [],
+   "title": "스마트가전 팔고 끝 아니다…EU, 앱·AI까지 책임 확대",
+   "desc": "앞으로 유럽에서 스마트TV 등을 통해 제공되는 소프트웨어(SW)나 애플리케이션(앱) 결함으로 소비자 피해가 발생하면 가전 제조사도 배상 책임을 지게 된다. 삼성전자와 LG전자 등 가전업계가 SW·서비스 중심으로 사업…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:37",
+   "url": "https://www.etnews.com/20261213000103"
+  },
+  {
    "id": "b4af91345eb5",
    "cat": "사회",
    "tags": [],
-   "title": "파타야서 女시신과 2주 지낸 20대 한국男…머그샷도 충격",
+   "title": "파타야서 女시신과 2주 지냈다…20대 韓 남성 머그샷 '소름'",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-13 16:28",
@@ -56,7 +98,7 @@
    "id": "2467438e1067",
    "cat": "일반",
    "tags": [],
-   "title": "양자암호 전환 물결…보안장비 교체 가속",
+   "title": "양자암호 전환 물결 보안장비 교체 가속",
    "desc": "인공지능(AI)이 기존 암호체계를 무력화할 수 있다는 우려가 커지면서 양자내성암호(PQC) 전환이 보안·네트워크 장비 시장의 새로운 성장 변수로 떠오르고 있다. PQC는 양자컴퓨터의 연산 능력으로도 해독하기 어렵도록…",
    "src": "전자신문",
    "date": "2026-12-13 16:00",
@@ -801,6 +843,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-13 10:48",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNFFDQmxpS3RTYkg2SUV5bktSVm91TkVnazZpLUh6Q1RBMzYybHl3aVBDVlY2d0FmX1J4a2hCWTJfaS1CN1dDdEFqY0s5bC1LYXI4QTNleTE5cnBURHJGN25IUW5wcU1zVll4NUo0QTFQSHZDT0E?oc=5"
+  },
+  {
+   "id": "28f90757d4ee",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] - YTN",
+   "desc": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 10:48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXRWNNMXRpY3V0SW9Oci1RTy03WDFjdWRJb0F3amVSWHN4WEhsNUhDUy1ZV2VKYnRKeG01T1pfdXZlUkR5RndBdWZncks1S3AtUlpEUTc5SmVyc2F2Mmc?oc=5"
   },
   {
    "id": "94f92d28bf25",
@@ -42605,62 +42659,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 14:36",
    "url": "https://www.hankyung.com/article/2026120741626"
-  },
-  {
-   "id": "288ca781e925",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] '탄핵 대응' 서울중앙지법 단독판사회의 1시간16분만 종료",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 14:36",
-   "url": "https://www.hankyung.com/article/2026120742147"
-  },
-  {
-   "id": "9491671b7489",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "로크웰 오토메이션, 엔비디아와 폐쇄망 산업용 AI 구현",
-   "desc": "[지디넷코리아]로크웰 오토메이션이 엔비디아와 손잡고 외부 클라우드 연결 없이 공장 설비 제어 프로그램을 개발할 수 있는 인공지능(AI) 에이전트 기술을 선보였다.제조기업이 핵심 생산 데이터와 지식재산권을 외부에 노출…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:34",
-   "url": "https://zdnet.co.kr/view/?no=20261207143404"
-  },
-  {
-   "id": "32b9b76895e1",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"AI 커닝이 쏘아올린 공\"…끝없는 불황 뚫고 대반전 왔다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 14:33",
-   "url": "https://www.hankyung.com/article/202612073892i"
-  },
-  {
-   "id": "70b8b040c84c",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[오후시황] 외인 이어 개인도 '순매도' 전환…코스피 5260선 강보합",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 14:33",
-   "url": "https://www.hankyung.com/article/202612074101i"
-  },
-  {
-   "id": "2067783fd43d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 300% 관세 압박에 삼성·SK 미국에 추가 투자 고민 중 - 금융소비자뉴스",
-   "desc": "트럼프 300% 관세 압박에 삼성·SK 미국에 추가 투자 고민 중 금융소비자뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 14:32",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pVVIxcGhRTGpZX1FNMHdOMWY4ZzItclFzOGJFb0dVYWVxOGZPMF9Ta0ljQ19VQnE0MGFpQjJEdmFVX0UtWWxxSW5ObzVEaXVTSXBoNDJhWU03MkdWNnAxNm9mem54RUlVS3c?oc=5"
   }
  ]
 }
