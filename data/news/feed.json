@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-13 20:15",
+ "updated": "2026-12-13 20:30",
  "count": 4000,
  "items": [
+  {
+   "id": "6784db8ee4b8",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "삼성전자, K-팹리스 리벨리온에 2억달러 투자 검토",
+   "desc": "[지디넷코리아]삼성전자가 국내 인공지능(AI) 반도체 기업 리벨리온에 약 2억 달러(약 2655억원) 규모 투자를 검토한다.리벨리온은 AI 연산에 특화된 신경망처리장치(NPU)를 설계하는 국내 팹리스 스타트업이다.1…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 20:28",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725"
+  },
+  {
+   "id": "f9e9cf74cdf2",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "앨리스 황, 메가스피드 떠난 뒤에도 中서 사업 관여…美 수출통제 수사 새 변수 - www.sisaworld.kr",
+   "desc": "앨리스 황, 메가스피드 떠난 뒤에도 中서 사업 관여…美 수출통제 수사 새 변수 www.sisaworld.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 20:24",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DcXhFaVRBWWo3anpqSGlFT2p0dmd6dldMTndzUEEycHMzN3lOQzAwQnlXVVM2Qk05MVU4QkZWZ2tWcDI1QUVzSk5jYUdnTlNWbjFKYndiYm9xQV9xcjRPRnAyRTVTQ1Bzd2c?oc=5"
+  },
+  {
+   "id": "54d7a662b072",
+   "cat": "국제",
+   "tags": [],
+   "title": "사람 2명 잡아먹은 '식인 호랑이'…탈출 8일만에 생포했다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-13 20:03",
+   "url": "https://www.hankyung.com/article/2026121368657"
+  },
   {
    "id": "baaddffdb594",
    "cat": "IT",
@@ -492,7 +526,7 @@
    "id": "305851439144",
    "cat": "IT",
    "tags": [],
-   "title": "진료비·평점보고 의사 선택…비만치료제는 비대면 불가",
+   "title": "감기 걸려도 병원 안 가도 된다…24일부터 달라지는 것",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-13 17:44",
@@ -42616,40 +42650,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 15:40",
    "url": "https://www.hankyung.com/article/202612074353i"
-  },
-  {
-   "id": "d74e48d82bed",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “美에 공장 안 지으면 300% 관세”…삼성·SK 고심 - 매일경제",
-   "desc": "트럼프 “美에 공장 안 지으면 300% 관세”…삼성·SK 고심 매일경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 15:40",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaOWZYTHNVM3J5WkQ5V21IWGtWaXN1bFlDT1puMUk4bHFlSzlwWGxEQk5tYURhMDdtODZFcGZ0ckdpVGdCck5UMGFKOVFQY1NWZWc?oc=5"
-  },
-  {
-   "id": "b88e2a4eade6",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)크레오에스지 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 15:39",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900527"
-  },
-  {
-   "id": "6e2aafe02452",
-   "cat": "경제",
-   "tags": [],
-   "title": "주식으로 돈 벌어 '샤넬백' 사려고 했더니…지갑 닫은 개미들",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 15:39",
-   "url": "https://www.hankyung.com/article/202612073390g"
   }
  ]
 }
