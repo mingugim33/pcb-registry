@@ -1,7 +1,71 @@
 {
  "month": "2026-12",
- "count": 7351,
+ "count": 7357,
  "items": [
+  {
+   "id": "2467438e1067",
+   "cat": "일반",
+   "tags": [],
+   "title": "양자내성암호 전환 빨라진다…보안·네트워크 장비 교체 수요 확대",
+   "desc": "인공지능(AI)이 기존 암호체계를 무력화할 수 있다는 우려가 커지면서 양자내성암호(PQC) 전환이 보안·네트워크 장비 시장의 새로운 성장 변수로 떠오르고 있다. PQC는 양자컴퓨터의 연산 능력으로도 해독하기 어렵도록…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261213000086"
+  },
+  {
+   "id": "f707a6fb7cbf",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "론드헬스, 수술시간·병상 수요 예측 AI로 美 메이요 클리닉 챌린지 '대상'",
+   "desc": "국내 스타트업이 환자별 수술시간과 수술 후 병상 수요를 예측하는 인공지능(AI) 기술로 미국 주요 병원인 메이요클리닉의 수술 혁신 경진대회에서 종합 대상을 수상해 눈길을 끈다. AI로 환자별 수술시간과 입원 기간,…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261211000277"
+  },
+  {
+   "id": "8b7474dc6784",
+   "cat": "일반",
+   "tags": [],
+   "title": "사회보장정보원 '이음AI'로 복지시스템 개발 시간 절반 줄였다",
+   "desc": "한국사회보장정보원(사보원)이 자체 개발한 생성형 인공지능(AI) '이음AI'를 활용한 결과 정보시스템 개발 시간을 절반 가량 줄인 것으로 나타났다. 특히 사회서비스정보시스템 '희망이음'에 통합사례업무 담당자 정보를…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261211000257"
+  },
+  {
+   "id": "de4613ee549c",
+   "cat": "일반",
+   "tags": [],
+   "title": "과기정통부, 내년 초광역 연구산업 클러스터 2곳 지정…연구산업 판 키운다",
+   "desc": "과학기술정보통신부가 글로벌 기술 패권 경쟁으로 중요성이 커지는 연구산업 육성을 위해 초광역 클러스터를 가동한다. 광역자치단체가 모여 지역 중점 산업을 뒷받침하는 산·학·연 협력체계를 구축해 지역 주도 과학기술 혁신과…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261211000229"
+  },
+  {
+   "id": "9713a9986bf2",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "HP·레노버, 연말 PC 가격 또 올린다…메모리發 인상 장기화",
+   "desc": "HP와 레노버가 북미 시장에서 PC 가격을 추가 인상한다. 메모리 반도체 가격 급등에 대응해 올해 수차례 제품 가격을 올렸으나 원가 부담이 이어지고 있기 때문이다. 미국 정보기술(IT) 기기 유통업체 MCPC에 따르…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261211000095"
+  },
+  {
+   "id": "f758f494151b",
+   "cat": "업무",
+   "tags": [],
+   "title": "Tianma's Tiangong OLED displays reach 15 million users, as its PSF emitter technology enters flagship smartphones",
+   "desc": "Tianma says that its high-end Tiangong smartphone OLED displays passed 15 million users by the end of November 2026. Tia…",
+   "src": "OLED-Info",
+   "date": "2026-12-13 15:59",
+   "url": "https://www.oled-info.com/tianmas-tiangong-oled-displays-reach-15-million-users-its-psf-emitter"
+  },
   {
    "id": "f2e98e8f74e1",
    "cat": "IT",

@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-13 16:00",
+ "updated": "2026-12-13 16:15",
  "count": 4000,
  "items": [
+  {
+   "id": "2467438e1067",
+   "cat": "일반",
+   "tags": [],
+   "title": "양자내성암호 전환 빨라진다…보안·네트워크 장비 교체 수요 확대",
+   "desc": "인공지능(AI)이 기존 암호체계를 무력화할 수 있다는 우려가 커지면서 양자내성암호(PQC) 전환이 보안·네트워크 장비 시장의 새로운 성장 변수로 떠오르고 있다. PQC는 양자컴퓨터의 연산 능력으로도 해독하기 어렵도록…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261213000086"
+  },
+  {
+   "id": "f707a6fb7cbf",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "론드헬스, 수술시간·병상 수요 예측 AI로 美 메이요 클리닉 챌린지 '대상'",
+   "desc": "국내 스타트업이 환자별 수술시간과 수술 후 병상 수요를 예측하는 인공지능(AI) 기술로 미국 주요 병원인 메이요클리닉의 수술 혁신 경진대회에서 종합 대상을 수상해 눈길을 끈다. AI로 환자별 수술시간과 입원 기간,…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261211000277"
+  },
+  {
+   "id": "8b7474dc6784",
+   "cat": "일반",
+   "tags": [],
+   "title": "사회보장정보원 '이음AI'로 복지시스템 개발 시간 절반 줄였다",
+   "desc": "한국사회보장정보원(사보원)이 자체 개발한 생성형 인공지능(AI) '이음AI'를 활용한 결과 정보시스템 개발 시간을 절반 가량 줄인 것으로 나타났다. 특히 사회서비스정보시스템 '희망이음'에 통합사례업무 담당자 정보를…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261211000257"
+  },
+  {
+   "id": "de4613ee549c",
+   "cat": "일반",
+   "tags": [],
+   "title": "과기정통부, 내년 초광역 연구산업 클러스터 2곳 지정…연구산업 판 키운다",
+   "desc": "과학기술정보통신부가 글로벌 기술 패권 경쟁으로 중요성이 커지는 연구산업 육성을 위해 초광역 클러스터를 가동한다. 광역자치단체가 모여 지역 중점 산업을 뒷받침하는 산·학·연 협력체계를 구축해 지역 주도 과학기술 혁신과…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261211000229"
+  },
+  {
+   "id": "9713a9986bf2",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "HP·레노버, 연말 PC 가격 또 올린다…메모리發 인상 장기화",
+   "desc": "HP와 레노버가 북미 시장에서 PC 가격을 추가 인상한다. 메모리 반도체 가격 급등에 대응해 올해 수차례 제품 가격을 올렸으나 원가 부담이 이어지고 있기 때문이다. 미국 정보기술(IT) 기기 유통업체 MCPC에 따르…",
+   "src": "전자신문",
+   "date": "2026-12-13 16:00",
+   "url": "https://www.etnews.com/20261211000095"
+  },
+  {
+   "id": "f758f494151b",
+   "cat": "업무",
+   "tags": [],
+   "title": "Tianma's Tiangong OLED displays reach 15 million users, as its PSF emitter technology enters flagship smartphones",
+   "desc": "Tianma says that its high-end Tiangong smartphone OLED displays passed 15 million users by the end of November 2026. Tia…",
+   "src": "OLED-Info",
+   "date": "2026-12-13 15:59",
+   "url": "https://www.oled-info.com/tianmas-tiangong-oled-displays-reach-15-million-users-its-psf-emitter"
+  },
   {
    "id": "f2e98e8f74e1",
    "cat": "IT",
@@ -42603,72 +42667,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 14:26",
    "url": "https://zdnet.co.kr/view/?no=20261207141424"
-  },
-  {
-   "id": "86029ff7594f",
-   "cat": "사회",
-   "tags": [],
-   "title": "'교직원 스토킹범' 학교 접근금지…경찰 직통 비상벨도 설치",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 14:26",
-   "url": "https://www.hankyung.com/article/202612074109i"
-  },
-  {
-   "id": "d352295d1b2e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 엔비디아 반도체 수출 통제로 중국 AI 발전 정체 가능성, \"2030년까지 적자\" 전망 - 비즈니스포스트",
-   "desc": "미국의 엔비디아 반도체 수출 통제로 중국 AI 발전 정체 가능성, \"2030년까지 적자\" 전망 비즈니스포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 14:24",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nUk04cjY2dmZROUd1aGd2NUx4VmktMzFuaFdTa0ZXNnVpeUJ0VGRqdWhRNlk1UWpDUHdlSGVlV0RDeW1uams2SzFxTWRzRWNUelZvNlN0azd6a2NJbWh2aGVIeFFRWHhNNFktRjVKbmdkR3M?oc=5"
-  },
-  {
-   "id": "f8e0826bdc5c",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "'17억 → 4467억' 투자의 귀재들…급락장에도 안 파는 주식",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 14:24",
-   "url": "https://www.hankyung.com/article/202612074139i"
-  },
-  {
-   "id": "e0dbf72dc8f1",
-   "cat": "업무",
-   "tags": [],
-   "title": "LIG D&A, 통합 대드론 체계 공개",
-   "desc": "LIG 디펜스&에어로스페이스(D&A)가 통합 대드론 체계를 공개한다. 적 드론 탐지부터 무력화까지 전 과정을 아우르는 종합 방어 솔루션이다.LIG D&A는 이달 8일부터 11일까지 열리는 대한민국 국제방위산업전(K-…",
-   "src": "디일렉",
-   "date": "2026-12-07 14:23",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66432"
-  },
-  {
-   "id": "9c0eb6150ffd",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)금양 - [기재정정]주요사항보고서(회사분할결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 14:22",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000164"
-  },
-  {
-   "id": "5519b42b6f94",
-   "cat": "IT",
-   "tags": [],
-   "title": "딥브레인AI, 딥페이크 합성 흔적 추적…탐지 기술 고도화",
-   "desc": "[지디넷코리아]딥브레인AI가 딥페이크 여부뿐 아니라 합성이 의심되는 부분과 사용된 기법까지 분석하도록 인공지능(AI) 탐지 기술을 고도화했다.딥브레인AI는 새로운 AI 생성 모델과 합성 방식에 대응하기 위해 딥페이크…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 14:21",
-   "url": "https://zdnet.co.kr/view/?no=20261207141847"
   }
  ]
 }
