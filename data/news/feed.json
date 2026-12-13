@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-13 11:45",
+ "updated": "2026-12-13 12:00",
  "count": 4000,
  "items": [
+  {
+   "id": "be134c03dbb0",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] \"시진핑, G20 정상회의 참석차 베이징서 美 마이애미로 출발\" [신화통신]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-13 11:47",
+   "url": "https://www.hankyung.com/article/2026121364147"
+  },
+  {
+   "id": "abf5ca2a5064",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성 준감위, 박학규 사업지원실장과 간담회…노사·주주환원 논의 예정",
+   "desc": "[지디넷코리아]삼성 준법감시위원회(준감위)가 박학규 삼성전자 사업지원실장(사장)과 만난다. 사업지원실은 삼성전자와 전자 계열사 경영을 총괄하는 조직으로, 노사관계와 주주환원 등을 논의할 것으로 전망된다. 13일 재계…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 11:35",
+   "url": "https://zdnet.co.kr/view/?no=20261213101114"
+  },
   {
    "id": "8bf7ffa97eaa",
    "cat": "업무",
@@ -107,6 +127,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-13 10:48",
    "url": "https://www.hankyung.com/article/2026121363377"
+  },
+  {
+   "id": "4210624e1ad6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] - YTN",
+   "desc": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 10:48",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFY2Y4VHhqbTVBLW1sQzdDY0g0ZHVzSXhIRFJ5Y0MyTWxLQzZWTl81Q2syMHJzZ091TnZTV1lJcUJSaEw3cVR4WnVOUjJEN3NTUjlMSFNGdkVxNkg4QVVBSTF2Zw?oc=5"
   },
   {
    "id": "94f92d28bf25",
@@ -42662,36 +42694,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 13:13",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NR0luS0NTRVNXX3dwSVFMeGdyNHUyQnNFWWpKVVc0d2p0dmFwb190LVB6U0hNS0dfSUswTVpXb3gzRGdDaDREM2VXMTZYQ2RnNm9kUXRaWDlVdHcyaWFTRWQxQVJmTHZXaU5wRjZ3?oc=5"
-  },
-  {
-   "id": "e37ab8c275fd",
-   "cat": "IT",
-   "tags": [],
-   "title": "나인랩스, 기관투자자 대상 '2026 IR 데이' 행사 개최",
-   "desc": "[지디넷코리아]AI 데이터센터 액체냉각 및 모듈러 데이터센터 전문기업 나인랩스가 기관투자자 대상 기업설명회를 열고 콜드플레이트·CDU 등 AI 데이터센터 냉각 사업 전략을 공개했다.2일 강남구 서울창업허브 스케일업센…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 13:09",
-   "url": "https://zdnet.co.kr/view/?no=20261207130937"
-  },
-  {
-   "id": "37c399673731",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"美 FBI, 中 스파이 의혹 앨리스 황 조사 착수\"",
-   "desc": "[지디넷코리아]미국 법무부 소속 연방수사국(FBI)이 싱가포르 데이터센터 기업 메가스피드 전 임원인 앨리스 황 조사에 착수했다. 미국 정부에 사전 등록 없이 외국 정부 대리 활동을 금하는 '외국 대리인 등록법(FAR…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 13:07",
-   "url": "https://zdnet.co.kr/view/?no=20261207104335"
-  },
-  {
-   "id": "12ab22223b16",
-   "cat": "연예",
-   "tags": [],
-   "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-07 13:02",
-   "url": "https://www.hankyung.com/article/202612073559H"
   }
  ]
 }

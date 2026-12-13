@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 7296,
+ "count": 7299,
  "items": [
+  {
+   "id": "be134c03dbb0",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] \"시진핑, G20 정상회의 참석차 베이징서 美 마이애미로 출발\" [신화통신]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-13 11:47",
+   "url": "https://www.hankyung.com/article/2026121364147"
+  },
+  {
+   "id": "abf5ca2a5064",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성 준감위, 박학규 사업지원실장과 간담회…노사·주주환원 논의 예정",
+   "desc": "[지디넷코리아]삼성 준법감시위원회(준감위)가 박학규 삼성전자 사업지원실장(사장)과 만난다. 사업지원실은 삼성전자와 전자 계열사 경영을 총괄하는 조직으로, 노사관계와 주주환원 등을 논의할 것으로 전망된다. 13일 재계…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-13 11:35",
+   "url": "https://zdnet.co.kr/view/?no=20261213101114"
+  },
   {
    "id": "8bf7ffa97eaa",
    "cat": "업무",
@@ -107,6 +127,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-13 10:48",
    "url": "https://www.hankyung.com/article/2026121363377"
+  },
+  {
+   "id": "4210624e1ad6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] - YTN",
+   "desc": "'중국산' 세탁해 준다며 발작한 트럼프? '관세 폭탄' 튈까 두려운 한국 [자막뉴스] YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 10:48",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFY2Y4VHhqbTVBLW1sQzdDY0g0ZHVzSXhIRFJ5Y0MyTWxLQzZWTl81Q2syMHJzZ091TnZTV1lJcUJSaEw3cVR4WnVOUjJEN3NTUjlMSFNGdkVxNkg4QVVBSTF2Zw?oc=5"
   },
   {
    "id": "94f92d28bf25",
