@@ -1,7 +1,57 @@
 {
- "updated": "2026-12-13 10:30",
+ "updated": "2026-12-13 10:45",
  "count": 4000,
  "items": [
+  {
+   "id": "dd8e93522fa1",
+   "cat": "사회",
+   "tags": [],
+   "title": "'조희대 탄핵 반대 대자보 갈기갈기' 고려대 게시판 '훼손' 논란",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 10:35",
+   "url": "https://www.hankyung.com/article/2026121363237"
+  },
+  {
+   "id": "d53aabd6007d",
+   "cat": "사회",
+   "tags": [],
+   "title": "'30년 용접' 폐질환...\"장해급여, 진단일 가까운 사업장 기준\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 10:35",
+   "url": "https://www.hankyung.com/article/202612136298i"
+  },
+  {
+   "id": "b9079b7c130a",
+   "cat": "사회",
+   "tags": [],
+   "title": "성희롱으로 준위가 부사관으로 강등...\"준사관, 강등 징계 불가\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 10:33",
+   "url": "https://www.hankyung.com/article/202612136262i"
+  },
+  {
+   "id": "d496b5314436",
+   "cat": "일반",
+   "tags": [],
+   "title": "코앞의 '퓨마' 못 본 11살 소녀…“포켓몬 카드 생각하느라”",
+   "desc": "미국에서 포켓몬 카드 생각에 빠져 있던 11살 소녀가 코앞에 나타난 야생 퓨마를 알아차리지 못하고 지나간 영상이 화제입니다. 지난 7일(현지시간) 미국 캘리포니아주 칼라바사스에서 11살 소녀 에덴이 등교하던 중 야생…",
+   "src": "전자신문",
+   "date": "2026-12-13 10:30",
+   "url": "https://www.etnews.com/20261210000246"
+  },
+  {
+   "id": "d197d14d895b",
+   "cat": "경제",
+   "tags": [],
+   "title": "2억 넘는 SUV 이어 세단까지…제네시스의 '새로운 도전' [최수진의 모빌리티톡]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 10:30",
+   "url": "https://www.hankyung.com/article/202612115034g"
+  },
   {
    "id": "5756d700c6dd",
    "cat": "IT",
@@ -11,6 +61,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 10:22",
    "url": "https://zdnet.co.kr/view/?no=20261213102232"
+  },
+  {
+   "id": "388f1d4d9d17",
+   "cat": "사회",
+   "tags": [],
+   "title": "새벽부터 줄 선 한국인 보더니…日 누리꾼 \"노 재팬?\" 조롱",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 10:20",
+   "url": "https://www.hankyung.com/article/2026121362817"
+  },
+  {
+   "id": "0e60ea6a0ea7",
+   "cat": "증권",
+   "tags": [],
+   "title": "필수 소비재·배당주·물가채·금…고물가 시대 퇴직연금 지킬 4대 방어 카드",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-13 10:09",
+   "url": "https://www.hankyung.com/article/202612114924i"
   },
   {
    "id": "446579160d82",
@@ -73,10 +143,40 @@
    "url": "https://zdnet.co.kr/view/?no=20261213084756"
   },
   {
+   "id": "a77b27c2f5a0",
+   "cat": "경제",
+   "tags": [],
+   "title": "대학생 자녀 등록금 135만원 돌려받으려면…달라진 연말정산",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 10:00",
+   "url": "https://www.hankyung.com/article/202612113806i"
+  },
+  {
+   "id": "4da57175a505",
+   "cat": "업무",
+   "tags": [],
+   "title": "'보석'인 줄만 알았는데…반도체 판 바꿀 '꿈의 소재' 되나",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 10:00",
+   "url": "https://www.hankyung.com/article/202612125466i"
+  },
+  {
+   "id": "e0b42e7edfb7",
+   "cat": "경제",
+   "tags": [],
+   "title": "재산분할로 받은 50억, 주식 샀다가 손실…40대 여성의 투자 전략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-13 10:00",
+   "url": "https://www.hankyung.com/article/202612114447i"
+  },
+  {
    "id": "68a87d7c0228",
    "cat": "국제",
    "tags": [],
-   "title": "日, 방위비 545兆 쏟는다…엔저·물가에 전력 증강은 '글쎄' [도쿄나우]",
+   "title": "무기 더 사려고 돈 늘렸는데…日 발목 잡은 '138조 청구서' [도쿄나우]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-13 09:58",
@@ -91,6 +191,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 09:57",
    "url": "https://zdnet.co.kr/view/?no=20261213095737"
+  },
+  {
+   "id": "e9a0f4410779",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"일본이 싸워 인종 평등\" 200만뷰 육박에…서경덕 '분노'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 09:55",
+   "url": "https://www.hankyung.com/article/2026121362567"
   },
   {
    "id": "2c8b2ba2fc74",
@@ -115,6 +225,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261213094643"
   },
   {
+   "id": "acba833bde2e",
+   "cat": "증권",
+   "tags": [],
+   "title": "1230원 vs 1460원…내년 원·달러 환율 '뜻밖의 변수' [빈난새의 빈틈없이 마켓]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-13 09:49",
+   "url": "https://www.hankyung.com/article/202612136254i"
+  },
+  {
    "id": "137e3583bbb3",
    "cat": "업무",
    "tags": [
@@ -130,8 +250,8 @@
    "id": "50cd14310f6e",
    "cat": "일반",
    "tags": [],
-   "title": "지진으로 착각할 만큼 강력했다… 세르비아 폭약 공장서 대규모 폭발, 700여 명 부상",
-   "desc": "세르비아 수도 베오그라드 인근의 한 폭약 제조 공장에서 대규모 폭발이 발생해 다수의 사망자와 700여명의 부상자가 나왔다. 폭발 충격으로 인근 주택들이 크게 파손됐으며 추가 폭발 우려에 마을 전체에 대피령이 내려졌다…",
+   "title": "“원자폭탄 떨어진 줄”… 세르비아 폭약 공장서 대폭발, 11명 사망·1770여명 부상",
+   "desc": "세르비아 수도 베오그라드 인근의 한 폭약 제조 공장에서 발생한 대규모 폭발로 최소 11명이 숨지고 1770여명이 다쳤다. 폭발 충격으로 공장 대부분이 파괴된 것은 물론 인근 주택이 무너지고 식수까지 오염되는 등 피해…",
    "src": "전자신문",
    "date": "2026-12-13 09:30",
    "url": "https://www.etnews.com/20261212000040"
@@ -177,6 +297,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261213083725"
   },
   {
+   "id": "3b75a65d0c2e",
+   "cat": "사회",
+   "tags": [],
+   "title": "로또 1등만 무려 5장 쏟아졌다…한 사람이면 '73억 잭팟'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-13 09:25",
+   "url": "https://www.hankyung.com/article/2026121362367"
+  },
+  {
    "id": "72060a37b158",
    "cat": "업무",
    "tags": [
@@ -214,7 +344,7 @@
    "id": "74341a08206e",
    "cat": "경제",
    "tags": [],
-   "title": "\"노후에 쓰려고 1억 모아놨는데…\" 20년 뒤 현실에 '한숨' [김연지의 연금빌드업]",
+   "title": "노후에 쓰려고 1억 모아놨는데…20년 뒤 성적표에 '충격' [김연지의 연금빌드업]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-13 09:00",
@@ -366,7 +496,7 @@
    "id": "0b76502beac7",
    "cat": "경제",
    "tags": [],
-   "title": "맛집 대신 점집 간다고?…요즘 성수동서 벌어진 '오픈런' [박수림의 요즘 여기]",
+   "title": "'맛집 대신 점집 간다고?'…요즘 2030 우르르 몰려간 곳 [박수림의 요즘 여기]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-13 07:30",
@@ -42563,142 +42693,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-07 12:27",
    "url": "https://zdnet.co.kr/view/?no=20261207103646"
-  },
-  {
-   "id": "eadc02c52113",
-   "cat": "IT",
-   "tags": [],
-   "title": "LG CNS, 그룹사 클라우드PC 사이버 공격 정황 포착…시스템 긴급 차단",
-   "desc": "[지디넷코리아]LG CNS가 운영하는 LG그룹 계열사 클라우드PC 환경에서 사이버 공격 의심 정황이 포착됐다. 기업 측은 추가 피해를 막기 위해 시스템을 긴급 차단하고 정확한 원인과 피해 범위를 조사 중이라고 밝혔다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 12:26",
-   "url": "https://zdnet.co.kr/view/?no=20261207115036"
-  },
-  {
-   "id": "e5c6804ed8c8",
-   "cat": "사회",
-   "tags": [],
-   "title": "밥 먹기 전 손 닦았는데 '으악'…식당 물티슈의 배신",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 12:18",
-   "url": "https://www.hankyung.com/article/2026120739077"
-  },
-  {
-   "id": "96bc9b0e748a",
-   "cat": "업무",
-   "tags": [],
-   "title": "론디안 왓슨, 2026년 상반기 실적 발표: 강력한 매출 성장과 2026년 주식매수선택권 제도 아래 야심 찬 목표 설정",
-   "desc": "[지디넷코리아]뉴욕, 2026년 12월 6일 /PRNewswire/ -- 배터리와 인쇄회로기판(PCB)용 전해동박을 생산하는 글로벌 선도 기업 론디안 왓슨 뉴 에너지 테크(LONDIAN WASON NEW ENERGY…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 12:10",
-   "url": "https://zdnet.co.kr/view/?no=20261207121004"
-  },
-  {
-   "id": "6781b619e478",
-   "cat": "업무",
-   "tags": [],
-   "title": "LG 해킹 \"비상 대응\"…LG엔솔 공장 멈추고 LG전자 클라우드 업무 중단",
-   "desc": "LG그룹 주요 계열사들의 정보시스템이 잇따라 공격 받아 공장 가동이 중단되는 사태까지 벌어졌다. 그룹의 IT 인프라 구축과 운영을 담당하는 LG CNS는 \"일부 LG 계열사의 클라우드PC에서도 사이버 침해 의심 정황…",
-   "src": "디일렉",
-   "date": "2026-12-07 12:07",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66440"
-  },
-  {
-   "id": "0569dad1a0e4",
-   "cat": "일반",
-   "tags": [],
-   "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의",
-   "desc": "AI에이전트가 대중 서비스로 확산하려면 금융 마이데이터 제도를 손봐야 한다는 제안이 나왔다. 소비자가 맡긴 업무를 금융회사가 확인할 수 있도록 디지털 위임장을 도입하고, 신규 대출처럼 계약을 맺는 거래에는 별도의 확…",
-   "src": "전자신문",
-   "date": "2026-12-07 12:07",
-   "url": "https://www.etnews.com/20261207000218"
-  },
-  {
-   "id": "337d30371b6c",
-   "cat": "IT",
-   "tags": [],
-   "title": "현대바이오, 임상 미참여 전립선암 환자에 '페니트리움' 치료목적 사용 신청",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-07 12:06",
-   "url": "https://www.hankyung.com/article/202612073888i"
-  },
-  {
-   "id": "15effefc0a0a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 안 가면 관세 300%…삼성·SK 추가 투자 고심 : 경제 - 재경일보",
-   "desc": "미국 안 가면 관세 300%…삼성·SK 추가 투자 고심 : 경제 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 12:04",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWd3pMU3VOd0pqYk5VbXFrWFJ0VmZGWlBWMFlwNjQ5QWFpeGM3bllzTm9UMTg4VnhlNVRpSDF3aUxVNWV2Tngtdi10Yw?oc=5"
-  },
-  {
-   "id": "657a90d8a190",
-   "cat": "일반",
-   "tags": [],
-   "title": "증권사 직원 사칭해 가짜 주식거래 앱 설치 유도…금감원 소비자경보 발령",
-   "desc": "증권사 임직원을 사칭한 투자 리딩방 운영진이 가짜 주식거래 앱을 설치하게 한 뒤 투자금을 가로채는 사례가 잇따르자 금융감독원이 소비자경보를 발령했다. 금감원이 피해 사실을 확인한 85건 가운데 32.9%는 피해액이…",
-   "src": "전자신문",
-   "date": "2026-12-07 12:00",
-   "url": "https://www.etnews.com/20261207000170"
-  },
-  {
-   "id": "906470cc3e63",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나 - 코인리더스",
-   "desc": "트럼프 300% 관세압박에 삼성·SK 고심…미국 추가투자 나서나 코인리더스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qc2c2cUxBMEdoVGdOcUp5RVJTLS1MTzloSkJQUmRXenVKVk9SdVo3QkVvQWRBYTU5TEtmWjR5OENwSmhlX040UHFR?oc=5"
-  },
-  {
-   "id": "0b73150e5f6c",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "김춘수 전 블루원 대표, 서원밸리CC 신임 대표 취임",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-12-07 11:50",
-   "url": "https://www.hankyung.com/article/202612073837i"
-  },
-  {
-   "id": "817e6c003924",
-   "cat": "업무",
-   "tags": [],
-   "title": "[WIKI 이슈] 동남아 거쳐 중국으로...美, 엔비디아 AI 칩 ‘우회 공급망’ 차단 나서 - 위키리크스한국",
-   "desc": "[WIKI 이슈] 동남아 거쳐 중국으로...美, 엔비디아 AI 칩 ‘우회 공급망’ 차단 나서 위키리크스한국",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 11:43",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KZnpfRjF3TF9HSFBLekVFOVY2cGhMT2ExRFliRFppLUEwZ21pamMxRTlDbkxKb19XMk83cGNOMk1XbzlWdXVxWlBMWC13b3psdUEwd3lzZGlWcm9nX3Q5SDRYdXYxWW5LbGppMVhfLXE?oc=5"
-  },
-  {
-   "id": "c5143ce62fc3",
-   "cat": "증권",
-   "tags": [],
-   "title": "[오전시황] 낙폭 딛고 '양전' 코스피…'23시간 거래' 엔비디아는 1%대 하락",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 11:38",
-   "url": "https://www.hankyung.com/article/202612073739i"
-  },
-  {
-   "id": "16cef36ced5a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 공장 없으면 관세 폭탄? 삼성·SK 대응책 고심 : 기업·산업 - 재경일보",
-   "desc": "미국 공장 없으면 관세 폭탄? 삼성·SK 대응책 고심 : 기업·산업 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 11:38",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hQ2FlV2YwNy1xaW9wZ3NRTXlWLTNFeERsVzVMYjd5ckFDNGZvb1FjY3U5R0ZuSGxzWkZsZDFyTzZ2TGpBMFQ1ZEE4dw?oc=5"
   }
  ]
 }
