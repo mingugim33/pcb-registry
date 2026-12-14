@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-14 10:30",
+ "updated": "2026-12-14 10:45",
  "count": 4000,
  "items": [
+  {
+   "id": "735a1dde6758",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)기가비스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 10:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900166"
+  },
+  {
+   "id": "eb04491aff03",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)기가비스 - 주권매매거래정지 (단일판매공급계약)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 10:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900176"
+  },
+  {
+   "id": "06b529173203",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG CNS, 해킹 일주일 만에 개인정보 유출 가능성 확인",
+   "desc": "LG CNS가 사이버 침해사고 발생 일주일 만에 개인정보 유출 가능성을 공개했다. 유출 가능 대상에는 LG CNS의 현직 임직원과 퇴직자, 협력사 직원도 포함됐다. 14일 LG CNS는 침해사고 조사 과정에서 외부의…",
+   "src": "디일렉",
+   "date": "2026-12-14 10:42",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66774"
+  },
+  {
+   "id": "d5e263203a4e",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "돌아온 남궁훈 대표…5년 만에 친정 카카오게임즈와 공동 사업",
+   "desc": "카카오 대표를 역임했던 남궁훈 아이즈엔터테인먼트 대표가 카카오게임즈와 손잡았다. 2021년 12월 카카오게임즈 대표직에서 물러난 지 5년 만이다. 모바일 메신저 기반의 챗봇 게임으로 돌아왔다.14일 카카오게임즈는 아…",
+   "src": "디일렉",
+   "date": "2026-12-14 10:35",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66772"
+  },
   {
    "id": "db936517b661",
    "cat": "IT",
@@ -53,6 +99,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261214101432"
   },
   {
+   "id": "969c610c2e62",
+   "cat": "일반",
+   "tags": [],
+   "title": "라자드 “내년 美 기준금리 4.5%까지 인상…신흥국·일본 주목”",
+   "desc": "글로벌 자산운용사 라자드가 내년 1분기 미국 기준금리가 연 4.25~4.5%까지 오르고 연중 긴축 기조가 이어질 것으로 전망했다. 인공지능(AI) 산업의 성장 기대치가 낮아지면서 상대적으로 주가 부담이 적은 신흥국과…",
+   "src": "전자신문",
+   "date": "2026-12-14 10:13",
+   "url": "https://www.etnews.com/20261214000124"
+  },
+  {
    "id": "8b3212bcc036",
    "cat": "IT",
    "tags": [],
@@ -61,6 +117,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 10:11",
    "url": "https://zdnet.co.kr/view/?no=20261214100740"
+  },
+  {
+   "id": "5a7260c5b01d",
+   "cat": "사회",
+   "tags": [],
+   "title": "둔기 들고 고교 침입한 20대 석방…경찰, 입원 조치 추진",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 10:11",
+   "url": "https://www.hankyung.com/article/202612147769i"
   },
   {
    "id": "d5f74284d442",
@@ -87,6 +153,16 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5SjBjLUFZRm9tMlFHbVZTRTduU0lMaHJGN1hiSzFIWHJnUVZuRXl1Rjh1RjF1MmtfYjB5YmxIY1pBSkdING1jM2d4ZG93YnVRNlVvZEZLQW80UWM?oc=5"
   },
   {
+   "id": "df0d8b0ad842",
+   "cat": "일반",
+   "tags": [],
+   "title": "영풍·MBK-고려아연 또 충돌…이그니스 인수 적정성 놓고 공방",
+   "desc": "고려아연과 영풍·MBK파트너스가 미국 전자폐기물 재활용 기업인 이그니스홀딩스 인수 과정의 적정성을 놓고 공방을 벌이고 있다. 영풍·MBK는 거래 구조 변경과 인수 가격 산정 과정에 의혹을 제기했고, 고려아연은 사업…",
+   "src": "전자신문",
+   "date": "2026-12-14 10:10",
+   "url": "https://www.etnews.com/20261214000117"
+  },
+  {
    "id": "3a7a113b1bc6",
    "cat": "IT",
    "tags": [],
@@ -95,6 +171,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 10:09",
    "url": "https://zdnet.co.kr/view/?no=20261214100852"
+  },
+  {
+   "id": "23d374d90181",
+   "cat": "일반",
+   "tags": [],
+   "title": "중국 간쑤성서 '규모 5.8' 지진… 최근 5년간 인근 지역서 가장 강력",
+   "desc": "중국 북서부 간쑤성에서 최근 5년 가운데 가장 강력한 규모 5.8의 지진이 발생했다. 14일 홍콩 매체 더스탠더드에 따르면 중국지진태망센터(CENC)는 이날 오전 5시13분(현지시각)께 간쑤성 바이인시 후이닝현에서…",
+   "src": "전자신문",
+   "date": "2026-12-14 10:09",
+   "url": "https://www.etnews.com/20261214000115"
   },
   {
    "id": "c2e0e20a4919",
@@ -157,6 +243,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261214095816"
   },
   {
+   "id": "7af183af965a",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"이른 결혼에 외로웠다\"…고아성 저격 논란에 입 연 김수민",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 10:05",
+   "url": "https://www.hankyung.com/article/202612147731H"
+  },
+  {
    "id": "5858121d12bc",
    "cat": "IT",
    "tags": [],
@@ -209,6 +305,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261214095552"
   },
   {
+   "id": "41b6a51e494f",
+   "cat": "사회",
+   "tags": [],
+   "title": "한준호, 드러난 거짓말 10건인데…\"허위사실 책임 묻겠다\" 엄포",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 10:01",
+   "url": "https://www.hankyung.com/article/202612147689H"
+  },
+  {
    "id": "85299ab87ddd",
    "cat": "IT",
    "tags": [],
@@ -217,6 +323,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261211152502"
+  },
+  {
+   "id": "0a4c397c7612",
+   "cat": "일반",
+   "tags": [],
+   "title": "'천천히 강렬하게' 박정연, 절제된 감성 연기 빛났다",
+   "desc": "배우 박정연이 '천천히 강렬하게'에서 가족의 짐을 홀로 진 큰누나로 시청자를 먹먹하게 했다. 11일 공개된 넷플릭스 시리즈 '천천히 강렬하게'는 야만과 폭력이 판치던 1960년대부터 1980년대까지의 한국 연예계",
+   "src": "전자신문",
+   "date": "2026-12-14 10:00",
+   "url": "https://www.etnews.com/20261214000097"
+  },
+  {
+   "id": "75047bd07c5c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남, 美 공산품·농산물 관세 철폐...G20서 무역협정 서명 - 메트로신문",
+   "desc": "베트남, 美 공산품·농산물 관세 철폐...G20서 무역협정 서명 메트로신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 10:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45dU9rWVlBNTZEcnoyb2Nvc3dncnRuNFlTZGhSRTdaVXcydUNYdWZ6OUpsbFBybWpxNmhTYjh0SktrT2VpS09KYTlOVXhTVXBPSTJ2RXlIR001c294Snl1aQ?oc=5"
   },
   {
    "id": "e9c3f8569049",
@@ -428,6 +556,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261214093043"
   },
   {
+   "id": "df0bfdca1cdb",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] NH헤지자산운용",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 09:41",
+   "url": "https://www.hankyung.com/article/2026121476946"
+  },
+  {
    "id": "69495d2a7e34",
    "cat": "증권",
    "tags": [],
@@ -577,7 +715,7 @@
    "id": "505c3e2ab92f",
    "cat": "사회",
    "tags": [],
-   "title": "서울 지하철 3호선 서버 장애로 한때 지연…39분 만에 정상화",
+   "title": "월요일 출근길에 직장인들 '발 동동'…지하철 3호선 서버 장애",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-14 09:28",
@@ -42443,146 +42581,6 @@
    "src": "DART 공시",
    "date": "2026-12-07 17:35",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000427"
-  },
-  {
-   "id": "b3242ecc63ea",
-   "cat": "IT",
-   "tags": [],
-   "title": "라이엇게임즈 '리프트바운드', 첫 한국 챔피언 탄생…박찬 우승",
-   "desc": "[지디넷코리아]라이엇게임즈가 리그 오브 레전드(LoL) 지식재산권(IP)을 기반으로 선보인 실물 트레이딩 카드 게임(TCG) 리프트바운드의 국내 첫 메이저 대회를 마쳤다. 메인 이벤트에 500명 이상이 참가하며 국내…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 17:35",
-   "url": "https://zdnet.co.kr/view/?no=20261207165352"
-  },
-  {
-   "id": "1eba99c9a95d",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"中 버금가는 내수시장\"…인도에 꽂힌 한국 VC들",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 17:35",
-   "url": "https://www.hankyung.com/article/2026120748071"
-  },
-  {
-   "id": "249a2044578b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"美관세 25% 인상 가능성, 염려 안해도 돼\" - 매일경제",
-   "desc": "\"美관세 25% 인상 가능성, 염려 안해도 돼\" 매일경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 17:35",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ndndLeTA0SDFHbUF2OVU2ekhVajZZMXRTdGNVeDctcUdKNHl3ZTg3OG1tRG5GUjlvbDZLdkdvd0VGWDltc3c?oc=5"
-  },
-  {
-   "id": "0359ef906e65",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"美관세 25% 인상 가능성, 염려 안해도 돼\" - 매일경제",
-   "desc": "\"美관세 25% 인상 가능성, 염려 안해도 돼\" 매일경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-07 17:35",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lWmVoZ1d2UHNFT2F3WDZaVDRrMnU1VWhqYWc1cGdGc1hXMzNlNFhMcjhOb3IwcW9sQVIzcUxLZnlGT2s5MFFKbGlYUVdlZVJQYWVJeg?oc=5"
-  },
-  {
-   "id": "c3192346c9aa",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)프롬바이오 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 17:33",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000436"
-  },
-  {
-   "id": "32a771807e81",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)프롬바이오 - 기타주요경영사항 (일반공모증자(소액공모) 유상증자 결정 철회)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 17:32",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207900866"
-  },
-  {
-   "id": "1008b2171f2d",
-   "cat": "IT",
-   "tags": [],
-   "title": "스마일게이트 'CFS 2026 그랜드 파이널', 중국 올 게이머스 2연패",
-   "desc": "[지디넷코리아]스마일게이트의 크로스파이어 글로벌 이스포츠 대회에서 중국 올 게이머스가 2년 연속 정상에 올랐다. 지난해에 이어 필리핀 팀 스탈리온과 결승에서 맞붙어 마지막 세트까지 이어진 접전 끝에 우승을 차지했다.…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 17:32",
-   "url": "https://zdnet.co.kr/view/?no=20261207173251"
-  },
-  {
-   "id": "01e0c4841bac",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] \"넥스트 스테이지\"…창업 생태계 육성 나선 한성숙 총리",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 17:32",
-   "url": "https://www.hankyung.com/article/202612074841i"
-  },
-  {
-   "id": "0bc3d47de0fb",
-   "cat": "IT",
-   "tags": [],
-   "title": "한경 바이오인사이트포럼 2027",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-07 17:31",
-   "url": "https://www.hankyung.com/article/2026120748331"
-  },
-  {
-   "id": "17db58611f6b",
-   "cat": "업무",
-   "tags": [],
-   "title": "호남 반도체 용수, 30%는 재생수로 충당한다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 17:31",
-   "url": "https://www.hankyung.com/article/2026120747611"
-  },
-  {
-   "id": "3eb1d921027e",
-   "cat": "업무",
-   "tags": [
-    "신소재"
-   ],
-   "title": "삼성 파운드리, 현대차 차량 칩 2나노 생산 논의",
-   "desc": "[지디넷코리아]삼성전자가 현대자동차의 첨단운전자지원시스템(ADAS)용 반도체 공정을 2nm(나노미터. 10억분의 1m)로 전환하는 방안을 추진한다.삼성전자 파운드리(반도체 위탁생산)는 2나노 신규 고객 확보를 위해…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 17:30",
-   "url": "https://zdnet.co.kr/view/?no=20261207110331"
-  },
-  {
-   "id": "77bb81cdbb43",
-   "cat": "IT",
-   "tags": [],
-   "title": "한인 바이오기업 오믹인사이트, AI 활용한 노화 치료제 개발",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-07 17:30",
-   "url": "https://www.hankyung.com/article/2026120748341"
-  },
-  {
-   "id": "4d3eb65ca7e6",
-   "cat": "경제",
-   "tags": [],
-   "title": "김진일 금통위원 \"포워드 가이던스, 양날의 검...지속적 개선 추진\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 17:30",
-   "url": "https://www.hankyung.com/article/202612074505i"
   }
  ]
 }
