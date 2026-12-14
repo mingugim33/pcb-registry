@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-14 20:45",
+ "updated": "2026-12-14 21:00",
  "count": 4000,
  "items": [
+  {
+   "id": "06a5b1cfe765",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "오픈놀, 우즈베키스탄 IT파크와 MOU",
+   "desc": "[지디넷코리아]오픈놀(대표 권인택)이 우즈베키스탄의 IT·스타트업 육성 기관 ‘IT Park Uzbekistan’과 손잡고 한국과 우즈베키스탄 스타트업의 상호 시장 진출 지원에 나선다.오픈놀은 지난 8일 IT Par…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 20:48",
+   "url": "https://zdnet.co.kr/view/?no=20261214204854"
+  },
+  {
+   "id": "af0f9cabc148",
+   "cat": "IT",
+   "tags": [],
+   "title": "이정현 숭실대 교수 연구팀, AI 보안기술로 6억 기술이전",
+   "desc": "[지디넷코리아]숭실대학교(총장 이윤재)는 AI소프트웨어학부 이정현 교수 연구팀이 생성형 인공지능(AI) 기반 악성코드 분석 연구를 통해 미국·유럽·일본에 특허를 출원하고, 총 6억 2700만 원 규모의 기술이전 계약…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 20:40",
+   "url": "https://zdnet.co.kr/view/?no=20261214204022"
+  },
   {
    "id": "31893c3e5cf3",
    "cat": "사회",
@@ -21,6 +43,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 20:26",
    "url": "https://zdnet.co.kr/view/?no=20261214202139"
+  },
+  {
+   "id": "ba792e8e014a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "35% 미국 관세를 피하기 위해 베트남이 제시하는 방안은? - IDNFinancials",
+   "desc": "35% 미국 관세를 피하기 위해 베트남이 제시하는 방안은? IDNFinancials",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 20:20",
+   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxORzI5LXlvaUJfRUppcktOWHMtR3JlcGxvRGdBNlVRSEVGX21hNjlvaFhGV1h1ZElRSEJ1NHVMQVBJd2VqemQ0djBhS3Y3dHd1Wnc1aFVvZWJRS1dHZ0lmQWgxbU9pb01BTEplel8tdmRIaE5UZWlVY0hDdm5oTXFqaWVabmtYUWFMQmJ2dS1XMlNMWEg1cjlqeU9HUUhuT2Z2dDdiNFdhUzdZS09GTU02cGJ2VUY2c1paTVRsOGdTRlBvMFNHMVV0Yk1nR0lCbWViODl0Mm5jTHZ1Q1NYbzVXYUJVNFQwT3psU29NVlphRnE4SWhfUkVXMWtTdHdZcVBkMG9iQ3c2R2pjdGVHRDE4LVkySk0tci0xSUNGREFjMFREUXFQRDhndlZKa2pXeHFDNlI2WGtUcmVaeTNfX1ZxNW01Z1J3QWk4R093WE5SNFdPZWhvM3JfdUU2M2NVS3c?oc=5"
   },
   {
    "id": "6a97a42c4a27",
@@ -42556,38 +42590,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-08 15:21",
    "url": "https://www.hankyung.com/article/202612086843i"
-  },
-  {
-   "id": "b0d4b2620c16",
-   "cat": "국제",
-   "tags": [],
-   "title": "日, 차갑게 식은 경제…3분기 성장률 -0.2%",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-08 15:21",
-   "url": "https://www.hankyung.com/article/202612086869i"
-  },
-  {
-   "id": "34a41330960c",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] '아시아 최대' 지상군 방산전시회 K-DEX 개막",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 15:19",
-   "url": "https://www.hankyung.com/article/202612086898i"
-  },
-  {
-   "id": "475db7e3f33a",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)유안타제16호기업인수목적 - 주요사항보고서(해산사유발생)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-08 15:19",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000221"
   }
  ]
 }
