@@ -1,7 +1,259 @@
 {
  "month": "2026-12",
- "count": 7877,
+ "count": 7901,
  "items": [
+  {
+   "id": "d8db255dde83",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)휘라포토닉스 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 14:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000245"
+  },
+  {
+   "id": "70059f53ce98",
+   "cat": "IT",
+   "tags": [],
+   "title": "숙박·고속철·렌터카 예약을 한 곳에서…원스톱 여행시대 연다",
+   "desc": "[지디넷코리아]그동안 각각 따로 예매하던 숙박과 고속철·고속버스·렌터카 등 이동수단 예약을 하나의 앱에서 예매할 수 있는 서비스가 나온다.국토교통부 대도시권광역교통위원회는 국내 최대 여행·여가 플랫폼 ‘놀(NOL)’…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 14:55",
+   "url": "https://zdnet.co.kr/view/?no=20261214144717"
+  },
+  {
+   "id": "f5faab8164ec",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 독일 기업 수출통제 명단서 제외…시진핑·메르츠 회동 속 관계 개선 신호 - 코리아이글뉴스",
+   "desc": "중국, 독일 기업 수출통제 명단서 제외…시진핑·메르츠 회동 속 관계 개선 신호 코리아이글뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 14:55",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTNWMzbm04VDhiWDdmMVd0cWlQejBzOGhQeDdIU3gwWWhPTWJudjczSEdXeVA4TkRsblkwaUJpbzFhcnUtZlE2MllFY0NCcmlTVHROc0ZKSmx4T0tIQVU0NDNwSXVkRWlCTEVVSXQ2S1I2bzg?oc=5"
+  },
+  {
+   "id": "bb93e012aab2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)올릭스 - [기재정정]투자판단관련주요경영사항(임상시험계획승인신청등결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 14:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900578"
+  },
+  {
+   "id": "409165ace63b",
+   "cat": "사회",
+   "tags": [],
+   "title": "화우, '국제 원전 전문가' 남기돈 선임외국변호사 영입 [로앤비즈 브리핑]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 14:53",
+   "url": "https://www.hankyung.com/article/202612148414i"
+  },
+  {
+   "id": "31e86b14b4b7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이치와이티씨 - 단일판매ㆍ공급계약해지",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900573"
+  },
+  {
+   "id": "8449754457e5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)LB세미콘 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000223"
+  },
+  {
+   "id": "3bde3c2aab64",
+   "cat": "업무",
+   "tags": [],
+   "title": "칩스케이, 내년 1분기 700V급 GaN 전력반도체 국내 첫 양산",
+   "desc": "칩스케이가 내년 1분기 고속충전기용 700V급 질화갈륨(GaN) 전력반도체를 국내 최초로 양산한다. 지난해 650V급 GaN 전력반도체 국내 첫 양산에 이은 성과다.GaN 전력반도체는 중국 이노사이언스와 독일 인피니…",
+   "src": "디일렉",
+   "date": "2026-12-14 14:52",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66779"
+  },
+  {
+   "id": "c378c6aa9ebd",
+   "cat": "IT",
+   "tags": [],
+   "title": "GPU 3만 5000장 확보 나선 정부…다음 과제는 활용률",
+   "desc": "[지디넷코리아]정부가 내년 1분기까지 첨단 그래픽처리장치(GPU) 3만 5000장 확보를 추진하는 가운데 인공지능(AI) 연산 자원의 활용률을 높이기 위한 지원 체계 개편에 나선다.GPU 지원 대상 선정 과정에서 기…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 14:52",
+   "url": "https://zdnet.co.kr/view/?no=20261214145124"
+  },
+  {
+   "id": "e994eccbd6ec",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 독일과 정상회담 직후 ASML 협력사 수출통제 해제 - Chosunbiz",
+   "desc": "中, 독일과 정상회담 직후 ASML 협력사 수출통제 해제 Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 14:50",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQWk4V29zemJWdVhEMnNFMnVNcmc2NjN2T0puWHNGdElXS0ZwU01UMDdhc0UwUGdiS21FNVRrckUtREZRWWJLc2lwOGgzV2VfSjBkMFl4TWRoSVZNdU1GMzRQdEZzS2xRT1FZQ0N0NUV1eFltX0lUc0lCRFJZSjNuZlRJeWwybzdpd3BNdjhVMTZFb1BYZmdFWFF3MWNwQdIBsgFBVV95cUxOTkZjQUI4bUxubkdZVFY1Y0NvSThadm9OcnlmVkZvRDBEMklHak1QVFYwaWZkWmZaNFY4RGhWb0VqQ09aRFdBTmNVN3k2aFNkblZucXhOVWpjejFXV3QwSDV6dkFmeVhKOWozV1FTQWNMenFJT0N2Wnk0ak5EeVVKYU9xQnNwNlJtUFBxYzgtb1MybnU2X1oxNFA1UkIzYUQtV05qS01jZkFjSkk3ZThjY3lR?oc=5"
+  },
+  {
+   "id": "dbf2da928709",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아나패스 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 14:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900528"
+  },
+  {
+   "id": "be7e96adf041",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"120억 거의 다 갚아\"…스윙스, 결혼정보회사 등급 봤더니",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 14:49",
+   "url": "https://www.hankyung.com/article/2026121486067"
+  },
+  {
+   "id": "a8d81cd6eff0",
+   "cat": "사회",
+   "tags": [],
+   "title": "'曺탄핵' 심리할 헌재소장, 형 누구길래…'기피·회피' 거론되는 이유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 14:48",
+   "url": "https://www.hankyung.com/article/202612148356H"
+  },
+  {
+   "id": "467396ee3bef",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 투자 지연 현실화…금주 실적·기술규제 향방이 관건 [글로벌 레이더] - 에너지경제신문",
+   "desc": "AI 투자 지연 현실화…금주 실적·기술규제 향방이 관건 [글로벌 레이더] 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 14:48",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhTnlxUzRhZ1QxNzRrWnVnNEJXaVhwanpnMUh2UDVXWGhUVWlYYlN1aVJ6NTVRY0pBRTdqYVFBVmxYOUc4ZDhDSTdUbW5ZUnBPVExTaW5YODl3YkJPUFBod1N4Zw?oc=5"
+  },
+  {
+   "id": "7618f6ff4c15",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 14:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900519"
+  },
+  {
+   "id": "df2b78192d1b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 독일 소재기업 수출통제 명단서 제외…시진핑·메르츠 회동 맞물려 - 뉴시스",
+   "desc": "中, 독일 소재기업 수출통제 명단서 제외…시진핑·메르츠 회동 맞물려 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 14:46",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iTmJfYS0tMk96b25NZEVKSllTTUVZMEQwem1sajVWU014TTNxNThscVlZSXpNLVBxUjVrWWo5UVFUYnVpTmRnNkxGQl9IVHV6cGdmcE5yMFZOYlREY0J6edIBeEFVX3lxTE1TQlFXVjdIREx2SGhaOHpyYTRlYmR5ajhWV3dXNlNfWEVhZUxiVEE1dVRCWllvT0hjMU1TQVFBb3RKN25CdVIzRGZCalY4bktYV3JvQlpzOW13V2Y4eUFiUEY5bE11SkFTY0NkOFdsMlpPdnc0Vk9sRQ?oc=5"
+  },
+  {
+   "id": "0bdf2e70124c",
+   "cat": "IT",
+   "tags": [],
+   "title": "포블, 해외 디지털자산 이전 내역 보고 체계 가동",
+   "desc": "[지디넷코리아]디지털자산 거래소 포블게이트(이하 포블)가 개정 외국환거래법 시행에 맞춰 가상자산이전업자 등록을 마치고 국경 간 디지털자산 이전 내역 보고 체계를 가동한다.포블은 한국은행 외환전산망(FEIS) 표준 보…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 14:40",
+   "url": "https://zdnet.co.kr/view/?no=20261214144018"
+  },
+  {
+   "id": "67e49a262fe3",
+   "cat": "IT",
+   "tags": [],
+   "title": "경제계 \"1973년생부터 65세 정년…청년 취업 절벽 온다\"",
+   "desc": "[지디넷코리아]경제계가 더불어민주당의 법정 정년 65세 연장 추진에 집단 반발했다. 8년에 걸쳐 정년을 단계적으로 늘리더라도 재직자에게 연장된 정년이 누적 적용돼 사실상 4년 만에 65세 정년이 현실화될 것이라는 주…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 14:40",
+   "url": "https://zdnet.co.kr/view/?no=20261214091447"
+  },
+  {
+   "id": "e6350dd10024",
+   "cat": "IT",
+   "tags": [],
+   "title": "한 달간 끊겼던 보이저 1호 통신 복구…지구로 데이터 전송 재개 [우주로 간다]",
+   "desc": "[지디넷코리아]지난 달 예기치 않게 연락이 두절됐던 미국 항공우주국(NASA) 보이저 1호가 다시 지구로 데이터를 전송하기 시작했다고 CNN, 스페이스닷컴 등 외신이 최근 보도했다.지난 달 14일(이하 현지시간) 보…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 14:39",
+   "url": "https://zdnet.co.kr/view/?no=20261214142032"
+  },
+  {
+   "id": "272c224a2f7e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이노테크 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 14:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900526"
+  },
+  {
+   "id": "804259bd4f39",
+   "cat": "IT",
+   "tags": [],
+   "title": "비글루, AI 크리에이터 정식 연재 공간 ‘비글루 쇼케이스’ 공개",
+   "desc": "[지디넷코리아]스푼랩스가 운영하는 숏드라마 플랫폼 비글루가 외부 AI 크리에이터의 숏드라마를 정식 연재하는 앱 내 전용 공간 '비글루 쇼케이스'를 공개했다. 웹툰 시장의 신진 작가·IP 발굴 시스템을 AI 숏드라마에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 14:38",
+   "url": "https://zdnet.co.kr/view/?no=20261214143811"
+  },
+  {
+   "id": "b1278c9c7e1a",
+   "cat": "IT",
+   "tags": [],
+   "title": "국회 문체위, 강유정 문체부 장관 후보자 청문보고서 채택",
+   "desc": "[지디넷코리아]강유정 문화체육관광부 장관 후보자에 대한 국회 문체위의 인사청문 절차가 마무리됐다. 강 후보자는 청문회에서 게임 제작비 세액공제 확대와 중국 판호 발급 점검 등 콘텐츠산업 지원 방향을 밝혔다.14일 국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 14:38",
+   "url": "https://zdnet.co.kr/view/?no=20261214143700"
+  },
+  {
+   "id": "ffd6ba4c89b2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김승원 의원, 수출 중소기업 관세 환급 해법 모색 - 일간투데이",
+   "desc": "김승원 의원, 수출 중소기업 관세 환급 해법 모색 일간투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 14:36",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMMkU2ck51YTgzNVlaWG8yYUQ0dVQ1b0ZSdU4zTmpEeTdfTjNxMHlPT3RsamlYdDJjbzlJbTczMjZ3N1pyd21QVGpGcEg1WnJYRFN1cGNxNUg5SC1oZ3ktNDZLWUdqM0NQOWxZ?oc=5"
+  },
   {
    "id": "e7bed8a9bbf9",
    "cat": "IT",
@@ -23,6 +275,16 @@
    "src": "전자신문",
    "date": "2026-12-14 14:29",
    "url": "https://www.etnews.com/20261214000344"
+  },
+  {
+   "id": "3a94db369d7e",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 특검, 前중앙선관위 사무총장 금품수수 정황 포착…자택 압수수색",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 14:28",
+   "url": "https://www.hankyung.com/article/2026121485737"
   },
   {
    "id": "9d733a580cba",
