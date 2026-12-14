@@ -1,5 +1,117 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "범용 FR-4 적층판 납기 6~8주로 늘어… 금 1주 -2.5%, 구리 약세",
+    "top3": [
+      "업계 단체(Global Electronics Association) 보고서에 따르면 일반 FR-4 적층판 리드타임이 1년 전 2~3주에서 6~8주로 늘었어요. AI 서버용뿐 아니라 소스 PCB·T-con 같은 범용 경성 PCB 납기에도 영향이 번질 수 있어요.",
+      "북미 PCB 주문은 10월까지 누적 70.8% 늘었는데 출하는 23.3% 증가에 그쳤어요. 주문이 생산을 크게 앞서는 상태라 협력사의 소재 확보 현황과 2027년 상반기 물량 계획을 미리 점검할 때예요.",
+      "금값이 12/14 하루 1.2% 빠져 1주 기준 약 -2.5%로 도금 원가 부담은 조금 줄었어요. 구리도 약세지만 원/달러는 1주 +0.6%로 소폭 올라, 시세만으로는 단가 인상 근거가 약한 한 주예요."
+    ],
+    "indicators": [
+      {
+        "name": "구리 (LME 현물)",
+        "unit": "USD/톤",
+        "value": "12,007",
+        "prev": "12,106.5",
+        "change": "-0.8%",
+        "asof": "오늘 12/11 LME 공식 현물가(최신 확인분) · 1주 전 12/4",
+        "src": "Westmetall(LME 공식가 정리)",
+        "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+      },
+      {
+        "name": "금 (국제 현물)",
+        "unit": "USD/온스",
+        "value": "3,684.62",
+        "prev": "3,778.87",
+        "change": "-2.5%",
+        "asof": "오늘 12/14 10:52 GMT 현물(로이터 인용) · 1주 전 값(Eastern Herald 비교치)",
+        "src": "ByteWire · Eastern Herald",
+        "url": "https://bytewire.news/gold-drops-1-2-to-3684-62-on-oil-spike-fed-rate-hike-bets/"
+      },
+      {
+        "name": "원/달러 환율",
+        "unit": "KRW/USD",
+        "value": "1,322.3",
+        "prev": "1,314.4",
+        "change": "+0.6%",
+        "asof": "오늘 12/14 15:30 매매기준율 · 1주 전 12/7(공시함 시세 기록)",
+        "src": "철강금속신문 · PCB 업체 공시함 시세 기록",
+        "url": "https://www.snmnews.com/news/articleView.html?idxno=578709"
+      }
+    ],
+    "priceView": "금이 1주 -2.5%로 내려 도금 원가 부담은 줄었고 구리도 약보합이라 시세 쪽 인상 요인은 약해요. 다만 원화가 조금 약해졌고, 협력사가 인상을 요청한다면 시세보다 FR-4 적층판 납기(6~8주)와 소재 부족을 근거로 들 가능성이 커요.",
+    "sections": [
+      {
+        "name": "대형/IT 패널 수요·공급",
+        "items": [
+          {
+            "title": "MSI, TCL CSOT 잉크젯 프린팅 OLED 패널 쓴 27인치 4K 모니터 출시",
+            "src": "Gizmochina",
+            "date": "2026-12-14",
+            "url": "https://gizmochina.com/2026/12/14/msi-pro-max-oled-271upjw12-monitor-launched-specs-price",
+            "summary": "MSI가 27인치 4K 120Hz OLED 모니터 'Pro Max OLED 271UPJW12'를 중국에서 4,999위안(약 748달러)에 내놨어요. TCL CSOT가 잉크젯 프린팅 방식으로 만든 OLED 패널을 썼고, 일반 RGB 스트라이프 화소 배열이에요. 프린팅 OLED가 소비자용 모니터에 본격 들어가는 사례예요.",
+            "view": "중국 업체의 IT OLED 모니터 패널이 상용화되면서 OLED 모니터 시장 경쟁이 넓어지고 있어요. 모니터용 소스 PCB·FPCB 수요가 LCD에서 OLED로 옮겨가는 속도를 2027년 물량 계획에 반영할 만해요.",
+            "companies": []
+          }
+        ]
+      },
+      {
+        "name": "대형/IT PCB 업체 동향",
+        "items": []
+      },
+      {
+        "name": "기관·시장 보고서",
+        "items": [
+          {
+            "title": "AI 서버 증설로 PCB 부족 심화… 범용 FR-4 적층판 납기 6~8주",
+            "src": "Network World",
+            "date": "2026-12-11",
+            "url": "https://www.networkworld.com/article/4259931/ai-buildout-exacerbates-shortage-of-printed-circuit-boards.html",
+            "summary": "Global Electronics Association 보고서를 소개한 기사예요. 일반 FR-4 적층판 리드타임이 1년 전 2~3주에서 6~8주로, 저손실 적층판은 14~18주로 늘었다고 해요. 소재 부족은 최소 2027년 상반기까지 이어지고 2028년 중반 전에는 크게 나아지기 어렵다고 봤어요.",
+            "view": "소스 PCB·T-con에 쓰이는 범용 FR-4도 납기가 길어진 만큼, 협력사별 적층판 재고와 발주 선행 기간(Forecast 공유 시점)을 앞당기는 걸 검토할 때예요.",
+            "companies": []
+          },
+          {
+            "title": "북미 PCB 주문 10월까지 누적 70.8% 증가, 출하는 23.3%",
+            "src": "VLSI Korea(GEA 통계 인용)",
+            "date": "2026-12-10",
+            "url": "https://www.vlsi.kr/en/pcb-squeeze-supply-verdict-en/",
+            "summary": "Global Electronics Association 통계로 북미 PCB 주문은 10월까지 누적 70.8% 늘었지만 출하는 23.3% 증가에 그쳤어요. 최근 3개월 북투빌 비율은 10월 1.60으로 9월(1.77)보다는 낮아졌어요. 고다층 기판 리드타임은 16~20주 이상으로 소개됐어요.",
+            "view": "북투빌이 조금 내려왔지만 여전히 1을 크게 넘어 업계 전반의 생산 여력이 빠듯해요. 대형/IT용 범용 기판이 우선순위에서 밀리지 않도록 협력사 캐파 배정을 확인해 두세요.",
+            "companies": []
+          }
+        ]
+      },
+      {
+        "name": "원자재·시세",
+        "items": [
+          {
+            "title": "금, 미 금리 인상 우려에 12/14 하루 1.2% 하락… 한국은행 13년 만에 금 매입",
+            "src": "ByteWire · USAGOLD",
+            "date": "2026-12-14",
+            "url": "https://bytewire.news/gold-drops-1-2-to-3684-62-on-oil-spike-fed-rate-hike-bets/",
+            "summary": "국제 금 현물이 12/14 오전(GMT) 온스당 3,684.62달러로 1.2% 내려 12/4 이후 최저를 기록했어요. 유가 급등과 미국 금리 인상 전망에 달러가 강해진 영향이에요. 같은 날 세계금협회 자료로 한국은행이 13년 만에 실물 금을 사들인 것(보유량 104.75톤)도 알려졌어요.",
+            "view": "금값이 내려가면 금도금(ENIG) 원가 부담이 줄어, 도금비를 이유로 한 인상 요청에는 반박 근거가 돼요.",
+            "companies": []
+          },
+          {
+            "title": "구리, 중국 공급난 완화 조짐에 약세… LME 3개월물 톤당 11,858달러",
+            "src": "Business Recorder(로이터)",
+            "date": "2026-12-14",
+            "url": "https://www.brecorder.com/news/40453522/copper-slips-as-china-supply-squeeze-shows-signs-of-easing",
+            "summary": "LME 3개월물 구리가 12/14 아시아 장에서 0.52% 내린 톤당 11,858달러에 거래됐어요. 중국 내 공급 부족이 풀리는 조짐이 보이면서 상하이선물거래소 구리도 1.57% 떨어졌어요. 지난주(12/11)에도 구리는 주간 약 3% 하락했어요.",
+            "view": "동박·CCL 원가의 바탕인 구리가 약세라 원자재 시세만 보면 단가 인상 압력은 크지 않아요. 다만 동박 가공비와 적층판 수급은 별개로 빡빡해요.",
+            "companies": []
+          }
+        ]
+      }
+    ],
+    "term": {
+      "name": "FR-4",
+      "text": "유리섬유 천에 에폭시 수지를 스며들게 해 굳힌, 가장 흔한 PCB 절연 기판 재료예요. 양면에 동박을 붙인 것이 CCL(동박적층판)이고, 소스 PCB·T-con 같은 일반 경성 PCB 대부분이 FR-4를 써요. 유리섬유·동박·수지 중 하나만 부족해도 FR-4 공급과 가격이 흔들려요."
+    }
+  },
+  {
     "date": "2026-12-14",
     "title": "애플 첫 OLED 맥북은 삼성D 8.6세대 패널… 美 PC 내년에도 -8% 전망, 구리 1주 -0.8%",
     "top3": [
