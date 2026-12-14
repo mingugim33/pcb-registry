@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-14 13:15",
+ "updated": "2026-12-14 13:30",
  "count": 4000,
  "items": [
+  {
+   "id": "d5ebe437c256",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 630억 달러 수출...한국 수출액 절반 첫 돌파",
+   "desc": "[지디넷코리아]지난 11월 한국 전체 수출액 1216억 4000만 달러 가운데 630억 달러가 반도체에서 나왔다. 반도체가 전체 수출에서 차지하는 비중이 사상 처음 50%를 넘어 51.8%를 기록했다. 인공지능(AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 13:29",
+   "url": "https://zdnet.co.kr/view/?no=20261214110130"
+  },
+  {
+   "id": "18fb35a598a8",
+   "cat": "IT",
+   "tags": [],
+   "title": "칠레 아타카마 사막서 신종 전갈 발견…자외선 비추자 '형광 빛'",
+   "desc": "[지디넷코리아]칠레 아타카마 사막에서 지금까지 알려지지 않았던 새로운 야광 전갈 종이 발견돼 화제가 되고 있다고 과학매체 라이브사이언스가 최근 보도했다. 칠레 연구진은 이 같은 연구 결과를 이달 초 국제학술지 '플로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 13:26",
+   "url": "https://zdnet.co.kr/view/?no=20261214094153"
+  },
   {
    "id": "b1e2c0358800",
    "cat": "업무",
@@ -35,6 +55,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 13:00",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHcHBYRmNhaEdDRUlDeF9XaUhOSTE2S3hNNEhoYUxNSVluUGQ1U1U1UGJSeDV0T0w2NWdJRFpCdmY1SnJDd05TUURxRE9NdDQtYWhHNndFczMydUJPY0hMaDRzMnFlNEVzVnhwcQ?oc=5"
+  },
+  {
+   "id": "f5b07b70c8a5",
+   "cat": "IT",
+   "tags": [],
+   "title": "창립 20주년 맞은 쿠콘…AI·스테이블코인 사업 확대",
+   "desc": "[지디넷코리아]쿠콘이 창립 20주년을 맞아 인공지능(AI)과 글로벌 결제, 디지털자산 분야로 사업 영역을 확대한다.쿠콘은 창립 20주년을 맞아 AI 모델 컨텍스트 프로토콜(MCP), 글로벌페이, 스테이블코인을 3대…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 13:00",
+   "url": "https://zdnet.co.kr/view/?no=20261214130006"
   },
   {
    "id": "2540ac1283bf",
@@ -432,7 +462,7 @@
    "id": "7aa77b600efc",
    "cat": "IT",
    "tags": [],
-   "title": "[인터뷰] 임문영 의원 \"제조 노하우 AI 자산화 골든타임…청년 FDE 현장 배치해야\"",
+   "title": "임문영 의원 \"제조 노하우 AI 자산화 골든타임…청년 FDE 현장 배치해야\"",
    "desc": "[지디넷코리아]\"자동차·조선·방산 등 국가 전략산업에서 반세기 동안 축적한 대한민국의 제조기술을 인공지능(AI) 자산으로 전환할 골든타임이 얼마 남지 않았습니다.\"14일 임문영 더불어민주당 의원은 지디넷코리아의 인터…",
    "src": "ZDNet Korea",
    "date": "2026-12-14 11:16",
@@ -42573,38 +42603,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-07 19:50",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rS0E5Mm1YZFZKVlVoM0lqbW5ja0dBY2lybDFUWUxzeTFBQXBuQ2M5cFI1ejJZVVhWWXNYVHFsQUJnRVB4VEwybEYycS1RZ1JHWG15aXVVTGVlLUtTOTBJNFUwclpfNjAwOHUzWkhfWFA?oc=5"
-  },
-  {
-   "id": "3c9cbbb7f003",
-   "cat": "경제",
-   "tags": [],
-   "title": "아시아증시 낮시간 파고든 월가…美23시간 거래의 파장",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 19:46",
-   "url": "https://www.hankyung.com/article/202612075075i"
-  },
-  {
-   "id": "d3162ecacfb7",
-   "cat": "IT",
-   "tags": [],
-   "title": "파르나스호텔 해킹…식음 예약 고객 이름·전화번호 유출",
-   "desc": "[지디넷코리아]파르나스호텔의 식음 예약 시스템에 외부 비인가 접근이 발생해 일부 고객의 개인정보가 유출됐다. 회사는 접근 경로를 차단하고 관계 기관 및 외부 보안 전문기관과 함께 정확한 유출 경위와 피해 범위를 조사…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 19:45",
-   "url": "https://zdnet.co.kr/view/?no=20261207194144"
-  },
-  {
-   "id": "c18e978c8416",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "코오롱티슈진 TG-C, 두 번째 美 3상도 실패…주가 하한가 직행",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 19:35",
-   "url": "https://www.hankyung.com/article/2026120750767"
   }
  ]
 }
