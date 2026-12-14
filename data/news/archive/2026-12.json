@@ -1,7 +1,67 @@
 {
  "month": "2026-12",
- "count": 7964,
+ "count": 7986,
  "items": [
+  {
+   "id": "ad51655ed814",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MDS테크 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000315"
+  },
+  {
+   "id": "9b5be3526777",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디티앤씨 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000322"
+  },
+  {
+   "id": "b47a1aca8b51",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)핑거스토리 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900833"
+  },
+  {
+   "id": "47179e55d16e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)프리티 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000303"
+  },
+  {
+   "id": "42e212e222d8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 반도체·양자컴퓨팅 수출통제 확대…칩 후면 전력공급 기술도 규제 - 디지털투데이",
+   "desc": "美, 반도체·양자컴퓨팅 수출통제 확대…칩 후면 전력공급 기술도 규제 디지털투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 16:01",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIaVhQRFpZTEtJbm5KRmM3Ymtic09JdTRpanlFR1FSRWdONTJDNjFZNDd6WUN5SDdiXzhBV3RGRXVYYUJLRlRMb3dWQmhmaFg2bDdyTWI3MHVaNE01Wi10MF9FT3N4Z3kyZ0pzVGtaaVg3a0U?oc=5"
+  },
   {
    "id": "48807f7a3bec",
    "cat": "공시",
@@ -13,6 +73,86 @@
    "src": "DART 공시",
    "date": "2026-12-14 16:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800806"
+  },
+  {
+   "id": "9c2420eca4a4",
+   "cat": "일반",
+   "tags": [],
+   "title": "정부, 글로벌 빅테크와와 시험 부정행위 대응…AI 답변 차단·수사 공조 추진",
+   "desc": "정부가 인공지능(AI)을 활용한 수학능력시험 부정행위 방지를 위해 오픈AI 등 글로벌 빅테크와 공조를 본격화한다. 빅테크의 협조를 바탕으로 AI가 정답을 알려줄 수 없게 보호장치(가드레일) 개발부터 필요시 자료 제공…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000350"
+  },
+  {
+   "id": "1df1211a9522",
+   "cat": "일반",
+   "tags": [],
+   "title": "로보락, 글로벌 로봇청소기 시장 1위 수성…드리미 맹추격",
+   "desc": "중국 로보락이 글로벌 로봇청소기 시장에서 출하량과 매출 모두 1위를 석권했다. 지난 해에 이어 선두를 유지했지만, 중국 드리미가 출하량을 80% 이상 늘리며 로보락을 맹추격했다. 시장조사업체 IDC에 따르면 로보락…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000343"
+  },
+  {
+   "id": "c6da05299d8c",
+   "cat": "일반",
+   "tags": [],
+   "title": "K뷰티 '1조 클럽' 늘어나자 채용 지형도 바뀐다…오퍼레이션 인재 확보전",
+   "desc": "주요 K뷰티 기업들이 매출 1조원 규모로 성장하면서 인재 확보 전략에도 변화가 나타나고 있다. 브랜드 마케팅과 상품기획(MD) 중심으로 인력을 확충하던 과거와 달리, 해외 매출 증가와 복잡해진 경영 환경에 대응하기…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000304"
+  },
+  {
+   "id": "bdd1c03046fb",
+   "cat": "일반",
+   "tags": [],
+   "title": "제약업계, 품질관리·인허가에 AI 전면배치…실무AX '박차'",
+   "desc": "제약업계가 규제 대응·전사 업무에 인공지능(AI)을 전면 배치하며 일하는 방식을 바꾸고 있다. 포장·설비 관제 등 공장 자동화에 머물던 AI 전환(AX)이 본사 핵심 운영 영역으로 확산하는 모습이다. 14일 관련업계…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000298"
+  },
+  {
+   "id": "77932327132e",
+   "cat": "일반",
+   "tags": [],
+   "title": "[기후테크 솔루션데이 2027]“태양광 발전량 예측부터 산불 감지까지”…AI-기후 유망기술 45개 발굴",
+   "desc": "태양광 발전량 예측, 선박 최적 운항 경로, 온디바이스 산불 감지, 정수장 공정 최적화 등이 인공지능(AI)을 접목해 단기간에 산업현장으로 확산할 수 있는 핵심 기후기술로 손꼽혔다. 14일 열린 '기후테크 솔루션데이…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000297"
+  },
+  {
+   "id": "6059f44ee7d3",
+   "cat": "일반",
+   "tags": [],
+   "title": "[기후테크 솔루션데이 2027]“AI로 기후정보 분석”…데이터 기반 기후테크 확산해야",
+   "desc": "기후테크 산업의 활성화를 위해 탄소배출량, 재생에너지 잠재량 등 기후데이터를 민간에 개방하는 게 최우선 과제로 손꼽혔다. 공공 부문이 보유한 기후데이터를 기업이 기술개발과 사업화에 활용할 수 있도록 데이터 접근성을…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000295"
+  },
+  {
+   "id": "8415f8c8777d",
+   "cat": "일반",
+   "tags": [],
+   "title": "[기후테크 솔루션데이 2027]AX 넘어 GX…기후테크 혁신으로 녹색전환 앞당긴다",
+   "desc": "기후위기 대응과 탄소중립 실현을 위해서는 기후기술 개발부터 산업현장 적용, 사업화, 해외 확산에 이르는 전주기 지원체계를 강화해야 한다는 제언이 나왔다. 인공지능(AI)과 기후기술 융합을 촉진하고 데이터·플랫폼 기반…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000294"
+  },
+  {
+   "id": "078b954a3dbf",
+   "cat": "일반",
+   "tags": [],
+   "title": "김재영 카카오 트라이브 리더 “선물 대상, 타인에서 '나'로…커머스 경험 확장”",
+   "desc": "“선물은 다른 사람을 돌보고 마음을 전하는 행위에서 출발했지만, 이제는 나 자신을 돌보고 원하는 것을 주는 경험으로 확장되고 있습니다.” 김재영 카카오 커머스마케팅트라이브 리더는 카카오톡 선물하기의 성장 방향을 '선…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261211000197"
   },
   {
    "id": "0731b57d91c7",
@@ -117,6 +257,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900736"
   },
   {
+   "id": "fb9d358b5edb",
+   "cat": "일반",
+   "tags": [],
+   "title": "인스타그램·페이스북·뮤즈, 오류로 먹통…메타 “복구 위해 신속 대응”",
+   "desc": "인스타그램과 페이스북, 인공지능(AI) 에이전트 뮤즈 등 메타 주요 서비스에서 동시다발적인 접속 오류가 발생했다. 14일 업계에 따르면 이날 오후 1시께부터 인스타그램에서 스토리와 릴스 등 주요 기능에 장애가 발생했…",
+   "src": "전자신문",
+   "date": "2026-12-14 15:48",
+   "url": "https://www.etnews.com/20261214000429"
+  },
+  {
    "id": "26a7151bc702",
    "cat": "IT",
    "tags": [],
@@ -193,6 +343,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900702"
   },
   {
+   "id": "a9c06c24c3f1",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "삼성전자, 16일부터 글로벌 전략회의",
+   "desc": "삼성전자가 오는 16일부터 하반기 글로벌 전략회의를 열고 내년 사업계획을 논의한다. 메모리 반도체 가격 급등으로 수익성이 악화한 스마트폰·TV, 가전 사업의 실적 개선과 반도체 공급 확대, 로봇·냉난방공조 등 신사업…",
+   "src": "디일렉",
+   "date": "2026-12-14 15:40",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66751"
+  },
+  {
+   "id": "bd7c2aa5f941",
+   "cat": "IT",
+   "tags": [],
+   "title": "식당 예약 전화까지 대신 걸어준다…놀라운 비서의 정체 [이슈+]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-14 15:40",
+   "url": "https://www.hankyung.com/article/202612148443g"
+  },
+  {
    "id": "36cc64068e59",
    "cat": "IT",
    "tags": [],
@@ -225,6 +397,16 @@
    "src": "DART 공시",
    "date": "2026-12-14 15:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900726"
+  },
+  {
+   "id": "347d7eb52893",
+   "cat": "일반",
+   "tags": [],
+   "title": "억대 뷰 24편째…스트레이 키즈, 'TOPLINE' MV 핫하다!",
+   "desc": "스트레이 키즈(Stray Kids)가 타이거JK와 함께한 'TOPLINE' 뮤직비디오로 24번째 억대 뷰를 기록했다. 2023년 6월 22일 공개한 'TOPLINE (Feat. Tiger JK)' 뮤직비디오는 13일…",
+   "src": "전자신문",
+   "date": "2026-12-14 15:35",
+   "url": "https://www.etnews.com/20261214000414"
   },
   {
    "id": "b649fc215ebc",
@@ -303,6 +485,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000260"
   },
   {
+   "id": "3d2830cea792",
+   "cat": "IT",
+   "tags": [],
+   "title": "[속보] \"메시지 안 가네\"…인스타·페이스북 등 동시다발 오류",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-14 15:28",
+   "url": "https://www.hankyung.com/article/2026121487987"
+  },
+  {
    "id": "4f6feadb81c5",
    "cat": "일반",
    "tags": [],
@@ -355,6 +547,16 @@
    "src": "전자신문",
    "date": "2026-12-14 15:24",
    "url": "https://www.etnews.com/20261214000393"
+  },
+  {
+   "id": "8027cb1f2602",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "체육공단, 스포츠 ESG 우수 사례 시상…'ESG 기금 부문' 신설",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-14 15:21",
+   "url": "https://www.hankyung.com/article/202612148764i"
   },
   {
    "id": "6d90c014363b",
@@ -441,6 +643,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-14 15:08",
    "url": "https://www.hankyung.com/article/2026121487407"
+  },
+  {
+   "id": "efa864155a72",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 獨 ASML 협력사 수출통제 대상서 제외 - 헤럴드경제",
+   "desc": "中, 獨 ASML 협력사 수출통제 대상서 제외 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 15:08",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DZFJYY0s2dTFwamI0cXk3aHdoSnhIQ2pIbkF6Z0tJWGNOMlNtd2tPT193OGd5T1g0VEEyNUxZcG04bng3ZlY2Vm1YMHZQdzRqcUl0V09B?oc=5"
   },
   {
    "id": "c5bb8b9e48b1",
@@ -1792,6 +2006,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 12:32",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yLUVVUU4yaHdaX0d2b2RvbGhDYzUwTlRlX1N0a3NPZDU5LVdPcnNVd3BZcGdCa0hROS1ySUlHSVRvTm15YjVLbUZfSQ?oc=5"
+  },
+  {
+   "id": "f317c0ec2b22",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "\"중국의 희토류·핵심광물 수출 심사 지연 여전해\" - www.thecommoditiesnews.com",
+   "desc": "\"중국의 희토류·핵심광물 수출 심사 지연 여전해\" www.thecommoditiesnews.com",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 12:30",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43TGZKZGtudkNaYWc2dG1aaF95UGREYzFTYlp2TmZkanJRWW5CcXE1UkpQd3hXT3Q5dEJjMlhhSGRLQ2ZzVkQ2bmRRN2U1cW8wb05mbHpvUkx3OWlXWVIxT3NiOU9oVXBNb1lBemp4WGk0RWlQTGpN?oc=5"
   },
   {
    "id": "265735ec36ec",
@@ -5063,6 +5289,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-14 01:30",
    "url": "https://www.hankyung.com/article/2026121257376"
+  },
+  {
+   "id": "911f9f372a5b",
+   "cat": "국제",
+   "tags": [],
+   "title": "etaxkorea - 조세금융신문",
+   "desc": "etaxkorea 조세금융신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 01:04",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fTnppbzlLUTktOHRWUTVJTEc4c3BjekJZTm5Ec25JamFiVHBralU3MkpFYkRoT0lWaUdzV3NRaENLb1R6WWxIdHJGZ3NPTV9LSFNFWmRtdDREV1oxQTdUUA?oc=5"
   },
   {
    "id": "e1b8232b916d",

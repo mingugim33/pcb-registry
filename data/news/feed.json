@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-14 16:00",
+ "updated": "2026-12-14 16:15",
  "count": 4000,
  "items": [
+  {
+   "id": "ad51655ed814",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MDS테크 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000315"
+  },
+  {
+   "id": "9b5be3526777",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디티앤씨 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000322"
+  },
+  {
+   "id": "b47a1aca8b51",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)핑거스토리 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900833"
+  },
+  {
+   "id": "47179e55d16e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)프리티 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000303"
+  },
+  {
+   "id": "42e212e222d8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 반도체·양자컴퓨팅 수출통제 확대…칩 후면 전력공급 기술도 규제 - 디지털투데이",
+   "desc": "美, 반도체·양자컴퓨팅 수출통제 확대…칩 후면 전력공급 기술도 규제 디지털투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 16:01",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIaVhQRFpZTEtJbm5KRmM3Ymtic09JdTRpanlFR1FSRWdONTJDNjFZNDd6WUN5SDdiXzhBV3RGRXVYYUJLRlRMb3dWQmhmaFg2bDdyTWI3MHVaNE01Wi10MF9FT3N4Z3kyZ0pzVGtaaVg3a0U?oc=5"
+  },
   {
    "id": "48807f7a3bec",
    "cat": "공시",
@@ -13,6 +73,86 @@
    "src": "DART 공시",
    "date": "2026-12-14 16:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800806"
+  },
+  {
+   "id": "9c2420eca4a4",
+   "cat": "일반",
+   "tags": [],
+   "title": "정부, 글로벌 빅테크와와 시험 부정행위 대응…AI 답변 차단·수사 공조 추진",
+   "desc": "정부가 인공지능(AI)을 활용한 수학능력시험 부정행위 방지를 위해 오픈AI 등 글로벌 빅테크와 공조를 본격화한다. 빅테크의 협조를 바탕으로 AI가 정답을 알려줄 수 없게 보호장치(가드레일) 개발부터 필요시 자료 제공…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000350"
+  },
+  {
+   "id": "1df1211a9522",
+   "cat": "일반",
+   "tags": [],
+   "title": "로보락, 글로벌 로봇청소기 시장 1위 수성…드리미 맹추격",
+   "desc": "중국 로보락이 글로벌 로봇청소기 시장에서 출하량과 매출 모두 1위를 석권했다. 지난 해에 이어 선두를 유지했지만, 중국 드리미가 출하량을 80% 이상 늘리며 로보락을 맹추격했다. 시장조사업체 IDC에 따르면 로보락…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000343"
+  },
+  {
+   "id": "c6da05299d8c",
+   "cat": "일반",
+   "tags": [],
+   "title": "K뷰티 '1조 클럽' 늘어나자 채용 지형도 바뀐다…오퍼레이션 인재 확보전",
+   "desc": "주요 K뷰티 기업들이 매출 1조원 규모로 성장하면서 인재 확보 전략에도 변화가 나타나고 있다. 브랜드 마케팅과 상품기획(MD) 중심으로 인력을 확충하던 과거와 달리, 해외 매출 증가와 복잡해진 경영 환경에 대응하기…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000304"
+  },
+  {
+   "id": "bdd1c03046fb",
+   "cat": "일반",
+   "tags": [],
+   "title": "제약업계, 품질관리·인허가에 AI 전면배치…실무AX '박차'",
+   "desc": "제약업계가 규제 대응·전사 업무에 인공지능(AI)을 전면 배치하며 일하는 방식을 바꾸고 있다. 포장·설비 관제 등 공장 자동화에 머물던 AI 전환(AX)이 본사 핵심 운영 영역으로 확산하는 모습이다. 14일 관련업계…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000298"
+  },
+  {
+   "id": "77932327132e",
+   "cat": "일반",
+   "tags": [],
+   "title": "[기후테크 솔루션데이 2027]“태양광 발전량 예측부터 산불 감지까지”…AI-기후 유망기술 45개 발굴",
+   "desc": "태양광 발전량 예측, 선박 최적 운항 경로, 온디바이스 산불 감지, 정수장 공정 최적화 등이 인공지능(AI)을 접목해 단기간에 산업현장으로 확산할 수 있는 핵심 기후기술로 손꼽혔다. 14일 열린 '기후테크 솔루션데이…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000297"
+  },
+  {
+   "id": "6059f44ee7d3",
+   "cat": "일반",
+   "tags": [],
+   "title": "[기후테크 솔루션데이 2027]“AI로 기후정보 분석”…데이터 기반 기후테크 확산해야",
+   "desc": "기후테크 산업의 활성화를 위해 탄소배출량, 재생에너지 잠재량 등 기후데이터를 민간에 개방하는 게 최우선 과제로 손꼽혔다. 공공 부문이 보유한 기후데이터를 기업이 기술개발과 사업화에 활용할 수 있도록 데이터 접근성을…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000295"
+  },
+  {
+   "id": "8415f8c8777d",
+   "cat": "일반",
+   "tags": [],
+   "title": "[기후테크 솔루션데이 2027]AX 넘어 GX…기후테크 혁신으로 녹색전환 앞당긴다",
+   "desc": "기후위기 대응과 탄소중립 실현을 위해서는 기후기술 개발부터 산업현장 적용, 사업화, 해외 확산에 이르는 전주기 지원체계를 강화해야 한다는 제언이 나왔다. 인공지능(AI)과 기후기술 융합을 촉진하고 데이터·플랫폼 기반…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261214000294"
+  },
+  {
+   "id": "078b954a3dbf",
+   "cat": "일반",
+   "tags": [],
+   "title": "김재영 카카오 트라이브 리더 “선물 대상, 타인에서 '나'로…커머스 경험 확장”",
+   "desc": "“선물은 다른 사람을 돌보고 마음을 전하는 행위에서 출발했지만, 이제는 나 자신을 돌보고 원하는 것을 주는 경험으로 확장되고 있습니다.” 김재영 카카오 커머스마케팅트라이브 리더는 카카오톡 선물하기의 성장 방향을 '선…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:00",
+   "url": "https://www.etnews.com/20261211000197"
   },
   {
    "id": "0731b57d91c7",
@@ -117,6 +257,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900736"
   },
   {
+   "id": "fb9d358b5edb",
+   "cat": "일반",
+   "tags": [],
+   "title": "인스타그램·페이스북·뮤즈, 오류로 먹통…메타 “복구 위해 신속 대응”",
+   "desc": "인스타그램과 페이스북, 인공지능(AI) 에이전트 뮤즈 등 메타 주요 서비스에서 동시다발적인 접속 오류가 발생했다. 14일 업계에 따르면 이날 오후 1시께부터 인스타그램에서 스토리와 릴스 등 주요 기능에 장애가 발생했…",
+   "src": "전자신문",
+   "date": "2026-12-14 15:48",
+   "url": "https://www.etnews.com/20261214000429"
+  },
+  {
    "id": "26a7151bc702",
    "cat": "IT",
    "tags": [],
@@ -193,6 +343,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900702"
   },
   {
+   "id": "a9c06c24c3f1",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "삼성전자, 16일부터 글로벌 전략회의",
+   "desc": "삼성전자가 오는 16일부터 하반기 글로벌 전략회의를 열고 내년 사업계획을 논의한다. 메모리 반도체 가격 급등으로 수익성이 악화한 스마트폰·TV, 가전 사업의 실적 개선과 반도체 공급 확대, 로봇·냉난방공조 등 신사업…",
+   "src": "디일렉",
+   "date": "2026-12-14 15:40",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66751"
+  },
+  {
+   "id": "bd7c2aa5f941",
+   "cat": "IT",
+   "tags": [],
+   "title": "식당 예약 전화까지 대신 걸어준다…놀라운 비서의 정체 [이슈+]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-14 15:40",
+   "url": "https://www.hankyung.com/article/202612148443g"
+  },
+  {
    "id": "36cc64068e59",
    "cat": "IT",
    "tags": [],
@@ -225,6 +397,16 @@
    "src": "DART 공시",
    "date": "2026-12-14 15:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900726"
+  },
+  {
+   "id": "347d7eb52893",
+   "cat": "일반",
+   "tags": [],
+   "title": "억대 뷰 24편째…스트레이 키즈, 'TOPLINE' MV 핫하다!",
+   "desc": "스트레이 키즈(Stray Kids)가 타이거JK와 함께한 'TOPLINE' 뮤직비디오로 24번째 억대 뷰를 기록했다. 2023년 6월 22일 공개한 'TOPLINE (Feat. Tiger JK)' 뮤직비디오는 13일…",
+   "src": "전자신문",
+   "date": "2026-12-14 15:35",
+   "url": "https://www.etnews.com/20261214000414"
   },
   {
    "id": "b649fc215ebc",
@@ -303,11 +485,21 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000260"
   },
   {
+   "id": "3d2830cea792",
+   "cat": "IT",
+   "tags": [],
+   "title": "[속보] \"메시지 안 가네\"…인스타·페이스북 등 동시다발 오류",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-14 15:28",
+   "url": "https://www.hankyung.com/article/2026121487987"
+  },
+  {
    "id": "4f6feadb81c5",
    "cat": "일반",
    "tags": [],
    "title": "로저스 쿠팡 대표, 정보 유출 사태 1년 만에 정부와 대면…협력 의지 강조",
-   "desc": "해롤드 로저스 쿠팡 임시대표가 정보 유출 사태 이후 1년 만에 정부 공식 석상에 등장했다. 정보 유출 사태가 외교 갈등으로까지 확산한 가운데 정부와의 관계 개선을 위한 행보라는 해석이 나온다. 14일 업계에 따르면…",
+   "desc": "해롤드 로저스 쿠팡 임시대표가 정보 유출 사태 이후 1년 만에 정부 공식 석상에 등장했다. 정부가 계속되는 개인 정보 유출 사태에 대한 해법을 민간과 함께 찾기 위한 자리에 쿠팡을 초대한 것으로, 이번 간담회가 쿠팡…",
    "src": "전자신문",
    "date": "2026-12-14 15:25",
    "url": "https://www.etnews.com/20261214000395"
@@ -355,6 +547,16 @@
    "src": "전자신문",
    "date": "2026-12-14 15:24",
    "url": "https://www.etnews.com/20261214000393"
+  },
+  {
+   "id": "8027cb1f2602",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "체육공단, 스포츠 ESG 우수 사례 시상…'ESG 기금 부문' 신설",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-14 15:21",
+   "url": "https://www.hankyung.com/article/202612148764i"
   },
   {
    "id": "6d90c014363b",
@@ -443,6 +645,18 @@
    "url": "https://www.hankyung.com/article/2026121487407"
   },
   {
+   "id": "efa864155a72",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 獨 ASML 협력사 수출통제 대상서 제외 - 헤럴드경제",
+   "desc": "中, 獨 ASML 협력사 수출통제 대상서 제외 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 15:08",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DZFJYY0s2dTFwamI0cXk3aHdoSnhIQ2pIbkF6Z0tJWGNOMlNtd2tPT193OGd5T1g0VEEyNUxZcG04bng3ZlY2Vm1YMHZQdzRqcUl0V09B?oc=5"
+  },
+  {
    "id": "c5bb8b9e48b1",
    "cat": "국제",
    "tags": [
@@ -458,7 +672,7 @@
    "id": "4e524046911d",
    "cat": "스포츠",
    "tags": [],
-   "title": "홍명보장학재단, 제25회 장학금 수여식 개최… 축구 꿈나무 20명 선발",
+   "title": "홍명보장학재단, 제25회 장학금 수여식 개최…축구 꿈나무 20명 선발",
    "desc": "",
    "src": "한국경제 스포츠",
    "date": "2026-12-14 15:05",
@@ -1794,6 +2008,18 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yLUVVUU4yaHdaX0d2b2RvbGhDYzUwTlRlX1N0a3NPZDU5LVdPcnNVd3BZcGdCa0hROS1ySUlHSVRvTm15YjVLbUZfSQ?oc=5"
   },
   {
+   "id": "f317c0ec2b22",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "\"중국의 희토류·핵심광물 수출 심사 지연 여전해\" - www.thecommoditiesnews.com",
+   "desc": "\"중국의 희토류·핵심광물 수출 심사 지연 여전해\" www.thecommoditiesnews.com",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 12:30",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43TGZKZGtudkNaYWc2dG1aaF95UGREYzFTYlp2TmZkanJRWW5CcXE1UkpQd3hXT3Q5dEJjMlhhSGRLQ2ZzVkQ2bmRRN2U1cW8wb05mbHpvUkx3OWlXWVIxT3NiOU9oVXBNb1lBemp4WGk0RWlQTGpN?oc=5"
+  },
+  {
    "id": "265735ec36ec",
    "cat": "국제",
    "tags": [
@@ -2049,8 +2275,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "李 \"관세 합의, 쉽게 변경되지 않을 것…반도체 생산, 기업 경제 원리 따라 판단할 일\" - 이데일리",
-   "desc": "李 \"관세 합의, 쉽게 변경되지 않을 것…반도체 생산, 기업 경제 원리 따라 판단할 일\" 이데일리",
+   "title": "李 \"관세 합의, 쉽게 변경되지 않을 것…반도체 생산, 기업 경제 원리 따라 판단\" - 이데일리",
+   "desc": "李 \"관세 합의, 쉽게 변경되지 않을 것…반도체 생산, 기업 경제 원리 따라 판단\" 이데일리",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 11:30",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHdkVnhrc1pJTThzY3d0UzVHeWZCM20zSUxhTF9lU2EySnpwRDBsYTR4dkxNRGdmY0Z5ZmRqQnJxSDlLSzg1cU05UllwS3hLUGlXODhrOGJWcHptNW5HQ24wcFNQU0xscUZKam1oZS1FeG1jNHdUdFV1cGtYV0RxQw?oc=5"
@@ -5063,6 +5289,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-14 01:30",
    "url": "https://www.hankyung.com/article/2026121257376"
+  },
+  {
+   "id": "911f9f372a5b",
+   "cat": "국제",
+   "tags": [],
+   "title": "etaxkorea - 조세금융신문",
+   "desc": "etaxkorea 조세금융신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 01:04",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fTnppbzlLUTktOHRWUTVJTEc4c3BjekJZTm5Ec25JamFiVHBralU3MkpFYkRoT0lWaUdzV3NRaENLb1R6WWxIdHJGZ3NPTV9LSFNFWmRtdDREV1oxQTdUUA?oc=5"
   },
   {
    "id": "e1b8232b916d",
@@ -42384,234 +42620,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-08 08:54",
    "url": "https://www.hankyung.com/article/2026120855826"
-  },
-  {
-   "id": "e617206044d6",
-   "cat": "IT",
-   "tags": [],
-   "title": "아임웹 ‘슬릿’, 출시 반년 만에 크리에이터 3000명 돌파",
-   "desc": "[지디넷코리아]아임웹의 크리에이터 커머스 서비스 '슬릿'이 지난 5월 정식 출시 이후 약 반년 만에 누적 가입 크리에이터 3000명과 누적 등록 상품 수 40만개를 돌파했다.8일 회사에 따르면, 슬릿은 브랜드와 크리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 08:50",
-   "url": "https://zdnet.co.kr/view/?no=20261208085019"
-  },
-  {
-   "id": "790db1ef9cbd",
-   "cat": "증권",
-   "tags": [],
-   "title": "'PBR 0.26배' 일본제지의 고전…6년째 짓누르는 호주 사업",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-08 08:49",
-   "url": "https://www.hankyung.com/article/202612085607i"
-  },
-  {
-   "id": "d667038984fe",
-   "cat": "경제",
-   "tags": [],
-   "title": "모빌테크, 이기종 다중로봇 통합 피지컬 AI 개발",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 08:48",
-   "url": "https://www.hankyung.com/article/202612085606i"
-  },
-  {
-   "id": "e1d26d50f082",
-   "cat": "IT",
-   "tags": [],
-   "title": "온코닉테라퓨틱스, 국제학회서 악액질 신약 비임상 연구 발표",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-08 08:48",
-   "url": "https://www.hankyung.com/article/202612085611i"
-  },
-  {
-   "id": "41704f336c79",
-   "cat": "업무",
-   "tags": [],
-   "title": "반도체·SSD 수출 2배 급증…10월 경상수지 503억6000만달러 흑자 '역대 2위'",
-   "desc": "반도체 호황에 힘입어 상품 수출이 1년 새 두 배로 늘면서 지난 10월 우리나라 경상수지가 월간 기준 역대 두 번째 규모의 흑자를 기록했다. 올해 누적 흑자 규모도 4000억달러에 육박해 연간 5000억달러 흑자 달…",
-   "src": "전자신문",
-   "date": "2026-12-08 08:48",
-   "url": "https://www.etnews.com/20261208000023"
-  },
-  {
-   "id": "32d95efcb96b",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "밴스, 황 젠순 법무부 조사 무혐의 처리…의회에 칩 수출 통제 강화 촉구 - Cryptopolitan",
-   "desc": "밴스, 황 젠순 법무부 조사 무혐의 처리…의회에 칩 수출 통제 강화 촉구 Cryptopolitan",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 08:48",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQm5QU0xMWXYxYzJTTHNFVzF6QUF0UGRkOHl4cVItQVZaRGtkVDVjNmFwellrcUhhaUZxVjRXOVY5ekZkT016RW8yM0w0b0oyd3J6MzA3Rl9EVHFJRUhFam1BS0YydnZLb1NaaHlIRVZuNG5md2ZDNl9XZTlTWk1aLTJBOTlrOWR5Vl9NWUNTV3lnS0Y0UWcwdGZEckhTcUtQaEh3eGtvZkFDa01CMDVrcWpn?oc=5"
-  },
-  {
-   "id": "db16c3f673f4",
-   "cat": "IT",
-   "tags": [],
-   "title": "LG엔솔, 글로벌 생산 복구 속도…15곳 중 13곳 가동 재개",
-   "desc": "[지디넷코리아]LG에너지솔루션이 사이버 공격으로 차질을 빚은 글로벌 생산시설 대부분에서 가동을 재개했다.LG에너지솔루션은 8일 오전 8시 기준 전 세계 생산시설 15곳 중 13곳에서 시스템 복구와 생산 재개가 이뤄졌…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 08:47",
-   "url": "https://zdnet.co.kr/view/?no=20261208084703"
-  },
-  {
-   "id": "4f1784823607",
-   "cat": "일반",
-   "tags": [],
-   "title": "KAIST, AI 판단 '경로' 추적 기술 개발...AI 오답 줄이는 기반 마련",
-   "desc": "인공지능(AI)이 '엉뚱한 답'을 내놓는 문제를 해소할 수 있는 기술 기반이 국내에서 마련됐다. 한국과학기술원(KAIST·총장 배충식) 연구진이 AI 내 복잡한 계산 과정에서 답을 만드는 '핵심 경로'를 찾아내는 기…",
-   "src": "전자신문",
-   "date": "2026-12-08 08:47",
-   "url": "https://www.etnews.com/20261208000021"
-  },
-  {
-   "id": "f19fa5ce2563",
-   "cat": "국제",
-   "tags": [],
-   "title": "중국산 강관 덤핑 막아달라 제소한 일진제강…미국선 ‘1.22% 덤핑’ 예비판정 - 뉴스필드",
-   "desc": "중국산 강관 덤핑 막아달라 제소한 일진제강…미국선 ‘1.22% 덤핑’ 예비판정 뉴스필드",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 08:46",
-   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRy02WlU0dFAxclZaUHRYMzhfaUdyNmI0SWVMd1lKY0Z2U2FwVFdLSFQ2bktEdC13NzN5dEsxT3hpZzRfNjlORm9NUlRKcFBfVXdFZGh0NTR2bFJiVy1jeTJIdnFJRDVrY1I1d05nR19uVkFfMU42VkgtaGppOFJXcjZxeWwxTHBuc2JPSkRIbF9kQ0VCeC0tTnFfUGZmakh3Vjd5RkdCLW1OZU5vYjMwVHNNVldqRzYxYnliaUluSVdUSGtOV0plaFM1eEpIZkRwOUV3TkcxaGd1dXVGYU9LZWxELVpjRUc4T3ZhXzU2MlZZQ2ZvMF9RZkJvQWN4SmotUEl6R3ZHUE1NeFR4dzFTa2hSX2NLTE91c2RVeklXUzFfU0VUZWFpU2hMWUVqT0R0elE?oc=5"
-  },
-  {
-   "id": "d14739242e55",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)메타바이오메드 - 자기주식취득결과보고서",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-08 08:46",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000004"
-  },
-  {
-   "id": "95160bfe9067",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"더 떨어졌네? 지금이 기회\"…초고수들 '줍줍' 나선 종목",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 08:44",
-   "url": "https://www.hankyung.com/article/202612085516i"
-  },
-  {
-   "id": "35b051d32ff6",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"AI 투자 치킨게임 논리 흔들린다…안갯속 시황 지속될 듯\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-08 08:43",
-   "url": "https://www.hankyung.com/article/2026120855896"
-  },
-  {
-   "id": "33019cc373f1",
-   "cat": "일반",
-   "tags": [],
-   "title": "LG에너지솔루션, 글로벌 생산시설 13곳 가동 재개…2곳 남아",
-   "desc": "LG에너지솔루션은 8일 오전 8시 기준 글로벌 생산시설 13곳의 생산을 재개했다고 밝혔다. 전날 오후 3시 7곳, 오후 10시 10곳에 이어 밤사이 3곳이 추가로 가동에 들어갔다. 전체 생산시설의 약 87%가 생산을…",
-   "src": "전자신문",
-   "date": "2026-12-08 08:42",
-   "url": "https://www.etnews.com/20261208000019"
-  },
-  {
-   "id": "4f226962f947",
-   "cat": "IT",
-   "tags": [],
-   "title": "더벤처스, ‘볼드 서울 2026’ 파트너로 참여...\"초기 창업팀 지원\"",
-   "desc": "[지디넷코리아]더벤처스가 이달 15일 열리는 대학생 창업 IR 무대 'Univ. 데모데이 with 더벤처스(이하 유니브 데모데이)'에 파트너로 참여한다.8일 회사에 따르면, 유니브 데모데이는 이오스튜디오(EO)·초기…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 08:41",
-   "url": "https://zdnet.co.kr/view/?no=20261208084147"
-  },
-  {
-   "id": "bc3f001bba5d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"중국 정부·엔비디아 비공개 합의 활용…중국 기업, 미 수출규제 우회\" - news.sbs.co.kr",
-   "desc": "\"중국 정부·엔비디아 비공개 합의 활용…중국 기업, 미 수출규제 우회\" news.sbs.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 08:40",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVnhVRDNjQVZnQTFqLVF0c05NSnQ3YU1uUkRjWHV5YVUyRFhXWWNMdVJpWVctMVV0Qzh1Zm9Pa3IwNG9iRGgwWHhEMk96Z0cxN0V4eVRmVVZGbTVEQUFkZ2FaUHdzSXQ3TUpBUzRtQVQwMGpuaENOWExSWE83RmRUdEJITURkeDhqTVVwQ1lHVQ?oc=5"
-  },
-  {
-   "id": "7a012508e779",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"중국 정부·엔비디아 비공개 합의 활용…중국 기업, 미 수출규제 우회\" - news.sbs.co.kr",
-   "desc": "\"중국 정부·엔비디아 비공개 합의 활용…중국 기업, 미 수출규제 우회\" news.sbs.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 08:40",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQUtuMG1tVGJhSWxPQUpxLWZqWmVXcENBVDEzUkRSbHNETlJhcWtNcFdNcXNzQ0pHc2ZVd00tUGhScDl5d0hCV0VqU0hqZWVWM09DSlVVS3czbVc5Q1BYMlNwaEdudw?oc=5"
-  },
-  {
-   "id": "f8b21dac7b3f",
-   "cat": "경제",
-   "tags": [],
-   "title": "법에 없는 규제를 시행규칙에…복지부 제동 나선 중기부",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 08:39",
-   "url": "https://www.hankyung.com/article/2026113098781"
-  },
-  {
-   "id": "6310ff04b952",
-   "cat": "IT",
-   "tags": [],
-   "title": "지놈앤컴퍼니, JP모건 헬스케어 콘퍼런스서 기술이전 논의",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-08 08:39",
-   "url": "https://www.hankyung.com/article/202612085577i"
-  },
-  {
-   "id": "97ccaaa9af07",
-   "cat": "업무",
-   "tags": [],
-   "title": "글로벌테크놀로지, 트라이라이트와 차량용 도어 프로젝션 공동 개발",
-   "desc": "[지디넷코리아]글로벌테크놀로지(GT)는 오스트리아 초소형 프로젝션 디스플레이 기업 트라이라이트 테크놀로지와 차량용 레이저 빔 스캐닝(LBS) 도어 프로젝션 공동개발을 위한 업무기술서(SOW)를 체결하고 개념 검증(P…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 08:38",
-   "url": "https://zdnet.co.kr/view/?no=20261207180903"
-  },
-  {
-   "id": "cc33fc66edfd",
-   "cat": "경제",
-   "tags": [],
-   "title": "테슬라·스페이스X 3.6조달러 합병 무산…기업가치 평가 이견",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 08:36",
-   "url": "https://www.hankyung.com/article/202612085569i"
-  },
-  {
-   "id": "5d02dac533d3",
-   "cat": "경제",
-   "tags": [],
-   "title": "엔비디아 PER 10배 밑으로…저평가 판단은 \"시기상조\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 08:33",
-   "url": "https://www.hankyung.com/article/202612085529i"
-  },
-  {
-   "id": "59e1a5c13af7",
-   "cat": "경제",
-   "tags": [],
-   "title": "액센추어, 직원과 사적 관계 숨긴 미주 CEO 해임",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 08:33",
-   "url": "https://www.hankyung.com/article/202612085562i"
   }
  ]
 }
