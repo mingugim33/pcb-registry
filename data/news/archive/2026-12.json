@@ -1,7 +1,107 @@
 {
  "month": "2026-12",
- "count": 8141,
+ "count": 8157,
  "items": [
+  {
+   "id": "c27ad61b72e5",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "호요버스 '붕괴: 스타레일', '젠레스존제로'와 협업",
+   "desc": "[지디넷코리아]호요버스가 서브컬처 게임 지식재산권(IP) 협업을 통해 신규 콘텐츠를 선보인다. '붕괴: 스타레일'에 '젠레스 존 제로'의 인기 캐릭터를 추가하고 두 캐릭터가 함께 참여하는 특수 연계 공격도 구현했다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:58",
+   "url": "https://zdnet.co.kr/view/?no=20261214170046"
+  },
+  {
+   "id": "8d30271dab44",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)시선AI - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000483"
+  },
+  {
+   "id": "37f0b94a10b1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)우원개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 17:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901205"
+  },
+  {
+   "id": "c8dcdb0f6bea",
+   "cat": "업무",
+   "tags": [],
+   "title": "카카오-LG그룹 'AI 동맹'...통신·가전·공공까지 전 영역",
+   "desc": "카카오와 LG그룹의 인공지능(AI) 동맹이 구체화됐다. 양사는 15일 대국민 AI 서비스 '톡톡박사'의 운영을 시작한다. 내년부터 통신과 가전, 소상공인, 공공 서비스 분야에서 공동 사업을 확대한다. 카카오가 서비스…",
+   "src": "디일렉",
+   "date": "2026-12-14 17:53",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66822"
+  },
+  {
+   "id": "b8182bb24cdf",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "삼성전자, 리벨리온 투자 검토에 차세대 'R200' 칩 파운드리 향방 주목",
+   "desc": "[지디넷코리아]삼성전자가 국내 인공지능(AI) 반도체 팹리스(반도체 설계 전문) 리벨리온에 지분 투자를 검토하면서, 차세대 칩 ‘R200’를 제조할 파운드리(반도체 위탁생산) 향방에 관심이 쏠린다. 업계에서는 삼성전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:52",
+   "url": "https://zdnet.co.kr/view/?no=20261214162400"
+  },
+  {
+   "id": "d9e075801383",
+   "cat": "업무",
+   "tags": [],
+   "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
+   "desc": "[지디넷코리아]한국수출입은행이 국내 온디바이스 인공지능(AI) 팹리스(반도체 설계전문) 딥엑스에 200억원을 직접 투자한다고 14일 밝혔다. 수출입은행은 이번 투자로 딥엑스의 차세대 AI 반도체 개발과 글로벌 수출…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:51",
+   "url": "https://zdnet.co.kr/view/?no=20261214174542"
+  },
+  {
+   "id": "d6f9f890c808",
+   "cat": "IT",
+   "tags": [],
+   "title": "솔리데오, 성평등가족부 가족친화기업 인증 획득",
+   "desc": "[지디넷코리아]솔리데오(사장 김철)가 성평등가족부의 가족친화인증을 받았다. 임직원이 일과 가족 돌봄을 병행할 수 있도록 근무시간을 유연하게 운영하고 출산과 양육을 지원해 온 점을 인정받았다.가족친화인증은 유연근무제와…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:50",
+   "url": "https://zdnet.co.kr/view/?no=20261214175048"
+  },
+  {
+   "id": "e68a835f9618",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "李 \"한·미 관세합의 잘 지켜질 것…알래스카, 검토 과제\" - 한국경제",
+   "desc": "李 \"한·미 관세합의 잘 지켜질 것…알래스카, 검토 과제\" 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 17:49",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yQjFPWWVobWFkQmxmNkZxTE1KM2NOMW1UczR2VldpZ2RYVGNJWHFNeE1CZ1dGSWo3ZDZKaEw0dkhVcXRvMjE1U1FQVnlqYlB0ZUpHbXBfdVgxUQ?oc=5"
+  },
+  {
+   "id": "ebd037e49a92",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"에이즈 걸려 남성 43명과 성관계\" 여성 글 잡고보니 20대 남성",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 17:46",
+   "url": "https://www.hankyung.com/article/2026121488777"
+  },
   {
    "id": "b9c2161abe8d",
    "cat": "공시",
@@ -63,6 +163,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214801066"
   },
   {
+   "id": "4aee6403b61e",
+   "cat": "IT",
+   "tags": [],
+   "title": "라이엇게임즈 '전략적팀전투', 2027년 콘텐츠 로드맵 공개",
+   "desc": "[지디넷코리아]라이엇게임즈가 내년 전략적 팀 전투에 음식 테마 신규 콘텐츠를 선보이고 언리얼 엔진 기반 게임 환경 안정화에 집중한다. 기존 해금 시스템의 영구 도입 여부도 검토한다.라이엇게임즈는 전략 게임 '전략적…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:40",
+   "url": "https://zdnet.co.kr/view/?no=20261214165802"
+  },
+  {
    "id": "ec42e3dac1a3",
    "cat": "공시",
    "tags": [
@@ -97,6 +207,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000429"
   },
   {
+   "id": "d6ab4a07af9a",
+   "cat": "IT",
+   "tags": [],
+   "title": "MBK 계열사 전 직원, 한앤컴 공개매수 정보 유출 유죄 확정",
+   "desc": "[지디넷코리아]한국앤컴퍼니 공개매수 과정에서 취득한 미공개정보를 지인에게 전달한 MBK파트너스 계열사 전 직원이 대법원에서 징역형 집행유예를 확정받았다.14일 법조계에 따르면 대법원 1부는 최근 자본시장법 위반 혐의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:37",
+   "url": "https://zdnet.co.kr/view/?no=20261214173143"
+  },
+  {
+   "id": "c0d1cb3cf468",
+   "cat": "IT",
+   "tags": [],
+   "title": "18년 만에 돌아온 ‘블루밍 어니언’…아웃백, 여의도서 새 도전",
+   "desc": "[지디넷코리아]통양파를 꽃처럼 튀겨낸 '블루밍 어니언'이 18년 만에 아웃백스테이크하우스 메뉴판에 다시 등장했다. 20여 년 전 선보였던 스테이크도 되살리고 직원이 고객 앞에서 직접 디저트를 완성하는 서비스도 도입했…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:37",
+   "url": "https://zdnet.co.kr/view/?no=20261214164809"
+  },
+  {
    "id": "0d8be0e4160b",
    "cat": "공시",
    "tags": [
@@ -121,6 +251,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901114"
   },
   {
+   "id": "dffd359d5bab",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"포퓰리즘 위험\" 경고 쏟아지는데…日, 37년 만에 '초강수'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 17:35",
+   "url": "https://www.hankyung.com/article/2026121492661"
+  },
+  {
    "id": "773738afd1cc",
    "cat": "업무",
    "tags": [
@@ -143,6 +283,16 @@
    "src": "DART 공시",
    "date": "2026-12-14 17:33",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000452"
+  },
+  {
+   "id": "7240f7ebaf2b",
+   "cat": "IT",
+   "tags": [],
+   "title": "대신정보통신, 한 달 새 공공 IT 1028억원 수주…역대 최대 매출 전망",
+   "desc": "[지디넷코리아]대신정보통신이 공공 IT 수주 확대와 보안 사업 성장에 힘입어 이번 회계연도에 창사 이래 최대 매출을 거둘 것으로 전망했다.대신정보통신은 최근 한 달간 공공 정보화 사업 4건을 수주했다고 14일 밝혔다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:32",
+   "url": "https://zdnet.co.kr/view/?no=20261214173218"
   },
   {
    "id": "cd5e5b2173f9",
@@ -327,6 +477,16 @@
    "src": "DART 공시",
    "date": "2026-12-14 17:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000434"
+  },
+  {
+   "id": "617d7a67df3f",
+   "cat": "국제",
+   "tags": [],
+   "title": "노인에 후추스프레이·테이저건…'과잉대응' 논란에 경찰 사직",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 17:19",
+   "url": "https://www.hankyung.com/article/202612149098H"
   },
   {
    "id": "0433d85ae438",
@@ -1136,6 +1296,18 @@
    "src": "DART 공시",
    "date": "2026-12-14 16:15",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000315"
+  },
+  {
+   "id": "7d5b1acb5d0f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "북미 ESS 뚫었더니 관세 변수…포스코퓨처엠·엘앤에프 '촉각' - 한국아이닷컴",
+   "desc": "북미 ESS 뚫었더니 관세 변수…포스코퓨처엠·엘앤에프 '촉각' 한국아이닷컴",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 16:15",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DX1p4ZzFwT3Y2dUNPYmEwUTdBUDE5VXFhLUhfZ2ZVRUgyUklENE5GQ0tzQVRqbjJQcnRZcUdBbms4T0EzUWk1a3F4RmlEdXJfU3ZuY2xDQXNQTUQwV1d3UV9kU3p6MGpSeGg00gFvQVVfeXFMTUZESjZINHY2ckFFZkE4OFRUVWdKeGdzZW9DTHJkaUVKSk9kOGpVbERZTDZGOUZGRHJKZ0ZZenJuWlZTS3hIWFJUei1Ub3RCajJVZ3Zqdi10SzhUN3NLLTBUTktTRUVFc2l5cTJMVDUw?oc=5"
   },
   {
    "id": "db09e4553ac4",
