@@ -1,7 +1,75 @@
 {
- "updated": "2026-12-14 11:45",
+ "updated": "2026-12-14 12:00",
  "count": 4000,
  "items": [
+  {
+   "id": "fa73c7efa090",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "[마이애미 G20] 中, 희토류 韓엔 풀고 日엔 조였다…美中 담판 주목 - 뉴시스",
+   "desc": "[마이애미 G20] 中, 희토류 韓엔 풀고 日엔 조였다…美中 담판 주목 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 11:56",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UVlg5WDZWdlNXanVWcHZvQ0JxMFkyckxzMFFoa1NESUNuUGJGcE0ySHBSWjFrVGtIZlFfNVBEME5pQV9qMHlOR2pybWxqbDNzUnZjWVpOamJDVGRzbmM3MNIBeEFVX3lxTFA3b1IteG5vNWxQUm5QTTFFS2NnWk9BZl9mbXdUSGUzWS1vOWJ5M0dRb0VocUh6bkpvdVZCbks4dG4tejY2ekd5ZjNFLWdhWWp2V2VTLXZ3Q05uLW5wTnozV1hCcFJFUEdNd3N5TGVfMDgyR0FrLXNVTg?oc=5"
+  },
+  {
+   "id": "bb945b5641c5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코아스 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 11:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800219"
+  },
+  {
+   "id": "45fc9f35d152",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대퓨처넷 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 11:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800253"
+  },
+  {
+   "id": "a68da56a8019",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 비서 각축장 된 한국…업계 합의는 '숙제'",
+   "desc": "[지디넷코리아]국내외 인공지능(AI) 비서 경쟁이 본격화하면서 정부가 내년 1분기까지 AI 에이전트 종합대책을 마련하기로 했다. 다만 사업자별 이해관계와 보안 사고 책임, 부처 간 규율 조정 문제로 공통 기준 도출까…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 11:51",
+   "url": "https://zdnet.co.kr/view/?no=20261214110321"
+  },
+  {
+   "id": "21eb98328e60",
+   "cat": "IT",
+   "tags": [],
+   "title": "코인 거래소 지분 상한 '34%' 법률엔 없다…금융위 재량권 논란",
+   "desc": "[지디넷코리아]정부가 디지털자산법 제정을 통해 가상자산 거래소 주식 소유 한도를 20%, 예외적으로 34%까지 제한하기로 한 가운데, 금융당국에 과도한 재량권을 부여할 수 있다는 지적이 나왔다. 디지털자산법에 구체적…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 11:51",
+   "url": "https://zdnet.co.kr/view/?no=20261214114438"
+  },
+  {
+   "id": "2276370c8b71",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 관세 휴전 연장 기대 속 반도체 견제…삼성·SK, G20 촉각 - 뉴스토마토",
+   "desc": "미중 관세 휴전 연장 기대 속 반도체 견제…삼성·SK, G20 촉각 뉴스토마토",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 11:50",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUWNxYTF2SHdlZVo2NFBWSVBKTFY4TEIyVkZIcEdzOVhDNmlldko2WTZBOVIwVmRqY2Fqa3MyalhQOFphTzhTRExFZllYR256NUhBV2hWeHlONHljMDlCLQ?oc=5"
+  },
   {
    "id": "ffa9c1c06c09",
    "cat": "공시",
@@ -13,6 +81,16 @@
    "src": "DART 공시",
    "date": "2026-12-14 11:40",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000151"
+  },
+  {
+   "id": "516edace9546",
+   "cat": "업무",
+   "tags": [],
+   "title": "한 번 충전에 9시간 거뜬…HD현대 전동지게차 북미서 호평",
+   "desc": "[지디넷코리아]HD현대사이트솔루션이 한 번 충전으로 최대 9시간 작업할 수 있는 대형 전동지게차로 북미에서 2년 연속 '올해의 제품상'을 받았다.HD현대사이트솔루션은 북미 물류·산업장비 전문 매체 '머티리얼 핸들링…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 11:34",
+   "url": "https://zdnet.co.kr/view/?no=20261214113413"
   },
   {
    "id": "0defce02bc67",
@@ -123,6 +201,18 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xNkZLaEMyMFB0MVhEZ0RJaDBia0REU2pXNHpkZE42eTZWMGdJTVlWNHFKS0FrV285ZWFHamh3c0tnMW51enA2WEpWQUdHRjlGRnY0WmdHdGE4ckd1cERPZU9RY3FObGdObjBRWA?oc=5"
   },
   {
+   "id": "937815d3d478",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 중간선거 이후에도 관세 압박…삼정KPMG “통상 리스크 상시화” - 아시아투데이",
+   "desc": "미 중간선거 이후에도 관세 압박…삼정KPMG “통상 리스크 상시화” 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 11:15",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9acGpCQm50TUdMOGI1a1kybDk1SVJoLTRkLUxwMXlGWnF5bV9FUTlkU2Q0Q3NROVUzVUxhNHVhSUMtWnp2Y1hIdk9qc2FwNFk1NXdWenVoTzVCMTBUZmVvajhCMElRbUZMNkxNNHFR?oc=5"
+  },
+  {
    "id": "1d2a4603d39a",
    "cat": "IT",
    "tags": [],
@@ -143,6 +233,16 @@
    "url": "https://www.hankyung.com/article/2026121481357"
   },
   {
+   "id": "337710df71e9",
+   "cat": "IT",
+   "tags": [],
+   "title": "폰도 안 꺼냈는데 카톡 답장까지 척척…삼성·구글의 '야심작'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-14 11:09",
+   "url": "https://www.hankyung.com/article/202612147976g"
+  },
+  {
    "id": "1564abb103fc",
    "cat": "일반",
    "tags": [],
@@ -151,6 +251,16 @@
    "src": "전자신문",
    "date": "2026-12-14 11:05",
    "url": "https://www.etnews.com/20261214000194"
+  },
+  {
+   "id": "3b2b7cf3a951",
+   "cat": "IT",
+   "tags": [],
+   "title": "휴젤, 코리아더마서 글로벌 의료진 수요 파악…해외 사업 전략에 반영",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-14 11:01",
+   "url": "https://www.hankyung.com/article/202612148089i"
   },
   {
    "id": "70f7fccfdd96",
@@ -796,7 +906,7 @@
    "id": "b0c75025e4ff",
    "cat": "IT",
    "tags": [],
-   "title": "\"뻔한 내용인데 못 참겠어요\"…40대 여성 푹 빠진 '1분의 유혹' [유지희의 ITMI]",
+   "title": "\"3만7000원 결제했어요\"…40대 여성들 지갑 열게 한 '1분' [유지희의 ITMI]",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-14 10:05",
@@ -2900,6 +3010,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 00:02",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LcndyMVB5dlpfTVN4YWtuWU83MUFxM1czM29TSzE0NVJzZURQbG1jTWo3ZFZoVzlaeVA4dUhUMFl1ZFdRcFpnMENJXzFTSjAwc3FGSmd3?oc=5"
+  },
+  {
+   "id": "2d06dd0012c3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[유상철의 중국 읽기] 중국산 완구와 미 관세 - 미주중앙일보",
+   "desc": "[유상철의 중국 읽기] 중국산 완구와 미 관세 미주중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 00:02",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zZ3hCWTc2VVZ6RDBCa0RSamJ4bTBONl95Y0t0SElvcXZxUHVDUmhiMURCRVp5M20weU5yNmxJTklRWFlKQ3pvenlLRS1fNWEtbng2Z0ZNamxOMGdmWm5jeGNR?oc=5"
   },
   {
    "id": "39bd1000029c",
@@ -42469,120 +42591,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 18:13",
    "url": "https://www.hankyung.com/article/2026120749421"
-  },
-  {
-   "id": "9b2c91196247",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "올해 관세 체납자 258명…78%가 100억 이상 미납",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:13",
-   "url": "https://www.hankyung.com/article/2026120748861"
-  },
-  {
-   "id": "4e3d201ac47b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)롤링스톤 - [첨부정정]주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 18:12",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000460"
-  },
-  {
-   "id": "ff5217686ff7",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 아기 흑비양의 첫 나들이",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 18:12",
-   "url": "https://www.hankyung.com/article/2026120748871"
-  },
-  {
-   "id": "e899868da7b6",
-   "cat": "경제",
-   "tags": [],
-   "title": "1만m 상공서 오사카 맛집 예약하고 유튜브 재생",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:12",
-   "url": "https://www.hankyung.com/article/2026120749441"
-  },
-  {
-   "id": "9c066db2c041",
-   "cat": "경제",
-   "tags": [],
-   "title": "아가방컴퍼니, 발행주식 28% 소각 결정…호실적 겹치며 주가 '껑충'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:12",
-   "url": "https://www.hankyung.com/article/202612074853i"
-  },
-  {
-   "id": "4ab58a71404f",
-   "cat": "국제",
-   "tags": [],
-   "title": "네타냐후 19년 집권 막내린다…이스라엘, 새 정부 구성",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-07 18:11",
-   "url": "https://www.hankyung.com/article/2026120749381"
-  },
-  {
-   "id": "7be25df25974",
-   "cat": "IT",
-   "tags": [],
-   "title": "이페이와 에어파즈, 동남아시아 내 중국 항공사 인벤토리 확대 및 국경 간 정산 간소화 위해 파트너십 체결",
-   "desc": "[지디넷코리아]인도네시아 자카르타 및 베이징 2026년 12월 7일 /PRNewswire/ -- 이페이(YeePay)가 동남아시아 여행객이 예약할 수 있는 중국 항공사 노선을 확대하고 항공권 구매에 따른 국경 간 대…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 18:10",
-   "url": "https://zdnet.co.kr/view/?no=20261207181003"
-  },
-  {
-   "id": "6999c5a9181e",
-   "cat": "국제",
-   "tags": [],
-   "title": "[포토] “바다를 지키면 세상을 구한다”",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-07 18:10",
-   "url": "https://www.hankyung.com/article/2026120749361"
-  },
-  {
-   "id": "ce7bd23b39f5",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"美증시, 이익 급증에 적정 주가 가늠 어려워\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 18:10",
-   "url": "https://www.hankyung.com/article/2026120749641"
-  },
-  {
-   "id": "2fd8d52102d5",
-   "cat": "국제",
-   "tags": [],
-   "title": "日 우정그룹, 우편 줄자 아파트 분양시장 기웃",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-07 18:09",
-   "url": "https://www.hankyung.com/article/2026120749341"
-  },
-  {
-   "id": "5fdc82d3925a",
-   "cat": "증권",
-   "tags": [],
-   "title": "GS건설, 실적개선 기대감…\"AIDC가 새 성장동력\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 18:09",
-   "url": "https://www.hankyung.com/article/2026120749631"
   }
  ]
 }
