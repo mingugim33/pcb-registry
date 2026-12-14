@@ -1,7 +1,91 @@
 {
  "month": "2026-12",
- "count": 8069,
+ "count": 8084,
  "items": [
+  {
+   "id": "187505d59209",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하이비젼시스템 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 17:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000438"
+  },
+  {
+   "id": "811dd3b94d8f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)버넥트 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 17:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900987"
+  },
+  {
+   "id": "5c9c290d6cf5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KD - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 17:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000390"
+  },
+  {
+   "id": "426e006fa026",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑스페릭스 - [기재정정]타법인주식및출자증권처분결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 17:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901045"
+  },
+  {
+   "id": "f0ba91b8ced6",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "K-보안주 질주...안랩 시총 첫 3조원, 엔키화이트햇 공모가 4배 돌파",
+   "desc": "'해킹 쓰나미' 공포에 K-보안주가 질주하고 있다.안랩이 사상 처음으로 시가총액 3조원을 돌파했다. 지난 11일 코스닥 시장에 입성한 엔키화이트햇은 이틀만에 공모가 4배로 급등했다. 14일 안랩 주가는 전 거래일보다…",
+   "src": "디일렉",
+   "date": "2026-12-14 17:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66815"
+  },
+  {
+   "id": "28ff4550405d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한울반도체 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 17:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901042"
+  },
+  {
+   "id": "1865c37d0db0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)페니트리움바이오 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 17:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901011"
+  },
   {
    "id": "f6ca91994cda",
    "cat": "IT",
@@ -11,6 +95,56 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 17:00",
    "url": "https://zdnet.co.kr/view/?no=20261214163912"
+  },
+  {
+   "id": "d9ec1f1de19c",
+   "cat": "일반",
+   "tags": [],
+   "title": "풍선 609개 달린 작은 집이 '두둥실'… 애니메이션 '업' 현실로",
+   "desc": "수백개의 알록달록한 풍선을 매단 집이 하늘 위로 두둥실 떠오르는 픽사 애니메이션 '업'(Up)의 한 장면이 현실에서 재현됐다. 13일(현지시간) 영국 가디언에 따르면 지난 11일 오전 미국 캘리포니아주 리버사이드 카…",
+   "src": "전자신문",
+   "date": "2026-12-14 17:00",
+   "url": "https://www.etnews.com/20261214000458"
+  },
+  {
+   "id": "0e9a033bedb5",
+   "cat": "일반",
+   "tags": [],
+   "title": "적도 인근서 이례적 '사이클론' 발생… 동아시아는 12월에 30도 '이상고온'",
+   "desc": "인도양에서 기상 관측 역사상 이례적인 열대성 사이클론이 발생한 가운데 중국과 일본, 대만 등 동아시아에서는 한겨울에 봄과 여름을 방불케 하는 영상의 날씨가 이어지는 등 전 세계적으로 이상기후가 나타나고 있다. 11일…",
+   "src": "전자신문",
+   "date": "2026-12-14 17:00",
+   "url": "https://www.etnews.com/20261214000369"
+  },
+  {
+   "id": "0faf489667d2",
+   "cat": "일반",
+   "tags": [],
+   "title": "1400만명 개인정보 털린 호주 대형마트…“엿새간 1500억 매출 날렸다”",
+   "desc": "호주 최대 슈퍼마켓 업체 울워스가 크리스마스 쇼핑 시즌을 앞두고 잇따라 발생한 해킹 사태로 엿새 동안 1500억원이 넘는 매출 피해를 입은 것으로 집계됐다. 14일(현지시간) 로이터통신에 따르면 울워스는 이날 호주증…",
+   "src": "전자신문",
+   "date": "2026-12-14 17:00",
+   "url": "https://www.etnews.com/20261214000352"
+  },
+  {
+   "id": "3071f9595b18",
+   "cat": "업무",
+   "tags": [],
+   "title": "中, AR용 풀컬러 마이크로LED 경량화·소형화 속도…“韓 속도 차 커”",
+   "desc": "차세대 디스플레이 격전지로 꼽히는 증강현실(AR) 안경용 마이크로 발광다이오드(LED) 시장에서 중국 업체들이 풀컬러 광학엔진을 소형화·경량화한 제품을 선보이며 상용화를 주도하고 있다. 14일 업계에 따르면 중국 썬…",
+   "src": "전자신문",
+   "date": "2026-12-14 17:00",
+   "url": "https://www.etnews.com/20261214000311"
+  },
+  {
+   "id": "2f3754aef2ce",
+   "cat": "일반",
+   "tags": [],
+   "title": "[2026 우수 정보보호 기술 성과]정부가 인정한 보안기술, 금융·제조·공공으로 확산",
+   "desc": "정부가 우수성을 인정한 국내 보안기술이 금융·제조·공공 등 다양한 산업 분야로 확산하고 있다. 사이버 위협에 대응하기 위해 개발한 기술이 산업 현장에 적용되면서 국내 보안기업의 사업 영역도 넓어지고 있다. 과학기술정…",
+   "src": "전자신문",
+   "date": "2026-12-14 17:00",
+   "url": "https://www.etnews.com/20261214000190"
   },
   {
    "id": "e1fe01a06313",
@@ -23,6 +157,16 @@
    "src": "DART 공시",
    "date": "2026-12-14 16:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000395"
+  },
+  {
+   "id": "dec53cee1129",
+   "cat": "일반",
+   "tags": [],
+   "title": "국힘, 한준호 임명 강행에 홍익표 청문회 보이콧…“국회 청문권 무력화”",
+   "desc": "국민의힘이 14일 이재명 대통령의 한준호 행정안전부 장관 임명 강행에 반발해 홍익표 통일부 장관 후보자 인사청문회 보이콧을 선언했다. 국회 외교통일위원회 야당 간사인 김대식 의원을 비롯한 국민의힘 소속 외통위원들은…",
+   "src": "전자신문",
+   "date": "2026-12-14 16:59",
+   "url": "https://www.etnews.com/20261214000480"
   },
   {
    "id": "c3afb4cafbc2",
@@ -1786,6 +1930,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 14:48",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhTnlxUzRhZ1QxNzRrWnVnNEJXaVhwanpnMUh2UDVXWGhUVWlYYlN1aVJ6NTVRY0pBRTdqYVFBVmxYOUc4ZDhDSTdUbW5ZUnBPVExTaW5YODl3YkJPUFBod1N4Zw?oc=5"
+  },
+  {
+   "id": "50fa36c975c4",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 투자 지연 현실화…금주 실적·기술규제 향방이 관건 [글로벌 레이더] - 에너지경제신문",
+   "desc": "AI 투자 지연 현실화…금주 실적·기술규제 향방이 관건 [글로벌 레이더] 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 14:48",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fVmJBVEdxVW44ZU5mRlE2elFORjJWNHpFWGFNaG1CZjZSN0xaX25jcnRISUFLUEtXOU9DdG5lUjREVGsyUzRZVWxjU1FHcEIxellhdk1nSHhMUWc?oc=5"
   },
   {
    "id": "7618f6ff4c15",
@@ -6346,6 +6500,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-13 22:08",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PNDNFUXVyVFl5RVRyNXlFVDFQaDVrZmplYTNKbHZTTVh4LVhuVHY2NGpTdl9qS0dtZmYzYnR4MlBNdktPWVNadk5kMDVqaF9wY1lBdVoxLXpWczc3ZnVjSA?oc=5"
+  },
+  {
+   "id": "1e19baf7fce1",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 獨 ASML 협력사 수출통제 대상서 제외 - 헤럴드경제 미주판",
+   "desc": "中, 獨 ASML 협력사 수출통제 대상서 제외 헤럴드경제 미주판",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 22:08",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Ta3RhV0oxT1Z0cHpLcUIyMUlmcFpmZjZVSGFuVGFvYUJQRTdCZVJHTVo5M082dS1KbXNSbEJtc1pRWllBam1KRUlNb25EdzNCSVFlWmtHYTM5dw?oc=5"
   },
   {
    "id": "e68b20275607",
