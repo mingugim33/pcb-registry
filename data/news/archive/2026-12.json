@@ -1,7 +1,130 @@
 {
  "month": "2026-12",
- "count": 8052,
+ "count": 8069,
  "items": [
+  {
+   "id": "f6ca91994cda",
+   "cat": "IT",
+   "tags": [],
+   "title": "콘진원, ‘2026 코리아 인디게임 쇼케이스’서 20개 팀 성과 공개",
+   "desc": "[지디넷코리아]한국콘텐츠진흥원(이하 콘진원)이 인디게임 개발팀 20곳의 작품을 국내외 퍼블리셔와 투자사, 일반 이용자에게 선보였다.콘진원은 문화체육관광부와 경기 성남시 그래비티 조선 서울 판교에서 ‘2026 코리아…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 17:00",
+   "url": "https://zdnet.co.kr/view/?no=20261214163912"
+  },
+  {
+   "id": "e1fe01a06313",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한화인베에이아이디씨제2호일반사모부동산투자회사 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000395"
+  },
+  {
+   "id": "c3afb4cafbc2",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)중앙첨단소재 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900870"
+  },
+  {
+   "id": "7875ad482e9e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한국주강 - 투자유의안내 (관리종목지정 우려 예고)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800976"
+  },
+  {
+   "id": "0f2431fac1d5",
+   "cat": "IT",
+   "tags": [],
+   "title": "슈퍼센트, AI 숏드라마 시장 진출…크리에이터에 초기 순수익 100% 배분",
+   "desc": "[지디넷코리아]슈퍼센트가 모바일 게임 시장에서 축적한 데이터 분석과 글로벌 퍼블리싱 역량을 바탕으로 인공지능(AI) 숏드라마 시장에 진출한다. 콘텐츠 제작부터 유통, 수익화까지 지원하며 AI 엔터테인먼트 플랫폼으로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:50",
+   "url": "https://zdnet.co.kr/view/?no=20261214164643"
+  },
+  {
+   "id": "38b1bdf41d9c",
+   "cat": "IT",
+   "tags": [],
+   "title": "에픽게임즈, ‘언리얼 엔진 5.9’ 출시…AI 에이전트 활용 확대",
+   "desc": "[지디넷코리아]에픽게임즈가 게임 개발자가 에디터 안에서 AI 에이전트를 활용해 반복 작업을 자동화할 수 있도록 ‘언리얼 엔진’의 제작 기능을 확대했다.에픽게임즈는 AI 에이전트 연동과 파이썬 API를 확장하고 애니메…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:50",
+   "url": "https://zdnet.co.kr/view/?no=20261214163738"
+  },
+  {
+   "id": "315341fce044",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대우건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800962"
+  },
+  {
+   "id": "5877eb52ff47",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)동일기연 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000375"
+  },
+  {
+   "id": "e5748fd57023",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)원일티엔아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 16:46",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900970"
+  },
+  {
+   "id": "8d16463024bf",
+   "cat": "IT",
+   "tags": [],
+   "title": "[최경진 未來法道] FDE, AI 전방에 선 전문가",
+   "desc": "[지디넷코리아]2천여 년 전 이야기다. 한나라 선제가 서북 변방의 강족(羌族) 반란을 다스릴 방책을 물었다. 일흔을 넘긴 노장 조충국은 이렇게 답했다. \"백 번 듣는 것이 한 번 보는 것만 못합니다(百聞不如一見).…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:45",
+   "url": "https://zdnet.co.kr/view/?no=20261214164536"
+  },
+  {
+   "id": "b141d404acb5",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국만화영상진흥원, ‘2026 만화·웹툰 문화유산 아카이브 컨퍼런스’ 개최",
+   "desc": "[지디넷코리아]한국만화영상진흥원이 만화·웹툰을 미래 세대에 전할 문화유산으로 보고 디지털 자료를 체계적으로 수집·보존하고 공공에서 활용하는 방안을 논의했다.한국만화영상진흥원은 '2026 만화·웹툰 문화유산 아카이브…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:45",
+   "url": "https://zdnet.co.kr/view/?no=20261214162159"
+  },
   {
    "id": "f5e02c99c29e",
    "cat": "공시",
@@ -39,6 +162,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900934"
   },
   {
+   "id": "9f2d24fb9a08",
+   "cat": "IT",
+   "tags": [],
+   "title": "박윤영 KT \"AI가 국민 일상으로 먼저 찾아간다\"",
+   "desc": "[지디넷코리아]박윤영 KT 대표가 15일 출시를 앞둔 ‘모두의 AI’ 서비스 이음큐브를 두고 “KT 컨소시엄의 ‘이음큐브’는 국민이 AI를 찾아가는 것이 아니라 AI가 국민의 익숙한 일상으로 먼저 찾아간다”고 밝혔다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:40",
+   "url": "https://zdnet.co.kr/view/?no=20261214163659"
+  },
+  {
+   "id": "0c27bfdc0340",
+   "cat": "IT",
+   "tags": [],
+   "title": "국립무형유산원, ‘시공을 머금은 한지’ 특별전 개최",
+   "desc": "[지디넷코리아]국립무형유산원이 한지 제작 문화의 유네스코 인류무형유산 등재를 기념해 전주에서 특별전을 연다. 장인이 한지를 뜰 때 쓴 도구부터 한지로 만든 생활용품과 현대미술 작품까지 100여 점을 선보인다.국가유산…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:40",
+   "url": "https://zdnet.co.kr/view/?no=20261214161618"
+  },
+  {
    "id": "94e11b4bc700",
    "cat": "공시",
    "tags": [
@@ -51,6 +194,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900901"
   },
   {
+   "id": "6f6ef40fada4",
+   "cat": "IT",
+   "tags": [],
+   "title": "콘텐츠 창작부터 금융·코딩까지…카카오그룹, 미래세대 교육 기회 넓힌다",
+   "desc": "[지디넷코리아]카카오그룹이 각 계열사의 사업 전문성을 활용한 교육 지원에 나서고 있다. 웹툰·웹소설 작가를 꿈꾸는 예비 창작자부터 금융 지식이 필요한 아동·청소년, 실무 개발 경험을 쌓고 싶은 비수도권 대학생까지 다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:37",
+   "url": "https://zdnet.co.kr/view/?no=20261214150515"
+  },
+  {
    "id": "3344cfd8f24e",
    "cat": "국제",
    "tags": [],
@@ -59,6 +212,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 16:36",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wMnlOWGZmRk5sSGw3Z2ZvTEdhTHhzQ3dDRUdZOS1peXNEbmR0c0ZYN0dwc2htdDJVX084Vm5md21UdXc5bld2UGExOGlaM2M2ZV9RdA?oc=5"
+  },
+  {
+   "id": "7d136438c5c0",
+   "cat": "IT",
+   "tags": [],
+   "title": "라인게임즈, 카카오게임즈에 270억원 규모 제3자배정 유상증자",
+   "desc": "[지디넷코리아]라인게임즈가 카카오게임즈를 대상으로 약 270억원 규모의 유상증자를 단행한다. 확보한 자금은 PC·콘솔 신작 개발에 투입하고, 카카오게임즈와 글로벌 퍼블리싱 협력을 추진한다.라인게임즈는 14일 이사회를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:36",
+   "url": "https://zdnet.co.kr/view/?no=20261214163603"
+  },
+  {
+   "id": "d65e45f5115b",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨, ‘메이플스토리 글로벌 개발 콘테스트’ 수상작 7개 발표",
+   "desc": "[지디넷코리아]넥슨이 ‘메이플스토리 월드’를 통해 전 세계 15개 지역에서 출품된 400여 작품 가운데 최종 수상작 7개를 선정했다.넥슨은 ‘메이플스토리 월드 크리에이터즈 네트워킹 데이 2026’에서 ‘메이플스토리…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 16:32",
+   "url": "https://zdnet.co.kr/view/?no=20261214163244"
   },
   {
    "id": "b21d688188ef",
@@ -5713,6 +5886,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-14 06:55",
    "url": "https://www.hankyung.com/article/2026121471587"
+  },
+  {
+   "id": "764705f1b0d7",
+   "cat": "국제",
+   "tags": [],
+   "title": "시진핑, G20 참석차 美 마이애미 도착…15일 트럼프와 만찬 - 직썰",
+   "desc": "시진핑, G20 참석차 美 마이애미 도착…15일 트럼프와 만찬 직썰",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 06:53",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxTDNZb2F5Nlhha3U4YW03WDZmc253NmNLOU5qZzVUbGRMSUlVMHdBUWVIdEY5UVJkNnZaQmlqSjIyOUJFcjZySEtTVV9CV2NGVEg3bzFuZXBZbXhnSy0zdXFkX1ZJei1u0gFsQVVfeXFMTlE5TDZ0WUVMeGdGXzN2cW84aVB6dE9oWTI0dTR2dHhpNEtBNFZ3ZGh3eHNaanhQdEdNNXJ1MU0yTWJDR1FEbV9ROS1fcjMzemFLOWJNclZ1aWxXa0hfSDE1VU1weUhUOGtfeGQw?oc=5"
   },
   {
    "id": "58a97737d77f",
