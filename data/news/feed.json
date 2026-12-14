@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-15 03:15",
+ "updated": "2026-12-15 03:30",
  "count": 4000,
  "items": [
+  {
+   "id": "1c593e029861",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[G20 정상회의] 트럼프 \"관세\" vs 시진핑 \"개방\"…보호무역·자유무역 대조 - 뉴스핌",
+   "desc": "[G20 정상회의] 트럼프 \"관세\" vs 시진핑 \"개방\"…보호무역·자유무역 대조 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 03:15",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMXF5OHU2bkVWVzk4Z011RlotRmlOUlpqMlFnNktQY2k1RkFFbkhYaktvVWg4YzNLellPLUxqOTgtWVRzRGZ5TG1nRzJ5SHBleDBaRVVCTEYwU0Zw?oc=5"
+  },
   {
    "id": "b6ba7f107918",
    "cat": "업무",
@@ -37,6 +49,20 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 02:00",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1dOYk8tQjUzZk9IYnVDZUlwT0ZKWjVtZEE1NTBqZkFBVU5IODNCYjNpQWVaaHZWbHFFODJycDVUYmtwRGlSTzJUSXBuRzRKWkNFOTFRdVNkQ0FhaWFuWWl5alRtTWdqTkNjbnQ0OGdCT3FDS2l2eERsNDdVQlJ5SEtn?oc=5"
+  },
+  {
+   "id": "abfa5fea79b8",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "[SDG 8] 中 희토류 수출 통제에 가격 100배 폭등…트럼프·시진핑 정상회담 긴장 고조 - SDG뉴스",
+   "desc": "[SDG 8] 中 희토류 수출 통제에 가격 100배 폭등…트럼프·시진핑 정상회담 긴장 고조 SDG뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 01:45",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oVk9xU0ZMMEdoTUFwTld4azZOemtCYzd1cW44Zml4UnZOczVTaUVxQ1dRZ2lyc2tIeU9GWFhESks5SFRxT3I5UEdLQkVzTmNURWgteFFoVzlJN3ZhM2pyLU5qQ1p4cm_SAWtBVV95cUxNOTdCc1ZhcFREaW1UMGUtWUtNXzZPSFJFcktUMTl6Xy1iWFNkLUd0REdqcHVZR3JUcVJhaXFDSmxYTXpkNENGZlM1YThXMDdQQjRwN1ZadVJZdktVZC1udUxYLXlSMFN5WGctOA?oc=5"
   },
   {
    "id": "f0acd5981ced",
@@ -42590,28 +42616,6 @@
    "src": "DART 공시",
    "date": "2026-12-08 15:58",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000245"
-  },
-  {
-   "id": "07e40de2c825",
-   "cat": "증권",
-   "tags": [],
-   "title": "[단독] 정부, 장기투자 활성화 고삐…금융투자 세제 개편 착수",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-08 15:58",
-   "url": "https://www.hankyung.com/article/202612086901i"
-  },
-  {
-   "id": "90bb5a9e3ced",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)세나테크놀로지 - 주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-08 15:57",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000241"
   }
  ]
 }
