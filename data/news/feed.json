@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-14 13:00",
+ "updated": "2026-12-14 13:15",
  "count": 4000,
  "items": [
+  {
+   "id": "b1e2c0358800",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[글로벌 리스크 예측] 알루미늄 50% 관세 유지 48%…하루 새 4%p 밀렸다 - 코인리더스",
+   "desc": "[글로벌 리스크 예측] 알루미늄 50% 관세 유지 48%…하루 새 4%p 밀렸다 코인리더스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 13:04",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9odFlzWTY3cjF4NUNIcG96ME90UUZRdF80YVNmZTZrcTN3V3k3SGFXemowbVhzMnE1M0RVdjJwQWlhSmIzSFJpZzNn?oc=5"
+  },
+  {
+   "id": "d47058d91ec2",
+   "cat": "증권",
+   "tags": [],
+   "title": "투자의 맛과 멋, 그리고 가격 (AHP분석) [조윤남의 사이클투자]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-14 13:02",
+   "url": "https://www.hankyung.com/article/202612098761i"
+  },
+  {
+   "id": "c0a883ed9d50",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 관세압박 지속…“통상 리스크 상시화 전제로 대응체계 갖춰야” - IT비즈뉴스",
+   "desc": "트럼프 관세압박 지속…“통상 리스크 상시화 전제로 대응체계 갖춰야” IT비즈뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 13:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHcHBYRmNhaEdDRUlDeF9XaUhOSTE2S3hNNEhoYUxNSVluUGQ1U1U1UGJSeDV0T0w2NWdJRFpCdmY1SnJDd05TUURxRE9NdDQtYWhHNndFczMydUJPY0hMaDRzMnFlNEVzVnhwcQ?oc=5"
+  },
   {
    "id": "2540ac1283bf",
    "cat": "IT",
@@ -111,6 +145,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 12:09",
    "url": "https://zdnet.co.kr/view/?no=20261214120905"
+  },
+  {
+   "id": "4183ba31a420",
+   "cat": "사회",
+   "tags": [],
+   "title": "'언론사 단전·단수' 이상민 징역 9년…'12·3 내란' 첫 유죄 [종합]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 12:08",
+   "url": "https://www.hankyung.com/article/2026121482887"
   },
   {
    "id": "e0f5eabc8a1a",
@@ -260,7 +304,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "국제유가 급락에 날개 단 항공주...대한항공 7%·제주항공 11% 급등",
+   "title": "국제유가 급락에 날개 단 항공주…대한항공 7%·제주항공 11% 급등",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-14 11:50",
@@ -3274,6 +3318,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 01:00",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHZidF92VlNfck1NX0c4bHMxSEN0YmZyOVJ0WDI4UUtNZUQ3anF5MEEtdmd5bVpucmtaZUl0d0hzcDRHcVMzQ2t3bzB5UEN1ZEtqZnRKR0ZXbU5wV2JvU2FuNXp2bkFjN2FGTGszRE11SzNyR0l6bDFTUlNhS1poNUFB?oc=5"
+  },
+  {
+   "id": "883f00a970a1",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 바이두, 엔비디아 수출통제 칩 6144개 사용 정황 - 초이스스탁US",
+   "desc": "中 바이두, 엔비디아 수출통제 칩 6144개 사용 정황 초이스스탁US",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 01:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13UXluRGJoaHo4VWs2ak9CbVdja0gtRWFMeEpENDJ3UzNpaGlCWllKem56dFBaOTJPalJOMUdRRWRDNU14dlRwakFrTjQtS19CdkxmWnRYVlRFVFFOUTZlZFRyUEY2Mkk?oc=5"
   },
   {
    "id": "97c27b7cdda0",
@@ -42549,56 +42605,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 19:35",
    "url": "https://www.hankyung.com/article/2026120750767"
-  },
-  {
-   "id": "7607f98327b6",
-   "cat": "사회",
-   "tags": [],
-   "title": "국수본, LG엔솔 '사이버 공격' 내사 착수",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 18:59",
-   "url": "https://www.hankyung.com/article/2026120750577"
-  },
-  {
-   "id": "99c29ed438b2",
-   "cat": "IT",
-   "tags": [],
-   "title": "손 떨려도 혼자 립스틱 바른다…로레알, 뷰티테크 기기 '합타' 국내 첫 공개",
-   "desc": "[지디넷코리아]로레알코리아가 손과 팔의 움직임에 제약이 있는 사람도 타인의 도움 없이 화장할 수 있도록 돕는 뷰티테크 기기 '합타(HAPTA)'를 국내에 처음 공개했다. 인공지능(AI)과 정밀 센서 기술을 활용해 신…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 18:52",
-   "url": "https://zdnet.co.kr/view/?no=20261207183405"
-  },
-  {
-   "id": "dbbabd291ea3",
-   "cat": "사회",
-   "tags": [],
-   "title": "SM, 숙소 무단 침입 사생팬 고소…\"법적 책임 물을 것\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 18:50",
-   "url": "https://www.hankyung.com/article/2026120750527"
-  },
-  {
-   "id": "d36bc87c0bd6",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 18:46",
-   "url": "https://www.hankyung.com/article/2026120750467"
-  },
-  {
-   "id": "9036a2e1afe7",
-   "cat": "경제",
-   "tags": [],
-   "title": "이부진, 대통령 만나 \"어려운 목표…120% 성장세 놀라워\" [영상]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:45",
-   "url": "https://www.hankyung.com/article/202612075016H"
   }
  ]
 }
