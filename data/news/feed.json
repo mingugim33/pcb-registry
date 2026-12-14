@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-14 15:30",
+ "updated": "2026-12-14 15:45",
  "count": 4000,
  "items": [
+  {
+   "id": "b649fc215ebc",
+   "cat": "업무",
+   "tags": [],
+   "title": "한국어판까지...AI 공격도구 '아르텍스 아류' 1000여개 활개",
+   "desc": "인공지능(AI) 자율 침투 도구 '아르텍스(ARTEX)'의 파생 도구가 1000개 이상으로 늘어난 것으로 나타났다. 지원 언어도 당초 중국어만 가능했으나, 최근엔 한국어, 영어, 일본어 등으로 늘어났다.지난 9월 말…",
+   "src": "디일렉",
+   "date": "2026-12-14 15:34",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66811"
+  },
+  {
+   "id": "47a4add12604",
+   "cat": "업무",
+   "tags": [],
+   "title": "아바코, 아바텍·중국 업체서 MLCC 장비 수주",
+   "desc": "아바코가 국내외 적층세라믹커패시터(MLCC) 업체로부터 생산장비를 잇달아 수주했다.아바코는 14일 아바텍의 MLCC 생산라인 증설에 필요한 적층기와 성형기, 인쇄기, 도포기, 절단기 등을 수주했다고 밝혔다. 중국 A…",
+   "src": "디일렉",
+   "date": "2026-12-14 15:33",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66810"
+  },
+  {
+   "id": "1d128c8e2c57",
+   "cat": "업무",
+   "tags": [],
+   "title": "피지티, SK온 배터리 겨냥 리튬염 '2배' 증설",
+   "desc": "국내 정밀화학 소재업체 피지티(PGT)가 군산 리튬염 공장의 생산능력을 두 배로 늘린다. 미국의 배터리 공급망 규제로 비중국산(Non-China) 리튬염 수요가 증가하고 있다. 기존 공장에 이어 증설분까지 주문을 확…",
+   "src": "디일렉",
+   "date": "2026-12-14 15:32",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66809"
+  },
+  {
+   "id": "8cdef0870cfe",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "SK하이닉스, 美독점 이온주입 장비 국산화 추진…협력사 中의존도가 변수",
+   "desc": "SK하이닉스가 미국 어플라이드머티어리얼즈와 엑셀리스가 주도하는 반도체 이온주입 장비 국산화를 추진한다. 국내 장비 업체 나인벨과 손잡고 이르면 2028년 양산라인에 국산 장비를 들이는 것이 목표다.다만 국산화 협력사…",
+   "src": "디일렉",
+   "date": "2026-12-14 15:32",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66777"
+  },
+  {
+   "id": "c7c8ccc6562f",
+   "cat": "업무",
+   "tags": [],
+   "title": "배민·쿠팡이츠 성장하는데…공공배달앱 이용자 줄줄이 이탈",
+   "desc": "국내 배달 애플리케이션(앱) 시장에서 배달의민족과 쿠팡이츠의 양강 구도가 굳어지고 있다. 요기요도 최근 반등하는 가운데 공공배달앱 이용자는 큰 폭으로 감소했다. 주요 민간 배달앱이 멤버십과 서비스 확대를 통해 경쟁력…",
+   "src": "전자신문",
+   "date": "2026-12-14 15:30",
+   "url": "https://www.etnews.com/20261214000321"
+  },
   {
    "id": "31bbd5e5f770",
    "cat": "공시",
@@ -13,6 +65,16 @@
    "src": "DART 공시",
    "date": "2026-12-14 15:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000260"
+  },
+  {
+   "id": "4f6feadb81c5",
+   "cat": "일반",
+   "tags": [],
+   "title": "로저스 쿠팡 대표, 정보 유출 사태 1년 만에 정부와 대면…협력 의지 강조",
+   "desc": "해롤드 로저스 쿠팡 임시대표가 정보 유출 사태 이후 1년 만에 정부 공식 석상에 등장했다. 정보 유출 사태가 외교 갈등으로까지 확산한 가운데 정부와의 관계 개선을 위한 행보라는 해석이 나온다. 14일 업계에 따르면…",
+   "src": "전자신문",
+   "date": "2026-12-14 15:25",
+   "url": "https://www.etnews.com/20261214000395"
   },
   {
    "id": "dc46b1a6284c",
@@ -37,6 +99,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900680"
   },
   {
+   "id": "f999bd716f59",
+   "cat": "일반",
+   "tags": [],
+   "title": "SPRi “AI 활용 높지만 성과 전환 미흡…SW 생산·수익모델 바꿔야”",
+   "desc": "소프트웨어(SW) 기업의 인공지능(AI) 에이전트 활용이 확산했지만 이를 매출 성과로 연결하는 데에는 한계가 있다는 진단이 나왔다. AI로 개발비를 줄이더라도 토큰과 검증·통제 비용이 새 원가로 편입되는 만큼 생산체…",
+   "src": "전자신문",
+   "date": "2026-12-14 15:24",
+   "url": "https://www.etnews.com/20261214000393"
+  },
+  {
    "id": "6d90c014363b",
    "cat": "경제",
    "tags": [],
@@ -45,6 +117,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-14 15:20",
    "url": "https://www.hankyung.com/article/202612147793g"
+  },
+  {
+   "id": "ef703658dcc9",
+   "cat": "일반",
+   "tags": [],
+   "title": "이상민 징역 9년 확정…12·3 비상계엄 741일 만에 첫 내란 유죄 확정",
+   "desc": "12·3 비상계엄 당시 특정 언론사에 대한 단전·단수를 지시하는 등 내란에 가담한 혐의로 기소된 이상민 전 행정안전부 장관에게 징역 9년이 확정됐다. 비상계엄과 관련해 내란 혐의로 기소된 피고인 가운데 유죄가 확정된…",
+   "src": "전자신문",
+   "date": "2026-12-14 15:20",
+   "url": "https://www.etnews.com/20261214000389"
   },
   {
    "id": "d8a56fff0796",
@@ -1017,6 +1099,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 14:00",
    "url": "https://zdnet.co.kr/view/?no=20261214115024"
+  },
+  {
+   "id": "ebc49bc83603",
+   "cat": "일반",
+   "tags": [],
+   "title": "피클·닷츠·뮤즈 이어 '모두의 AI' 출격…에이전트 경쟁 점화",
+   "desc": "정부가 전 국민에게 무료로 제공하는 인공지능(AI) 에이전트 서비스 '모두의 AI'를 14일 공개했다. 생활 속 편리한 접근성과 공공서비스 연결 등 편의성을 강점으로 내세웠다. 피클을 비롯해 오픈AI '닷츠', 앤트…",
+   "src": "전자신문",
+   "date": "2026-12-14 14:00",
+   "url": "https://www.etnews.com/20261214000290"
   },
   {
    "id": "23b65dd915e4",
@@ -42498,106 +42590,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-08 08:11",
    "url": "https://www.hankyung.com/article/202612085476i"
-  },
-  {
-   "id": "08463035ee2b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "“중국 기업, 중국-엔비디아 비공개 합의 활용해 미국 수출규제 우회” - KBS 뉴스",
-   "desc": "“중국 기업, 중국-엔비디아 비공개 합의 활용해 미국 수출규제 우회” KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 08:10",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TUUEyNGNrRmtjSjlBNFVjQ1RQMEs5VVFSTmdxTFd2OUVjWXJKWTZKWG5YQ2xzLUx5Y0hKR0RvQ3RLbmtERmw4enhlcGJaS1lsSnlFRzdud0xDajg?oc=5"
-  },
-  {
-   "id": "1ae339f4e9a2",
-   "cat": "업무",
-   "tags": [],
-   "title": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
-   "desc": "이스트소프트가 설치형 AI 에이전트 ‘알비서’의 베타 버전을 이달 14일 출시한다. 이스트소프트는 지난 8월 정부의 ‘모두의 AI’ 사업 참여를 통해 알비서를 공개한 바 있다.이스트소프트에 따르면 알비서에 기존 사용…",
-   "src": "디일렉",
-   "date": "2026-12-08 08:08",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66469"
-  },
-  {
-   "id": "3da44afe1d7b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[글로벌 리스크 예측] 알루미늄 관세 ‘40~50%’ 확률 56%…합의설에도 하루 7%p 뛰었다 - 코인리더스",
-   "desc": "[글로벌 리스크 예측] 알루미늄 관세 ‘40~50%’ 확률 56%…합의설에도 하루 7%p 뛰었다 코인리더스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 08:05",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LQ0NjUnBHdnhKQVA1YTctM3ZucGVMQUMwTm1BTmJ4Z3dPS3pRaUFFZnI1NFBTRGIzWmZCRGpYNTdXWVpmQlR0dHBB?oc=5"
-  },
-  {
-   "id": "98205f8f2107",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"현대위아, 내년 열관리·로봇 사업 부각…목표주가↑\"-다올",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-08 08:05",
-   "url": "https://www.hankyung.com/article/2026120854836"
-  },
-  {
-   "id": "4633e75d2a95",
-   "cat": "경제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[밤 사이 해외뉴스] 테슬라·스페이스X 3조6000억달러 초대형 합병 무산…테슬라 장중 10%대 급락 이유",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 08:01",
-   "url": "https://www.hankyung.com/article/202612085437i"
-  },
-  {
-   "id": "22e2fdd8e4c5",
-   "cat": "일반",
-   "tags": [],
-   "title": "LG에너지솔루션, 사이버 공격 피해 복구…글로벌 생산시설 10곳 가동 재개",
-   "desc": "사이버 공격으로 글로벌 생산시설 가동을 중단한 LG에너지솔루션이 전체 15곳 가운데 10곳의 시스템 복구를 마치고 생산을 재개했다. LG에너지솔루션에 따르면 7일 오후 3시 미국 생산시설 7곳이 가동을 재개한 데 이…",
-   "src": "전자신문",
-   "date": "2026-12-08 08:01",
-   "url": "https://www.etnews.com/20261208000011"
-  },
-  {
-   "id": "f3f140699f40",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"메모리 재고 10일치도 안 남았다\"…반도체 겨울론 잠재운 전망",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-08 07:58",
-   "url": "https://www.hankyung.com/article/2026120854206"
-  },
-  {
-   "id": "88ab98731485",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"中기업, 中정부-엔비디아 비공개합의 활용해 美수출규제 우회\" - 연합뉴스",
-   "desc": "\"中기업, 中정부-엔비디아 비공개합의 활용해 美수출규제 우회\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 07:57",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zNXEzem1sc0luT1hGcV8tVUh0Nm1XLW1HQ2hjd0xtWkpvdF9ieXhSRF80amswMzdmaUpmcXpheDdRSnZVQlZyODZKRnNLM0J1WXdOVU1hTG5vY0HSAWBBVV95cUxNWXNtaGVuMC1zZE50UktRei0xZEhRLXVVb1N5NndrMjBmdzQ4SmhmMU1zbUoyYWhQRFRsMWtnblhYM3RDQmx5UHhoeXVUbkIwOF9hXzJUUEw2aVhBS2cxUzI?oc=5"
-  },
-  {
-   "id": "75d7174b73df",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"中기업, 中정부-엔비디아 비공개합의 활용해 美수출규제 우회\" - 연합뉴스",
-   "desc": "\"中기업, 中정부-엔비디아 비공개합의 활용해 美수출규제 우회\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 07:57",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Zc21oZW4wLXNkTnRSS1F6LTFkSFEtdVVvU3k2d2syMGZ3NDhKaGYxTXNtSjJhaFBEVGwxa2duWFgzdENCbHlQeGh5dVRuQjA4X2FfMlRQTDZpWEFLZzFTMtIBYEFVX3lxTE1Zc21oZW4wLXNkTnRSS1F6LTFkSFEtdVVvU3k2d2syMGZ3NDhKaGYxTXNtSjJhaFBEVGwxa2duWFgzdENCbHlQeGh5dVRuQjA4X2FfMlRQTDZpWEFLZzFTMg?oc=5"
   }
  ]
 }
