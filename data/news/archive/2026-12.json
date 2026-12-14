@@ -1,7 +1,84 @@
 {
  "month": "2026-12",
- "count": 7813,
+ "count": 7825,
  "items": [
+  {
+   "id": "ce76d41af1ac",
+   "cat": "IT",
+   "tags": [],
+   "title": "'모두의 AI' 15일 출시…전화·카톡·TV로 국산 AI 쓴다",
+   "desc": "[지디넷코리아]국민 누구나 전화와 문자, 카카오톡, TV 등 익숙한 방식으로 국산 인공지능(AI)을 이용하는 '모두의 AI' 서비스가 15일 오전 10시 출시된다.과학기술정보통신부는 14일 서울 광진구 파이팩토리에서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 14:00",
+   "url": "https://zdnet.co.kr/view/?no=20261214093006"
+  },
+  {
+   "id": "23b65dd915e4",
+   "cat": "IT",
+   "tags": [],
+   "title": "행안부, 공공데이터 품질인증 64개 기관 선정…AI 활용 기반 강화",
+   "desc": "[지디넷코리아]정부가 인공지능(AI) 활용 기반을 강화하기 위해 공공데이터 품질관리에 속도를 낸다.공공기관의 데이터 품질과 관리 체계를 평가하고 AI 학습 및 서비스 개발 등에 활용할 수 있는 고품질 공공데이터 개방…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 13:59",
+   "url": "https://zdnet.co.kr/view/?no=20261214135908"
+  },
+  {
+   "id": "a2438c7774ed",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "엔비디아 B300 서버, 중국서 웃돈…美 수출 규제에 암시장가 폭등 - 디지털투데이",
+   "desc": "엔비디아 B300 서버, 중국서 웃돈…美 수출 규제에 암시장가 폭등 디지털투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 13:51",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qN1lhQTA3SDlwTElHWG9uUmhRNGJKNTRaV0xqdXlwTjUxWDlPT3U0T0JRNHVlMnZkWm1aa2VnREVpUnJJQ1NoZjNuTTNjOE9pbnV0R2xrOFlOZk9PVFMwUjBhOFlNcnUzVlY5TlZXN1k4Zzg?oc=5"
+  },
+  {
+   "id": "4d61e7574cca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HDC - 투자판단관련주요경영사항 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 13:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800392"
+  },
+  {
+   "id": "0a3c794849d4",
+   "cat": "업무",
+   "tags": [],
+   "title": "'광속' AI 데이터센터 시대 성큼…1.6TbE 표준 승인",
+   "desc": "전기전자공학자협회 표준화기구(IEEE SA)가 1.6테라비트 이더넷(1.6TbE)으로 불리는 'IEEE P802.3dj' 표준을 최종 승인했다. IEEE P802.3dj 표준 승인은 AI 데이터센터의 성능 병목 원인…",
+   "src": "디일렉",
+   "date": "2026-12-14 13:47",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66791"
+  },
+  {
+   "id": "724cb30d2703",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한섬 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 13:46",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800338"
+  },
+  {
+   "id": "aef9621d76a7",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울중앙지법 부장판사회의, 의결 정족수 미달로 폐회",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 13:45",
+   "url": "https://www.hankyung.com/article/2026121484167"
+  },
   {
    "id": "5e33943f8c44",
    "cat": "공시",
@@ -85,6 +162,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900316"
   },
   {
+   "id": "79f19a61018a",
+   "cat": "사회",
+   "tags": [],
+   "title": "폐기된 줄 알았던 '리트 만점자' 고대 수능 시험지 남아있었다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 13:27",
+   "url": "https://www.hankyung.com/article/2026121483697"
+  },
+  {
    "id": "18fb35a598a8",
    "cat": "IT",
    "tags": [],
@@ -105,6 +192,26 @@
    "url": "https://www.etnews.com/20261214000275"
   },
   {
+   "id": "f8f4b36be94f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울중앙지법 부장판사들, '탄핵 대응' 두 번째 회의 시작",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 13:20",
+   "url": "https://www.hankyung.com/article/2026121483647"
+  },
+  {
+   "id": "34fbe8e499e4",
+   "cat": "사회",
+   "tags": [],
+   "title": "인천 '최충락 흉기난동' 피해 19세 여성, 두 달째 의식불명",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 13:18",
+   "url": "https://www.hankyung.com/article/2026121483497"
+  },
+  {
    "id": "cc1201d6d926",
    "cat": "일반",
    "tags": [],
@@ -113,6 +220,26 @@
    "src": "전자신문",
    "date": "2026-12-14 13:09",
    "url": "https://www.etnews.com/20261214000261"
+  },
+  {
+   "id": "f77929105f08",
+   "cat": "사회",
+   "tags": [],
+   "title": "'언론사 단전·단수' 이상민 징역 9년 확정…내란재판 중 첫 결론",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 13:06",
+   "url": "https://www.hankyung.com/article/202612148251i"
+  },
+  {
+   "id": "637d120eda95",
+   "cat": "사회",
+   "tags": [],
+   "title": "대구지법 판사들, 조희대에 힘 보탰다…\"대법원장 탄핵 유감\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 13:05",
+   "url": "https://www.hankyung.com/article/2026121483307"
   },
   {
    "id": "b1e2c0358800",
