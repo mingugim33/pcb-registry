@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-15 08:15",
+ "updated": "2026-12-15 08:25",
  "count": 4000,
  "items": [
+  {
+   "id": "a3ccab4493dd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 '관세' vs 시진핑 '자유무역' 정상회담 앞서 미중 신경전 - 뉴스핌",
+   "desc": "트럼프 '관세' vs 시진핑 '자유무역' 정상회담 앞서 미중 신경전 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 08:20",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TaGR5X3FGRWs4YnU5X2U2dzljM2VpWHBPbE9xbWJjSjlPazdyamY4X19iS2Jpa1V0UUhfY1B5V2kwS1NOX3R1ZF9UelZFRVp2dWRzMHRtTUtNLVVv?oc=5"
+  },
   {
    "id": "32465019e662",
    "cat": "공시",
@@ -15,6 +27,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000003"
   },
   {
+   "id": "87e0d98e5065",
+   "cat": "증권",
+   "tags": [],
+   "title": "[오늘의 증권가 콜] AI·로봇 확장 기대에 노타, 에스엘 목표주가 날아",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 08:13",
+   "url": "https://www.hankyung.com/article/202612159871i"
+  },
+  {
    "id": "9c054bb87ec9",
    "cat": "IT",
    "tags": [],
@@ -23,6 +45,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-15 08:11",
    "url": "https://www.hankyung.com/article/202612159881i"
+  },
+  {
+   "id": "cf99209bca2c",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마켓라이브]12월 15일 증시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 08:11",
+   "url": "https://www.hankyung.com/article/202612159863i"
   },
   {
    "id": "107a2566e26a",
@@ -37,6 +69,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ucUo5NTNQQTNiWTEzM0RmckI2cDZueVp1NlhGeHAyWXczNEtSNnloVTZtUF9QNGF3ZUQ2Vzd3RG9EQWZOYUVheTFGbTM3cXRsMWhDUUptWHgzMHFGOU9EZjZ1MHZELW8?oc=5"
   },
   {
+   "id": "97bd6713715d",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"노타, '모두의 AI' 이후 수주 기대감 전망…목표가↑\"-NH",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 08:06",
+   "url": "https://www.hankyung.com/article/2026121598166"
+  },
+  {
    "id": "aa8610f7397e",
    "cat": "사회",
    "tags": [],
@@ -45,6 +87,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 08:05",
    "url": "https://www.hankyung.com/article/2026121598367"
+  },
+  {
+   "id": "386d745f60f5",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"JYP엔터, 저연차 라인업 성장 확인 필요\"-LS",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 08:05",
+   "url": "https://www.hankyung.com/article/2026121598786"
   },
   {
    "id": "04db86940790",
@@ -57,6 +109,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 08:03",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OSzBtZlJySXg5SjNGNmNaVEZURlVqa3hta0t5UGRBY0Y1bEtYbEpDYUdCSldHN3VZLWl0YUo1eXdRX0w1Si1ZX3lwNkktdlpvS3lUa19xb1Q4RlE?oc=5"
+  },
+  {
+   "id": "5b6b242b9548",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"BTS 월드투어 수익 비욘세 제쳤다\"…엔터株 '제2의 전성기'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 08:03",
+   "url": "https://www.hankyung.com/article/2026121598416"
+  },
+  {
+   "id": "98e4aa0ada9c",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"시장 살리는 것도, 붕괴시키는 것도 '이것'\"… 베테랑 애널의 전망 [프리미엄9 투자스쿨]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 08:00",
+   "url": "https://www.hankyung.com/article/202612114922i"
   },
   {
    "id": "f56695d9a9c6",
@@ -117,6 +189,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261215075314"
   },
   {
+   "id": "abe30e539ce4",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"롯데쇼핑, 4분기 영업익 기대치 크게 밑돌 것…목표가↓\"-하나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 07:52",
+   "url": "https://www.hankyung.com/article/2026121598156"
+  },
+  {
+   "id": "1255f3cb48a4",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼성SDS, AI발 보안우려 산업 전반 확대…목표가↑\"-하나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 07:51",
+   "url": "https://www.hankyung.com/article/2026121598026"
+  },
+  {
+   "id": "72b1ef980cf4",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"스튜디오드래곤, 수익성 중심 체질개선 긍정적\"-삼성",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 07:44",
+   "url": "https://www.hankyung.com/article/2026121598056"
+  },
+  {
    "id": "9096b967485b",
    "cat": "사회",
    "tags": [],
@@ -125,6 +227,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 07:42",
    "url": "https://www.hankyung.com/article/202612159771H"
+  },
+  {
+   "id": "b0552245090d",
+   "cat": "증권",
+   "tags": [],
+   "title": "“반도체 조정, 기회지만…변동성 더 커질 것” SOXL 운용사 CEO의 경고",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 07:30",
+   "url": "https://www.hankyung.com/article/202612148912i"
   },
   {
    "id": "7a2baef79ac1",
@@ -363,10 +475,8 @@
   {
    "id": "6ec8903c7f29",
    "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "석 달 만에 반토막 났던 주가…갑자기 21% 폭등한 이유 [종목+]",
+   "tags": [],
+   "title": "주가 반토막에 개미들 속 탔는데…하루 만에 21% 뛴 주식 [종목+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-15 06:30",
@@ -376,7 +486,7 @@
    "id": "e1d08f0b2b1c",
    "cat": "증권",
    "tags": [],
-   "title": "\"삼성이 19조나 줬다고?\"…LG전자, 덩달아 재평가 받는 이유 [분석+]",
+   "title": "삼성전자가 19조 통 크게 질렀는데…정작 LG전자에 쏠린 눈 [분석+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-15 06:30",
@@ -6655,6 +6765,18 @@
    "src": "DART 공시",
    "date": "2026-12-14 13:48",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800392"
+  },
+  {
+   "id": "6b57032eecff",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 獨소재업체 수출통제 명단서 제외…EU와 '제재 맞교환' 관측 - 뉴스1",
+   "desc": "中, 獨소재업체 수출통제 명단서 제외…EU와 '제재 맞교환' 관측 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 13:48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oQTNZNmRuR09NWEc2VGtrSFlxUnJFTGZ6S0RWaDZJQ1FMc3RzeXlrUGFoNlZLM0VzVHRFS1lqd1hsTkhnVUxSNHNLMWVYZTkxbU1jVXoyOFBzR25oQ1E?oc=5"
   },
   {
    "id": "0a3c794849d4",
@@ -42571,132 +42693,6 @@
    "src": "DART 공시",
    "date": "2026-12-08 17:18",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000308"
-  },
-  {
-   "id": "6fa566aa6824",
-   "cat": "사회",
-   "tags": [],
-   "title": "강남구, 어린이집 회계 실무교육",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 17:18",
-   "url": "https://www.hankyung.com/article/2026120873091"
-  },
-  {
-   "id": "9d3eeece16a9",
-   "cat": "사회",
-   "tags": [],
-   "title": "10년간 '아시아 최고' 지킨 인천공항",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 17:18",
-   "url": "https://www.hankyung.com/article/2026120873071"
-  },
-  {
-   "id": "7a861fff010e",
-   "cat": "사회",
-   "tags": [],
-   "title": "경기국제공항 건설 탄력받나",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 17:18",
-   "url": "https://www.hankyung.com/article/2026120873061"
-  },
-  {
-   "id": "0345fdb4fdf4",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)시선AI - [기재정정]자기전환사채매도결정 (4회차)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-08 17:17",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208900600"
-  },
-  {
-   "id": "b39c7e0f03e1",
-   "cat": "사회",
-   "tags": [],
-   "title": "대구가 키운 유니콘들, 글로벌 AX 이끈다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 17:17",
-   "url": "https://www.hankyung.com/article/2026120873161"
-  },
-  {
-   "id": "bf0de9995f07",
-   "cat": "사회",
-   "tags": [],
-   "title": "경남청년미래센터 개소, 고립 청년들에 손 내민다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 17:17",
-   "url": "https://www.hankyung.com/article/2026120873141"
-  },
-  {
-   "id": "6d9203a33403",
-   "cat": "경제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "공정위 제재 코앞…OK금융 손보 인수 '안갯속'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 17:16",
-   "url": "https://www.hankyung.com/article/2026120872941"
-  },
-  {
-   "id": "314f2ccd7741",
-   "cat": "사회",
-   "tags": [],
-   "title": "실타래처럼 얽힌 인간과 기술…부산 '공생 직조' 展",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 17:16",
-   "url": "https://www.hankyung.com/article/2026120873171"
-  },
-  {
-   "id": "1d3c0206eb4f",
-   "cat": "사회",
-   "tags": [],
-   "title": "울산, 산업현장 로봇 실증사업 첫발",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 17:16",
-   "url": "https://www.hankyung.com/article/2026120873131"
-  },
-  {
-   "id": "27b9f25712ec",
-   "cat": "IT",
-   "tags": [],
-   "title": "과기정통부, 디지털 이노페스타 개최…AI·ICT 기업 투자 연계",
-   "desc": "[지디넷코리아]과학기술정보통신부가 8일 서울 드림플러스 강남에서 ‘2026 디지털 이노페스타’를 열고 AI·ICT 기업과 국내외 투자자를 연결하는 자리를 마련했다. 정보통신산업 발전에 기여한 개인과 단체에는 부총리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 17:15",
-   "url": "https://zdnet.co.kr/view/?no=20261208171535"
-  },
-  {
-   "id": "2fa00cad9305",
-   "cat": "경제",
-   "tags": [],
-   "title": "11월 중기대출 6조 급증…4년 만에 최대폭 증가",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 17:15",
-   "url": "https://www.hankyung.com/article/2026120873001"
-  },
-  {
-   "id": "5bb4aa7d3702",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)GS건설 - 투자판단관련주요경영사항",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-08 17:14",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208800661"
   }
  ]
 }
