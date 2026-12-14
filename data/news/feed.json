@@ -1,7 +1,83 @@
 {
- "updated": "2026-12-14 11:30",
+ "updated": "2026-12-14 11:45",
  "count": 4000,
  "items": [
+  {
+   "id": "ffa9c1c06c09",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한국미래소재 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 11:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000151"
+  },
+  {
+   "id": "0defce02bc67",
+   "cat": "일반",
+   "tags": [],
+   "title": "아역배우 흡연에 욕설까지…'호평과 혹평' 19금 '천천히 강렬하게' 수위 어떻길래",
+   "desc": "송혜교와 공유가 주연을 맡은 넷플릭스 오리지널 시리즈 '천천히 강렬하게'가 공개 직후 시청 순위 1위에 올랐지만, 아역 배우들의 흡연과 욕설 연기를 둘러싼 논란도 확산하고 있다. 작품의 시대적 배경을 살린 표현이라는…",
+   "src": "전자신문",
+   "date": "2026-12-14 11:23",
+   "url": "https://www.etnews.com/20261214000213"
+  },
+  {
+   "id": "ec7f3df0ed73",
+   "cat": "일반",
+   "tags": [],
+   "title": "“가자지구, 마운자로 입고되자마자 매진”…전쟁 스트레스, 미용으로 푸나",
+   "desc": "전쟁의 상흔이 여전히 남아 있는 팔레스타인 가자지구에서 비만치료제와 미용 시술 열풍이 불고 있다. 식량난과 영양실조에 시달리는 주민들의 모습이 국제사회를 통해 알려진 것과는 대조적인 현상이다. 13일(현지시간) 미국…",
+   "src": "전자신문",
+   "date": "2026-12-14 11:19",
+   "url": "https://www.etnews.com/20261214000210"
+  },
+  {
+   "id": "3b42fe311c0b",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '언론사 단전·단수' 이상민 전 행안장관 징역 9년 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 11:19",
+   "url": "https://www.hankyung.com/article/2026121481717"
+  },
+  {
+   "id": "5c5f37bc5f8c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)보락 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 11:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000142"
+  },
+  {
+   "id": "ede82d5db86e",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 대법원 \"이상민, 尹에게서 단전·단수 문건 받아 직접 지시\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 11:18",
+   "url": "https://www.hankyung.com/article/2026121481647"
+  },
+  {
+   "id": "e7edf28ded9c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KCC건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 11:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900205"
+  },
   {
    "id": "7aa77b600efc",
    "cat": "IT",
@@ -55,6 +131,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 11:14",
    "url": "https://zdnet.co.kr/view/?no=20261214110411"
+  },
+  {
+   "id": "d71bad3158c7",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 대법 \"이상민 국헌문란 목적 있어…내란 중요임무 종사\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 11:12",
+   "url": "https://www.hankyung.com/article/2026121481357"
+  },
+  {
+   "id": "1564abb103fc",
+   "cat": "일반",
+   "tags": [],
+   "title": "MS 애저, 글로벌 스토리지 장애…국내 리전도 영향권",
+   "desc": "마이크로소프트(MS)의 클라우드 서비스 '애저'가 세계 여러 지역에서 장애를 일으켰다. 국내 서울·부산 리전의 주요 서비스에도 장애 경고가 표시됐다. MS는 장애 영향을 받은 가상머신(VM)의 약 80%를 복구했으며…",
+   "src": "전자신문",
+   "date": "2026-12-14 11:05",
+   "url": "https://www.etnews.com/20261214000194"
   },
   {
    "id": "70f7fccfdd96",
@@ -359,6 +455,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 10:34",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HUjJhd09EN044YVBwXzB4bUNBWjlMNjF3NnZjSUstZ2Q3RTNWYldIdmx4ZnlRaVRSRXhUYXVPSER4ZUNnckF0cE1qa3BxalI1ZExzdXRVXzItUmxmUE56bFVUYVdqcU9EQzd2Vw?oc=5"
+  },
+  {
+   "id": "a5b0b22e9584",
+   "cat": "연예",
+   "tags": [],
+   "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-14 10:34",
+   "url": "https://www.hankyung.com/article/202612147881H"
   },
   {
    "id": "dbebef7e1181",
@@ -1112,6 +1218,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 09:35",
    "url": "https://zdnet.co.kr/view/?no=20261214093531"
+  },
+  {
+   "id": "707ed8ef8011",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 공산품에 관세 '0%'…베트남, G20서 무역협정 체결 예정 - 미래경제",
+   "desc": "美 공산품에 관세 '0%'…베트남, G20서 무역협정 체결 예정 미래경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 09:35",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnX1g4NHpFNGs1NU5HTVJvbTVqalpoN0l5djVsYWh6M1ZVUkdxbG92bkR6a1o2SXVCNXpYNEMxRWNIdWtham9KNnM4Z1pqMU1RekJ2OGhxVVNudnBBbVJlUG0zWXViZW0tSXkw?oc=5"
   },
   {
    "id": "db440c8e85f7",
@@ -3902,6 +4020,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 16:06",
    "url": "https://zdnet.co.kr/view/?no=20261213160641"
+  },
+  {
+   "id": "1150268007e9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "포스코·현대제철, 美 열연강판 관세 전망 역전…원가 관리 관건 - 토요경제",
+   "desc": "포스코·현대제철, 美 열연강판 관세 전망 역전…원가 관리 관건 토요경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-13 16:02",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Rc2YzYlp6SVJ4WktHZ1hYa19UNVN1QVdSZW5xZWt6dVQ3OUM5QzFSQlF0Y20zMTMxMTRwb2E2VWE5c1lMRmh2RE01Y1JBT2RzUUpLWWljYVM1RHZUQVoxatIBb0FVX3lxTE13eUx2dXA4Nmh0dmpTbTk4NVZYaW9zdkdtMlotaE41bFJselFNQy1fZV9vZExrcE92N3pfcDFUUXM4NWhGQmdVTGVEa0lIZ1o5Q1pZMENyeHRmSUphaTlaaHh0cUhobW1xZDNQUFFlYw?oc=5"
   },
   {
    "id": "2467438e1067",
@@ -42453,132 +42583,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-07 18:09",
    "url": "https://www.hankyung.com/article/2026120749631"
-  },
-  {
-   "id": "b089493392e4",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"전기차 폐배터리 쏟아진다\"…美·中, 회수망 구축에 사활",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:09",
-   "url": "https://www.hankyung.com/article/2026120749331"
-  },
-  {
-   "id": "594a1e0f4032",
-   "cat": "업무",
-   "tags": [],
-   "title": "한경협 \"내년 성장률 3.9%, 반도체 빼면 1.6%에 그쳐\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:08",
-   "url": "https://www.hankyung.com/article/2026120749281"
-  },
-  {
-   "id": "19332ae1ea45",
-   "cat": "경제",
-   "tags": [],
-   "title": "10명 중 9명은 원전 찬성…\"근데 우리 동네엔 안 돼요\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:08",
-   "url": "https://www.hankyung.com/article/2026120749301"
-  },
-  {
-   "id": "cd64eab93565",
-   "cat": "국제",
-   "tags": [],
-   "title": "가자戰서 아들 잃은 군인 출신 '안보 매파'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-07 18:08",
-   "url": "https://www.hankyung.com/article/2026120749371"
-  },
-  {
-   "id": "807ac44c401c",
-   "cat": "국제",
-   "tags": [],
-   "title": "AI시대 승자 '베테랑', 美서 구인 18% 급증",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-07 18:08",
-   "url": "https://www.hankyung.com/article/2026120749351"
-  },
-  {
-   "id": "e60fb380e462",
-   "cat": "증권",
-   "tags": [],
-   "title": "금값 반등…\"가상자산 못 믿겠다\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-07 18:08",
-   "url": "https://www.hankyung.com/article/2026120749621"
-  },
-  {
-   "id": "1ebdcd60b76f",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"주52시간 근로시간 도입…제조업 매출 14% 줄었다\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:07",
-   "url": "https://www.hankyung.com/article/2026120749311"
-  },
-  {
-   "id": "70acd177b46f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)파미셀 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 18:07",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207800921"
-  },
-  {
-   "id": "89f06db5a21f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)성호전자 - [첨부추가]주요사항보고서(회사합병결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 18:07",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261201000336"
-  },
-  {
-   "id": "755edcd3e50f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)성호전자 - [첨부추가]주요사항보고서(회사합병결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 18:07",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261201000338"
-  },
-  {
-   "id": "35e837c516a4",
-   "cat": "경제",
-   "tags": [],
-   "title": "노후 대비하려고 꼬박꼬박 돈 넣었는데…연금보험 가입자 '분통'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:04",
-   "url": "https://www.hankyung.com/article/2026120749561"
-  },
-  {
-   "id": "165842955869",
-   "cat": "경제",
-   "tags": [],
-   "title": "지주 임원·부행장도 인사태풍…10명 중 7명 올해 임기 만료",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-07 18:03",
-   "url": "https://www.hankyung.com/article/2026120749551"
   }
  ]
 }
