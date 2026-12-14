@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-14 21:15",
+ "updated": "2026-12-14 21:30",
  "count": 4000,
  "items": [
+  {
+   "id": "75827beecce9",
+   "cat": "IT",
+   "tags": [],
+   "title": "안랩 이명수 팀장, AI 위협 분석 공로 KISA 원장상 수상",
+   "desc": "[지디넷코리아]AI-네이티브 보안 플랫폼 기업 안랩(대표 강석균)은 이명수 ASEC A-FIRST팀 팀장이 11일 서울 여의도 국회의원회관에서 열린 ‘제17회 시큐어코리아(SecureKorea) 2026 컨퍼런스’에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 21:27",
+   "url": "https://zdnet.co.kr/view/?no=20261214212739"
+  },
+  {
+   "id": "125e06911042",
+   "cat": "업무",
+   "tags": [],
+   "title": "스패로우, 'GITEX GLOBAL 2026' 참가…중동·아프리카 사업 확대 박차",
+   "desc": "[지디넷코리아]애플리케이션 보안 전문 기업 스패로우(대표 장일수)가 8~11일 아랍에미리트 두바이에서 열린 ‘GITEX GLOBAL 2026(자이텍스 글로벌 2026)’에 참가했다.이번 행사에서 스패로우는 소프트웨어…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 21:18",
+   "url": "https://zdnet.co.kr/view/?no=20261214211858"
+  },
+  {
+   "id": "b43acb39ea74",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] 수능 끝난 고3, 집 계약서 읽을 줄 알까요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 수능이 끝난 고3 학생들, 막상 졸업하면 바로 집 계약서와 알바 계약서를 마주하게 되는데요. 정부가 2026년 12월 11일, 수능 뒤 고3에게 생활법률을 가르치겠다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 21:18",
+   "url": "https://zdnet.co.kr/view/?no=20261214092915"
+  },
+  {
+   "id": "0a76bcee8e51",
+   "cat": "IT",
+   "tags": [],
+   "title": "오디오 파워 앰프 아키텍처의 돌파구: 구딕스, 차세대 중전력 디지털 오디오 파워 앰프 공개",
+   "desc": "[지디넷코리아]선전, 중국, 2026년 12월 14일 /PRNewswire/ -- AI 기기와 스마트 오디오 제품이 계속 진화하는 가운데, 오디오 파워 앰프 설계자의 핵심 과제는 효율을 높이고 시스템 비용을 최적화하…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 21:10",
+   "url": "https://zdnet.co.kr/view/?no=20261214211002"
+  },
   {
    "id": "212968d53d0d",
    "cat": "업무",
@@ -117,6 +157,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-14 20:17",
    "url": "https://www.hankyung.com/article/2026121495307"
+  },
+  {
+   "id": "7c7616003104",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "투자자들은 스틸 다이내믹스(STLD)와 미국 철강 관세 문제에 어떻게 반응하고 있는가 - Simply Wall St",
+   "desc": "투자자들은 스틸 다이내믹스(STLD)와 미국 철강 관세 문제에 어떻게 반응하고 있는가 Simply Wall St",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 20:14",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQkJRcGllZlJ6ZU93R2wycWN0YXJkUm9CT2dzR0dOMlAyNGZMS2kwUU44X2dpRXdNZHU1RFNVVW5tdGx4WnVZSGlWX3o2dFFMQ3lIZDdZZGR5Tm93UFoybGxwc1dQVFgtSjlHUktEVE5taHZMNVVMeUM2WkJybGNRelpENzgtbWlDbFRjdmJFWDV1VWFzanNDd9IBngFBVV95cUxPMV9Bb2xfOUd3UzNoZkV3bHhpbjFxdE9nblV1ZThPYWVXS0tBcWtiNFAyUG1USC1wYzU3c3NoWUotSzVqdWYzZE8xREpvNnVwUkNnamNBZjdLX3diQjcwS1dFZ28wbWt5LUoweDJfS3VkRXdSd1E1ZHJrQWNGRjgtNVp1bFBqdkdteTM3TjVCYmZhNm13Vklzd2hLcUtLUQ?oc=5"
   },
   {
    "id": "1e3c856bd824",
@@ -42534,58 +42586,6 @@
    "src": "전자신문",
    "date": "2026-12-08 15:30",
    "url": "https://www.etnews.com/20261208000322"
-  },
-  {
-   "id": "bc0c49dc9b06",
-   "cat": "IT",
-   "tags": [],
-   "title": "[기고] AI 에이전트 전환기, 기업 성패는 현장 엔지니어에 달렸다",
-   "desc": "[지디넷코리아]AI 에이전트 발전은 기술 엔지니어의 역할을 축소하는 것이 아닌 엔지니어가 창출하는 가치의 변화를 이끈다.이를 가장 잘 보여주는 사례가 바로 전방 배치 엔지니어(Forward Deployed Engin…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 15:29",
-   "url": "https://zdnet.co.kr/view/?no=20261208152624"
-  },
-  {
-   "id": "1f23b6f5f18d",
-   "cat": "IT",
-   "tags": [],
-   "title": "디어유, 뉴욕 맨해튼에 ‘버블하우스 뉴욕’ 개관",
-   "desc": "[지디넷코리아]디어유가 지난 4일(현지시간) 미국 뉴욕 맨해튼 유니언 스퀘어에 상설 복합문화공간 '버블하우스 뉴욕'을 공식 개관, 글로벌 아티스트 스트레이 키즈와 개관 행사를 마쳤다. 앱 '버블'에서 이어온 아티스트…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 15:29",
-   "url": "https://zdnet.co.kr/view/?no=20261208152030"
-  },
-  {
-   "id": "4ae6178e6c0c",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "“핵심 기술 확보하려 中과 비공개 합의”…엔비디아 이면 약속, 수출통제 논란 재점화 - 메트로신문",
-   "desc": "“핵심 기술 확보하려 中과 비공개 합의”…엔비디아 이면 약속, 수출통제 논란 재점화 메트로신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 15:29",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WWW0yZmxxa1BoSUxHN1V1WkFKeUxhMlRiU1pvMDZmLXBBOWZ1eWxob3JjeFJXb1FFMWU4RmV4bzNQRGJVbWpmajVpWDZlTVA2RlpEdldtdTNvaEZFWFdaUg?oc=5"
-  },
-  {
-   "id": "3a1d8bb02020",
-   "cat": "업무",
-   "tags": [],
-   "title": "[단독]현대차 공급망 파고드는 삼성…휴머노이드 부품사 쟁탈전",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 15:28",
-   "url": "https://www.hankyung.com/article/202612086908i"
-  },
-  {
-   "id": "0bbd83de8224",
-   "cat": "IT",
-   "tags": [],
-   "title": "타던 차 팔고 월 구독료 낮춘다…쏘카, 장기 차량 구독 사업 강화",
-   "desc": "[지디넷코리아]쏘카가 고객이 기존에 보유한 차량을 매각하고 해당 금액만큼 장기 차량 구독료를 낮출 수 있는 서비스를 선보인다. 차량 처분부터 구독까지 연계해 자동차 소유 고객을 구독 서비스로 유입시키고 본업인 카셰어…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 15:27",
-   "url": "https://zdnet.co.kr/view/?no=20261208152615"
   }
  ]
 }
