@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-14 12:45",
+ "updated": "2026-12-14 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "2540ac1283bf",
+   "cat": "IT",
+   "tags": [],
+   "title": "클라비, 전북교육청 AI 교육플랫폼 구축 사업 수주…19만명 지원",
+   "desc": "[지디넷코리아]클라비가 전북 지역 교원과 학생 19만여 명의 수업·학습을 지원하는 인공지능(AI) 교육플랫폼 구축에 나선다.맞춤형 AI 에이전트 개발부터 클라우드 인프라 구축·운영까지 맡아 교육 현장 AI 전환(AX…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 12:54",
+   "url": "https://zdnet.co.kr/view/?no=20261214125416"
+  },
+  {
+   "id": "2ba542dc9f07",
+   "cat": "IT",
+   "tags": [],
+   "title": "행안부, 인천청사에 스마트워크센터 개소…전국 19번째",
+   "desc": "[지디넷코리아]정부가 인천과 서울 서남권 지역 공무원 및 공공기관 종사자의 업무 편의성을 높이기 위해 스마트워크센터를 확대한다.독립형 업무공간을 마련하고 운영시스템에 클라우드 서비스를 도입해 안정적인 디지털 업무환경…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 12:49",
+   "url": "https://zdnet.co.kr/view/?no=20261214124843"
+  },
+  {
+   "id": "1d36afc61807",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 독일과 정상회담 뒤 ‘ASML 협력사’ 수출통제 대상서 제외 - KBS 뉴스",
+   "desc": "중국, 독일과 정상회담 뒤 ‘ASML 협력사’ 수출통제 대상서 제외 KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 12:38",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oWFE3SWpZeWptbFNhZWVXTG9DWjRmanNfUkFfMXJwLVdHRmJzampEZVhyVEtDQnRNVEpmTDQ3WTFwU01RRVMyczFMVjZ6ZS1ZaHBJWHdBNFpOdkk?oc=5"
+  },
   {
    "id": "a28c278547e7",
    "cat": "업무",
@@ -13,6 +45,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 12:34",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMV94S2MtV21tenhEdl9VWmVxMDg4djRPSHJUSnFsQ3dwek5ISnNWWjl0U3VvcjhBNmVmTjRqRGhwYVhfdm9pZkFMelJrT3FIZkpub3k4X1pKWmRmcmdyQVp3R2JwU2ltcXAwMnJjeC1ocUVuLWNld0lETVoyUnJPX1c3S19lWFNPMHM5NjB1S0NGNE9oQkpwZnRqaDBPMEZRNUZzeTQ4SXA4SndEV2MzQzVJcnkwajZaZEJqclpVZEo?oc=5"
+  },
+  {
+   "id": "007a163c5b29",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, 우수 아시아 태평양 반도체 기업 2년 연속 선정",
+   "desc": "SK하이닉스는 지난 10일(현지시간) 미국 캘리포니아주 산타클라라에서 세계반도체연맹(GSA:Global Semiconductor Alliance)이 개최한 'GSA 어워즈 2026'에서 우수 아시아 태평양 반도체 기…",
+   "src": "디일렉",
+   "date": "2026-12-14 12:32",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66754"
+  },
+  {
+   "id": "868b8d4fb09e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "ASML 공급망 독일 기업, 중국 수출통제에서 풀려 - 재경일보",
+   "desc": "ASML 공급망 독일 기업, 중국 수출통제에서 풀려 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 12:32",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yLUVVUU4yaHdaX0d2b2RvbGhDYzUwTlRlX1N0a3NPZDU5LVdPcnNVd3BZcGdCa0hROS1ySUlHSVRvTm15YjVLbUZfSQ?oc=5"
   },
   {
    "id": "265735ec36ec",
@@ -42545,58 +42599,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-07 18:45",
    "url": "https://www.hankyung.com/article/202612075016H"
-  },
-  {
-   "id": "358e9b567d06",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 서울중앙지법 부장판사들, 회의 다시 열고 추가 논의키로",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 18:41",
-   "url": "https://www.hankyung.com/article/2026120750507"
-  },
-  {
-   "id": "8ab1c3d79bb5",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 서울중앙지법 부장판사들도 \"재판 독립 흔드는 부당 탄핵 반대\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-07 18:40",
-   "url": "https://www.hankyung.com/article/2026120750497"
-  },
-  {
-   "id": "c8ec6a86e847",
-   "cat": "국제",
-   "tags": [],
-   "title": "1년에 딱 4일만 열린다…'2600만원' 결혼식장 어디길래",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-07 18:37",
-   "url": "https://www.hankyung.com/article/2026120750327"
-  },
-  {
-   "id": "9dbe505aec95",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)육일씨엔에쓰 - [기재정정]주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-07 18:35",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261207000461"
-  },
-  {
-   "id": "ef8c3aafa300",
-   "cat": "IT",
-   "tags": [],
-   "title": "김용하 넥슨게임즈 \"인력 이탈로 블루아카이브 서비스 악영향\"...디나미스원 논란 심경 밝혀",
-   "desc": "[지디넷코리아]넥슨게임즈가 최근 디나미스 원과 관련한 포렌식 내용과 함께 강경한 입장을 밝힌 가운데, 블루아카이브 총괄을 맡고있는 김용하 넥슨게임즈 IO본부장이 추가 심경을 밝혔다.김 본부장은 7일 \"오랫동안 함께…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-07 18:32",
-   "url": "https://zdnet.co.kr/view/?no=20261207181821"
   }
  ]
 }
