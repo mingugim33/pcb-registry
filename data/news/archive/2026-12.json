@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 8233,
+ "count": 8246,
  "items": [
+  {
+   "id": "8675221f577d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[베트남 주간 이슈] 美 관세 리스크 끝물? ‘20% 방어’ 기대감…95조 북남고속철·LNG·메트로 등 대형 인프라에 한국 기업 속속 합류 - 인사이드비나",
+   "desc": "[베트남 주간 이슈] 美 관세 리스크 끝물? ‘20% 방어’ 기대감…95조 북남고속철·LNG·메트로 등 대형 인프라에 한국 기업 속속 합류 인사이드비나",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 18:58",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzWUp5elE3c0E1SDFFQXk5eUNkVnkxaW9XLWpndFh2NmtvZnRtMXVSeEhhZ0V5LVZVeGFqcEVXeWFtMjVRcS1pTk00TGxlNkZzN3BFTkJ2MXhrdzg2UURrRW0zUXJBWWFwZHZHbg?oc=5"
+  },
   {
    "id": "595e94a1b000",
    "cat": "공시",
@@ -13,6 +25,46 @@
    "src": "DART 공시",
    "date": "2026-12-14 18:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901232"
+  },
+  {
+   "id": "9a36b3f6892a",
+   "cat": "국제",
+   "tags": [],
+   "title": "빅뱅 노래에 칼군무 추는 로봇…도쿄 객석서 터진 탄성",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 18:38",
+   "url": "https://www.hankyung.com/article/2026121492961"
+  },
+  {
+   "id": "e1170204f829",
+   "cat": "IT",
+   "tags": [],
+   "title": "체크포인트, 가트너 매직쿼드런트 이메일 보안 3년 연속 리더 선정",
+   "desc": "[지디넷코리아]글로벌 사이버 보안기업 체크포인트 소프트웨어 테크놀로지스(Check Point Software Technologies Ltd., NASDAQ: CHKP)는 ‘2026 가트너 매직 쿼드런트 이메일 보안…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 18:36",
+   "url": "https://zdnet.co.kr/view/?no=20261214183614"
+  },
+  {
+   "id": "a40ca4487e1b",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨 'FC 온라인', 글로벌 대회 'FC 프로 올스타' 한국 대표 3인 출전",
+   "desc": "[지디넷코리아]넥슨이 FC 온라인 글로벌 이스포츠 대회에 한국 대표 선수 3명을 출전시킨다. 한국과 중국, 태국, 베트남 리그를 대표하는 선수들이 초대 챔피언 자리를 놓고 경쟁한다.넥슨코리아(공동대표 강대현·김정욱)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 18:36",
+   "url": "https://zdnet.co.kr/view/?no=20261214171106"
+  },
+  {
+   "id": "e05902709fb0",
+   "cat": "IT",
+   "tags": [],
+   "title": "정신아 카카오 \"사업자 노력, 성과로 이어지도록 진정한 동반자 될 것\"",
+   "desc": "[지디넷코리아]카카오가 자사 비즈니스 서비스를 활용하는 사업자들의 노력이 성과로 이어질 수 있도록 ‘진정한 동반자’가 되겠다고 약속했다. 사업자의 목소리를 가까이서 듣고, 이전보다 나은 방법을 발견할 수 있도록 계속…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 18:35",
+   "url": "https://zdnet.co.kr/view/?no=20261214182538"
   },
   {
    "id": "33822e0a181e",
@@ -453,6 +505,16 @@
    "url": "https://www.hankyung.com/article/2026121492191"
   },
   {
+   "id": "e6f8db996667",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프, 차기 유엔대사로 딸 이방카 지목, 이방카는 에둘러 '거절'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 18:04",
+   "url": "https://www.hankyung.com/article/2026121494117"
+  },
+  {
    "id": "fb7839aa3159",
    "cat": "사회",
    "tags": [],
@@ -503,6 +565,16 @@
    "url": "https://www.hankyung.com/article/2026121492091"
   },
   {
+   "id": "27b24f058b0e",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 막 열린 G20 정상회의…구호단체 반대 시위",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 18:01",
+   "url": "https://www.hankyung.com/article/2026121492701"
+  },
+  {
    "id": "819a5c541303",
    "cat": "업무",
    "tags": [],
@@ -521,6 +593,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-14 18:00",
    "url": "https://www.hankyung.com/article/2026121494001"
+  },
+  {
+   "id": "faea2b03be4f",
+   "cat": "국제",
+   "tags": [],
+   "title": "스페이스X가 만리장벽 쌓는 이유",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 18:00",
+   "url": "https://www.hankyung.com/article/2026121492671"
+  },
+  {
+   "id": "c735bccd75bb",
+   "cat": "국제",
+   "tags": [],
+   "title": "마두로 데자뷔…美 \"쿠바 지도부 망명하라\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 17:59",
+   "url": "https://www.hankyung.com/article/2026121492711"
   },
   {
    "id": "c27ad61b72e5",
@@ -589,6 +681,16 @@
    "url": "https://www.hankyung.com/article/2026121493671"
   },
   {
+   "id": "32b0946cfde1",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"도리토스 봉지를 총으로 오인\"…수갑 차고 무릎 꿇은 美 학생들",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-14 17:54",
+   "url": "https://www.hankyung.com/article/2026121493927"
+  },
+  {
    "id": "c8dcdb0f6bea",
    "cat": "업무",
    "tags": [],
@@ -629,6 +731,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 17:51",
    "url": "https://zdnet.co.kr/view/?no=20261214174542"
+  },
+  {
+   "id": "17fd6dcdd167",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 李 만날 것…관세 불확실성·알래스카 LNG 논의 '촉각' - SBS Biz",
+   "desc": "트럼프 李 만날 것…관세 불확실성·알래스카 LNG 논의 '촉각' SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 17:51",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41b3BsTDJxaXJENzFvenVndHlJU205NWlPdHlmb2ttcGpSdGVSSmVYcVI4OFNfUlg4bGRWRWxseXdQckNTaHUzZ0FGYXEwMURIWFRB0gFYQVVfeXFMTUg5d2sxa3dMaUFIb0tCWVVMZ292RXB6emFpZG0taG90bE9EMXpNd3VKUlhVa24weFhOMHR4bWJza0k3V2c4VW4yM2FURGwzeWhQTmVFbGpuNw?oc=5"
   },
   {
    "id": "d6f9f890c808",
@@ -1820,6 +1934,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 16:40",
    "url": "https://zdnet.co.kr/view/?no=20261214161618"
+  },
+  {
+   "id": "fdc5952d8c7c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 로봇 핵심기술 수출통제··세계 휴머노이드 97% 점유 - 헬로디디",
+   "desc": "中 로봇 핵심기술 수출통제··세계 휴머노이드 97% 점유 헬로디디",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 16:40",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zajFOLUVCTzBUZ2NMUkVRbGsxSEZsODBUZUJTWVk3TDhXMHhEY3NLMVUtTUhmZXl2anJJaGsxS3FHN0xSa0JBN19wV09mNHMxanVUWlN6cGVRRWJpc1FkZ3FjMkRxUVZ2eHc?oc=5"
   },
   {
    "id": "94e11b4bc700",
@@ -3314,6 +3440,16 @@
    "src": "DART 공시",
    "date": "2026-12-14 14:58",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000245"
+  },
+  {
+   "id": "ca3dd02bb73d",
+   "cat": "국제",
+   "tags": [],
+   "title": "“바이든, 한국 기업 중국생산 확충 방치”…미 무역대표, 삼성·SK 정조준 - 한겨레",
+   "desc": "“바이든, 한국 기업 중국생산 확충 방치”…미 무역대표, 삼성·SK 정조준 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 14:57",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSy1ZTlRnbGV3bm1VTUFBNUMwcUhQd1dvcDJvb05oU2VELXRHemdfOGh1am11TkdyOWtRR3hTNFpub09KdXVFaDJISVZaUjZabjVoNDJDNGU4RXNscG51b0daSTZ6S1V2bVliU200REVpWExQUi1PTl9FbF9PN1VKbWNn?oc=5"
   },
   {
    "id": "a863eb630f97",
