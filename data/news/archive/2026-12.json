@@ -1,7 +1,71 @@
 {
  "month": "2026-12",
- "count": 8246,
+ "count": 8278,
  "items": [
+  {
+   "id": "fdf266d7549a",
+   "cat": "IT",
+   "tags": [],
+   "title": "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
+   "desc": "[지디넷코리아]인공지능(AI) 전문기업 페르소나AI(대표 유승재)가 정부의 대국민 인공지능 서비스인 ‘모두의 AI’ 사업을 통해 AI 에이전트 대중화에 나선다.과학기술정보통신부가 추진하는 ‘모두의 AI’는 15일 정…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 19:29",
+   "url": "https://zdnet.co.kr/view/?no=20261214192935"
+  },
+  {
+   "id": "94806298b28c",
+   "cat": "사회",
+   "tags": [],
+   "title": "수정테이프로 '찰칵'…경찰 앞 부정행위 시연한 '세무냥이'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 19:17",
+   "url": "https://www.hankyung.com/article/2026121494837"
+  },
+  {
+   "id": "6f1701bd2278",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동성제약 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 19:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214801235"
+  },
+  {
+   "id": "3bdd97da774f",
+   "cat": "IT",
+   "tags": [],
+   "title": "최수연 \"세제 혜택\"·정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들",
+   "desc": "[지디넷코리아]최수연 네이버 대표가 개인정보 유출 사고를 예방하기 위해 투자하는 기업에 세제 혜택을 제공해달라고 정부에 제안했다. 정신아 카카오 대표는 이용자를 대신해 판단하고 행동하는 인공지능(AI) 에이전트의 등…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 19:05",
+   "url": "https://zdnet.co.kr/view/?no=20261214184417"
+  },
+  {
+   "id": "baeb62b8f9e8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 - IndexBox",
+   "desc": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 IndexBox",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 19:00",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGdmSURQTjJ4Z041cDdtZTJOS3R2dVA4cDRjM01Eb3Q2emhwbWVEd09WajJDVmR1NmVHRmRodVFRdzhEQ0xlcDNXVVBmdXBpbV9RSUpSUE1KWGFsWTdOcHR1d0xNN1drZklrNmcyc05pN2N4NlRMNUJRb2hNa0s5R3l0WTY0MHc5NXktMWdmcWx3MUlOTThrdk5wUQ?oc=5"
+  },
+  {
+   "id": "4d19c1851430",
+   "cat": "사회",
+   "tags": [],
+   "title": "대학·고교 이어 중학교까지…대법원장 탄핵 반대 확산",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:59",
+   "url": "https://www.hankyung.com/article/2026121494717"
+  },
   {
    "id": "8675221f577d",
    "cat": "업무",
@@ -15,6 +79,46 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzWUp5elE3c0E1SDFFQXk5eUNkVnkxaW9XLWpndFh2NmtvZnRtMXVSeEhhZ0V5LVZVeGFqcEVXeWFtMjVRcS1pTk00TGxlNkZzN3BFTkJ2MXhrdzg2UURrRW0zUXJBWWFwZHZHbg?oc=5"
   },
   {
+   "id": "a284491da121",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울북부지법 판사들 \"탄핵소추권 남용 안돼…깊은 유감\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:52",
+   "url": "https://www.hankyung.com/article/2026121494807"
+  },
+  {
+   "id": "2668daf37c8d",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 교보생명 ; 현대해상 ; 현대C&R 등",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:49",
+   "url": "https://www.hankyung.com/article/2026121494741"
+  },
+  {
+   "id": "0dcfa248b029",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 기우탁 前 중앙일보 기자·前 대한무역투자진흥공사 파리 부관장 별세 外",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:48",
+   "url": "https://www.hankyung.com/article/2026121494721"
+  },
+  {
+   "id": "341babda022d",
+   "cat": "사회",
+   "tags": [],
+   "title": "[취업문 여는 한경 TESAT] 스텔스 증세",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:44",
+   "url": "https://www.hankyung.com/article/2026121493491"
+  },
+  {
    "id": "595e94a1b000",
    "cat": "공시",
    "tags": [
@@ -25,6 +129,26 @@
    "src": "DART 공시",
    "date": "2026-12-14 18:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901232"
+  },
+  {
+   "id": "77abd5d5a6c3",
+   "cat": "사회",
+   "tags": [],
+   "title": "'세계 4강' 한국 수출",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:41",
+   "url": "https://www.hankyung.com/article/2026121493471"
+  },
+  {
+   "id": "2d3cd81811ca",
+   "cat": "사회",
+   "tags": [],
+   "title": "시대의 스승, 버핏의 가르침",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:40",
+   "url": "https://www.hankyung.com/article/2026121493511"
   },
   {
    "id": "9a36b3f6892a",
@@ -57,6 +181,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261214171106"
   },
   {
+   "id": "e6a26d6a89ae",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 韓·中 항공여객 2000만명 눈앞",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:36",
+   "url": "https://www.hankyung.com/article/2026121492871"
+  },
+  {
    "id": "e05902709fb0",
    "cat": "IT",
    "tags": [],
@@ -65,6 +199,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 18:35",
    "url": "https://zdnet.co.kr/view/?no=20261214182538"
+  },
+  {
+   "id": "c58e6c22a14a",
+   "cat": "사회",
+   "tags": [],
+   "title": "'언론사 단전·단수' 이상민 9년형 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:35",
+   "url": "https://www.hankyung.com/article/2026121492891"
+  },
+  {
+   "id": "915a6f6bbf91",
+   "cat": "사회",
+   "tags": [],
+   "title": "안전보건공단, 체험형 안전교육 늘린다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:34",
+   "url": "https://www.hankyung.com/article/2026121491781"
   },
   {
    "id": "33822e0a181e",
@@ -77,6 +231,66 @@
    "url": "https://www.hankyung.com/article/2026121493021"
   },
   {
+   "id": "01ccb50140dc",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산 향토기업 모여 상생 논의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:33",
+   "url": "https://www.hankyung.com/article/2026121491791"
+  },
+  {
+   "id": "00a20e971bee",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산시 인증 '산업 명장' 선정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:33",
+   "url": "https://www.hankyung.com/article/2026121491801"
+  },
+  {
+   "id": "269e7c2ee577",
+   "cat": "사회",
+   "tags": [],
+   "title": "경북, 내년부터 3대 문화권 사업 전면 개편",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:32",
+   "url": "https://www.hankyung.com/article/2026121491831"
+  },
+  {
+   "id": "e3fc5ff2fa32",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산·울산·경주 관광축 연결…외국인 여행객 '1천만 시대'로",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:32",
+   "url": "https://www.hankyung.com/article/2026121491841"
+  },
+  {
+   "id": "136b5dc49636",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산 북항 '돔 아레나' 유치 TF 출범",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:31",
+   "url": "https://www.hankyung.com/article/2026121491861"
+  },
+  {
+   "id": "59748c1cfd53",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"집 앞 도로 막혀도 꾹 참았는데\"…대전 시민들 '부글부글'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:31",
+   "url": "https://www.hankyung.com/article/2026121491961"
+  },
+  {
    "id": "582e6c6ded41",
    "cat": "IT",
    "tags": [],
@@ -87,6 +301,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261214170945"
   },
   {
+   "id": "477dc7960e6c",
+   "cat": "사회",
+   "tags": [],
+   "title": "17일 출범하는 통합 대한항공, 인천공항 체크인 카운터 변경",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:30",
+   "url": "https://www.hankyung.com/article/2026121491991"
+  },
+  {
+   "id": "8dcb43d65c94",
+   "cat": "사회",
+   "tags": [],
+   "title": "셀트리온그룹, 충남공장 투자 5000억으로 늘린다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:30",
+   "url": "https://www.hankyung.com/article/2026121491971"
+  },
+  {
+   "id": "34c5dfc69364",
+   "cat": "사회",
+   "tags": [],
+   "title": "전남광주 '亞문화중심도시' 조성 탄력",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:30",
+   "url": "https://www.hankyung.com/article/2026121491981"
+  },
+  {
    "id": "449f36f770a9",
    "cat": "경제",
    "tags": [],
@@ -95,6 +339,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-14 18:29",
    "url": "https://www.hankyung.com/article/2026121493481"
+  },
+  {
+   "id": "2b688a000741",
+   "cat": "사회",
+   "tags": [],
+   "title": "안전보건공단, 체험형 안전교육 확대",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:29",
+   "url": "https://www.hankyung.com/article/2026121492001"
   },
   {
    "id": "e1ea0f39ab8e",
@@ -117,6 +371,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-14 18:27",
    "url": "https://www.hankyung.com/article/2026121493431"
+  },
+  {
+   "id": "465273c6b110",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"갤S23 기념행사 체험했는데\"…3년 전 내 개인정보 털렸다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:27",
+   "url": "https://www.hankyung.com/article/2026121494517"
   },
   {
    "id": "85d895353d0e",
@@ -143,6 +407,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901224"
   },
   {
+   "id": "2270465cd73f",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"개인정보 유출이 호재라고?\"…한 달 새 138% 뛴 '이 종목'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-14 18:25",
+   "url": "https://www.hankyung.com/article/2026121492431"
+  },
+  {
    "id": "b6223e0c2e0a",
    "cat": "업무",
    "tags": [],
@@ -153,6 +427,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261214164320"
   },
   {
+   "id": "f2b47fc888ae",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"AI 부정행위 논란에 흔들렸지만\"…수능 만점자의 고백",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-14 18:24",
+   "url": "https://www.hankyung.com/article/2026121494357"
+  },
+  {
+   "id": "d194ea06d8eb",
+   "cat": "증권",
+   "tags": [],
+   "title": "달바글로벌, 한달새 20% 껑충…4분기 영업이익 전망도 '맑음'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-14 18:23",
+   "url": "https://www.hankyung.com/article/2026121492471"
+  },
+  {
    "id": "bf756a873e84",
    "cat": "IT",
    "tags": [],
@@ -161,6 +455,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 18:22",
    "url": "https://zdnet.co.kr/view/?no=20261214170657"
+  },
+  {
+   "id": "b0456d867b74",
+   "cat": "증권",
+   "tags": [],
+   "title": "메모리주 주가 상승 열쇠된 '주주환원'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-14 18:22",
+   "url": "https://www.hankyung.com/article/2026121492461"
   },
   {
    "id": "be865e2e43d8",
@@ -181,6 +485,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-14 18:21",
    "url": "https://www.hankyung.com/article/2026121492341"
+  },
+  {
+   "id": "34d6cf98fcf0",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"새해 소망 빌어보세요\"…오늘 밤 시간당 150개 별똥별 내린다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-14 18:21",
+   "url": "https://www.hankyung.com/article/2026121494367"
   },
   {
    "id": "255c89b07b5c",
@@ -2234,6 +2548,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 16:12",
    "url": "https://zdnet.co.kr/view/?no=20261214161207"
+  },
+  {
+   "id": "23f60de68cbb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "북미 ESS 뚫었더니 관세 변수…포스코퓨처엠·엘앤에프 '촉각' - 데일리한국",
+   "desc": "북미 ESS 뚫었더니 관세 변수…포스코퓨처엠·엘앤에프 '촉각' 데일리한국",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 16:12",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02ZG9EUWpadC1abi16SWpTaXNFLVNsQlBoTFdodjJ3TEpibDRvTlMxRkZXeFh4QVNTdnVoWkJ2aUpsYTRWZlFYVnpfOXFEYnl4REZuNWpDZGtoNy16Qmc3aEM5cUR4MExGcG1VQW9VSdIBc0FVX3lxTE0wcklvVzlVbXYtLTdZYk5IYTNvX0x1TG1icnR3OHlxcEdNOTJYSGRjTi1aLXZnY3Q0UVFjZUY0dG5YaXh6RExDd3B3WGU5VzRER2NQZkFXR1U5cElWOTFXZUYzS00wQWRTb0R0eF93MVBOeEU?oc=5"
   },
   {
    "id": "58eebb73154e",
