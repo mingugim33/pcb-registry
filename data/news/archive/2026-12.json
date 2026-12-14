@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 7778,
+ "count": 7784,
  "items": [
+  {
+   "id": "247c1e89ba7d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코아스 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-14 12:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800286"
+  },
+  {
+   "id": "55aa811efe0d",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI가 내놓은 답, 검증할 줄 아는지도 시험 본다",
+   "desc": "[지디넷코리아]한국정보통신진흥협회(KAIT)가 국가공인 민간자격인 디지털정보활용능력(DIAT)의 ‘정보통신AI상식’ 과목 시험을 내년 1월23일 처음 시행한다. 원서는 14일부터 23일까지 접수한다.KAIT는 지난…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 12:14",
+   "url": "https://zdnet.co.kr/view/?no=20261214121436"
+  },
+  {
+   "id": "5403ce715426",
+   "cat": "IT",
+   "tags": [],
+   "title": "장비 교체 없이 AI-RAN 쓴다…에릭슨, 상용 5G 6만곳서 가동",
+   "desc": "[지디넷코리아]에릭슨이 기존 5G 무선 장비에 소프트웨어를 활성화하는 방식으로 전 세계 6만곳 이상의 상용 네트워크 사이트에서 AI 무선접속망(AI RAN) 기능을 가동하고 있다. 에릭슨은 통신사와 진행한 현장 구축…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 12:09",
+   "url": "https://zdnet.co.kr/view/?no=20261214120905"
+  },
   {
    "id": "e0f5eabc8a1a",
    "cat": "업무",
@@ -13,6 +45,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 12:07",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45VEEzQTd6VWlyRzlwbDhMOUFsVkRfYXYzX0ZfTXJsRjU3R29EZGozUEpXWmxwYTZCazRiLThpWDNfQUZNN2hYQjdGSThEa3ZnMUVyUzJB?oc=5"
+  },
+  {
+   "id": "b35060dc6f9c",
+   "cat": "IT",
+   "tags": [],
+   "title": "방미심위, 시험 부정행위 기기 판매·알선 정보 17건 차단",
+   "desc": "[지디넷코리아]방송미디어통신심의위원회가 초소형 카메라와 이어폰을 시험 부정행위에 쓰도록 판매하거나 외부 답안 제공자를 연결해 준 온라인 게시물 등 17건에 대해 접속차단을 의결했다.방미심위는 14일 제64차 통신심의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-14 12:05",
+   "url": "https://zdnet.co.kr/view/?no=20261214120519"
   },
   {
    "id": "5b17d12a5b1d",
@@ -1081,6 +1123,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261214091903"
   },
   {
+   "id": "723acb8dfc51",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 관세에 캐나다 관광객 감소…미 북부 접경지역 타격 - 토큰포스트",
+   "desc": "트럼프 관세에 캐나다 관광객 감소…미 북부 접경지역 타격 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 10:03",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sZlo5WVVWRmFNZzFDVkJzS1FTVVkxMG1IMnctb21STFZ4SEc4ZEdVSkY3YVVQS09Nd3RlaENlQW1BSkNzV3htbG5tVGJVMFIyWGJDbFVoTEdyRUJpYkdpM0RJbzBoUdIBZkFVX3lxTE5sZlo5WVVWRmFNZzFDVkJzS1FTVVkxMG1IMnctb21STFZ4SEc4ZEdVSkY3YVVQS09Nd3RlaENlQW1BSkNzV3htbG5tVGJVMFIyWGJDbFVoTEdyRUJpYkdpM0RJbzBoUQ?oc=5"
+  },
+  {
    "id": "32cf285707b2",
    "cat": "업무",
    "tags": [
@@ -1195,6 +1249,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 09:59",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fUVdLc21Mam43SVIxTy1BVmd6aF9LSjhRSkpCZmhsamZNMnJBSVFTb21YcFpjWVBBY0pZY0NwM0U3dXlmU0R3cV9FQmk0aXRraUFPdGg5WDN2RTVJaUxRdTY1WndTX1k?oc=5"
+  },
+  {
+   "id": "2429b46a00ee",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국, 배터리·양극재 수입 규제 의견 수렴 착수…'중국 80% 장악' 겨냥 속 K-배터리 촉각 - 더쎈뉴스",
+   "desc": "미국, 배터리·양극재 수입 규제 의견 수렴 착수…'중국 80% 장악' 겨냥 속 K-배터리 촉각 더쎈뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-14 09:59",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TWmpMc2FhRlBJMDNWU3hHdTcyNFhsdUxqV20tei13cEtlaFVEazRTenNiT1JhWjBZQ2JLTGQwVGowNGEyaDJnM2xVTUR1WXdYNWxHOFdfRDFSYTk0SWJLT013dGZHdGtz?oc=5"
   },
   {
    "id": "b67fa597fd91",
