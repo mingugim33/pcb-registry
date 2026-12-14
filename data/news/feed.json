@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-15 01:45",
+ "updated": "2026-12-15 02:15",
  "count": 4000,
  "items": [
+  {
+   "id": "bbb569399f87",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안 - 글로벌이코노믹",
+   "desc": "멕시코, 트럼프에 車 관세 인하 요구…가스 투자 협력 제안 글로벌이코노믹",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 02:00",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY1dOYk8tQjUzZk9IYnVDZUlwT0ZKWjVtZEE1NTBqZkFBVU5IODNCYjNpQWVaaHZWbHFFODJycDVUYmtwRGlSTzJUSXBuRzRKWkNFOTFRdVNkQ0FhaWFuWWl5alRtTWdqTkNjbnQ0OGdCT3FDS2l2eERsNDdVQlJ5SEtn?oc=5"
+  },
+  {
+   "id": "f0acd5981ced",
+   "cat": "경제",
+   "tags": [],
+   "title": "저축은행 4.3%·지방은행 4.2%…다시 늘어난 연 4%대 예금",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 01:36",
+   "url": "https://www.hankyung.com/article/202612149614i"
+  },
+  {
+   "id": "c880b6561d5e",
+   "cat": "경제",
+   "tags": [],
+   "title": "트럼프에 줄섰던 美CEO들…변신하거나 변호사 찾거나",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 01:30",
+   "url": "https://www.hankyung.com/article/202612159633i"
+  },
   {
    "id": "03ce0aa112e8",
    "cat": "국제",
@@ -993,7 +1025,7 @@
    "id": "33822e0a181e",
    "cat": "경제",
    "tags": [],
-   "title": "기업銀 '한총 한책' 동참…육군 수도군단에 책 5000권 기증",
+   "title": "기업은행 '한총 한책' 동참…육군 수도군단에 책 5000권 기증",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-14 18:33",
@@ -1471,7 +1503,7 @@
    "id": "063404c98d4b",
    "cat": "경제",
    "tags": [],
-   "title": "삼성전자, 스마트글라스…자사제품만 조건부 허용",
+   "title": "삼성전자, 스마트글라스 자사제품만 조건부 허용",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-14 18:11",
@@ -1481,7 +1513,7 @@
    "id": "24686b810ba1",
    "cat": "IT",
    "tags": [],
-   "title": "'韓 1세대 OTT' 왓챠, 키노라이츠가 품었다",
+   "title": "'韓 1세대 OTT' 왓챠…키노라이츠가 품었다",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-14 18:10",
@@ -42571,38 +42603,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-08 15:55",
    "url": "https://www.hankyung.com/article/2026120858961"
-  },
-  {
-   "id": "08defe5725c3",
-   "cat": "업무",
-   "tags": [],
-   "title": "카카오, 분할 내년 3월로 연기…카카오AI에 현금 2636억원 추가 배정",
-   "desc": "카카오가 카카오톡 기반 플랫폼 사업과 투자사업을 분리하는 인적분할 일정을 한 달 늦췄다. 플랫폼 사업을 맡는 신설법인 카카오에이아이(가칭·카카오AI)에 현금 2636억원을 추가 배정하면서 분할비율을 조정했다.카카오는…",
-   "src": "디일렉",
-   "date": "2026-12-08 15:54",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66529"
-  },
-  {
-   "id": "80488a94cf20",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)신송홀딩스 - 주요사항보고서(자기주식취득결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-08 15:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261208000228"
-  },
-  {
-   "id": "6ce533350088",
-   "cat": "증권",
-   "tags": [],
-   "title": "차등배당 기업이 한국에서 태동하는가",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-08 15:54",
-   "url": "https://www.hankyung.com/article/2026120858981"
   }
  ]
 }
