@@ -1,7 +1,51 @@
 {
  "month": "2026-12",
- "count": 8473,
+ "count": 8490,
  "items": [
+  {
+   "id": "62b6df47307e",
+   "cat": "업무",
+   "tags": [],
+   "title": "동운아나텍, 삼성전자 출신 이창엽 부사장 영입",
+   "desc": "[지디넷코리아]시스템 반도체 팹리스 기업 동운아나텍(대표 김동철)은 삼성전자 시스템LSI사업부에서 30년 넘게 기술과 영업, 마케팅을 두루 거친 이창엽 전 삼성전자 상무를 부사장으로 영입했다고 15일 밝혔다.이 부사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 08:27",
+   "url": "https://zdnet.co.kr/view/?no=20261215081943"
+  },
+  {
+   "id": "03cc9c6f1fb0",
+   "cat": "국제",
+   "tags": [],
+   "title": "중동 넘어 유럽 미군기지까지…이란, 서방 겨냥 공작 확대",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 08:27",
+   "url": "https://www.hankyung.com/article/202612159937i"
+  },
+  {
+   "id": "02fcb8d8c6a7",
+   "cat": "국제",
+   "tags": [],
+   "title": "[마이애미 G20]트럼프, 인도·베트남과 연이어 무역협정 서명식 - 뉴시스",
+   "desc": "[마이애미 G20]트럼프, 인도·베트남과 연이어 무역협정 서명식 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 08:23",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hQlJuX0d3VWt5cmZDM1hfMlloZXhwR09FejJXWXg4RmxsdlNJMkFLY2tLMWtFQVVTNHA0bFB5VUtxQ2hqWi16NHBYQjdCRnJiX1pOS19ZOElrVVhkNk5wX9IBeEFVX3lxTFBuSW5Mb2ZoZ0J5Sm41UncxeGJNbEU5MGxGbC1wOEdCRkNveTBJSFBxWmlleG5PcXI2WXpxWVR3UHh4Tk9ienAwRVlBeXZZOHFaMTlrYllHMHdTYWxRR3ExWnBFSG9RXzUtaWpFTlVYSDROOW1rSnNhYQ?oc=5"
+  },
+  {
+   "id": "a72ac6a33932",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "中 희토류 수출통제에 가격 폭등…엔비디아(NVDA.O) AI칩 생산 차질 우려 - 알파경제",
+   "desc": "中 희토류 수출통제에 가격 폭등…엔비디아(NVDA.O) AI칩 생산 차질 우려 알파경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 08:23",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rZTE4YWo0WTdLalUtUmZFSm11amFwWVJONUxJdmZNWVNMc3BXQjNRbS0tazRTYmVVWlN3MmhMN2V5UEJUbWpPZmxuZEJwaEhpV2VhQXlzbWkyV2VxZHdJOXZjeU4wYlk3M2U2Znh3?oc=5"
+  },
   {
    "id": "a3ccab4493dd",
    "cat": "업무",
@@ -13,6 +57,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 08:20",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TaGR5X3FGRWs4YnU5X2U2dzljM2VpWHBPbE9xbWJjSjlPazdyamY4X19iS2Jpa1V0UUhfY1B5V2kwS1NOX3R1ZF9UelZFRVp2dWRzMHRtTUtNLVVv?oc=5"
+  },
+  {
+   "id": "442f983c6ef9",
+   "cat": "경제",
+   "tags": [],
+   "title": "세르비아 폭발물 공장 폭발…유럽 탄약 공급난 심화",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:18",
+   "url": "https://www.hankyung.com/article/202612159884i"
+  },
+  {
+   "id": "86f8b8ccd9ae",
+   "cat": "경제",
+   "tags": [],
+   "title": "앱 이용자 45% 껑충…11월 식음료 성장률 '원톱'은 투썸",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:18",
+   "url": "https://www.hankyung.com/article/2026121599037"
   },
   {
    "id": "32465019e662",
@@ -55,6 +119,26 @@
    "src": "한국경제 증권",
    "date": "2026-12-15 08:11",
    "url": "https://www.hankyung.com/article/202612159863i"
+  },
+  {
+   "id": "bea1ce998009",
+   "cat": "경제",
+   "tags": [],
+   "title": "광화문 스타벅스 빈자리, CJ올리브영이 채운다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:08",
+   "url": "https://www.hankyung.com/article/2026121598837"
+  },
+  {
+   "id": "381b94060902",
+   "cat": "경제",
+   "tags": [],
+   "title": "설 선물세트 사전예약 시작…\"일찍 살수록 혜택 커진다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:07",
+   "url": "https://www.hankyung.com/article/202612159807g"
   },
   {
    "id": "107a2566e26a",
@@ -119,6 +203,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-15 08:03",
    "url": "https://www.hankyung.com/article/2026121598416"
+  },
+  {
+   "id": "3db4481b8360",
+   "cat": "경제",
+   "tags": [],
+   "title": "억만장자에 등 돌린 미국…'빅테크 창업자 특혜' 시험대 오른 법원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:03",
+   "url": "https://www.hankyung.com/article/202612159860i"
   },
   {
    "id": "98e4aa0ada9c",
@@ -209,6 +303,52 @@
    "url": "https://www.hankyung.com/article/2026121598026"
   },
   {
+   "id": "b15e4545f17c",
+   "cat": "경제",
+   "tags": [],
+   "title": "30대 그룹 CEO 성적 1위는 R&D 출신…그룹별로는 HD현대 선두",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 07:51",
+   "url": "https://www.hankyung.com/article/2026121597957"
+  },
+  {
+   "id": "dfdb16604cb3",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "최태원 '한일 반도체 동맹' 현실로…日에 SK하이닉스 공장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 07:47",
+   "url": "https://www.hankyung.com/article/202612159801i"
+  },
+  {
+   "id": "885d3f9b4ce5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "고스란히 생중계된 국제사회 분열···각국 정상, G20서 관세·AI·우크라 둘러싸고 설전 - 경향신문",
+   "desc": "고스란히 생중계된 국제사회 분열···각국 정상, G20서 관세·AI·우크라 둘러싸고 설전 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 07:47",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwX3dYWXoyZk8xMUZsSllEYno1Zk1GMEU0eW1YeU5YalQ1ZTk3dWxSS0N3RnlzcHNiZ2dyNHJ3TlBiZUxnNWFRUV95UGlkdV9aY01QcjZsbm02Zw?oc=5"
+  },
+  {
+   "id": "55355e97b431",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "12월 15일 오늘의뉴스 아침 브리핑 - G20 관세 충돌에서 기업 자금난까지 - 톱스타뉴스",
+   "desc": "12월 15일 오늘의뉴스 아침 브리핑 - G20 관세 충돌에서 기업 자금난까지 톱스타뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 07:47",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QaW1oZjhiMVJZeXh0MG9tRnJQaEJrOWVNZUR2TlpBOWIxV2lVRzVyYnExTnQ4UEg3ZU00YlpsM3FDWDVzb0hfaGhkWFc5VUh0M0RxY0lqMDlibXI4OE9JbGdQUWM2S0RDYnpQaW5IQVpuQQ?oc=5"
+  },
+  {
    "id": "72b1ef980cf4",
    "cat": "증권",
    "tags": [],
@@ -229,6 +369,26 @@
    "url": "https://www.hankyung.com/article/202612159771H"
   },
   {
+   "id": "cb21caab8ed8",
+   "cat": "업무",
+   "tags": [],
+   "title": "알루미늄 현물 웃돈 t당 290달러…공급망 위기 심화",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 07:42",
+   "url": "https://www.hankyung.com/article/202612159799i"
+  },
+  {
+   "id": "e334de8aee23",
+   "cat": "업무",
+   "tags": [],
+   "title": "닛케이 \"SK하이닉스, 日 미야기현에 반도체 후공정 공장 추진\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 07:32",
+   "url": "https://www.hankyung.com/article/2026121597827"
+  },
+  {
    "id": "b0552245090d",
    "cat": "증권",
    "tags": [],
@@ -237,6 +397,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-15 07:30",
    "url": "https://www.hankyung.com/article/202612148912i"
+  },
+  {
+   "id": "af3d050ee9c1",
+   "cat": "경제",
+   "tags": [],
+   "title": "한파 대비해 패딩 준비했는데…정작 불티나게 팔린 '이것' [장서우의 하입:hype]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 07:30",
+   "url": "https://www.hankyung.com/article/202612149227i"
   },
   {
    "id": "7a2baef79ac1",
@@ -273,6 +443,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 07:20",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xZkg3WnZjSGpWUlRTcVkzWmcxdHU3clpWZWFMZDFOdENwa3NyZWJob3h3YnpKOVhxOUE5b2xGNktWZ0RRY25tTjljTlk4V3VTZERkWQ?oc=5"
+  },
+  {
+   "id": "87eabc4a8e0f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "시진핑, 트럼프 면전서 관세 비판⋯“자유무역이 세계경제에 필수” - 서플 뉴스",
+   "desc": "시진핑, 트럼프 면전서 관세 비판⋯“자유무역이 세계경제에 필수” 서플 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 07:20",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11UW9GZHRIaHB1NlJmR0E3clNqbjZsTnA5RTI5RDFxam0zZVZjRTF2dnh4eHRmdDR4R0N2SGg0WFFVc05QOC1FRnJoY01MWW5jR3cyc1gzY0R6aU5K?oc=5"
   },
   {
    "id": "fca143a6627d",
