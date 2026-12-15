@@ -1,7 +1,37 @@
 {
  "month": "2026-12",
- "count": 8733,
+ "count": 8740,
  "items": [
+  {
+   "id": "047291825863",
+   "cat": "연예",
+   "tags": [],
+   "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-15 12:01",
+   "url": "https://www.hankyung.com/article/202612150812H"
+  },
+  {
+   "id": "da74796a1f60",
+   "cat": "일반",
+   "tags": [],
+   "title": "지커, 내년 한국 신차에 L2++급 자율주행 하드웨어 선탑재…2분기 9X·4분기 8X 출격",
+   "desc": "지커(Zeekr)가 내년 국내에 선보이는 신차에 테슬라 '감독형 FSD' 수준의 레벨2++ 도심 자율주행까지 구현할 수 있는 글로벌 표준 하드웨어를 선탑재한다. 크로스오버 GT '7GT'를 시작으로 2분기 '9X',…",
+   "src": "전자신문",
+   "date": "2026-12-15 12:00",
+   "url": "https://www.etnews.com/20261215000133"
+  },
+  {
+   "id": "0e22821094c4",
+   "cat": "일반",
+   "tags": [],
+   "title": "KIST, 광자 양자컴퓨터 상용화 기반 마련했다...국산 '광양자칩' 개발",
+   "desc": "한국과학기술연구원(KIST·원장 오상록)이 '양자 기반 양자컴퓨터' 상용화의 기술 기반을 마련했다. 국내 기술로 양자정보 생성·연산에 필요한 광양자칩을 개발했다. 아울러 칩 내부에서 직접 생성한 빛으로 분자 에너지까…",
+   "src": "전자신문",
+   "date": "2026-12-15 12:00",
+   "url": "https://www.etnews.com/20261215000030"
+  },
   {
    "id": "e3d56414b042",
    "cat": "IT",
@@ -161,6 +191,18 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sS1dzUGQtNGhBYXVGMGRBSy1Zd19TSUdQLWlqVFoydDZVYlZ2aVNrcWFVU0l6SHV1czVpd2twaVBFQ0VOTFVtSVptUFRxc01wYzEtbXN1cktFZw?oc=5"
   },
   {
+   "id": "a1926b57107c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“역사적 호황” vs “보호주의 필패”…미-중 시작부터 관세 충돌 - 헤럴드경제",
+   "desc": "“역사적 호황” vs “보호주의 필패”…미-중 시작부터 관세 충돌 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 11:40",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43SVBxZ2o4aDlQVXJTenBTVzJxdmwzbk9Lb2RMQkowWS1KN2QteWZ1YzlwYmp2Tl9tTUIxSHNkZ1VCSk54UHlHOTFPXzkwZG5CMk5PQ1pR?oc=5"
+  },
+  {
    "id": "529cf4560456",
    "cat": "연예",
    "tags": [],
@@ -191,6 +233,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 11:34",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JWGQ0dC1QdE5SUkRmSlZrTk1sWVZCcm0yX01GOWx1QzE4S2g4TjFZa185YkFKbmFGT3lBZlQ2Vkdfemo2OWVRc1lKQ0hTV1NIZmg00gFYQVVfeXFMT24wQnFaYXMwNTZWRS1hOHVFdVFPQ0JEODBMTnNyc1lwaGh2UHRscmZzRGdsdnVpY0NPOVpYaExqd05vUFo5enZrZ3FKcTNjbVFJZEd3Sm5PVg?oc=5"
+  },
+  {
+   "id": "32fc9d2dce5e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "10조원 송금 앞두고 미국行 김정관 “전략투자 조율…과잉관세 오해풀것” - 헤럴드경제",
+   "desc": "10조원 송금 앞두고 미국行 김정관 “전략투자 조율…과잉관세 오해풀것” 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 11:33",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XX0RwTHJkMzhrbWNMcUVweWVwT3E3RjdEblVtSW5FdVRGVDZfNHNlOXBIekVyLUJQeTRoSktqVDVxZ0dkMTQ3all6WF8zOUxpMHhtd3N3?oc=5"
   },
   {
    "id": "28aab419c732",
@@ -2664,6 +2718,18 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WNFNCVGtQeV9IaW9PWFFEdllzaUdMZXhsNGtHZVY1aTVPZTV0MXlpNjFXX0tsYmtRVFJiNEMyU3lCYVpqR3JUalp3emRtMFFVVkHSAVNBVV95cUxPZ0JtTE1nM2x3MUtEdGliS2pRYzlneDdxMHZVN3IwcXM4UVFGNTJPeHFqYTFqVVRIcGxuRWh4LWxLN2ZCZHRuNGNSTjZQZWYydFNpNA?oc=5"
   },
   {
+   "id": "348b7e700c85",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"관세로 호황\" 시진핑 \"보호주의 안돼\"…G20 첫날 신경전 - 조세금융신문",
+   "desc": "트럼프 \"관세로 호황\" 시진핑 \"보호주의 안돼\"…G20 첫날 신경전 조세금융신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 08:02",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00T19lT2o1ZTJkaTRzOUZzajhaam5OdmVVcFVTdkVvUldjbUN2cjNDdVdxWFNwS21IM0RBdkFIYVdlOTBPVjRrTnVacHphenZLRGd1WGdUX0NrTTB1Znh6aA?oc=5"
+  },
+  {
    "id": "98e4aa0ada9c",
    "cat": "증권",
    "tags": [],
@@ -3779,6 +3845,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 04:11",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmxrR3pia1d6WWtMZFQ3d2VRMFRfWDdZUGx5ckY1bVJWN3gwTF9KZXFWZmE0d0NuZVpJNTl2UVlHRXRtUnpnMmxRRThpT05EeTFfVmRoX1d6U08zTUktVkxRendHam11bDRiMW1OMlFEbnhDUEh4ZnFTV2xiZVlqMw?oc=5"
+  },
+  {
+   "id": "adedea0cf88c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "ASML, 美 대중국 반도체 장비 수출규제 강화 우려에 하락 - 마켓인",
+   "desc": "ASML, 美 대중국 반도체 장비 수출규제 강화 우려에 하락 마켓인",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 04:11",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RZlJFeWdnSk5SRGkyZEFtYW1manFMeDhnX1l5SGpJOXNwSUF6YlFnVHgtM2lfVkQ1My1fX2MzN01BTnN0X3Qwc2lPclRlOU94bUlEcXBpVWUweVVSdGVuYl8tOE1HQVNVQkdvQ2d4Nm5SVlU?oc=5"
   },
   {
    "id": "ee41e1413112",
