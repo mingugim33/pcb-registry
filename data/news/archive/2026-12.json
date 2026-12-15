@@ -1,7 +1,121 @@
 {
  "month": "2026-12",
- "count": 9173,
+ "count": 9208,
  "items": [
+  {
+   "id": "7b1875661a9e",
+   "cat": "IT",
+   "tags": [],
+   "title": "김용남 신임 KT클라우드 대표 \"AI 성장 기회, 산업 경쟁력으로 전환해야\"",
+   "desc": "[지디넷코리아]김용남 신임 KT클라우드 대표 겸 한국인공지능클라우드산업협회(KACI) 회장이 인공지능(AI) 인프라 투자 확대에 따른 성장 기회를 국내 산업 경쟁력으로 전환하겠다는 목표를 밝혔다.인프라부터 플랫폼,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 18:29",
+   "url": "https://zdnet.co.kr/view/?no=20261215182712"
+  },
+  {
+   "id": "cd134f1af12e",
+   "cat": "IT",
+   "tags": [],
+   "title": "센스·아이크림 잘 팔렸다…GS샵, 스킨케어 주문액 12.3% 증가",
+   "desc": "[지디넷코리아]GS샵에서 올해 에센스와 아이크림 등 피부 관리 제품의 인기가 높아진 것으로 나타났다. GS샵은 이러한 소비 흐름에 맞춰 연말 TV홈쇼핑과 모바일 앱에서 뷰티 상품 판매를 강화한다.올해 1~11월 GS…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 18:25",
+   "url": "https://zdnet.co.kr/view/?no=20261215182549"
+  },
+  {
+   "id": "525284d70d4d",
+   "cat": "업무",
+   "tags": [],
+   "title": "서울중앙지법 \"유진테크, 해리어-M 파트북 원본 제출하라\"",
+   "desc": "[지디넷코리아]서울중앙지방법원이 유진테크에 반도체 공정 원자층증착(ALD) 장비 '해리어-M' 파트북 국문 원본 제출을 요청했다. 재판부는 특허침해소송을 제기한 일본 코쿠사이 특허와 유진테크 장비를 비교할 예정이다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 18:24",
+   "url": "https://zdnet.co.kr/view/?no=20261215182020"
+  },
+  {
+   "id": "50e70043b8b2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)SCL사이언스 - [첨부정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 18:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000503"
+  },
+  {
+   "id": "dde86f0f7bdf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)티에스아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 18:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901815"
+  },
+  {
+   "id": "73bbcdfcd918",
+   "cat": "IT",
+   "tags": [],
+   "title": "예술이 시작되는 곳, 콤팩트한 작업 공간을 위한 휴이온의 신제품 Kamvas 12 (Gen 3) 출시",
+   "desc": "[지디넷코리아] 로스앤젤레스 2026년 12월 15일 /PRNewswire/ -- 휴이온(Huion)이 오늘 모든 판매 플랫폼에서 Kamvas 12 (Gen 3) 액정 태블릿을 공식 출시했다. 미술 애호가와 미술 전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 18:10",
+   "url": "https://zdnet.co.kr/view/?no=20261215181003"
+  },
+  {
+   "id": "1966af253048",
+   "cat": "IT",
+   "tags": [],
+   "title": "임성근 셰프도 AI로 구현…KT알파 쇼핑, 방송 제작에 AI 활용 확대",
+   "desc": "[지디넷코리아]홈쇼핑 방송에 인공지능(AI)으로 구현한 유명 셰프와 쇼호스트가 등장한다. 해외에 직접 나가지 않고도 현지 명소를 배경으로 여행 상품을 소개하고, 모델이 착용하지 않은 옷도 AI를 활용해 착장 영상으로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 18:09",
+   "url": "https://zdnet.co.kr/view/?no=20261215180830"
+  },
+  {
+   "id": "fc4f486a863b",
+   "cat": "사회",
+   "tags": [],
+   "title": "판사들 \"재판 독립 위협, 깊은 우려·유감\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 18:08",
+   "url": "https://www.hankyung.com/article/2026121519611"
+  },
+  {
+   "id": "73e3def3bc28",
+   "cat": "사회",
+   "tags": [],
+   "title": "제주 불법체류·취업 708명 적발…81%가 중국인",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 18:07",
+   "url": "https://www.hankyung.com/article/2026121519591"
+  },
+  {
+   "id": "e6c83358a90b",
+   "cat": "사회",
+   "tags": [],
+   "title": "'대북송금 수사' 박상용, 면직 처분",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 18:06",
+   "url": "https://www.hankyung.com/article/2026121519571"
+  },
+  {
+   "id": "f6aefaf23f02",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 철 잊은 철쭉",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 18:06",
+   "url": "https://www.hankyung.com/article/2026121519581"
+  },
   {
    "id": "29f32beb8b39",
    "cat": "업무",
@@ -13,6 +127,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 18:05",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4amhlbjNwM3U2VW8tNHNHdm9TRXUxVkd1NWg2eEFYNmplaXNDRE5qaWNOMG1oTkxlWk0zZ2drajZCT1dsZVhEd3VQSTA0bnZmZzNQZGdkdXQ5bHJCenc?oc=5"
+  },
+  {
+   "id": "a3ada59b4f1b",
+   "cat": "국제",
+   "tags": [],
+   "title": "韓 어뢰발사관 밀반출 의혹에 대만 \"노코멘트\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 18:04",
+   "url": "https://www.hankyung.com/article/2026121519601"
   },
   {
    "id": "d010ccb96b43",
@@ -27,6 +151,68 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKLWR2a1d6WTBTamlRaE44S0RmV0dIRXBVeVM0ZmZxS0RvUEx5OHpveTlXSFJkaWRWMGtpMkxWenk5ZzdabHpGZ01SUi00NU1ic2hSWDZBa1dTWExIVEt1c9IBeEFVX3lxTE1aQkcyaU1GYXpYcFBmUlJ2M3NpT180anRSLWVEQjZDaVhtdFFGZ1JNRGRoM2Z5cTJZOVFFY2RhMWlQeTU2a3dIT19fQXRNQlJISllYU2VWby1qbGlmQk1aSGRjOG9CRklfa2JnQm1OZUZXRWlUTHdXbw?oc=5"
   },
   {
+   "id": "8b9195e19fd1",
+   "cat": "국제",
+   "tags": [],
+   "title": "6개월만 일했어도 1억3400만원…버핏이 남긴 마지막 선물",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 18:02",
+   "url": "https://www.hankyung.com/article/2026121519051"
+  },
+  {
+   "id": "d32547f945ba",
+   "cat": "IT",
+   "tags": [],
+   "title": "'에이닷올'에 약속 장소 묻고, '이음큐브'로 주차장 찾아보니",
+   "desc": "[지디넷코리아]한 시간이면 충분할 회의가 좀처럼 끝나지 않았다. 오늘 저녁에 만나기로 한 친구가 \"어디에서 보냐는\" 내 메시지도 보지 않고, 회의는 길어져 답답함만 쌓였다. 이동 시간을 따져봐야 했지만, 잠시 회의실…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 18:01",
+   "url": "https://zdnet.co.kr/view/?no=20261215173804"
+  },
+  {
+   "id": "3ed6cd917663",
+   "cat": "IT",
+   "tags": [],
+   "title": "강유정 문체부 장관 \"문화 절정기 취임에 사명감…기초예술 지원 대폭 확대\"",
+   "desc": "[지디넷코리아]강유정 신임 문화체육관광부 장관이 문화예술계의 ‘K자형 양극화’를 취임 과제로 꼽았다. 기초예술 지원과 예술인 창작 안전망을 강화하고, K콘텐츠의 해외 진출을 지원하는 한편 인공지능(AI) 전환 과정에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 18:01",
+   "url": "https://zdnet.co.kr/view/?no=20261215180107"
+  },
+  {
+   "id": "a01016b1aa03",
+   "cat": "국제",
+   "tags": [],
+   "title": "MS 약점 파고들었다…美 정부기관 80곳, 무더기 해킹 피해",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 18:01",
+   "url": "https://www.hankyung.com/article/2026121519091"
+  },
+  {
+   "id": "a78c982c5320",
+   "cat": "국제",
+   "tags": [],
+   "title": "재고 쌓인 스텔란티스, 북미 공장 올스톱",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 18:00",
+   "url": "https://www.hankyung.com/article/2026121519021"
+  },
+  {
+   "id": "efed7b4f5ee3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑스페릭스 - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 18:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000489"
+  },
+  {
    "id": "7463023f2f3d",
    "cat": "국제",
    "tags": [],
@@ -35,6 +221,42 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 17:59",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8taW8tTjk5MlVHWTBXb0RsS29TMV91MEpzNVVUejdwSnZaN3pXV0JaSmd1dXRuYWs2Q2RwVG1ubWJaREg3RnhpQVJkMnhQeWxFWW96MDBGR0QybzJHOTU0ZNIBeEFVX3lxTE56Y2JzRW1uc00zRTJCQnVTZzFScHljeE5COHNRbWRmUE5VT0daYnhzU1IyYnY5Q0Nzd2YxbXZ0SExMeVYtN2E0bG9wczlLQUlibjNvQTZlUDMzazBZSFJVU2ZjdDg5Q2t3N2VuS2tXSWhrcmpjejR0SA?oc=5"
+  },
+  {
+   "id": "8f89b65fb85f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)셀레믹스 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901795"
+  },
+  {
+   "id": "317bc503371a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)인텍플러스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901790"
+  },
+  {
+   "id": "35a2e5e41dd8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215801799"
   },
   {
    "id": "1cf652e26276",
@@ -47,6 +269,54 @@
    "url": "https://zdnet.co.kr/view/?no=20261215174936"
   },
   {
+   "id": "cc4c1b5dc4cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)레이저쎌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901781"
+  },
+  {
+   "id": "c13c0a2ea09d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱글로벌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215801752"
+  },
+  {
+   "id": "703413ed61bc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)와이엔텍 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000502"
+  },
+  {
+   "id": "f6b04a12429b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)케이티 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000497"
+  },
+  {
    "id": "6583ec441963",
    "cat": "업무",
    "tags": [
@@ -57,6 +327,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 17:53",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12NXNmdWNiRGFmZ1QxakF6RHVRajFnQlI4QmF6VjBSN0RZcWsxdGt4Z1lvNzhxU2tBVkhGVGFLNzFEYmNNT0psbHQ0LWVNdk1kMWRzMG9icWhtYTI0Z0txMUlqMV9VUzRJb0kxLURlUW1YaW10?oc=5"
+  },
+  {
+   "id": "d0a6f02e0f47",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] G20 정상들 한자리에",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 17:53",
+   "url": "https://www.hankyung.com/article/2026121519871"
   },
   {
    "id": "7fda901b9cb8",
@@ -83,6 +363,18 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zR2JCcXk2QzZVUXVtSnFFUHVWSlpaRHdnbUl1eTNsWlNBYlZ0NDZpUkU1VU5SdWVfZ053cUVXNGZxbko1SGl4UlZDdVpsZ1NuczcyZENkdzBMS0dnMEdfUDNTZ2NWYmJpa2pWWVZ3?oc=5"
   },
   {
+   "id": "7b0bf1e74b69",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하나기술 - 주요사항보고서(회생절차개시신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000490"
+  },
+  {
    "id": "e9ca339f9673",
    "cat": "IT",
    "tags": [],
@@ -91,6 +383,38 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 17:49",
    "url": "https://zdnet.co.kr/view/?no=20261215170448"
+  },
+  {
+   "id": "ac0e41ea4570",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)티디엘 - [기재정정]주요사항보고서(회생절차개시신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000495"
+  },
+  {
+   "id": "57729b5f0fe5",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울 재개발 토지, 부부 공동명의도 입주권 받는다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 17:48",
+   "url": "https://www.hankyung.com/article/2026121519741"
+  },
+  {
+   "id": "eaaa62ae6f79",
+   "cat": "국제",
+   "tags": [],
+   "title": "[단독] 보조금에 도로·용수까지…SK 'TSMC급 혜택' 받을까",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 17:47",
+   "url": "https://www.hankyung.com/article/2026121519671"
   },
   {
    "id": "70fc2a2ed7c9",
@@ -147,6 +471,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 17:39",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PU2s4ZEJpLXZXMS1UTTk5X1FRUGNIN2hWTXFmNF9seVhTOWZXWDRJLXc5VzZ3R2NuTVhiRGh2YXBHa3NBQTYtTGFNN0hoV2JsSVJvYUJaRFdkdw?oc=5"
+  },
+  {
+   "id": "580b05bc80c8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 바로 옆자리서 관세정책 때린 시진핑",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 17:39",
+   "url": "https://www.hankyung.com/article/2026121518961"
   },
   {
    "id": "06408a82dfc2",
@@ -233,6 +569,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 17:33",
    "url": "https://zdnet.co.kr/view/?no=20261215172614"
+  },
+  {
+   "id": "53baa205eba5",
+   "cat": "국제",
+   "tags": [],
+   "title": "EU 전기차 보조금, 공장없는 日은 배제",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 17:33",
+   "url": "https://www.hankyung.com/article/2026121518761"
+  },
+  {
+   "id": "10434ebc6b48",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"진보가 노동자 비하?\"…김어준 '토스트 알바 발언' 뭇매",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 17:33",
+   "url": "https://www.hankyung.com/article/2026121518777"
   },
   {
    "id": "19f46662e55a",
@@ -483,6 +839,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fWlViN2dIQ2JUcUlYcFE3RDBLdzRXYXA4QjJWamdjU2JyV3A5ay02VnZkLTh2eDhkRS1hU0x6MXdONzBkMzVUTFNUZEZxWHVlLXpzbnVRYjF6Y2JWU01LNlZNQ1Nqc3M?oc=5"
   },
   {
+   "id": "61ded7427d2c",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"미분양 싸게 팔 땐 기존 계약자도 같은 혜택줘야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 17:22",
+   "url": "https://www.hankyung.com/article/2026121517951"
+  },
+  {
    "id": "a360e03317d4",
    "cat": "공시",
    "tags": [
@@ -573,6 +939,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 17:15",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZnFTbjk5Qm9zcWFzdUtGT0pQRld4YXl3R2w1VkdpZ295bHh1Y2Fic1F0djYtQ1htZmluamJqaDBjWUNwRnNGNnlKNjh5dENtaUJYdVFjMm9uOEN3UXBaNUdTbmp3eHdr?oc=5"
+  },
+  {
+   "id": "89cc582fb2b1",
+   "cat": "사회",
+   "tags": [],
+   "title": "'송종국 딸' 송지아 깜짝 근황…한국서 고배 마시더니 '반전'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 17:14",
+   "url": "https://www.hankyung.com/article/202612151744i"
   },
   {
    "id": "d5b1f7a0e9bb",
