@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-16 05:15",
+ "updated": "2026-12-16 05:30",
  "count": 4000,
  "items": [
+  {
+   "id": "761b4df406d7",
+   "cat": "증권",
+   "tags": [],
+   "title": "JP모간, 내년 S&P500 목표치 8200→7700…월가 낙관론 후퇴",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 05:07",
+   "url": "https://www.hankyung.com/article/202612162298i"
+  },
   {
    "id": "925958096b78",
    "cat": "업무",
@@ -33,6 +43,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 05:00",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR08wLURwbVI3dHI4a2V3a2FRLVJwZ0lKLThrTG9yUHFBQjBJeHlKalQ1eHRuTnRFc0plZWZYZHlrVHpIU3YzWmFsZXhoelFkRlB6N1M3dzFtWF9UU2M5TC1PcVBTOW9BaHJMUDljclNNRmpGRTktbk5MeWFyQ0loMw?oc=5"
+  },
+  {
+   "id": "04e05f9db319",
+   "cat": "업무",
+   "tags": [],
+   "title": "한층 과감해진 시진핑, 힘 빠진 트럼프...中 과잉생산·환율조작 지적 못할 듯[이상은의 워싱턴나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 05:00",
+   "url": "https://www.hankyung.com/article/202612152090i"
+  },
+  {
+   "id": "6b0417117e60",
+   "cat": "증권",
+   "tags": [],
+   "title": "뉴욕연은 총재 “AI發 인플레 장기화…내년 추가 금리 인상 필요”",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 04:53",
+   "url": "https://www.hankyung.com/article/202612162296i"
   },
   {
    "id": "3afdb2058f6c",
@@ -42783,40 +42813,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 18:44",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54dms5SzdRQlNCZG9va2JXa1BtbTROMjVscTZUdTZ1MWQ3QUE5cmNHX0FOTnNJbWRTSmhjWmtEdDFvcUE0VjdTcDdGejdBLWpXS1hKWU9Dc3VMQQ?oc=5"
-  },
-  {
-   "id": "3923d1479672",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)와이지-원 - 최대주주변경을수반하는주식담보제공계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-09 18:43",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900729"
-  },
-  {
-   "id": "6b5d92891b40",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)와이지-원 - 최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-09 18:42",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900722"
-  },
-  {
-   "id": "a501b812cf2a",
-   "cat": "사회",
-   "tags": [],
-   "title": "유철균 \"AI 시대, 1조 인프라보다 100억 R&D 유치 더 중요\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 18:42",
-   "url": "https://www.hankyung.com/article/2026120900241"
   }
  ]
 }
