@@ -1,7 +1,49 @@
 {
  "month": "2026-12",
- "count": 8505,
+ "count": 8515,
  "items": [
+  {
+   "id": "39497f63cc6b",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성SDS, 챗GPT 이어 클로드 판매 확대…공식 리셀러 참여",
+   "desc": "삼성SDS가 오픈AI의 '챗GPT'에 이어 앤트로픽의 '클로드' 영업을 강화한다. 글로벌 인공지능(AI) 기업의 서비스를 국내 기업에 공급하고 시스템 구축과 운영까지 담당한다. 클로드를 도입한 삼성 관계사도 지난 7…",
+   "src": "디일렉",
+   "date": "2026-12-15 09:13",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66837"
+  },
+  {
+   "id": "16d33110508b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성E&A - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 09:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215800049"
+  },
+  {
+   "id": "e195882e5cad",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"가벼운 장난\"…이민자 폭행 사망에 무죄 주장한 10대",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 09:04",
+   "url": "https://www.hankyung.com/article/2026121598097"
+  },
+  {
+   "id": "bdb6285e8ce6",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"연말에 돈 나갈 곳 투성인데\"…'단기 알바'에 지원 폭주",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 09:01",
+   "url": "https://www.hankyung.com/article/202612150051i"
+  },
   {
    "id": "646d8fd0d236",
    "cat": "IT",
@@ -77,6 +119,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261215082605"
   },
   {
+   "id": "3c23efd510a2",
+   "cat": "사회",
+   "tags": [],
+   "title": "30년간 곁에서 일한 비서에 40억…버핏의 마지막 유언장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 08:37",
+   "url": "https://www.hankyung.com/article/2026121599397"
+  },
+  {
    "id": "2288384f559b",
    "cat": "업무",
    "tags": [],
@@ -85,6 +137,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 08:33",
    "url": "https://zdnet.co.kr/view/?no=20261215080242"
+  },
+  {
+   "id": "ac9ce80e0c16",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"AI인 줄 알았다\" 반응 쏟아지더니…영어 강사의 뜻밖의 고백",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 08:33",
+   "url": "https://www.hankyung.com/article/202612159917H"
   },
   {
    "id": "9c840ea427c0",
@@ -335,6 +397,18 @@
    "url": "https://www.hankyung.com/article/202612159860i"
   },
   {
+   "id": "676c31320819",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 관세휴전 연장 즉답 피한 트럼프...긴장 다시 고조되나[이태규의 워싱턴 플레이북] - 서울경제",
+   "desc": "中 관세휴전 연장 즉답 피한 트럼프...긴장 다시 고조되나[이태규의 워싱턴 플레이북] 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 08:02",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WNFNCVGtQeV9IaW9PWFFEdllzaUdMZXhsNGtHZVY1aTVPZTV0MXlpNjFXX0tsYmtRVFJiNEMyU3lCYVpqR3JUalp3emRtMFFVVkHSAVNBVV95cUxPZ0JtTE1nM2x3MUtEdGliS2pRYzlneDdxMHZVN3IwcXM4UVFGNTJPeHFqYTFqVVRIcGxuRWh4LWxLN2ZCZHRuNGNSTjZQZWYydFNpNA?oc=5"
+  },
+  {
    "id": "98e4aa0ada9c",
    "cat": "증권",
    "tags": [],
@@ -499,6 +573,26 @@
    "url": "https://www.hankyung.com/article/202612159799i"
   },
   {
+   "id": "9fa6c88193e8",
+   "cat": "업무",
+   "tags": [],
+   "title": "日 닛케이 “SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획”",
+   "desc": "SK하이닉스가 일본 미야기현에 수천억 엔 규모의 반도체 후공정(패키징·테스트) 공장을 신설하는 방안을 추진하고 있다고 일본 니혼게이자이신문(닛케이)이 15일 보도했다. 닛케이에 따르면 SK하이닉스는 일본 내 여러 후…",
+   "src": "전자신문",
+   "date": "2026-12-15 07:34",
+   "url": "https://www.etnews.com/20261215000019"
+  },
+  {
+   "id": "ef294cb6dce8",
+   "cat": "일반",
+   "tags": [],
+   "title": "구글, 오픈AI·메타 이어 에이전트 출시…'모두의 AI' 공개일 상륙",
+   "desc": "구글이 이용자의 일상을 관리하고 각종 업무를 대신 수행하는 개인용 인공지능(AI) 에이전트를 한국 등 4개국에 출시했다. '모두의 AI' 출시일에 오픈AI '닷츠', 앤트로픽 '클로드 듀엣', 메타 '뮤즈'에 이은…",
+   "src": "전자신문",
+   "date": "2026-12-15 07:34",
+   "url": "https://www.etnews.com/20261215000018"
+  },
+  {
    "id": "e334de8aee23",
    "cat": "업무",
    "tags": [],
@@ -527,6 +621,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 07:30",
    "url": "https://www.hankyung.com/article/202612149227i"
+  },
+  {
+   "id": "e2d5914c5800",
+   "cat": "일반",
+   "tags": [],
+   "title": "앤트로픽, '클로드 파트너'로 삼성·LG·SK·메가존 선정",
+   "desc": "앤트로픽 국내 공식 파트너로 삼성SDS, LG CNS, SK AX, 메가존클라우드 등 4개사가 선정됐다. 앤트로픽은 한국과 일본에서 '클로드 파트너 네트워크' 리셀러 프로그램을 처음 선보인다고 15일 밝혔다. 현지…",
+   "src": "전자신문",
+   "date": "2026-12-15 07:26",
+   "url": "https://www.etnews.com/20261215000017"
   },
   {
    "id": "7a2baef79ac1",
