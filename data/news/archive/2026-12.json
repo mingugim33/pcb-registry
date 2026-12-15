@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 8740,
+ "count": 8748,
  "items": [
+  {
+   "id": "9fecd7e10f44",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"엔비디아 中 유출 못 막으면서\"…美 수출규제 거부한 유럽",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 12:28",
+   "url": "https://www.hankyung.com/article/202612150411i"
+  },
+  {
+   "id": "ace1219ec7df",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 베트남·인도와 무역협정 서명…최대 35%·25% 관세 위협 속 합의 - 아시아투데이",
+   "desc": "미국, 베트남·인도와 무역협정 서명…최대 35%·25% 관세 위협 속 합의 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 12:14",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUzU1MGhlX3NEeExMV2RUb000ZEd5bVNjNmF1Wk5KNERaM2huSXRJZzJLRzk0OXlXbTdtc0lUTTE3cUUwOExpTFJfakFZRHBSVTItZlB4Z1Y4YUdNeEk0R2hiYW9fLTRwSXgxTGNn?oc=5"
+  },
+  {
+   "id": "3ac5302a3c03",
+   "cat": "IT",
+   "tags": [],
+   "title": "알리익스프레스, 연말 맞이 '메리 윈터' 프로모션 진행…겨울 레저 용품부터 연말 선물까지",
+   "desc": "[지디넷코리아] 12월 15일부터 18일까지 나흘간 진행… 전 카테고리 최대 60% 할인 및 베스트셀러 특가 운영 광군제 기간 스키 카테고리 거래액 전월 대비 310% 성장… 겨울 레저 상품 구성 강화 서울, 대한민…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 12:10",
+   "url": "https://zdnet.co.kr/view/?no=20261215121002"
+  },
   {
    "id": "047291825863",
    "cat": "연예",
@@ -31,6 +65,26 @@
    "src": "전자신문",
    "date": "2026-12-15 12:00",
    "url": "https://www.etnews.com/20261215000030"
+  },
+  {
+   "id": "5e620fc42c61",
+   "cat": "IT",
+   "tags": [],
+   "title": "두 개발자가 만든 서울 배경 좀비 슈팅…이펙트웨이브의 신작 이야기",
+   "desc": "[지디넷코리아]두 명의 개발자가 설립한 이펙트웨이브는 지난달 서울을 배경으로 한 신작 '좀비 서바이버: 서울(Zombie Survivor: Seoul)'을 출시했다.이 게임은 인사동과 탑골공원, 세운상가 등 서울의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261215112638"
+  },
+  {
+   "id": "4becd1ba39a7",
+   "cat": "IT",
+   "tags": [],
+   "title": "숙련자 머릿속 지식을 AI로…SKAI가 그리는 미래 공장",
+   "desc": "[지디넷코리아]스카이월드와이드(SKAI)가 국산 그래프 데이터베이스(DB) 원천기술을 활용해 제조 현장의 인공지능(AI) 운영비 절감과 데이터 자산화에 나선다. 개별 생산라인과 숙련자에게 흩어진 제조 노하우를 AI가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261215113620"
   },
   {
    "id": "e3d56414b042",
@@ -625,6 +679,18 @@
    "url": "https://www.etnews.com/20261215000141"
   },
   {
+   "id": "74c8e2deeddb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관, 美 '관세 25%' 압박에 \"오해 풀어야\"…G20 계기 방미 - 뉴스1",
+   "desc": "김정관, 美 '관세 25%' 압박에 \"오해 풀어야\"…G20 계기 방미 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:55",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJZE9WWTE0M2xiM1JJZ3ZONUFRbzk5WmY2OTd1NmN1UEFKMWFsZENxRU5uNGd5dzV2MlFva1RqUkttOFNrSnFET3VWeXFwYVRGZXhjdg?oc=5"
+  },
+  {
    "id": "a3a92ac15cc3",
    "cat": "업무",
    "tags": [],
@@ -900,6 +966,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 10:34",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIa3BPcFRXaEFKRjM4X0N3cEdTanpGU25iYnZKTUE3ZjJJcGJINmdBeFNVXzY2YXRvaUZpNmU1RlJRUkRPbG9SOENPNTJnVnlKRjU5SGNuV282X03SAWBBVV95cUxQZC16Rm1mbmE0UklLU2dEU0JvbW9XZ3ZxQU40and2Q0FsOGtyZmZxTHJOSC1FRVNyNm9KWnJYelF1RWhGanNNZ04wZG81UTRRaFo3ZVhrcTJ5NU54U3hJUGI?oc=5"
+  },
+  {
+   "id": "fe6b90061fa9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "다카이치, 中 핵심광물 수출규제 비판…시진핑엔 먼저 악수 청해(종합) - 연합뉴스",
+   "desc": "다카이치, 中 핵심광물 수출규제 비판…시진핑엔 먼저 악수 청해(종합) 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:34",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkLXpGbWZuYTRSSUtTZ0RTQm9tb1dndnFBTjRqd3ZDQWw4a3JmZnFMck5ILUVFU3I2b0paclh6UXVFaEZqc01nTjBkbzVRNFFoWjdlWGtxMnk1TnhTeElQYtIBYEFVX3lxTFBkLXpGbWZuYTRSSUtTZ0RTQm9tb1dndnFBTjRqd3ZDQWw4a3JmZnFMck5ILUVFU3I2b0paclh6UXVFaEZqc01nTjBkbzVRNFFoWjdlWGtxMnk1TnhTeElQYg?oc=5"
   },
   {
    "id": "aa6e38742376",
@@ -2126,6 +2204,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 09:03",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45bW1kQTZlVGxaa1dPNzJWY0ZnVkdROHJVdXc0b0diYTl5dnFGdXBMMjJaTjdiY0FyQVNTa3hxUFFrMl84dmEwZGFObUFLOHVRWjhvYw?oc=5"
+  },
+  {
+   "id": "80ce9838f96c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"관세로 호황\" \"보호주의 안돼\"…미·중 관세 놓고 충돌 - JTBC",
+   "desc": "\"관세로 호황\" \"보호주의 안돼\"…미·중 관세 놓고 충돌 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 09:03",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ndXhOLUs2d3BySGdEcExnd1ZJdHBwUGpoWGtxcGx6SGQ0RkZXOTZ6dGxDQjBSNVZ5RmRwN2wtQnAyODgtMXVOXzVqRElCeDUzTGc?oc=5"
   },
   {
    "id": "b2faca16281e",
