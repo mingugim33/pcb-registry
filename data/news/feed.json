@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-15 12:30",
+ "updated": "2026-12-15 12:45",
  "count": 4000,
  "items": [
+  {
+   "id": "1f854f7945bd",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프 \"난 자유시장주의자\"…대중 AI 반도체 수출 허용론에 무게",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 12:41",
+   "url": "https://www.hankyung.com/article/2026121508657"
+  },
+  {
+   "id": "670cb3ef24c8",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프 \"난 자유시장주의자\"…대중 AI 반도체 수출 허용론에 무게 - 한국경제",
+   "desc": "트럼프 \"난 자유시장주의자\"…대중 AI 반도체 수출 허용론에 무게 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 12:41",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zN1hoZmM3X1c4aXk3MDg3MTJaTzViRHdIeDRROUIzeHdILW5FVGZlc1NqSk5NdUJiNVAzYjNZQS1qNFBzT3lwZ2I5RGdxVVI1eUp0ZGtCckNOdw?oc=5"
+  },
   {
    "id": "9fecd7e10f44",
    "cat": "업무",
@@ -13,6 +33,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-15 12:28",
    "url": "https://www.hankyung.com/article/202612150411i"
+  },
+  {
+   "id": "818963bc95b9",
+   "cat": "사회",
+   "tags": [],
+   "title": "1인가구 824만 시대…남성은 30대·여성은 70세 이상 최다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 12:25",
+   "url": "https://www.hankyung.com/article/2026121508647"
   },
   {
    "id": "ace1219ec7df",
@@ -35,6 +65,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 12:10",
    "url": "https://zdnet.co.kr/view/?no=20261215121002"
+  },
+  {
+   "id": "afebb4431190",
+   "cat": "경제",
+   "tags": [],
+   "title": "딸기 뺀 '맨빵' vs 62만원 호텔 케이크…日 성탄절도 극과 극",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 12:07",
+   "url": "https://www.hankyung.com/article/2026121506727"
   },
   {
    "id": "047291825863",
@@ -85,6 +125,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 12:00",
    "url": "https://zdnet.co.kr/view/?no=20261215113620"
+  },
+  {
+   "id": "e226d11d7a17",
+   "cat": "증권",
+   "tags": [],
+   "title": "DB생명·삼성카드 등 소비자보호 '양호'…토스증권 등 9개사 '미흡'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 12:00",
+   "url": "https://www.hankyung.com/article/2026121506836"
   },
   {
    "id": "e3d56414b042",
@@ -233,6 +283,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261215094639"
   },
   {
+   "id": "8efad862029b",
+   "cat": "경제",
+   "tags": [],
+   "title": "가만히 있어도 14억 더 뛰었다…전국서 '가장 비싼 집' 주인은",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 11:42",
+   "url": "https://www.hankyung.com/article/2026121507707"
+  },
+  {
+   "id": "68d5b8b9af54",
+   "cat": "증권",
+   "tags": [],
+   "title": "대신증권, 18일 유튜브서 '2027년 증시전망' 세미나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 11:41",
+   "url": "https://www.hankyung.com/article/2026121507936"
+  },
+  {
    "id": "278859005ac5",
    "cat": "업무",
    "tags": [
@@ -255,6 +325,30 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 11:40",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43SVBxZ2o4aDlQVXJTenBTVzJxdmwzbk9Lb2RMQkowWS1KN2QteWZ1YzlwYmp2Tl9tTUIxSHNkZ1VCSk54UHlHOTFPXzkwZG5CMk5PQ1pR?oc=5"
+  },
+  {
+   "id": "290a74c32bae",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'15% 관세' 흔들고 '中공장 허가' 임박…김정관 \"美 오해 풀겠다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 11:40",
+   "url": "https://www.hankyung.com/article/202612150768i"
+  },
+  {
+   "id": "36634bfc6672",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI發 해킹 공포에 웃는 삼성SDS…한 달 새 37% 급등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 11:40",
+   "url": "https://www.hankyung.com/article/202612150771i"
   },
   {
    "id": "529cf4560456",
@@ -329,6 +423,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 11:30",
    "url": "https://zdnet.co.kr/view/?no=20261215112906"
+  },
+  {
+   "id": "a422efed5109",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[이슈] 마이애미 G20 정상회의 개막…李 대통령, 트럼프와 전작권·핵잠·관세 등 '한미 팩트시트' 협의 전망 - 폴리뉴스 Polinews",
+   "desc": "[이슈] 마이애미 G20 정상회의 개막…李 대통령, 트럼프와 전작권·핵잠·관세 등 '한미 팩트시트' 협의 전망 폴리뉴스 Polinews",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 11:29",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oUXhieVdmRkwtWlN1TDgtczNpdndONV9RaUJFdWxOY1ktZGpnVDZGRmpKNmdvc3F4Znd1SGJmY1J6bno3RW95NkNZQkI3bHNpYTlBd3F5ODgwd0FfQ2NsOUtPNGdhM3llQVp3bmdB?oc=5"
   },
   {
    "id": "e0cae1a8f91f",
@@ -849,6 +955,18 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YRG55Q1hsR2M2X1h4eVdZamdlQkRtMXEzM2lzTE1zam1hUmcyUGhVVll1S2V1U3E0REFuNEhNZlVFbkllbFlNOEtOTnVLOHZPaTdWbENwUmN2aVJuUUE?oc=5"
   },
   {
+   "id": "fb63e646c288",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "산업장관 방미...\"과잉생산 관세 관련 미국 오해 풀어야\" - YTN",
+   "desc": "산업장관 방미...\"과잉생산 관세 관련 미국 오해 풀어야\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:43",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbTYwZGlEM0RieG9pMzVuVTd2Tk1KcTNjQmowWkZjdV9SLTJ4bE43MFQ0Y1VMM2t1VFozenlTRnVhczl2aE9IdVpOTllvel94aTJ3Tm52UzBWQU9MbFNZNFNuUzIxMllESFVPTnA0SE9jNFI5OHc?oc=5"
+  },
+  {
    "id": "bd7612ed35eb",
    "cat": "국제",
    "tags": [],
@@ -934,6 +1052,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-15 10:38",
    "url": "https://www.hankyung.com/article/202612150546i"
+  },
+  {
+   "id": "0332bfedf9d6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 장관, 한미 관세 후속 협의차 방미…\"오해 풀어야\" - 민주신문",
+   "desc": "김정관 장관, 한미 관세 후속 협의차 방미…\"오해 풀어야\" 민주신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:38",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oSEN0WUkxSktZUF9BNDI3ZFN2MjRMUExGdTdCQzR5WTdwYk1fM0lKX1RBMVBmV0ZMYVE0dHhpemJRcjg1TXp0bmJEcTJseDJsUnd1VnV0NGxiNzBSNWdaekVwOS1Od2dX?oc=5"
   },
   {
    "id": "a9969452683b",
@@ -42594,136 +42724,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-09 08:10",
    "url": "https://www.hankyung.com/article/2026120980527"
-  },
-  {
-   "id": "9e51fc84785b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"트럼프가 원한 해외 기업 대미투자... 정작 한국 기업들은 관세로 불이익\" [美슐랭] - 세계일보",
-   "desc": "\"트럼프가 원한 해외 기업 대미투자... 정작 한국 기업들은 관세로 불이익\" [美슐랭] 세계일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 08:10",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hcUlELXJrbzZRbEh0WThZV3VCbUlVcGhOd1lMM05KTWJXVmlBcDVTVnRsTFRXcC1wU2I4XzlBa18xaTBWOVQ1UmIzbnBjSWc5T00xZm9MeVbSAVRBVV95cUxOWGFuUHl4aEtma2JoeDdBLVgzanltT0t0WkFjakJHOEFxTXNOVmNkeUFBQ3k4TGdyVHV0VElUR21nUE1maEo5MlNaMGxFejFKVHA3WGE?oc=5"
-  },
-  {
-   "id": "81bf2a820cc1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "인도 “미국과 무역협상 막바지”…트럼프, 인도산 제품에 25% 관세 압박 - 파이낸스투데이",
-   "desc": "인도 “미국과 무역협상 막바지”…트럼프, 인도산 제품에 25% 관세 압박 파이낸스투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 08:08",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFVjBvSTFDaW11SVpfUksydWwyR0pEU0E1bmFmcXhSbjFGczBqcGxfN1hSWC1LYzB3WU5SdEZsanhyLTFhY0w2Tld2QU9uQjF5ZmpQNGFJaEtKMkJuT1p6aXNObTRRWDFDd29NTg?oc=5"
-  },
-  {
-   "id": "337938373b6b",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼성전자, 美 모덱서스 19조에 인수…프리마켓서 하락 출발",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 08:08",
-   "url": "https://www.hankyung.com/article/2026120980516"
-  },
-  {
-   "id": "72a43803c3d1",
-   "cat": "업무",
-   "tags": [
-    "공시"
-   ],
-   "title": "빅텍, 한화시스템과 K2 전차 열상 유닛 공급 계약",
-   "desc": "빅텍은 한화시스템과 수출용 K2 전차 열상 유닛 공급 계약을 체결했다고 8일 공시를 통해 밝혔다.계약 금액은 75억원으로 지난해 매출의 9.03%다. 납품 마감 후 10일 내에 현금으로 지급한다. 계약 기간은 202…",
-   "src": "디일렉",
-   "date": "2026-12-09 08:07",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66563"
-  },
-  {
-   "id": "346a111d7114",
-   "cat": "업무",
-   "tags": [],
-   "title": "국제 금값 소폭 하락…Fed 금리 인상에 촉각",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 08:07",
-   "url": "https://www.hankyung.com/article/202612098034i"
-  },
-  {
-   "id": "c1000c382480",
-   "cat": "사회",
-   "tags": [],
-   "title": "강원 향로봉 47.3㎝ 폭설…시간당 최대 4㎝ '눈폭탄'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 08:07",
-   "url": "https://www.hankyung.com/article/202612098044i"
-  },
-  {
-   "id": "4711ed3226cc",
-   "cat": "증권",
-   "tags": [],
-   "title": "[오늘의 증권가 콜] HD현대·LG CNS, 자회사 가치 상승과 AI 인프라에 목표주가 '미소'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 08:07",
-   "url": "https://www.hankyung.com/article/202612097939i"
-  },
-  {
-   "id": "17cbd254d5be",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[마켓라이브] 반도체 약세에 코스피·코스닥 하락 마감…바이오株는 강세",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 08:06",
-   "url": "https://www.hankyung.com/article/202612097934i"
-  },
-  {
-   "id": "a29cb3349f59",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[글로벌 리스크 예측] 캐나다산 알루미늄 40~50% 관세 유지 확률 45%…하루 새 8%p 하락 - 코인리더스",
-   "desc": "[글로벌 리스크 예측] 캐나다산 알루미늄 40~50% 관세 유지 확률 45%…하루 새 8%p 하락 코인리더스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 08:05",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50SzNGVDZsUk9aVTR3MG95cTF6UUdrWTNjcC1mbXI1OFV4MXUwUjFLalNuUFZsS2xxSnMzZ1ExaUVaOVMxRXBSMVpR?oc=5"
-  },
-  {
-   "id": "2ccc5b05aba5",
-   "cat": "업무",
-   "tags": [],
-   "title": "KAI, 시너지IB투자와 우주항공 유망기업 발굴",
-   "desc": "한국항공우주산업(KAI)과 시너비IB투자가 항공우주 분야 혁신 기업을 발굴한다.KAI는 8일 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 시너비IB투자와 지속 가능한 산업 생태계 조성을 위한 항공우주 오픈 이…",
-   "src": "디일렉",
-   "date": "2026-12-09 08:04",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66562"
-  },
-  {
-   "id": "75d6da6bd4c9",
-   "cat": "업무",
-   "tags": [],
-   "title": "한화에어로, 프랑스 방산 업계와 다연장 협력",
-   "desc": "한화에어로스페이스가 프랑스 방산 기업들과 글로벌 장거리 정밀 타격 시장을 공략한다.한화에어로스페이스는 8일 대한민국 국제지상군방위산업전(K-DEX) 전시장에서 사프란 일렉트로닉스&디펜스(E&D), MBDA 프랑스와…",
-   "src": "디일렉",
-   "date": "2026-12-09 08:03",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66561"
-  },
-  {
-   "id": "6a361cbb1708",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"군대 안 갑니다\" 웃던 이기혁…병역특례 절차 밟았다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 08:03",
-   "url": "https://www.hankyung.com/article/202612097989H"
   }
  ]
 }
