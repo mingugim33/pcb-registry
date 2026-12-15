@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 9300,
+ "count": 9304,
  "items": [
+  {
+   "id": "23856948f0af",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아,결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 19:38",
+   "url": "https://www.hankyung.com/article/202612152106i"
+  },
+  {
+   "id": "f53b612220c2",
+   "cat": "경제",
+   "tags": [],
+   "title": "외국인 10조 팔고 하이닉스 매입도 끝…코스피, 누가 받치나",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 19:21",
+   "url": "https://www.hankyung.com/article/2026121521027"
+  },
   {
    "id": "e8f44d54db5c",
    "cat": "국제",
@@ -109,6 +129,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-15 18:43",
    "url": "https://www.hankyung.com/article/202612151748i"
+  },
+  {
+   "id": "7d3d74e71b70",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] \"아랫집에 물 샌다는데 어쩌죠\"…보험사들 비상 걸린 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 18:40",
+   "url": "https://www.hankyung.com/article/2026121518271"
   },
   {
    "id": "ac27aef36f6c",
@@ -645,6 +675,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 18:05",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xN3VmZm5CYm5va0JqMkJFS0c0ZVBnX1BNSnJ3Z1l3emdyV3E3c2RXR3hsczdZTlFjek1hS01oSTVZR0MtdS1UWk5zR1JfVUl5elZvRzgzelpmTTB0bnFB?oc=5"
+  },
+  {
+   "id": "c629c3935c46",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 - YTN",
+   "desc": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 18:05",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQcFQ5cTZNQ3ZYOE8waEdSYld2bmlvaFFrNjI2eWNvanhZSHVwU1VqUTkyNjBIZmhGM01pYjYyeG1KTHJiZTNVUHM1ODc5S3hZZzhrZHlLa3NkS243M21VWTh2TlZuc3lwUlhwV2tRZW1reGJNS1E?oc=5"
   },
   {
    "id": "a3ada59b4f1b",

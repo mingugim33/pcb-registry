@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-15 19:30",
+ "updated": "2026-12-15 19:45",
  "count": 4000,
  "items": [
+  {
+   "id": "23856948f0af",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아,결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 19:38",
+   "url": "https://www.hankyung.com/article/202612152106i"
+  },
+  {
+   "id": "f53b612220c2",
+   "cat": "경제",
+   "tags": [],
+   "title": "외국인 10조 팔고 하이닉스 매입도 끝…코스피, 누가 받치나",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 19:21",
+   "url": "https://www.hankyung.com/article/2026121521027"
+  },
   {
    "id": "e8f44d54db5c",
    "cat": "국제",
@@ -109,6 +129,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-15 18:43",
    "url": "https://www.hankyung.com/article/202612151748i"
+  },
+  {
+   "id": "7d3d74e71b70",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] \"아랫집에 물 샌다는데 어쩌죠\"…보험사들 비상 걸린 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 18:40",
+   "url": "https://www.hankyung.com/article/2026121518271"
   },
   {
    "id": "ac27aef36f6c",
@@ -516,7 +546,7 @@
    "id": "f56c2b763820",
    "cat": "경제",
    "tags": [],
-   "title": "세금 2억 안내고 버티더니…빨래통서 나온 5000만원 '황당'",
+   "title": "\"빨래통에 웬 5000만원이\"…고액 체납자의 기막힌 꼼수",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 18:08",
@@ -586,7 +616,7 @@
    "id": "615254c5c485",
    "cat": "업무",
    "tags": [],
-   "title": "LG이노텍, 반도체기판에 역대 최대 투자",
+   "title": "LG이노텍, 반도체기판에 역대 최대 3조 투자",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 18:06",
@@ -647,6 +677,18 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xN3VmZm5CYm5va0JqMkJFS0c0ZVBnX1BNSnJ3Z1l3emdyV3E3c2RXR3hsczdZTlFjek1hS01oSTVZR0MtdS1UWk5zR1JfVUl5elZvRzgzelpmTTB0bnFB?oc=5"
   },
   {
+   "id": "c629c3935c46",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 - YTN",
+   "desc": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 18:05",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQcFQ5cTZNQ3ZYOE8waEdSYld2bmlvaFFrNjI2eWNvanhZSHVwU1VqUTkyNjBIZmhGM01pYjYyeG1KTHJiZTNVUHM1ODc5S3hZZzhrZHlLa3NkS243M21VWTh2TlZuc3lwUlhwV2tRZW1reGJNS1E?oc=5"
+  },
+  {
    "id": "a3ada59b4f1b",
    "cat": "국제",
    "tags": [],
@@ -670,7 +712,7 @@
    "id": "7bee6fcbd822",
    "cat": "경제",
    "tags": [],
-   "title": "이스타항공, 19년 만에 CI·유니폼 변경",
+   "title": "19년만에 CI 바꾼 이스타 \"내년 中시장 공략\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 18:03",
@@ -680,7 +722,7 @@
    "id": "72f5f5c0e49b",
    "cat": "경제",
    "tags": [],
-   "title": "KT&G 노리던 칼 아이칸의 몰락",
+   "title": "KT&G 노리던 칼 아이컨의 몰락",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 18:03",
@@ -1110,7 +1152,7 @@
    "id": "8dff1744310a",
    "cat": "경제",
    "tags": [],
-   "title": "\"한국산이 유럽산이라고?\"…EU가 초강수 꺼내든 이유",
+   "title": "중국에 '519조' 쓴맛 본 유럽…한국에 '뜻밖의 기회' 왔다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 17:51",
@@ -1332,7 +1374,7 @@
    "id": "555b53777dc5",
    "cat": "경제",
    "tags": [],
-   "title": "이수지 '대치맘 교복' 이제 끝?…몽클레르 대신 뜨는 '이 패딩'",
+   "title": "\"몽클레르 이제 못 입겠다\"…대치맘들 갈아탄 '이 패딩'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 17:41",
@@ -1542,7 +1584,7 @@
    "id": "bba3e89637d8",
    "cat": "경제",
    "tags": [],
-   "title": "결혼 안하고 늦게 하고…1인 가구 824만 '최대'",
+   "title": "1인 가구 824만 '최대'…비혼·고령화 영향",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 17:29",
@@ -42714,48 +42756,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 17:46",
    "url": "https://www.hankyung.com/article/2026120999871"
-  },
-  {
-   "id": "5ea493d3ff00",
-   "cat": "경제",
-   "tags": [],
-   "title": "삼성, AI인프라 빅딜…북미 빅테크 고객·냉각 기술 한꺼번에 확보",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:45",
-   "url": "https://www.hankyung.com/article/2026120900851"
-  },
-  {
-   "id": "800aab9dac16",
-   "cat": "경제",
-   "tags": [],
-   "title": "하만의 2배…삼성전자 19조 초대형 M&A",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:45",
-   "url": "https://www.hankyung.com/article/2026120901371"
-  },
-  {
-   "id": "56c711b0fd13",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)오브젠 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-09 17:44",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900753"
-  },
-  {
-   "id": "22de895bd775",
-   "cat": "경제",
-   "tags": [],
-   "title": "[단독] 매각 대신 합병…자산 27조 국책보험사 생기나",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:44",
-   "url": "https://www.hankyung.com/article/2026120901041"
   }
  ]
 }
