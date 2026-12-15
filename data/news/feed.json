@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-16 08:15",
+ "updated": "2026-12-16 08:30",
  "count": 4000,
  "items": [
+  {
+   "id": "d1934324b6ab",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마켓라이브]12월 16일 증시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 08:10",
+   "url": "https://www.hankyung.com/article/202612162468i"
+  },
+  {
+   "id": "b96e132f205b",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주",
+    "신소재"
+   ],
+   "title": "[밤 사이 해외뉴스] 중국 밖 가격 100배 폭등…희토류 통제에 엔비디아 '블랙웰' 공급까지 흔들리나",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 08:06",
+   "url": "https://www.hankyung.com/article/202612162465i"
+  },
   {
    "id": "d81938fc88e6",
    "cat": "국제",
@@ -11,6 +34,58 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 08:01",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjYXo2d0hVUDNwRUxKclY0UF9pWWxnUThySXphUlNCeDNOMnZhTGhNRkNWdURNNVE5cDE0WjRDX1BFRU1id1V0YWdBNmZzYjh5Rmt5Z0ZyWWpncnlZbVFuMdIBeEFVX3lxTE44VTFnV2p1aGpUaDYwNjVwVnVaX3lqNVdrckhicmVPdGpCTWpkd2lHRHV0RWN0UDFNeGdfQVI2dlFtaWdTWDBpMG40YjNIcS05Y0lSUlV2Nl9zYko4OUZVS2dHT2xONW5Qa2J1Y1hPR1hEN2JTRHIzMQ?oc=5"
+  },
+  {
+   "id": "c29752653e6b",
+   "cat": "경제",
+   "tags": [],
+   "title": "흑자기업 상폐 구제·전자주총 의무화…새해 달라지는 증시제도 [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 08:00",
+   "url": "https://www.hankyung.com/article/2026121520286"
+  },
+  {
+   "id": "017217543163",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"엔비디아마저 흔들린다\"…월가가 짚은 AI 투심 '복귀의 조건'은?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 08:00",
+   "url": "https://www.hankyung.com/article/202612151719i"
+  },
+  {
+   "id": "980b592c4e97",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"제주항공, 항공유 급락에 내년 영업익 두 배 전망…목표가↑\"-한화",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 07:59",
+   "url": "https://www.hankyung.com/article/2026121624756"
+  },
+  {
+   "id": "6c9132a9adfa",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"연말 배당락, 결산배당이 변수…91%가 삼성전자\"-대신",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 07:55",
+   "url": "https://www.hankyung.com/article/2026121624576"
+  },
+  {
+   "id": "fb1c69be21f1",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"주가 54% 빠졌는데 배당이 10%?\"…증권가 주목한 '이 종목'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 07:49",
+   "url": "https://www.hankyung.com/article/2026121624617"
   },
   {
    "id": "ee12e5b142fb",
@@ -37,6 +112,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000003"
   },
   {
+   "id": "92a58aad18b9",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체로 버틴 한국인데…'60조 악재' 등장에 섬뜩한 경고 [테크로그]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 07:43",
+   "url": "https://www.hankyung.com/article/202612151336g"
+  },
+  {
    "id": "d99285b82264",
    "cat": "업무",
    "tags": [],
@@ -57,6 +142,28 @@
    "src": "디일렉",
    "date": "2026-12-16 07:41",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66896"
+  },
+  {
+   "id": "d43a5535e137",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "저가 매수·달러 약세에 국제 금값 1.3% 반등",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 07:41",
+   "url": "https://www.hankyung.com/article/202612162449i"
+  },
+  {
+   "id": "34a70dde53af",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"이마트, 자산 재분배로 개발·운영 분리…신세계프라퍼티 주목\"-IBK",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 07:38",
+   "url": "https://www.hankyung.com/article/2026121624526"
   },
   {
    "id": "521888344b15",
@@ -42696,116 +42803,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-09 23:10",
    "url": "https://www.hankyung.com/article/202612090383i"
-  },
-  {
-   "id": "581084906462",
-   "cat": "업무",
-   "tags": [],
-   "title": "Tsinghua researchers double the lifetime of sensitizer-free deep-blue OLEDs with a new TADF mixed host",
-   "desc": "Researchers from Tsinghua University have developed a new mixed host for deep-blue OLEDs that doubles the device lifetim…",
-   "src": "OLED-Info",
-   "date": "2026-12-09 23:00",
-   "url": "https://www.oled-info.com/tsinghua-researchers-double-lifetime-sensitizer-free-deep-blue-oleds-new-tadf"
-  },
-  {
-   "id": "2489ff55dcc8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\" - 코인리더스",
-   "desc": "앤디 김 \"美, 韓에 착취적 정책…투자 요구하며 관세로 발목\" 코인리더스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 23:00",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lZFVncHd1V0xnWFo4eEE0dTUySzlLX2tTVDVBZHZ1ZWVfNEJDMmxVLU1xUXdULUNIQ2tWdk9QeTl5bWdteDBhSFJn?oc=5"
-  },
-  {
-   "id": "eb16601ffa7e",
-   "cat": "IT",
-   "tags": [],
-   "title": "[부음] 양성운 한국자동차기자협회 수석부회장 조모상",
-   "desc": "[지디넷코리아]▲표수진(향년 96세)씨 별세, 양성운(한국자동차기자협회 수석부회장, 메트로신문 산업부 차장)씨 조모상=광주 국빈장례문화원 301호, 발인 11일 오전 6시30분, 장지 목포 휴 추모공원. ☎ 062-…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 22:55",
-   "url": "https://zdnet.co.kr/view/?no=20261209225554"
-  },
-  {
-   "id": "232603bbc247",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "25억달러 엔비디아 AI칩 밀반출… 中 군부 연계 기업도 고객",
-   "desc": "미국의 수출 통제 대상인 엔비디아의 첨단 인공지능(AI) 반도체가 중국으로 흘러 들어간 구체적인 경위가 드러났다. 싱가포르 클라우드 업체 메가스피드가 미국 서버 제조업체 경영진과 중국인 사업가 등을 통해 AI 반도체…",
-   "src": "디일렉",
-   "date": "2026-12-09 22:46",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66627"
-  },
-  {
-   "id": "e1067ad3658c",
-   "cat": "업무",
-   "tags": [],
-   "title": "일진디스플레이, 코스피 상장 24년 만에 퇴출 위기",
-   "desc": "일진디스플레이가 유가증권시장(코스피) 상장 24년 만에 상장폐지 위기에 놓였다. 지난해 주력 사업인 사파이어 웨이퍼 생산을 중단한 뒤 한국거래소로부터 1년간의 개선기간을 부여받았으나 상장 유지 기준을 충족하지 못했다…",
-   "src": "디일렉",
-   "date": "2026-12-09 22:45",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66628"
-  },
-  {
-   "id": "ad6b70b80443",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "AMD 프리마켓 1.79% 하락…미국 대중국 AI 반도체 수출 규제에 긴장 - 제민일보",
-   "desc": "AMD 프리마켓 1.79% 하락…미국 대중국 AI 반도체 수출 규제에 긴장 제민일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 22:38",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVUEp6cWkzalh4QzZXSzlNNnQwU1NXZjRTM3NGM3JUaGtvQmhJTWhGZ19KRFhlRWtneGx6SGo1dlNYZmZ2X1U4alhQazFXWUpIR3RaRDhBSnFsaUxuOEtKOFB4azR3dw?oc=5"
-  },
-  {
-   "id": "0428cf6918dd",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "AMD 프리마켓 1.79% 하락…미국 대중국 AI 반도체 수출 규제에 긴장 - 제민일보",
-   "desc": "AMD 프리마켓 1.79% 하락…미국 대중국 AI 반도체 수출 규제에 긴장 제민일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 22:38",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qSV80MnV6S2RLRVNueHdkSU5HR19DN3FGeU9hb2hvUFVuYmJfTVhDVnFaNUxuRlQ4NTJrTmg0bTdMR3JtVDVCQ1FZaWNNaDc2dVR0UnpUajRQTy1yUHEtVkhpc1p5TEU?oc=5"
-  },
-  {
-   "id": "e523ff5840c7",
-   "cat": "IT",
-   "tags": [],
-   "title": "15억 주고 산 아파트 어떡하라고…내년 '파멸적 하락' 경고한 유튜버",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-09 22:33",
-   "url": "https://www.hankyung.com/article/2026120903617"
-  },
-  {
-   "id": "be763ff8eb22",
-   "cat": "일반",
-   "tags": [],
-   "title": "“몸무게 1톤, 길이는 4.8m”… 초대형 백상아리 '매그너스' 美 해안가서 확인",
-   "desc": "미국 노스캐롤라이나주 해안에서 몸무게가 1톤에 달하는 초대형 백상아리가 확인됐다. 해양생물 연구기관이 북대서양 서부에서 추적 장치를 부착한 백상아리 가운데 가장 큰 개체로 기록됐다. 8일(현지시간) 미국 CBS뉴스에…",
-   "src": "전자신문",
-   "date": "2026-12-09 22:30",
-   "url": "https://www.etnews.com/20261209000343"
-  },
-  {
-   "id": "868e6564a26c",
-   "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "美 국민 절반 \"AI는 인류에 해롭다\"…젠슨 황에도 싸늘한 시선",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 22:19",
-   "url": "https://www.hankyung.com/article/202612090364i"
   }
  ]
 }
