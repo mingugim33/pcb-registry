@@ -1,7 +1,137 @@
 {
  "month": "2026-12",
- "count": 8515,
+ "count": 8552,
  "items": [
+  {
+   "id": "6342140a6a26",
+   "cat": "IT",
+   "tags": [],
+   "title": "‘나홀로 집에’ 케빈처럼 마트 장 봤더니…36년 만에 물가 3배↑",
+   "desc": "[지디넷코리아]크리스마스 대표 영화 ‘나 홀로 집에’에서 주인공 케빈이 구매한 식료품과 생활용품을 올해 다시 구매하면 얼마가 들까. 영화가 개봉한 1990년 당시 20달러도 채 되지 않았던 장바구니 물가는 36년 만…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:27",
+   "url": "https://zdnet.co.kr/view/?no=20261215090219"
+  },
+  {
+   "id": "37a29c5e7b56",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국의 대중국 AI 칩 수출 통제에도···베이징대 학생들, 블랙웰 GPU 활용해 과제 수행 - Benzinga",
+   "desc": "미국의 대중국 AI 칩 수출 통제에도···베이징대 학생들, 블랙웰 GPU 활용해 과제 수행 Benzinga",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 09:27",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNbEtTdnI3bUZSV0h1M3BLWlVOMVB6V2ZlY2R4ckNkUDZab083S0FjZzNrbXBUbHQ1N2E5U1FFTk01dGZhVVZPQzh3cVhsZnlWc0R5enY1VUVPWC0weVNJaG5TcVRSWWpuVmQ0M2RtUVppWFlCdGRuZUJwSEJqMjlhemp3R29pYUtZS1hTYmlOWm0yRmhyNW52Ml9ndmV1VEFmc1J3UUZiZmFJM2t3d1FQSDQxQzJUMktEbVR0LXl1RFR0OVVqV1FLTllJaGd6ekYxOWhEMDIzLVNUTFJ0clF6NkozQVRoS00zM3E1SzQ4QW04TUVMNGpUNjJKUklONm5iamJyaWJHN1FUMGpCeFd2dG1WS0ZBVm1KQ2d5djhjRVBxUV9OMkpIWnRyZjNnNEJZWUFmV2dvUXdNWVpGaEhSN1Bvc1ZYdUR6TkE?oc=5"
+  },
+  {
+   "id": "7f8a75b9214c",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"말하면 AI가 클릭\"…오픈AI, 컴퓨터 사용법 바꾼다",
+   "desc": "[지디넷코리아]오픈AI가 사람 목소리를 듣고 컴퓨터를 실시간으로 조작하는 인공지능(AI) 서비스를 선보였다. 복잡한 소프트웨어(SW) 사용법을 배우지 않아도 말로 원하는 작업을 수행할 수 있도록 했다.오픈AI는 14…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:24",
+   "url": "https://zdnet.co.kr/view/?no=20261215072651"
+  },
+  {
+   "id": "a1de67481e15",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "자금 조달 난항 겪는 英 엔스케일…우회 상장까지 검토",
+   "desc": "[지디넷코리아]영국 인공지능(AI) 클라우드 기업 엔스케일이 자금 조달에 어려움을 겪으면서 우회 상장까지 검토한 것으로 전해졌다. 기업공개(IPO) 연기와 데이터센터 건설 중단, 기업 인수 철회 등 잇단 악재로 사업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:24",
+   "url": "https://zdnet.co.kr/view/?no=20261215084037"
+  },
+  {
+   "id": "df18900cb2c6",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 멸종론 선 그은 앤트로픽…개발 경쟁엔 '속도 제한' 주문",
+   "desc": "[지디넷코리아]다리오 아모데이 앤트로픽 최고경영자(CEO)가 향후 10년 내 인공지능(AI)이 인류를 멸종시킬 확률이 10%를 넘는다는 자사 연구진의 평가에 반박하면서도 AI 개발 속도를 제한하는 규제가 필요하다는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:24",
+   "url": "https://zdnet.co.kr/view/?no=20261215085518"
+  },
+  {
+   "id": "c30346859c7e",
+   "cat": "IT",
+   "tags": [],
+   "title": "오라클, 클라우드 인프라 매출 146% 급증…AI 투자 효과 본격화",
+   "desc": "[지디넷코리아]오라클이 대규모 인공지능(AI) 데이터센터 투자에 힘입어 시장 예상치를 웃도는 실적을 거뒀다. 클라우드 인프라 매출이 두 배 이상 늘면서 전체 매출 증가분의 99%를 차지했다.다만 공격적인 설비 투자로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:23",
+   "url": "https://zdnet.co.kr/view/?no=20261215090924"
+  },
+  {
+   "id": "506f3ce892c5",
+   "cat": "경제",
+   "tags": [],
+   "title": "스노우피크, 회원정보 7313건 비정상 접근…노출 규모는 '깜깜이'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 09:23",
+   "url": "https://www.hankyung.com/article/202612150081i"
+  },
+  {
+   "id": "a8da283cc272",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프·시진핑, G20서 관세 문제 이견…무역 휴전 연장 앞두고 신경전 - 조세일보",
+   "desc": "트럼프·시진핑, G20서 관세 문제 이견…무역 휴전 연장 앞두고 신경전 조세일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 09:23",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92RGZsYUlZaldBZVh1QlR2bkJrV1dKQkIyczg2WDdqV0FnT0NyYmdiOFJYTWpXd0MtNEo4TjlGMWE3aldmU2s4d0VIa3l6ZGZSLVJqdzBGWVFSWG12U1g0QWhCWk5Pb09jX0lhU2lRUENBVVd3?oc=5"
+  },
+  {
+   "id": "88e8e644a7d3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한신공영 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 09:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215800050"
+  },
+  {
+   "id": "f1f5910b14ae",
+   "cat": "IT",
+   "tags": [],
+   "title": "한화비전, 차세대 영상관제 솔루션 '블레이즈' 국내 출시",
+   "desc": "[지디넷코리아]한화비전은 10일 경기 성남 판교R&D센터에서 '2026 파트너스 데이'를 열고 차세대 영상관제 솔루션 '블레이즈(BLAZE)' 국내 출시를 알렸다고 15일 밝혔다. 블레이즈는 미국 등 글로벌 시장에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:19",
+   "url": "https://zdnet.co.kr/view/?no=20261215090803"
+  },
+  {
+   "id": "851fab21eaa9",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[개장시황] AI 투자 불안에 삼성전자·SK하이닉스 약세…코스피 5100선 내줘",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 09:19",
+   "url": "https://www.hankyung.com/article/202612150128i"
+  },
+  {
+   "id": "e33cb3d144e9",
+   "cat": "IT",
+   "tags": [],
+   "title": "설 선물 예약 매출 67%가 ‘5만원 미만’…롯데마트, 실속형 늘린다",
+   "desc": "[지디넷코리아]롯데마트가 설 선물세트 사전예약에서 5만원 미만 상품을 늘린다. 최근 2년간 설 예약 매출의 약 3분의 2가 이 가격대에 집중된 점을 반영했다.롯데마트는 오는 17일부터 내년 1월 27일까지 42일간…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:17",
+   "url": "https://zdnet.co.kr/view/?no=20261215090736"
+  },
   {
    "id": "39497f63cc6b",
    "cat": "업무",
@@ -11,6 +141,38 @@
    "src": "디일렉",
    "date": "2026-12-15 09:13",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66837"
+  },
+  {
+   "id": "e58c42c5f5c9",
+   "cat": "IT",
+   "tags": [],
+   "title": "코드프레소, 익산서 제조 AI 확산•AI 인재 양성 추진…투자협약 후속 사업 계획 밝혀",
+   "desc": "[지디넷코리아] 지역 제조기업의 생산공정·품질관리·업무 자동화에 AI 도입 지원 홀로테크허브와 AI 기반 콘텐츠·실감형 서비스 발굴, 지역 대학·기업 대상 실무 AI 교육 추진 AXMOS와 연계해 지역 산업의 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:10",
+   "url": "https://zdnet.co.kr/view/?no=20261215091003"
+  },
+  {
+   "id": "dec9bffa2119",
+   "cat": "증권",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "오라클, 텍사스 데이터센터 속도전에 호실적…'젠슨황 불똥'에 수주잔고 감소",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 09:09",
+   "url": "https://www.hankyung.com/article/202612150106i"
+  },
+  {
+   "id": "3b3f4a5b5828",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 장 초반 5000선 사수 안간힘…AI 불안·금리인상 여파",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 09:09",
+   "url": "https://www.hankyung.com/article/2026121500606"
   },
   {
    "id": "16d33110508b",
@@ -25,6 +187,46 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215800049"
   },
   {
+   "id": "594eec53e361",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설 검토\"",
+   "desc": "[지디넷코리아]SK하이닉스가 일본 미야기현에 반도체 후공정 공장을 신설할 계획이라고 일본 니혼게이자이신문(닛케이)이 15일 보도했다. 닛케이에 따르면 SK하이닉스는 2027년 중 공장 신설 계획 발표를 목표로 한국과…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:08",
+   "url": "https://zdnet.co.kr/view/?no=20261215090118"
+  },
+  {
+   "id": "ad57a6d1aa97",
+   "cat": "IT",
+   "tags": [],
+   "title": "수학 어려워하는 우리 아이…문제 풀이만이 답은 아니었다",
+   "desc": "[지디넷코리아]수학 문제를 잘 풀기 위해서는 계산 능력뿐 아니라 언어를 이해하고 논리적으로 사고하는 능력도 중요하다는 연구 결과가 나왔다. 수학에 어려움을 겪는 학생에게 무조건 문제를 많이 풀게 하기보다 어떤 인지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:07",
+   "url": "https://zdnet.co.kr/view/?no=20261214224810"
+  },
+  {
+   "id": "df1aaef7d180",
+   "cat": "IT",
+   "tags": [],
+   "title": "설 선물도 일찍 살수록 혜택…이마트, 17일 사전예약 시작",
+   "desc": "[지디넷코리아]이마트가 설 선물세트 사전예약에 나선다. 구매 시기가 빠를수록 상품권 혜택을 높이고 100만원 이상 구매 고객에게는 배송 지연 보상제도를 적용한다.이마트는 오는 17일부터 내년 1월 27일까지 42일간…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:07",
+   "url": "https://zdnet.co.kr/view/?no=20261215090115"
+  },
+  {
+   "id": "4742cffc1bea",
+   "cat": "증권",
+   "tags": [],
+   "title": "초고수들, 삼성전자 사고 SK하이닉스 팔아…코스피 인버스 재매수",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 09:05",
+   "url": "https://www.hankyung.com/article/202612159942i"
+  },
+  {
    "id": "e195882e5cad",
    "cat": "국제",
    "tags": [],
@@ -35,6 +237,38 @@
    "url": "https://www.hankyung.com/article/2026121598097"
   },
   {
+   "id": "989755df45f5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"관세로 호황\" \"보호주의 안돼\"…미·중 관세 놓고 충돌 - JTBC",
+   "desc": "\"관세로 호황\" \"보호주의 안돼\"…미·중 관세 놓고 충돌 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 09:03",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45bW1kQTZlVGxaa1dPNzJWY0ZnVkdROHJVdXc0b0diYTl5dnFGdXBMMjJaTjdiY0FyQVNTa3hxUFFrMl84dmEwZGFObUFLOHVRWjhvYw?oc=5"
+  },
+  {
+   "id": "b2faca16281e",
+   "cat": "IT",
+   "tags": [],
+   "title": "‘영원한 화학물질’ 논란…美 치폴레, 2000개 매장 그릴 코팅 제거",
+   "desc": "[지디넷코리아]미국 멕시코 음식 전문 프랜차이즈 치폴레가 약 2000개 매장에서 사용하는 그릴의 코팅을 제거하기로 했다. 음식이 달라붙지 않도록 하는 코팅에 이른바 ‘영원한 화학물질’이 포함됐다는 지적이 소셜미디어(…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:02",
+   "url": "https://zdnet.co.kr/view/?no=20261215090003"
+  },
+  {
+   "id": "7c4623eec98e",
+   "cat": "IT",
+   "tags": [],
+   "title": "접는 폰 다음은 '밀어 늘리는 폰'…삼성, 'Z 플렉스' 상표 확보",
+   "desc": "[지디넷코리아]삼성전자가 ‘Z 플렉스(Z Flex)’라는 새로운 상표를 출원하면서 화면을 밀어 확장하는 슬라이더블 스마트폰을 선보일 가능성이 제기되고 있다.IT매체 폰아레나 등 외신은 14일(현지시간) 삼성전자가 국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 09:02",
+   "url": "https://zdnet.co.kr/view/?no=20261215082727"
+  },
+  {
    "id": "bdb6285e8ce6",
    "cat": "사회",
    "tags": [],
@@ -43,6 +277,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 09:01",
    "url": "https://www.hankyung.com/article/202612150051i"
+  },
+  {
+   "id": "29c8cd70210b",
+   "cat": "IT",
+   "tags": [],
+   "title": "씨젠 \"에코바디스 ESG평가서 글로벌 상위 12%…실버메달 획득\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 08:59",
+   "url": "https://www.hankyung.com/article/202612150055i"
+  },
+  {
+   "id": "25f174970648",
+   "cat": "증권",
+   "tags": [],
+   "title": "무너진 7000...월가 \"당분간 조정 지속\" [김현석의 월스트리트나우]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 08:59",
+   "url": "https://www.hankyung.com/article/202612150026i"
   },
   {
    "id": "646d8fd0d236",
@@ -67,6 +321,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261215085734"
   },
   {
+   "id": "7e2f136c7ff2",
+   "cat": "IT",
+   "tags": [],
+   "title": "로엔서지컬 \"인도네시아서 자메닉스 단독 심포지엄·라이브 수술 성료\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 08:55",
+   "url": "https://www.hankyung.com/article/202612150032i"
+  },
+  {
    "id": "2488f1642c7c",
    "cat": "IT",
    "tags": [],
@@ -75,6 +339,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 08:53",
    "url": "https://zdnet.co.kr/view/?no=20261215085350"
+  },
+  {
+   "id": "1caf0ee2ff35",
+   "cat": "IT",
+   "tags": [],
+   "title": "대웅제약, 세명종합병원 전 병동에 '씽크' 공급 … 경산 지역 최초 AI 스마트병동 구축",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 08:49",
+   "url": "https://www.hankyung.com/article/202612150017i"
+  },
+  {
+   "id": "feaef94e0c59",
+   "cat": "경제",
+   "tags": [],
+   "title": "글로벌 투자은행 9곳, S&P500 내년 말 8500선 전망",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:49",
+   "url": "https://www.hankyung.com/article/202612150019i"
   },
   {
    "id": "e3c1db9ee8f0",
@@ -87,6 +371,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261215084609"
   },
   {
+   "id": "95f3705da1e1",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[밤 사이 해외뉴스 영상] 레임덕 맞은 트럼프의 시험대 된 마이애미 G20…시진핑과 원유 정제 손잡을까?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:45",
+   "url": "https://www.hankyung.com/article/202612159992i"
+  },
+  {
    "id": "13220dfde7e3",
    "cat": "국제",
    "tags": [],
@@ -95,6 +391,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 08:44",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hSldZZFh3cktILWdlNEVHWlNqQTZCUDFHYU1Dc1hVc29YZlJfU0s0RkNqOTNNSFVDRkFNZUFCYWhzdzQwX2l4WF94d3Q5QUV3WmlMeVpUTVdyY05sNlh3N3RxcnpRM3pLalIwbm4ySk8wWHM?oc=5"
+  },
+  {
+   "id": "39eab0624e5a",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이처셀 \"전신경화증 치료제 개발 추진 ... 미국서 상업임상 진행한다\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 08:44",
+   "url": "https://www.hankyung.com/article/202612150009i"
+  },
+  {
+   "id": "34db425db0f1",
+   "cat": "경제",
+   "tags": [],
+   "title": "4%대 성장에도 커지는 침체 우려…Fed 추가 긴축이 최대 위협",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:43",
+   "url": "https://www.hankyung.com/article/202612150006i"
   },
   {
    "id": "ae1e32ead52c",
@@ -107,6 +423,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 08:42",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KSG1NbTVJaFlDZXdyRWJueG1EMnJyZ3VIRmR2eFMxUmZlUzBKdHRvQkxIeVZxQzFxeDk3N25Ed0FmcDNPeHZHRG8wOW93N2hkZTVwajNFUXY4bHBFS1lfdg?oc=5"
+  },
+  {
+   "id": "05f4c744e542",
+   "cat": "IT",
+   "tags": [],
+   "title": "지씨셀, ASH 2026서 CD5 CAR-NK 치료제 'GCC2005' 1a상 결과 공개",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 08:40",
+   "url": "https://www.hankyung.com/article/202612159960i"
   },
   {
    "id": "1901135acffc",
@@ -129,6 +455,36 @@
    "url": "https://www.hankyung.com/article/2026121599397"
   },
   {
+   "id": "f1c0f4ff151d",
+   "cat": "경제",
+   "tags": [],
+   "title": "[밤 사이 해외뉴스] 가치주·성장주 격차 26년 만에 최대! 연준 추가 긴축 공포 속 살아남은 주식은?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:36",
+   "url": "https://www.hankyung.com/article/202612159971i"
+  },
+  {
+   "id": "0eb175a614e1",
+   "cat": "경제",
+   "tags": [],
+   "title": "'이왕이면 예쁜 걸로' 옛말 됐다…'못난이 과일'의 반전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:35",
+   "url": "https://www.hankyung.com/article/202612159963g"
+  },
+  {
+   "id": "094eacbb9202",
+   "cat": "경제",
+   "tags": [],
+   "title": "수입물가 두 달 연속 하락…수출물량은 45% 늘어 역대 최대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:34",
+   "url": "https://www.hankyung.com/article/2026121599347"
+  },
+  {
    "id": "2288384f559b",
    "cat": "업무",
    "tags": [],
@@ -149,6 +505,16 @@
    "url": "https://www.hankyung.com/article/202612159917H"
   },
   {
+   "id": "daebc7fe1004",
+   "cat": "경제",
+   "tags": [],
+   "title": "SK하이닉스·TSMC, '엔비디아 의존도' 낮춘다…빅테크 자체 AI칩 주목",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 08:30",
+   "url": "https://www.hankyung.com/article/202612159933i"
+  },
+  {
    "id": "9c840ea427c0",
    "cat": "업무",
    "tags": [
@@ -159,6 +525,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 08:28",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QeERtMUFiVHVURnd3UUM3QUVpZ0duWEs0VnV5dDNheGVROURPWXdYMy1TOVZZT3QxM1hnV1R4cHlkUzZucEtFUU5VVnhDbDV5ZDhXb0hxckRqQktKdGUzRV9qV2pnTW1zaFd4dVZmSmxuNzk5SkHSAXZBVV95cUxNTFozMWxQUVh2ZDNoY3A2b2wyYkpaOGI1dHNnLW11Wnl1bHpQdURIVFc0d3QzMmJTQ2IwSjRpcWpFUTZqU3pMV29HRGNPRWtBOWp0WjRUalgxM3ZqT0JHVVMzZ1Vqb3hUS2N1SVpSRlBNV0wtZEtR?oc=5"
+  },
+  {
+   "id": "950468cea7c3",
+   "cat": "IT",
+   "tags": [],
+   "title": "[이달의 논문 리뷰]체내 유전자편집의 임상 진전 : 유전자 불활성화에서 돌연변이 교정까지",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 08:28",
+   "url": "https://www.hankyung.com/article/202611308822i"
   },
   {
    "id": "62b6df47307e",
@@ -179,6 +555,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-15 08:27",
    "url": "https://www.hankyung.com/article/202612159937i"
+  },
+  {
+   "id": "8ffcce916b7a",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY ⑥ COMPANY]넥셀, 글로벌 빅파마에 인공 배양 세포 공급 “오가노이드, 미래 신약개발 이끌 것”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 08:26",
+   "url": "https://www.hankyung.com/article/202611308702i"
   },
   {
    "id": "02fcb8d8c6a7",
