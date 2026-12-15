@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-15 23:00",
+ "updated": "2026-12-15 23:30",
  "count": 4000,
  "items": [
+  {
+   "id": "25b0ab60ace9",
+   "cat": "사회",
+   "tags": [],
+   "title": "한국인들도 '이젠 안 가요' 맘 변했다…파리에 무슨 일이",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 22:52",
+   "url": "https://www.hankyung.com/article/2026121522247"
+  },
   {
    "id": "6af9d5527692",
    "cat": "업무",
@@ -15,6 +25,18 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZi1EMmlvOVZPUS1xU0tBek5LSDN2NHpQMHZYNHQwelhsS1VfTEU1M2RXZ3ZleG9DU19ibzcydTByUWdraEpYWmxweGRZTGFJaWFGZkhNMkpYZnNFbkpBVUpGM0RxMmRKdUNkazhRVDduWE9LZWxEdWdPaWIyY2tqUW93?oc=5"
   },
   {
+   "id": "5f2399016b0a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인(종합) - 연합뉴스",
+   "desc": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인(종합) 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 22:40",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HR2hvbUJCRlYzTEhpaGNiWkxPajMzTWpVOUhBTVIxX2VfclYzVmhoeVFBTlljcl9XbVMwbW43RjBVbHgxZmhVVTNPRVlCQzdLaTFUZWlKV0FDU3fSAWBBVV95cUxQdDRyVzl4ZVRnZDFwRFA5eklnYW5Jemx6VHZTTEN5R1NFX3hpWTRfWlh3QUdMQlB0ZTZlZkdHU3ZBXzlmRGwtU28tNHlFNDg1SnBoaUFINUViY2x5Nkdwejk?oc=5"
+  },
+  {
    "id": "2ccc3856ae9f",
    "cat": "일반",
    "tags": [],
@@ -23,6 +45,16 @@
    "src": "전자신문",
    "date": "2026-12-15 22:30",
    "url": "https://www.etnews.com/20261215000289"
+  },
+  {
+   "id": "9f218de070a3",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"스쿨존 횡단보도였는데\"…길 건너던 초등생, 통근버스에 참변",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 22:28",
+   "url": "https://www.hankyung.com/article/2026121522127"
   },
   {
    "id": "68073775957f",
@@ -42753,36 +42785,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-09 18:15",
    "url": "https://www.hankyung.com/article/2026120901131"
-  },
-  {
-   "id": "0f6c325212d8",
-   "cat": "경제",
-   "tags": [],
-   "title": "부동산 알박기로 100억 '꿀꺽'…개발·정비사업 탈세 딱 걸렸다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 18:14",
-   "url": "https://www.hankyung.com/article/2026120901111"
-  },
-  {
-   "id": "9014b12a4ecb",
-   "cat": "IT",
-   "tags": [],
-   "title": "먹는 임신중지약 '미프진' 국내 허가",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-09 18:13",
-   "url": "https://www.hankyung.com/article/2026120901151"
-  },
-  {
-   "id": "c9883ce985d9",
-   "cat": "경제",
-   "tags": [],
-   "title": "작년 태어난 아이, 평균 84세까지 산다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 18:13",
-   "url": "https://www.hankyung.com/article/2026120901171"
   }
  ]
 }
