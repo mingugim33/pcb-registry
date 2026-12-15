@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-16 00:45",
+ "updated": "2026-12-16 01:00",
  "count": 4000,
  "items": [
+  {
+   "id": "cff596328dc1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전 - 조선일보",
+   "desc": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전 조선일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 00:55",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeElsSWR0dVRSZlZhOHRMTENOdlo4em1yOUltekl1MVA5Tk5rRjN0Zk54MHlwQUdjcURMWmh2ckVldXpibXZDV0UtLWpTS2JiZmhyNGlOd0RkaTk4N2pDRWZIbXF2MVA1Nzc3c2UwYS14Ti1SOXgydUpCUXYxU21WZk1ERFNJTG1NU2xuOXhISHdxSG5QLVJ1WVZ0UHBOZw?oc=5"
+  },
+  {
+   "id": "bc7bbb5255ed",
+   "cat": "경제",
+   "tags": [],
+   "title": "테슬라의 새로운 성장 동력…스페이스X의 주가 반등 분수령은?[박신영의 개장전 요것만]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 00:21",
+   "url": "https://www.hankyung.com/article/202612162246i"
+  },
   {
    "id": "9e4abdc90551",
    "cat": "업무",
@@ -1541,7 +1563,7 @@
    "id": "a75c79302e0f",
    "cat": "증권",
    "tags": [],
-   "title": "더글러스 요네스 \"반도체주 조정, 좋은 진입 기회…변동성은 계속\"",
+   "title": "\"반도체주 조정, 좋은 진입 기회…변동성은 계속\"",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-15 17:58",
@@ -1573,7 +1595,7 @@
    "id": "d83a8f2c9c94",
    "cat": "경제",
    "tags": [],
-   "title": "'대형銀 적금'에 뭉칫돈 몰린다…하락장에 다시 뜨는 고금리 매력",
+   "title": "은행 적금에 뭉칫돈 몰린다…하락장에 다시 뜨는 고금리 매력",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 17:56",
@@ -1759,7 +1781,7 @@
    "id": "1e169afcb532",
    "cat": "증권",
    "tags": [],
-   "title": "외국인 12조 매도보다 무섭다…증시서 포착된 '위험 신호'",
+   "title": "외국인 12조 매도보다 더 무섭다…증시서 포착된 '위험 신호'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-15 17:50",
@@ -1857,7 +1879,7 @@
    "id": "fe9329a35fb3",
    "cat": "경제",
    "tags": [],
-   "title": "해외 D램·낸드 팹 건설, 韓 정부 설득이 관건",
+   "title": "해외 D램·낸드 팹 건설…韓 정부 설득이 관건",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 17:45",
@@ -2195,7 +2217,7 @@
    "id": "39e0b446df41",
    "cat": "경제",
    "tags": [],
-   "title": "하나銀, 연금·자산 조회 3일→당일로",
+   "title": "하나은행, 연금·자산 조회 3일→당일로",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 17:30",
@@ -42771,26 +42793,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 18:26",
    "url": "https://zdnet.co.kr/view/?no=20261209182427"
-  },
-  {
-   "id": "985e30f637ed",
-   "cat": "사회",
-   "tags": [],
-   "title": "경찰대학 총동문회 공상경찰관 자녀에 장학금",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 18:25",
-   "url": "https://www.hankyung.com/article/2026120900501"
-  },
-  {
-   "id": "a8b028fe4530",
-   "cat": "경제",
-   "tags": [],
-   "title": "포스코, 이웃사랑 성금 100억원 기탁",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 18:24",
-   "url": "https://www.hankyung.com/article/2026120900571"
   }
  ]
 }
