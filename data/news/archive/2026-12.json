@@ -1,7 +1,108 @@
 {
  "month": "2026-12",
- "count": 8887,
+ "count": 8905,
  "items": [
+  {
+   "id": "c0a5a294bfbc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한신공영 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 15:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215800958"
+  },
+  {
+   "id": "611322dc8a6c",
+   "cat": "IT",
+   "tags": [],
+   "title": "[김민표 칼럼] 피지컬 AI, 쉬워야 팔린다",
+   "desc": "[지디넷코리아]로봇 회사에 투자하는 VC(Venture Capital)들을 만나보면 한결같은 고민을 듣는다. 어떤 회사가 언제 J-curve를 그리며 매출이 본격적으로 터질지 아무도 확신하지 못한다는 것이다. 하지만…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 15:29",
+   "url": "https://zdnet.co.kr/view/?no=20261215145414"
+  },
+  {
+   "id": "337b29d36d9d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)알멕 - 최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 15:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900944"
+  },
+  {
+   "id": "b104850fae07",
+   "cat": "IT",
+   "tags": [],
+   "title": "민주당 의원들, '홈플러스 사태' 김병주 MBK 회장 기소 촉구",
+   "desc": "[지디넷코리아]홈플러스 사태와 관련해 김병주 MBK파트너스 회장 등 경영진의 기소 여부를 논의하는 사건심의위원회 개최를 앞두고 더불어민주당 의원들이 기소와 심의 결과 공개를 촉구했다.민주당 을지키는민생실천위원회 소속…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 15:24",
+   "url": "https://zdnet.co.kr/view/?no=20261215151253"
+  },
+  {
+   "id": "ad037f08cfc7",
+   "cat": "IT",
+   "tags": [],
+   "title": "회장 뽑는 이사회·목소리 내는 노조…달라진 포스코 인선 풍경",
+   "desc": "[지디넷코리아]포스코그룹의 차기 회장 선임 절차가 본격화하는 가운데 노동조합도 차기 수장에게 요구되는 자질과 경영 방향에 대해 목소리를 내기 시작했다. 현직 회장에 대한 우선심사제 폐지로 이사회의 역할이 커진 데다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 15:23",
+   "url": "https://zdnet.co.kr/view/?no=20261215145247"
+  },
+  {
+   "id": "8cea14f3a01b",
+   "cat": "업무",
+   "tags": [],
+   "title": "리벨리온 박성현 \"한국을 'NPU의 고향'으로...대형 상용화 한 발짝 남아\"",
+   "desc": "[지디넷코리아]국내 AI 반도체 기업 리벨리온이 국산 신경망처리장치(NPU)를 앞세워 공공부문 인공지능 전환(AX) 시장의 본격적인 포문을 연다.리벨리온은 15일 서울 용산구 서울드래곤시티에서 공공부문 AX 컨퍼런스…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 15:22",
+   "url": "https://zdnet.co.kr/view/?no=20261215151251"
+  },
+  {
+   "id": "bc5dd882240b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "시진핑·트럼프, G20서 관세정책 충돌…엇갈린 세계경제 해법 - 인터내셔널포커스",
+   "desc": "시진핑·트럼프, G20서 관세정책 충돌…엇갈린 세계경제 해법 인터내셔널포커스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 15:21",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hajhpQ2JSeGQtZkZKSmtuMTB4dGdrTDMwNVpuYTFKQkthRldqR3g4Uy1NdkNWemo0U1BPZTU4aTJJUEpraVBqV0RmTDdCb0RCVWZGZ3dn?oc=5"
+  },
+  {
+   "id": "03c45458c50e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)오픈엣지테크놀로지 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 15:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900917"
+  },
+  {
+   "id": "5bb52f22c2af",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)나래나노텍 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 15:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900918"
+  },
   {
    "id": "3d53d046f1f6",
    "cat": "공시",
@@ -13,6 +114,18 @@
    "src": "DART 공시",
    "date": "2026-12-15 15:15",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900871"
+  },
+  {
+   "id": "69428534c071",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "카카오게임즈, 라인게임즈 '드래곤 플라이트 키우기' 판권 확보",
+   "desc": "카카오게임즈가 라인게임즈에 270억원 규모의 지분 투자를 결정한 지 하루 만에 신작 게임의 글로벌 판권을 확보했다. 신작은 2012년 카카오톡 게임 플랫폼의 초기 흥행을 이끈 '드래곤 플라이트'의 지식재산권(IP)…",
+   "src": "디일렉",
+   "date": "2026-12-15 15:15",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66858"
   },
   {
    "id": "1acf307530e9",
@@ -73,6 +186,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215800861"
   },
   {
+   "id": "49216a87ec30",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부, 2040 온실가스 배출량 2018년 대비 68~80% 감축",
+   "desc": "[지디넷코리아]정부가 2040년까지 국가 온실가스 배출량을 2018년 대비 68~80% 감축한다. 또 통합물환경지표 ‘좋음’ 이상 중권역 비율을 2022년~2024년 평균 53.1% 수준에서 2040년 65.2%로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 15:09",
+   "url": "https://zdnet.co.kr/view/?no=20261215150905"
+  },
+  {
+   "id": "74522b90273a",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"이미 반 먹었는데\"…햄버거 패티 갈라본 임신부 '화들짝'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 15:09",
+   "url": "https://www.hankyung.com/article/2026121513377"
+  },
+  {
    "id": "d7360d7f6c56",
    "cat": "국제",
    "tags": [
@@ -107,6 +240,40 @@
    "src": "디일렉",
    "date": "2026-12-15 15:05",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66866"
+  },
+  {
+   "id": "96599f1ce33e",
+   "cat": "IT",
+   "tags": [],
+   "title": "지분 매각 앞둔 아르마니, 유럽 사업 구조조정 모색",
+   "desc": "[지디넷코리아]조르지오 아르마니가 회사 지분 매각을 앞두고 유럽 사업 구조조정 방안을 마련하고 있는 것으로 알려졌다.14일(현지시간) 블룸버그 등 외신에 따르면 아르마니는 비용 절감을 목표로 유럽 내 지사와 쇼룸,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 15:05",
+   "url": "https://zdnet.co.kr/view/?no=20261215150201"
+  },
+  {
+   "id": "a0c4410fbf16",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[마이애미 G20] 다카이치, 시진핑 면전서 수출규제 비판…냉랭한 악수 - 뉴시스",
+   "desc": "[마이애미 G20] 다카이치, 시진핑 면전서 수출규제 비판…냉랭한 악수 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 15:04",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6TkxHenJlSm9GMUswYlZwTU1NRFN2X1lMMHZBUkJMY3FRazFQUWhad2Z6N1dpbjRMeElMS2tpbVVMRmlFS0Vzei1vUXVWdGVfUnpJOV9icmpkYW1UenZFU9IBeEFVX3lxTFBoVVh3TE5SN3UzNDN5elJNVEY5UU5WdjZxNWd6MVdoUnNYQVhzSVNjeW5pVHlCS0FQSVgtcTNXVVQ4S3p4M2RJS1F0WW1DWW44ZldZYTRQRFpPMTlKWXNDWEVnLTBadUNDRS1mMnlwazJUeG16RXBYRw?oc=5"
+  },
+  {
+   "id": "6c4de12972dd",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "한국앤컴퍼니, 美 전기차 스타트업 슬레이트에 배터리 공급",
+   "desc": "[지디넷코리아]한국앤컴퍼니가 미국 전기차 스타트업 슬레이트 오토의 전기 픽업트럭에 보조 배터리를 공급한다. 전기차용 배터리 공급 실적을 확보하며 북미 신차용 시장에서 고객사를 확대한다.한국앤컴퍼니그룹의 사업형 지주회…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 15:03",
+   "url": "https://zdnet.co.kr/view/?no=20261215150340"
   },
   {
    "id": "d9277a6a1e6a",
@@ -235,6 +402,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 14:49",
    "url": "https://www.hankyung.com/article/2026121512507"
+  },
+  {
+   "id": "68b1398c9e23",
+   "cat": "IT",
+   "tags": [],
+   "title": "큐로셀 '림카토', 3년 생존율 53.5%…글로벌 CAR-T와 견줄 장기 성적 확보",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 14:47",
+   "url": "https://www.hankyung.com/article/202612151112i"
   },
   {
    "id": "3a09011f73cf",
@@ -437,6 +614,16 @@
    "url": "https://www.etnews.com/20261215000264"
   },
   {
+   "id": "4bc320d46336",
+   "cat": "IT",
+   "tags": [],
+   "title": "파미셀, 올해 주당 120원 이상 배당 추진…전년 대비 140% 확대",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 14:24",
+   "url": "https://www.hankyung.com/article/202612151132i"
+  },
+  {
    "id": "cad424ffc6c6",
    "cat": "공시",
    "tags": [
@@ -555,6 +742,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 14:16",
    "url": "https://www.hankyung.com/article/202612150987g"
+  },
+  {
+   "id": "581667a3a7dc",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성전자보다 올리브영이 낫다고?…1년 만에 확 뒤집혔다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 14:15",
+   "url": "https://www.hankyung.com/article/202612151032g"
   },
   {
    "id": "b87245624f24",
