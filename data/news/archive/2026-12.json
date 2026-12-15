@@ -1,7 +1,77 @@
 {
  "month": "2026-12",
- "count": 8714,
+ "count": 8733,
  "items": [
+  {
+   "id": "e3d56414b042",
+   "cat": "IT",
+   "tags": [],
+   "title": "배준석 게임덱스 CEO \"게임사 글로벌 성공의 발판 될 것\"",
+   "desc": "[지디넷코리아]\"겉으로는 드러나지 않지만, 성공적인 게임 출시를 위한 발판이 되는 기업이 되겠다.\"인공지능(AI) 기술 발전으로 게임 개발부터 운영, 현지화까지 산업 전반에 변화가 일고 있다. 게임 개발 문턱이 낮아…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:59",
+   "url": "https://zdnet.co.kr/view/?no=20261215114959"
+  },
+  {
+   "id": "a574161b8f22",
+   "cat": "IT",
+   "tags": [],
+   "title": "딸기 9톤 팔렸다…트레이더스 의정부점, 나흘간 10만명 다녀가",
+   "desc": "[지디넷코리아]이마트가 최근 경기 의정부에 문을 연 ‘트레이더스 의정부점’에 영업일 기준 나흘간 약 10만명이 방문한 것으로 추산했다. 같은 기간 의정부 외 지역 고객의 매출 비중은 44.1%를 기록했다.15일 이마…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:54",
+   "url": "https://zdnet.co.kr/view/?no=20261215114955"
+  },
+  {
+   "id": "da9b40e7d2f9",
+   "cat": "IT",
+   "tags": [],
+   "title": "포티넷, AI 에이전트까지 보호하는 보안 신기능 공개",
+   "desc": "[지디넷코리아]포티넷이 서비스형 포티AI게이트(FortiAIGate-as-a-Service), 포티앱섹 클라우드 트래픽 인텔리전스, 아마존 VPC SSE 커넥트 연동 포티SASE(FortiSASE) 등 AI 및 클라…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:50",
+   "url": "https://zdnet.co.kr/view/?no=20261215114924"
+  },
+  {
+   "id": "a345b02dd918",
+   "cat": "IT",
+   "tags": [],
+   "title": "위메이드, 30일 임시주총…지분 매각 앞두고 이사회 재편",
+   "desc": "[지디넷코리아]위메이드가 박관호 대표의 9200억원 규모 지분 매각을 앞두고 새 이사진 구성에 나섰다. 잔금 지급 예정일인 오는 30일 임시주주총회에서 인수 법인 네오펄스를 실질적으로 지배하는 목푸이밍 등 이사 6명…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:46",
+   "url": "https://zdnet.co.kr/view/?no=20261215114622"
+  },
+  {
+   "id": "126c2f90c2ad",
+   "cat": "IT",
+   "tags": [],
+   "title": "'비대면' 틀에 갇힌 인뱅, ‘AI 에이전트’ 시대 문턱서 규제 벽에 섰다",
+   "desc": "[지디넷코리아]내년 출범 10주년을 맞는 국내 인터넷전문은행이 인공지능(AI) 에이전트 시대 문턱에서 현행 규제 체계와 구조적 상충을 겪고 있다는 지적이 나왔다. 비대면·자동화 거래를 중심으로 설계된 현행 인터넷전문…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:46",
+   "url": "https://zdnet.co.kr/view/?no=20261215111234"
+  },
+  {
+   "id": "723496156e10",
+   "cat": "IT",
+   "tags": [],
+   "title": "외국인도 올리브영 가방 들고 무신사로…새벽 홍대서 벌어진 뷰티 대전",
+   "desc": "[지디넷코리아]“오늘 새벽 5시부터 줄 섰어요”15일 서울 마포구 무신사 뷰티 홍대. 오전 8시 30분이라는 이른 시간, 영상 5도의 쌀쌀한 날씨에도 모자와 마스크를 쓰고, 올리브영 리유저블백을 한쪽 어깨에 멘 90…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:45",
+   "url": "https://zdnet.co.kr/view/?no=20261215113915"
+  },
+  {
+   "id": "874e2a721d43",
+   "cat": "IT",
+   "tags": [],
+   "title": "인플루언서·SNS로 할인 정보 검색이 '대새'…사기 피해 위험 경보",
+   "desc": "[지디넷코리아]1990년대 중반~2010년대 초반에 태어난 'Z세대' 온라인 쇼핑 이용자의 48%가 인플루언서와 소셜미디어를 통해 할인 정보를 찾는 것으로 나타났다. 이런 흐름을 악용한 AI, 딥페이크 사기 수법이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:45",
+   "url": "https://zdnet.co.kr/view/?no=20261215114403"
+  },
   {
    "id": "3d582704a43a",
    "cat": "공시",
@@ -13,6 +83,28 @@
    "src": "DART 공시",
    "date": "2026-12-15 11:43",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900352"
+  },
+  {
+   "id": "6c9a54bb0a0c",
+   "cat": "IT",
+   "tags": [],
+   "title": "디즈니플러스, 틱톡과 협력해 숏폼 콘텐츠 선봬",
+   "desc": "[지디넷코리아]디즈니와 틱톡이 콘텐츠 협력을 통해 디즈니플러스 숏폼 서비스 강화에 나선다.로이터는 14일(현지시간) 월트디즈니와 틱톡이 주 후반 디즈니플러스에 숏폼 콘텐츠를 선보인다고 보도했다.선정된 틱톡 크리에이터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:43",
+   "url": "https://zdnet.co.kr/view/?no=20261215101317"
+  },
+  {
+   "id": "3765599ff4fc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 산업장관 오늘 방미‥전략투자·관세 후속 협의 - MBC 뉴스",
+   "desc": "김정관 산업장관 오늘 방미‥전략투자·관세 후속 협의 MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 11:43",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWS04ydVR4eU5fZHpTRHhwb0swTjRKLVVHUW1YaFF4TEhvMUpHZm1DNDFVQmF1Sy1KZnRVRGNMMHNZV3dveG9Bdi1lWXlSX0FpZnRTZ00zZGZMRVYxekR4U3ZrX1A4ZXctZFlfcHE2eDFoMm5Bc0HSAXZBVV95cUxPWHJsWE03V295V0JFV2xpbXcyb28wcHAtdzVXVmd6TFlKVk1mNC1LQms3WUM2MTJPQmswc1pyWnNkaFVieUJNaklXNHJNQ2tzdFozYUphRzRyNTBFOUtBREU1aVUtbUlqeXVnd0FKaFpTbnp3bXR3?oc=5"
   },
   {
    "id": "ba5d4e226a0b",
@@ -27,6 +119,48 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000089"
   },
   {
+   "id": "03c097022f88",
+   "cat": "IT",
+   "tags": [],
+   "title": "김지훈 LG헬로비전 \"현장 기본기 다지고 AX 혁신\"",
+   "desc": "[지디넷코리아]김지훈 LG헬로비전 신임 CEO가 현장 점검을 시작으로 본업 경쟁력 강화와 AI 전환(AX)에 속도를 낸다.LG헬로비전은 김지훈 신임 CEO가 취임 후 첫 공식 일정으로 방송통신 인프라와 고객센터를 방…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:42",
+   "url": "https://zdnet.co.kr/view/?no=20261215091340"
+  },
+  {
+   "id": "77f9c39a4671",
+   "cat": "IT",
+   "tags": [],
+   "title": "LGU+, 오픈시그널과 일본 로밍 품질 관리 강화",
+   "desc": "[지디넷코리아]LG유플러스가 일본 현지 통신망부터 국내망까지 연결 구간을 분석해 로밍 품질 관리 체계를 강화했다.LG유플러스는 일본 로밍 품질 관리 체계를 강화했다고 15일 밝혔다.일본정부관광국(JNTO)에 따르면…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:42",
+   "url": "https://zdnet.co.kr/view/?no=20261215092957"
+  },
+  {
+   "id": "ec10cd582e91",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT, 생활밀착형 국민 AI '이음큐브' 선봬",
+   "desc": "[지디넷코리아]KT가 국민 누구나 다양한 생활 분야에서 AI를 활용할 수 있는 국민 AI 서비스 이음큐브를 선보였다.KT는 KT 컨소시엄과 개발한 국민 AI 서비스 이음큐브를 출시했다고 15일 밝혔다.이음큐브는 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:42",
+   "url": "https://zdnet.co.kr/view/?no=20261215094639"
+  },
+  {
+   "id": "278859005ac5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'15% 관세' 흔들고 '中공장 허가' 임박…김정관 \"美 오해 풀겠다\" - 한국경제",
+   "desc": "'15% 관세' 흔들고 '中공장 허가' 임박…김정관 \"美 오해 풀겠다\" 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 11:40",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sS1dzUGQtNGhBYXVGMGRBSy1Zd19TSUdQLWlqVFoydDZVYlZ2aVNrcWFVU0l6SHV1czVpd2twaVBFQ0VOTFVtSVptUFRxc01wYzEtbXN1cktFZw?oc=5"
+  },
+  {
    "id": "529cf4560456",
    "cat": "연예",
    "tags": [],
@@ -37,6 +171,38 @@
    "url": "https://www.hankyung.com/article/202612150634H"
   },
   {
+   "id": "168109c75f5f",
+   "cat": "IT",
+   "tags": [],
+   "title": "롯데이노베이트 이브이시스, 480kW 초급속 충전기로 북미 시장 공략",
+   "desc": "[지디넷코리아]롯데이노베이트의 전기차 충전 전문 자회사 이브이시스(EVSIS)가 고출력 충전기를 앞세워 북미 시장 공략에 나섰다.기존 초급속 충전기 수출을 확대하는 동시에 상용차 충전과 전력망 연계 분야로 사업 영역…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:34",
+   "url": "https://zdnet.co.kr/view/?no=20261215113404"
+  },
+  {
+   "id": "6bde129a58be",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 산업장관, 美 관세 인상 가능성에 오해 풀어야 - SBS Biz",
+   "desc": "김정관 산업장관, 美 관세 인상 가능성에 오해 풀어야 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 11:34",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JWGQ0dC1QdE5SUkRmSlZrTk1sWVZCcm0yX01GOWx1QzE4S2g4TjFZa185YkFKbmFGT3lBZlQ2Vkdfemo2OWVRc1lKQ0hTV1NIZmg00gFYQVVfeXFMT24wQnFaYXMwNTZWRS1hOHVFdVFPQ0JEODBMTnNyc1lwaGh2UHRscmZzRGdsdnVpY0NPOVpYaExqd05vUFo5enZrZ3FKcTNjbVFJZEd3Sm5PVg?oc=5"
+  },
+  {
+   "id": "28aab419c732",
+   "cat": "IT",
+   "tags": [],
+   "title": "[부음] 조재호 보안뉴스 기자 모친상",
+   "desc": "[지디넷코리아]▲윤병숙(향년 63세)씨 별세, 조일수(황소전기조명 대표)씨 부인상, 조재호(보안뉴스 기자)·윤주씨 모친상, 천성문씨 장모상 = 15일, 서울특별시동부병원 장례식장 4호실(서울 동대문구 무학로 124)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:31",
+   "url": "https://zdnet.co.kr/view/?no=20261215113146"
+  },
+  {
    "id": "ec1f22328652",
    "cat": "IT",
    "tags": [],
@@ -45,6 +211,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 11:30",
    "url": "https://zdnet.co.kr/view/?no=20261215111012"
+  },
+  {
+   "id": "fb2015312da3",
+   "cat": "IT",
+   "tags": [],
+   "title": "美·中과 다른 韓 피지컬 AI 전략…\"공장 자체가 로봇 돼야\"",
+   "desc": "[지디넷코리아]한국이 피지컬 인공지능(AI) 경쟁에서 우위를 확보하려면 개별 로봇 개발을 넘어 공장 전체를 하나의 거대한 로봇처럼 운영하는 자율 제조 체계 구축에 집중해야 한다는 제언이 나왔다. 우리나라 제조 경쟁력…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 11:30",
+   "url": "https://zdnet.co.kr/view/?no=20261215112906"
   },
   {
    "id": "e0cae1a8f91f",
@@ -816,6 +992,18 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uWnNKZHZEY2hDVndVT0FPM00wa3pxVE5Vd3BwVVFKQm14dWNRZk9JcWVnSFZVam1PLUdkV0ZYUnNSdTBfd1c5dW8yamtiZnc0UVBNVTNMZjN2TWJUTEE?oc=5"
   },
   {
+   "id": "9011a746277e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "산업장관 방미...미 관세 인상 여지에 \"오해 풀어야\" - YTN",
+   "desc": "산업장관 방미...미 관세 인상 여지에 \"오해 풀어야\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:26",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vVUxtZ2pqdjZMTjBzWnZ1X2pjTk9mUzUxZnhZS21vU3dLT09feFNUWFVNazNQb3h5UnN3clZqV1J6UDZWdURFOTBVS1hYcWlRZDIzMWtDd2puWnZ3ZGRibjFBdGliS3U4S3RISGR5TEFKYXU3QlE?oc=5"
+  },
+  {
    "id": "6cf749ec0e59",
    "cat": "IT",
    "tags": [],
@@ -1454,6 +1642,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 09:40",
    "url": "https://www.hankyung.com/article/2026121502937"
+  },
+  {
+   "id": "794ca755f4ce",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 첨단 반도체 수출 통제에 난색…中 자체 생산 촉진 우려 - 직썰",
+   "desc": "트럼프, 대중 첨단 반도체 수출 통제에 난색…中 자체 생산 촉진 우려 직썰",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 09:40",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rQk5VUlJfMHFZZFpiR1hSOEYwNTIwTGFLNF9HWHdtTlQtVGd6b3BPeVF0M2VsNDVzZHdEdkhXZmJSOFRheVRhNXFuZjBaWDlkS3NyY0VORmNvRE1oUGhjbkZtbXpJdGZY0gFsQVVfeXFMTnRLVXNwTnlqNmU0YUlWWWoyQ0Q2cE8ydk1VaWFEdEpkbHVlVVg2V3JSTlM4NEhGaEN5NDMyUmJqUXZ1b09qc3NtYjlnbENXTkVKVEtnRm9CNkVZVm1Pc05jXzVIWXFKdzBxOW1X?oc=5"
   },
   {
    "id": "3454f1d6f296",
