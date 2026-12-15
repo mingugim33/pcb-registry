@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 22:15",
+ "updated": "2026-12-15 22:30",
  "count": 4000,
  "items": [
   {
@@ -13,6 +13,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66882"
   },
   {
+   "id": "2471c7dc8bb2",
+   "cat": "사회",
+   "tags": [],
+   "title": "15분 보는데 3만6000원…관람료 껑충 뛰는 '이 그림'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 22:00",
+   "url": "https://www.hankyung.com/article/2026121521997"
+  },
+  {
    "id": "5aa70694f984",
    "cat": "업무",
    "tags": [],
@@ -21,6 +31,16 @@
    "src": "디일렉",
    "date": "2026-12-15 21:31",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66892"
+  },
+  {
+   "id": "300578122a60",
+   "cat": "사회",
+   "tags": [],
+   "title": "중3 아들 운전하다 '쾅!' 박았는데…아빠가 보인 '황당 반응'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 21:31",
+   "url": "https://www.hankyung.com/article/2026121521907"
   },
   {
    "id": "593f50ec367d",
@@ -169,6 +189,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 20:07",
    "url": "https://zdnet.co.kr/view/?no=20261215200725"
+  },
+  {
+   "id": "6d4e31162d4f",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 중국향 AI 칩 출하 중단… 미국 수출통제 압박에 350억 달러 공급 계획 흔들 - 테크데일리",
+   "desc": "엔비디아, 중국향 AI 칩 출하 중단… 미국 수출통제 압박에 350억 달러 공급 계획 흔들 테크데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 20:05",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zbk1pWkdzbFdaam5NTVBLSXNtY3FIS0hUNnpTdlZWWmZsTDNMX3Mwa3k4SWJpcWkyc1VXZ3owTXA2WmFQWnRpS3Exai0yaWx6WW5MQ0hOS3BReUkwX0ZiOEZNVG52Z2xGbU1tZG9R0gFyQVVfeXFMTjRzNUFaRGhWUVRPeTZfa05HUnFFVzdTUlRFWUp0RzY5bzFQSnFjV1QzNkVrdEZ6aUxRRDBXVjA4QmhiQUdUZDhLa2Z1Q05uMVUwZjgwWE5tNzlxdTBqYmtFd2tqeWdxVG9mbEFMeUxWYUtR?oc=5"
   },
   {
    "id": "a34afa1b0d82",
@@ -42747,36 +42779,6 @@
    "src": "DART 공시",
    "date": "2026-12-09 18:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209900741"
-  },
-  {
-   "id": "574d059f072d",
-   "cat": "경제",
-   "tags": [],
-   "title": "'허니버터 팝콘이 왜 여기서 나와?'…캐나다서 반응 터졌다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 18:06",
-   "url": "https://www.hankyung.com/article/2026120900361"
-  },
-  {
-   "id": "320168193def",
-   "cat": "경제",
-   "tags": [],
-   "title": "디지털 온누리상품권 할인, 10일부터 7%→10% 상향",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 18:06",
-   "url": "https://www.hankyung.com/article/2026120900401"
-  },
-  {
-   "id": "5c696186be62",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"책 사러 간 거 아니었어?\"…서점에서 불티난 '의외의 제품'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 18:06",
-   "url": "https://www.hankyung.com/article/2026120900391"
   }
  ]
 }
