@@ -1,7 +1,47 @@
 {
  "month": "2026-12",
- "count": 8770,
+ "count": 8776,
  "items": [
+  {
+   "id": "3d25ee1a0e61",
+   "cat": "IT",
+   "tags": [],
+   "title": "콘진원 \"국내 웹툰산업 매출 2조4763억 기록\"…전년比 8.3% 증가",
+   "desc": "[지디넷코리아]지난해 국내 웹툰산업 매출이 2조4763억원으로 전년 대비 8.3% 늘었다. 웹툰 사업체 10곳 중 4곳은 자체 지식재산(IP)을 영상·게임 등으로 확장하는 사업에 새로 진출했다.문화체육관광부와 한국콘…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 13:30",
+   "url": "https://zdnet.co.kr/view/?no=20261215131847"
+  },
+  {
+   "id": "bab59ce144f7",
+   "cat": "IT",
+   "tags": [],
+   "title": "피부과 시장 뛰어든 에이피알…\"5년간 의료기기 1만대 판매 목표\"",
+   "desc": "[지디넷코리아]에이피알이 가정용 뷰티 디바이스 시장에서 쌓은 경쟁력을 앞세워 병·의원용 미용 의료기기 시장에 진출했다. 피부과에서 시술받은 소비자가 집에서도 자사 뷰티기기와 화장품으로 피부를 관리하도록 유도해 '메디…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 13:28",
+   "url": "https://zdnet.co.kr/view/?no=20261215123209"
+  },
+  {
+   "id": "0926cb2d48ac",
+   "cat": "사회",
+   "tags": [],
+   "title": "한국회계학회, 19일 동계학술대회 개최",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 13:26",
+   "url": "https://www.hankyung.com/article/2026121509277"
+  },
+  {
+   "id": "b2227f6bb0a6",
+   "cat": "업무",
+   "tags": [],
+   "title": "'모두의 AI' 3종 직접 써보니…계산 오류에 복합 업무 처리 미흡",
+   "desc": "정부가 지원한 인공지능(AI) 서비스 ‘모두의 AI’ 3종이 15일 오전 10시 정식 출시됐다. SK텔레콤 ‘에이닷올’, KT ‘이음큐브’, 카카오 ‘톡톡박사’에 동일한 질문을 입력해 성능을 비교한 결과 수학적 추론…",
+   "src": "디일렉",
+   "date": "2026-12-15 13:22",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66854"
+  },
   {
    "id": "4fccc7c66f7e",
    "cat": "업무",
@@ -769,6 +809,18 @@
    "url": "https://www.hankyung.com/article/2026121505517"
   },
   {
+   "id": "106bd64f95be",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"첨단 반도체 중국 수출 통제 매우 어려워\"...판매 허용에 무게 - YTN 사이언스",
+   "desc": "트럼프 \"첨단 반도체 중국 수출 통제 매우 어려워\"...판매 허용에 무게 YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 11:01",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbExCWWwwVy0xbEo0NExBUnBKSDdUR0JidDlqdEFqTHdqcVpJNHpmc0xTMFFKTnZIZHFuZWRwUU14YmNIR05aZ0l1Q1BmZmFyMEg1eXJYZHZISTREWVBGcW9xSmR1T2FnOWlPbkFIdEp1UmJNdEIwaTVWXzZhZkVzNV9YMDZEejhSREVwdg?oc=5"
+  },
+  {
    "id": "2ba5a8a07a48",
    "cat": "일반",
    "tags": [],
@@ -1344,6 +1396,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 10:26",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vVUxtZ2pqdjZMTjBzWnZ1X2pjTk9mUzUxZnhZS21vU3dLT09feFNUWFVNazNQb3h5UnN3clZqV1J6UDZWdURFOTBVS1hYcWlRZDIzMWtDd2puWnZ3ZGRibjFBdGliS3U4S3RISGR5TEFKYXU3QlE?oc=5"
+  },
+  {
+   "id": "abc6baf89cfe",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "산업장관 방미...미 관세 인상 여지에 \"오해 풀어야\" - YTN",
+   "desc": "산업장관 방미...미 관세 인상 여지에 \"오해 풀어야\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:26",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rVzJNUFdXQTVTMlpuZ3dNUjhTM0xxbnVFZkxFTHFKdjNXcnhZU3B0Zm9wUWNMenVrc0xJVU5OMzN2QzVTWmZTR3ZkdUZSU1M2eV9hZnFqeXFuaktENE00MGxPYWg2QXdvNjg1b3FMdw?oc=5"
   },
   {
    "id": "6cf749ec0e59",
