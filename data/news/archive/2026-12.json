@@ -1,7 +1,99 @@
 {
  "month": "2026-12",
- "count": 8812,
+ "count": 8824,
  "items": [
+  {
+   "id": "cf380d3f6f17",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엠아이큐브솔루션 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 14:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900467"
+  },
+  {
+   "id": "022c8cbdc93d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)휴니드테크놀러지스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 14:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215800718"
+  },
+  {
+   "id": "1d2c078cf2c0",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 다우키움그룹 IT부문",
+   "desc": "[지디넷코리아]◇다우기술▲신상범 사장▲이용훈 전무▲강문창 상무 ▲정연섭 상무 ▲조준호 상무 ▲권수영 상무▲김태한 이사 ▲박상연 이사 ▲김상우 이사 ▲최한나 이사◇다우데이타▲노영배 이사 ▲이혁윤 이사 ▲박주영 이사◇한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 14:24",
+   "url": "https://zdnet.co.kr/view/?no=20261215142243"
+  },
+  {
+   "id": "cad424ffc6c6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)지란지교시큐리티 - 수시공시의무관련사항(공정공시) (2026년 사업연도 결산배당 및 자기주식 소각 계획)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 14:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900683"
+  },
+  {
+   "id": "ff4e83994460",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)핀텔 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 14:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900665"
+  },
+  {
+   "id": "a8b10a06f5b4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관, 美 관세 인상 가능성에 “오해한 부분 풀어야” - 브릿지경제",
+   "desc": "김정관, 美 관세 인상 가능성에 “오해한 부분 풀어야” 브릿지경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 14:20",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBseVp5MHFxN2tWTmxBbnBMNHlwdkFtd3QxempSY1lZZHpXeHhRZF9Jb3JIc0VOVllYOHpQNWx0V3B1ZmtBc0VYeDhCOTJDSm04Y09WdEprNTNKQQ?oc=5"
+  },
+  {
+   "id": "7b977ee4bb91",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)SG - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 14:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900581"
+  },
+  {
+   "id": "b87245624f24",
+   "cat": "IT",
+   "tags": [],
+   "title": "강유정 문체부 장관, 첫 국무회의서 ‘K-양극화’ 짚고 정책 속도 강조",
+   "desc": "[지디넷코리아]강유정 신임 문화체육관광부 장관이 첫 국무회의에서 문화·체육·관광 분야의 양극화를 짚었다. 국민이 정책 효과를 더 빠르게 체감하도록 하겠다는 각오를 밝혔다.15일 강 장관은 서울 종로구 정부서울청사에서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 14:14",
+   "url": "https://zdnet.co.kr/view/?no=20261215141253"
+  },
   {
    "id": "89c5c0dce207",
    "cat": "공시",
@@ -37,6 +129,28 @@
    "url": "https://www.hankyung.com/article/202612150711i"
   },
   {
+   "id": "280ad6fb50a6",
+   "cat": "IT",
+   "tags": [],
+   "title": "레드햇, 미공개 보안 취약점 1000건 이상 수정…AI 위협 대응 강화",
+   "desc": "[지디넷코리아]레드햇이 기존 보안 도구로 탐지하기 어려웠던 소프트웨어(SW) 취약점을 찾아 수정하며 인공지능(AI) 기반 보안 위협 대응 강화에 나섰다.레드햇은 '라이트웰'을 통해 기존에 알려지지 않았던 신규 취약점…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 14:03",
+   "url": "https://zdnet.co.kr/view/?no=20261215140315"
+  },
+  {
+   "id": "5920313de1b7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 G20서 무역협정…베트남 관세 0%·튀르키예 F-35 승인 - SBS Biz",
+   "desc": "美 G20서 무역협정…베트남 관세 0%·튀르키예 F-35 승인 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 14:03",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uS3ZBUjN5V21nV2ZOVTk5VzlmWFJnZGg5cEtfd1lmdU1rWU1Xb0JmY0J6UWwwR2dSZkVHR0dwOC0wMlQ4TGNBWTBCd3VVM0F5OFRZ0gFYQVVfeXFMT0JwZ25NX2JHUE5aR2w2ckszUERTX2ZJZ0gzNllxWllyclB6NHZ6OTBxb09jRm1MNkxkQ19JVEdzU3g5cWp3RzR2akhRWF9KaXk3c1lqSERPMg?oc=5"
+  },
+  {
    "id": "1f9fee193569",
    "cat": "일반",
    "tags": [],
@@ -67,6 +181,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 14:00",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fcDVtdHhhTGJVQnBHSnJvOTVFeFRZOUlYMmdiVWQ2SHlxOUhTc05ueG5kWXRYYlNnc2wtcmRrcGxSdUVLdTliLWZ6VTF6VXJ6UjlCeEpvTzFsS01RZUpyNmgzQXg1WkV4VnJQVm9kUFJhZU0?oc=5"
+  },
+  {
+   "id": "c5707e85e133",
+   "cat": "업무",
+   "tags": [],
+   "title": "햇빛만으로 전기차 하루 20㎞ 더 달린다…태양광 충전 기술 개발",
+   "desc": "[지디넷코리아]태양광 자동차는 오래 전부터 개발돼 왔지만, 아직 전기차 시장에 큰 영향을 미치지는 못하고 있다. 자동차에 태양광 패널을 설치하면 햇빛을 이용해 배터리를 충전하고 충전 횟수를 줄일 수 있지만, 패널을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 14:00",
+   "url": "https://zdnet.co.kr/view/?no=20261215131840"
   },
   {
    "id": "71af24d0608a",
@@ -3554,6 +3678,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 07:54",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xYkFKN0kyS1NaZGFxbF9Rd0VsSjV5cThXM25UT3ptQzlCZnF4X3l4cjBLR0UxbXRrZ29wclIzVVY3bTljdU50ZzViXzZlLXBxWXhObkctdkdzYUXSAWBBVV95cUxOb0RpRk1ncHJUUklrd0RtQkFfY3libU5vSXhiaVBOUmtBM240eUQyMFk4ZHhpd01TMUhWcVJTUC1jU05BN1ZkeU5qMFgyN054MUNRY3dIY0hGMXJYYTNPN1E?oc=5"
+  },
+  {
+   "id": "f508c081cc7b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 對中 첨단 반도체 수출 통제에 \"매우 어려워\" - 매일경제 마켓",
+   "desc": "트럼프, 對中 첨단 반도체 수출 통제에 \"매우 어려워\" 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 07:54",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XUkE4YTNDRDRhWE5qZno0Z0tnY1BHamxhWVNwelp3ZVVkYy1LWkVRbzVIUFJKZ3NTWVdsYmg2S0RKb3AxcVMyRjhWSV93Y212dHc?oc=5"
   },
   {
    "id": "c8618082a6f7",
