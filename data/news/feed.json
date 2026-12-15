@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-15 23:30",
+ "updated": "2026-12-15 23:45",
  "count": 4000,
  "items": [
+  {
+   "id": "6a6a6f28697c",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 생산자물가 5개월만에 하락세…전월 대비 0.1% 내려",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 23:02",
+   "url": "https://www.hankyung.com/article/202612152218i"
+  },
   {
    "id": "25b0ab60ace9",
    "cat": "사회",
@@ -11,6 +21,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 22:52",
    "url": "https://www.hankyung.com/article/2026121522247"
+  },
+  {
+   "id": "09db2e23ce60",
+   "cat": "국제",
+   "tags": [],
+   "title": "샤워실에 펜이 왜?…소름 돋는 70대 청소부에 명문대 뒤집혔다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 22:50",
+   "url": "https://www.hankyung.com/article/2026121522107"
   },
   {
    "id": "6af9d5527692",
@@ -42765,26 +42785,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-09 18:18",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iTlhmTS1uU3F2V0FWei14aVRhTy1kWk1GcWZrN2dlVGV0eWFxMDd0NHF1YlB3eWJQZ0xYNGZTbDdZakFpblB3dWxMYTNwa3UzdVZ6bW1LYTNHVzd1Z1BfT1pVNGE?oc=5"
-  },
-  {
-   "id": "bfe556f2064b",
-   "cat": "IT",
-   "tags": [],
-   "title": "수자원공사, AI·디지털트윈 물관리 일본 방재 현장 적용 확대",
-   "desc": "[지디넷코리아]수자원공사가 인공지능(AI)·디지털트윈 물관리 기술로 일본 방재 현장 적용 무대를 넓힌다.한국수자원공사(K-water·사장 양승조)는 9일 시부타니 나오키 일본 NTT동일본주식회사(NTTeast) 최고…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 18:17",
-   "url": "https://zdnet.co.kr/view/?no=20261209181725"
-  },
-  {
-   "id": "d15eaddbb3db",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"배달은 되고 오토바이는 안 돼\"…'천룡인 아파트' 어디길래",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 18:15",
-   "url": "https://www.hankyung.com/article/2026120901131"
   }
  ]
 }
