@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16 08:30",
+ "updated": "2026-12-16 08:45",
  "count": 4000,
  "items": [
+  {
+   "id": "7bc891ce203d",
+   "cat": "IT",
+   "tags": [],
+   "title": "대웅 '웰다', 기업 맞춤형 혈당관리…대사건강 위험군 등 3명 중 2명 개선",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 08:35",
+   "url": "https://www.hankyung.com/article/202612162587i"
+  },
+  {
+   "id": "571dd43aa791",
+   "cat": "IT",
+   "tags": [],
+   "title": "셀트리온, 자가면역질환 신약 비임상 결과 첫 공개…피하주사 개발 가능성 확인",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 08:28",
+   "url": "https://www.hankyung.com/article/202612162565i"
+  },
+  {
+   "id": "ca350343df4e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美·베트남 무역협상 타결…고율 관세 우려 던 삼성·LG - 아주경제",
+   "desc": "美·베트남 무역협상 타결…고율 관세 우려 던 삼성·LG 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 08:28",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lRzNMc1NBQ1g0VldFY3FTT2FoTXFZLUt5emNKbGdkQ1IwWmh0VVlaX1JUUzZWd2JnVkM4UlI3UzRKem1fWE4yWEplZ0tEVG5CQmxRRmdCNnZhUdIBWEFVX3lxTE5pY0RmRjVpZk5HcnBWdFJhN0ZWNDN5NFFGS3lab1RxajROTU9XSDR5LWpQQUs2eklMQzgyVWxCaTlHeVZYbWxEOWlLVVZjVEhINEh6NlNVazg?oc=5"
+  },
   {
    "id": "d1934324b6ab",
    "cat": "증권",
@@ -34,6 +66,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 08:01",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjYXo2d0hVUDNwRUxKclY0UF9pWWxnUThySXphUlNCeDNOMnZhTGhNRkNWdURNNVE5cDE0WjRDX1BFRU1id1V0YWdBNmZzYjh5Rmt5Z0ZyWWpncnlZbVFuMdIBeEFVX3lxTE44VTFnV2p1aGpUaDYwNjVwVnVaX3lqNVdrckhicmVPdGpCTWpkd2lHRHV0RWN0UDFNeGdfQVI2dlFtaWdTWDBpMG40YjNIcS05Y0lSUlV2Nl9zYko4OUZVS2dHT2xONW5Qa2J1Y1hPR1hEN2JTRHIzMQ?oc=5"
+  },
+  {
+   "id": "eb1d69de947d",
+   "cat": "국제",
+   "tags": [],
+   "title": "[마이애미 G20]말뿐인 '도럴선언'…미중 무역 휴전 연장은 안갯속 - 뉴시스",
+   "desc": "[마이애미 G20]말뿐인 '도럴선언'…미중 무역 휴전 연장은 안갯속 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 08:01",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjYXo2d0hVUDNwRUxKclY0UF9pWWxnUThySXphUlNCeDNOMnZhTGhNRkNWdURNNVE5cDE0WjRDX1BFRU1id1V0YWdBNmZzYjh5Rmt5Z0ZyWWpncnlZbVFuMQ?oc=5"
   },
   {
    "id": "c29752653e6b",
@@ -76,6 +118,30 @@
    "src": "한국경제 증권",
    "date": "2026-12-16 07:55",
    "url": "https://www.hankyung.com/article/2026121624576"
+  },
+  {
+   "id": "0196135b9300",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[속보] 트럼프 \"젠슨 황 홀대하면 중국 갈 수도…그는 반도체 천재\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 07:54",
+   "url": "https://www.hankyung.com/article/2026121624697"
+  },
+  {
+   "id": "b62ac63fe83e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 “15% 관세 유지가 대미 투자 전제”…추가 납입 요구 근거 따진다 - 한겨레",
+   "desc": "김정관 “15% 관세 유지가 대미 투자 전제”…추가 납입 요구 근거 따진다 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 07:53",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rT0oyMnkyM2p4bDhDRkNNc0tqMmtVaUVSeFVnXzJKTHIzdU5YZ016M2dtdEJZNl9FVTZ3UlhicE53ZEdZYkpuTzgwc0VuR3FNbjlDYnh0M09kODVzQ0RhenBlY1B3VFR3RTNBSHByRQ?oc=5"
   },
   {
    "id": "fb1c69be21f1",
@@ -154,6 +220,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-16 07:41",
    "url": "https://www.hankyung.com/article/202612162449i"
+  },
+  {
+   "id": "8e7a4023a680",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 트럼프 \"시진핑과 회담서 AI 안전장치 마련 가능성\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 07:41",
+   "url": "https://www.hankyung.com/article/2026121624537"
   },
   {
    "id": "34a70dde53af",
@@ -830,6 +906,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 23:21",
    "url": "https://www.hankyung.com/article/202612152230i"
+  },
+  {
+   "id": "db5c0af1085f",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국 상무부, 미 수출통제 규정 비판…정상회담은 별도 만찬으로 - AMEET MEDIA",
+   "desc": "중국 상무부, 미 수출통제 규정 비판…정상회담은 별도 만찬으로 AMEET MEDIA",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 23:18",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZOFVRVjhwNmVmNlNvYWtsUnNCS2xEX0NibFhQSzczSUptSWlWTVZRRllnRVZ4WWpKYmJHekpkM3pueVcxVWM1QVZNX012ZWRyNEtETWpvZDB2WTZDVG1US2VTT0JoR2xHVlJEeDdDM09kT2N2Rkd3?oc=5"
   },
   {
    "id": "851138f96b28",
@@ -42721,88 +42809,6 @@
    "src": "디일렉",
    "date": "2026-12-09 23:39",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66604"
-  },
-  {
-   "id": "8ff9ef81d15a",
-   "cat": "IT",
-   "tags": [],
-   "title": "김진수 KISIA 회장 \"정부가 정보보호기업의 VVIP 고객이 돼달라\"",
-   "desc": "[지디넷코리아]\"정부가 우리 정보보호 기업들의 VVIP 고객이 돼 주십시오.\"김진수 한국정보보호산업협회장은 9일 서울 엘타워에서 열린 '2026 정보보호산업인의 밤' 행사에서 환영사를 하며 당국에 이 같은 바람을 전…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 23:39",
-   "url": "https://zdnet.co.kr/view/?no=20261209233908"
-  },
-  {
-   "id": "e36148bc195e",
-   "cat": "업무",
-   "tags": [],
-   "title": "SK하이닉스, 말레이시아에 대규모 후공정 거점 짓는다",
-   "desc": "SK하이닉스가 말레이시아에 대규모 메모리 후공정 거점을 짓는다.2027년 이후 늘어나는 웨이퍼 생산에 대응해 후공정 생산능력을 대폭 확충하기 위해서다. 중국에 집중된 해외 범용 메모리 후공정 역량을 동남아시아로 분산…",
-   "src": "디일렉",
-   "date": "2026-12-09 23:34",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66621"
-  },
-  {
-   "id": "5eeca8229b85",
-   "cat": "증권",
-   "tags": [],
-   "title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 23:31",
-   "url": "https://www.hankyung.com/article/202612090394i"
-  },
-  {
-   "id": "c4f8eb4cbf2f",
-   "cat": "증권",
-   "tags": [],
-   "title": "금리 인상 앞둔 Fed…트럼프, 이메일로 인하 압박",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 23:19",
-   "url": "https://www.hankyung.com/article/202612090391i"
-  },
-  {
-   "id": "64df2a49a3e3",
-   "cat": "IT",
-   "tags": [],
-   "title": "배 부총리 \"내년 세계서 가장 기민하고 강건한 보안국가를\"",
-   "desc": "[지디넷코리아]\"대한민국이 전 세계에서 가장 기민하고 강건한 보안 체계를 갖춘 국가가 되도록 내년에는 매듭을 한번 지어주시길 간곡히 부탁드립니다.\"배경훈 부총리겸 과기정통부 장관은 9일 서울 엘타워에서 열린 '202…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 23:15",
-   "url": "https://zdnet.co.kr/view/?no=20261209231530"
-  },
-  {
-   "id": "3ce77cacdd53",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "캐나다 | 관세 이어 정부조달까지, 미국·캐나다 무역갈등 확대 - 밴쿠버 중앙일보",
-   "desc": "캐나다 | 관세 이어 정부조달까지, 미국·캐나다 무역갈등 확대 밴쿠버 중앙일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 23:15",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wZlBMRWJDd1pqckZSTVljNWZzalhlR1M1RFA5YmZvaFlmenFXU05YQjB1SjFnY0VDbk9jdW4wUlJfQkR2dmZRLUxxa2s0R185UmpmaWh1SHJVRnR3UmtsRXBNTWg5anQ5TWhZSGF5UjZRUGNqNHFZ?oc=5"
-  },
-  {
-   "id": "ae8d82139a56",
-   "cat": "업무",
-   "tags": [],
-   "title": "사이언트 세미컨덕터스와 CG 세미, 인도산 반도체 글로벌화 추진",
-   "desc": "[지디넷코리아] 양사 협력으로 사이언트 세미컨덕터스의 팹리스 제품 모델 강화 및 인도산 반도체 산업 발전 도모, 생산 거점 다변화로 공급망 회복력을 높이고 인도 현지 조립 및 테스트로 시장 출시 기간 단축 하이데라바…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 23:10",
-   "url": "https://zdnet.co.kr/view/?no=20261209231002"
-  },
-  {
-   "id": "4d55ff10f563",
-   "cat": "증권",
-   "tags": [],
-   "title": "증시 운명 가를 12월 FOMC",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 23:10",
-   "url": "https://www.hankyung.com/article/202612090383i"
   }
  ]
 }
