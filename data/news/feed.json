@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-15 21:30",
+ "updated": "2026-12-15 21:45",
  "count": 4000,
  "items": [
+  {
+   "id": "593f50ec367d",
+   "cat": "국제",
+   "tags": [],
+   "title": "무더위 지친 순록에게 맥주 먹인 정치인…동물단체 \"무책임한 행동\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 21:20",
+   "url": "https://www.hankyung.com/article/2026121521857"
+  },
   {
    "id": "50b9892609a9",
    "cat": "IT",
@@ -11,6 +21,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 21:14",
    "url": "https://zdnet.co.kr/view/?no=20261215093809"
+  },
+  {
+   "id": "9e14357d16cd",
+   "cat": "국제",
+   "tags": [],
+   "title": "한국인 10명 중 7명 감염이라는데…치매 위험 높이는 이 바이러스",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 21:08",
+   "url": "https://www.hankyung.com/article/2026121521807"
   },
   {
    "id": "0c8cff555be6",
@@ -2213,8 +2233,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "트럼프·시진핑 정상회담 기대감 낮춘 미…중국은 양자 반도체 수출 통제 반발 - 경향신문",
-   "desc": "트럼프·시진핑 정상회담 기대감 낮춘 미…중국은 양자 반도체 수출 통제 반발 경향신문",
+   "title": "트럼프·시진핑 정상회담 기대감 낮춘 미···중국은 양자 반도체 수출 통제 반발 - 경향신문",
+   "desc": "트럼프·시진핑 정상회담 기대감 낮춘 미···중국은 양자 반도체 수출 통제 반발 경향신문",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 17:12",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QMm5Sb2w5TXlfbEtoWE5KcXZaTGpuWTVqTnR1ZnFXd2hBTDh0XzBTTHNrUjNVVjdoVWZEUEpldGZpbkxCc1VabFI0YXRNZmlHeW9jX085b2dnUdIBX0FVX3lxTFBpcjRLSnd1SDVLaDFnNkhuU1k4WDk1azRUdERzeVVSbUp3NktULXNQbzhHSk9aVmcyT1dHcEFQSDY4N3ZXUVhsTGdWSnFhdVIwWHhDTXA5MWxZRHd1VTdR?oc=5"
@@ -2622,6 +2642,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-15 16:53",
    "url": "https://www.hankyung.com/article/202612151358i"
+  },
+  {
+   "id": "43a1f3ce8c3c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'35% 관세 표적' 베트남 \"美우려 해소·무역협상 마무리 노력\" - 코인리더스",
+   "desc": "'35% 관세 표적' 베트남 \"美우려 해소·무역협상 마무리 노력\" 코인리더스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 16:52",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtTjg5QWg1OWViaGNITDk1bTY3LWMtclczc1Fxb0o4T0ZxbmZ1bU9mMmI3b1pFOFQ1VEllcXFRbEk4bnpoTTU2WWVR?oc=5"
   },
   {
    "id": "d4d79658323e",
@@ -42743,36 +42775,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-09 18:02",
    "url": "https://www.hankyung.com/article/2026120900291"
-  },
-  {
-   "id": "6e36dd15f102",
-   "cat": "IT",
-   "tags": [],
-   "title": "GPU 1784장 통합 운영부터 보험 심사까지…에스넷그룹, 실전 AX 성과 공개",
-   "desc": "[지디넷코리아]에스넷그룹이 그래픽처리장치(GPU) 1784장 규모 인공지능(AI) 인프라 통합 운영부터 보험 자동심사 정확도 97% 달성까지 산업별 AI 전환(AX) 사업 성과를 공개했다.실제 사업 수행 경험을 바탕…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 18:02",
-   "url": "https://zdnet.co.kr/view/?no=20261209175959"
-  },
-  {
-   "id": "d89784d10353",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"AI 팩토리·사우디 사업에 집중\"…이해진, 네이버 성장축 전환 주문",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-09 18:01",
-   "url": "https://www.hankyung.com/article/2026120900301"
-  },
-  {
-   "id": "0992c720f0f6",
-   "cat": "경제",
-   "tags": [],
-   "title": "넥쏘, 수소 충전 한번에 1469㎞ 주행…기네스 기록",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 18:01",
-   "url": "https://www.hankyung.com/article/2026120900311"
   }
  ]
 }
