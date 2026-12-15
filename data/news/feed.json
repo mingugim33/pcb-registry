@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-15 17:45",
+ "updated": "2026-12-15 18:00",
  "count": 4000,
  "items": [
+  {
+   "id": "1cf652e26276",
+   "cat": "IT",
+   "tags": [],
+   "title": "뱀파이어AI 튜터와 영어로 대화했더니…말하기 학습량 27% 늘었다",
+   "desc": "[지디넷코리아]인공지능(AI) 영어 튜터에 개성 있는 캐릭터를 적용하자 학습자들의 말하기 학습량이 증가한 것으로 나타났다. 정해진 교육 과정에 따라 공부하는 대신 흥미로운 캐릭터와 자유롭게 대화하도록 유도한 결과다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:55",
+   "url": "https://zdnet.co.kr/view/?no=20261215174936"
+  },
+  {
+   "id": "7fda901b9cb8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "76억 달러 추가 송금·25% 관세… 김정관·러트닉 ‘담판’ - 아시아투데이",
+   "desc": "76억 달러 추가 송금·25% 관세… 김정관·러트닉 ‘담판’ 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 17:52",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fcTBMMFdlVUpwM1FLLU9nb2M3anpmLU1hWlJsTWxtR19YLTQxWXlzclZCXzRVS1FqWFVkTjk1MFZ5R2l4YlZfXzJHVnYyOGxyQVBSY0s2YWRWaTZxWUJrQ1I4NDhIdWlGOUVQdQ?oc=5"
+  },
+  {
+   "id": "e9ca339f9673",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"넷플릭스도 한국서 콘텐츠 제작하면 투자 혜택 줘야\"",
+   "desc": "[지디넷코리아]국내 방송·영상 산업의 경쟁력을 회복하기 위해 넷플릭스와 디즈니플러스 등 글로벌 온라인동영상서비스(OTT) 사업자에도 국내 콘텐츠 제작에 따른 투자 혜택을 확대해야 한다는 제언이 나왔다. 기업의 국적보…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:49",
+   "url": "https://zdnet.co.kr/view/?no=20261215170448"
+  },
+  {
+   "id": "70fc2a2ed7c9",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"폭스는 유료 아니었나”…넷플릭스 월드컵 중계 비판에 반론",
+   "desc": "[지디넷코리아]넷플릭스가 2030년과 2034년 남자 월드컵 미국 중계권을 확보했다는 소식에 보편적 시청권 논란이 불거졌다. 기존 방송사들이 유료 장벽을 문제 삼자 미국 언론계 일각에서는 오히려 시청 비용이 낮아질…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:44",
+   "url": "https://zdnet.co.kr/view/?no=20261215174431"
+  },
   {
    "id": "75b6d8f909ef",
    "cat": "업무",
@@ -59,6 +101,80 @@
    "src": "DART 공시",
    "date": "2026-12-15 17:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901758"
+  },
+  {
+   "id": "cc2b7f4f735d",
+   "cat": "IT",
+   "tags": [],
+   "title": "올리브영 글로벌몰, 월간 이용자 900만명 돌파...주문액 54%↑",
+   "desc": "[지디넷코리아]CJ올리브영의 역직구 플랫폼인 글로벌몰이 월간 활성 이용자 수(MAU) 900만명을 넘어섰다. 올해 미국 현지 온라인몰을 별도로 출범시킨 가운데서도 캐나다와 호주, 일본 등에서 주문액이 증가하며 해외…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:37",
+   "url": "https://zdnet.co.kr/view/?no=20261215171816"
+  },
+  {
+   "id": "ec9c3db296b9",
+   "cat": "IT",
+   "tags": [],
+   "title": "GS프레시에 밀린 롯데슈퍼…4년 만의 분리경영으로 반등할까",
+   "desc": "[지디넷코리아]4년 전만 해도 롯데슈퍼와 GS더프레시의 점포 수 격차는 11곳에 불과했다. 그러나 롯데슈퍼가 롯데마트와의 통합 운영을 통해 수익성 개선에 집중하는 사이 GS더프레시는 가맹점을 중심으로 외형을 키웠다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:37",
+   "url": "https://zdnet.co.kr/view/?no=20261215171735"
+  },
+  {
+   "id": "4ebd1565572d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 배터리 관세 검토…K배터리 소재 공급망이 변수 - 데일리팝",
+   "desc": "美 배터리 관세 검토…K배터리 소재 공급망이 변수 데일리팝",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 17:35",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hZjJieGpqLS1QMHNBY0pqY2JzcndlMm5fUDFndDctOUVja3BiQ2V0enUwTlhENzNLdjJKdUxfRmh1b0o0bFR2MFlXVWxLMGRsOWZGM0dycnk5VVJqUVJ2UDFobG9LR2dG?oc=5"
+  },
+  {
+   "id": "7a206667e355",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"카카오페이로 결제할까요”… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
+   "desc": "[지디넷코리아]카카오페이가 메타(Meta)의 개인용 인공지능(AI) 에이전트 ‘뮤즈(Muse)’에 결제 서비스 연동을 추진한다. 15일 업계에 따르면 카카오페이는 지난 10일 국내에 공식 출시된 메타의 개인용 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:34",
+   "url": "https://zdnet.co.kr/view/?no=20261215172102"
+  },
+  {
+   "id": "f5246ea55968",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG이노텍, FC-BGA에 3조원 추가투자…서버용 겨냥",
+   "desc": "[지디넷코리아]LG이노텍이 2030년까지 고부가 반도체 기판 플립칩-볼그리드어레이(FC-BGA)에 3조원을 추가 투자한다고 15일 밝혔다. PC 중앙처리장치(CPU)에 이어 서버 CPU용 FC-BGA 시장에 진출하기…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:34",
+   "url": "https://zdnet.co.kr/view/?no=20261215172527"
+  },
+  {
+   "id": "c62dc9f3983c",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "팀네이버, 티오리와 '정보보호 역량 강화' 맞손",
+   "desc": "[지디넷코리아]팀네이버는 인공지능(AI) 기반 사이버 보안기업 티오리와 지난 14일 '정보보호 역량 강화를 위한 업무협약(MOU)'을 체결하고, 중장기적 협력을 추진해 나간다고 15일 밝혔다.양측의 인연은 2018년…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:33",
+   "url": "https://zdnet.co.kr/view/?no=20261215171718"
+  },
+  {
+   "id": "763c00eccdf6",
+   "cat": "업무",
+   "tags": [],
+   "title": "한진, 2027년 정기 임원인사…\"사업 경쟁력·전문성 강화\"",
+   "desc": "[지디넷코리아]한진그룹 물류 계열사 한진이 2027년 정기 임원 인사를 단행했다. 지난해와 비교하면 절반 규모의 소규모 인사다.15일 한진에 따르면 이번 인사는 총 3명 규모로 백광호 전무와 강수호 상무가 각각 승진…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:33",
+   "url": "https://zdnet.co.kr/view/?no=20261215172614"
   },
   {
    "id": "19f46662e55a",
@@ -144,8 +260,8 @@
    "id": "d61aede4cc4b",
    "cat": "IT",
    "tags": [],
-   "title": "HD현대일렉트릭, '전력변압기·발전기' 공장 증설…4802억 투입",
-   "desc": "[지디넷코리아]HD현대일렉트릭이 글로벌 수요가 증가하는 전력 변압기와 발전기 신공장 건설에 4802억원을 투입한다.HD현대일렉트릭은 15일 울산광역시에 전력변압기 및 발전기 신공장을 건설한다고 밝혔다. 전력변압기 신…",
+   "title": "HD현대일렉트릭, AI발 전력 수요에 6000억 베팅…한미 동시 증설",
+   "desc": "[지디넷코리아]HD현대일렉트릭이 한국과 미국에 약 6000억원을 투입해 전력기기 생산시설을 확대한다. 인공지능(AI) 데이터센터 확산과 노후 전력망 교체 등으로 늘어나는 글로벌 전력설비 수요에 대응하기 위해서다.HD…",
    "src": "ZDNet Korea",
    "date": "2026-12-15 17:28",
    "url": "https://zdnet.co.kr/view/?no=20261215171605"
@@ -2793,6 +2909,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 15:05",
    "url": "https://www.hankyung.com/article/202612151322i"
+  },
+  {
+   "id": "0b5d2e9e4eed",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 의회, AI 반도체 수출 규제 강화 요구…삼성·SK하이닉스 긴장 - 센머니",
+   "desc": "美 의회, AI 반도체 수출 규제 강화 요구…삼성·SK하이닉스 긴장 센머니",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 15:05",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZVhXVWtwRk9takE0WXIxV0tieGI0VmpfQnRUbzZIYV9kVHBCZ3U1S1JXVC1ZZ1J2eHJsZ2YydXdxZjA0dGQzb21MbzdLVFItMWxSZXRONGVQd2hheXN3blRiSVFCc0lGRHVBXw?oc=5"
   },
   {
    "id": "a0c4410fbf16",
@@ -42669,140 +42797,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 16:02",
    "url": "https://zdnet.co.kr/view/?no=20261209144908"
-  },
-  {
-   "id": "0ede38ceb07f",
-   "cat": "경제",
-   "tags": [],
-   "title": "남의 나라가 돈 풀어도 돈 번다?…세계 공장 쓸어담은 '이곳' [차이나 워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 16:02",
-   "url": "https://www.hankyung.com/article/202612099230i"
-  },
-  {
-   "id": "2f15f362bfcd",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] - 나우뉴스",
-   "desc": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] 나우뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 16:02",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SeVY1Wi11WTNLaGI5aGgzNjhyUTVTMHBodnlhQ21ZeXBJeE1wbHVDa0F1R1pJY2h2YmdnRjNMSTN4X0xXbWUtSDF0RHR1YUxYa21JdEplYUVYdF9wSFl1QlFMTkQ0NTQ3a0F1Wm52eVk?oc=5"
-  },
-  {
-   "id": "ab9c1df02dfb",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] - 서울신문",
-   "desc": "‘제재의 역설’ 수출 규제로 자체 AI GPU 개발에 속도 붙이는 중국 스타트업 [고든 정의 TECH+] 서울신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 16:02",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcUFETnoxYklFRzRlZHdpWFN3UUYxWG1IVlJOMmwxRDVTemtZc3Z2YVFnb1NwOUt1WWNMXzNyM3hpNkZ2bzVEYlphSlhua19RVHhueVdxQ2RfQQ?oc=5"
-  },
-  {
-   "id": "0d3bab85c1ad",
-   "cat": "IT",
-   "tags": [],
-   "title": "국가유산청, ‘국가유산의 날’ 유공자 포상…허민 청장 \"국가유산 지키고 세계인과 소통\"",
-   "desc": "[지디넷코리아]국가유산청이 ‘제3회 국가유산의 날’을 맞아 나전칠기와 목조각 등 전통기술을 이어 온 보유자와 국가유산 보존·연구·활용에 기여한 개인·단체에 포상했다.국가유산청은 9일 오후 서울 강남구 국가유산진흥원…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 16:00",
-   "url": "https://zdnet.co.kr/view/?no=20261209153848"
-  },
-  {
-   "id": "a1a55e16eed3",
-   "cat": "일반",
-   "tags": [],
-   "title": "제조사 떠난 자리에 양판점…日 가전산업의 생존 실험",
-   "desc": "일본 가전양판점 노지마가 자국 대기업 가전 제조사업을 잇달아 인수하며 새로운 사업 모델 구축에 나섰다. 소니에서 분사한 PC 제조기업 바이오(VAIO)에 이어 히타치 국내외 생활가전 사업까지 품었다. 노지마는 이달…",
-   "src": "전자신문",
-   "date": "2026-12-09 16:00",
-   "url": "https://www.etnews.com/20261209000076"
-  },
-  {
-   "id": "7c97398bd897",
-   "cat": "업무",
-   "tags": [],
-   "title": "두산에너빌리티, 체코 원전 기자재 현지 공급망 구축 속도",
-   "desc": "[지디넷코리아]두산에너빌리티가 체코 두코바니 원전에 공급할 기자재의 현지 생산 기반을 마련하기 위해 협력사와 논의를 확대하고 있다.두산에너빌리티는 카렐 베드나르 최고경영자(CEO)를 비롯한 체코 스코다JS 경영진이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 16:00",
-   "url": "https://zdnet.co.kr/view/?no=20261209160010"
-  },
-  {
-   "id": "cfe8820ecfca",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)SK케미칼 - 주요사항보고서(자기주식취득신탁계약체결결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-09 15:59",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000325"
-  },
-  {
-   "id": "f2f1dd415c9b",
-   "cat": "업무",
-   "tags": [],
-   "title": "SOOP도 해킹…20년 넘은 해킹 수법에 개인정보·인증 토큰 유출",
-   "desc": "인터넷 방송 플랫폼 SOOP(숲)이 해킹당했다. 20년 전부터 알려진 해킹 수법 'SQL 인젝션(SQL Injection)'에 내부 데이터베이스(DB)가 뚫렸다. 회원 아이디와 상품 주문 내역, 외부 서비스와 연동할…",
-   "src": "디일렉",
-   "date": "2026-12-09 15:57",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66591"
-  },
-  {
-   "id": "938e22c6a68b",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "대중국 수출통제 강화한 美국방수권법안 공개…이번 주 하원 표결 - 자유일보",
-   "desc": "대중국 수출통제 강화한 美국방수권법안 공개…이번 주 하원 표결 자유일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 15:56",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuWWFVZy1TYUo4NlVtMVh2UDkwOTFOaWh5M3J3SmdpeDU0T0FVT1NnSUFLaVhENHNDX2Ita1F6bThOOUl1TDg1aW9vUkRkUFZBUWlwZE1rbV9qSjRDRkVJRlgtUC1PQ0l3OW9J0gFvQVVfeXFMUFU3RUQ3bUJwdWdTdUJ5blRkTEFlM2g4OHN4dmVvT2ZZNG9iUXpzSEFJbFZtVW05cWRLdklPenhTcWZmWlRlbUhueU41YjlvZE5kUjgyWFZBMU5XdEtrNUg1Z3lnUy05QXdudHZweDBr?oc=5"
-  },
-  {
-   "id": "421a54c6079e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "앤디 김 “미국 대한국 정책은 착취적”…“투자 요구하며 관세로 발목” - 공감신문",
-   "desc": "앤디 김 “미국 대한국 정책은 착취적”…“투자 요구하며 관세로 발목” 공감신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 15:56",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vcVJ0QldoSHVySmJoTUZqTDUyUXM2R0RyZ2lwaGxMWjc2ck41SVp6eEV3M1pxd3BIVVZVdzJsQ2pWZk5XNXIyMm95Vmc1cDJMaXN0R3NIUGJPQXJTTTBoVG84YTNRY00y?oc=5"
-  },
-  {
-   "id": "93c768194a90",
-   "cat": "경제",
-   "tags": [],
-   "title": "일상에서 길어올린 가치…거창함 대신 '쓸모'를 담았다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 15:56",
-   "url": "https://www.hankyung.com/article/2026120984221"
-  },
-  {
-   "id": "07d1940ff917",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)민간임대허브제5호위탁관리부동산투자회사 - 주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-09 15:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261209000334"
   }
  ]
 }
