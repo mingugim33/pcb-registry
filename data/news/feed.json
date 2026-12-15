@@ -1,7 +1,153 @@
 {
- "updated": "2026-12-15 10:45",
+ "updated": "2026-12-15 11:00",
  "count": 4000,
  "items": [
+  {
+   "id": "c3bebc6013af",
+   "cat": "IT",
+   "tags": [],
+   "title": "소니뮤직, 겅호 최대주주 올라…그라비티 게임 사업 시너지 기대",
+   "desc": "[지디넷코리아]일본 소니뮤직엔터테인먼트(이하 소니뮤직)가 국내 게임사 그라비티의 모회사인 겅호온라인엔터테인먼트(이하 겅호) 최대주주에 올랐다.양사가 게임 공동 개발과 지식재산권(IP)을 활용한 신사업을 추진하면서 그…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:56",
+   "url": "https://zdnet.co.kr/view/?no=20261214145818"
+  },
+  {
+   "id": "d85830bb5cf4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 산업장관 \"25% 관세 부과 가능성, 미국이 오해한 부분 풀어야\" - 머니투데이",
+   "desc": "김정관 산업장관 \"25% 관세 부과 가능성, 미국이 오해한 부분 풀어야\" 머니투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:56",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qUW02ZXhpLW5oWHJiNDExSEhrV2JVY28xcVZhclZVd1lNMXNUa3dTb2ljTklvX0pYTVcxcGd2Y2QzdjVjeDVVZnNWSUh0VWZHa2ZRVDdNdm04TEpiZndDUWYzWkRTeXZSemtr0gFwQVVfeXFMTW1JOTFrVnJSZktKd1dXanRzQ3hsSTJ5VzhFXzEwM00xakMybWhSYjRURjVkZVBsSFMxc2RCVi10ZFl0Y1BZWFgweVdtMlAxaUdSWVhvOS1VMk1iZ1Q3Q3pYWDU2bUNXb0x3YUdmYzZxNA?oc=5"
+  },
+  {
+   "id": "a3a92ac15cc3",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자, 2027년형 AI TV에 'AI 스포츠 모드' 적용",
+   "desc": "삼성전자가 2027년형 인공지능(AI) TV의 스포츠 중계 기능을 확대한다. 올해 축구에 적용했던 AI 기능을 야구와 농구, 골프 등 8개 종목으로 넓힌다.삼성전자는 2027년형 AI TV에 'AI 스포츠 모드'를…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:53",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66843"
+  },
+  {
+   "id": "dcd955888bd9",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "양자보안 충격에 치솟았던 코인 거래대금…열흘 만에 70% 감소",
+   "desc": "[지디넷코리아]양자컴퓨팅 기술 발전에 따른 보안 우려로 비트코인 가격이 급락하면서 국내 가상자산 거래소 거래대금이 일시적으로 급증했으나 다시 감소세로 돌아섰다.15일 코인게코에 따르면, 업비트·빗썸·코인원·코빗 등…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:53",
+   "url": "https://zdnet.co.kr/view/?no=20261215102243"
+  },
+  {
+   "id": "820d831672f2",
+   "cat": "국제",
+   "tags": [],
+   "title": "전세계 운명 달렸는데…\"놀러 왔냐\" G20 옷차림에 논란 폭발",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 10:53",
+   "url": "https://www.hankyung.com/article/202612150588H"
+  },
+  {
+   "id": "e58d80c4af0c",
+   "cat": "업무",
+   "tags": [],
+   "title": "큐알티, 우주 데이터센터용 방사선 평가 기술 개발",
+   "desc": "큐알티가 우주 데이터센터용 인공지능(AI) 반도체 방사선 평가 기술을 개발하고 있다. 기존 우주용 반도체 평가에서 축적한 기술을 고성능 AI 반도체 분야로 확대해 우주 데이터센터 시장 개화에 대응한다.15일 업계에…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:52",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66844"
+  },
+  {
+   "id": "8b725c954189",
+   "cat": "업무",
+   "tags": [],
+   "title": "로옴, 휴대용 오디오 반도체 개발…칩 면적 66% 줄여",
+   "desc": "로옴이 고급 오디오 기기의 음질 구현 기술을 휴대용 기기에 적용할 수 있는 소형 반도체를 개발했다. 기존 제품보다 칩 면적을 66% 줄이고 주변 부품 수도 절반 이하로 줄였다.로옴은 15일 휴대용 오디오 기기용 32…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:52",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66845"
+  },
+  {
+   "id": "11e3157526c6",
+   "cat": "업무",
+   "tags": [],
+   "title": "인피니언, AI 데이터센터용 800V 전력 분배 보드 공개",
+   "desc": "인피니언이 인공지능(AI) 데이터센터의 차세대 고전압 전력 공급 구조를 평가할 수 있는 전력 분배 보드 레퍼런스 디자인을 내놨다.인피니언은 15일 ±400V와 800V 전력 분배 시스템을 지원하는 고전압 전력 분배…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:51",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66851"
+  },
+  {
+   "id": "f42afb3ddf92",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인 - 연합뉴스",
+   "desc": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:51",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WcXVXSVZBb0dUWWdjdmx3ZnZKc2dtUFFhbFdsa091Rmtweko1ekJGMG1wZkFJdHhHeW1ITlZIVklqTnQzMGUxRHctZ2dtb2tsS2ROVGQ2UDZkYTjSAWBBVV95cUxOd1YzOTdNR1BxWmI3N2pwQldfWXdmR1U3ZE8tQVkxbjYxajF5SHlKSDkxUWdVbXNoWGRoZElBUVR1S1VzR21zV0ZhZ1JzVm9OQ2dXdjNaTUpYYUw3c2IxU08?oc=5"
+  },
+  {
+   "id": "1686d11c0621",
+   "cat": "업무",
+   "tags": [],
+   "title": "이노테크, 아우라프리시젼 80억원에 인수",
+   "desc": "이노테크가 반도체 검사, 계측 장비 업체 아우라프리시젼을 약 80억원에 인수한다.이노테크는 아우라프리시젼 지분 100%를 인수하는 주식매매계약을 체결했다고 15일 밝혔다.아우라프리시젼은 반도체 웨이퍼 검사, 계측 장…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:50",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66849"
+  },
+  {
+   "id": "9692e6f50b78",
+   "cat": "업무",
+   "tags": [],
+   "title": "쓰리에이로직스, 듀얼밴드 태그 IC 양산 수율 97.96% 확보",
+   "desc": "쓰리에이로직스가 자체 개발한 듀얼밴드 태그 집적회로(IC)의 양산 수율 97.96%를 확보하고 의료기기 유통 현장에서 성능 검증을 마쳤다.쓰리에이로직스는 한스바이오메드와 수행한 'K-뷰티 브랜드 보호와 바이오·의료기…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:50",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66848"
+  },
+  {
+   "id": "9d0ab4f8979e",
+   "cat": "업무",
+   "tags": [],
+   "title": "동운아나텍, 삼성전자 출신 이창엽 부사장 영입",
+   "desc": "동운아나텍이 삼성전자 시스템LSI사업부에서 30년 넘게 근무한 이창엽 전 상무를 부사장으로 영입했다.동운아나텍은 15일 이 부사장이 반도체 사업 총괄을 맡아 국내외 영업과 마케팅, 개발, 응용기술, 생산, 품질 등…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:49",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66847"
+  },
+  {
+   "id": "f03b02b59e83",
+   "cat": "IT",
+   "tags": [],
+   "title": "르노도 중고차 시장 뛰어든다…타사 차량까지 판매",
+   "desc": "[지디넷코리아]르노코리아가 인증 중고차 시장에 진출한다. 자사 차량은 물론 타 브랜드 차량까지 판매하고, 일정 조건을 충족하면 신차 구매 당시 제공한 최대 7년·14만km 보증 혜택도 승계한다.르노코리아는 15일 공…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:47",
+   "url": "https://zdnet.co.kr/view/?no=20261215104742"
+  },
+  {
+   "id": "671f79c4c91f",
+   "cat": "업무",
+   "tags": [],
+   "title": "액스비스, 반도체 기판 시장 첫 진입… 대기업에 레이저 장비 공급",
+   "desc": "배터리 생산용 레이저 가공 장비가 전문인 액스비스가 반도체 기판 장비 시장에 진입했다.국내 대기업 계열 부품 기업에서 기판용 레이저 드릴링 장비를 처음 수주했다. 이 분야 강자들을 제치고 단독 공급사로 채택된 것으로…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:45",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66850"
+  },
   {
    "id": "56e4c7f3ab7d",
    "cat": "업무",
@@ -15,6 +161,16 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRcldpMHZOcWp0T3N1aW9pMU9kLWxlQmVKZ0o1eHlSVnVyNVJ3UE80aHVvYWFFRHk5UU5rTlhVYjNQUmRLc0xGQmx6R0tGbXhTRm92bWdVQi04dDhY?oc=5"
   },
   {
+   "id": "32e03c3c1304",
+   "cat": "IT",
+   "tags": [],
+   "title": "살 땐 망설였는데…수입 전기차주 10명 중 8명 \"또 산다\"",
+   "desc": "[지디넷코리아]수입 전기차 구매자 10명 중 8명은 다음 차로도 전기차를 선택할 의향이 있는 것으로 나타났다.한국수입자동차협회(KAIDA)는 15일 소비자 조사 전문기관 컨슈머인사이트와 공동으로 실시한 '2026 국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:43",
+   "url": "https://zdnet.co.kr/view/?no=20261215104329"
+  },
+  {
    "id": "ac8728e3dfc9",
    "cat": "업무",
    "tags": [
@@ -25,6 +181,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 10:39",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkcDhsMEc5MEZ2TllyRi1FWFRpZHBiRC1EUkllM3Z3QzBma0tWaUUtbzBobVJDY29uMFNqcHNJc3cyQl92azNURC1WMDY2TG5EYmZObFdkOHZuYkMtWlJnUkZ6Y0FNMGZFTG1YbW5B?oc=5"
+  },
+  {
+   "id": "9273e0563652",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "산업장관, 미국 과잉생산 관세 방침에 \"오해 풀어야\" - 연합뉴스",
+   "desc": "산업장관, 미국 과잉생산 관세 방침에 \"오해 풀어야\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:39",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5a3gtWHJTNUN2QlZmQ2hSNndRdjFDSU00dlRmWXAzcEJHVnpYaE1LcGdsZVVxc0hGNS1mOENhS0MxSW5Oa0Y1bnVaaDJVenRiOHpCMy15VXdIZzDSAWBBVV95cUxQbWhKaWFGSWFYdUZfVU9YX25jLVNjX09xdDdkMnpSZkFTUlNHZ3RWT2dTWTBJeFRXaDNBdUZZdmpRN1E2c1R1eDIyWjl2TEpnaDRSTUZXNE45WkN0RjBnSkc?oc=5"
   },
   {
    "id": "aa0e80313f73",
@@ -40,6 +208,36 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDTkgzZGt5QzNZSUxrUUlkZFZ0UFVNa01PUnRmV0YwMThza08tQmdKRVdWN0l4dVBqNWl0dl9lYTJWTGZUbjNKTG5rcS01Zmg1dTl3UVYyQjM1ZFFwV3p4Q0dDbVN5N3lZU1NKYlVn?oc=5"
   },
   {
+   "id": "44291a8cc2d1",
+   "cat": "IT",
+   "tags": [],
+   "title": "경콘진·한국게임산업협회, 기능성 게임 홍보영상 ‘게임, 사회를 잇다’ 공개",
+   "desc": "[지디넷코리아]경기콘텐츠진흥원(이하 경콘진)과 한국게임산업협회가 장애인과 고령층의 디지털 콘텐츠 접근성을 높이기 위해 개발된 기능성 게임 사례를 영상으로 소개한다.양 기관은 ‘사회 공헌형 게임 제작지원’ 사업 홍보영…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:38",
+   "url": "https://zdnet.co.kr/view/?no=20261215103856"
+  },
+  {
+   "id": "a9969452683b",
+   "cat": "IT",
+   "tags": [],
+   "title": "서·논술형 채점 공정성 높인다…평가원, AI 학습 데이터 구축 추진",
+   "desc": "[지디넷코리아]한국교육과정평가원(이하 평가원)이 서·논술형 평가 공정성과 일관성을 높이기 위해 인공지능(AI) 자동채점 모델 개발에 필요한 학습 데이터 구축에 나선다.학생 답안 약 35만 건을 채점위원 300여 명이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:36",
+   "url": "https://zdnet.co.kr/view/?no=20261215103259"
+  },
+  {
+   "id": "0ea0422aced6",
+   "cat": "IT",
+   "tags": [],
+   "title": "중국 밖에서도 11만대 팔렸다…지커, 누적 100만대 돌파",
+   "desc": "[지디넷코리아]중국 프리미엄 전기차 브랜드 지커가 첫 차량을 고객에게 인도한 지 5년여 만에 글로벌 누적 인도량 100만대를 넘어섰다. 올해 들어서만 35만대 이상을 인도하며 성장세를 이어갔다.지커는 2021년 10…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:35",
+   "url": "https://zdnet.co.kr/view/?no=20261215103550"
+  },
+  {
    "id": "b6a20dc6120d",
    "cat": "업무",
    "tags": [
@@ -52,6 +250,48 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIa3BPcFRXaEFKRjM4X0N3cEdTanpGU25iYnZKTUE3ZjJJcGJINmdBeFNVXzY2YXRvaUZpNmU1RlJRUkRPbG9SOENPNTJnVnlKRjU5SGNuV282X03SAWBBVV95cUxQZC16Rm1mbmE0UklLU2dEU0JvbW9XZ3ZxQU40and2Q0FsOGtyZmZxTHJOSC1FRVNyNm9KWnJYelF1RWhGanNNZ04wZG81UTRRaFo3ZVhrcTJ5NU54U3hJUGI?oc=5"
   },
   {
+   "id": "aa6e38742376",
+   "cat": "IT",
+   "tags": [],
+   "title": "포스코DX, HL D&I한라에 생성형 AI 공급…건설업 AX 지원",
+   "desc": "[지디넷코리아]포스코DX가 포스코그룹에서 검증한 생성형 인공지능(AI) 기술을 건설업으로 확대한다. 임직원 일상 업무를 지원하는 AI 에이전트부터 건설 현장에 특화된 서비스까지 적용 범위를 넓혀 건설업의 AI 전환(…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:32",
+   "url": "https://zdnet.co.kr/view/?no=20261215103207"
+  },
+  {
+   "id": "9f6892a5f4f7",
+   "cat": "IT",
+   "tags": [],
+   "title": "이재명 대통령 \"AI 넘어 초지능, 세계 경제 저성장 반전시킬 열쇠\"",
+   "desc": "[지디넷코리아]이재명 대통령이 인공지능(AI)을 넘어 초지능(SI)으로 발전하는 기술혁신을 세계 경제의 구조적 저성장을 극복할 해법으로 제시했다. AI 산업 투자와 규제개혁을 추진하는 동시에 기술 발전의 혜택을 공유…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:31",
+   "url": "https://zdnet.co.kr/view/?no=20261215102704"
+  },
+  {
+   "id": "5430568e3f39",
+   "cat": "IT",
+   "tags": [],
+   "title": "코웨이, 서비스매니저 노조와 임단협 체결...5년 연속 무분규",
+   "desc": "[지디넷코리아]베스트 라이프 솔루션 기업 코웨이가 설치 및 사후관리(AS) 기사로 구성된 노동조합과 2026년 임금 및 단체협약(임단협)을 마무리하며 5년 연속 무분규 타결을 달성했다.코웨이는 지난 14일 서울 구로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 10:30",
+   "url": "https://zdnet.co.kr/view/?no=20261215102152"
+  },
+  {
+   "id": "0a8f6b7e7942",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 트럼프 \"中 반도체 수출 통제 매우 어렵다\"…중국 기술 자립 우려 - 중앙이코노미뉴스",
+   "desc": "美 트럼프 \"中 반도체 수출 통제 매우 어렵다\"…중국 기술 자립 우려 중앙이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:30",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94djgyWENCSzBDLWVnODYyM1ZTa2VPU1NzNENlM21tSmVsbTNLeG85S0ZBMHRFZnVESHRmYVFvWjExV052VW1BMGRmLW5IMlNCYjF4V0RUWl8xX2lzR0RzdUFGbV81SGp6djVlQTFJUG1zdw?oc=5"
+  },
+  {
    "id": "747fe45cdb11",
    "cat": "업무",
    "tags": [
@@ -62,6 +302,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 10:27",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYzI5QkJtWFlydFdtd0V5WjlXU2VOY0ZtSE1ISEYwSDBCQ3FxYzY5Ujc3VEZEMUFkMXBfdTNGQnpSXy1wRXhKN1o1NTZ0LTlJYXNZR1dTU0FvSWRaN0JERdIBeEFVX3lxTE9rVVh3TWlYVVdScGREaVNzODJjbEhzVlBiYW1ELXYyX3lrMGYxQk9CUTBkeEZpLS1NYVhTYUx1V21jSEhRUmJRbldWeUdVVWtWSUhqSzk0N1kyUXotMHdHYUxZRlhKeFgtbW9jNWVSY3J3NkplRnEwbA?oc=5"
+  },
+  {
+   "id": "6651342742a4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[마이애미 G20] 트럼프 골프장 모인 정상들…관세·우크라·AI 격론 - 뉴시스",
+   "desc": "[마이애미 G20] 트럼프 골프장 모인 정상들…관세·우크라·AI 격론 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:27",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mYzI5QkJtWFlydFdtd0V5WjlXU2VOY0ZtSE1ISEYwSDBCQ3FxYzY5Ujc3VEZEMUFkMXBfdTNGQnpSXy1wRXhKN1o1NTZ0LTlJYXNZR1dTU0FvSWRaN0JERQ?oc=5"
   },
   {
    "id": "5587074bbdaf",
@@ -134,6 +386,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 10:23",
    "url": "https://zdnet.co.kr/view/?no=20261215102211"
+  },
+  {
+   "id": "1ae8133e362b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "인도·미국, 무역협상 실질 타결…GPU 구매목록 포함 - 토큰포스트",
+   "desc": "인도·미국, 무역협상 실질 타결…GPU 구매목록 포함 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:22",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rNTdVMllJRm4xM2ZNOUhISEJlcTctTGZGV1FqR3NSSEgyaTBmSjlwc0pfb3hONll6R2w3QkJ3YUNJWUtBRjhXSnZObTJpUFJzOTY3WTJkWdIBXEFVX3lxTE5rRGJIY3ppcC1QS2xsUFRiOGR6MWJBN3Zqamd4dWVrQTlRdXUybVlhS0VhRU1fakQ0V0hxWXlyRzJVOXYxdFpabERLVlFUc015endzRkJOekRYRDlX?oc=5"
   },
   {
    "id": "210062110753",
@@ -420,6 +684,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 10:00",
    "url": "https://www.hankyung.com/article/202612150362i"
+  },
+  {
+   "id": "5014926006be",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG전자, T모바일과 차량용 차세대 통신 솔루션 실주행",
+   "desc": "LG전자가 미국 이동통신사 T모바일과 소프트웨어정의안테나(SDA)를 적용한 차량용 스마트 텔레매틱스 솔루션을 실제 도로에서 시험했다. 데이터 전송 속도는 기존 방식보다 약 20% 향상됐다.LG전자는 15일 자체 개발…",
+   "src": "디일렉",
+   "date": "2026-12-15 10:00",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66841"
   },
   {
    "id": "eb58322713be",
@@ -1391,7 +1665,7 @@
    "id": "ac9ce80e0c16",
    "cat": "사회",
    "tags": [],
-   "title": "\"AI인 줄 알았다\" 반응 쏟아지더니…영어 강사 '뜻밖의 고백'",
+   "title": "\"AI인 줄 알았다\" 반응 쏟아지더니…영어 강사의 뜻밖의 고백",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-15 08:33",
@@ -2688,6 +2962,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 04:54",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ibDFqTmNYQWktNVQyT0tHS1VLb29TS1BKNEVEM2tIQmNUTzRiWmxIc3lpWV93SnY3eHRLaDl0ZjYta2s1MFJ6eXRB?oc=5"
+  },
+  {
+   "id": "f55120a1a2be",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "G20 첫날 ‘관세’ 신경전…트럼프 “관세로 호황” 시진핑 “보호주의 안돼” - KBS 뉴스",
+   "desc": "G20 첫날 ‘관세’ 신경전…트럼프 “관세로 호황” 시진핑 “보호주의 안돼” KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 04:54",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42SUlycE5Lc09JZFpXbWlGV3pHcUY2NjduMzdMUGhOSGRkeGdWMVJhaEtSWnlnZ1FHTUtjbTJ2dDh6RFpsRkdiR215MjhZN0lOdmcza2g5ZGVITGR1SEpaaVBKU3h3TFRMTWtB?oc=5"
   },
   {
    "id": "623faac2a358",
@@ -42431,288 +42717,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-09 00:08",
    "url": "https://www.hankyung.com/article/2026120877711"
-  },
-  {
-   "id": "454909efbdf3",
-   "cat": "국제",
-   "tags": [],
-   "title": "홀로그램으로 만나는 최애…뉴욕 홀린 K팬덤의 힘",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-09 00:02",
-   "url": "https://www.hankyung.com/article/202612097778i"
-  },
-  {
-   "id": "fdf23b5b848f",
-   "cat": "경제",
-   "tags": [],
-   "title": "쓰기만 하면 척척…AI 심은 '70만원 안경' 동날 만하네 [현장+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 00:00",
-   "url": "https://www.hankyung.com/article/202612087055g"
-  },
-  {
-   "id": "96c063aaab70",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성전자, 일상용 안경에 AI 입혔다",
-   "desc": "안경다리를 손가락으로 길게 누르자 인공지능(AI) 서비스 '제미나이'가 실행됐다. 일본어 메뉴판을 바라보며 소고기 요리가 무엇인지, 어떤 음료가 어울리는지 물었다. 안경에 달린 카메라가 메뉴판을 인식하고 스피커를 통…",
-   "src": "디일렉",
-   "date": "2026-12-09 00:00",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66525"
-  },
-  {
-   "id": "e73e5f947cc1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美민주당, 트럼프 관세 철폐 추진 - 데일리안",
-   "desc": "美민주당, 트럼프 관세 철폐 추진 데일리안",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 00:00",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQncyaGlPX1JIeDMzQW51WE1YUWN1ak5uYm1ncUh2MmoxLUluQkhlN3ZhUWlpRFU1anRidjVaMVlhQk0weXdLSnFIRFpzTzh1Y3dLbnhITzJvQ01uZDNQemM4UUNPeHl1b00tN21NU0YyY2R2X1RQaUlXTTJmNEhadlExVjdFYUdZajZVM2NKcWRDWDNKYzc3cDAyZmlfUUlOT3dJeEdrUXliSTIxSU9VSzdFODdRd2VmV2FkWjg5RC15dVlCS21FN2FTZ0JfdUZlRnRtcFpBYUxHMC1BaEZrNWU1Q0s2U2dHa2F6N2JYWklxRlVySUFaRktFRTQ1ajA?oc=5"
-  },
-  {
-   "id": "e7b046ad1319",
-   "cat": "IT",
-   "tags": [],
-   "title": "삼성·구글·젠틀몬스터 'AI 글래스' 써보니...\"메타보다 낫네\"",
-   "desc": "[지디넷코리아]삼성전자·구글·젠틀몬스터가 인공지능(AI) 글래스 ‘인텔리전트 아이웨어’를 국내 시장에 선보이며, 메타에 도전장을 내민다. 구동 방식과 기능은 유사했지만, 인텔리전트 아이웨어는 실제 시야와 가깝게 사진…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 00:00",
-   "url": "https://zdnet.co.kr/view/?no=20261208173108"
-  },
-  {
-   "id": "3c985b29a286",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 관세도 못 막았다…美 무역적자 15% 급증 - 파이낸셜뉴스",
-   "desc": "트럼프 관세도 못 막았다…美 무역적자 15% 급증 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 23:29",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWUjAta3pHQzI3MVNkT0NzR2U2anNIdUJNMEdydlNzeTJPeVR4NE4xOFp5R292cFVhQXBmelhIc0pURG5wczZ3WHZqbFNyY1hybjBDVjFKX1lvdw?oc=5"
-  },
-  {
-   "id": "59121b2d7752",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "베트남, ‘관세 면피용’ 트럼프 타워 건설 - TIN뉴스",
-   "desc": "베트남, ‘관세 면피용’ 트럼프 타워 건설 TIN뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 23:23",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1sU2hoS0dzWlVDWHJYcjlLTEZCVWk0MFhSSHdDdUxVYVlrM2lWQnhIMWJ2XzFIOTJOQWlDSXM3Y3c0WVhh?oc=5"
-  },
-  {
-   "id": "3b486aeeac5b",
-   "cat": "증권",
-   "tags": [],
-   "title": "컴캐스트 분사 기대에 상승…월가 “넷플릭스가 인수하는 게 적합” [월가 업&다운]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-08 23:16",
-   "url": "https://www.hankyung.com/article/202612087760i"
-  },
-  {
-   "id": "d8a9e8267479",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[동아광장/허정]‘15% 관세’보다 무서운 미국의 새 잣대 - 동아일보",
-   "desc": "[동아광장/허정]‘15% 관세’보다 무서운 미국의 새 잣대 동아일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 23:12",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ReTVsZjFxWDZvNnZ6SmV2OFhtVmhBX1lTdjFZWWR2NW5WQXItWFRnS2dGdXdrSjVUVGNWcHlQbU1qNXA4X284NnJsOEtqWUptNl83cnE1cDUtX0tkWDF3MkNNbFpGTjVqdUlyNXdzMy04MFZJcFHSAWZBVV95cUxQUmpxQkJIdXZtVzZYbXlvc1oxRy1QOHltYmY4eXNpTGpMQXRKanlSWHF4NHUwNWFFVFlLUnVEaklESGxtV3c3S0x5THUxUE1PZkxXeE5ud3lLLUtoNmNIaGZkRUN5NGc?oc=5"
-  },
-  {
-   "id": "954e73a7c382",
-   "cat": "IT",
-   "tags": [],
-   "title": "셀레브라이트, 엘다드 차이를 최고제품기술책임자로 선임",
-   "desc": "[지디넷코리아] 사이버보안 시장을 선도하는 플랫폼을 개발하고 성장시킨 창업자이자 투자자 겸 제품 개발 전문가, 셀레브라이트 제품·기술 조직 이끌어 버지니아 타이슨스코너 및 이스라엘 페타티크바, 2026년 12월 8일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 23:10",
-   "url": "https://zdnet.co.kr/view/?no=20261208231003"
-  },
-  {
-   "id": "bec2784a687a",
-   "cat": "국제",
-   "tags": [],
-   "title": "테슬라·스페이스X 합병 무산에도 월가 “재추진 가능” [월가 업&다운]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-08 23:07",
-   "url": "https://www.hankyung.com/article/202612087756i"
-  },
-  {
-   "id": "17a5a43898a8",
-   "cat": "국제",
-   "tags": [],
-   "title": "獨 극우, 州정부 집권…2차대전 이후 80년만",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-08 22:54",
-   "url": "https://www.hankyung.com/article/2026120877431"
-  },
-  {
-   "id": "cb64617f55aa",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"아들과 차 사라졌다\"…12세 초등생 무면허로 45km 질주",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 22:32",
-   "url": "https://www.hankyung.com/article/2026120877447"
-  },
-  {
-   "id": "fd4b381e4f8a",
-   "cat": "일반",
-   "tags": [],
-   "title": "“아들 입원했다” 소식에 목발 짚고 4㎞ 걸어간 75세 노모",
-   "desc": "아들이 입원했다는 소식을 들은 70대 노인이 목발을 짚고 약 4㎞를 걸어 병원을 찾은 사연이 중국 온라인에서 화제다. 5일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)는 중국 현지 매체 법치일보를 인용해 동부 장…",
-   "src": "전자신문",
-   "date": "2026-12-08 22:30",
-   "url": "https://www.etnews.com/20261207000407"
-  },
-  {
-   "id": "27c81d2d09cf",
-   "cat": "사회",
-   "tags": [],
-   "title": "'싸움의 달인' 조창조 사망에 전국 조폭 집결…경찰 현장 투입",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 22:17",
-   "url": "https://www.hankyung.com/article/2026120877347"
-  },
-  {
-   "id": "ac8d51b50ce3",
-   "cat": "IT",
-   "tags": [],
-   "title": "화웨이 인재 양성 프로그램, NEA 국제 에너지 협력 모범 사례로 선정",
-   "desc": "[지디넷코리아]칭다오, 중국, 2026년 12월 8일 /PRNewswire/ -- 제4차 일대일로 에너지 장관회의(4th Belt and Road Energy Ministerial Conference)에서 중국 국가…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 22:10",
-   "url": "https://zdnet.co.kr/view/?no=20261208221002"
-  },
-  {
-   "id": "a3b24f2d102c",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"12월 31일 지나면 늦는다\"…부랴부랴 지갑 여는 이유 [연말정산의 고수]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 22:00",
-   "url": "https://www.hankyung.com/article/2026120245726"
-  },
-  {
-   "id": "b153fb85fd1d",
-   "cat": "경제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "AI가 암호기술까지 뚫자…올해 147% 폭등한 '이 주식'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-08 21:52",
-   "url": "https://www.hankyung.com/article/202612087723i"
-  },
-  {
-   "id": "6d8563cbdd2d",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"수학 빼고 모두 1등급\"…경찰이 찾아낸 '내신냥이' 정체",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-08 21:49",
-   "url": "https://www.hankyung.com/article/2026120877227"
-  },
-  {
-   "id": "3fbe405b7d9a",
-   "cat": "업무",
-   "tags": [],
-   "title": "케이티이, 마스가 타고 미국행...배전반 현지생산 추진",
-   "desc": "선박용 전력기기 업체 케이티이(KTE)가 미국에 선박과 데이터센터용 배전반 생산거점 구축을 추진한다. 한미 조선협력 사업인 마스가(MASGA)에 맞춰 국내 조선사와 현지 공급망에 진입한다.케이티이는 8일 서울 여의도…",
-   "src": "디일렉",
-   "date": "2026-12-08 21:42",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66528"
-  },
-  {
-   "id": "4f19a28e65b6",
-   "cat": "업무",
-   "tags": [],
-   "title": "엄기천 배터리협회장, 국산 소재 사용에 추가 보조금 제안",
-   "desc": "엄기천 한국배터리산업협회장 겸 포스코퓨처엠 사장이 국산 배터리 핵심소재를 일정 비율 이상 사용하면 추가 보조금이나 인센티브를 지급하는 방안을 제안했다. 국내 생산시설에 대한 세제지원뿐 아니라 국산 소재의 수요 기반도…",
-   "src": "디일렉",
-   "date": "2026-12-08 21:41",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66553"
-  },
-  {
-   "id": "b5db83b9c47b",
-   "cat": "업무",
-   "tags": [],
-   "title": "LS일렉트릭, 대만 난야와 美 고압 배전반 협력 검토",
-   "desc": "LS일렉트릭이 대만 최대 석유화학기업 포모사플라스틱그룹의 계열사 난야플라스틱과 미국 내 고압 배전반 사업 협력을 검토한다. 인공지능(AI) 데이터센터 건설과 노후 전력망 교체에 따른 북미 전력기기 수요에 대응하기 위…",
-   "src": "디일렉",
-   "date": "2026-12-08 21:41",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66556"
-  },
-  {
-   "id": "26b7d1af5c91",
-   "cat": "국제",
-   "tags": [],
-   "title": "15세 딸 옷 바꿔 입고…징역 30년 살인범의 기막힌 '탈옥'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-08 21:17",
-   "url": "https://www.hankyung.com/article/2026120877027"
-  },
-  {
-   "id": "56ee1da5022f",
-   "cat": "IT",
-   "tags": [],
-   "title": "에노비, 기후변화 및 수자원 안보 부문 CDP 리더십 등급 획득",
-   "desc": "[지디넷코리아]수자원 관리 A등급과 기후변화 A-등급을 획득하며 글로벌•지역•산업 기준 점수 웃돌며 글로벌 지속가능성 선도 기업 대열에 올라 싱가포르, 2026년 12월 8일 /PRNewswire/ -- 맞춤형 기계…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 21:10",
-   "url": "https://zdnet.co.kr/view/?no=20261208211013"
-  },
-  {
-   "id": "bd9a4c9b4c66",
-   "cat": "IT",
-   "tags": [],
-   "title": "AXMOS, FDE 양성 과정 'Forward Fellowship' 1기 데모데이 개최…수료생 51명 배출",
-   "desc": "[지디넷코리아] 국내 최초 글로벌 FDE 양성 과정, 183명 지원해 113명 선발…10월 개강해 7주간 진행 인사•근태•제안서•행사 후속 관리 등 기업 실무 과제를 현직자 인터뷰로 풀어…최우수상에 'ReAX' 팀…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 21:10",
-   "url": "https://zdnet.co.kr/view/?no=20261208211003"
-  },
-  {
-   "id": "56b73b27ed01",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "골드만, 중국 대미 수출 40%↑…관세 반발 경고 - BeInCrypto",
-   "desc": "골드만, 중국 대미 수출 40%↑…관세 반발 경고 BeInCrypto",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-08 21:06",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pbmhORW9aUzF0Z2VkSGRSOEdkZzZmZnRxMmxWS21EaEFucnM2cE8zOUJ0UXFHQzhvLW5CaEhBZDRCUHNDSlZoaGVGdXlVUWtGSHFCUW5HVUphbXV6ZlprRlRkVzBlc2ZpZVpMajBZUXJPdlgxMDJEaWtoWmg?oc=5"
-  },
-  {
-   "id": "5f09ce60c5b3",
-   "cat": "IT",
-   "tags": [],
-   "title": "쿠팡, 납품대금 정산주기 60일→35일로…소상공인 해외 진출 지원",
-   "desc": "[지디넷코리아]쿠팡이 납품대금 정산 주기를 기존 60일에서 35일로 단축한다. 이는 대규모유통업법 개정에 따른 조치로, 연초 한 번 정하던 공급 물량과 가격도 앞으로는 매달 납품업체와 협의한다.8일 쿠팡이 최근 로켓…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-08 21:05",
-   "url": "https://zdnet.co.kr/view/?no=20261208180519"
   }
  ]
 }
