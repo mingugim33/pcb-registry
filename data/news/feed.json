@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-15 11:30",
+ "updated": "2026-12-15 11:45",
  "count": 4000,
  "items": [
+  {
+   "id": "3d582704a43a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아스타 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 11:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900352"
+  },
+  {
+   "id": "ba5d4e226a0b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)우양에이치씨 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 11:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000089"
+  },
+  {
+   "id": "529cf4560456",
+   "cat": "연예",
+   "tags": [],
+   "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-15 11:35",
+   "url": "https://www.hankyung.com/article/202612150634H"
+  },
   {
    "id": "ec1f22328652",
    "cat": "IT",
@@ -85,13 +119,33 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPazVKUkdIQlRsTXR4aHlsVUotME9Fd3JTenlZTjNid19CZDRxY0UwLTYyT1ZkRWltU2J1QnJSaDlZajZ6MDBMZnpJcGJMX2dnS1E5VUFrdExTTF93Z0cxT3UySFV2WkJwdVd6ODBOUHJ0Mk80Q1dQak8zcENHSVdnMlhMUjdvd9IBmgFBVV95cUxPeW5qOFlDcFFtNEtISEZsYnZxRDVwM1R4UW1ETnUwdktIT2k3Q1RmUXEzTjItWGVqUG9hVWlVVXJVNWh4RG4xTzRqUXdIb2xrWDIzeWFoT1ZkTTktQ2FrLVNlZ1NtSjB3SWx3TXlqZlpmNnpieUZHaU5vbmtpc1RZVjVzRE4xcGlkRk9OeElpTFcxcjJNcmQ1SEJB?oc=5"
   },
   {
+   "id": "db8b14009e63",
+   "cat": "경제",
+   "tags": [],
+   "title": "중소기업 유공자 포상 신청 기한 연장…31일까지 접수",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 11:18",
+   "url": "https://www.hankyung.com/article/202612150690i"
+  },
+  {
+   "id": "00f35ddfa916",
+   "cat": "연예",
+   "tags": [],
+   "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-15 11:17",
+   "url": "https://www.hankyung.com/article/2026121506557"
+  },
+  {
    "id": "060953c70e06",
    "cat": "업무",
    "tags": [
     "통상·관세"
    ],
-   "title": "고스란히 생중계된 세계의 분열…G20 정상들, 관세·우크라 전쟁 놓고 설전 - 한겨레",
-   "desc": "고스란히 생중계된 세계의 분열…G20 정상들, 관세·우크라 전쟁 놓고 설전 한겨레",
+   "title": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전 - 한겨레",
+   "desc": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전 한겨레",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 11:16",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54bHJqc00wYVd3azVIWlZtaV94ZFlJVktfY25oOGFUUkNjdXVLdVdlWHBhamtUbEdIczBzaC1oUXExYndrMG56ZjBxVUFQZ0tBUnNqc2ZGV1EtLTg3czAyeGVDNDNpLVAzOTBYbmhWdw?oc=5"
@@ -115,6 +169,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 11:15",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WVExvYUVxbDRGTEFSSG9SOTdzTDlaVW1BWEN2YUFuNjhsT3ZKRmJUNFlCMzI1cHlxVENtcmdEdU83OTh1NFA5SHdvVGtXQ3ByZ251TENGdVhRWnlRbWhaa0tpVGlha2xhSWc?oc=5"
+  },
+  {
+   "id": "7333252a2d72",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 안성 물품 제조공장서 불…대응 1단계 발령",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 11:15",
+   "url": "https://www.hankyung.com/article/2026121507017"
   },
   {
    "id": "e6b84417800d",
@@ -145,6 +209,40 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 11:08",
    "url": "https://zdnet.co.kr/view/?no=20261215105940"
+  },
+  {
+   "id": "0c4fa6e69ca0",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "초고수들, 8% 급락한 하나금융지주 샀다…왜?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 11:08",
+   "url": "https://www.hankyung.com/article/202612150617i"
+  },
+  {
+   "id": "521eafc79a14",
+   "cat": "일반",
+   "tags": [],
+   "title": "국회 밖으로 나온 국힘, 강남역서 출근길 장외투쟁…“대법원장 탄핵 즉각 기각해야”",
+   "desc": "국민의힘이 15일 조희대 대법원장 탄핵소추의 부당성을 알리기 위해 출근길 장외투쟁에 돌입했다. 이재명 대통령의 한준호 행정안전부 장관 임명 강행을 규탄하는 등 대여 공세도 이어갔다. 정점식 원내대표를 비롯한 국민의힘…",
+   "src": "전자신문",
+   "date": "2026-12-15 11:07",
+   "url": "https://www.etnews.com/20261215000157"
+  },
+  {
+   "id": "125f4778630f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 장관 “미국 과잉생산 관세, 오해부터 풀겠다” - 재경일보",
+   "desc": "김정관 장관 “미국 과잉생산 관세, 오해부터 풀겠다” 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 11:05",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VeHVCYno2cHhwaXdUN3o5NDdGMXIyYWdDUXppaU5RLUtuODdiTU5lcGhsZDZEbjRQaXZjQk5VNmNaYUNpQ2tCU21iYw?oc=5"
   },
   {
    "id": "700151d75f40",
@@ -191,6 +289,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261215110103"
   },
   {
+   "id": "c825aa2300d2",
+   "cat": "사회",
+   "tags": [],
+   "title": "배달기사 호소에도 \"출입 불가\"…초소까지 세운 청담동 아파트",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 11:01",
+   "url": "https://www.hankyung.com/article/2026121505517"
+  },
+  {
    "id": "2ba5a8a07a48",
    "cat": "일반",
    "tags": [],
@@ -213,6 +321,16 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GVHl6Z0tuZjVHQzgyVTZwSXBEWWpVdTFXWUdERTQxTTJGU0FTalFRVVp6NzBMeklBR2pMOFI5UVRUYmxXdzdTb0dZeTdkWkpyRnVseGRB?oc=5"
   },
   {
+   "id": "b34eb7761364",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"드라마 끝난 줄 알았는데\"…티빙이 꺼낸 새로운 '승부수'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 11:00",
+   "url": "https://www.hankyung.com/article/202612148338i"
+  },
+  {
    "id": "c08e669f372e",
    "cat": "업무",
    "tags": [
@@ -223,6 +341,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 10:59",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYdUo2eG84SGNYVkFhRGFISFZBVlphbl9mWnlvMFdwNjI0LWhDemhEY25BM0pjcE53aWNyWkZlNENJVFVyc3JFQjZ5WUNYR203aWFXb2o5UUljNFpFZ3cxNNIBeEFVX3lxTE5hSmNfdElPeHVyUUIxTUlQc0QyZmI2eU9ZVlJManRoYVZkVS13NXdGajBBXzdtUFBPV2w2dV9TdDBRZlkyV21vN1hJcHhELVFUelB1bnJZMGcwZnBTN2lLYVpUWERsbm9GaVgwUUNJMUdhQW1yOWI4cw?oc=5"
+  },
+  {
+   "id": "a8cd10613cce",
+   "cat": "경제",
+   "tags": [],
+   "title": "가족 만류에도 하락장에 베팅하더니…'월가의 전설' 몰락",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 10:58",
+   "url": "https://www.hankyung.com/article/202612150606i"
+  },
+  {
+   "id": "28eff99a3e5f",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI와 이렇게 대화하면 더 안전하다?…170명 실험 결과 '반전'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 10:57",
+   "url": "https://www.hankyung.com/article/202612150585g"
   },
   {
    "id": "c3bebc6013af",
@@ -245,6 +383,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 10:56",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qUW02ZXhpLW5oWHJiNDExSEhrV2JVY28xcVZhclZVd1lNMXNUa3dTb2ljTklvX0pYTVcxcGd2Y2QzdjVjeDVVZnNWSUh0VWZHa2ZRVDdNdm04TEpiZndDUWYzWkRTeXZSemtr0gFwQVVfeXFMTW1JOTFrVnJSZktKd1dXanRzQ3hsSTJ5VzhFXzEwM00xakMybWhSYjRURjVkZVBsSFMxc2RCVi10ZFl0Y1BZWFgweVdtMlAxaUdSWVhvOS1VMk1iZ1Q3Q3pYWDU2bUNXb0x3YUdmYzZxNA?oc=5"
+  },
+  {
+   "id": "d85d00375225",
+   "cat": "일반",
+   "tags": [],
+   "title": "李, G20서 '메가프로젝트' 소개…“미래 투자·혁신은 저성장 돌파구”",
+   "desc": "이재명 대통령이 세계 경제의 구조적 저성장을 타개할 해법으로 미래 기술에 대한 과감한 투자와 규제 개혁을 제시했다. 아울러 인공지능(AI)을 중심으로 한 한국의 첨단산업 육성 전략을 소개한 뒤 성장의 기회를 나눠 더…",
+   "src": "전자신문",
+   "date": "2026-12-15 10:55",
+   "url": "https://www.etnews.com/20261215000141"
   },
   {
    "id": "a3a92ac15cc3",
@@ -393,6 +541,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261215104329"
   },
   {
+   "id": "57e26974a1fe",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "산업장관 방미...\"과잉생산 관세 관련 미국 오해 풀어야\" - YTN",
+   "desc": "산업장관 방미...\"과잉생산 관세 관련 미국 오해 풀어야\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 10:43",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YRG55Q1hsR2M2X1h4eVdZamdlQkRtMXEzM2lzTE1zam1hUmcyUGhVVll1S2V1U3E0REFuNEhNZlVFbkllbFlNOEtOTnVLOHZPaTdWbENwUmN2aVJuUUE?oc=5"
+  },
+  {
    "id": "bd7612ed35eb",
    "cat": "국제",
    "tags": [],
@@ -401,6 +561,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 10:42",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fTTRNRWlkZ2tBYmlKYlpqWVdyZUJaZUhxT293cGtrUFM1eENSV1d2RzJYX3FpNlBvaDJLakxPdU9zT1Z4TC1OOHItMA?oc=5"
+  },
+  {
+   "id": "8ad5ba71390d",
+   "cat": "사회",
+   "tags": [],
+   "title": "유승민 딸 임용에 인천대 사과…劉 \"결백\"·고민정 \"적반하장\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 10:41",
+   "url": "https://www.hankyung.com/article/202612150469H"
   },
   {
    "id": "ac8728e3dfc9",
@@ -460,6 +630,16 @@
    "url": "https://www.hankyung.com/article/202612150511i"
   },
   {
+   "id": "212fe3e63be6",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전 팔던 외국인, 11일째 쓸어담았다…반도체 대신 떠오른 곳",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 10:38",
+   "url": "https://www.hankyung.com/article/202612150546i"
+  },
+  {
    "id": "a9969452683b",
    "cat": "IT",
    "tags": [],
@@ -512,6 +692,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261215102704"
   },
   {
+   "id": "b915558e0493",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"보복성 학점 탓 장학금 놓쳐\"…교수에 소송 낸 대학생 근황",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 10:31",
+   "url": "https://www.hankyung.com/article/2026121505057"
+  },
+  {
    "id": "5430568e3f39",
    "cat": "IT",
    "tags": [],
@@ -544,6 +734,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 10:30",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XemR5em9BMUJfVmJMX3dQYmZSXzdBQVllZElfWDh5UHByS1dNcHpya21UU2NkbjIwS0ZXVXRIREpKcjFEU21FUGFtUnZGTGxHT0owMw?oc=5"
+  },
+  {
+   "id": "4c0acbd002f7",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오전시황]코스피 5000선 붕괴…SK하이닉스 4%·하나금융지주 8% 급락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 10:29",
+   "url": "https://www.hankyung.com/article/202612150504i"
   },
   {
    "id": "747fe45cdb11",
@@ -668,10 +870,8 @@
   {
    "id": "210062110753",
    "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "AI 위협에 월가와 손잡은 비트코인…'탈중앙화' 원칙 흔들리나",
+   "tags": [],
+   "title": "비트코인 창시자 '66조 재산' 어쩌나…AI가 던진 딜레마",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 10:21",
@@ -1031,7 +1231,7 @@
    "id": "cfd8324f8a9f",
    "cat": "사회",
    "tags": [],
-   "title": "KBS 첫 여성 보도국장 송현정, 알고 보니 유명 아이돌 사촌?",
+   "title": "KBS 첫 여성 보도국장 탄생…알고 보니 유명 아이돌 사촌?",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-15 09:55",
@@ -1299,7 +1499,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "버넥스 AI·로봇 보안 테스트베드 구축 용역 계약 소식에 '급등'",
+   "title": "버넥트, AI·로봇 보안 테스트베드 구축 용역 계약 소식에 '급등'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-15 09:36",
@@ -2136,8 +2336,10 @@
   {
    "id": "cf99209bca2c",
    "cat": "증권",
-   "tags": [],
-   "title": "[마켓라이브] AI 투자 불안에 흔들리는 코스피...5100선 내줘",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[마켓라이브] 코스피 5000선 붕괴…SK하이닉스 4%·하나금융지주 8% 급락",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-15 08:11",
@@ -2418,6 +2620,18 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QaW1oZjhiMVJZeXh0MG9tRnJQaEJrOWVNZUR2TlpBOWIxV2lVRzVyYnExTnQ4UEg3ZU00YlpsM3FDWDVzb0hfaGhkWFc5VUh0M0RxY0lqMDlibXI4OE9JbGdQUWM2S0RDYnpQaW5IQVpuQQ?oc=5"
   },
   {
+   "id": "6bfd8e6eb7ae",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "고스란히 생중계된 국제사회 분열···각국 정상, G20서 관세·AI·우크라 둘러싸고 설전 - 경향신문",
+   "desc": "고스란히 생중계된 국제사회 분열···각국 정상, G20서 관세·AI·우크라 둘러싸고 설전 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 07:47",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwX3dYWXoyZk8xMUZsSllEYno1Zk1GMEU0eW1YeU5YalQ1ZTk3dWxSS0N3RnlzcHNiZ2dyNHJ3TlBiZUxnNWFRUV95UGlkdV9aY01QcjZsbm02Z9IBX0FVX3lxTE1IYy1rUk0tNk5lTUFIVHZScE0xaEZJam4xdXpUdEtRYk1NTWVjZ1psTmNtU3dGUmdjd05BaE91dHlHMGpFdUo0VkZMZV9jeG1JRjJyM1psNGxZTWc3cGhn?oc=5"
+  },
+  {
    "id": "72b1ef980cf4",
    "cat": "증권",
    "tags": [],
@@ -2657,7 +2871,7 @@
    "id": "7cf82cf07e21",
    "cat": "사회",
    "tags": [],
-   "title": "내부조사의 성패, 개인정보 법리에 달렸다 [김앤장 data & security 인사이트]",
+   "title": "기업 내부조사에서 짚어봐야 할 개인정보 쟁점 [김앤장 data & security 인사이트]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-15 07:00",
@@ -42509,216 +42723,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 07:00",
    "url": "https://zdnet.co.kr/view/?no=20261208213308"
-  },
-  {
-   "id": "781ed172b185",
-   "cat": "사회",
-   "tags": [],
-   "title": "'남대문 스카프 아저씨한테 배워야할 판'…대치동은 초비상",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 07:00",
-   "url": "https://www.hankyung.com/article/2026120874191"
-  },
-  {
-   "id": "885bbf3346db",
-   "cat": "사회",
-   "tags": [],
-   "title": "'뉴토끼' 긴급차단…개정 저작권법 이후 K콘텐츠 보호, 달라진 점은? [지식재산의 광장]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 07:00",
-   "url": "https://www.hankyung.com/article/202612073470i"
-  },
-  {
-   "id": "bda7950e6f74",
-   "cat": "증권",
-   "tags": [],
-   "title": "하향세 타는 국제 유가…내년 전망과 수혜주·피해주는",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 07:00",
-   "url": "https://www.hankyung.com/article/202612087067i"
-  },
-  {
-   "id": "257ba7e9d4a4",
-   "cat": "경제",
-   "tags": [],
-   "title": "'청년들이 중소기업은 싫다는데 별수 있나요'…쏟아진 한숨",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 06:58",
-   "url": "https://www.hankyung.com/article/2026120978987"
-  },
-  {
-   "id": "f020a84fcae7",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "로이터 中, 수출 통제 이후 첫 미국행 갈륨 승인 - SBS Biz",
-   "desc": "로이터 中, 수출 통제 이후 첫 미국행 갈륨 승인 SBS Biz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 06:52",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rVmQ1T0VkUTRBNnp0U093cGVtN0dGV3ZqZENLRDgtVGUyNHlZb3NnSFprbzJCM3dnN3lYempSNlk2Y1RsUlpKYVhPUzZ3Vms3anVr0gFYQVVfeXFMT2VkbkNWa3ZNYmJqaWdqamhOTWJ3R0lfa3dCbHBualk0SmFRT2c1bVZrVXRRcnpRNkVOYWxuY1VPQXA5TFl1QVROZURNUlBZNUZkT3BwX0Rvdg?oc=5"
-  },
-  {
-   "id": "1bfc68fdfbaa",
-   "cat": "IT",
-   "tags": [],
-   "title": "[K-제조 셧다운(하)] 제조 분야 침해 증가세...신속 복구 체계 갖춰야",
-   "desc": "[지디넷코리아]제조 공장이 사이버 공격으로 멈추는 사건이 국내외에서 잇따르고 있다. 공격받은 뒤 재가동까지 짧게는 하루, 길게는 한 달 넘게 걸렸다. 복구가 길어질수록 손실이 누적되고 협력사와 고객사로 피해가 번진다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 06:51",
-   "url": "https://zdnet.co.kr/view/?no=20261208163503"
-  },
-  {
-   "id": "f015ef689885",
-   "cat": "증권",
-   "tags": [],
-   "title": "뉴욕증시 사흘 만에 반등…MS 4% 상승 [월가 업&다운]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 06:49",
-   "url": "https://www.hankyung.com/article/202612097891i"
-  },
-  {
-   "id": "d6d6f186943c",
-   "cat": "증권",
-   "tags": [],
-   "title": "美 5개 주, 앤트로픽 주요 지수 조기 편입에 제동",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 06:42",
-   "url": "https://www.hankyung.com/article/202612097882i"
-  },
-  {
-   "id": "635e7ecde083",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "젠슨 황 해명 일주일 만에…美 검찰서 터진 또 다른 악재",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-09 06:31",
-   "url": "https://www.hankyung.com/article/2026120978597"
-  },
-  {
-   "id": "b6dd28c75bf8",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"더 떨어질 곳도 없다\"…찬밥 신세였던 철강주에 깜짝 전망 [종목+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 06:30",
-   "url": "https://www.hankyung.com/article/2026120869946"
-  },
-  {
-   "id": "150009672619",
-   "cat": "증권",
-   "tags": [],
-   "title": "'주가만 오른 게 아니었네'…은행주 투자자들 웃는 이유 [분석+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 06:30",
-   "url": "https://www.hankyung.com/article/2026120869886"
-  },
-  {
-   "id": "e13e0a35f844",
-   "cat": "국제",
-   "tags": [],
-   "title": "日, 공항 주변 높이 규제 완화…오사카·도쿄 초고층 개발 탄력받나",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-09 06:24",
-   "url": "https://www.hankyung.com/article/202612097832i"
-  },
-  {
-   "id": "0e5aa0adb7d5",
-   "cat": "사회",
-   "tags": [],
-   "title": "서울시, 동대문 서울시립도서관 '24시간 도서관' 검토",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 06:10",
-   "url": "https://www.hankyung.com/article/202612097788i"
-  },
-  {
-   "id": "2aea20520ae7",
-   "cat": "증권",
-   "tags": [],
-   "title": "[속보] 美 반도체지수 0.65%↓…마이크론 1.93% 하락·SK하닉 ADR 2.47% 상승",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 06:06",
-   "url": "https://www.hankyung.com/article/2026120978657"
-  },
-  {
-   "id": "1e499aa96ba8",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中 3D 낸드 수출통제…삼성·SK '400단' 특허계약 무력화 위기 - 한국신용신문",
-   "desc": "中 3D 낸드 수출통제…삼성·SK '400단' 특허계약 무력화 위기 한국신용신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 06:06",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NSEF5YmlKREVWNllybzcxbmZ3bjl3RlQ2NUZvRnQ5NmJCTnhpMjk2cFExdU5xNWF3RklvVkJXQkFTTUN0NnBNX2xIei1DcF9TcFc3SHdGVk9SQVJoaGphazlyQWl3Nm9fdUlZ?oc=5"
-  },
-  {
-   "id": "d89ce358000e",
-   "cat": "증권",
-   "tags": [],
-   "title": "[속보] 나스닥 0.84%↑…연준 금리 결정 앞두고 기술주 반등에 상승",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-09 06:05",
-   "url": "https://www.hankyung.com/article/2026120978647"
-  },
-  {
-   "id": "570c0a8b5bd2",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "EU, 대중국 관세·보복 대응 수단 대폭 강화 - 이코노믹포스트",
-   "desc": "EU, 대중국 관세·보복 대응 수단 대폭 강화 이코노믹포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 06:05",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUjBoUWE4aWJ6d3NuUUxHYi01YWU0cXVmamNDOGZ0T25hcEFqal8yUDN1MzUxUlhJNWFVLTVUcDFoUVdqQUNhRzdPT0wxZw?oc=5"
-  },
-  {
-   "id": "2ceb6e519732",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "EU, 대중국 관세·보복 대응 수단 대폭 강화 - 이코노믹포스트",
-   "desc": "EU, 대중국 관세·보복 대응 수단 대폭 강화 이코노믹포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-09 06:05",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wS3BOQU1pSGF5b1RKTllMMTdfanN5dUJMTnRDdTFtTjAtWTloWkJGYkxxUFBtcVBVazJydFBZOUZrNlRXbHE2RXgyMVo?oc=5"
-  },
-  {
-   "id": "94941f75f761",
-   "cat": "IT",
-   "tags": [],
-   "title": "트레이더스, 의정부에 25호점…매출 4조 넘어 5조원 겨냥",
-   "desc": "[지디넷코리아]이마트의 창고형 할인점 트레이더스가 의정부에 25번째 매장을 연다. 올해 연간 매출이 처음으로 4조원을 넘어설 것으로 예상되는 가운데 경기 동북부로 영업 기반을 넓혀 중장기 매출 5조원 달성을 추진한다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 06:00",
-   "url": "https://zdnet.co.kr/view/?no=20261208161425"
-  },
-  {
-   "id": "284ae4a74964",
-   "cat": "일반",
-   "tags": [],
-   "title": "사람 2명 죽인 印호랑이, 동물원 탈출 '발칵'… 특공대·드론 수색까지",
-   "desc": "인도 남부에서 올해 초 농장 근로자 2명을 공격해 숨지게 한 것으로 추정되는 호랑이가 동물원을 탈출해 당국에 비상이 걸렸다. 수색 작업에는 특공대와 드론은 물론 호랑이를 유인하기 위한 살아 있는 염소까지 동원됐다.…",
-   "src": "전자신문",
-   "date": "2026-12-09 06:00",
-   "url": "https://www.etnews.com/20261208000415"
   }
  ]
 }
