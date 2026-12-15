@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-15 20:30",
+ "updated": "2026-12-15 21:00",
  "count": 4000,
  "items": [
+  {
+   "id": "1454f67113fd",
+   "cat": "IT",
+   "tags": [],
+   "title": "[포토] 2026년 CIO의 밤...대상에 KB국민은행 오상원 부행장",
+   "desc": "[지디넷코리아]한국정보산업연합회(FKII) CIO포럼이 주관한 '2026년 CIO의 밤' 행사가 15일 서울 소공동 웨스틴조선 서울에서 열렸다. 행사에는 각계 CIO 약 100여명이 열렸다. '올해의 CIO 대상'은…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 20:44",
+   "url": "https://zdnet.co.kr/view/?no=20261215204442"
+  },
+  {
+   "id": "7ed1cb460cc7",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중, 미 ‘수출 통제 규정’ 비판…양국 모두 정상회담 기대치 낮춰 - 경향신문",
+   "desc": "중, 미 ‘수출 통제 규정’ 비판…양국 모두 정상회담 기대치 낮춰 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 20:39",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX29EaFkyS2RFb0pkRG5zNm5iQnJ4dXpUc3B1Nll5TnRBazhfWnc5OVVxQ2gwUmR0NmNNNmt6VHZfR01FOXNJU1JEdXRpU0tuZndQcUNmU0RMMU9WZnVKeVVNRjhNb1NjUzV5TzJjbkU1a05lclBDaHdta1p4VUg3R1N4UUViWHBScUNfQjZXYVVTMm95SmprR3RIUmhaZ1J6RFEya3NBeUxLUdIBX0FVX3lxTE05cjhTajlkVXdiby1Od3lqb0VLelpDS3J1bzMxWWFxQVhPX19fQ2V0UV94aXJzTXk2QWJwenRSekttOU9IS05fTVlUNEw0WVBmRnNVYkM3OXJsVGJ6c0o0?oc=5"
+  },
   {
    "id": "ac38dd780d3f",
    "cat": "업무",
@@ -13,6 +35,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 20:20",
    "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPMDRxdUI3c3paUWc4YzFVcE1TNURRUTktYUJXU3FEVTlPdGVIaXo2ejdfYy0zQ2dSdDkzVUtsejRQNFNhbGtGZ1ljR1FDMTlqYWV3UWdNNkdxSnRoTUNXbWtNMktVSVNfaEhfZ2tLUjRKLWw4ZHo3WWJQcWpublBPbG9PNDZZWFh2a2dWbFB3THc4VjB1SG1WajdKNEVRT1NNUVVlYktZNHptQVY5Y2IwNW45clBYbUI2c19yRkl3bTFSV3RLZmx3RzFQRU5YSDlYa1pMSmlaZEQ4d0ZZTDduRWViVTl2Q3liRlBHY25WMm1ISGtBSU5yTTJBT2cxODYwaFJEOF9MRkFTRnl6eUloWTcyYXI1UDBhUmlCSUZxdDdPa1ZTYjI3SHNFLXJTdjk2cFlOREx5b053STBOSnpHUldMbDJfUWwxUmJvd0ZuTUVvaTFjWEN3cUlxMnJRWVIxQWlva0pTbXhGZEp6RzhPUXFtMGVmcmpOUnZYTFFZMTVsYUZG?oc=5"
+  },
+  {
+   "id": "deca68b58f8f",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"나보다 세금 더 낸다\"던 비서에게 40억 유산…주변 챙기고 떠난 버핏",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-15 20:20",
+   "url": "https://www.hankyung.com/article/202612152153i"
   },
   {
    "id": "fa48b2057f04",
@@ -45,6 +77,16 @@
    "url": "https://www.hankyung.com/article/202612150502g"
   },
   {
+   "id": "3e0715d8df93",
+   "cat": "증권",
+   "tags": [],
+   "title": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-15 20:00",
+   "url": "https://www.hankyung.com/article/2026121515366"
+  },
+  {
    "id": "677672ff5432",
    "cat": "사회",
    "tags": [],
@@ -68,7 +110,7 @@
    "id": "23856948f0af",
    "cat": "경제",
    "tags": [],
-   "title": "엔비디아,결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
+   "title": "엔비디아, 결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 19:38",
@@ -90,7 +132,7 @@
    "id": "f53b612220c2",
    "cat": "경제",
    "tags": [],
-   "title": "외국인 10조 팔고 하이닉스 매입도 끝…코스피, 누가 받치나",
+   "title": "하루 9000억씩 받쳐주던 돈 사라진다…어쩌나 '초긴장'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 19:21",
@@ -181,6 +223,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-15 19:00",
    "url": "https://www.hankyung.com/article/202612150496g"
+  },
+  {
+   "id": "55c0e802da15",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "인도 17%·베트남 20%·중국 40%…美 관세에 亞 ‘수출 경쟁지도’ 바뀐다 - 헤럴드경제",
+   "desc": "인도 17%·베트남 20%·중국 40%…美 관세에 亞 ‘수출 경쟁지도’ 바뀐다 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 19:00",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TeTdVRVlWSGVLUXdfZ1hPWVc3M2VZcjZucEVEN1JJRGpxcUNvV1B2MTNueGRIdHdxamRmVFdhYmJUNG5nVldzTTZ6bVVQNWFubEIwazV6MA?oc=5"
   },
   {
    "id": "46dbf7701e4d",
@@ -1085,7 +1139,7 @@
    "id": "d83a8f2c9c94",
    "cat": "경제",
    "tags": [],
-   "title": "대형은행 高금리 경쟁 격화…길어지는 조정장에 적금 매력 부각",
+   "title": "'대형銀 적금'에 뭉칫돈 몰린다…하락장에 다시 뜨는 고금리 매력",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 17:56",
@@ -1127,7 +1181,7 @@
    "id": "535c9a4ddfdd",
    "cat": "경제",
    "tags": [],
-   "title": "'주식으로 돈 벌기 힘드네' 30조 빼가더니…뭉칫돈 몰린 이곳",
+   "title": "\"주식으로 돈 벌기 힘드네\"…48조 찍은 '뜻밖의 피난처'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-15 17:55",
@@ -3239,6 +3293,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 16:14",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vT2E3M1BhSGVkNE5LaXk1WF9EMThNSF91bFZUbWVFc0xoVkRabUV3dHJEa1V1RVFadGhRTlZBRFI0Um9lQzFFZ01GX09OdTZhVHVwbTJEZTdlVUFU?oc=5"
+  },
+  {
+   "id": "6781ecbff7bb",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 미 수출통제 준수 중국용 AI칩 출하 중단 - 데일리바이트",
+   "desc": "엔비디아, 미 수출통제 준수 중국용 AI칩 출하 중단 데일리바이트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 16:14",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY0JtZXRoSEdUOGZGS3V1YzJ4dmhjOHE5a3ZCaHJFWEZIOUZUZkZfRlJhc2NzOUFDU1VmY2FCVksxc2s5LTVIOFJMaDQ4RTlUczVLSUlQSy05dy1pcEtfU3ZqMFVXQlVNcTJfQktzWnpYemxVQWpzZUpYNE10cXlVUEJZUDg3bHowcnVLbkxZTmZNb3c?oc=5"
   },
   {
    "id": "a7690eb97f78",
@@ -42705,66 +42771,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-09 17:58",
    "url": "https://www.hankyung.com/article/2026120900901"
-  },
-  {
-   "id": "88809b1b6af5",
-   "cat": "경제",
-   "tags": [],
-   "title": "김성식 \"예별손보 매각 빨리 끝내야\"…OK금융 보험업 진출 지연 우려",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:58",
-   "url": "https://www.hankyung.com/article/2026120901081"
-  },
-  {
-   "id": "131f4eeb6af7",
-   "cat": "경제",
-   "tags": [],
-   "title": "비톨, SK인천석화 지분 50% 산다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:58",
-   "url": "https://www.hankyung.com/article/2026120900971"
-  },
-  {
-   "id": "51a82f0e04dd",
-   "cat": "경제",
-   "tags": [],
-   "title": "가온전선, 美에 1억弗 버스덕트 공급",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:57",
-   "url": "https://www.hankyung.com/article/2026120900941"
-  },
-  {
-   "id": "65907bd6bd8c",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"뱅크 아닌 테크기업\"…IT 솔루션 파는 은행들",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:57",
-   "url": "https://www.hankyung.com/article/2026120901061"
-  },
-  {
-   "id": "a2acafe62e28",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] '더 뉴 싼타페' 공개…3년 만에 앞뒤 확 달라졌네",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:57",
-   "url": "https://www.hankyung.com/article/2026120900931"
-  },
-  {
-   "id": "d8e8238a8519",
-   "cat": "경제",
-   "tags": [],
-   "title": "인터넷은행 직원 생산성 시중은행의 1.5배",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-09 17:56",
-   "url": "https://www.hankyung.com/article/2026120901071"
   }
  ]
 }
