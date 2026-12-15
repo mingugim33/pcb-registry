@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-15 13:45",
+ "updated": "2026-12-15 13:59",
  "count": 4000,
  "items": [
+  {
+   "id": "dedc8a723ef6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)두산퓨얼셀 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 13:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000140"
+  },
+  {
+   "id": "9382903f4c4c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)신원종합개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 13:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900576"
+  },
+  {
+   "id": "ec90b7431f44",
+   "cat": "사회",
+   "tags": [],
+   "title": "세탁 바구니서 '5000만원' 나왔다…체납자의 기막힌 행각",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-15 13:45",
+   "url": "https://www.hankyung.com/article/2026121508767"
+  },
   {
    "id": "dd02a8fbfb95",
    "cat": "공시",
@@ -167,6 +201,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 13:10",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05czBObWpuWXh4NHJ2NENvM09qQXBjVDlIZnZ0RnRwMVhjbTVXbThHekRXNHY2c2N2eHNHRVBYZmNvdkhLdDQ5X0V1elMyLU96MW1wM0Vpc1ZNLWFYdkJQXzRtVGFjOWpV0gFuQVVfeXFMTXUyZmNUNmxacV9KWTNyMUNrNGRBZGxiUmZmZmVybVBOMnNpNEJGeW1tWUNEd3RKNkxSYXNTek5NUGNhZV9Md1hlZHJpQ3B1NmhyVkVqM09sYWVPaW4yZnNTd2xhazV6RGJBMnhtRGc?oc=5"
+  },
+  {
+   "id": "3c651dc05ead",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"공짜 물은 없다\"…트럼프 리조트 생수 3달러 논란",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-15 13:02",
+   "url": "https://www.hankyung.com/article/2026121508957"
   },
   {
    "id": "b7611feb1a7f",
@@ -42690,46 +42734,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-09 08:56",
    "url": "https://zdnet.co.kr/view/?no=20261209085601"
-  },
-  {
-   "id": "d743cd6d2325",
-   "cat": "IT",
-   "tags": [],
-   "title": "LG 전직 부사장, 오픈AI 이끈다…정기현 신임 한국대표 선임",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-09 08:56",
-   "url": "https://www.hankyung.com/article/202612098214g"
-  },
-  {
-   "id": "1924b1983f32",
-   "cat": "IT",
-   "tags": [],
-   "title": "휴온스, 가족친화인증 최고등급 선정 ... 12년 연속 가족친화기업 자격 유지",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-09 08:55",
-   "url": "https://www.hankyung.com/article/202612098221i"
-  },
-  {
-   "id": "cff09781958a",
-   "cat": "IT",
-   "tags": [],
-   "title": "현대차, 3년 만에 싼타페 디자인 확 바꿨다…H-엣지 라이팅 적용",
-   "desc": "[지디넷코리아]현대자동차가 출시 3년여 만에 전·후면과 실내 디자인을 크게 바꾼 '더 뉴 싼타페'를 공개했다. 부분변경 모델이지만 외관과 실내 전반을 새롭게 다듬어 완전변경에 가까운 디자인 변화를 보인 것이 특징이다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 08:52",
-   "url": "https://zdnet.co.kr/view/?no=20261209083550"
-  },
-  {
-   "id": "33d211eaa94f",
-   "cat": "IT",
-   "tags": [],
-   "title": "정기선 HD현대 \"아이들 목소리 담은 공간서 더 큰 꿈 키우길\"",
-   "desc": "[지디넷코리아]HD현대1%나눔재단이 아동들의 의견을 반영해 노후 복지시설을 고치고, 여가·문화 활동을 위한 공간을 마련했다.HD현대1%나눔재단은 지난 8일 대구 수성구 성림아동원에서 대한상공회의소와 '제7차 다함께…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-09 08:52",
-   "url": "https://zdnet.co.kr/view/?no=20261209085232"
   }
  ]
 }
