@@ -1,7 +1,73 @@
 {
  "month": "2026-12",
- "count": 8801,
+ "count": 8812,
  "items": [
+  {
+   "id": "89c5c0dce207",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)오건에코텍 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 14:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000151"
+  },
+  {
+   "id": "4c94062da304",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)오건에코텍 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 14:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000148"
+  },
+  {
+   "id": "65df0418a314",
+   "cat": "IT",
+   "tags": [],
+   "title": "[단독] 삼성바이오에피스 차세대 ADC, 엑사테칸·에리불린 유도체 함께 실었다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 14:06",
+   "url": "https://www.hankyung.com/article/202612150711i"
+  },
+  {
+   "id": "1f9fee193569",
+   "cat": "일반",
+   "tags": [],
+   "title": "“좋아하면 움직인다”…커머스·독서·AI업계가 본 '취향 소비'",
+   "desc": "쇼핑·독서·인공지능(AI) 등 서로 다른 분야의 3사가 2027년 소비의 핵심 키워드로 '취향 소비'를 꼽았다. CJ온스타일·kt 밀리의서재·마인드로직은 15일 서울 서대문구 피알브릿지에서 공동 미디어 세미나 '취향…",
+   "src": "전자신문",
+   "date": "2026-12-15 14:01",
+   "url": "https://www.etnews.com/20261215000247"
+  },
+  {
+   "id": "87faa17d631f",
+   "cat": "일반",
+   "tags": [],
+   "title": "[AI 신뢰성 혁신 실증 전북(전주)형 사업] AI 기술개발 넘어 신뢰성 확보…전주, AI 검증 기반 마련",
+   "desc": "전북특별자치도와 전주시가 대한민국 인공지능(AI) 신뢰성 산업 생태계 조성을 위한 첫해 실증사업을 성공적으로 마무리했다. 전주정보문화산업진흥원(JICA·원장 허전)과 한국정보통신기술협회(TTA)는 16일 전주 더메이…",
+   "src": "전자신문",
+   "date": "2026-12-15 14:00",
+   "url": "https://www.etnews.com/20261213000057"
+  },
+  {
+   "id": "f91575f7fd89",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세 폭탄도 부족했나…포드 CEO \"中 전기차, 美 시장 진입 막아야\" - 디지털투데이",
+   "desc": "관세 폭탄도 부족했나…포드 CEO \"中 전기차, 美 시장 진입 막아야\" 디지털투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 14:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fcDVtdHhhTGJVQnBHSnJvOTVFeFRZOUlYMmdiVWQ2SHlxOUhTc05ueG5kWXRYYlNnc2wtcmRrcGxSdUVLdTliLWZ6VTF6VXJ6UjlCeEpvTzFsS01RZUpyNmgzQXg1WkV4VnJQVm9kUFJhZU0?oc=5"
+  },
   {
    "id": "71af24d0608a",
    "cat": "IT",
@@ -57,6 +123,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261215133656"
   },
   {
+   "id": "14d1383bc41d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"엔비디아 中 유출 못 막으면서\"…美 수출규제 거부한 유럽 - 한국경제",
+   "desc": "\"엔비디아 中 유출 못 막으면서\"…美 수출규제 거부한 유럽 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 13:46",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XNmw3ejNZNXVOVkJ2N3RmQV9VSl9uMHowdU5HdGNKUTZtQ1BMWHhSQUd1bG5CQ09IYU9TUWNqQ3pjRHRpVlZvM0szZmtHeHNJaEdNOHJKd2Y0dw?oc=5"
+  },
+  {
    "id": "ec90b7431f44",
    "cat": "사회",
    "tags": [],
@@ -79,6 +157,16 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SaFl3VkY1d2VLbjVNczdMc2M3djlIUVZRaHV4NmN6V1BIOEd2aVNQQzRUMHpqUDlpa3JaeFRaTFNkSVBEaGVOVEJKVmlLWjZCRkU3UUFtaXRMdkxablZWc1VObnBGeV9wSjVV0gFvQVVfeXFMTkFLTHpvOUNIMHJnazJfSC0tMU0yT2szTkpZSno2b0EzZWVtS0tKM2lIaEdRQ19ydkhnY0hka0JVZHd2b2FwRG1SSDZnWG5QYkN3LVBxVjZ3NVhuRmp5bzduSGphSXJRY2RjMUV6aDE4?oc=5"
   },
   {
+   "id": "924d21bd189b",
+   "cat": "일반",
+   "tags": [],
+   "title": "KST-에기연, 투자 연계형 대형 R&D 추진…에너지 기술 사업화 혁신",
+   "desc": "한국과학기술지주(KST)와 한국에너지기술연구원이 에너지 딥테크 공동펀드 조성과 민관합동 합작법인 설립을 추진한다. 정부출연연구기관(출연연)의 연구개발(R&D) 역량에 전문 투자기관의 기획창업·투자 역량을 결합해 대형…",
+   "src": "전자신문",
+   "date": "2026-12-15 13:43",
+   "url": "https://www.etnews.com/20261215000079"
+  },
+  {
    "id": "cad6939eff57",
    "cat": "IT",
    "tags": [],
@@ -87,6 +175,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 13:41",
    "url": "https://zdnet.co.kr/view/?no=20261215134144"
+  },
+  {
+   "id": "56f44c1135e7",
+   "cat": "일반",
+   "tags": [],
+   "title": "김성주 이사장 “퇴직연금 운용·1인 1연금 추진”",
+   "desc": "김성주 국민연금공단 이사장이 기금형 퇴직연금 운용에 참여할 경우 공공기관 340여곳을 시작으로 근로자 100~300명 규모 중소사업장까지 운용 대상을 확대하는 구상을 내놨다. 내년 중점 추진사업으로는 전업주부 등 소…",
+   "src": "전자신문",
+   "date": "2026-12-15 13:40",
+   "url": "https://www.etnews.com/20261215000234"
   },
   {
    "id": "dd02a8fbfb95",
@@ -109,6 +207,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 13:36",
    "url": "https://zdnet.co.kr/view/?no=20261215133639"
+  },
+  {
+   "id": "5ee1cab682db",
+   "cat": "일반",
+   "tags": [],
+   "title": "내년 1월부터 프리마켓 개장은 '8시 2분'…넥스트레이드, 제도 손질",
+   "desc": "넥스트레이드가 내년 1월부터 프리마켓 매매거래시간을 2분 늦춰 가격 안정화에 나선다. 넥스트레이드는 지난 14일 프리마켓 매매거래시점을 8시 2분으로 조정하고 단일가매매를 도입하는 내용을 담아 업무규정 시행세칙을 개…",
+   "src": "전자신문",
+   "date": "2026-12-15 13:35",
+   "url": "https://www.etnews.com/20261215000229"
   },
   {
    "id": "72525dc0b1e8",
@@ -211,6 +319,16 @@
    "src": "디일렉",
    "date": "2026-12-15 13:22",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66854"
+  },
+  {
+   "id": "7185ce70969c",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"지씨지놈, 일본·미국사업서 성장동력 찾았다 ... 2년 뒤 영업이익 3배로 뛸 것\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 13:20",
+   "url": "https://www.hankyung.com/article/202612159935i"
   },
   {
    "id": "e21348849faf",
