@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 9325,
+ "count": 9328,
  "items": [
+  {
+   "id": "50b9892609a9",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] 청년 고용보험 가입자가 51개월째 줄었어요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 요즘 AI 때문에 일자리가 대량으로 사라질 거라는 이야기 많이 들으셨죠? 그런데 현실에서는 그보다 먼저 '첫 일자리 문제'가 나타나고 있어요. 청년 고용보험 가입자가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 21:14",
+   "url": "https://zdnet.co.kr/view/?no=20261215093809"
+  },
   {
    "id": "0c8cff555be6",
    "cat": "사회",
@@ -11,6 +21,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 21:07",
    "url": "https://www.hankyung.com/article/2026121521667"
+  },
+  {
+   "id": "8ff59794f74b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 배터리 관세 조사, 인버터까지… K전력기기도 영향권 - S저널",
+   "desc": "美 배터리 관세 조사, 인버터까지… K전력기기도 영향권 S저널",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 21:06",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBadG1PMTBJN3liMGh3Tm81aWI0REFlNG9PVmVHSUVJblcxVnJ5X1JLZEx3c1pHd3d3SVJLNVowaHVJZ05tS2xCbVgzc2NHekFRNU9xbWZiaGF6Yk9tZGVsTUFUa3BocVFIcTA3RzVB?oc=5"
   },
   {
    "id": "1454f67113fd",
@@ -115,6 +137,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-15 20:00",
    "url": "https://www.hankyung.com/article/2026121515366"
+  },
+  {
+   "id": "f6055716e95c",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프, G20 무대서 ‘세일즈 외교’…베트남·인도 시장 활짝 열어 - 데일리안",
+   "desc": "트럼프, G20 무대서 ‘세일즈 외교’…베트남·인도 시장 활짝 열어 데일리안",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 19:58",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPaGh3Wk5oN0hCMXJNQUVocXJ3YVc1S2hQc3NROW5GMzZXa2FsX0xobjJ0QmtCLTlfLUFwV1pnS3VJdWtIOC11SW5LbU5NSXpPbHdyWEdnSkVoSDFwNUdHU2V4X0RQS0t4d0ZlYjM4c3VnMjJyRUUyQmdWZkFNWHpYMFNLS3p4ZURyblRqOGxLOEVoaS05eUtTTkIwMmFjMnA3N2xsU291Nlk4MjF6dXVQZ1UyeHlkbVF0SVZHWElJSUJnSDZRVkVjMnAyVUFsbTdNZENaVk5rR3NpUTBxZk1OUjlERWRsSjc0QzBkakJXc25uREVWaXhuRThfWlVZVFZRcnVn?oc=5"
   },
   {
    "id": "677672ff5432",
