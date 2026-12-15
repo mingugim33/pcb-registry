@@ -1,7 +1,181 @@
 {
  "month": "2026-12",
- "count": 9101,
+ "count": 9126,
  "items": [
+  {
+   "id": "d61aede4cc4b",
+   "cat": "IT",
+   "tags": [],
+   "title": "HD현대일렉트릭, '전력변압기·발전기' 공장 증설…4802억 투입",
+   "desc": "[지디넷코리아]HD현대일렉트릭이 글로벌 수요가 증가하는 전력 변압기와 발전기 신공장 건설에 4802억원을 투입한다.HD현대일렉트릭은 15일 울산광역시에 전력변압기 및 발전기 신공장을 건설한다고 밝혔다. 전력변압기 신…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:28",
+   "url": "https://zdnet.co.kr/view/?no=20261215171605"
+  },
+  {
+   "id": "13e1dc92d694",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)그린플러스 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901700"
+  },
+  {
+   "id": "cacfc1c5cd1e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)제이디솔루션 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000471"
+  },
+  {
+   "id": "7e4b02d1782e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KG케미칼 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000456"
+  },
+  {
+   "id": "93107ffd4bf0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서부T&D - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901660"
+  },
+  {
+   "id": "e0f7885a5459",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에스에너지 - 신주인수권부사채(해외신주인수권부사채포함)발행후만기전사채취득 (제5회차)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901685"
+  },
+  {
+   "id": "584197beb478",
+   "cat": "업무",
+   "tags": [],
+   "title": "위메이드 새 주인, 외국인 이사 6명 선임…이사회 정원 상한 폐지",
+   "desc": "위메이드를 인수하는 중국계 투자자 컨소시엄이 외국인 중심으로 이사회를 재편한다. 중국과 홍콩 등 해외 인사 6명을 사내이사와 독립이사 후보로 올렸다. 이사 수를 최대 7명으로 제한한 정관 규정도 삭제한다. 경영권 인…",
+   "src": "디일렉",
+   "date": "2026-12-15 17:23",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66875"
+  },
+  {
+   "id": "03cfba96555b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)올릭스 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000452"
+  },
+  {
+   "id": "acdfd186da69",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)올릭스 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000446"
+  },
+  {
+   "id": "060395bb6ffb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"엔비디아, 美수출규제 맞춰 성능 낮춘 중국용 AI칩도 출하 중단\" - 뉴스1",
+   "desc": "\"엔비디아, 美수출규제 맞춰 성능 낮춘 중국용 AI칩도 출하 중단\" 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 17:22",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fWlViN2dIQ2JUcUlYcFE3RDBLdzRXYXA4QjJWamdjU2JyV3A5ay02VnZkLTh2eDhkRS1hU0x6MXdONzBkMzVUTFNUZEZxWHVlLXpzbnVRYjF6Y2JWU01LNlZNQ1Nqc3M?oc=5"
+  },
+  {
+   "id": "a360e03317d4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000432"
+  },
+  {
+   "id": "5492e09c8c19",
+   "cat": "업무",
+   "tags": [],
+   "title": "HD현대일렉트릭, 국내외 생산시설에 5919억 투자",
+   "desc": "HD현대일렉트릭이 국내외 생산능력을 확대하기 위해 6000억원에 육박하는 투자를 단행한다.HD현대일렉트릭은 울산에 전력변압기와 발전기 신공장을 건설한다고 15일 밝혔다. 투자금액은 각각 2655억원, 2147억원으로…",
+   "src": "디일렉",
+   "date": "2026-12-15 17:20",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66881"
+  },
+  {
+   "id": "1bbd21a97957",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)계룡건설산업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215801611"
+  },
+  {
+   "id": "bd9be461a481",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티아이즈 - 유상증자또는주식관련사채등의청약결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901691"
+  },
+  {
+   "id": "82e1c1ed2a1e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)일진파워 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-15 17:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901635"
+  },
   {
    "id": "7cda492ba670",
    "cat": "공시",
@@ -13,6 +187,18 @@
    "src": "DART 공시",
    "date": "2026-12-15 17:15",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901659"
+  },
+  {
+   "id": "2868a0842363",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “베트남, 미국산 공산품·농산물 관세 사실상 모두 철폐” - 아세안익스프레스",
+   "desc": "트럼프 “베트남, 미국산 공산품·농산물 관세 사실상 모두 철폐” 아세안익스프레스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 17:15",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZnFTbjk5Qm9zcWFzdUtGT0pQRld4YXl3R2w1VkdpZ295bHh1Y2Fic1F0djYtQ1htZmluamJqaDBjWUNwRnNGNnlKNjh5dENtaUJYdVFjMm9uOEN3UXBaNUdTbmp3eHdr?oc=5"
   },
   {
    "id": "d5b1f7a0e9bb",
@@ -63,6 +249,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000383"
   },
   {
+   "id": "60bb5c4fd4ff",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프·시진핑 정상회담 기대감 낮춘 미…중국은 양자 반도체 수출 통제 반발 - 경향신문",
+   "desc": "트럼프·시진핑 정상회담 기대감 낮춘 미…중국은 양자 반도체 수출 통제 반발 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 17:12",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QMm5Sb2w5TXlfbEtoWE5KcXZaTGpuWTVqTnR1ZnFXd2hBTDh0XzBTTHNrUjNVVjdoVWZEUEpldGZpbkxCc1VabFI0YXRNZmlHeW9jX085b2dnUdIBX0FVX3lxTFBpcjRLSnd1SDVLaDFnNkhuU1k4WDk1azRUdERzeVVSbUp3NktULXNQbzhHSk9aVmcyT1dHcEFQSDY4N3ZXUVhsTGdWSnFhdVIwWHhDTXA5MWxZRHd1VTdR?oc=5"
+  },
+  {
    "id": "0b8748be31bb",
    "cat": "공시",
    "tags": [
@@ -87,6 +285,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000321"
   },
   {
+   "id": "92b6a070ed46",
+   "cat": "업무",
+   "tags": [],
+   "title": "AP시스템, 우익반도체 900억원에 인수",
+   "desc": "AP시스템이 메모리 모듈과 솔리드스테이트드라이브(SSD) 후공정 역량을 가진 우익반도체를 인수한다. AP시스템은 15일 이사회를 열고 우익반도체 주식 6만9230주, 지분 69.23%를 899억9900만원에 인수하기…",
+   "src": "디일렉",
+   "date": "2026-12-15 17:11",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66873"
+  },
+  {
+   "id": "854018ebc323",
+   "cat": "IT",
+   "tags": [],
+   "title": "엠브이아이, 마포시니어클럽과 '고령층 디지털 접근성 개선' 협약",
+   "desc": "[지디넷코리아]엠브이아이와 마포시니어클럽이 고령층의 디지털 기기 이용 편의를 높이기 위해 AI 스마트 단말기 ‘엠블루’의 현장 테스트에 나선다.엠브이아이는 마포시니어클럽과 고령층 디지털 접근성 향상 및 관련 제품·서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:10",
+   "url": "https://zdnet.co.kr/view/?no=20261215171057"
+  },
+  {
    "id": "4eb73b0e28bb",
    "cat": "공시",
    "tags": [
@@ -99,6 +317,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000436"
   },
   {
+   "id": "dd3bdb0d6685",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관, 美 관세 인상 압박에 \"오해 풀 것\"… '중국 견제 유탄'도 과제 - 한국일보",
+   "desc": "김정관, 美 관세 인상 압박에 \"오해 풀 것\"… '중국 견제 유탄'도 과제 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 17:08",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QTU1sNHh0Y0JfSjdHbm5BYXB1UUUtWUtYcng0bGEtbG1COUhhOXB5alptY2k3Y0hoUWV4Ni1LUnNvbWd6a1FpTzVRVXhCV3RIUVFVaWU3ZW9YT2dGZEhVNGNkTWlpNmgwS0JFR2lR0gFzQVVfeXFMTVlNRGxjaWdpaWtWTG9mV05BMzZIcEFXaGNnTXh1X2F1MlgtWVlNX2NIUlJDdkNWaG1lTVJLYk5iMUNibHFuQklEaGpFUzZHUWJEY1BELW9IVHVobEtDUmJjdkV2OS1Ienc0YzRnTHl0Q0QxRQ?oc=5"
+  },
+  {
    "id": "740185b9d9cf",
    "cat": "공시",
    "tags": [
@@ -109,6 +339,16 @@
    "src": "DART 공시",
    "date": "2026-12-15 17:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215801559"
+  },
+  {
+   "id": "e9b2f6d22c0c",
+   "cat": "IT",
+   "tags": [],
+   "title": "올해 네이버 블로그에 글 3억편 쌓였다…신규 개설 283만개",
+   "desc": "[지디넷코리아]생성형 인공지능(AI)이 콘텐츠를 생산하는 시대에도 네이버 블로그에는 사람들의 일상과 경험을 담은 기록이 꾸준히 쌓이고 있다. 올해 새로 개설된 블로그만 283만개에 달하며 이용자들이 작성한 글은 3억…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:07",
+   "url": "https://zdnet.co.kr/view/?no=20261215164650"
   },
   {
    "id": "c936cf48bd30",
@@ -147,6 +387,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000392"
   },
   {
+   "id": "c5797b6271fe",
+   "cat": "IT",
+   "tags": [],
+   "title": "컴투스, '도원암귀 크림슨 인페르노' 일본 선출시…글로벌 시장 순차 공략",
+   "desc": "[지디넷코리아]컴투스가 일본 애니메이션 지식재산권(IP)을 활용한 신작으로 현지 시장 공략에 나선다. 원작 팬층이 형성된 일본에 먼저 출시하고 향후 한국 등 글로벌 시장으로 서비스 지역을 확대할 계획이다.컴투스(대표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:03",
+   "url": "https://zdnet.co.kr/view/?no=20261215160200"
+  },
+  {
+   "id": "40c7b48713bf",
+   "cat": "IT",
+   "tags": [],
+   "title": "이퀄베리, 美 아마존 블랙프라이데이 매출 96.4% 증가",
+   "desc": "[지디넷코리아]부스터스의 스킨케어 브랜드 이퀄베리가 미국 연말 쇼핑 시즌에서 역대 최대 행사 실적을 거뒀다. NAD+ 성분을 앞세운 크림과 세럼이 인기를 끌면서 매출이 지난해 같은 행사보다 두 배 가까이 늘었다.부스…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-15 17:02",
+   "url": "https://zdnet.co.kr/view/?no=20261215170214"
+  },
+  {
    "id": "e904e431014e",
    "cat": "업무",
    "tags": [],
@@ -177,6 +437,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 17:00",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4VzJycFVxYTlQLUY4dkNONEp5LTdoZktQNG8wcXBnVS1VdmhSYWhVd2N1cjhZWURmclJ1c3lBb21RTTRVYzd6N3I0TEpDZjA0UXhXamlpZ0EwSk16UFpfVERkSjNvYTBmUEg2VzRR0gFzQVVfeXFMUEdhLVZQVkdJSGRFOG5ZX0paaDlnZ2tLc2s3SmhKVWxQcE4xdXJfLWhEUmtXRmFZb2lXZ3NibjR2U2kzdjRVdWV1N3NSc0tLdk96WHdjbkhvQlVLWlRSY1QySV83SEcwWXFGeVRKVHg4X2NnYw?oc=5"
+  },
+  {
+   "id": "04c34e0eac75",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"예산에 맞는 차 찾아줘\"…차봇, AI 카파인더 출시",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 17:00",
+   "url": "https://www.hankyung.com/article/202612151724i"
   },
   {
    "id": "443e7380256b",
@@ -705,6 +975,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 16:26",
    "url": "https://www.hankyung.com/article/2026121502051"
+  },
+  {
+   "id": "503cd03dbd11",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"운전석에 진짜 아무도 없나요?\"…서울에 등장한 '공짜 택시' [정지은의 테크킥]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-15 16:26",
+   "url": "https://www.hankyung.com/article/202612151615i"
   },
   {
    "id": "2da53e1b4e3e",
