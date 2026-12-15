@@ -1864,6 +1864,81 @@
   ]
  },
  {
+  "no": 45,
+  "date": "2026-12-16",
+  "topic": "IT OLED와 8.6세대 라인: 왜 노트북 OLED가 늘어날까",
+  "analogy": "작은 쟁반 대신 큰 쟁반에 쿠키를 구우면 한 번에 더 많이, 더 싸게 구울 수 있어요",
+  "one": "8.6세대 라인은 노트북·태블릿용 OLED를 큰 유리 원판에서 한꺼번에 많이 찍어 내는 공장이라, IT OLED 값을 낮추고 노트북 OLED를 늘리는 열쇠예요.",
+  "easy": [
+   "OLED 패널은 커다란 유리 원판 위에 여러 장을 한꺼번에 만든 뒤 잘라 내요. 쿠키를 쟁반에 굽는 것과 같아요. 이때 '몇 세대'는 그 쟁반(유리 원판)의 크기를 뜻해요. 숫자가 클수록 쟁반이 커요.",
+   "지금까지 스마트폰 OLED는 주로 6세대 원판에서 만들었어요. 휴대폰처럼 작은 화면은 6세대 쟁반에 많이 들어가지만, 14~16인치 노트북 화면은 몇 장 못 들어가요. 그래서 노트북 OLED는 비싸고 많이 만들기 어려웠어요.",
+   "8.6세대 원판은 6세대보다 약 2.2배 넓어요(TrendForce, 2026년 1월). 큰 쟁반에 노트북 화면을 훨씬 많이 올릴 수 있으니, 한 장당 원가가 내려가고 생산량은 늘어나요.",
+   "삼성디스플레이는 충남 아산의 옛 LCD 라인(L8)을 8.6세대 IT OLED 라인(A6)으로 바꾸는 데 약 4.1조 원 투자를 2023년에 발표했고, 2026년 1월 15일 출하 기념 행사를 열며 양산 출하를 시작했다고 보도됐어요(TrendForce, 2026년 1월). 중국 BOE도 청두에 8.6세대 라인을 짓고 있고, Visionox·TCL CSOT도 뒤따르고 있어요.",
+   "노트북 OLED 출하량 전망은 기관마다 달라요. Omdia는 2026년 +66%(2026년 7월 발표), Counterpoint는 2026년 +50%(2026년 10월 발표)로 봤어요. 노트북 전체 시장은 거의 그대로이거나 줄어드는데, 그 안에서 OLED 비중이 커지는 흐름이에요. 화면이 얇고 가볍고, 명암이 뚜렷하고, AI PC 같은 프리미엄 노트북이 늘고 있다는 점이 이유로 꼽혀요."
+  ],
+  "picture": "[같은 쟁반(유리 원판)에 노트북 화면 굽기]\n\n 6세대 원판          8.6세대 원판 (약 2.2배 넓음)\n ┌────────┐         ┌──────────────────┐\n │ ▢  ▢  │         │ ▢  ▢  ▢  ▢  ▢ │\n │ ▢  ▢  │         │ ▢  ▢  ▢  ▢  ▢ │\n └────────┘         │ ▢  ▢  ▢  ▢  ▢ │\n  몇 장만 나옴       └──────────────────┘\n                      훨씬 많이 → 한 장당 원가 ↓\n (▢ 개수는 이해를 돕기 위한 그림이에요)\n\n[노트북 OLED 한 장에 붙는 PCB]\n 노트북 본체 ─eDP─▶ [FPCB/HDI 기판 + T-con] ─▶ [COF] ─▶ OLED 패널",
+  "terms": [
+   {
+    "k": "세대(Gen)",
+    "v": "디스플레이 유리 원판 크기를 부르는 이름. 숫자가 클수록 원판이 큼"
+   },
+   {
+    "k": "8.6세대(Gen 8.6)",
+    "v": "노트북·태블릿·모니터용 IT OLED를 많이 만들려고 도입된 큰 원판. 6세대보다 약 2.2배 넓음"
+   },
+   {
+    "k": "IT OLED",
+    "v": "노트북·태블릿·모니터처럼 IT 기기에 쓰는 중형 OLED 패널"
+   },
+   {
+    "k": "A6 라인",
+    "v": "삼성디스플레이 아산캠퍼스의 8.6세대 IT OLED 라인. 옛 L8 LCD 라인을 전환"
+   },
+   {
+    "k": "면취율",
+    "v": "원판 한 장에서 실제로 잘라 쓰는 면적 비율. 높을수록 버리는 유리가 적음"
+   },
+   {
+    "k": "탠덤(Tandem) OLED",
+    "v": "빛 내는 층을 두 겹으로 쌓아 더 밝고 오래 가게 한 구조. IT용에서 많이 이야기됨"
+   },
+   {
+    "k": "eDP",
+    "v": "노트북 본체와 화면을 잇는 고속 영상 신호 규격"
+   },
+   {
+    "k": "램프업(Ramp-up)",
+    "v": "새 라인이 생산량을 점점 끌어올리는 기간"
+   }
+  ],
+  "why": "8.6세대 라인이 돌기 시작하면 노트북·태블릿 OLED 새 모델이 늘어나고, 모델마다 패널에 붙는 FPCB·HDI 기판도 새로 개발·승인·양산해야 해요. 그래서 IT 담당 조달은 (1) 신규 모델 PCB 업체 선정과 승인 일정, (2) 라인 램프업에 맞춘 물량 확보, (3) 원가 하락 압력에 따른 단가 협상을 함께 챙기게 돼요. 노트북 전체 시장은 크게 늘지 않는데 OLED 비중이 커지는 흐름이라, 같은 노트북 물량 안에서도 'OLED용 PCB' 쪽으로 수요가 옮겨 갈 수 있어요(추정). 중국 업체도 8.6세대 라인을 준비 중이라 고객사 가격 경쟁이 세질수록 부품 단가 인하 요구도 커질 수 있어요(추정). 업체 미팅 때는 IT OLED용 미세 회로·HDI 대응 능력과 증설 계획을 확인해 보세요.",
+  "quiz": {
+   "q": "디스플레이에서 '8.6세대'의 '세대'는 무엇을 뜻할까요?",
+   "options": [
+    "패널을 만든 연도",
+    "유리 원판(쟁반)의 크기",
+    "화면의 해상도",
+    "공장의 층수"
+   ],
+   "answer": 1,
+   "explain": "세대는 패널을 찍어 내는 유리 원판의 크기를 뜻해요. 8.6세대 원판은 6세대보다 약 2.2배 넓어서 노트북 화면을 한 번에 훨씬 많이 만들 수 있어요."
+  },
+  "sources": [
+   {
+    "title": "TrendForce, World's First Gen-8.6 OLED Production Line Enters Mass Production and Begins Shipments (2026-01-22)",
+    "url": "https://www.trendforce.com/news/2026/01/22/news-worlds-first-gen-8-6-oled-production-line-enters-mass-production-and-begins-shipments/"
+   },
+   {
+    "title": "Omdia, Large-area OLED shipments to increase 18.8% YoY in 2026 (2026-07-15)",
+    "url": "https://omdia.tech.informa.com/pr/2026/july/large-area-oled-shipments-to-increase-18point8percent-yoy-in-2026-despite-economic-uncertainty-and-component-price-hike"
+   },
+   {
+    "title": "Counterpoint, OLED gains momentum as notebook display market shifts toward premium (2026-10)",
+    "url": "https://counterpointresearch.com/en/insights/oled-gains-momentum-as-notebook-display-market-shifts-toward-premium"
+   }
+  ]
+ },
+ {
   "no": 49,
   "date": "2026-12-08",
   "topic": "IL Imaging(내층 이미징)과 Oxide: 다층 PCB 속 숨은 층 만들기",
