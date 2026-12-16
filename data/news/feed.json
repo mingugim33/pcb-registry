@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-16 15:00",
+ "updated": "2026-12-16 15:15",
  "count": 4000,
  "items": [
+  {
+   "id": "e3fdadcf0910",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "마크로젠, 유전자 정보 보안 기술 부각에 7거래일째 강세",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 15:05",
+   "url": "https://www.hankyung.com/article/202612163930i"
+  },
+  {
+   "id": "b4353cff2a13",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국-아세안 비즈니스 협의회는 베트남-미국 무역 협상의 진전을 환영합니다. - Vietnam.vn",
+   "desc": "미국-아세안 비즈니스 협의회는 베트남-미국 무역 협상의 진전을 환영합니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 15:04",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVm1DSkRYMUc4dHhCWTJIZElscWRiTHNfMVQtS05ZZ052Sm9YdGVPRnZmQWEtVExJeXFZU2hNNkJ5NERVNklpZVZSRk1kRWc5UTNOSXhaQWxpdkNoc1NCWU1LWndoMEI2N3ZQSG9zVXRsdEhnM1VZV3Fvc0diQ0lNc0M4ZEFRUWRJX2U5WXZ1VDFpOXR2LU9DdjlvQy1tMFEzVWN0OFlZLVF4Vl9hbjM5OU5UY0k?oc=5"
+  },
   {
    "id": "e2f9d156712c",
    "cat": "업무",
@@ -21,6 +45,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 15:00",
    "url": "https://zdnet.co.kr/view/?no=20261216105333"
+  },
+  {
+   "id": "7a7df90fb1b9",
+   "cat": "일반",
+   "tags": [],
+   "title": "한은 노조 “정부 일방적 지방이전 즉각 중단하라”",
+   "desc": "한국은행 노동조합이 정부의 일방적인 한국은행 지방이전 추진을 중앙은행 자주성 침해이자 불법 행정으로 규정하고 즉각 중단을 촉구했다. 강영대 한은 노조위원장은 16일 성명서를 통해 “정부가 민주적 절차를 무시한 채 강…",
+   "src": "전자신문",
+   "date": "2026-12-16 15:00",
+   "url": "https://www.etnews.com/20261216000336"
   },
   {
    "id": "85cc8067bf7a",
@@ -97,6 +131,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261216144113"
   },
   {
+   "id": "4161ce613ef0",
+   "cat": "IT",
+   "tags": [],
+   "title": "미용실 예약부터 쇼핑까지 척척…네이버 AI 비서 '버드' 써보니 [정지은의 테크킥]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 14:51",
+   "url": "https://www.hankyung.com/article/202612163868i"
+  },
+  {
    "id": "66e3d9218e2e",
    "cat": "IT",
    "tags": [],
@@ -135,6 +179,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 14:45",
    "url": "https://zdnet.co.kr/view/?no=20261216144351"
+  },
+  {
+   "id": "3359ea237323",
+   "cat": "IT",
+   "tags": [],
+   "title": "개보위 \"대학 개인정보 유출급증…총장 중심 보호체계 구축해야\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 14:44",
+   "url": "https://www.hankyung.com/article/202612163869i"
+  },
+  {
+   "id": "54a3cdb1f520",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘관세만능주의’ 中이 막았다…‘트럼프 세계관’이 흔든 G20[view] - 중앙일보",
+   "desc": "‘관세만능주의’ 中이 막았다…‘트럼프 세계관’이 흔든 G20[view] 중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oblMwR1ZjU1RWV2FxZmtfUmNadW9LbVRMdUs2UUxlWVpoOWFVaXlWaHVMQUo0eTZrYmlId08zTW9DcGRaaVRlcmNkR2IwVHZ4QXBndVNn?oc=5"
   },
   {
    "id": "a79c0544d0f0",
@@ -191,6 +257,18 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66912"
   },
   {
+   "id": "effa903d1cd7",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "카카오, 한국형 AI 커머스 연동 규격 개발…GS샵·요기요 등 14개사와 협업",
+   "desc": "카카오가 국내 전자상거래 환경에 맞춘 인공지능(AI) 에이전트 연동 규격을 개발했다. 사업자는 한 번의 연결로 카카오의 다양한 AI 에이전트에 서비스를 연동할 수 있다. 카카오는 온라인 쇼핑과 음식 배달, 매장 픽업…",
+   "src": "전자신문",
+   "date": "2026-12-16 14:33",
+   "url": "https://www.etnews.com/20261216000309"
+  },
+  {
    "id": "1a4244fce3bd",
    "cat": "IT",
    "tags": [],
@@ -199,6 +277,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 14:30",
    "url": "https://zdnet.co.kr/view/?no=20261216143037"
+  },
+  {
+   "id": "b80ce3da428b",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'지금 주문해도 내년 5월'…삼성·젠틀몬스터 'AI 안경' 초기 흥행",
+   "desc": "삼성전자와 구글, 젠틀몬스터가 협업한 인공지능(AI) 스마트안경 '인텔리전트 아이웨어'가 초기 흥행을 이어가고 있다. 출시 일주일 만에 전체 16종 중 4종이 품절됐고 일부 모델의 출고 대기 기간은 5개월에 달한다.…",
+   "src": "전자신문",
+   "date": "2026-12-16 14:30",
+   "url": "https://www.etnews.com/20261216000304"
   },
   {
    "id": "aa5b77671ef4",
@@ -383,6 +473,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 14:17",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000211"
+  },
+  {
+   "id": "f52f0b8b8fd8",
+   "cat": "일반",
+   "tags": [],
+   "title": "네이버 AI 에이전트 '버드' 출격…친구와 약속 잡고 결제·예약까지",
+   "desc": "네이버가 개인형 인공지능(AI) 에이전트 '버드(Bird)'를 띄웠다. 국내 에이전트 시장에 먼저 출사표를 낸 피클과 오픈AI '닷츠', 메타 '뮤즈' 등에 도전장을 냈다. 검색·쇼핑·지도·예약 등 자사 서비스 생태…",
+   "src": "전자신문",
+   "date": "2026-12-16 14:17",
+   "url": "https://www.etnews.com/20261216000294"
   },
   {
    "id": "67812650f642",
@@ -3972,8 +4072,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "[2026 아듀] 美 관세에 뒤집힌 車 생산 지도… 생존 위한 투자, 수익성은 부담 - IT조선",
-   "desc": "[2026 아듀] 美 관세에 뒤집힌 車 생산 지도… 생존 위한 투자, 수익성은 부담 IT조선",
+   "title": "[아듀 2026] 美 관세에 뒤집힌 車 생산 지도… 생존 위한 투자, 수익성은 부담 - IT조선",
+   "desc": "[아듀 2026] 美 관세에 뒤집힌 車 생산 지도… 생존 위한 투자, 수익성은 부담 IT조선",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 06:30",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WRjJzWElkamg5YjdLRGtSVnFZN0hobnlxUTktMldJZHhpR0hhNWRUUkFBWDU5TXVvXzVVb3Q5WHJvcnlHaXp4eW5xaTk4S2J5Tm85VGV4R1pSVENkOG5EZzdEZzVpWEJDYWFjYW5iVzTSAXRBVV95cUxNX21zLUFVY3ZEb2JaMTFJYTFFRUt2Q1RpenBUaHBzbjJtM3NuV2NIRFNVTWdjMjJPOG9FVlA4dC1NbkctMmxfTXJRU0hNbWc0T2lnNlc3WjJ0VXJ3X29zQi03b1M3cW5wVjZ0SHFfbGZNVHBXeA?oc=5"
@@ -42742,102 +42842,6 @@
    "src": "DART 공시",
    "date": "2026-12-10 13:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900276"
-  },
-  {
-   "id": "74da6e3596ba",
-   "cat": "업무",
-   "tags": [],
-   "title": "하시코프 HCP 테라폼 클라우드 침해 확인…서비스 중단",
-   "desc": "IBM 자회사 하시코프(HashiCorp)가 자사 클라우드 호스팅 서비스 'HCP 테라폼(HCP Terraform)'에 공격자의 무단 접근을 확인하고 서비스 운영을 중단했다.하시코프는 테라폼(Terraform), 볼…",
-   "src": "디일렉",
-   "date": "2026-12-10 13:27",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66647"
-  },
-  {
-   "id": "01d69cdd3ed7",
-   "cat": "일반",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[데스크라인]정년 연장 공약은 어디 가고 청년 일자리 핑계인가",
-   "desc": "정년 연장을 둘러싼 정부 태도가 가관이다. 고령화와 국민연금 수급 연령 사이 소득 공백을 해소하고, 숙련 노동자의 경험을 활용하기 위해 정년 연장이 필요하다고 강조할 때는 언제이고 이제 와서 청년 고용을 걱정하며 세…",
-   "src": "전자신문",
-   "date": "2026-12-10 13:26",
-   "url": "https://www.etnews.com/20261210000273"
-  },
-  {
-   "id": "330db2949e70",
-   "cat": "업무",
-   "tags": [],
-   "title": "MS 보안 패치 공개 36시간 만에 서버 1579대 해킹",
-   "desc": "마이크로소프트(MS)가 치명적 보안 취약점의 패치를 공개한 지 36시간 만에 전 세계 1437개 조직의 서버 1579대가 해킹당했다. 보안 패치와 함께 취약점 분석 자료가 공개되자 공격자들이 기업의 패치 적용에 앞서…",
-   "src": "디일렉",
-   "date": "2026-12-10 13:20",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66644"
-  },
-  {
-   "id": "61af7348cce2",
-   "cat": "IT",
-   "tags": [],
-   "title": "장애 탐지부터 복구까지 AI로…HPE, '자율주행 네트워크' 구현",
-   "desc": "[지디넷코리아]HPE가 인공지능(AI)을 기반으로 장애 탐지부터 원인 분석, 복구까지 스스로 수행하는 '자율주행 네트워크' 구현에 나섰다.기존 장비 중심 네트워크 관리 체계를 사용자 경험 중심으로 전환하고 AI 적용…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 13:18",
-   "url": "https://zdnet.co.kr/view/?no=20261210131348"
-  },
-  {
-   "id": "935c69ce5eeb",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 국회 정문서 차량 화재…\"폭발음과 함께 불타\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 13:17",
-   "url": "https://www.hankyung.com/article/2026121017497"
-  },
-  {
-   "id": "b6c2054c50b7",
-   "cat": "업무",
-   "tags": [],
-   "title": "“새해 서울 전역 오늘·새벽배송”…네이버, AI·피지컬 기술로 배송 판도 뒤집는다",
-   "desc": "네이버가 새해 서울 전역으로 '오늘·새벽배송' 서비스 권역을 확대한다. 2030년까지 약 1조원을 투입해 10여개 메가 풀필먼트 센터를 구축하는 등 물류 인프라 투자도 본격화한다. 인공지능(AI)과 인프라를 결합한…",
-   "src": "전자신문",
-   "date": "2026-12-10 13:15",
-   "url": "https://www.etnews.com/20261210000261"
-  },
-  {
-   "id": "62be925d2544",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)에스케이에어코어 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 13:13",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000216"
-  },
-  {
-   "id": "deb381f2809c",
-   "cat": "일반",
-   "tags": [],
-   "title": "2009년 유행 '신종플루'의 후손, 美 캘리포니아 덮쳤다… 198명 사망",
-   "desc": "미국 캘리포니아주에서 예년보다 일찍 시작된 인플루엔자(독감) 유행으로 200명에 가까운 사망자가 발생하고 9400명 이상이 병원에 입원한 것으로 나타났다. 연말을 앞두고 여행과 실내 모임이 늘어날 것으로 예상되면서…",
-   "src": "전자신문",
-   "date": "2026-12-10 13:13",
-   "url": "https://www.etnews.com/20261210000260"
-  },
-  {
-   "id": "c712f53c7cde",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "ASML, 첨단 반도체 對中 수출 통제 “중국만 이롭게 할 것” - 전자신문",
-   "desc": "ASML, 첨단 반도체 對中 수출 통제 “중국만 이롭게 할 것” 전자신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 13:11",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qTjFXWFhKaUxrQVE3YzkxWjN6NGZnQVo0TldYc2pQQmJsZW9MRjlValJ3UjNJVkxIOHF2OWxFd3czc3R2a1FKN0RJNExmZw?oc=5"
   }
  ]
 }

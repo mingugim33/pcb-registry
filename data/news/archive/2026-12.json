@@ -1,7 +1,31 @@
 {
  "month": "2026-12",
- "count": 9808,
+ "count": 9817,
  "items": [
+  {
+   "id": "e3fdadcf0910",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "마크로젠, 유전자 정보 보안 기술 부각에 7거래일째 강세",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 15:05",
+   "url": "https://www.hankyung.com/article/202612163930i"
+  },
+  {
+   "id": "b4353cff2a13",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국-아세안 비즈니스 협의회는 베트남-미국 무역 협상의 진전을 환영합니다. - Vietnam.vn",
+   "desc": "미국-아세안 비즈니스 협의회는 베트남-미국 무역 협상의 진전을 환영합니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 15:04",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVm1DSkRYMUc4dHhCWTJIZElscWRiTHNfMVQtS05ZZ052Sm9YdGVPRnZmQWEtVExJeXFZU2hNNkJ5NERVNklpZVZSRk1kRWc5UTNOSXhaQWxpdkNoc1NCWU1LWndoMEI2N3ZQSG9zVXRsdEhnM1VZV3Fvc0diQ0lNc0M4ZEFRUWRJX2U5WXZ1VDFpOXR2LU9DdjlvQy1tMFEzVWN0OFlZLVF4Vl9hbjM5OU5UY0k?oc=5"
+  },
   {
    "id": "e2f9d156712c",
    "cat": "업무",
@@ -21,6 +45,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 15:00",
    "url": "https://zdnet.co.kr/view/?no=20261216105333"
+  },
+  {
+   "id": "7a7df90fb1b9",
+   "cat": "일반",
+   "tags": [],
+   "title": "한은 노조 “정부 일방적 지방이전 즉각 중단하라”",
+   "desc": "한국은행 노동조합이 정부의 일방적인 한국은행 지방이전 추진을 중앙은행 자주성 침해이자 불법 행정으로 규정하고 즉각 중단을 촉구했다. 강영대 한은 노조위원장은 16일 성명서를 통해 “정부가 민주적 절차를 무시한 채 강…",
+   "src": "전자신문",
+   "date": "2026-12-16 15:00",
+   "url": "https://www.etnews.com/20261216000336"
   },
   {
    "id": "85cc8067bf7a",
@@ -97,6 +131,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261216144113"
   },
   {
+   "id": "4161ce613ef0",
+   "cat": "IT",
+   "tags": [],
+   "title": "미용실 예약부터 쇼핑까지 척척…네이버 AI 비서 '버드' 써보니 [정지은의 테크킥]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 14:51",
+   "url": "https://www.hankyung.com/article/202612163868i"
+  },
+  {
    "id": "66e3d9218e2e",
    "cat": "IT",
    "tags": [],
@@ -135,6 +179,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 14:45",
    "url": "https://zdnet.co.kr/view/?no=20261216144351"
+  },
+  {
+   "id": "3359ea237323",
+   "cat": "IT",
+   "tags": [],
+   "title": "개보위 \"대학 개인정보 유출급증…총장 중심 보호체계 구축해야\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 14:44",
+   "url": "https://www.hankyung.com/article/202612163869i"
+  },
+  {
+   "id": "54a3cdb1f520",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘관세만능주의’ 中이 막았다…‘트럼프 세계관’이 흔든 G20[view] - 중앙일보",
+   "desc": "‘관세만능주의’ 中이 막았다…‘트럼프 세계관’이 흔든 G20[view] 중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oblMwR1ZjU1RWV2FxZmtfUmNadW9LbVRMdUs2UUxlWVpoOWFVaXlWaHVMQUo0eTZrYmlId08zTW9DcGRaaVRlcmNkR2IwVHZ4QXBndVNn?oc=5"
   },
   {
    "id": "a79c0544d0f0",
@@ -191,6 +257,18 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66912"
   },
   {
+   "id": "effa903d1cd7",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "카카오, 한국형 AI 커머스 연동 규격 개발…GS샵·요기요 등 14개사와 협업",
+   "desc": "카카오가 국내 전자상거래 환경에 맞춘 인공지능(AI) 에이전트 연동 규격을 개발했다. 사업자는 한 번의 연결로 카카오의 다양한 AI 에이전트에 서비스를 연동할 수 있다. 카카오는 온라인 쇼핑과 음식 배달, 매장 픽업…",
+   "src": "전자신문",
+   "date": "2026-12-16 14:33",
+   "url": "https://www.etnews.com/20261216000309"
+  },
+  {
    "id": "1a4244fce3bd",
    "cat": "IT",
    "tags": [],
@@ -199,6 +277,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 14:30",
    "url": "https://zdnet.co.kr/view/?no=20261216143037"
+  },
+  {
+   "id": "b80ce3da428b",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'지금 주문해도 내년 5월'…삼성·젠틀몬스터 'AI 안경' 초기 흥행",
+   "desc": "삼성전자와 구글, 젠틀몬스터가 협업한 인공지능(AI) 스마트안경 '인텔리전트 아이웨어'가 초기 흥행을 이어가고 있다. 출시 일주일 만에 전체 16종 중 4종이 품절됐고 일부 모델의 출고 대기 기간은 5개월에 달한다.…",
+   "src": "전자신문",
+   "date": "2026-12-16 14:30",
+   "url": "https://www.etnews.com/20261216000304"
   },
   {
    "id": "aa5b77671ef4",
@@ -383,6 +473,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 14:17",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000211"
+  },
+  {
+   "id": "f52f0b8b8fd8",
+   "cat": "일반",
+   "tags": [],
+   "title": "네이버 AI 에이전트 '버드' 출격…친구와 약속 잡고 결제·예약까지",
+   "desc": "네이버가 개인형 인공지능(AI) 에이전트 '버드(Bird)'를 띄웠다. 국내 에이전트 시장에 먼저 출사표를 낸 피클과 오픈AI '닷츠', 메타 '뮤즈' 등에 도전장을 냈다. 검색·쇼핑·지도·예약 등 자사 서비스 생태…",
+   "src": "전자신문",
+   "date": "2026-12-16 14:17",
+   "url": "https://www.etnews.com/20261216000294"
   },
   {
    "id": "67812650f642",
