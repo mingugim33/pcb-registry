@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-16 19:30",
+ "updated": "2026-12-16 20:00",
  "count": 4000,
  "items": [
+  {
+   "id": "ecf99f1b837b",
+   "cat": "IT",
+   "tags": [],
+   "title": "뷰런테크놀로지, CES 2027서 인지 AI 개발 파이프라인 ‘AI 파운더리’ 공개",
+   "desc": "[지디넷코리아]뷰런테크놀로지(이하 뷰런)가 내년 1월 6~9일(현지시간) 열리는 'CES 2027'에서 현장 데이터 수집부터 인지 AI 모델 개발·배포까지 전 과정을 연결하는 'AI 파운더리' 파이프라인을 공개한다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 20:00",
+   "url": "https://zdnet.co.kr/view/?no=20261216174350"
+  },
+  {
+   "id": "da785d16821e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남-미국 무역 협상이 마무리됐다. 성장 기회는 산업 전반에 고르게 분포되어 있지 않다. - Vietnam.vn",
+   "desc": "베트남-미국 무역 협상이 마무리됐다. 성장 기회는 산업 전반에 고르게 분포되어 있지 않다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 19:57",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQm9nQk5aaTRYbTVaenBIUTVhVUNxMkNHLUMwVEZXSFk1dXV3V2MyVWVFLUJPS2x2aUNuY0lXaEJJNWlVT2c4LVphMl9zWnFZS2RJbEVvRXlYSnRXbHRrT0gybW1PNFhUemo5dGlwbDRxUTJQNWdCdjhHb3lhVDZ6emsyWWRwWVotNFpQNDN0ZlJfV1YwaEhUZTZBWk5OY3ZKbmVLeTZPSzdHVy1XVlBTUV9jNGNqUDhXLWc?oc=5"
+  },
+  {
+   "id": "859a14889cda",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"내 AI가 친구 AI와 약속 잡는다\"…부이, 소셜 에이전트 시대 제시",
+   "desc": "[지디넷코리아]부이(Vooy)가 사람과 인공지능(AI)은 물론 AI 에이전트끼리도 소통하고 협업할 수 있는 새로운 형태의 소셜 플랫폼을 선보였다.개인마다 AI 에이전트를 보유하는 시대를 앞두고 이용자의 취향과 일상,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 19:41",
+   "url": "https://zdnet.co.kr/view/?no=20261216194125"
+  },
+  {
+   "id": "1030c927d1ac",
+   "cat": "IT",
+   "tags": [],
+   "title": "심장병 증상 없었는데…목·다리 5분 검사로 위험 신호 포착",
+   "desc": "[지디넷코리아]심장질환 증상이 없는 사람도 목과 다리의 혈관을 초음파로 검사하면 심장에 혈액을 공급하는 관상동맥의 초기 동맥경화 징후를 파악하는 데 도움이 될 수 있다는 연구 결과가 나왔다.15일(현지시간) 과학전문…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 19:38",
+   "url": "https://zdnet.co.kr/view/?no=20261216192823"
+  },
   {
    "id": "d475d4a8573e",
    "cat": "업무",
@@ -42718,48 +42762,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-10 17:57",
    "url": "https://www.hankyung.com/article/2026121027021"
-  },
-  {
-   "id": "98772423eb8a",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)SK하이닉스 - 주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:56",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000762"
-  },
-  {
-   "id": "aea6f5a24554",
-   "cat": "IT",
-   "tags": [],
-   "title": "정부, 내년 1200억 투입…사이버보안 특화 사업 추진",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-10 17:56",
-   "url": "https://www.hankyung.com/article/2026121027031"
-  },
-  {
-   "id": "d0bb6e8bbe0e",
-   "cat": "경제",
-   "tags": [],
-   "title": "발 연구 30년…\"충격 흡수 열쇠는 뒤꿈치\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:56",
-   "url": "https://www.hankyung.com/article/2026121027451"
-  },
-  {
-   "id": "d93d9a399112",
-   "cat": "일반",
-   "tags": [],
-   "title": "'4500억' 역대급 뇌물에…中 전직 고위 간부, 집행유예 없이 바로 사형 집행",
-   "desc": "중국 당국이 거액의 뇌물을 수수한 전직 지방 경제개발구 고위 공무원에 대해 사형을 집행했다. 중국에서 부패 혐의로 집행유예 없이 사형이 선고된 데 이어 실제 형 집행까지 이뤄지는 사례는 극히 드물다. 10일(현지시간…",
-   "src": "전자신문",
-   "date": "2026-12-10 17:55",
-   "url": "https://www.etnews.com/20261210000459"
   }
  ]
 }
