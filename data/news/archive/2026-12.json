@@ -1,7 +1,105 @@
 {
  "month": "2026-12",
- "count": 9704,
+ "count": 9714,
  "items": [
+  {
+   "id": "e1e2fc6bfc49",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부, 의료 AI 활용 확대…환자 회복·재발 관리 추진",
+   "desc": "[지디넷코리아]정부가 지역·공공의료기관 29곳에 폐암과 결핵, 뇌졸중 등 질환 진단을 돕는 인공지능(AI) 솔루션 12종을 도입해 실증했다.과학기술정보통신부와 정보통신산업진흥원(NIPA)은 16일 서울 강남구 오크우…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:30",
+   "url": "https://zdnet.co.kr/view/?no=20261216103911"
+  },
+  {
+   "id": "dc1ab547c26a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)울산에너루트2호 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000167"
+  },
+  {
+   "id": "6b41db36e19d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KD - [기재정정]최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216900622"
+  },
+  {
+   "id": "46a3eee7fa78",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "신한금융, 화이트해커와 AI 기반 사이버 공격 선제 대응",
+   "desc": "[지디넷코리아]신한금융그룹이 보안 전문기업 스틸리언과 손잡고 금융 보안 체계 고도화 및 전문 인력 확보에 나선다. 양사는 서울 중구 신한금융 본사에서 이 같은 내용의 업무협약(MOU)을 맺었다고 16일 발표했다.이번…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:27",
+   "url": "https://zdnet.co.kr/view/?no=20261216092025"
+  },
+  {
+   "id": "82d735bb605a",
+   "cat": "IT",
+   "tags": [],
+   "title": "세라젬, 3040 겨냥 웰니스 제품군 확대… ‘마스터 V5·리플랙스’ 내세워",
+   "desc": "[지디넷코리아]세라젬이 3040세대와 일상 속 건강관리 수요를 겨냥한 웰니스 제품군을 확대하고 있다고 16일 밝혔다. 입문형 척추 관리 의료기기 ‘마스터 V5’와 하이브리드 웰니스 가전 ‘리플랙스 마사지 소파베드’를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:26",
+   "url": "https://zdnet.co.kr/view/?no=20261216102902"
+  },
+  {
+   "id": "3b74e18a16f7",
+   "cat": "IT",
+   "tags": [],
+   "title": "[영상] 동굴에 갇힌 광부 구하러 출동…中 휴머노이드 로봇의 활약",
+   "desc": "[지디넷코리아]중국 로봇 기업이 휴머노이드 로봇을 활용해 모의 지하 수색·구조 작업을 수행하는 모습을 공개해 주목받고 있다.과학기술매체 인터레스팅엔지니어링은 15일(현지시간) 중국 로봇 기업 유비테크가 공개한 휴머노…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:23",
+   "url": "https://zdnet.co.kr/view/?no=20261216101727"
+  },
+  {
+   "id": "e7adbb532305",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)큐라티스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216900620"
+  },
+  {
+   "id": "7855d409242e",
+   "cat": "IT",
+   "tags": [],
+   "title": "유럽 뚫은 테슬라 FSD…현대차·기아 압박 커진다",
+   "desc": "[지디넷코리아]테슬라가 자동차 안전 규제가 까다로운 유럽연합(EU) 27개국에서 감독형 완전자율주행(FSD) 사용 승인을 획득했다. 유럽에 이어 한국에서도 FSD 적용 확대를 추진하면서 현대자동차·기아의 자율주행 기…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:18",
+   "url": "https://zdnet.co.kr/view/?no=20261216114524"
+  },
+  {
+   "id": "2f7c6d8bcfa2",
+   "cat": "IT",
+   "tags": [],
+   "title": "12월 캘리포니아 해안 너무 뜨거워…해수 온도 평년보다 5도↑",
+   "desc": "[지디넷코리아]미국 캘리포니아 해안의 해수 온도가 급격히 상승한 모습이 포착됐다.지난 9일(이하 현지시간) 캘리포니아 해안에서 평년보다 해수면 온도가 크게 높아진 이상 현상이 관측됐다고 과학매체 어스닷컴이 14일 보…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:07",
+   "url": "https://zdnet.co.kr/view/?no=20261216092246"
+  },
   {
    "id": "b02daa9be049",
    "cat": "공시",
@@ -513,6 +611,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 11:10",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81dlBDeGR1ZWFtckhhZUNwanlqRXBjRl9kSWdEU0JQWHNBT0RreVByRW56Z3VuN3pXMnN3RXY2R1QtRVdCTi12RE9PeVRVT1pXSm92Y05MWXI5Z1JEOVdSVjZqUGc4TkJMWlR3TzAwY1J6UQ?oc=5"
+  },
+  {
+   "id": "4f8e869f784b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美·인도 5000억달러 무역협정…\"인도만 관세 내린 일방적 합의\" 지적 - 뉴스웍스",
+   "desc": "美·인도 5000억달러 무역협정…\"인도만 관세 내린 일방적 합의\" 지적 뉴스웍스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 11:10",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaRXlPejlCdWJzZ0dJYndhb3BPeVlGdDBfN0p5UHhUWWJxSlVLR1F1dDB4R2dHZVBFMGgtRWtmOUlpYWZOaWtza20wTlhsX2E1ZTNMZGxCTmdSNkFGT1lQWHVRb09VcURjWDN1c2RoQdIBc0FVX3lxTE9CVkZCYXZ3d1hOaG5ObTVqbnJpemdVREVlQWFVVnBrcTdFWWxsdEdrOWVGWVZHNjRfbzVEeHlSaUNQNTNPN0JtWXNPRjl1cjRpQzNIZExfNC05WVExWmR2N0RRZVdLTjdPTUlfQjY0WWw4ODQ?oc=5"
   },
   {
    "id": "d48a19c1709c",
