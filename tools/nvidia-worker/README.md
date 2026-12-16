@@ -10,7 +10,7 @@ NVIDIA API 키는 Worker의 비밀 변수에만 저장되고, 사이트와 GitHu
 
 ## 1. NVIDIA API 키 발급 (5분)
 1. https://build.nvidia.com 접속 → 오른쪽 위 Login (NVIDIA 계정, 개인 메일로 가입)
-2. 모델 페이지(예: nemotron-3-super-120b-a12b)에서 **Get API Key** → **Generate Key**
+2. 모델 페이지(예: nemotron-3.5-super-vl-120b-a12b)에서 **Get API Key** → **Generate Key**
 3. `nvapi-`로 시작하는 키를 복사해 둡니다. (다시 볼 수 없으니 메모장에 잠시 보관)
 
 ## 2. Cloudflare Worker 만들기 (10분)
@@ -29,14 +29,14 @@ NVIDIA API 키는 Worker의 비밀 변수에만 저장되고, 사이트와 GitHu
 ## 3. 사이트에 연결 (1분)
 1. 공시함 사이트 → 오른쪽 위 **⚙ 설정**
 2. **무료 챗봇 (NVIDIA)** → Worker 주소에 2-6의 주소 붙여넣기
-3. 모델 선택 (기본: Nemotron 3 Super) → **저장**
+3. 모델 선택 (기본: Nemotron 3.5 Super) → **저장**
 4. **챗봇** 탭에서 질문
    - 노트북, 아이패드 각각 한 번씩 설정해야 합니다 (브라우저마다 저장).
 
 ## 모델
 | 모델 | 특징 |
 |---|---|
-| Nemotron 3 Super (기본) | 균형. 대부분 질문에 추천 |
+| Nemotron 3.5 Super (기본) | 균형. 대부분 질문에 추천 |
 | Nemotron 3.5 Lightning | 가장 빠름. 간단한 질문 |
 | Nemotron 3 Ultra | 가장 정확하지만 느림. 비교·분석 질문 |
 

@@ -135,7 +135,7 @@ pre.pic{background:var(--card);border-radius:10px;padding:14px;font-size:13px;li
 <label for="nvw" class="note">Worker 주소</label>
 <input id="nvw" type="url" autocomplete="off" placeholder="https://pcb-ai.○○○.workers.dev">
 <label for="nvm" class="note" style="display:block;margin-top:10px">NVIDIA 모델</label>
-<select id="nvm" style="font:16px inherit;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;width:100%"><option value="nvidia/nemotron-3-super-120b-a12b">Nemotron 3 Super (추천, 균형)</option><option value="nvidia/nemotron-3.5-lightning-30b-a3b">Nemotron 3.5 Lightning (가장 빠름)</option><option value="nvidia/nemotron-3-ultra-550b-a55b">Nemotron 3 Ultra (가장 정확, 느림)</option></select>
+<select id="nvm" style="font:16px inherit;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;width:100%"><option value="nvidia/nemotron-3.5-super-vl-120b-a12b">Nemotron 3.5 Super (추천, 균형)</option><option value="nvidia/nemotron-3.5-lightning-30b-a3b">Nemotron 3.5 Lightning (가장 빠름)</option><option value="nvidia/nemotron-3-ultra-550b-a55b">Nemotron 3 Ultra (가장 정확, 느림)</option></select>
 <label for="eng" class="note" style="display:block;margin-top:10px">챗봇 엔진</label>
 <select id="eng" style="font:16px inherit;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;width:100%"><option value="auto">자동 (Worker 주소가 있으면 NVIDIA)</option><option value="nvidia">NVIDIA 무료</option><option value="claude">Claude API</option></select>
 <h2 style="margin-top:18px">Claude 챗봇</h2>
@@ -339,10 +339,10 @@ function lesson(n){
 const ak=()=>{try{return localStorage.getItem("antKey")||""}catch(e){return ""}};
 const mdl=()=>{try{return localStorage.getItem("antModel")||"claude-sonnet-5-5"}catch(e){return "claude-sonnet-5-5"}};
 const nvw=()=>{try{return localStorage.getItem("nvWorker")||""}catch(e){return ""}};
-const nvm=()=>{try{return localStorage.getItem("nvModel")||"nvidia/nemotron-3-super-120b-a12b"}catch(e){return "nvidia/nemotron-3-super-120b-a12b"}};
+const nvm=()=>{try{return localStorage.getItem("nvModel")||"nvidia/nemotron-3.5-super-vl-120b-a12b"}catch(e){return "nvidia/nemotron-3.5-super-vl-120b-a12b"}};
 const engPref=()=>{try{return localStorage.getItem("chatEngine")||"auto"}catch(e){return "auto"}};
 const engine=()=>{const p=engPref();if(p==="nvidia")return nvw()?"nvidia":"";if(p==="claude")return ak()?"claude":"";return nvw()?"nvidia":ak()?"claude":"";};
-const NVNAME={"nvidia/nemotron-3-super-120b-a12b":"Nemotron 3 Super","nvidia/nemotron-3.5-lightning-30b-a3b":"Nemotron 3.5 Lightning","nvidia/nemotron-3-ultra-550b-a55b":"Nemotron 3 Ultra"};
+const NVNAME={"nvidia/nemotron-3.5-super-vl-120b-a12b":"Nemotron 3.5 Super","nvidia/nemotron-3.5-lightning-30b-a3b":"Nemotron 3.5 Lightning","nvidia/nemotron-3-ultra-550b-a55b":"Nemotron 3 Ultra"};
 const engLabel=()=>engine()==="nvidia"?`NVIDIA ${NVNAME[nvm()]||nvm()} (무료)`:`Claude ${mdl()}`;
 const stripThink=t=>String(t).replace(/<think>[\s\S]*?<\/think>\s*/g,"").replace(/^\s*<think>[\s\S]*$/,"");
 const C={hist:[],busy:false,memo:false};

@@ -9,11 +9,11 @@ const ALLOWED_ORIGINS = [
 
 // 사용할 수 있는 모델 (build.nvidia.com 무료 엔드포인트)
 const MODELS = {
-  "nvidia/nemotron-3-super-120b-a12b": true,      // 기본: 균형
-  "nvidia/nemotron-3-ultra-550b-a55b": true,      // 가장 정확, 느림
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": true, // 기본: 균형 (3.5 Super)
   "nvidia/nemotron-3.5-lightning-30b-a3b": true,  // 가장 빠름
+  "nvidia/nemotron-3-ultra-550b-a55b": true,      // 가장 정확, 느림
 };
-const DEFAULT_MODEL = "nvidia/nemotron-3-super-120b-a12b";
+const DEFAULT_MODEL = "nvidia/nemotron-3.5-super-vl-120b-a12b";
 const NV_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
 const MAX_BODY = 400_000;     // 요청 본문 최대 크기(바이트)
 const MAX_TOKENS = 2000;      // 답변 최대 길이
@@ -93,6 +93,8 @@ export default {
         max_tokens: MAX_TOKENS,
         temperature: 0.3,
         stream: true,
+        // 추론(생각) 과정을 끄고 바로 답하게 해서 속도를 높임
+        chat_template_kwargs: { enable_thinking: false },
       }),
     });
 
