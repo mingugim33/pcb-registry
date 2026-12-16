@@ -1,7 +1,47 @@
 {
  "month": "2026-12",
- "count": 10287,
+ "count": 10293,
  "items": [
+  {
+   "id": "a2ff50fe7563",
+   "cat": "업무",
+   "tags": [],
+   "title": "쿠도, '58억 규모' 인천항 안티드론 시스템 구축 완료",
+   "desc": "쿠도커뮤니케이션이 58억원 규모의 인천항 안티드론·통합관제 시스템 구축을 마치고 올해 8월부터 본격 운영에 들어갔다고 밝혔다. 해당 사업은 인천지방해양수산청과 인천항만공사가 추진한 '인천항 안티드론·통합관제장비 구매…",
+   "src": "디일렉",
+   "date": "2026-12-17 08:28",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66959"
+  },
+  {
+   "id": "465308a8d75c",
+   "cat": "업무",
+   "tags": [],
+   "title": "위베어소프트, 구축형 AI 게이트웨이 개발...공공·금융권 겨냥",
+   "desc": "위베어소프트는 기업 내부에 설치하는 구축형 인공지능(AI) 게이트웨이 'APINEX AI Gateway'를 2027년 출시한다고 16일 밝혔다. 게이트웨이는 서로 다른 통신규약(프로토콜)이나 네트워크 환경을 이어 데…",
+   "src": "디일렉",
+   "date": "2026-12-17 08:27",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66957"
+  },
+  {
+   "id": "52e62ccbacc6",
+   "cat": "업무",
+   "tags": [],
+   "title": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
+   "desc": "[지디넷코리아]애플과 마이크론이 85억 달러(약 11조 5000억원) 규모 메모리 개발·양산 협력에 나선다. 애플이 자체 개발한 5G 모뎀에 필요한 저전력 D램(LPDDR5X)을 마이크론 미국 공장에서 조달하는 것이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:21",
+   "url": "https://zdnet.co.kr/view/?no=20261217074948"
+  },
+  {
+   "id": "bda6809f159f",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI 데이터센터 투자 광풍, 금융시스템 흔들 뇌관\"",
+   "desc": "[지디넷코리아]미셸 보먼 미국 연방준비제도(연준) 금융감독 담당 부의장이 인공지능(AI) 데이터센터 투자 열풍의 이면인 불투명한 자금조달 구조와 AI 기반 사이버 공격이 금융안정과 통화정책 경로를 흔드는 핵심 변수로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:18",
+   "url": "https://zdnet.co.kr/view/?no=20261217080906"
+  },
   {
    "id": "5dc89fd8e9f5",
    "cat": "업무",
@@ -23,6 +63,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 08:00",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSGZ0dUFvREMtTlotRS1BcnMtVEFBUkk3QjBGeEdwTjZjVWNlRHU0Z3dYbHVoZ1l4Szg3RzB1OXN6c1B6S0tBZ05EOVZMc1MzanIzUm9zNkFGdU1DakZ6Um9aN2NIaEE?oc=5"
+  },
+  {
+   "id": "fc2aee61595e",
+   "cat": "IT",
+   "tags": [],
+   "title": "지슨, 시험 부정행위 탐지 구독서비스 내놨다",
+   "desc": "[지디넷코리아]부정행위에 악용되는 무선기기인 '커닝 장치'를 찾아내는 장비를 빌려 쓸 수 있게 됐다. 시험 중 새로운 전파가 잡히면 감독관이 든 탐지기가 진동하고 어느 자리에서 전파가 나오는지 화면으로 알려준다.무선…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261216180141"
   },
   {
    "id": "505971bd92f6",
@@ -215,6 +265,18 @@
    "src": "한국경제 연예",
    "date": "2026-12-17 06:58",
    "url": "https://www.hankyung.com/article/2026121750707"
+  },
+  {
+   "id": "276a1b869705",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 자동차 관세 50% 압박…협상 난항 - bnt뉴스",
+   "desc": "트럼프, 캐나다 자동차 관세 50% 압박…협상 난항 bnt뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 06:36",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UR01CaUpvOWVUT3lwaHV0Unc0ejNZNFlRY0tHNkdfZEctQ2hBazlyTWpJQXBKNWVHS0JkWUNkeTgzblZJRm1FcVVhd2dJZzYySGlldHJsRndMSEl2SE9SVkstOHU?oc=5"
   },
   {
    "id": "d16d374d94f9",
