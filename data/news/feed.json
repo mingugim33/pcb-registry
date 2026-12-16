@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-16 19:15",
+ "updated": "2026-12-16 19:30",
  "count": 4000,
  "items": [
+  {
+   "id": "d475d4a8573e",
+   "cat": "업무",
+   "tags": [],
+   "title": "포스코홀딩스, 차기 회장 선임 절차 착수",
+   "desc": "포스코홀딩스가 차기 회장 인선에 착수했다. 장인화 현 회장도 후보군에 참여한다.포스코홀딩스는 16일 임시이사회를 열고 회장후보추천위원회(회추위)를 구성했다고 밝혔다. 회추위는 독립이사 7명 전원으로 구성했다. 유진녕…",
+   "src": "디일렉",
+   "date": "2026-12-16 19:27",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66954"
+  },
+  {
+   "id": "adb527e4ca99",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "코웨이·힐러비·제주신화월드, 전략적 사업 제휴 MOU 체결",
+   "desc": "코웨이는 지난 11일 제주신화월드에서 자회사 힐러비, 제주신화월드와 3자 간 사업 제휴 업무협약(MOU)을 체결했다고 16일 밝혔다. 코웨이는 지난해 12월 제주신화월드와 MOU를 맺은 바 있다. 제주신화월드에 코웨…",
+   "src": "디일렉",
+   "date": "2026-12-16 19:27",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66956"
+  },
+  {
+   "id": "e0efd412bb2e",
+   "cat": "IT",
+   "tags": [],
+   "title": "김우빈 주연 '기프트' 인기…원작 웹툰 매출 27배 뛰었다",
+   "desc": "[지디넷코리아]김우빈 주연의 야구 드라마 '기프트'가 인기를 끌면서 원작 웹툰 매출도 급증했다. 드라마 방영 이후 원작을 찾아보는 독자가 늘어나면서 웹툰 지식재산권(IP)의 영상화 효과가 나타나고 있다.카카오엔터테인…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 19:27",
+   "url": "https://zdnet.co.kr/view/?no=20261216192749"
+  },
+  {
+   "id": "d64ddbccb7ec",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성SDI, 삼성전자 휴머노이드 배터리 '투트랙' 전략",
+   "desc": "삼성SDI가 삼성전자 휴머노이드(인간형 로봇)에 적용되는 배터리 셀을 다변화한다. 전기형과 후기형으로 나눈다. 후기형에 새로운 배터리 생산 공정을 적용해 충전속도, 고출력에 초점을 맞춘다.16일 업계에 따르면 삼성S…",
+   "src": "디일렉",
+   "date": "2026-12-16 19:24",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66958"
+  },
+  {
+   "id": "cae89b624416",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "영국 총리 \"AI 해킹에 은행 인출 막힐 수도\"",
+   "desc": "[지디넷코리아]영국 총리가 인공지능(AI)을 활용한 사이버 공격으로 국민이 은행 예금을 찾지 못하는 사태가 올 수 있다고 경고했다. 영국에서는 지난달 한 달치 AI 활용 공격 신고가 그 전 반년치를 넘어섰다.스카이뉴…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 19:16",
+   "url": "https://zdnet.co.kr/view/?no=20261216191653"
+  },
   {
    "id": "3bb6e5ff0d87",
    "cat": "업무",
@@ -33,6 +87,16 @@
    "src": "디일렉",
    "date": "2026-12-16 19:09",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66948"
+  },
+  {
+   "id": "6799597b0170",
+   "cat": "IT",
+   "tags": [],
+   "title": "여행 후기 올리고 돈 번다…놀유니버스, 'NOL 메이트' 출시",
+   "desc": "[지디넷코리아]블로그나 소셜미디어(SNS)에 여행 경험을 공유하고 수익을 얻을 수 있는 서비스가 등장했다. 유명 인플루언서가 아니더라도 자신이 추천한 여행 상품 링크를 통해 다른 이용자가 예약하면 일정 수수료를 받을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 19:05",
+   "url": "https://zdnet.co.kr/view/?no=20261216185301"
   },
   {
    "id": "665c96da5156",
@@ -4094,6 +4158,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-16 14:22",
    "url": "https://www.hankyung.com/article/2026121637667"
+  },
+  {
+   "id": "f114a6034ebe",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "오라클, 美정부 수출통제로 선불금 18조원 반환 예정 - 연합뉴스",
+   "desc": "오라클, 美정부 수출통제로 선불금 18조원 반환 예정 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 14:22",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sT1d5dTZtaWtDWjRWcnNyTWpMSDB4TC1qajh1VFhaem9vT1FrNld4VUh0SnZtd3prOGdWM3hIWldEM3R0NjlpSElsMmxwWllYbmV2ei1TcGRxcknSAWBBVV95cUxQTE1kY2VWQmFnS2tKbFMtVGRsMjZIMUV5MGhvWTdKV2hOc0lHNnRZTnVwU2pEVHBhNWN3QWs1ZmMtYzZMckYwZlRuVk1zNDJLWnNyeWszYno3VEp6S1lvbmk?oc=5"
   },
   {
    "id": "d0dad453de9c",
@@ -42684,78 +42760,6 @@
    "src": "전자신문",
    "date": "2026-12-10 17:55",
    "url": "https://www.etnews.com/20261210000459"
-  },
-  {
-   "id": "913342d7c82f",
-   "cat": "경제",
-   "tags": [],
-   "title": "이찬진 원장, '사람 살리는 금융' 캠페인",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:55",
-   "url": "https://www.hankyung.com/article/2026121027501"
-  },
-  {
-   "id": "0d168939bbd1",
-   "cat": "경제",
-   "tags": [],
-   "title": "동서·동서식품, 이웃돕기 8억 기탁",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:55",
-   "url": "https://www.hankyung.com/article/2026121027511"
-  },
-  {
-   "id": "e6f3652de9f8",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)에스케이임업 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000770"
-  },
-  {
-   "id": "e3d515e0d296",
-   "cat": "사회",
-   "tags": [],
-   "title": "한국유럽학회, 고려대서 연례학술대회",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 17:54",
-   "url": "https://www.hankyung.com/article/2026121027521"
-  },
-  {
-   "id": "0bbf1a80f4a7",
-   "cat": "경제",
-   "tags": [],
-   "title": "네이버, 내년 말까지 서울 전역 새벽배송",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:53",
-   "url": "https://www.hankyung.com/article/2026121026381"
-  },
-  {
-   "id": "1bca42d522e2",
-   "cat": "경제",
-   "tags": [],
-   "title": "'지역 기업과의 상생' 공로…기아·맥도날드 대통령 표창",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:53",
-   "url": "https://www.hankyung.com/article/2026121027481"
-  },
-  {
-   "id": "032d9d549219",
-   "cat": "경제",
-   "tags": [],
-   "title": "한화 '김동선 첫 야심작' 파이브가이즈 350억에 매각",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:52",
-   "url": "https://www.hankyung.com/article/2026121026391"
   }
  ]
 }
