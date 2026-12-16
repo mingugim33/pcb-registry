@@ -1,7 +1,75 @@
 {
  "month": "2026-12",
- "count": 10115,
+ "count": 10126,
  "items": [
+  {
+   "id": "25a8e39ac0d6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'美관세 환급 해결사' 코트라 882억 회수 - 파이낸셜뉴스",
+   "desc": "'美관세 환급 해결사' 코트라 882억 회수 파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 18:24",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CNTloeEVfOXhQd2o0QTAwVUZpRHlDSFRMc3l2dkZFWVc0LU9oeHlfV19KQ2ViLW80Tk1wTkhzbmRxMGExZVdEcmdqNjU5LTFPWFRzbkl2aVBDUQ?oc=5"
+  },
+  {
+   "id": "ef658d6050e1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)진원생명과학 - 기타시장안내 (상장공시위원회 개최 결과 및 상장폐지 결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 18:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801966"
+  },
+  {
+   "id": "9f1a6544ba28",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)육일씨엔에쓰 - [기재정정]최대주주변경을수반하는주식양수도계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 18:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901964"
+  },
+  {
+   "id": "cdaff5d7c7fc",
+   "cat": "IT",
+   "tags": [],
+   "title": "카톡 프로필 바꿔도 눈에 안 띄게…'조용히 업데이트' 기능 추가",
+   "desc": "[지디넷코리아]앞으로 카카오톡에서 프로필 사진이나 배경화면을 바꿀 때 변경 소식을 친구들에게 알리지 않도록 설정할 수 있다. 프로필을 자유롭게 꾸미면서도 자신의 일상이나 변화가 다른 사람에게 노출되는 것을 원하지 않…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 18:19",
+   "url": "https://zdnet.co.kr/view/?no=20261216175411"
+  },
+  {
+   "id": "55db6b0e2bf4",
+   "cat": "IT",
+   "tags": [],
+   "title": "코난테크놀로지, 창립 27년 만에 각자대표 체제 전환",
+   "desc": "[지디넷코리아]코난테크놀로지가 창립 27년 만에 처음으로 각자대표 체제를 도입한다. 공동 창업자인 김영섬 대표이사 회장과 양승현 대표이사 사장이 각각 미래 전략 수립과 경영 총괄을 맡아 역할을 분담한다.코난테크놀로지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 18:12",
+   "url": "https://zdnet.co.kr/view/?no=20261216174237"
+  },
+  {
+   "id": "3c7dd4c36859",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "크리니티, KOSA ‘2026 올해의 회원상’ 동반성장 부문 협회장상 수상",
+   "desc": "[지디넷코리아]AI-SaaS 메일협업·메일보안 전문기업 크리니티(대표 유병선)가 한국인공지능·소프트웨어산업협회(이하 KOSA)가 주최한 ‘2026 KOSA 회원 송년의 밤’에서 ‘2026 올해의 회원상’ 동반성장 부…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 18:11",
+   "url": "https://zdnet.co.kr/view/?no=20261216181122"
+  },
   {
    "id": "5c286d69a7a4",
    "cat": "공시",
@@ -425,6 +493,16 @@
    "url": "https://www.hankyung.com/article/2026121646181"
   },
   {
+   "id": "20e51a562e72",
+   "cat": "IT",
+   "tags": [],
+   "title": "알아서 단골 미용실 예약…네이버 AI비서 '버드' 출시",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 17:36",
+   "url": "https://www.hankyung.com/article/2026121645551"
+  },
+  {
    "id": "681a21479ec2",
    "cat": "업무",
    "tags": [
@@ -491,6 +569,16 @@
    "url": "https://www.hankyung.com/article/2026121645776"
   },
   {
+   "id": "1dc7e1b1858a",
+   "cat": "IT",
+   "tags": [],
+   "title": "배경훈 \"모두의 AI에 피클 연동 검토\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 17:35",
+   "url": "https://www.hankyung.com/article/2026121645521"
+  },
+  {
    "id": "da7b42fe9bf9",
    "cat": "업무",
    "tags": [
@@ -553,6 +641,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-16 17:33",
    "url": "https://www.hankyung.com/article/2026121645461"
+  },
+  {
+   "id": "885a9b04b228",
+   "cat": "IT",
+   "tags": [],
+   "title": "상장 미루고 임상중단까지…위기의 바이오",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 17:33",
+   "url": "https://www.hankyung.com/article/2026121644841"
   },
   {
    "id": "92a478107fb2",
@@ -799,6 +897,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 17:24",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000439"
+  },
+  {
+   "id": "e0d5d9eeae98",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"차는 두고 가라고?\" 빵 터졌다…'모두의 AI' 황당한 세차법 [이슈+]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 17:24",
+   "url": "https://www.hankyung.com/article/202612164266g"
   },
   {
    "id": "85e5f88dbaaa",
@@ -1335,6 +1443,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 17:03",
    "url": "https://zdnet.co.kr/view/?no=20261216170308"
+  },
+  {
+   "id": "aed622ffcb89",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 ‘관세 25%·현지 증설’ 압박에 삼성·SK 반도체 셈법 ‘복잡’ - 인사이트코리아",
+   "desc": "美 ‘관세 25%·현지 증설’ 압박에 삼성·SK 반도체 셈법 ‘복잡’ 인사이트코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 17:02",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBid0JKYnNNakRoNmY1ZUNrUHZQSVl0a1Y3bUxaWTZLMXFtRHFuSEU4M3VxQkdtdXRBY2dCSU84cXlNb3g2VmJqMXNYTDRfQUF5a3ZoQVpFT1VMMWltVkFpZTBWR2NrZEVySWlyelQwMmlYYknSAXdBVV95cUxNT0x6eWdLSUUzYjEtTE85UFdEX3NCU3BuTm5objZpLURJb1dMV3B6OHZkZzJ4cjU4MlVkWHZMWXdINUdxRTFkbS1uaWlZT0lEaDU5cEtfWm82WEFCX092NDJRUC16VXZmYS1SN2daYVhqdmtvcTloRQ?oc=5"
   },
   {
    "id": "fe89f6e0831f",
