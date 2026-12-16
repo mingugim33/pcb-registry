@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16 21:00",
+ "updated": "2026-12-16 21:15",
  "count": 4000,
  "items": [
+  {
+   "id": "6d39eaa6af61",
+   "cat": "경제",
+   "tags": [],
+   "title": "소비층 230만명 떠났지만 이건 '불티'…확 달라진 와인 지도 [현장+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 21:00",
+   "url": "https://www.hankyung.com/article/202612163761g"
+  },
+  {
+   "id": "e465aefcaa99",
+   "cat": "국제",
+   "tags": [],
+   "title": "기적의 비만약 마운자로의 배신…실제 감량 효과는 '반토막'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 20:58",
+   "url": "https://www.hankyung.com/article/2026121648197"
+  },
+  {
+   "id": "d1952ef8fc12",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황 '불륜 스캔들' 후폭풍…뉴욕주도 엔비디아 조사 착수",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 20:56",
+   "url": "https://www.hankyung.com/article/2026121648517"
+  },
   {
    "id": "7a2718f4b222",
    "cat": "IT",
@@ -31,6 +63,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 20:44",
    "url": "https://zdnet.co.kr/view/?no=20261216094712"
+  },
+  {
+   "id": "95349244d0bc",
+   "cat": "경제",
+   "tags": [],
+   "title": "TSMC,텍사스 삼성공장 옆에 30조원투자…삼성에 남은 \"5년의 승부\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 20:26",
+   "url": "https://www.hankyung.com/article/202612164842i"
   },
   {
    "id": "ddd53b165fc0",
@@ -42720,48 +42762,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 18:05",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbnY3emFjcXM3aTNmVVlPSnA4cUdQbFVNdTF2NDdJYUl1T0pGOGZJUjVBRWQzSmdXRmxrMVRRN2xsRGlWMlpMQVh4ZnNQdlBub1ZXdThoVWNPQQ?oc=5"
-  },
-  {
-   "id": "38d0d019e999",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[단독] 현대차그룹, 협력사 대미관세 보전…\"車산업 생태계 뿌리 지켜야\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 18:05",
-   "url": "https://www.hankyung.com/article/2026121026821"
-  },
-  {
-   "id": "a4fccec41558",
-   "cat": "경제",
-   "tags": [],
-   "title": "슈퍼엘니뇨, 방산업계엔 되레 기회?",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 18:04",
-   "url": "https://www.hankyung.com/article/2026121026811"
-  },
-  {
-   "id": "b477aa350355",
-   "cat": "경제",
-   "tags": [],
-   "title": "[단독] HD현대, 페루에 2조 규모 국산 잠수함 수출 '초읽기'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 18:03",
-   "url": "https://www.hankyung.com/article/2026121026801"
-  },
-  {
-   "id": "4a32777457a7",
-   "cat": "IT",
-   "tags": [],
-   "title": "크로아티아관광청 한국, ‘씨네 앤 가스트로’서 영화 촬영 인센티브·식문화 소개",
-   "desc": "[지디넷코리아]크로아티아관광청 한국지사가 지난 9일 서울 아난티 앳 강남에서 국내 영화·방송 관계자를 초청해 '크로아티아 씨네 앤 가스트로'를 열고 영화 촬영 인센티브 제도와 식문화를 소개했다.10일 크로아티아관광청…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 18:01",
-   "url": "https://zdnet.co.kr/view/?no=20261210180132"
   }
  ]
 }
