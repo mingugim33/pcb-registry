@@ -1,7 +1,261 @@
 {
  "month": "2026-12",
- "count": 10023,
+ "count": 10082,
  "items": [
+  {
+   "id": "b69420527898",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)롯데관광개발 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801923"
+  },
+  {
+   "id": "8800f55d5629",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 팔씨름하듯…트럼프·시진핑 악수",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 17:58",
+   "url": "https://www.hankyung.com/article/2026121646521"
+  },
+  {
+   "id": "1ba32ed71d0a",
+   "cat": "업무",
+   "tags": [],
+   "title": "금값·은값 다 떨어지는데…전 세계 돈 몰리는 '자산 피난처'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 17:57",
+   "url": "https://www.hankyung.com/article/2026121646021"
+  },
+  {
+   "id": "01be8f5612b9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)금양그린파워 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901917"
+  },
+  {
+   "id": "b36cac167d7a",
+   "cat": "국제",
+   "tags": [],
+   "title": "中 목소리만 들리는 美中 정상회담… '각자도생'으로 마무리한 G20 [워싱턴나우+]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 17:55",
+   "url": "https://www.hankyung.com/article/202612164441i"
+  },
+  {
+   "id": "2412b5139cc8",
+   "cat": "국제",
+   "tags": [],
+   "title": "'킹달러'가 돌아왔다…달러인덱스 21개월來 최고",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 17:54",
+   "url": "https://www.hankyung.com/article/2026121646501"
+  },
+  {
+   "id": "e797becae790",
+   "cat": "IT",
+   "tags": [],
+   "title": "스마일게이트 '카제나', 결식 우려 아동에 기부 캠페인",
+   "desc": "[지디넷코리아]스마일게이트가 게임 이용자들과 함께 국내 결식 우려 아동을 지원하기 위한 기부금을 마련했다. 기부금은 전국 지역아동센터를 이용하는 아동들의 식사 지원과 식생활 교육에 사용한다.스마일게이트는 슈퍼크리에이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 17:50",
+   "url": "https://zdnet.co.kr/view/?no=20261216163931"
+  },
+  {
+   "id": "8965c9a02ddf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엠투엔 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901926"
+  },
+  {
+   "id": "bd68acdd6fe5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - 기타시장안내 (주가 미달에 따른 상장폐지 우려 관련 안내)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901899"
+  },
+  {
+   "id": "a1e8bdf3185e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)파크시스템스 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000451"
+  },
+  {
+   "id": "eacb35319c1b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에쎈테크 - 기타시장안내 (주가 미달에 따른 상장폐지 우려 관련 안내)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901847"
+  },
+  {
+   "id": "30d9f0ea4205",
+   "cat": "경제",
+   "tags": [],
+   "title": "은퇴 못하는 아빠, 취업 못하는 아들…뒤바뀐 출근길 풍경",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:46",
+   "url": "https://www.hankyung.com/article/2026121645901"
+  },
+  {
+   "id": "0c1ee83c5235",
+   "cat": "업무",
+   "tags": [],
+   "title": "DB하이텍, 신사동 부지 취득 주체 펀드로 변경",
+   "desc": "DB하이텍이 서울 강남구 신사동 부지의 직접 매입 대신 부동산펀드를 통한 투자 방식으로 전환한다.DB하이텍은 16일 이사회를 열고 지난달 18일 결의한 신사동 부지 취득 주체를 회사에서 부동산 집합투자기구로 변경했다…",
+   "src": "디일렉",
+   "date": "2026-12-16 17:45",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66943"
+  },
+  {
+   "id": "6ab1c25ed046",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD현대마린솔루션 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801891"
+  },
+  {
+   "id": "c7525635739b",
+   "cat": "IT",
+   "tags": [],
+   "title": "방미통위, 내년 1월 SK스토아 최대주주 변경 재심사",
+   "desc": "[지디넷코리아]라포랩스의 SK스토아 인수를 위한 최다액출자자 변경승인 심사가 내년 1월 다시 이뤄진다.방송미디어통신위원회는 16일 전체회의를 열고 SK스토아 최다액출자자 변경승인 심사 기본계획을 의결했다.라포랩스는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 17:44",
+   "url": "https://zdnet.co.kr/view/?no=20261216174439"
+  },
+  {
+   "id": "0e0014e2f71f",
+   "cat": "경제",
+   "tags": [],
+   "title": "노인은 은퇴포기, 청년은 구직포기",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:43",
+   "url": "https://www.hankyung.com/article/2026121646531"
+  },
+  {
+   "id": "7876aedebf24",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD현대마린솔루션 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801876"
+  },
+  {
+   "id": "740c211979d6",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"실패해도 돼\" 7년 시행착오, 혁신 마중물 됐다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:41",
+   "url": "https://www.hankyung.com/article/2026121645511"
+  },
+  {
+   "id": "34a3ba2bf050",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EL토닉, AI 시공간 빅데이터 고속 연산 기술로 국가 신기술 지정",
+   "desc": "[지디넷코리아]디토닉이 자체 개발한 '시공간 빅데이터 고속 연산을 위한 시공간 탐색 및 궤적 압축·충돌 판별 기술'로 산업통상부 국가기술표준원의 신기술(NET, New Excellent Technology) 지정을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 17:39",
+   "url": "https://zdnet.co.kr/view/?no=20261216173932"
+  },
+  {
+   "id": "19504497da6b",
+   "cat": "IT",
+   "tags": [],
+   "title": "방미통위, SKB 데이터센터·해저케이블 사업 분할 허가",
+   "desc": "[지디넷코리아]SK브로드밴드가 데이터센터와 해저케이블 사업을 분리하는 법인분할에 대해 정부의 조건부 허가를 받았다. 분할 이후 콘텐츠와 설비에 약 8700억원을 추가 투자하고, 재무구조 악화나 투자재원 부족에 대비해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 17:39",
+   "url": "https://zdnet.co.kr/view/?no=20261216173826"
+  },
+  {
+   "id": "1b04f8ad4af7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - 최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901851"
+  },
+  {
+   "id": "599dd4f2bb2e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901845"
+  },
+  {
+   "id": "d42dc7f0c07c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피엔티엠에스 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901892"
+  },
   {
    "id": "809ecc2ae2b7",
    "cat": "업무",
@@ -27,6 +281,38 @@
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xcnhlVURYR2Z4NFJ6eXlqdFcwNVZVTWlpU1lxcDhxaGtpRk82NUh3S1hjMmxXMXVtODhQVUdpY3lXQUhV?oc=5"
   },
   {
+   "id": "af27c97a2f1a",
+   "cat": "IT",
+   "tags": [],
+   "title": "액토즈소프트 '라테일', 마녀의 밤 겨울 1차 업데이트",
+   "desc": "[지디넷코리아]액토즈소프트가 '라테일'에 마녀 다프네와의 결전을 다룬 신규 시나리오와 던전을 선보인다. 이용자가 최신 콘텐츠를 즐길 수 있도록 캐릭터 성장 지원 범위도 확대했다.액토즈소프트는 액션 RPG 라테일에 '…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 17:35",
+   "url": "https://zdnet.co.kr/view/?no=20261216163700"
+  },
+  {
+   "id": "af4f1bf1d485",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"범용 D램 가격, 2028년 12% 하락할 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:35",
+   "url": "https://www.hankyung.com/article/2026121645531"
+  },
+  {
+   "id": "48a82abf2d6f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)티와이홀딩스 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 17:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801885"
+  },
+  {
    "id": "da7b42fe9bf9",
    "cat": "업무",
    "tags": [
@@ -37,6 +323,100 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 17:34",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fNHBPYzFYczVqSTBKNTJFblJiNVRObGtPd2pEdjlXUFdRZFlTc2JLWVVQd0NFTmo5bUdhWkd2ZWVYdi1QNmN2Qm5UTUh1c1BRbkNfSkJR?oc=5"
+  },
+  {
+   "id": "696f101294b5",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황, 공식활동 재개…내년 CES 무대 오른다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:34",
+   "url": "https://www.hankyung.com/article/2026121645541"
+  },
+  {
+   "id": "2f1035964dc5",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] iM뱅크- KEIT 주거래은행 협약",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:34",
+   "url": "https://www.hankyung.com/article/2026121645421"
+  },
+  {
+   "id": "da8749408bc4",
+   "cat": "경제",
+   "tags": [],
+   "title": "저축銀 주식투자 규제 완화…'빅5' 투자 한도 2배로 늘려",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:33",
+   "url": "https://www.hankyung.com/article/2026121645441"
+  },
+  {
+   "id": "4d66f37429f8",
+   "cat": "경제",
+   "tags": [],
+   "title": "부실기업 글로벌 금융위기 이후 최다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:33",
+   "url": "https://www.hankyung.com/article/2026121645461"
+  },
+  {
+   "id": "92a478107fb2",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "국표원, 수열원 히트펌프 국가표준(KS) 제정 추진",
+   "desc": "[지디넷코리아]산업통상부 국가기술표준원은 1000 냉동톤(RT) 이하 대용량 수열원 히트펌프 한국산업표준(KS) 제정을 추진한다고 16일 밝혔다.‘수열원 히트펌프 유닛’ 표준안은 17일부터 60일간 예고 고시를 통해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 17:32",
+   "url": "https://zdnet.co.kr/view/?no=20261216173243"
+  },
+  {
+   "id": "b22dfe70f9f5",
+   "cat": "경제",
+   "tags": [],
+   "title": "송치영 \"노동 제도 불균형 심각…소상공인도 정책 참여해야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:32",
+   "url": "https://www.hankyung.com/article/2026121644811"
+  },
+  {
+   "id": "4b911bbb1db8",
+   "cat": "경제",
+   "tags": [],
+   "title": "신한은행도 희망퇴직 시행",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:32",
+   "url": "https://www.hankyung.com/article/2026121645411"
+  },
+  {
+   "id": "2e72d5922286",
+   "cat": "경제",
+   "tags": [],
+   "title": "중외제약, 국내 첫 무인 실험실 사업 진출",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:32",
+   "url": "https://www.hankyung.com/article/2026121644801"
+  },
+  {
+   "id": "dad4899397da",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"韓, 디지털자산 제도화 서둘러야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:32",
+   "url": "https://www.hankyung.com/article/2026121645481"
   },
   {
    "id": "bd416d906a71",
@@ -51,6 +431,36 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50d1dBRUIwQVp4d0ZFQlRoQkx4dnBBODdwYzJpbmIxY0s4NXZfNnBTZWdDeXBBU0pjcVl5b0FwQS1weEVVSlA5TFZTYi1nZmM2YnpxZm9obVJVZDRvM1NSVjFzaWdJbEs5Sl9ZRG1IanhuQTZJc244?oc=5"
   },
   {
+   "id": "1634f76a1143",
+   "cat": "경제",
+   "tags": [],
+   "title": "프로포폴 투여 年 12회·月 3회 제한",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:31",
+   "url": "https://www.hankyung.com/article/2026121644831"
+  },
+  {
+   "id": "b14fed266d24",
+   "cat": "경제",
+   "tags": [],
+   "title": "다이소에 없는 '1만원 밥솥'…이마트, 초저가 시장 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:31",
+   "url": "https://www.hankyung.com/article/2026121645611"
+  },
+  {
+   "id": "32a69d8915ba",
+   "cat": "경제",
+   "tags": [],
+   "title": "바이오 거점 5곳 선정해 R&D 예산 집중 지원한다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:31",
+   "url": "https://www.hankyung.com/article/2026121644821"
+  },
+  {
    "id": "40750384543a",
    "cat": "공시",
    "tags": [
@@ -61,6 +471,46 @@
    "src": "DART 공시",
    "date": "2026-12-16 17:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901889"
+  },
+  {
+   "id": "78a9e6f5cfe4",
+   "cat": "일반",
+   "tags": [],
+   "title": "“농사짓기도 바쁜데 행정은 쉽게”…농업e지가 바꾼 농촌의 일상",
+   "desc": "#. 경기 이천에서 9300평 규모 시설하우스를 운영하는 김지연씨는 농지정보를 확인할 때마다 지도와 농업경영체 등록확인서를 대조해야 했다. '농업e지'를 이용하면서 5~10분씩 걸리던 작업이 1분 남짓으로 줄었다.…",
+   "src": "전자신문",
+   "date": "2026-12-16 17:30",
+   "url": "https://www.etnews.com/20261216000388"
+  },
+  {
+   "id": "5f62e44a9888",
+   "cat": "경제",
+   "tags": [],
+   "title": "따뜻한 12월…비수기 잊은 러닝화",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:30",
+   "url": "https://www.hankyung.com/article/2026121645621"
+  },
+  {
+   "id": "40d30a7926c2",
+   "cat": "경제",
+   "tags": [],
+   "title": "장례식장 육개장에 꽂힌 급식 명가들",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:30",
+   "url": "https://www.hankyung.com/article/2026121645631"
+  },
+  {
+   "id": "c922af24b168",
+   "cat": "경제",
+   "tags": [],
+   "title": "우아한형제들, 내년부터…'배민'으로 사명 바꾼다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:30",
+   "url": "https://www.hankyung.com/article/2026121645591"
   },
   {
    "id": "d361ebc3a687",
@@ -75,6 +525,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261216163419"
   },
   {
+   "id": "7224200c8401",
+   "cat": "증권",
+   "tags": [],
+   "title": "70년 '영업이익 룰' 바뀐다…IFRS18 도입땐 멀쩡한 기업도 적자",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:28",
+   "url": "https://www.hankyung.com/article/2026121645241"
+  },
+  {
    "id": "df60f3ab684f",
    "cat": "공시",
    "tags": [
@@ -85,6 +545,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 17:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801831"
+  },
+  {
+   "id": "98f224ffc68c",
+   "cat": "증권",
+   "tags": [],
+   "title": "지주사 영업이익서, 계열사 순익 빠진다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:26",
+   "url": "https://www.hankyung.com/article/2026121645231"
   },
   {
    "id": "75e7f1f87734",
@@ -133,6 +603,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000439"
   },
   {
+   "id": "85e5f88dbaaa",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"부모와 연 끊으라니\"…10대 딸에 AI가 건넨 말에 구글 美서 피소",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 17:22",
+   "url": "https://www.hankyung.com/article/2026121641957"
+  },
+  {
    "id": "4477d4b6e849",
    "cat": "IT",
    "tags": [],
@@ -153,6 +633,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 17:21",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000429"
+  },
+  {
+   "id": "3712e2324c6c",
+   "cat": "증권",
+   "tags": [],
+   "title": "'소비 한파' 덮친 백화점·의류주… 증권가가 꼽은 반등 시점은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:21",
+   "url": "https://www.hankyung.com/article/202612163635i"
   },
   {
    "id": "c42ebd60ae89",
@@ -223,6 +713,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901817"
   },
   {
+   "id": "837169ebb988",
+   "cat": "IT",
+   "tags": [],
+   "title": "25시간 걸리던 해킹 13분 만에…AI 때문에 취약점 뚫린다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 17:17",
+   "url": "https://www.hankyung.com/article/202612164296i"
+  },
+  {
    "id": "c0ed1c04427d",
    "cat": "공시",
    "tags": [
@@ -255,6 +755,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 17:15",
    "url": "https://zdnet.co.kr/view/?no=20261216171532"
+  },
+  {
+   "id": "99739acc8650",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "에어랑가, ART 개정을 통한 미국 관세 협상 추진 - IDNFinancials",
+   "desc": "에어랑가, ART 개정을 통한 미국 관세 협상 추진 IDNFinancials",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 17:15",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOUTBqbm5GdzJ3c3lxUnY1bXpiMVY3OHZCdnVDdkRlcHF2UUhsNGFGZmRWeWxGOU9nUmkzLUFHSDVtU0JWRFdCaXdjRjdKNUR6eUg0OHBTb1lSY3dINmdQZjFETk1kMGZhNDJjRldTc3lGeDhGd3NzTWg1aW9WZnVBVDVYeWR3M2JwaGZMeUpoQWRDMHcyWHJHM3ozZzB2ZmNCV3dSYlNnUEM3dzFrZklTTWdOaUtVcXU1MndzNjNTMXgzS3M4U01zVkRkNVoxeDhmVVZLTUJLRTZnRTQ0VTZXbjdSMjZBMmQ5NlVUSUU2QkxpZFVJZEZ1bzBldUxQTl9pWktlTXV5ZUxkb3J4QWhzM2FkTjk4M0hZRHdJYzc3bUVxb09acHY0UEZnTDA2dk85?oc=5"
   },
   {
    "id": "dba13f833fa2",
@@ -369,6 +881,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801731"
   },
   {
+   "id": "00cd58fe29de",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"망해도 책임 안 묻는다\" 했더니…7년 만에 1조원대 '잭팟'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:11",
+   "url": "https://www.hankyung.com/article/202612164393i"
+  },
+  {
    "id": "68bb9d287a20",
    "cat": "공시",
    "tags": [
@@ -413,6 +935,36 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 17:08",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzaWhDNnVmY2owQTBoR3lUWFphZEtyNTZyQnh6VTItUWJzNkl2OVBpbGNyTDZiV2RCMVRpdXgxeG9LY3NoeWxiWVY2Z1gyaEQ0WjRScGRPVHN4QlJkTGRNLVIySDk1NFl4ckdScGdrb0JkQW9H?oc=5"
+  },
+  {
+   "id": "b178698d7c05",
+   "cat": "경제",
+   "tags": [],
+   "title": "38년 날아온 'OZ'의 마지막 비행…아시아나, 역사 속으로 [영상]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:06",
+   "url": "https://www.hankyung.com/article/202612163867g"
+  },
+  {
+   "id": "743fb847b298",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 우려에 더해진 'R의 공포'…이번주 마지막 고비 될까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:06",
+   "url": "https://www.hankyung.com/article/202612164100i"
+  },
+  {
+   "id": "f2c8134267fd",
+   "cat": "국제",
+   "tags": [],
+   "title": "송미령 농식품부 장관 \"2030년 K푸드 미국 수출 30억달러 달성\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 17:05",
+   "url": "https://www.hankyung.com/article/202612164397i"
   },
   {
    "id": "4a2253694aff",
@@ -517,6 +1069,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261216170045"
   },
   {
+   "id": "4c4dc9916bae",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아, 오라클에 157억달러 금융 지원?…커지는 'AI 순환금융' 논란 [김주완의 글로벌머니 X파일]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 17:00",
+   "url": "https://www.hankyung.com/article/202612163697i"
+  },
+  {
    "id": "ab10ce58af21",
    "cat": "업무",
    "tags": [
@@ -527,6 +1089,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 16:58",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPamNhUW5DLW04N0FoN1ZQUjBDY0hsWUc1ZlRMT0FkZFIzQjRkUUI4a1YxdUJnb0RZWDk2Sm93VDVpM2dkaXpjemUzY1VIYWRHbmlINU9PakdrQWdtUzZtV2gtZW82V0tBLVR3dzBvWlBMbnl4VGNBMXpsMlRzazlodA?oc=5"
+  },
+  {
+   "id": "67e7446b7741",
+   "cat": "경제",
+   "tags": [],
+   "title": "한은 지방 이전에 반기 든 신현송 \"경제·금융 중심지에 있어야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 16:58",
+   "url": "https://www.hankyung.com/article/202612164372i"
   },
   {
    "id": "a6cad5e4e89f",
@@ -559,6 +1131,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261216165300"
   },
   {
+   "id": "0b7011bb7759",
+   "cat": "일반",
+   "tags": [],
+   "title": "삼성바이오서 이직하며 기밀 유출한 전 직원, 2심서 형량 늘어…'국가핵심기술 유출'도 인정",
+   "desc": "삼성바이오로직스에서 롯데바이오로직스로 이직한 전 직원이 항소심에서 국가핵심기술 유출 혐의까지 유죄를 선고받았다. 재판부는 이 직원이 퇴사 직전 빼낸 영업비밀 57건 가운데 8건을 국가핵심기술로 인정했다. 인천지법 형…",
+   "src": "전자신문",
+   "date": "2026-12-16 16:53",
+   "url": "https://www.etnews.com/20261216000398"
+  },
+  {
+   "id": "578d2c1675d7",
+   "cat": "경제",
+   "tags": [],
+   "title": "힘도 승차감도 잡았다…볼보 플래그십 SUV 'XC90'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 16:53",
+   "url": "https://www.hankyung.com/article/202612164285i"
+  },
+  {
    "id": "cc2ed1156cb3",
    "cat": "IT",
    "tags": [],
@@ -577,6 +1169,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-16 16:52",
    "url": "https://www.hankyung.com/article/202612164242H"
+  },
+  {
+   "id": "42be7e0cb193",
+   "cat": "경제",
+   "tags": [],
+   "title": "SFA넥셀 새 수장에 김성현 전 LG화학 전무…\"신사업 속도\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 16:51",
+   "url": "https://www.hankyung.com/article/202612164346i"
   },
   {
    "id": "ce384d2f329c",
@@ -757,6 +1359,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 16:37",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801555"
+  },
+  {
+   "id": "11eeb3aba8f5",
+   "cat": "증권",
+   "tags": [],
+   "title": "치열해진 'AI 비서' 경쟁…인프라·결제주 웃고, 플랫폼·여행주 흔들렸다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 16:37",
+   "url": "https://www.hankyung.com/article/202612163990i"
   },
   {
    "id": "86b400100997",
@@ -3425,6 +4037,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 11:46",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JT2ktWXlxY2prbUNWRE9XR3RFbHF1eTJjS0U0THJqelVqTXg5TG9HSkVTWlJLc3FZa1FkVVZnbDZSck1oaDVjdWdhaUtDZnVEWmtIVXBqTEw?oc=5"
+  },
+  {
+   "id": "edbc389c0de2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "靑 “한미 관세, 15% 틀 안에서 협의…핵잠 협상 내년 초 재개 기대” - 중앙일보",
+   "desc": "靑 “한미 관세, 15% 틀 안에서 협의…핵잠 협상 내년 초 재개 기대” 중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 11:46",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJd0l3QlB1WWFfZ0p0OGJyekZVYWUxNVM5REZHdjFFNXZITUhZNU5CNjFXNU0tSVhRX3puUTB6YXZ5bDF0aGctTDNJblZkSU1aTjg2T0F3?oc=5"
   },
   {
    "id": "49eb38488e53",
