@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 02:01",
+ "updated": "2026-12-17 02:15",
  "count": 4000,
  "items": [
   {
@@ -420,7 +420,7 @@
    "id": "b571facf6434",
    "cat": "국제",
    "tags": [],
-   "title": "\"러트닉, 삼성 지분 15% 요구…격분한 李 대통령, 방미 취소 경고도\"",
+   "title": "\"러트닉, 삼성 지분 15% 요구…李대통령 격분, 방미 취소 경고도\"",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-16 20:01",
@@ -926,7 +926,7 @@
    "id": "142955696bb4",
    "cat": "국제",
    "tags": [],
-   "title": "자문 1건에 1.3억弗…골드만 '잭팟'",
+   "title": "M&A 자문 1건에 1.3억弗 받은 골드만",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-16 18:12",
@@ -1050,7 +1050,7 @@
    "id": "d970a0b653fc",
    "cat": "업무",
    "tags": [],
-   "title": "\"中에 더 수출 용의\"…트럼프, 반도체 통제 완화하나",
+   "title": "트럼프 \"中에 더 많은 반도체 수출할 의향 있다\"",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-16 18:02",
@@ -2200,7 +2200,7 @@
    "id": "49a4bef7a088",
    "cat": "사회",
    "tags": [],
-   "title": "\"경기도가 흔들리면 韓 경제도 흔들릴 것\"",
+   "title": "남종섭 의장 \"경기도가 흔들리면 韓 경제도 흔들릴 것\"",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-16 17:19",
@@ -2210,7 +2210,7 @@
    "id": "bd96d489f31a",
    "cat": "사회",
    "tags": [],
-   "title": "[포토] 일찍 찾아온 산타할아버지",
+   "title": "[포토] 일찍 찾아온 산타 할아버지",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-16 17:18",
@@ -7768,6 +7768,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 08:50",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFb3pQMUkyVDlBX2tPQVdJSHhKMkI0WDZsR01OcHNHUzA2amt2WlA2djZwZXZKcmlYX242VlVubkNVaUk1WmZBWDlfSlZxVHlLWDB5VDQ3WUlsUE45?oc=5"
+  },
+  {
+   "id": "10037d35ee42",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "브라질·캐나다·멕시코, 미국 관세 압박에 공동 대응 - 데일리바이트",
+   "desc": "브라질·캐나다·멕시코, 미국 관세 압박에 공동 대응 데일리바이트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 08:50",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZkZwSjlNQTNDTU9QTUhUYm5RSW9ENHRhZy0wc3VqV1c5ZVlXTS04ak1wRTJVNWloY1JDRVpfR3NlaE4wdTg1NWtrT1NxNWx3ZEtCRUVaU1FOOXhac2N2dVlPUTh1VXNoVWVCZGVOczR6VkFoT2FFamQ1MjhfQmxHaUd3RGhpVUxuWDNPQmNFemNKTUlYLXMtbQ?oc=5"
   },
   {
    "id": "15ba13b88907",
@@ -42742,16 +42754,6 @@
    "src": "DART 공시",
    "date": "2026-12-10 18:44",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000784"
-  },
-  {
-   "id": "4cfbfe6de8f4",
-   "cat": "IT",
-   "tags": [],
-   "title": "우리그린사이언스, 헴프 발효소재 특허 출원…\"항산화·항염 기능 높여\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-10 18:37",
-   "url": "https://www.hankyung.com/article/202612102877i"
   }
  ]
 }
