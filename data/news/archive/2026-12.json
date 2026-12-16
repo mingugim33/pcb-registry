@@ -1,7 +1,37 @@
 {
  "month": "2026-12",
- "count": 10276,
+ "count": 10283,
  "items": [
+  {
+   "id": "5dc89fd8e9f5",
+   "cat": "업무",
+   "tags": [],
+   "title": "테스, 플라스마 건식세정장비 내년 본격 양산",
+   "desc": "[지디넷코리아]반도체 전공정 장비업체 테스가 플라스마 기반 건식 세정장비 '스피카(SPICA)'를 내년부터 본격 양산한다고 17일 밝혔다. 국내 주요 반도체 고객 품질평가를 마쳤다. 스피카는 리모트 플라스마(Remo…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261216152343"
+  },
+  {
+   "id": "e4551cd78d81",
+   "cat": "경제",
+   "tags": [],
+   "title": "중국 올해 철강 생산 8년 만의 최저…수익 내는 제철소 10% 불과",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 07:51",
+   "url": "https://www.hankyung.com/article/202612175142i"
+  },
+  {
+   "id": "0681fcb4d302",
+   "cat": "경제",
+   "tags": [],
+   "title": "퇴사해도 빈자리 안 채운다…노동시장 덮친 AI발 '조용한 고용 충격'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 07:48",
+   "url": "https://www.hankyung.com/article/2026121751397"
+  },
   {
    "id": "2456983b9ce1",
    "cat": "공시",
@@ -35,6 +65,16 @@
    "url": "https://www.hankyung.com/article/2026121751506"
   },
   {
+   "id": "0b09006fefb9",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"내 재산 다 준다\" 썼는데…타자로 친 유언장에 무효",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 07:30",
+   "url": "https://www.hankyung.com/article/202612164371i"
+  },
+  {
    "id": "d86674b43026",
    "cat": "증권",
    "tags": [],
@@ -43,6 +83,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-17 07:25",
    "url": "https://www.hankyung.com/article/2026121751406"
+  },
+  {
+   "id": "ad2b44723dc8",
+   "cat": "IT",
+   "tags": [],
+   "title": "'약값 10억' 부담 확 낮춘다…'생체 내 CAR-T' 개발 열풍",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 07:15",
+   "url": "https://www.hankyung.com/article/202612163033i"
   },
   {
    "id": "f27a2468179c",
@@ -103,6 +153,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-17 07:00",
    "url": "https://www.hankyung.com/article/2026121646041"
+  },
+  {
+   "id": "ad6586199068",
+   "cat": "경제",
+   "tags": [],
+   "title": "사계절 내내 뛰는 한국인…\"12월엔 산타런\" 불티나게 팔렸다 [트렌드+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 07:00",
+   "url": "https://www.hankyung.com/article/202612163682g"
   },
   {
    "id": "03a9dbc2f341",
@@ -193,6 +253,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 06:00",
    "url": "https://www.hankyung.com/article/202612099986i"
+  },
+  {
+   "id": "590c27fb4c86",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[직썰 2026 결산] 관세·중국차 파고 넘은 K자동차…수출 호조 속 내수 경고등 - 직썰",
+   "desc": "[직썰 2026 결산] 관세·중국차 파고 넘은 K자동차…수출 호조 속 내수 경고등 직썰",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85Q3kxczMtNHlLa0F3QTBHVVlHOWpxTFdGVlYtbEFTMVZ1eVh6MTdOek4tdGtQeUhEVHBGTlhyZHp1Y1dCbWJLZkZvT1pTVWh5ejNwc0dsREk5OXBhY2VGVTdoeHhCZlly0gFsQVVfeXFMT1NWS21XVWd4ZGJRdjlXdk1Ga0JWNlRFSDJqN1RUVElGSFUxNWFkc0hCXzlsRlgxdWVvc25LM3dRNGdTZmtRdjN6dzF3RGpPeXdvdUhCOUJJb3BSOXlvOFZlS0lnZ2g5dG15cklL?oc=5"
   },
   {
    "id": "e9c78b43ca32",
