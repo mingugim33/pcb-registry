@@ -133,7 +133,7 @@ pre.pic{background:var(--card);border-radius:10px;padding:14px;font-size:13px;li
 <h2 style="margin-top:18px">무료 챗봇 (NVIDIA)</h2>
 <p class="note">Cloudflare Worker 주소를 넣으면 NVIDIA 무료 API로 챗봇이 동작해요. API 키는 Worker에만 있고 이 사이트에는 저장되지 않아요.</p>
 <label for="nvw" class="note">Worker 주소</label>
-<input id="nvw" type="url" autocomplete="off" placeholder="https://pcb-ai.○○○.workers.dev">
+<input id="nvw" type="url" autocomplete="off" placeholder="https://pcb-ai.mingugim33.workers.dev (기본값)">
 <label for="nvm" class="note" style="display:block;margin-top:10px">NVIDIA 모델</label>
 <select id="nvm" style="font:16px inherit;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;width:100%"><option value="nvidia/nemotron-3.5-super-vl-120b-a12b">Nemotron 3.5 Super (추천, 균형)</option><option value="nvidia/nemotron-3.5-lightning-30b-a3b">Nemotron 3.5 Lightning (가장 빠름)</option><option value="nvidia/nemotron-3-ultra-550b-a55b">Nemotron 3 Ultra (가장 정확, 느림)</option></select>
 <label for="eng" class="note" style="display:block;margin-top:10px">챗봇 엔진</label>
@@ -338,7 +338,8 @@ function lesson(n){
 
 const ak=()=>{try{return localStorage.getItem("antKey")||""}catch(e){return ""}};
 const mdl=()=>{try{return localStorage.getItem("antModel")||"claude-sonnet-5-5"}catch(e){return "claude-sonnet-5-5"}};
-const nvw=()=>{try{return localStorage.getItem("nvWorker")||""}catch(e){return ""}};
+const NV_DEFAULT="https://pcb-ai.mingugim33.workers.dev";
+const nvw=()=>{try{return localStorage.getItem("nvWorker")||NV_DEFAULT}catch(e){return NV_DEFAULT}};
 const nvm=()=>{try{return localStorage.getItem("nvModel")||"nvidia/nemotron-3.5-super-vl-120b-a12b"}catch(e){return "nvidia/nemotron-3.5-super-vl-120b-a12b"}};
 const engPref=()=>{try{return localStorage.getItem("chatEngine")||"auto"}catch(e){return "auto"}};
 const engine=()=>{const p=engPref();if(p==="nvidia")return nvw()?"nvidia":"";if(p==="claude")return ak()?"claude":"";return nvw()?"nvidia":ak()?"claude":"";};
