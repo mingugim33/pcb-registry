@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-16 13:45",
+ "updated": "2026-12-16 14:00",
  "count": 4000,
  "items": [
+  {
+   "id": "070cea378eb0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 14:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000182"
+  },
+  {
+   "id": "e105a923cb54",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
+   "desc": "SK하이닉스가 대만 TSMC와 네덜란드 ASML이 주도하는 차세대 고개구수(High-NA) 극자외선(EUV) 노광용 대형 포토마스크 개발 컨소시엄에 합류했다.16일 SK하이닉스는 대형 포토마스크 개발 컨소시엄(Lar…",
+   "src": "디일렉",
+   "date": "2026-12-16 13:57",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66902"
+  },
+  {
+   "id": "5aec37bd6465",
+   "cat": "IT",
+   "tags": [],
+   "title": "IPTV 시청 데이터로 빛난 엣지티비·드라맥스",
+   "desc": "[지디넷코리아]한국IPTV방송협회가 '데이터로 연결하고, AI로 진화하는 IPTV'를 주제로 기념식과 컨퍼런스를 열고 유료방송 산업 발전 성과를 조명했다. IPTV 3사 시청, VOD 데이터를 바탕으로 선정한 올해의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:54",
+   "url": "https://zdnet.co.kr/view/?no=20261216122054"
+  },
+  {
+   "id": "0b9fc0b81c1a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에스엠국일 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000191"
+  },
+  {
+   "id": "f100e68bed75",
+   "cat": "IT",
+   "tags": [],
+   "title": "李대통령 \"IPTV, AI 기반 지능형 플랫폼으로 전환해야\"",
+   "desc": "[지디넷코리아]이재명 대통령이 IPTV 산업의 지속 가능한 성장을 위해 차별화된 콘텐츠 경쟁력 확보와 AI 기반 플랫폼 전환을 강조했다. 국내 미디어 기업의 글로벌 경쟁력을 높이기 위해 낡은 규제를 개선하고 기술개발…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:46",
+   "url": "https://zdnet.co.kr/view/?no=20261216115806"
+  },
   {
    "id": "6a24f3562c50",
    "cat": "업무",
@@ -47,6 +101,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 13:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000174"
+  },
+  {
+   "id": "6e66eab5d540",
+   "cat": "업무",
+   "tags": [],
+   "title": "아이폰20, 색상만 바뀌나…4세대 연속 비슷한 디자인",
+   "desc": "[지디넷코리아]2028년 봄 출시가 예상되는 아이폰20 일반 모델이 색상을 제외하면 기존 모델과 디자인 차이가 거의 없을 것이라는 전망이 나왔다.IT매체 맥루머스와 폰아레나 등 외신은 15일(현지시간) IT 팁스터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:37",
+   "url": "https://zdnet.co.kr/view/?no=20261216125830"
   },
   {
    "id": "dc52e8013321",
@@ -414,6 +478,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-16 12:31",
    "url": "https://www.hankyung.com/article/202612162912H"
+  },
+  {
+   "id": "c2deddab75da",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[기획-메르코스코프] ② 美·멕시코 관세협상 불발…멕시코, 3국 공동 대응으로 맞불 - 국제통상신문",
+   "desc": "[기획-메르코스코프] ② 美·멕시코 관세협상 불발…멕시코, 3국 공동 대응으로 맞불 국제통상신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 12:20",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QU0ZaZWZKZk1hWHJUYXlGclRXYzNwbk5BejUxWks1SXpjMjBXTUFZR3RieG5JNlBmdnUycnE3Mnpmbkk2RDZyODJkZVZZSkxfNTVxNk5XYjUyNlF6TTMzS21UYWlQVWRh?oc=5"
   },
   {
    "id": "8cb9960158ef",
@@ -819,8 +895,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "포스코·현대제철 美 열연강판 상계관세, 예비판정 1.10%·0.66%… 직전 재심 최종 3.68%·1.28%보다 낮아져 - www.newscenterkorea.com",
-   "desc": "포스코·현대제철 美 열연강판 상계관세, 예비판정 1.10%·0.66%… 직전 재심 최종 3.68%·1.28%보다 낮아져 www.newscenterkorea.com",
+   "title": "포스코·현대제철 美 열연강판 상계관세, 예비판정 1.10%·0.66%… 직전 재심 최종 3.68%·1.28%보다 낮아져 - https://www.newscenterkorea.com/",
+   "desc": "포스코·현대제철 美 열연강판 상계관세, 예비판정 1.10%·0.66%… 직전 재심 최종 3.68%·1.28%보다 낮아져 https://www.newscenterkorea.com/",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 11:10",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81dlBDeGR1ZWFtckhhZUNwanlqRXBjRl9kSWdEU0JQWHNBT0RreVByRW56Z3VuN3pXMnN3RXY2R1QtRVdCTi12RE9PeVRVT1pXSm92Y05MWXI5Z1JEOVdSVjZqUGc4TkJMWlR3TzAwY1J6UQ?oc=5"
@@ -3081,6 +3157,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 07:34",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000001"
+  },
+  {
+   "id": "5b18096d2196",
+   "cat": "국제",
+   "tags": [],
+   "title": "다카이치, 시진핑에 먼저 악수 청하고도 G20 연설서 핵심광물 수출 제한 지적 - 위키트리",
+   "desc": "다카이치, 시진핑에 먼저 악수 청하고도 G20 연설서 핵심광물 수출 제한 지적 위키트리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 07:31",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BWjNuWTFKeTNBVk9TM0sxNTF2T19nYmJiZmRwSm1PU2JuVnJTbW5aRUZpcV9PcklGOXQ2NXZzNEtzcUVTa1ltMXpaRXVFMUs2NjdWTWRn?oc=5"
   },
   {
    "id": "973af16abfb1",
@@ -42765,97 +42851,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-10 11:09",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlNkJmY2QxazltM28ybE1waUhPa0Q0OXgwV0hLTTg4R2hnWXVCdGt3TGU4cnJQNDBXZFp4UlNJN1hTcjJrNzNmVWxnaFVkc0ZqSFEwWGYxa0ZyZ9IBWEFVX3lxTE5xNmdHQWhQc1ZLdWxpN1hWMHN4NjZxNnBtYXpWcXhqM21iWVBBZ3p4OS1RaUJabE1BMXV0RTNNMzFvYklXeVVMalpWUnVweDV4cm5TV0xPbWs?oc=5"
-  },
-  {
-   "id": "95a8e3279d38",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "“韓 관세 15% 유지되겠지만…대미 통상 전략 다시 짜야” - 이데일리",
-   "desc": "“韓 관세 15% 유지되겠지만…대미 통상 전략 다시 짜야” 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 11:08",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGZJVzc0cHBhVnFWS1oyT2g1OVJPaTc4S3JVWkhhZFRDMFY1VjRBNGRRbDEzemNsM3ZpT0VLa1hGZWpvajh5RWx0djlZNzV4S0t0dnpyaXR2ckotMnBoalRRV0pLd2Fqalh4OUNoTVN3a2RKNlkxSWItZWNnNVhXXw?oc=5"
-  },
-  {
-   "id": "072d5f8e3498",
-   "cat": "IT",
-   "tags": [],
-   "title": "유아이패스, 이혜영 신임 한국지사장 선임…AI 자동화 사업 확대",
-   "desc": "[지디넷코리아]유아이패스가 국내 인공지능(AI) 자동화 사업 확대를 위해 이혜영 신임 한국지사장을 선임했다.유아이패스는 이혜영 지사장을 중심으로 국내 고객 및 파트너와 협력을 강화하고 AI를 실험 단계에서 기업 핵심…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 11:06",
-   "url": "https://zdnet.co.kr/view/?no=20261210110621"
-  },
-  {
-   "id": "19bbed7a6e5e",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "엔비디아, 복귀한 젠슨 황 연봉 1달러로…타이완 수출규제 위반 벌금 경고 - 뉴스웍스",
-   "desc": "엔비디아, 복귀한 젠슨 황 연봉 1달러로…타이완 수출규제 위반 벌금 경고 뉴스웍스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 11:06",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WN2Q4UzFTcWF2N3Y5OTFXd2l1MDk4ejlHaVAtUVlKaFk3SHJMQjZQQkVTZXFDTU91clZaNXduVmZreWpNUUo5WngyRXBlbmVJZEJVbTRNOUY3MHRpYWhCU3VNSC1ockgzc2F0dXdpMNIBc0FVX3lxTE1jRnF0cFNFNzRwVFlPTGlRTUVIQUtUOG92ZzNVcmtkaWVfaEdvZkZWM0VBZ04yaXRqTnJ3dWdibGNnSFNyeVVRaW9fTGNIbXJYSERJblVuNzljU1hwdlVWZWx1aG5NVEcyd0lKNTRVam5XS00?oc=5"
-  },
-  {
-   "id": "0e240f380cf4",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "티맥스티베로, 컴볼트와 데이터 백업·복구 기술 협력…글로벌 시장 공략",
-   "desc": "[지디넷코리아]티맥스티베로가 글로벌 데이터 보호 전문기업 컴볼트와 손잡고 기업용 데이터 백업·복구 사업 확대에 나선다.양사 데이터베이스(DB)와 데이터 보호 기술을 결합해 기업 사이버 위협 대응 역량을 높이고 국내외…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 11:05",
-   "url": "https://zdnet.co.kr/view/?no=20261210110536"
-  },
-  {
-   "id": "3691c0637255",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\" - 씬짜오베트남",
-   "desc": "베트남 총리 \"미국과 무역협상 마무리…조만간 결과 발표\" 씬짜오베트남",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 11:03",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tMEItM1RqYXRSZjBxX2FNalBmeWJGSFozT0NtM293M0tYM1ZMQW0zd1N4YUR0TWphOHBUZXJGTVZtZlFrR3lFaQ?oc=5"
-  },
-  {
-   "id": "2558c369e4c4",
-   "cat": "IT",
-   "tags": [],
-   "title": "지쿠, ‘올바른 주차 캠페인’ 대한민국 디지털 광고 대상 금상",
-   "desc": "[지디넷코리아]공유 모빌리티 플랫폼 지쿠가 올바른 주차 문화를 확산하기 위해 제작한 광고 캠페인으로 국내 디지털 광고 시상식에서 수상했다.지쿠는 ‘2026 대한민국 디지털 광고 대상(KODAF 2026)’에서 올바른…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 10:59",
-   "url": "https://zdnet.co.kr/view/?no=20261210104506"
-  },
-  {
-   "id": "58f8b1ddeab4",
-   "cat": "IT",
-   "tags": [],
-   "title": "레고, 영화 '듄' 거대 모래벌레 '샤이 훌루드' 1월 출시...21만 9900원",
-   "desc": "[지디넷코리아]레고그룹이 영화 '듄: 파트 3' 개봉을 앞두고 사막 행성 아라키스에 서식하는 거대 모래벌레를 레고 브릭으로 구현한 신제품을 선보인다.레고그룹은 영화 '듄' 시리즈의 상징적인 생명체인 모래벌레 샤이 훌…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 10:59",
-   "url": "https://zdnet.co.kr/view/?no=20261210105100"
-  },
-  {
-   "id": "ac24c84e3d61",
-   "cat": "업무",
-   "tags": [
-    "신소재"
-   ],
-   "title": "딥엑스, 'CES 2027'서 피지컬 AI 상용화 성과· 2나노 차세대 칩 공개",
-   "desc": "[지디넷코리아]초저전력 인공지능(AI) 반도체 기업 딥엑스가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 ‘CES 2027’에 참가해 글로벌 상용화 성과와 차세대 2nm(나노미터, 10억분의…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 10:58",
-   "url": "https://zdnet.co.kr/view/?no=20261210093204"
   }
  ]
 }

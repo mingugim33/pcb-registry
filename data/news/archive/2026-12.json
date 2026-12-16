@@ -1,7 +1,61 @@
 {
  "month": "2026-12",
- "count": 9736,
+ "count": 9744,
  "items": [
+  {
+   "id": "070cea378eb0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 14:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000182"
+  },
+  {
+   "id": "e105a923cb54",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
+   "desc": "SK하이닉스가 대만 TSMC와 네덜란드 ASML이 주도하는 차세대 고개구수(High-NA) 극자외선(EUV) 노광용 대형 포토마스크 개발 컨소시엄에 합류했다.16일 SK하이닉스는 대형 포토마스크 개발 컨소시엄(Lar…",
+   "src": "디일렉",
+   "date": "2026-12-16 13:57",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66902"
+  },
+  {
+   "id": "5aec37bd6465",
+   "cat": "IT",
+   "tags": [],
+   "title": "IPTV 시청 데이터로 빛난 엣지티비·드라맥스",
+   "desc": "[지디넷코리아]한국IPTV방송협회가 '데이터로 연결하고, AI로 진화하는 IPTV'를 주제로 기념식과 컨퍼런스를 열고 유료방송 산업 발전 성과를 조명했다. IPTV 3사 시청, VOD 데이터를 바탕으로 선정한 올해의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:54",
+   "url": "https://zdnet.co.kr/view/?no=20261216122054"
+  },
+  {
+   "id": "0b9fc0b81c1a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에스엠국일 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000191"
+  },
+  {
+   "id": "f100e68bed75",
+   "cat": "IT",
+   "tags": [],
+   "title": "李대통령 \"IPTV, AI 기반 지능형 플랫폼으로 전환해야\"",
+   "desc": "[지디넷코리아]이재명 대통령이 IPTV 산업의 지속 가능한 성장을 위해 차별화된 콘텐츠 경쟁력 확보와 AI 기반 플랫폼 전환을 강조했다. 국내 미디어 기업의 글로벌 경쟁력을 높이기 위해 낡은 규제를 개선하고 기술개발…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:46",
+   "url": "https://zdnet.co.kr/view/?no=20261216115806"
+  },
   {
    "id": "6a24f3562c50",
    "cat": "업무",
@@ -47,6 +101,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 13:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000174"
+  },
+  {
+   "id": "6e66eab5d540",
+   "cat": "업무",
+   "tags": [],
+   "title": "아이폰20, 색상만 바뀌나…4세대 연속 비슷한 디자인",
+   "desc": "[지디넷코리아]2028년 봄 출시가 예상되는 아이폰20 일반 모델이 색상을 제외하면 기존 모델과 디자인 차이가 거의 없을 것이라는 전망이 나왔다.IT매체 맥루머스와 폰아레나 등 외신은 15일(현지시간) IT 팁스터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 13:37",
+   "url": "https://zdnet.co.kr/view/?no=20261216125830"
   },
   {
    "id": "dc52e8013321",
@@ -414,6 +478,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-16 12:31",
    "url": "https://www.hankyung.com/article/202612162912H"
+  },
+  {
+   "id": "c2deddab75da",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[기획-메르코스코프] ② 美·멕시코 관세협상 불발…멕시코, 3국 공동 대응으로 맞불 - 국제통상신문",
+   "desc": "[기획-메르코스코프] ② 美·멕시코 관세협상 불발…멕시코, 3국 공동 대응으로 맞불 국제통상신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 12:20",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QU0ZaZWZKZk1hWHJUYXlGclRXYzNwbk5BejUxWks1SXpjMjBXTUFZR3RieG5JNlBmdnUycnE3Mnpmbkk2RDZyODJkZVZZSkxfNTVxNk5XYjUyNlF6TTMzS21UYWlQVWRh?oc=5"
   },
   {
    "id": "8cb9960158ef",
@@ -3084,6 +3160,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 07:34",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000001"
+  },
+  {
+   "id": "5b18096d2196",
+   "cat": "국제",
+   "tags": [],
+   "title": "다카이치, 시진핑에 먼저 악수 청하고도 G20 연설서 핵심광물 수출 제한 지적 - 위키트리",
+   "desc": "다카이치, 시진핑에 먼저 악수 청하고도 G20 연설서 핵심광물 수출 제한 지적 위키트리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 07:31",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BWjNuWTFKeTNBVk9TM0sxNTF2T19nYmJiZmRwSm1PU2JuVnJTbW5aRUZpcV9PcklGOXQ2NXZzNEtzcUVTa1ltMXpaRXVFMUs2NjdWTWRn?oc=5"
   },
   {
    "id": "973af16abfb1",
