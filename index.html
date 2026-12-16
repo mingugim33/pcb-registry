@@ -130,6 +130,14 @@ pre.pic{background:var(--card);border-radius:10px;padding:14px;font-size:13px;li
 <label for="tok" class="note">GitHub 토큰 (pcb-registry-notes 저장소 Contents 읽기·쓰기)</label>
 <input id="tok" type="password" autocomplete="off" placeholder="github_pat_로 시작하는 값">
 <p class="note" id="setMsg"></p>
+<h2 style="margin-top:18px">무료 챗봇 (NVIDIA)</h2>
+<p class="note">Cloudflare Worker 주소를 넣으면 NVIDIA 무료 API로 챗봇이 동작해요. API 키는 Worker에만 있고 이 사이트에는 저장되지 않아요.</p>
+<label for="nvw" class="note">Worker 주소</label>
+<input id="nvw" type="url" autocomplete="off" placeholder="https://pcb-ai.○○○.workers.dev">
+<label for="nvm" class="note" style="display:block;margin-top:10px">NVIDIA 모델</label>
+<select id="nvm" style="font:16px inherit;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;width:100%"><option value="nvidia/nemotron-3-super-120b-a12b">Nemotron 3 Super (추천, 균형)</option><option value="nvidia/nemotron-3.5-lightning-30b-a3b">Nemotron 3.5 Lightning (가장 빠름)</option><option value="nvidia/nemotron-3-ultra-550b-a55b">Nemotron 3 Ultra (가장 정확, 느림)</option></select>
+<label for="eng" class="note" style="display:block;margin-top:10px">챗봇 엔진</label>
+<select id="eng" style="font:16px inherit;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;width:100%"><option value="auto">자동 (Worker 주소가 있으면 NVIDIA)</option><option value="nvidia">NVIDIA 무료</option><option value="claude">Claude API</option></select>
 <h2 style="margin-top:18px">Claude 챗봇</h2>
 <p class="note">Anthropic API 키를 넣은 기기에서만 챗봇이 동작해요. 키는 이 기기 브라우저에만 저장되고, 사용한 만큼 API 요금이 나가요.</p>
 <label for="ak" class="note">Anthropic API 키</label>
@@ -270,7 +278,7 @@ async function saveNote(id,patch){
   saving=false;
 }
 function openSettings(){
-  const dlg=document.getElementById("set");document.getElementById("tok").value=tok();document.getElementById("ak").value=ak();document.getElementById("mdl").value=mdl();document.getElementById("akMsg").textContent="";dlg.hidden=false;document.getElementById("tok").focus();
+  const dlg=document.getElementById("set");document.getElementById("tok").value=tok();document.getElementById("ak").value=ak();document.getElementById("mdl").value=mdl();document.getElementById("nvw").value=nvw();document.getElementById("nvm").value=nvm();document.getElementById("eng").value=engPref();document.getElementById("akMsg").textContent="";dlg.hidden=false;document.getElementById("tok").focus();
 }
 
 const CUR=["PCB가 뭘까","FPCB는 왜 휘어질까","경성·연성·경연성(RFPCB) 차이","층(레이어)이 많다는 건 무슨 뜻","비아(Via): 층과 층을 잇는 엘리베이터","동박과 회로 패턴","디스플레이 안에서 FPCB가 하는 일","커넥터와 B2B","FCCL","폴리이미드(PI) 필름","커버레이와 PSR","스티프너","금도금(ENIG)은 왜 할까","ACF와 본딩","EMI 차폐 필름","수동부품(MLCC, 저항)과 SMT 실장","DDI와 PMIC","노광·현상·에칭","드릴과 레이저 가공","적층(라미네이션)","수율이란","대표 불량(단선, 단락, 들뜸)","신뢰성 시험(굴곡, 고온고습)","4M 변경점 관리","AOI와 전기검사","PCB 단가는 어떻게 정해질까","취수(Array)와 원장","원자재 연동제(금·구리)","리드타임","멀티 소싱","NRE·금형비","북투빌(Book-to-Bill)","재고와 결품","세계 PCB 시장은 얼마나 클까","나라별 PCB 강자","FPCB 대표 업체들","소재 업체들(FCCL·동박·PI)","폴더블폰이 FPCB를 바꾼 방법","AI 서버가 PCB 업계를 흔드는 이유","PCB 공급 부족은 왜 생길까"];
@@ -330,6 +338,13 @@ function lesson(n){
 
 const ak=()=>{try{return localStorage.getItem("antKey")||""}catch(e){return ""}};
 const mdl=()=>{try{return localStorage.getItem("antModel")||"claude-sonnet-5-5"}catch(e){return "claude-sonnet-5-5"}};
+const nvw=()=>{try{return localStorage.getItem("nvWorker")||""}catch(e){return ""}};
+const nvm=()=>{try{return localStorage.getItem("nvModel")||"nvidia/nemotron-3-super-120b-a12b"}catch(e){return "nvidia/nemotron-3-super-120b-a12b"}};
+const engPref=()=>{try{return localStorage.getItem("chatEngine")||"auto"}catch(e){return "auto"}};
+const engine=()=>{const p=engPref();if(p==="nvidia")return nvw()?"nvidia":"";if(p==="claude")return ak()?"claude":"";return nvw()?"nvidia":ak()?"claude":"";};
+const NVNAME={"nvidia/nemotron-3-super-120b-a12b":"Nemotron 3 Super","nvidia/nemotron-3.5-lightning-30b-a3b":"Nemotron 3.5 Lightning","nvidia/nemotron-3-ultra-550b-a55b":"Nemotron 3 Ultra"};
+const engLabel=()=>engine()==="nvidia"?`NVIDIA ${NVNAME[nvm()]||nvm()} (무료)`:`Claude ${mdl()}`;
+const stripThink=t=>String(t).replace(/<think>[\s\S]*?<\/think>\s*/g,"").replace(/^\s*<think>[\s\S]*$/,"");
 const C={hist:[],busy:false,memo:false};
 const ALIAS={bh:["BH","비에이치","BHflex"],interflex:["인터플렉스"],ypelec:["영풍전자"],zdt:["젠딩","진딩","ZDT","Zhen Ding","臻鼎"],mektron:["메크트론","멕트론","Mektron","NOK"],fujikura:["후지쿠라"],career:["캐리어","Career"],flexium:["플렉시움","Flexium"],dsbj:["둥산","동산정밀","DSBJ","MFLEX","Dongshan"],newflex:["뉴프렉스","뉴플렉스"],sumitomo:["스미토모","Sumitomo"],taiflex:["타이플렉스","Taiflex"],pim:["PI첨단소재","PIAM"],sknexilis:["SK넥실리스","넥실리스"],lotteem:["롯데에너지머티리얼즈","롯데EM","일진머티리얼즈"],arisawa:["아리사와"],kaneka:["가네카","카네카"],unimicron:["유니마이크론","Unimicron"],compeq:["컴펙","Compeq"],tripod:["트라이포드","Tripod"],shennan:["선난","Shennan","SCC"],kinwong:["킨웡","Kinwong"],victory:["빅토리자이언트","Victory Giant","VGT"],semco:["삼성전기","SEMCO"],lginnotek:["LG이노텍","엘지이노텍"],daeduck:["대덕전자","대덕"],koreacircuit:["코리아써키트"],isu:["이수페타시스","이수"],ttm:["TTM"],ats:["AT&S","ATS"],ibiden:["이비덴","Ibiden"],meiko:["메이코","Meiko"],nanyapcb:["난야","Nan Ya","NPC"],shengyi:["성이","셩이","Shengyi"],kingboard:["킹보드","Kingboard"],doosan:["두산","전자BG"]};
 function pickContext(q){
@@ -375,13 +390,13 @@ function md(t){
 }
 const SUGG=["비에이치 최근 실적이랑 리스크 알려줘","FPCB 업체들 국가별로 정리해줘","PCB 공급 부족이 우리 조달에 주는 영향은?","ACF가 뭔지 쉽게 설명해줘","구리 가격이 FPCB 단가에 미치는 영향은?"];
 function chatView(){
-  const has=!!ak();
+  const has=!!engine();
   app.innerHTML=`<section class="band"><div class="wrap" style="max-width:900px">${nav("q")}
-  <h1>공시함 챗봇</h1><p class="lede">업체 프로필, 브리핑, 상식을 근거로 Claude가 답해요.</p>
-  ${has?`<div class="opt"><span>모델: ${esc(mdl())}</span>${tok()?`<label><input type="checkbox" id="useMemo" ${C.memo?"checked":""}> 내 메모도 참고</label>`:""}<button id="clr" style="min-height:32px">대화 지우기</button></div>
+  <h1>공시함 챗봇</h1><p class="lede">업체 프로필, 브리핑, 상식을 근거로 AI가 답해요.</p>
+  ${has?`<div class="opt"><span>엔진: ${esc(engLabel())}</span>${tok()?`<label><input type="checkbox" id="useMemo" ${C.memo?"checked":""}> 내 메모도 참고</label>`:""}<button id="clr" style="min-height:32px">대화 지우기</button></div>
   <div class="chat" id="log">${C.hist.length?"":`<div class="sugg">${SUGG.map(q=>`<button data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>`}${C.hist.map(m=>m.role==="user"?`<div class="msg u">${esc(m.content)}</div>`:`<div class="msg a">${md(m.content)}</div>`).join("")}</div>
   <form class="ask" id="askf"><textarea id="q" placeholder="예) 젠딩이랑 비에이치 비교해줘" aria-label="질문"></textarea><button type="submit" aria-pressed="true" ${C.busy?"disabled":""}>보내기</button></form>`
-  :`<div class="empty" style="margin-top:16px"><b>결제 없이 쓰는 챗봇은 claude.ai에 있어요.</b> 같은 업체·브리핑·상식 데이터로, 내 Claude 구독 사용량으로 답해요. (claude.ai 로그인 필요)<div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btnlink" href="https://claude.ai/artifact/NHVYBojkGxijnuqpgjJ9cd" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none">공시함 챗봇 열기 ↗</a><button id="openSet">API 키로 여기서 쓰기</button></div></div>`}
+  :`<div class="empty" style="margin-top:16px"><b>결제 없이 쓰는 챗봇은 claude.ai에 있어요.</b> 같은 업체·브리핑·상식 데이터로, 내 Claude 구독 사용량으로 답해요. (claude.ai 로그인 필요)<div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btnlink" href="https://claude.ai/artifact/NHVYBojkGxijnuqpgjJ9cd" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none">공시함 챗봇 열기 ↗</a><button id="openSet">무료 NVIDIA·API 키로 여기서 쓰기</button></div></div>`}
   </div></section>`;
   if(!has){document.getElementById("openSet").addEventListener("click",openSettings);return;}
   const f=document.getElementById("askf"),qa=document.getElementById("q");
@@ -400,6 +415,7 @@ async function send(q){
   const ctx=pickContext(q);
   const msgs=C.hist.slice(-12).map((m,i,arr)=>i===arr.length-1?{role:"user",content:`<data>\n${ctx}\n</data>\n\n질문: ${m.content}`}:{role:m.role,content:m.content});
   let text="";
+  if(engine()==="nvidia")return sendNV(msgs,box);
   try{
     const r=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"x-api-key":ak(),"anthropic-version":"2023-06-01","content-type":"application/json","anthropic-dangerous-direct-browser-access":"true"},body:JSON.stringify({model:mdl(),max_tokens:2000,system:SYS,messages:msgs,stream:true})});
     if(!r.ok){let m="";try{m=(await r.json()).error?.message||""}catch(e){}throw new Error(r.status+" "+m);}
@@ -415,6 +431,26 @@ async function send(q){
     const m=String(e.message||e);
     const hint=/401|authentication|invalid x-api-key/i.test(m)?"API 키가 맞는지 ⚙ 설정에서 확인해주세요.":/429|rate/i.test(m)?"요청이 많아요. 잠시 후 다시 물어봐 주세요.":/credit|billing|402/i.test(m)?"API 크레딧(잔액)을 확인해주세요.":"잠시 후 다시 시도해주세요.";
     C.hist.push({role:"assistant",content:(text?text+"\n\n":"")+"답변 중 문제가 생겼어요. "+hint+" ("+m.slice(0,120)+")"});
+  }
+  C.busy=false;if(location.hash==="#chat")chatView();
+}
+async function sendNV(msgs,box){
+  let text="";
+  try{
+    const r=await fetch(nvw(),{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({model:nvm(),system:SYS,messages:msgs})});
+    if(!r.ok){let m="";try{m=(await r.json()).error?.message||""}catch(e){}throw new Error(r.status+" "+m);}
+    const rd=r.body.getReader(),dec=new TextDecoder();let buf="";
+    for(;;){const {done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});
+      let i;while((i=buf.indexOf("\n"))>=0){const ln=buf.slice(0,i).trim();buf=buf.slice(i+1);
+        if(!ln.startsWith("data:"))continue;const d=ln.slice(5).trim();if(d==="[DONE]")continue;let ev;try{ev=JSON.parse(d);}catch(e){continue;}
+        if(ev.error)throw new Error(ev.error.message||"stream error");
+        const c=ev.choices?.[0]?.delta?.content;if(c){text+=c;const v=stripThink(text);box.innerHTML=v?md(v):"생각 중…";}}
+      box.scrollIntoView({block:"end"});}
+    C.hist.push({role:"assistant",content:stripThink(text)||"(빈 답변)"});
+  }catch(e){
+    const m=String(e.message||e);
+    const hint=/Failed to fetch|NetworkError|Load failed/i.test(m)?"Worker 주소가 맞는지 ⚙ 설정에서 확인해주세요.":/401|403/i.test(m)?"Worker의 NVIDIA 키나 허용 사이트 설정을 확인해주세요.":/429|rate/i.test(m)?"무료 사용량 한도에 걸렸어요. 잠시 후 다시 물어봐 주세요.":"잠시 후 다시 시도해주세요.";
+    C.hist.push({role:"assistant",content:(text?stripThink(text)+"\n\n":"")+"답변 중 문제가 생겼어요. "+hint+" ("+m.slice(0,120)+")"});
   }
   C.busy=false;if(location.hash==="#chat")chatView();
 }
@@ -502,8 +538,10 @@ document.getElementById("gear").addEventListener("click",openSettings);
 document.getElementById("setClose").addEventListener("click",()=>{document.getElementById("set").hidden=true;});
 document.getElementById("setSave").addEventListener("click",async()=>{
   const kv=document.getElementById("ak").value.trim(),mv=document.getElementById("mdl").value;
-  try{kv?localStorage.setItem("antKey",kv):localStorage.removeItem("antKey");localStorage.setItem("antModel",mv);}catch(e){}
-  document.getElementById("akMsg").textContent=kv?"챗봇 설정을 저장했어요.":"API 키가 없어서 챗봇은 꺼져 있어요.";
+  const wv=document.getElementById("nvw").value.trim(),nm=document.getElementById("nvm").value,ev=document.getElementById("eng").value;
+  try{kv?localStorage.setItem("antKey",kv):localStorage.removeItem("antKey");localStorage.setItem("antModel",mv);
+    /^https:\/\//.test(wv)?localStorage.setItem("nvWorker",wv):localStorage.removeItem("nvWorker");localStorage.setItem("nvModel",nm);localStorage.setItem("chatEngine",ev);}catch(e){}
+  document.getElementById("akMsg").textContent=engine()?`챗봇 설정을 저장했어요. 엔진: ${engLabel()}`:"Worker 주소나 API 키가 없어서 챗봇은 꺼져 있어요.";
   if(location.hash==="#chat")chatView();
   const v=document.getElementById("tok").value.trim();
   try{v?localStorage.setItem("ghToken",v):localStorage.removeItem("ghToken");}catch(e){}
