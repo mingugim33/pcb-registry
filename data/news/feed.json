@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-16 09:30",
+ "updated": "2026-12-16 09:45",
  "count": 4000,
  "items": [
+  {
+   "id": "331ab718907a",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 중국 수출 통제 논란 재점화···25억 달러 규모 AI 칩 밀수 의혹에 주가 3.5% 하락 - Benzinga",
+   "desc": "엔비디아 중국 수출 통제 논란 재점화···25억 달러 규모 AI 칩 밀수 의혹에 주가 3.5% 하락 Benzinga",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 09:33",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNeGhwQU9zYUZYZDVzUjVRdmJfZWNEUXY0bWFjcm1XWFJxWXVCUjFWcHpVZThfcS02Q2JiQTJLSHI0RDMtYjFLVk1pclRhemZWdWh6WVdHMm5lT2pUeGNmSVpnXzJ1bzFJRlNIX1BNM2tVV05JNnhhNDg0Y3ViZ1c2Q2ZpbkRrVUd0aGdxVi1xRDA0MHpnQllaeC1LSi1OZUVWMzJsU3laWWhhdVpIU21qQ1hGY0NUV0Y0bXRkSlpqMmR0MnNfNlAyNkZhSjBSb0RyQVhsX0hjTDlLZ1lKblBaZzJ2TGZtNTN2RGl0VlY1bDQ0b3V3OHdKVUtiNDNwZVJGWnI2SllzRVA0U2FkdHJwMDhvRVF2V2dzQUpSTTBZVFM1RnRHeEhWSlBDMk5kZXBWa3pBbmVQamQ0VVNrWDkwMnAzbw?oc=5"
+  },
   {
    "id": "dd95d8fb6649",
    "cat": "IT",
@@ -27,6 +39,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVaWM5SjFZRmpzMTFFSHlfblp5WkRoVmM3MHRuNVVHSTctWEVmem9Sa0dfbUZ6dXRQeGxxVFVaNjJQR1JGRlV4U3ZqQ0ZscjNpekFwS0RyaHltYXlCZ3VjV3JESnYwQQ?oc=5"
   },
   {
+   "id": "fe42d8f603c8",
+   "cat": "일반",
+   "tags": [],
+   "title": "업비트 “비트코인 암호 해독 사실상 불가능…양자컴퓨터도 역부족”",
+   "desc": "인공지능(AI)과 양자컴퓨터 기술 발전으로 비트코인 보안에 대한 우려가 커지고 있지만 현재 기술로는 비트코인 암호체계를 무력화하기 사실상 불가능하다는 분석이 나왔다. 최신 고성능 그래픽처리장치(GPU) 100만대를…",
+   "src": "전자신문",
+   "date": "2026-12-16 09:22",
+   "url": "https://www.etnews.com/20261216000062"
+  },
+  {
    "id": "dea511d9ea73",
    "cat": "증권",
    "tags": [],
@@ -45,6 +67,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 09:20",
    "url": "https://zdnet.co.kr/view/?no=20261216092024"
+  },
+  {
+   "id": "f408d7aa55b2",
+   "cat": "일반",
+   "tags": [],
+   "title": "노인 돌보는 도심 유치원…“출생아 줄자 요양시설로 간판 바꿔달아”",
+   "desc": "저출산 현상이 심화하고 고령층 비중이 커지는 중국에서 문을 닫거나 운영난을 겪는 도심 유치원들이 노인 요양시설로 변신하고 있다. 12일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)는 중국 각지에서 어린이집과 유치…",
+   "src": "전자신문",
+   "date": "2026-12-16 09:20",
+   "url": "https://www.etnews.com/20261215000225"
   },
   {
    "id": "31409f83d786",
@@ -79,6 +111,28 @@
    "url": "https://www.hankyung.com/article/202612151186g"
   },
   {
+   "id": "de5803c2b94b",
+   "cat": "IT",
+   "tags": [],
+   "title": "[글로벌 현장을 가다]365개 호텔방이 바이오 거래 무대로 변신… 런던 '제프리스글로벌헬스케어콘퍼런스' 현장을 가다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 09:12",
+   "url": "https://www.hankyung.com/article/202611309133i"
+  },
+  {
+   "id": "be8b59a366f3",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 증시 하락에 코스피 5000선 깨져…2.53% 하락 4883.31 개장",
+   "desc": "미국 증시가 약세를 보이며 국내 증시도 하락 출발했다. 전날 가까스로 5000선을 지켰던 코스피는 4800선으로 떨어졌다. 16일 한국거래소에 따르면 이날 코스피는 2.53%(126.73P) 하락한 4883.31에…",
+   "src": "전자신문",
+   "date": "2026-12-16 09:11",
+   "url": "https://www.etnews.com/20261216000043"
+  },
+  {
    "id": "f29ebab354ee",
    "cat": "IT",
    "tags": [],
@@ -109,6 +163,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 09:09",
    "url": "https://zdnet.co.kr/view/?no=20261216090837"
+  },
+  {
+   "id": "21e9e3583a27",
+   "cat": "IT",
+   "tags": [],
+   "title": "[COVER STORY ⑥ COMPANY]멥스젠, 균질한 인체모사칩 생성 장비 개발 “폐·신장 칩으로 약물 반응 예측”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 09:09",
+   "url": "https://www.hankyung.com/article/202611308715i"
   },
   {
    "id": "989ed99220d0",
@@ -215,6 +279,16 @@
    "url": "https://www.hankyung.com/article/202612162593g"
   },
   {
+   "id": "6a94ac17489e",
+   "cat": "IT",
+   "tags": [],
+   "title": "동아제약, 에코바디스 ESG 평가 '실버' 획득…평가 기업 중 상위 15%",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 08:59",
+   "url": "https://www.hankyung.com/article/202612162686i"
+  },
+  {
    "id": "f4c60103b3c3",
    "cat": "IT",
    "tags": [],
@@ -275,6 +349,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261216083544"
   },
   {
+   "id": "b20bf2109a92",
+   "cat": "IT",
+   "tags": [],
+   "title": "휴온스, 고농도 인공눈물 내년 3월 출시…네얼과 5년 공급 계약",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 08:56",
+   "url": "https://www.hankyung.com/article/202612162662i"
+  },
+  {
    "id": "bd1383edff98",
    "cat": "IT",
    "tags": [],
@@ -325,6 +409,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-16 08:52",
    "url": "https://www.hankyung.com/article/202612162619i"
+  },
+  {
+   "id": "f136aca66930",
+   "cat": "IT",
+   "tags": [],
+   "title": "큐리언트, '모카시클립·트로델비' 병용 임상 첫 투약…ADC 항암 효과 높인다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-16 08:52",
+   "url": "https://www.hankyung.com/article/202612162605i"
   },
   {
    "id": "6caa0afc5887",
@@ -42697,106 +42791,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 07:00",
    "url": "https://www.hankyung.com/article/202612099740i"
-  },
-  {
-   "id": "6e0764a826dc",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "연일 급등하는 지주사株…'주가누르기 방지법' 속 트로이 목마는?",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-10 07:00",
-   "url": "https://www.hankyung.com/article/202612099357i"
-  },
-  {
-   "id": "f5df9c11632e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "관세 50% 위 '1%p 싸움'⋯현대제철·세아제강이 따로 소송 낸 이유 - 아이뉴스24",
-   "desc": "관세 50% 위 '1%p 싸움'⋯현대제철·세아제강이 따로 소송 낸 이유 아이뉴스24",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkaWRFeXRCTzdvWkZ6LUdpOGdEQmpkWF9vRGtuYzJkWWp1cElVR3lfVnlrdFJhYmpxN3Zjeld1dXczcWtFeVVob1NGSQ?oc=5"
-  },
-  {
-   "id": "aa5d1cb902e8",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"한국보다 50만원 싸다고?\"…요즘 뜨는 '일본 특산품'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 07:00",
-   "url": "https://www.hankyung.com/article/2026120900681"
-  },
-  {
-   "id": "ed02bc545621",
-   "cat": "경제",
-   "tags": [],
-   "title": "[단독] 무탠다드 실적 6000억 육박…K-SPA 2위 굳혔다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 07:00",
-   "url": "https://www.hankyung.com/article/202612099247i"
-  },
-  {
-   "id": "c778191a2208",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국 로봇 수출통제는 '물꼬 막기'? - www.cn-insight.kr",
-   "desc": "중국 로봇 수출통제는 '물꼬 막기'? www.cn-insight.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 06:57",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yTVdLQUF4b18xbnRrMXFPS0NmWVBVTVdvUmRUNUtDelRXemczbnBGYmdLdVNmUFlXOGV2NWZlT25GbVMxeUczUm9BYmtpTE9PZTdYd2QxdFpEMW9VOXdOZDlFSG5kVVE1MUE?oc=5"
-  },
-  {
-   "id": "ef1f0e9ed16e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[분석]미국 인공지능 자본재 수입이 관세 장벽 뚫었다... 對한국 무역적자 19.8조 '사상 최대' - 글로벌이코노믹",
-   "desc": "[분석]미국 인공지능 자본재 수입이 관세 장벽 뚫었다... 對한국 무역적자 19.8조 '사상 최대' 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 06:49",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMi1MVHpZVU1ZeEZwNjBkblhPa2R4NmI3eGxmV3lNcG5fOHpGUl9tWTBhZEZCa0ZRZmJrMEhBQjU5NS1makRSVG1qZmpBTzhGaWdkUlhBWTBpTGtIWkJqa0hyYjR4b3RSSUtVVEp1QVFJS2R1Zm9IcEc5a0hpdzV2MTln?oc=5"
-  },
-  {
-   "id": "d4757b00dc10",
-   "cat": "IT",
-   "tags": [],
-   "title": "HP, AI PC용 도구 'HP IQ' 개선... 주변기기 연동 강화",
-   "desc": "[지디넷코리아][시애틀(미국)=권봉석 기자] HP가 기업용 PC에 탑재되는 로컬 AI 기반 업무 도구 'HP IQ'의 연동 기능을 스마트폰과 복합기 등으로 확대할 예정이다.HP는 9일(현지시간) 미국 워싱턴 주 시애…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 06:36",
-   "url": "https://zdnet.co.kr/view/?no=20261210062537"
-  },
-  {
-   "id": "3e43333447bd",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\" - MBC 뉴스",
-   "desc": "미국 국무 \"반도체 유출·수출통제 위반, 완전하고 철저히 조사\" MBC 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 06:33",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOGMzQURNZDY2Y3ptc3dfWVBqekRWMlRtZGk4TVVmNEQxMGd3R2RCaVk0cmlCU0JaUFhKMFFuQktLSWpIeDl4czIyaVVKMmpUM2phY0FjOEVtOWtiSUQzR3lwdFpBZ0pSM1RtSGZQS3p5LWk20gF0QVVfeXFMUDNYVHRkRXhCN1VuNW9jLTFLNXlJNVBJczJMQ0h6RGhVY296c1RWU002QlJTWlpUZEF0SkloQkNxS0ZZeGNVR0hUcG5Md1YzNVk0Y2FQRE5IOFh6ZnRRXzVUMVFBZnZ6RnNmV3ZWblNINWJtUVA?oc=5"
-  },
-  {
-   "id": "7bd8489a2344",
-   "cat": "국제",
-   "tags": [],
-   "title": "포커스온경제 - 포커스온경제",
-   "desc": "포커스온경제 포커스온경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 06:31",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tMWlJZHA1enlCcjlWbUNpSTVTTktPWEc5ODM2My1rNVJxdFRsek5CSmh1WnZjT09GOTNLV1h4T2dYb1BQZ09CekFXSHI2aXdhbzQ5bkhTQ0hsLUNCQXNiWg?oc=5"
   }
  ]
 }
