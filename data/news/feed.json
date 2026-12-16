@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-16 16:00",
+ "updated": "2026-12-16 16:15",
  "count": 4000,
  "items": [
+  {
+   "id": "fa2afd291b47",
+   "cat": "업무",
+   "tags": [],
+   "title": "세미파이브 \"ASIC 설계 플랫폼으로 K-반도체 밸류체인 연결\"",
+   "desc": "세미파이브가 주문형반도체(ASIC) 설계 플랫폼을 기반으로 국내 반도체 설계자산(IP) 업체와 팹리스, 파운드리, 테스트, 패키지 기판 업체를 연결하는 사업을 확대하고 있다.세미파이브는 16일 서울 롯데호텔에서 열린…",
+   "src": "디일렉",
+   "date": "2026-12-16 16:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66932"
+  },
+  {
+   "id": "6082831401af",
+   "cat": "업무",
+   "tags": [],
+   "title": "아바코, 3년 연속 주당 500원 배당 추진",
+   "desc": "아바코가 3년 연속 주당 500원의 현금배당을 추진한다. 올해 자기주식 소각에 이어 배당을 통한 주주환원도 이어간다.아바코는 2026년 사업연도 결산배당으로 보통주 1주당 500원, 총 68억원 규모의 현금배당을 계…",
+   "src": "디일렉",
+   "date": "2026-12-16 16:04",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66922"
+  },
+  {
+   "id": "790c1239f7be",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자, DX부문 임원 전원 내년 연봉 동결",
+   "desc": "삼성전자 디바이스경험(DX)부문 임원들이 내년 연봉을 동결한다. 스마트폰과 TV, 가전 사업의 실적 부진이 이어지는 가운데 임원부터 책임경영에 나선다는 취지다.삼성전자는 16일 DX부문 임원 600여 명의 2027년…",
+   "src": "디일렉",
+   "date": "2026-12-16 16:03",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66924"
+  },
+  {
+   "id": "35019efe7902",
+   "cat": "업무",
+   "tags": [],
+   "title": "한국공학한림원, 신임 회장에 오세철 삼성물산 고문 선임",
+   "desc": "한국공학한림원이 지난 15일 개최한 총회에서 오세철 삼성물산 고문을 차기 회장으로 승인했다고 16일 밝혔다. 부회장으로는 송재혁 삼성전자 고문, 명재민 연세대 교수, 윤병석 SK디스커버리 사장, 윤지웅 과학기술정책연…",
+   "src": "디일렉",
+   "date": "2026-12-16 16:03",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66931"
+  },
   {
    "id": "bdce0f1f9c3e",
    "cat": "IT",
@@ -55,6 +95,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 15:54",
    "url": "https://zdnet.co.kr/view/?no=20261216153930"
+  },
+  {
+   "id": "349e02977de2",
+   "cat": "업무",
+   "tags": [],
+   "title": "더존 '해킹 시한폭탄' 현실로...고객사 \"불안해서 클라우드 서버 차단“",
+   "desc": "더존비즈온 고객사에서 실제 보안 피해 사례가 잇따라 확인되면서 정보유출 가능성이 제기된 50여개 기업이 초긴장 상태에 빠졌다. 해킹 사고가 발생한 지 두 달 가까이 지났지만 더존비즈온으로부터 제대로 된 후속 설명이나…",
+   "src": "디일렉",
+   "date": "2026-12-16 15:50",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66900"
   },
   {
    "id": "5de5daaa093d",
@@ -862,6 +912,18 @@
    "src": "디일렉",
    "date": "2026-12-16 14:27",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66920"
+  },
+  {
+   "id": "18783ffea116",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "오라클, 美정부 수출통제로 선불금 18조원 반환 예정 - SBS Biz",
+   "desc": "오라클, 美정부 수출통제로 선불금 18조원 반환 예정 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 14:26",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QWkpWMTh2dEZWcU9BVnJyNy16NjJUYnJpVHFMQmlBd19yTTQ1UFhtdS1DbHVDQlcwdG10RDRHWDdaa2ZhMWZvRDYwZEZ0Sk9YRGw40gFYQVVfeXFMUFhYelpYLWtZeUlXbDNFRzNUNU5GTFZ5V01BdllHaTEzMkh3WjBNdWFjZ0tBR1ZDbnRmeTVUZEt5Mko3VWtpZTdJTW5OQzRZZGVYYmNKREFqaA?oc=5"
   },
   {
    "id": "7deefff25636",
@@ -42779,68 +42841,6 @@
    "src": "DART 공시",
    "date": "2026-12-10 14:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900404"
-  },
-  {
-   "id": "184070822eb5",
-   "cat": "국제",
-   "tags": [],
-   "title": "중국 낸드 본딩 기술 수출 제한 검토, 삼성전자·SK하이닉스 위험 크기는… 규제 대상은 칩보다 특허였다 - 네이버 프리미엄콘텐츠",
-   "desc": "중국 낸드 본딩 기술 수출 제한 검토, 삼성전자·SK하이닉스 위험 크기는… 규제 대상은 칩보다 특허였다 네이버 프리미엄콘텐츠",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 14:22",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDg1VjFpNG04VTNFeWt4VjVzdEhiUVRxS3RtYW5Bd3ItU2UyYmpxTm5oYzNMRVdmSWlOMkFkMnB4Y2lybXNkUktNYXFodEhtLUxhR0FpX3dfdHNrR2xrUXVFZmhBcmFtUW9yazZqTzZYRkdoLTdUZmhKUWlBNTBGeTh1TklQTHFNVmNwQ3hPVnZtMlZR?oc=5"
-  },
-  {
-   "id": "176acc438973",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 14:21",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000338"
-  },
-  {
-   "id": "562071fa10f2",
-   "cat": "사회",
-   "tags": [],
-   "title": "영어 1등급만 4만7000명…올해 대입 당락은 '이 과목'에 달렸다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 14:20",
-   "url": "https://www.hankyung.com/article/2026121019077"
-  },
-  {
-   "id": "2df7d2d7440c",
-   "cat": "사회",
-   "tags": [],
-   "title": "2027학년도 수능 만점자 4명…'부정행위' 채점제외 475명",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 14:17",
-   "url": "https://www.hankyung.com/article/2026121019357"
-  },
-  {
-   "id": "05d12cb3d835",
-   "cat": "경제",
-   "tags": [],
-   "title": "한은, 외화지준 이자 지급 6개월 연장해 내년 6월 종료",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 14:16",
-   "url": "https://www.hankyung.com/article/202612101925i"
-  },
-  {
-   "id": "a17b7697585f",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"조희대 대법원장 탄핵 반대\"…50대 남성, 국회 앞 분신",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 14:16",
-   "url": "https://www.hankyung.com/article/202612101902i"
   }
  ]
 }
