@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-16 20:00",
+ "updated": "2026-12-16 20:30",
  "count": 4000,
  "items": [
+  {
+   "id": "ddd53b165fc0",
+   "cat": "국제",
+   "tags": [],
+   "title": "[의류섬유] 베트남-미국 ART 협정 타결 임박… 2027년 섬유·의류 수출 성장 동력 확보 - 굿모닝베트남미디어",
+   "desc": "[의류섬유] 베트남-미국 ART 협정 타결 임박… 2027년 섬유·의류 수출 성장 동력 확보 굿모닝베트남미디어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 20:22",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0VGp4dG5FVjZ4aTE0Z09EdDlIbnlQMHlrUjVObmQzS3lucnBickFRWUxZWkY5U1lYcGZpSGUxU0Y4aThwa0xlaU82LUxmbjlPMlFrN0JkWnI5THdGV3ByWnY2azliV3ROWFRha1EzckI?oc=5"
+  },
+  {
+   "id": "b571facf6434",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"러트닉, 삼성 지분 15% 요구, 李 대통령 격분…방미 취소 경고도\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 20:01",
+   "url": "https://www.hankyung.com/article/2026121648221"
+  },
   {
    "id": "ecf99f1b837b",
    "cat": "IT",
@@ -45,6 +65,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 19:38",
    "url": "https://zdnet.co.kr/view/?no=20261216192823"
+  },
+  {
+   "id": "c8c656fe5788",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"여기가 내 나라\"…인종차별 당한 한국계 미군의 돌려차기 화제 [영상]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 19:32",
+   "url": "https://www.hankyung.com/article/202612163809H"
   },
   {
    "id": "d475d4a8573e",
@@ -99,6 +129,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 19:16",
    "url": "https://zdnet.co.kr/view/?no=20261216191653"
+  },
+  {
+   "id": "47bb17c2b7c1",
+   "cat": "국제",
+   "tags": [],
+   "title": "삼성 투자 美 기업, '암 진단 제품' FDA 승인…\"채혈로 암 찾는다\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 19:16",
+   "url": "https://www.hankyung.com/article/2026121647927"
   },
   {
    "id": "3bb6e5ff0d87",
@@ -250,7 +290,7 @@
    "id": "5d1029fd89f1",
    "cat": "경제",
    "tags": [],
-   "title": "다이소 몸집 더 커졌다…올해 매출 5조원 넘길 전망",
+   "title": "또 '초대박 신화' 쓰나…다이소 '연매출 5조' 눈앞",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 18:34",
@@ -372,7 +412,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "최태원 \"한·일 경제공동체는 미래의 보험…의료·전력망 연결부터 협력 필요\"",
+   "title": "최태원 \"한·일 경제공동체는 미래의 보험 … 전력망 연결·의료부터 협력 필요\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 18:19",
@@ -516,7 +556,7 @@
    "id": "dbd7a39fdfd9",
    "cat": "경제",
    "tags": [],
-   "title": "\"색동날개 그리울 거예요\"…기장 고별 방송에 승객도 울었다",
+   "title": "기장이 울먹이자 터져 나온 박수…아시아나의 '마지막 비행'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 18:07",
@@ -679,8 +719,10 @@
   {
    "id": "8800f55d5629",
    "cat": "국제",
-   "tags": [],
-   "title": "[포토] 팔씨름하듯…트럼프·시진핑 악수",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[포토] 팔씨름하듯…손잡은 美·中 정상",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-16 17:58",
@@ -782,7 +824,7 @@
    "id": "e6bf72b65e0f",
    "cat": "경제",
    "tags": [],
-   "title": "'대출 옥죄기'에 고삐 풀린 마이너스 통장",
+   "title": "대출 옥죄기에 '마통 한도'까지 긁어쓴다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 17:52",
@@ -802,7 +844,7 @@
    "id": "d47600243a39",
    "cat": "경제",
    "tags": [],
-   "title": "'실탄은 다시 채우지 뭐'…빚투 개미들 자신만만한 이유",
+   "title": "'실탄이 없으면 채우면 되지'…빚투 개미들 자신만만한 이유",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 17:52",
@@ -829,6 +871,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 17:51",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXeEFSM3RuUk9IUUwyM3pSZXFVMDdsaElZTE9kOWRFeG55OGRQck84RHlOTThDYTVLa2hVQUJPT3QzRGdFYVpZQmVMdTZGdFhuVy00?oc=5"
+  },
+  {
+   "id": "18ba5f7ca442",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "李-트럼프 19일 회동…멕시코에 화장품 관세면제·캐나다에 TRQ 확대 요청 - SBS Biz",
+   "desc": "李-트럼프 19일 회동…멕시코에 화장품 관세면제·캐나다에 TRQ 확대 요청 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 17:51",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXeEFSM3RuUk9IUUwyM3pSZXFVMDdsaElZTE9kOWRFeG55OGRQck84RHlOTThDYTVLa2hVQUJPT3QzRGdFYVpZQmVMdTZGdFhuVy000gFYQVVfeXFMTUtmQ3haTUM1cWVUZk9YVTVVLUxZSlg2MERHZ3ZWWm90T2pCYnFUSmNTTzJNZ2VaNzlVQlBiVHJGa1NQck5scVZ4UEd2c3lIdTFUM2NzMVR3Ng?oc=5"
   },
   {
    "id": "e797becae790",
@@ -868,7 +922,7 @@
    "id": "a7fc7769b004",
    "cat": "사회",
    "tags": [],
-   "title": "내년부터 변호사 광고에 'OO 출신' 못 쓴다",
+   "title": "\"판사 출신입니다\" 광고 못 한다…변호사업계 무슨 일이",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-16 17:49",
@@ -934,7 +988,7 @@
    "id": "30d9f0ea4205",
    "cat": "경제",
    "tags": [],
-   "title": "취업한 적 없어도 월 65만원 준다고?…60대 아빠는 은퇴 접었다",
+   "title": "죽을 때까지 일하는 아빠, 취업 포기한 아들…한국 '심각한 상황'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 17:46",
@@ -1250,7 +1304,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "젠슨 황, 공식활동 재개…내년 CES 무대 오른다",
+   "title": "젠슨 황, 공식활동 재개…내년 1월 CES 오른다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 17:34",
@@ -42710,58 +42764,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-10 18:00",
    "url": "https://www.hankyung.com/article/2026121027081"
-  },
-  {
-   "id": "6c293cea3256",
-   "cat": "업무",
-   "tags": [],
-   "title": "\"M&A·해외투자로 반도체 호황 이후 대비를\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 18:00",
-   "url": "https://www.hankyung.com/article/2026121027071"
-  },
-  {
-   "id": "e236944938b1",
-   "cat": "경제",
-   "tags": [],
-   "title": "조원태 \"통합 대한항공, 세계 어느 항공사에도 뒤지지 않을 것\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 18:00",
-   "url": "https://www.hankyung.com/article/202612102482g"
-  },
-  {
-   "id": "6cad8839b38e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한화솔루션 - 타법인주식및출자증권취득결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:58",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800980"
-  },
-  {
-   "id": "7c0a0a2725eb",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"영상 보고 바로 결제\"…틱톡숍, 내년 3월 韓 상륙",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-10 17:58",
-   "url": "https://www.hankyung.com/article/2026121027041"
-  },
-  {
-   "id": "7deb2a38d556",
-   "cat": "IT",
-   "tags": [],
-   "title": "모레, 국방·공공 피지컬 AI시장 진출",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-10 17:57",
-   "url": "https://www.hankyung.com/article/2026121027021"
   }
  ]
 }
