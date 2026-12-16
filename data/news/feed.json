@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-16 09:00",
+ "updated": "2026-12-16 09:15",
  "count": 4000,
  "items": [
+  {
+   "id": "e0d87fa3544e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)고려아연 - [기재정정]주요사항보고서(소송등의제기)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 09:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000019"
+  },
+  {
+   "id": "8fad07f9a804",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재, 17일 전원재판부 평의 개최…曺탄핵심판 진행 논의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 09:00",
+   "url": "https://www.hankyung.com/article/2026121627007"
+  },
+  {
+   "id": "fcecfba8c51b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "베트남 총리 “상호무역협정 조속히 서명…대미 관세 대폭 인하될 것” - 인사이드비나",
+   "desc": "베트남 총리 “상호무역협정 조속히 서명…대미 관세 대폭 인하될 것” 인사이드비나",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EbjNNT1dYVE0wYmROelY4UGF0THBOVnhmOFRuRDJxN19FN2hfVF94NWFnWWV2N3JRX05NY1ZMYzBBc0xKbUNaa2dEZ3RtdGpWZEotbl9xNktJdndCSWhmMHhvTkZZVDRiSHNiNg?oc=5"
+  },
   {
    "id": "5368ddc18ee8",
    "cat": "연예",
@@ -35,6 +69,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 08:50",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFb3pQMUkyVDlBX2tPQVdJSHhKMkI0WDZsR01OcHNHUzA2amt2WlA2djZwZXZKcmlYX242VlVubkNVaUk1WmZBWDlfSlZxVHlLWDB5VDQ3WUlsUE45?oc=5"
+  },
+  {
+   "id": "15ba13b88907",
+   "cat": "업무",
+   "tags": [],
+   "title": "네이버 AI 에이전트 '버드' 베일 벗었다…친구와 약속 잡고 식당 예약까지",
+   "desc": "네이버가 개인형 AI 에이전트 서비스 '버드(Bird)'를 출시했다. 검색·쇼핑·지도·예약 등 자사 서비스 생태계 연결을 내세워 오픈AI·메타·피클 등과 차별화를 꾀한다. 네이버는 구글 플레이스토어와 애플 앱스토어에…",
+   "src": "전자신문",
+   "date": "2026-12-16 08:49",
+   "url": "https://www.etnews.com/20261216000029"
   },
   {
    "id": "92d3a1d822b8",
@@ -101,6 +145,16 @@
    "url": "https://www.hankyung.com/article/202612162468i"
   },
   {
+   "id": "fad6867125b9",
+   "cat": "일반",
+   "tags": [],
+   "title": "삼성 가전, 美 5위 건설사 '오랜 파트너' 밀어냈다…승부수는 연결성·보험료",
+   "desc": "삼성전자가 미국 대형 주택 건설사 메리티지 홈즈(Meritage Homes) 가전 독점 공급사로 선정됐다. 메리티지 홈즈가 오랜 기간 거래해 온 기존 업체를 대체한 계약으로, 북미 기업간거래(B2B) 가전 시장 공략…",
+   "src": "전자신문",
+   "date": "2026-12-16 08:08",
+   "url": "https://www.etnews.com/20261216000021"
+  },
+  {
    "id": "b96e132f205b",
    "cat": "경제",
    "tags": [],
@@ -161,6 +215,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-16 07:59",
    "url": "https://www.hankyung.com/article/2026121624756"
+  },
+  {
+   "id": "a8fcf5bca98b",
+   "cat": "일반",
+   "tags": [],
+   "title": "오픈AI·앤트로픽·메타, 러시아군 병력 모집에 AI 악용 적발…관련 계정 차단",
+   "desc": "러시아의 우크라이나 전쟁에 투입할 외국인 병력을 모집하는 데 생성형 인공지능(AI)이 조직적으로 악용된 사실이 드러났다. AI 코딩 도구로 병력 모집·관리 시스템을 구축하고 AI 에이전트로 지원자를 관리하는 등 모집…",
+   "src": "전자신문",
+   "date": "2026-12-16 07:59",
+   "url": "https://www.etnews.com/20261216000018"
   },
   {
    "id": "6c9132a9adfa",
@@ -305,6 +369,18 @@
    "src": "DART 공시",
    "date": "2026-12-16 07:35",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216900002"
+  },
+  {
+   "id": "324582c68936",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "오픈AI, 美 정치권에 AI 전담 연방 규제기구 신설 촉구",
+   "desc": "오픈AI가 미국 정치권에 인공지능(AI) 전담 연방 규제기구와 국제 표준기구 설립을 촉구했다. 샘 올트먼 최고경영자(CEO)와 그레그 브록먼 사장은 15일(현지시간) 미국 워싱턴DC를 방문해 도널드 트럼프 행정부 관…",
+   "src": "전자신문",
+   "date": "2026-12-16 07:35",
+   "url": "https://www.etnews.com/20261216000016"
   },
   {
    "id": "6d6ebf238ca1",
@@ -551,6 +627,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 06:00",
    "url": "https://zdnet.co.kr/view/?no=20261215174355"
+  },
+  {
+   "id": "7bd30ec68fd0",
+   "cat": "일반",
+   "tags": [],
+   "title": "3분기 파생결합증권·사채 잔액 100조원 육박…전년比 11%↑",
+   "desc": "올해 9월 말 국내 증권사의 파생결합증권과 파생결합사채 발행잔액이 99조5000억원으로 100조원에 육박했다. 2022년 말 102조2000억원 이후 가장 높은 수준으로, 원금지급형인 파생결합사채가 최근 1년간 잔액…",
+   "src": "전자신문",
+   "date": "2026-12-16 06:00",
+   "url": "https://www.etnews.com/20261215000371"
   },
   {
    "id": "5913d9106466",
@@ -42724,92 +42810,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 01:00",
    "url": "https://zdnet.co.kr/view/?no=20261209232830"
-  },
-  {
-   "id": "b92c4352ca6e",
-   "cat": "사회",
-   "tags": [],
-   "title": "철도 노사 막판 잠정합의…10일 예정 총파업 철회",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 00:47",
-   "url": "https://www.hankyung.com/article/2026121004161"
-  },
-  {
-   "id": "35517fb372a6",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\" - 연합뉴스",
-   "desc": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 00:42",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzTjhEQXFDdFFiOWtNWWhWemZTdkVYM1NCaGlDNDdoZ3FtMmtHRTZkM2p4akVGZ1ljWXUyc3BkM1dzWGFsRVhpbmtxUkdpc184cFpHcDdrbXdTcXPSAWBBVV95cUxNWEdfaGRXaDhnYUEyZV9EdEFNdExxaUJVVzVMLVZNVTVTc1BVX0RfX05td3pOQlBZcWtIOWdZX3hibXJ0cm5xdDNTNTZpOEFNRlZUSm1kMzdXZXJSdnpITUI?oc=5"
-  },
-  {
-   "id": "4fbcfb0ffb1e",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\" - 연합뉴스",
-   "desc": "\"美의회, NDAA '칩수출통제' 對中 강경론…미중갈등 심화 전망\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 00:42",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YR19oZFdoOGdhQTJlX0R0QU10THFpQlVXNUwtVk1VNVNzUFVfRF9fTm13ek5CUFlxa0g5Z1lfeGJtcnRybnF0M1M1Nmk4QU1GVlRKbWQzN1dlclJ2ekhNQtIBYEFVX3lxTE1YR19oZFdoOGdhQTJlX0R0QU10THFpQlVXNUwtVk1VNVNzUFVfRF9fTm13ek5CUFlxa0g5Z1lfeGJtcnRybnF0M1M1Nmk4QU1GVlRKbWQzN1dlclJ2ekhNQg?oc=5"
-  },
-  {
-   "id": "37fc4232d5d2",
-   "cat": "국제",
-   "tags": [],
-   "title": "S&P500에 가려진 AI 투자 충격…\"테슬라 주가 26% 더 떨어질 수도\" [박신영의 개장전 요것만]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-10 00:21",
-   "url": "https://www.hankyung.com/article/202612100414i"
-  },
-  {
-   "id": "33b923dd97f6",
-   "cat": "경제",
-   "tags": [],
-   "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 00:05",
-   "url": "https://www.hankyung.com/article/202612090399i"
-  },
-  {
-   "id": "fe9d948081b1",
-   "cat": "IT",
-   "tags": [],
-   "title": "황정아 의원 \"화이트해커 지원 법 대표발의 할 것\"",
-   "desc": "[지디넷코리아]황정아 민주당 의원은 9일 서울 엘타워에서 열린 '2026 정보보호산업인의 밤' 행사에서 “화이트해커를 지원하는 법안을 대표발의할 것\"이라고 밝혔다. 이날 행사는 '정보보호산업이 만드는 모두가 안전한…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 00:01",
-   "url": "https://zdnet.co.kr/view/?no=20261210000124"
-  },
-  {
-   "id": "a17a451d5be9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 관세에 막힌 中 저가 의류, 유럽 덮쳤다…일자리 19만 4000개 증발 - 데일리안",
-   "desc": "美 관세에 막힌 中 저가 의류, 유럽 덮쳤다…일자리 19만 4000개 증발 데일리안",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 00:00",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNV1hlTWtVT2pHUDNqQ2RvS2FRSEl0WV9oN05jTmFkTUV6WFBsYlJ4X0ZEQkJyS2pyVC1NSXJpVVMzZHVOOU81T2tpeTJidldYQi1MbXhEdGhFblAxS3NWaFJvQXFKUkhBYjBSUHNCQUZkc0hHMnNWdmdOZkRYeWgtT052MEZxYmlOZ3NmQ1Y4bHo0b1RxdjZaTGxxY3I5UHpwNVZXTU1qYmlWZ0dYNDNkR3hjVU5mMWljMkN6VVh2X3hpRmp4Z2hrak15RWR1S1ZuRTlGb1RlaVd0QXA4eGRWX1NSdXVkd0xnN0w5UC1YVXd6YU5mdUxRcm9ISjMwVjQyM0cw?oc=5"
-  },
-  {
-   "id": "503fc7821647",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 철도파업 유보…코레일 노사, 교섭서 잠정합의",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-09 23:58",
-   "url": "https://www.hankyung.com/article/2026120904087"
   }
  ]
 }
