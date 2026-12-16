@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 00:45",
+ "updated": "2026-12-17 01:15",
  "count": 4000,
  "items": [
   {
@@ -13,6 +13,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 00:34",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSEZjamxXNXhxNG9Fcnk0SGhZTU8zbHdqX3cyRUVNX2FlWWFKNFVQNWVhTW9ldkZiZGNyTkpKZ1czajMtcXVfUThuSE1MMXZUOUp5TVMxaDdhd3pzR0ZUR1podkRpbUd1WG03RnE0dWFKYlJBaXZ5MWxjUldEUmFQYktPQQ?oc=5"
+  },
+  {
+   "id": "5fce9f3c2a2a",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 거품보다 무서운 사이버 공격…월가가 꼽은 내년 최대 리스크[월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 00:26",
+   "url": "https://www.hankyung.com/article/202612174945i"
+  },
+  {
+   "id": "7f7484345381",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "애플과 85억달러 계약에 마이크론 6% 급등…엔비디아도 반등 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 00:10",
+   "url": "https://www.hankyung.com/article/202612174937i"
   },
   {
    "id": "7ccd7bc3c18f",
@@ -309,6 +331,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 20:47",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tby0zb3NQUHVpQllZbkRCelVESmFBSmJNeVVsbzR1SWdQNFh0MDhDWmFyUm9fOGdlYmpzVWFYR1dMUTRjdkszQ3RDUV9JMF9Pb1RfcW42SFI5WkktNnMzbmFFQ0E0ZWM?oc=5"
+  },
+  {
+   "id": "8906c9edb5eb",
+   "cat": "국제",
+   "tags": [],
+   "title": "美·인도 무역협정 타결…아시아 소싱 경쟁 격화 - 한국섬유신문",
+   "desc": "美·인도 무역협정 타결…아시아 소싱 경쟁 격화 한국섬유신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 20:47",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15eWZuQjl4S3loRDlYeUhfeVVxYWc0MVdtNGpTUm9YTzk4Z185TVNYNDFkVEJGRXhXZDZXTGFZY3Y4TnhnWmZIVXBQVzYzWU9ndnduT1ZtMFB3dmdHeEhoMl9UTmJXLXRR?oc=5"
   },
   {
    "id": "fb8383602a4f",
@@ -1554,7 +1586,7 @@
    "id": "bb21f2584d47",
    "cat": "증권",
    "tags": [],
-   "title": "미래에셋證 'MAPS'에 토큰화 자산 플랫폼 열어",
+   "title": "미래에셋증권 'MAPS'에 토큰화 자산 플랫폼 열어",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-16 17:36",
@@ -42718,36 +42750,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-10 18:28",
    "url": "https://www.hankyung.com/article/2026121027871"
-  },
-  {
-   "id": "1c90d03711a7",
-   "cat": "사회",
-   "tags": [],
-   "title": "술 취해 10대 여성 다리 밑으로 떨어뜨린 20대…\"장난이었다\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 18:28",
-   "url": "https://www.hankyung.com/article/2026121028727"
-  },
-  {
-   "id": "62c5b923a217",
-   "cat": "경제",
-   "tags": [],
-   "title": "체코 \"韓 두코바니 원전 차질 없을 것\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 18:27",
-   "url": "https://www.hankyung.com/article/2026121027891"
-  },
-  {
-   "id": "b5b495e95b74",
-   "cat": "업무",
-   "tags": [],
-   "title": "갤폴드8, 아이폰 듀오에 소비자평가 '압승'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 18:27",
-   "url": "https://www.hankyung.com/article/2026121027931"
   }
  ]
 }
