@@ -1,7 +1,135 @@
 {
- "updated": "2026-12-16 11:15",
+ "updated": "2026-12-16 11:30",
  "count": 4000,
  "items": [
+  {
+   "id": "ac322640023e",
+   "cat": "IT",
+   "tags": [],
+   "title": "KTX·SRT 통합 100일, 하루 이용객 11.2% ↑…운임할인 등 851억원 혜택",
+   "desc": "[지디넷코리아]고속철도 KTX와 SRT가 지난 9월 1일 통합 이후 100일을 맞은 가운데, 하루 평균 이용객이 지난해 같은 기간보다 11.2% 늘어나고 하루 평균 공급 좌석은 통합 이전보다 1만6470석 늘어난 것…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 11:29",
+   "url": "https://zdnet.co.kr/view/?no=20261216112919"
+  },
+  {
+   "id": "31647f6599a2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD한국조선해양 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 11:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216800469"
+  },
+  {
+   "id": "aa00e6fe0177",
+   "cat": "업무",
+   "tags": [],
+   "title": "MS '네메시스' 공격, 자동화 진화...악성코드가 알아서 표적 찾아 침투",
+   "desc": "마이크로소프트(MS)의 웹 서버 보안 취약점을 악용한 사이버 공격이 자동화 단계로 진화했다. 해커가 일일이 공격 대상을 찾지 않아도 악성코드가 스스로 취약한 서버를 찾아 침투한다. 보안 업데이트를 하지 않은 서버의…",
+   "src": "디일렉",
+   "date": "2026-12-16 11:25",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66908"
+  },
+  {
+   "id": "1d3799e044e9",
+   "cat": "증권",
+   "tags": [],
+   "title": "KB증권, 신보 유동화수익증권 1·2차 발행 주관",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 11:23",
+   "url": "https://www.hankyung.com/article/2026121634066"
+  },
+  {
+   "id": "576ea0a932ed",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD현대중공업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 11:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216800451"
+  },
+  {
+   "id": "8642bd7a0495",
+   "cat": "업무",
+   "tags": [],
+   "title": "카카오 반격...'버드' 출시에 '카톡' 사진·동영상 기능 강화",
+   "desc": "카카오가 네이버의 AI비서 '버드' 출시 직후 카카오톡 업데이트를 단행했다. 카카오는 카카오톡 사진과 동영상에 설명을 달고 채팅방에서 검색할 수 있도록 기능을 개선했다. 알림과 친구 관리, 프로필 꾸미기 기능도 손질…",
+   "src": "디일렉",
+   "date": "2026-12-16 11:19",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66906"
+  },
+  {
+   "id": "0427a7518ed4",
+   "cat": "업무",
+   "tags": [],
+   "title": "네이버, '모두의AI'에 맞불…검색·쇼핑·예약 '버드' 출시",
+   "desc": "네이버 SK텔레콤·KT·카카오의 정부 지원 대국민 AI 서비스에 맞불을 놓았다. 이른바 '독파모' 예산에서 탈락했던 네이버까지 AI 비서 시장에 뛰어들었다. 네이버는 16일 개인형 AI 에이전트 '버드(Bird)'를…",
+   "src": "디일렉",
+   "date": "2026-12-16 11:18",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66898"
+  },
+  {
+   "id": "2a4e8392efb5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아칩 노리는 중국군…\"미 수출규제에도 300차례 구매 시도\" - news.sbs.co.kr",
+   "desc": "엔비디아칩 노리는 중국군…\"미 수출규제에도 300차례 구매 시도\" news.sbs.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 11:18",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcmpDWC1Tczl4aTRhLXZTUWY4M0lqenhVMjh1UEI0RGJudWE1bjFLUjVLem9fQUZPN3JQSEhackFONkJnMXZkZVY3SWVvZmVfN2REbTlrN0RIckpyaHFoSDFYY3lFbG5tbFk3Q1M5VDJJdFhsM2FvRWtWdWJyLV9SUkI3RDNaaWh5VlVuYllTZw?oc=5"
+  },
+  {
+   "id": "cbc5c81e4956",
+   "cat": "IT",
+   "tags": [],
+   "title": "인디게임사는 왜 스팀으로 향하나…부담 커진 모바일 마케팅",
+   "desc": "[지디넷코리아]국내 인디게임 개발사들이 PC 게임 유통 플랫폼 스팀으로 눈을 돌리고 있다. 모바일 게임 시장 경쟁이 치열해지면서 신규 이용자를 확보하는 데 필요한 광고비가 늘어난 영향이다. 마케팅에 투입할 수 있는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 11:14",
+   "url": "https://zdnet.co.kr/view/?no=20261216110523"
+  },
+  {
+   "id": "d59f5b234d9a",
+   "cat": "업무",
+   "tags": [],
+   "title": "퀄컴, 내년 'CES 파운드리' 기조연설 참여",
+   "desc": "[지디넷코리아]내년 1월 6일부터 9일까지 미국 네바다 주 라스베이거스에서 진행되는 'CES 2027' 행사 중 크리스티아노 아몬 퀄컴 CEO가 'CES 파운드리' 행사 기조연설을 맡는다. 미국 소비자기술협회(CTA…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 11:05",
+   "url": "https://zdnet.co.kr/view/?no=20261216110442"
+  },
+  {
+   "id": "ccddc7d05658",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "초고수들, 오전장서 삼전닉스 쓸어담아…5% 급락 네카오도 매수",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 11:03",
+   "url": "https://www.hankyung.com/article/202612163176i"
+  },
+  {
+   "id": "7806a32254d9",
+   "cat": "IT",
+   "tags": [],
+   "title": "박훈정 감독 ‘슬픈 열대’, 쿠플서 사흘간 무료",
+   "desc": "[지디넷코리아]쿠팡플레이가 오는 18일부터 사흘간 박훈정 감독의 액션 누아르 영화 ‘슬픈 열대’를 무료로 제공한다.정상가 1만1000원인 작품으로, 와우회원은 쿠팡플레이 마이페이지 내 ‘쿠플클럽’에서 혜택을 받아 별…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 11:01",
+   "url": "https://zdnet.co.kr/view/?no=20261216110106"
+  },
   {
    "id": "ad050a18fb90",
    "cat": "업무",
@@ -150,11 +278,21 @@
    "id": "cf190f4f6e32",
    "cat": "국제",
    "tags": [],
-   "title": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나[박신영의 월가 아나토미] - 한국경제",
-   "desc": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나[박신영의 월가 아나토미] 한국경제",
+   "title": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나 [박신영의 월가 아나토미] - 한국경제",
+   "desc": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나 [박신영의 월가 아나토미] 한국경제",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 10:52",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80eXIza25xSnAyaWpDbEg0Q2hDV2o4bzZwZkNLY211TWc2WWw5UExXOHUxdFNWV0V4UExxTDhlTjE5djBMRElqU2ZEYmdoVlM1TUdNTkVXbnZPUQ?oc=5"
+  },
+  {
+   "id": "e8c344ba30b9",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나 [박신영의 월가 아나토미]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 10:52",
+   "url": "https://www.hankyung.com/article/202612163242i"
   },
   {
    "id": "9fc0d1f6ee71",
@@ -167,6 +305,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 10:51",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01eXFVT2wtMksyZjg0bnBxNmljYkJqV2FibWhBNW5YY3ZWLXRUSXBUa2tPM0Q2czhrdHVZcjFBM25Va3ZfMFV3NEFmVUNsM3VTcGVWYjJUNjZuUDFIVzJ5LTZ5bUFsR0F5VjhKYnJ0Tkg?oc=5"
+  },
+  {
+   "id": "67cdd34df494",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오전시황] 트럼프 'LNG' 한마디에 철강주 20% 급등…코스피는 4900선",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 10:51",
+   "url": "https://www.hankyung.com/article/202612163254i"
   },
   {
    "id": "30e5587caf13",
@@ -184,7 +334,7 @@
    "id": "392b6ecf1d72",
    "cat": "국제",
    "tags": [],
-   "title": "스타벅스 마시면 암 걸린다?…저격 영상 쏟아진 '뜻밖의 이유'",
+   "title": "\"스타벅스 마시면 암 걸린다\"…저격 영상 쏟아진 '뜻밖의 이유'",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-16 10:49",
@@ -215,7 +365,7 @@
    "cat": "IT",
    "tags": [],
    "title": "LG전자, CES서 세계 첫 '4색 LED+컬러필터' 마이크로 RGB TV 공개",
-   "desc": "[지디넷코리아]LG전자가 후면광원(BLU)으로 사용하는 미니 발광다이오드(LED)와, 색을 구현하는 컬러필터에 각각 4색을 적용한 마이크로 RGB TV를 내년 CES에서 공개한다. 마이크로 RGB TV는 액정표시장치…",
+   "desc": "[지디넷코리아]LG전자가 후면광원(BLU)으로 사용하는 미니 발광다이오드(LED)와, 색을 구현하는 컬러필터에 각각 4색을 적용한 마이크로 RGB TV를 내년 CES에서 공개한다. 마이크로 RGB TV는 적·녹·청(…",
    "src": "ZDNet Korea",
    "date": "2026-12-16 10:44",
    "url": "https://zdnet.co.kr/view/?no=20261216100733"
@@ -242,6 +392,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 10:42",
    "url": "https://zdnet.co.kr/view/?no=20261216104247"
+  },
+  {
+   "id": "9c1f6ccecf17",
+   "cat": "경제",
+   "tags": [],
+   "title": "점심시간엔 스트레칭, 퇴근 후엔 미술관…글로벌세아그룹, 임직원 복지 강화",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 10:39",
+   "url": "https://www.hankyung.com/article/202612163224i"
   },
   {
    "id": "c802bc0d6177",
@@ -274,6 +434,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 10:34",
    "url": "https://zdnet.co.kr/view/?no=20261216101730"
+  },
+  {
+   "id": "25d769109b26",
+   "cat": "경제",
+   "tags": [],
+   "title": "주식투자 한도 2배로 '껑충'…대형 저축은행 규제 풀린다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 10:32",
+   "url": "https://www.hankyung.com/article/202612163063i"
   },
   {
    "id": "4d0775f0e418",
@@ -318,6 +488,26 @@
    "url": "https://www.hankyung.com/article/202612162954H"
   },
   {
+   "id": "7750cda26522",
+   "cat": "경제",
+   "tags": [],
+   "title": "바디프랜드, '세계일류상품' 6년 연속 유지…기술 수출 계약 6곳",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 10:26",
+   "url": "https://www.hankyung.com/article/202612163165i"
+  },
+  {
+   "id": "5b93ae805a7e",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"돈 받고 코인 추천하는 유튜버도 신고\"…투자방송도 규제 [디지털자산법 대해부⑩]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 10:25",
+   "url": "https://www.hankyung.com/article/202612163145i"
+  },
+  {
    "id": "aa9aa4c2cbb5",
    "cat": "공시",
    "tags": [
@@ -328,6 +518,28 @@
    "src": "DART 공시",
    "date": "2026-12-16 10:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000069"
+  },
+  {
+   "id": "48f3f01d09c0",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "머리카락 늘었다는데 주가 33% 폭락…탈모 신약에 무슨 일? [오기자의 미주ㅊㅊ]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 10:21",
+   "url": "https://www.hankyung.com/article/202612162981i"
+  },
+  {
+   "id": "3b6053d38cce",
+   "cat": "경제",
+   "tags": [],
+   "title": "탈모약 판 커지니 대박 났다…의외의 복병 등장 [오기자의 미주ㅊㅊ+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 10:21",
+   "url": "https://www.hankyung.com/article/202612163066i"
   },
   {
    "id": "95cec0a9b13b",
@@ -368,6 +580,16 @@
    "src": "전자신문",
    "date": "2026-12-16 10:20",
    "url": "https://www.etnews.com/20261216000128"
+  },
+  {
+   "id": "b8553ec0e94a",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"10년 전 산 캠핑 의자도 등록\"…헬리녹스, 제품 관리 앱 출시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 10:20",
+   "url": "https://www.hankyung.com/article/202612163115i"
   },
   {
    "id": "0fec247a7071",
@@ -555,7 +777,7 @@
    "id": "28bdda6b6880",
    "cat": "경제",
    "tags": [],
-   "title": "\"새해 첫날 떡국도 배달시켰다\"…국밥 176만 그릇 팔아보니 [권용훈의 트렌드워치]",
+   "title": "새해 첫날 끓여 먹던 떡국마저…달라진 한국인 식탁 풍경 [권용훈의 트렌드워치]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 10:00",
@@ -928,10 +1150,8 @@
   {
    "id": "5bf7189fb9b8",
    "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "美 엔비디아 3%대 급락에 '삼전닉스'도 휘청",
+   "tags": [],
+   "title": "밤엔 엔비디아, 출근하니 '17만전자'까지…개미들 두 번 울었다",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-16 09:26",
@@ -1146,6 +1366,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 09:07",
    "url": "https://zdnet.co.kr/view/?no=20261216090734"
+  },
+  {
+   "id": "900eeb6062f0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관, 美 76억달러 추가 투자금 요구 타당성 검토…관세 15% 유지 전망 - 직썰",
+   "desc": "김정관, 美 76억달러 추가 투자금 요구 타당성 검토…관세 15% 유지 전망 직썰",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 09:07",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FVFdzUE5McTJCUWZFUXgwNTNpZ3BZbmpaZkw0M0hyY1kyS3pSU0FaeDdsVXZLOWRUeXZOVDQtcE5oc1BqUzlIbEk1aXhrQmtMZUJQY3BxTWVkS2xwNExVMmM3TFExMU5L0gFsQVVfeXFMT1pOVEhtOER1dHlMQ2JlN3BFUDIxYXJDRERudlhvWmJMQXBibVlzaDdEcWRFTU5NODdlTjNGSVE2WHBYNFgyYWZBXzAtVTNpR0Q3ZlpmN29WMThzVWx4N1llLWlZM3ExdWZFaHls?oc=5"
   },
   {
    "id": "6ba173305a3d",
@@ -1700,8 +1932,10 @@
   {
    "id": "d1934324b6ab",
    "cat": "증권",
-   "tags": [],
-   "title": "[마켓라이브]금리 인상 우려에 코스피 4800대로…SK하이닉스 3%↓",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[마켓라이브]트럼프 'LNG' 한마디에 철강주 20% 급등…코스피는 4900선",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-16 08:10",
@@ -42573,244 +42807,6 @@
    "src": "전자신문",
    "date": "2026-12-10 09:43",
    "url": "https://www.etnews.com/20261210000088"
-  },
-  {
-   "id": "e2359434865b",
-   "cat": "증권",
-   "tags": [],
-   "title": "Fed, 내년 금리 두 번 더 올린다…증권가 \"다음은 3월\" [분석+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-10 09:42",
-   "url": "https://www.hankyung.com/article/2026121008526"
-  },
-  {
-   "id": "9b8bf185f7fb",
-   "cat": "증권",
-   "tags": [],
-   "title": "코오롱티슈진, 이틀 연속 반등…\"'TG-C' 임상 재도전\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-10 09:42",
-   "url": "https://www.hankyung.com/article/2026121009356"
-  },
-  {
-   "id": "50231f8ad338",
-   "cat": "증권",
-   "tags": [],
-   "title": "엔비디아 반등·브로드컴 깜짝 실적…반도체 기판주 불붙었다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-10 09:40",
-   "url": "https://www.hankyung.com/article/2026121010636"
-  },
-  {
-   "id": "864799a6cf28",
-   "cat": "업무",
-   "tags": [],
-   "title": "갤럭시S28, 배터리 얼마나 향상되나…6000mAh 탑재설",
-   "desc": "[지디넷코리아]삼성전자가 2028년 초 출시할 갤럭시S28 시리즈에 탑재될 배터리 용량에 대한 소식이 벌써부터 전해졌다.IT매체 폰아레나는 9일(현지시간) 노키아몹(Nokiamob) 보도를 인용해 삼성전자가 갤럭시S…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:39",
-   "url": "https://zdnet.co.kr/view/?no=20261210085235"
-  },
-  {
-   "id": "d14400eef477",
-   "cat": "IT",
-   "tags": [],
-   "title": "와디즈, 유그린 AI 나스 ‘NASync iDX 시리즈’ 국내 단독 출시",
-   "desc": "[지디넷코리아]와디즈가 유그린의 AI 네트워크 스토리지 신제품 'NASync iDX 시리즈'를 10일 한국 시장에 단독 출시한다. 기존 세 차례의 나스(NAS) 펀딩으로 누적 약 27억원을 모은 유그린의 후속작으로,…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:38",
-   "url": "https://zdnet.co.kr/view/?no=20261210093802"
-  },
-  {
-   "id": "a54d4248f032",
-   "cat": "IT",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "전기차 분리막 시장 27% 성장…SKIET는 20% 감소",
-   "desc": "[지디넷코리아]글로벌 전기차용 배터리 분리막 시장이 확대되는 가운데 중국계 공급사의 강세가 이어지고, SK아이이테크놀로지는 적재량과 점유율이 모두 하락했다.SNE리서치는 2026년 1~10월 세계 전기차용 배터리에…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:36",
-   "url": "https://zdnet.co.kr/view/?no=20261210093611"
-  },
-  {
-   "id": "ea482268129a",
-   "cat": "연예",
-   "tags": [],
-   "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-10 09:35",
-   "url": "https://www.hankyung.com/article/202612101010H"
-  },
-  {
-   "id": "35808094b2ec",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[단독] 삼성중공업 '원자력 LNG선' 상용화 장애물 제거...美 파트너사 군사 수출통제 제외 - 더구루",
-   "desc": "[단독] 삼성중공업 '원자력 LNG선' 상용화 장애물 제거...美 파트너사 군사 수출통제 제외 더구루",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 09:35",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1RmstLVNuUnpZSVRuWHdUdnRfd2Rmal85S2JQaEtyY3lIYzdRajdoOTFrb2w3LUo0bzBLRWlKQ196ZW1yZ2FBY1BnelphemdaVTB2VGRxNUttcGp0Wnc?oc=5"
-  },
-  {
-   "id": "59fd81aea876",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[단독] 삼성중공업 '원자력 LNG선' 상용화 장애물 제거...美 파트너사 군사 수출통제 제외 - 더구루",
-   "desc": "[단독] 삼성중공업 '원자력 LNG선' 상용화 장애물 제거...美 파트너사 군사 수출통제 제외 더구루",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 09:35",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEVU9WR2NYZFJGdTlaeHpITUpwR0F1NG51eVFHQ0VsRFlQTUE3VE1WVlpLLXF2LWNvQXhIZ3U3WGhvVlhNQWxXNmktb1JGSmozWktIYTY0elo5cVgtd1VVWkZFbw?oc=5"
-  },
-  {
-   "id": "58abc36f39cc",
-   "cat": "IT",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "법무법인 세종, 미국 국방조달 진출 돕는다",
-   "desc": "[지디넷코리아]법무법인 세종이 미국 국방조달 시장에 진출하려는 국내 방산기업에 사이버보안 인증과 계약 자문을 함께 제공한다. 한국우주항공산업협회와도 협력해 우주항공 기업의 수출통제와 해외 진출 등에 필요한 법률 지원…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:33",
-   "url": "https://zdnet.co.kr/view/?no=20261210093310"
-  },
-  {
-   "id": "1b057718f4e5",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI 도입 넘어 성과 창출로…600명 몰린 'ACC 2026' 개막",
-   "desc": "[지디넷코리아]기업들이 인공지능(AI) 도입을 넘어 실질적인 비즈니스 성과 창출에 주력하는 가운데 AI와 클라우드 기반의 새로운 성장 전략을 모색하는 자리가 마련됐다.AI 인프라 구축부터 에이전트 활용, 데이터 관리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:29",
-   "url": "https://zdnet.co.kr/view/?no=20261210092458"
-  },
-  {
-   "id": "8678111ec06f",
-   "cat": "IT",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "메타 주가 폭등시킨 '특급 비서'…드디어 한국 상륙",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-10 09:27",
-   "url": "https://www.hankyung.com/article/202612100961g"
-  },
-  {
-   "id": "6579bb7ae5c2",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "파블로항공, 특전사 등 5개 군산학연과 작전용 드론 개발 협력",
-   "desc": "[지디넷코리아]파블로항공은 육군 특수전사령부, 건국대학교, 경운대학교, 경희대학교, 한국전자기술연구원(KETI) 등 5개 기관과 특수작전용 드론 연구개발을 위한 업무협약(MOU)을 체결했다고 10일 밝혔다. 협약식은…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:26",
-   "url": "https://zdnet.co.kr/view/?no=20261210085519"
-  },
-  {
-   "id": "46e63203f89a",
-   "cat": "IT",
-   "tags": [],
-   "title": "올해 드론배송 6550회·총 거리 2만8748km…핵심부품 23종 국산화",
-   "desc": "[지디넷코리아]올해 드론배송 횟수는 지난해보다 25% 늘어난 6550회, 배송거리는 49% 증가한 2만8748km를 기록했다. 또 기술개발을 통해 모터·배터리 등 핵심부품 23종을 국산화했다.국토교통부는 10일 오전…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:24",
-   "url": "https://zdnet.co.kr/view/?no=20261210092417"
-  },
-  {
-   "id": "fa34c4aacd06",
-   "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "중진공, APEC 회원국과 스타트업 글로벌 성장 해법 모색",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 09:24",
-   "url": "https://www.hankyung.com/article/202612100962i"
-  },
-  {
-   "id": "d1c98b4a53f7",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "디앤디파마텍, 멧세라와 비만약 계약 해지 소식에 급락",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-10 09:22",
-   "url": "https://www.hankyung.com/article/2026121009636"
-  },
-  {
-   "id": "77fe47f89c78",
-   "cat": "사회",
-   "tags": [],
-   "title": "서울 지하철 5호선 광나루역 선로서 연기…한때 열차 운행 중단",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 09:22",
-   "url": "https://www.hankyung.com/article/202612100897i"
-  },
-  {
-   "id": "944ae6ac9c23",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[개장시황] 삼성전자 4%·SK하이닉스6% 강세…코스피 5400선 터치",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-10 09:21",
-   "url": "https://www.hankyung.com/article/202612100820i"
-  },
-  {
-   "id": "84f05a2cee2f",
-   "cat": "연예",
-   "tags": [],
-   "title": "비밀 모임 폭로했다가 유튜브 중단?…타일러, 직접 입 열었다",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-10 09:21",
-   "url": "https://www.hankyung.com/article/202612100928H"
-  },
-  {
-   "id": "204faa7fcc57",
-   "cat": "국제",
-   "tags": [],
-   "title": "엔비디아, 대만 출하 '과징금 폭탄' 경고… 내부 통제 '중대 결함'까지 시인 - 파이낸셜포스트",
-   "desc": "엔비디아, 대만 출하 '과징금 폭탄' 경고… 내부 통제 '중대 결함'까지 시인 파이낸셜포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 09:21",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBubTgwdG90bzRRVVFrRm44OEkzSDhHWHo0SXN1bkRUekpwaXRCTHpIWnduWXczRjVmQUNPY1V2WnVIdm9XNUREU3JCLWJ1N2JfUHZFNXBhM1ZXMU1NSWpMZnZwbzNLZzY4d1kyd2RuNzgyM1ZJ?oc=5"
-  },
-  {
-   "id": "864d9a882b7e",
-   "cat": "IT",
-   "tags": [],
-   "title": "이레산업 방두영 대표 서울금천경찰서장 감사장 수상",
-   "desc": "[지디넷코리아]이레산업은 방두영 대표가 서울금천경찰서장(강은미 서장)의 감사장을 수상했다고 9일 밝혔다.서울금천경찰서 측은 이레산업이 국가 주요시설에 특수 보안검색 장비를 성공적으로 구축·운영함으로써 실질적인 범죄예…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:20",
-   "url": "https://zdnet.co.kr/view/?no=20261210092056"
-  },
-  {
-   "id": "904c2312bd91",
-   "cat": "IT",
-   "tags": [],
-   "title": "펄어비스, 신작 ‘도깨비’ 게임플레이 영상 16일 공개",
-   "desc": "[지디넷코리아]펄어비스가 신작 오픈월드 액션 어드벤처 ‘도깨비(DokeV)’의 신규 게임플레이 영상 공개 일정을 예고했다.펄어비스(대표 허진영)는 ‘도깨비’ 티저 영상을 공개하고 공식 유튜브 채널에서 ‘2026 게임…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 09:20",
-   "url": "https://zdnet.co.kr/view/?no=20261210092027"
   }
  ]
 }
