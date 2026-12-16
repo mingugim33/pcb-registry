@@ -1,7 +1,169 @@
 {
  "month": "2026-12",
- "count": 9754,
+ "count": 9771,
  "items": [
+  {
+   "id": "aa5b77671ef4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)테크윙 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 14:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000212"
+  },
+  {
+   "id": "7e1ce238b7f0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KD - [기재정정]최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 14:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216900902"
+  },
+  {
+   "id": "2d44b74e115c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)HLB이노베이션 - [기재정정]주요사항보고서(무상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 14:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000170"
+  },
+  {
+   "id": "14ec11a50d96",
+   "cat": "업무",
+   "tags": [],
+   "title": "전력망 호황…LS전선, 美 버지니아에 구리소재 공장 준비",
+   "desc": "LS전선이 미국 빅테크들의 인공지능(AI) 데이터센터 투자에 힘입어 현지 생산시설 확대에 속도를 낸다. 자회사 한국미래소재가 미국 버지니아주에 공장 부지를 확보했다. 내년 상반기 착공해 2028~2029년 완공이 예…",
+   "src": "디일렉",
+   "date": "2026-12-16 14:27",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66920"
+  },
+  {
+   "id": "d0dad453de9c",
+   "cat": "IT",
+   "tags": [],
+   "title": "아이스크림미디어, 중·고교 교사 대상 1억원 규모 공모전 개최",
+   "desc": "[지디넷코리아]아이스크림미디어가 초등 교육 시장에서 쌓아온 콘텐츠와 기술 경쟁력을 기반으로 중등 교육 시장 공략에 나선다. 현직 교사들의 아이디어를 발굴해 과목별 특성에 맞는 교육 플랫폼을 구축한다는 계획이다.인공지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:21",
+   "url": "https://zdnet.co.kr/view/?no=20261216092600"
+  },
+  {
+   "id": "fe40dabf30e9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국피아이엠 - 주요사항보고서(무상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 14:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000206"
+  },
+  {
+   "id": "db43a2c16943",
+   "cat": "IT",
+   "tags": [],
+   "title": "KAIST CAMP 어워드에 심동빈·신인식 대표, 김월용 원장",
+   "desc": "[지디넷코리아]심동빈 스카이소프트젤 대표, 신인식 플루이즈 대표, 김월용 국가평생교육진흥원장이 각각 경영, 기술, 사회공헌 부문 ‘2026 카이스트 KCAMP 어워드’를 수상했다.시상은 KAIST 컨버전스 AMP(K…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:19",
+   "url": "https://zdnet.co.kr/view/?no=20261216141929"
+  },
+  {
+   "id": "e76647d7e6cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국피아이엠 - 주권매매거래정지 (무상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 14:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216900863"
+  },
+  {
+   "id": "fbfc1ffb60b3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)케이스퀘어부산장림데이터센터피에프브이 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 14:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000211"
+  },
+  {
+   "id": "69d42a5beb83",
+   "cat": "IT",
+   "tags": [],
+   "title": "시몬스 임직원, 이천 취약계층에 연탄 1000장 전달",
+   "desc": "[지디넷코리아]시몬스 임직원들이 본사가 있는 경기 이천의 난방 취약계층을 찾아 연탄과 먹거리를 전달했다.시몬스는 임직원 자원봉사단 ‘쉼표 프로젝트’가 지난 15일 이천시 백사면에서 연탄 나눔 활동을 진행했다고 16일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:13",
+   "url": "https://zdnet.co.kr/view/?no=20261216135946"
+  },
+  {
+   "id": "64a021835b23",
+   "cat": "IT",
+   "tags": [],
+   "title": "티오리 \"패치 공개 7일 전부터 공격 시작\"…AI 해킹 대비책 제안",
+   "desc": "[지디넷코리아]해킹에 인공지능(AI)을 활용하면서 공격 시점이 빨라지고 있다. 보안 패치가 공개되기 평균 7일 전부터 공격이 시작된다. 인증을 거치지 않고도 아무 숫자나 넣으면 개인정보가 출력괴는 웹페이지가 유출 통…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261216141047"
+  },
+  {
+   "id": "f99e050d4590",
+   "cat": "IT",
+   "tags": [],
+   "title": "허난성, 산업 혁신과 개방형 발전에 박차",
+   "desc": "[지디넷코리아]베이징2026년 12월 16일 /PRNewswire/ -- 차이나데일리(China Daily) 보도: At the north square of the Yingtianmen site at the Sui-…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261216141024"
+  },
+  {
+   "id": "19f4ad503df2",
+   "cat": "IT",
+   "tags": [],
+   "title": "PEA와 화웨이, 450MHz LTE 전력 전용망 공동 혁신 성과 발표",
+   "desc": "[지디넷코리아]방콕2026년 12월 16일 /PRNewswire/ -- 태국 지방전력청(Provincial Electricity Authority, PEA)과 화웨이(Huawei)가 450MHz LTE 전력 전용망…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261216141013"
+  },
+  {
+   "id": "8e1ffc4732d9",
+   "cat": "IT",
+   "tags": [],
+   "title": "두바이, 유니콘 기업 16곳 유치, 육성… 총 기업가치 666억 달러",
+   "desc": "[지디넷코리아]두바이, 아랍에미리트, 2026년 12월 16일 /PRNewswire/ -- 두바이 상공회의소(Dubai Chambers) 산하 세 상공회의소 중 한 곳인 두바이 디지털경제상공회의소(Dubai Cham…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261216141003"
+  },
+  {
+   "id": "e036b72f3cdc",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"단독 칩 성능 넘어 시스템 효율로\"…IITP, AI 반도체 R&D 청사진",
+   "desc": "[지디넷코리아]정보통신기획평가원(IITP)이 모델과 반도체를 함께 설계하고, 인공지능 데이터센터(AIDC)와 피지컬 인공지능(AI)으로 이어지는 연구개발(R&D) 로드맵을 제시했다. AI 모델 변화로 반도체 경쟁 무…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:05",
+   "url": "https://zdnet.co.kr/view/?no=20261216121539"
+  },
   {
    "id": "1e8112e57176",
    "cat": "국제",
@@ -13,6 +175,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 14:04",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmIyNTZoYzBhbDhJRF9Za3pPX2VhWUgzazRBUzBqU1NVNGtGRmFEbk1MOW44SWwtRDBxNk1QYzRHenc1MHRuRFIwT0RZeUxWZWY0S1VGSXNJckFxTzl5c2VnSjEwQi1CMUMzSkxacE5BQ3NlalhOV1RyUldaSE5vbGFmRUdXZF81TThpc0wxb1paNTYtWmdYNXh5X2xSQmJwRlBrNktxbXo3cGJVSXc?oc=5"
+  },
+  {
+   "id": "68577b9cb6a7",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성전자 DX부문 전 임원 600명 내년 연봉 동결",
+   "desc": "[지디넷코리아]삼성전자는 디바이스경험(DX)부문 전 임원 600여 명이 내년 연봉을 동결하기로 했다고 16일 밝혔다. 올해 2분기부터 이어진 영업손실에 대한 책임을 통감하고 내년 흑자 전환하겠다는 취지다. 연봉 동결…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 14:03",
+   "url": "https://zdnet.co.kr/view/?no=20261216135921"
   },
   {
    "id": "070cea378eb0",
@@ -3772,6 +3944,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 03:33",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wUUJpTWdmZFowOXg2U3ZuRXNaOGhTVjlfbEl1dnoxdDkwTDg5enQzNmlOX1VkTWQ5QjlFOTBVbE1ZZ2FMenRNZ0I3cDdFRHB3WndJQ0VXV3RlbkNldk85alh2MWF3eV9FcldGOVRKM2k2dDVTUVpncdIBeEFVX3lxTE0wUUJpTWdmZFowOXg2U3ZuRXNaOGhTVjlfbEl1dnoxdDkwTDg5enQzNmlOX1VkTWQ5QjlFOTBVbE1ZZ2FMenRNZ0I3cDdFRHB3WndJQ0VXV3RlbkNldk85alh2MWF3eV9FcldGOVRKM2k2dDVTUVpncQ?oc=5"
+  },
+  {
+   "id": "fd2f05e34366",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[마이애미 G20]브라질·캐나다·멕시코 3각 연대…트럼프 관세 공동 대응 - 뉴시스",
+   "desc": "[마이애미 G20]브라질·캐나다·멕시코 3각 연대…트럼프 관세 공동 대응 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 03:33",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rWGx4QTBJMjdzOVgzc0prRGlhRm5BdTRUcTRvN0tPMFBiMEp1WUJBcEVmNkNHZk5vbW9qTm1aZUVPcmNGNldNSFdjaG5IUldCNjZIWk5nNW1Qa0JlU1pRbtIBeEFVX3lxTE0wUUJpTWdmZFowOXg2U3ZuRXNaOGhTVjlfbEl1dnoxdDkwTDg5enQzNmlOX1VkTWQ5QjlFOTBVbE1ZZ2FMenRNZ0I3cDdFRHB3WndJQ0VXV3RlbkNldk85alh2MWF3eV9FcldGOVRKM2k2dDVTUVpncQ?oc=5"
   },
   {
    "id": "4c04082310f7",
