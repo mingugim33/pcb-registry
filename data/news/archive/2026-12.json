@@ -1,7 +1,201 @@
 {
  "month": "2026-12",
- "count": 9601,
+ "count": 9623,
  "items": [
+  {
+   "id": "ad050a18fb90",
+   "cat": "업무",
+   "tags": [],
+   "title": "Visionox to light up its 8.6-Gen ViP maskless OLED line on December 20, aims to start mass production in 2027",
+   "desc": "Visionox announced that it will hold a lighting ceremony for its 8.6-Gen V5 AMOLED production line in Hefei, China, on D…",
+   "src": "OLED-Info",
+   "date": "2026-12-16 11:00",
+   "url": "https://www.oled-info.com/visionox-light-its-86-gen-vip-maskless-oled-line-december-20-aims-start-mass"
+  },
+  {
+   "id": "3c9f31cb89ce",
+   "cat": "IT",
+   "tags": [],
+   "title": "'드론' 승부수 적중…SES AI, 배터리 증설 박차",
+   "desc": "[지디넷코리아][충주=김윤희 기자] “다른 설비에 비해 처리 속도가 느린 스태커가 병목입니다. (…) 젤리롤을 제조하는 설비도 처리 시간이 오래 걸려 증설을 위해 설비를 추가 구매하려 합니다.”지난 15일 SES A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 11:00",
+   "url": "https://zdnet.co.kr/view/?no=20261216084711"
+  },
+  {
+   "id": "3e3b9f240875",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 시대 대비해 '원앱' 키운다지만…정작 AI는 앱을 열지 않는다",
+   "desc": "[지디넷코리아]인공지능(AI) 시대의 고객 접점을 사수하겠다며 국내 금융권이 모든 서비스와 광고를 한데 묶는 ‘원앱(One-App)’ 경쟁에 매달리고 있다. 그러나 앱 화면을 열지 않는 ‘제로 UI’가 본질인 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:58",
+   "url": "https://zdnet.co.kr/view/?no=20261216085126"
+  },
+  {
+   "id": "e71daad60296",
+   "cat": "IT",
+   "tags": [],
+   "title": "MS, 기업용 코파일럿 주간 이용자 8천만명 돌파…1년 만에 2배↑",
+   "desc": "[지디넷코리아]마이크로소프트의 기업용 인공지능(AI) 비서 '코파일럿' 주간 활성 이용자 수가 1년 만에 두 배 이상 늘어 8천만명을 넘어섰다.16일 블룸버그 등 외신에 따르면 제이콥 안드레우 마이크로소프트 수석부사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:57",
+   "url": "https://zdnet.co.kr/view/?no=20261216085604"
+  },
+  {
+   "id": "ae2d84739d74",
+   "cat": "IT",
+   "tags": [],
+   "title": "[AI 고속도로] 코어위브, 43억 달러 조달…메타 공급용 GPU 6만개 확보 나선다",
+   "desc": "[지디넷코리아]미국 인공지능(AI) 클라우드 기업 코어위브가 43억 달러 규모 자금을 조달해 메타에 공급할 그래픽처리장치(GPU) 약 6만 개를 확보한다. 고객사와의 장기 공급 계약을 기반으로 자금 조달 비용을 낮추…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:57",
+   "url": "https://zdnet.co.kr/view/?no=20261216090337"
+  },
+  {
+   "id": "17641cde853c",
+   "cat": "IT",
+   "tags": [],
+   "title": "日 카도카와 계열사, 인디게임 공유 플랫폼 ‘게임 메구린’ 출시",
+   "desc": "[지디넷코리아]일본 카도카와 계열사 갓차갓차게임즈가 인디게임 공유 플랫폼 ‘게임 메구린’을 출시했다고 일본 게임 전문매체 게임비즈가 15일(현지시간) 보도했다.보도에 따르면 게임 제작 도구 ‘RPG 만들기’ 시리즈를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:56",
+   "url": "https://zdnet.co.kr/view/?no=20261216093811"
+  },
+  {
+   "id": "be6f510d574c",
+   "cat": "IT",
+   "tags": [],
+   "title": "유비소프트, 토탈워 개발 책임자 영입…레이맨·페르시아의 왕자 맡긴다",
+   "desc": "[지디넷코리아]유비소프트가 전략 시뮬레이션 게임 '토탈 워' 시리즈 개발을 이끈 로저 콜럼 크리에이티브 어셈블리 부사장을 영입했다.15일(현지시간) 영국 게임 전문매체 비디오게임크로니클(VGC)에 따르면 유비소프트는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:56",
+   "url": "https://zdnet.co.kr/view/?no=20261216094007"
+  },
+  {
+   "id": "4a1d98ce05e5",
+   "cat": "IT",
+   "tags": [],
+   "title": "美는 스테이블코인 인가 돌입했는데…韓, 유통 논의도 뒷전",
+   "desc": "[지디넷코리아]원화 스테이블코인 법제화를 위한 디지털자산법이 국회에 발의됐지만 여전히 발행 주체를 둘러싼 논쟁에 머물러 있다는 지적이 나온다. 미국은 스테이블코인 발행업 인가 절차에 돌입한 반면, 국내에서는 정작 스…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:56",
+   "url": "https://zdnet.co.kr/view/?no=20261216100400"
+  },
+  {
+   "id": "488e9d7bc2e6",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 위험에 머리 맞대는 미·중…트럼프, 규제 가능성 시사",
+   "desc": "[지디넷코리아]인공지능(AI) 기술 패권을 두고 경쟁하는 미국과 중국이 AI 개발에 따른 위험을 줄이기 위한 규제 방안을 논의할 전망이다.15일(현지시간) 블룸버그통신에 따르면 도널드 트럼프 미국 대통령은 이날 미국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:56",
+   "url": "https://zdnet.co.kr/view/?no=20261216084656"
+  },
+  {
+   "id": "cfa344944207",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT나스미디어, 카카오 ‘올해의 광고 파트너’ 선정",
+   "desc": "[지디넷코리아]KT나스미디어는 지난 10일 열린 ‘2026 카카오 파트너스 어워즈’에서 ‘파트너 오브 더 이어’를 받았다고 밝혔다. 새 광고주를 유치하고 카카오의 다양한 광고 상품 이용을 늘린 점이 높은 평가를 받았…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:54",
+   "url": "https://zdnet.co.kr/view/?no=20261216105450"
+  },
+  {
+   "id": "96bc057f17de",
+   "cat": "IT",
+   "tags": [],
+   "title": "한미마이크로닉스, 굿네이버스와 사회공헌 협약",
+   "desc": "[지디넷코리아]한미마이크로닉스가 지난 7일 글로벌 아동권리 보호 단체 굿네이버스와 사회공헌 협약을 맺고 후원금을 전달했다고 밝혔다.굿네이버스는 1991년 아동권리 향상을 위해 설립된 글로벌 비정부기구(NGO)다. 한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:53",
+   "url": "https://zdnet.co.kr/view/?no=20261216105315"
+  },
+  {
+   "id": "a8d5dc56f4dd",
+   "cat": "업무",
+   "tags": [],
+   "title": "영광YKMC, 66억 선제 시설투자…반도체 사업 확대",
+   "desc": "[지디넷코리아]반도체·디스플레이 장비 부품기업 영광와이케이엠씨(YKMC)는 충남 아산시 둔포면 사업장에 신규 기계장치 5대를 도입할 계획이라고 16일 밝혔다.이번 투자는 글로벌 반도체 장비부품 수요 확대에 대응해 생…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:53",
+   "url": "https://zdnet.co.kr/view/?no=20261216102704"
+  },
+  {
+   "id": "cf190f4f6e32",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나[박신영의 월가 아나토미] - 한국경제",
+   "desc": "엔비디아 GPU 중국 수출 제한…미국에 부메랑 되나[박신영의 월가 아나토미] 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 10:52",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80eXIza25xSnAyaWpDbEg0Q2hDV2o4bzZwZkNLY211TWc2WWw5UExXOHUxdFNWV0V4UExxTDhlTjE5djBMRElqU2ZEYmdoVlM1TUdNTkVXbnZPUQ?oc=5"
+  },
+  {
+   "id": "9fc0d1f6ee71",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 차세대 칩 핵심 ’BSPD’ 기술 수출통제…한국은 ’면제’·대만은 ’제재’, 파운드리 판도 흔들 By The Guru - Investing.com 한국어",
+   "desc": "美, 차세대 칩 핵심 ’BSPD’ 기술 수출통제…한국은 ’면제’·대만은 ’제재’, 파운드리 판도 흔들 By The Guru Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 10:51",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01eXFVT2wtMksyZjg0bnBxNmljYkJqV2FibWhBNW5YY3ZWLXRUSXBUa2tPM0Q2czhrdHVZcjFBM25Va3ZfMFV3NEFmVUNsM3VTcGVWYjJUNjZuUDFIVzJ5LTZ5bUFsR0F5VjhKYnJ0Tkg?oc=5"
+  },
+  {
+   "id": "30e5587caf13",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)빅텍 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 10:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216900309"
+  },
+  {
+   "id": "392b6ecf1d72",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"스타벅스 마시면 암 걸린다\"…저격 영상 쏟아진 '뜻밖의 이유'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 10:49",
+   "url": "https://www.hankyung.com/article/202612163102i"
+  },
+  {
+   "id": "82e84d26f66b",
+   "cat": "업무",
+   "tags": [],
+   "title": "딥엑스, 국산 NPU 기반 '피지컬 AI 경진대회' 개최...28일부터 접수",
+   "desc": "[지디넷코리아]초저전력 인공지능(AI) 반도체 기업 딥엑스가 국산 신경망처리장치(NPU)로 실제 기기에서 작동하는 AI를 구현하는 대학생 경진대회를 연다. 접수 기간은 28일부터 내년 1월 8일까지다. 본선 50개…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:48",
+   "url": "https://zdnet.co.kr/view/?no=20261216101755"
+  },
+  {
+   "id": "69152966b047",
+   "cat": "IT",
+   "tags": [],
+   "title": "CJ ENM, 잠재고객 시청 패턴 분석해 TV광고 내보낸다",
+   "desc": "[지디넷코리아]CJ ENM이 광고주별로 잠재고객이 주로 보는 TV 채널과 시간대를 찾아 광고를 내보내는 서비스를 내년 상반기 출시한다. 아웃도어 브랜드 시에라 디자인을 대상으로 시범 운영한 결과 잠재고객에게 광고가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:47",
+   "url": "https://zdnet.co.kr/view/?no=20261216104721"
+  },
+  {
+   "id": "a7b44ca08914",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG전자, CES서 세계 첫 '4색 LED+컬러필터' 마이크로 RGB TV 공개",
+   "desc": "[지디넷코리아]LG전자가 후면광원(BLU)으로 사용하는 미니 발광다이오드(LED)와, 색을 구현하는 컬러필터에 각각 4색을 적용한 마이크로 RGB TV를 내년 CES에서 공개한다. 마이크로 RGB TV는 액정표시장치…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:44",
+   "url": "https://zdnet.co.kr/view/?no=20261216100733"
+  },
   {
    "id": "5b39448019a8",
    "cat": "업무",
@@ -16,6 +210,16 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPakNuWDBKa0ZGbVNTZzVlZ1p2TlN5TDlyMVItUnlqcHFBVE9kWXltTkRrT2VwQVJOd3IyTUN1TWtHQXRsSW1QaWdtZUctOG82X0ZXNjhqN1ZTTTNFemlqV0FQT2w1dFhpZlZRZ25LcHpiUi14dWpvVGJLTzZmbzUzYw?oc=5"
   },
   {
+   "id": "1df6141cfb9b",
+   "cat": "IT",
+   "tags": [],
+   "title": "클루커스, 국내 클라우드 우수기업 선정…NIPA 원장상 수상",
+   "desc": "[지디넷코리아]클루커스가 국내 클라우드 산업 발전과 기술·서비스 경쟁력 강화에 기여한 공로를 인정받았다.클루커스는 지난 15일 서울 JW메리어트호텔에서 열린 '제5회 AI·클라우드인의 밤'에서 '2026년 국내 클라…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:42",
+   "url": "https://zdnet.co.kr/view/?no=20261216104247"
+  },
+  {
    "id": "c802bc0d6177",
    "cat": "IT",
    "tags": [],
@@ -24,6 +228,28 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-16 10:38",
    "url": "https://www.hankyung.com/article/202612163228i"
+  },
+  {
+   "id": "353d60c1d84a",
+   "cat": "IT",
+   "tags": [],
+   "title": "가온아이, 'AI·클라우드인의 밤'서 클라우드 MVP 수상…SaaS 확산 공로",
+   "desc": "[지디넷코리아]가온아이가 국내 서비스형 소프트웨어(SaaS) 기술 확산과 민간 상용 SaaS 시장 활성화에 기여한 공로를 인정받았다.가온아이는 지난 15일 JW메리어트호텔 서울에서 열린 'AI·클라우드인의 밤'에서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:37",
+   "url": "https://zdnet.co.kr/view/?no=20261216103712"
+  },
+  {
+   "id": "2d61e1c96984",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "신라면세점, 리페라·코링코 단독으로 선보인다",
+   "desc": "[지디넷코리아]신라면세점이 미용 기기와 속눈썹으로 온라인 뷰티 상품 구성을 넓힌다. 국내 브랜드와의 단독 협업을 통해 상품을 차별화하고 해외 고객과의 접점도 확대한다는 구상이다.신라면세점은 신라인터넷면세점에서 셀퓨전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-16 10:34",
+   "url": "https://zdnet.co.kr/view/?no=20261216101730"
   },
   {
    "id": "4d0775f0e418",
