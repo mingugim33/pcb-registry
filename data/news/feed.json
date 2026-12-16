@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-16 18:30",
+ "updated": "2026-12-16 18:45",
  "count": 4000,
  "items": [
+  {
+   "id": "3593600ff7f1",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성 차세대 저전력 D램, 스마트폰보다 AI 서버서 전환 빠를 듯",
+   "desc": "스마트폰 등 모바일 기기에 주로 쓰여온 저전력 D램(LPDDR)의 세대 전환이 인공지능(AI) 서버 시장에서 더 빠르게 이뤄질 것으로 보인다.모바일 기기 제조사들이 비싼 가격 탓에 LPDDR6 채택을 부담스러워하기…",
+   "src": "디일렉",
+   "date": "2026-12-16 18:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66933"
+  },
+  {
+   "id": "3cc5639b7452",
+   "cat": "업무",
+   "tags": [],
+   "title": "한화오션, 22년 만에 중형 가스 운반선 수주",
+   "desc": "한화오션은 지난 15일 아시아 지역 선주로부터 중형 가스 운반선(MGC) 2척을 수주했다고 16일 밝혔다. MGC 2척은 4만5000㎥급으로 LPG 이중 연료 추진 엔진을 탑재한 친환경 선박이다. LPG, 암모니아,…",
+   "src": "디일렉",
+   "date": "2026-12-16 18:39",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66945"
+  },
+  {
+   "id": "9d6981167a6b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[2026 글로벌 패션 10대 뉴스] 전쟁·관세가 지도 흔들고 폭염이 달력 바꿨다 - 한국섬유신문",
+   "desc": "[2026 글로벌 패션 10대 뉴스] 전쟁·관세가 지도 흔들고 폭염이 달력 바꿨다 한국섬유신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 18:38",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00TG83T3hGc0FoUjYtczQ5ajRBRXkwQk9lTmRFa25Pdkw4UVBHVzFYcEY3dF81Qm83bjN3WDczVEFYZTExcFZhQXkzVGdzY1Z1VFV5SHBrODdtNzlpNkpPdkxLX3UyMDA?oc=5"
+  },
   {
    "id": "25a8e39ac0d6",
    "cat": "업무",
@@ -13,6 +45,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 18:24",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CNTloeEVfOXhQd2o0QTAwVUZpRHlDSFRMc3l2dkZFWVc0LU9oeHlfV19KQ2ViLW80Tk1wTkhzbmRxMGExZVdEcmdqNjU5LTFPWFRzbkl2aVBDUQ?oc=5"
+  },
+  {
+   "id": "c85096939ca5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 관세 환급, 길 열렸지만 중소기업은 신청부터 난항 - 산업일보",
+   "desc": "美 관세 환급, 길 열렸지만 중소기업은 신청부터 난항 산업일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 18:24",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RNURoVGVuNDNMM01DNWowV3g2WURWdXZkOXNHbEVxa3pnMDR3MUFxdU90R0VYcjY3NWJhWHphMnB6OTUx?oc=5"
   },
   {
    "id": "ef658d6050e1",
@@ -42750,48 +42794,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-10 17:27",
    "url": "https://zdnet.co.kr/view/?no=20261210172719"
-  },
-  {
-   "id": "7dddcd180ccb",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)젠큐릭스 - 투자판단관련주요경영사항 (GenesWell BCT의 일본 IP 양수도계약 체결)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:27",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900877"
-  },
-  {
-   "id": "4a367eb33802",
-   "cat": "증권",
-   "tags": [],
-   "title": "4년 내내 배당 한 푼도 못 받았는데…'오히려 좋아' 무슨 일?",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-10 17:27",
-   "url": "https://www.hankyung.com/article/2026121026431"
-  },
-  {
-   "id": "af8ffbacea83",
-   "cat": "국제",
-   "tags": [],
-   "title": "너도나도 쓴다는데 '돈을 못 벌어요'…AI 덮친 '섬뜩한 경고'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-10 17:27",
-   "url": "https://www.hankyung.com/article/2026121026531"
-  },
-  {
-   "id": "c332d059f79f",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"토스트 알바 해볼까?\"…'1900만뷰 영상' 게임으로 재탄생",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 17:27",
-   "url": "https://www.hankyung.com/article/2026121025647"
   }
  ]
 }
