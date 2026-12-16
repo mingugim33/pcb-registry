@@ -1,7 +1,68 @@
 {
  "month": "2026-12",
- "count": 9830,
+ "count": 9844,
  "items": [
+  {
+   "id": "4b6716604098",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KB금융 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 15:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000274"
+  },
+  {
+   "id": "459ae3674ab7",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[미국 특징주] 오라클, 대중 AI 칩 수출규제 강화에 선불금 133억 달러 반환 예정 - 뉴스핌",
+   "desc": "[미국 특징주] 오라클, 대중 AI 칩 수출규제 강화에 선불금 133억 달러 반환 예정 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 15:42",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vVGVnaW9KZjVBaWJ4aXBMNENBTkZLUURwS2V1RWR2a1dYMG40QUc3bEF2dmctcG9FZVdodWJNZVlHaEJlYS1aNTl4UmMzV2hVa1JHZU9VdU9wSEFQ?oc=5"
+  },
+  {
+   "id": "721516606b50",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아나패스 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 15:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000279"
+  },
+  {
+   "id": "c12a6a94dc62",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD현대중공업 - 영업(잠정)실적(공정공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 15:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801175"
+  },
+  {
+   "id": "0e56171f762f",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대만, 베트남산 STS냉연 반덤핑 예비판정 연기 - 철강금속신문",
+   "desc": "대만, 베트남산 STS냉연 반덤핑 예비판정 연기 철강금속신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 15:31",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Zb1hwM3Q0NEcyZjVjTHYwbjVqUkg1VGQyWXRBYXlHU1pYUmlFdW9WNkRsNXNuUEZJaTMtNjJFSUpuRl9FVEpyeGF1TmwyMm9UWFFOZTBJc3JNR0Zza2tEdFZsZGFZeWZmTHc?oc=5"
+  },
   {
    "id": "7bf5a2028bf0",
    "cat": "IT",
@@ -11,6 +72,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 15:28",
    "url": "https://zdnet.co.kr/view/?no=20261216152809"
+  },
+  {
+   "id": "507f52e1c4d3",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI가 바꾼 병원…응급 처치 44분 빨라지고 심장 관리 공백 줄었다",
+   "desc": "국내 병원들이 인공지능(AI)·디지털 기술로 치료 지연을 줄이고, 환자 감시 공백을 메우고 있다. 심전도 AI로 고칼륨혈증(혈중 칼륨 과다) 응급환자 처치를 44분 앞당기고, 심전도 감시에서 빠진 입원환자를 매일 찾…",
+   "src": "전자신문",
+   "date": "2026-12-16 15:27",
+   "url": "https://www.etnews.com/20261216000350"
   },
   {
    "id": "998eb51b42b1",
@@ -81,6 +152,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261216151752"
   },
   {
+   "id": "40fc999a4ccc",
+   "cat": "증권",
+   "tags": [],
+   "title": "19년째 '구조대'가 안 오는 이유는?…중국 증시 잔혹사 살펴보니",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 15:16",
+   "url": "https://www.hankyung.com/article/202612151632i"
+  },
+  {
    "id": "d5f6617e4644",
    "cat": "업무",
    "tags": [
@@ -91,6 +172,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 15:15",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfVzJuN0xHN09NTlpYNjZkOUZ6VGdXTmZDU1RvY0dGdlZpZGFjdTJXMWhmM01sQmVVSWhTbjJ0aGZWRnNsTjF3NlN2ZFF5RWU4QVVoOWtPdEphVTBYUkZYZGktYlFJTDdLLWc?oc=5"
+  },
+  {
+   "id": "ace28f1881ce",
+   "cat": "증권",
+   "tags": [],
+   "title": "“토큰상품도 주식처럼”…미래에셋증권, 홍콩서 전용 마켓플레이스 출시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 15:12",
+   "url": "https://www.hankyung.com/article/202612163816i"
   },
   {
    "id": "52d5c3e0373e",
@@ -167,6 +258,26 @@
    "src": "전자신문",
    "date": "2026-12-16 15:00",
    "url": "https://www.etnews.com/20261216000336"
+  },
+  {
+   "id": "145c9155db2b",
+   "cat": "증권",
+   "tags": [],
+   "title": "금감원, 금융보안 전담국 신설…민생특사경 준비단도 출범",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 15:00",
+   "url": "https://www.hankyung.com/article/2026121638946"
+  },
+  {
+   "id": "39aaeaaaa08b",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"내년 주식·채권 '6대4' 투자 공식 흔들릴 것…분산투자 유효\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 15:00",
+   "url": "https://www.hankyung.com/article/202612163842i"
   },
   {
    "id": "85cc8067bf7a",
@@ -313,6 +424,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 14:44",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oblMwR1ZjU1RWV2FxZmtfUmNadW9LbVRMdUs2UUxlWVpoOWFVaXlWaHVMQUo0eTZrYmlId08zTW9DcGRaaVRlcmNkR2IwVHZ4QXBndVNn?oc=5"
+  },
+  {
+   "id": "a88eb982a2a2",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"전세계 최초\"…벤츠가 인천공항 면세점에 연 '오너 전용 라운지' [영상]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 14:43",
+   "url": "https://www.hankyung.com/article/202612163442g"
+  },
+  {
+   "id": "e616537417b2",
+   "cat": "경제",
+   "tags": [],
+   "title": "올해 연말정산 '이것' 모르면 손해…월세·교육비 공제 확대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 14:42",
+   "url": "https://www.hankyung.com/article/2026121638117"
   },
   {
    "id": "a79c0544d0f0",
@@ -1173,6 +1304,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66855"
   },
   {
+   "id": "4cb73cdb08f0",
+   "cat": "일반",
+   "tags": [],
+   "title": "美 SES AI, 드론 배터리 사업 본격화…충주공장 300만셀로 증설",
+   "desc": "미국 배터리 기업 SES AI가 드론용 배터리 사업을 본격화하며 내년 충주공장 생산능력을 연간 300만셀로 3배 확대한다. 16일 SES AI는 내년 2분기 말까지 500만달러를 추가 투자해 연간 생산능력을 현재 1…",
+   "src": "전자신문",
+   "date": "2026-12-16 13:10",
+   "url": "https://www.etnews.com/20261216000227"
+  },
+  {
    "id": "2f7c6d8bcfa2",
    "cat": "IT",
    "tags": [],
@@ -1918,6 +2059,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 10:58",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhZDFycmVJT0hUQmd5T1VuU0xjc19DRGFFOW9BQThIc3ZEUEowX3JkcDkwakdMdm1QZ29xNlJ4TlNfcExNWDdqcUswbGpKeGZyRXBiVkM2bDhFS2N6WTc0atIBYEFVX3lxTFBhZDFycmVJT0hUQmd5T1VuU0xjc19DRGFFOW9BQThIc3ZEUEowX3JkcDkwakdMdm1QZ29xNlJ4TlNfcExNWDdqcUswbGpKeGZyRXBiVkM2bDhFS2N6WTc0ag?oc=5"
+  },
+  {
+   "id": "23682d1f0f71",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아칩 노리는 중국군…\"美수출규제에도 300차례 구매 시도\" - 연합뉴스",
+   "desc": "엔비디아칩 노리는 중국군…\"美수출규제에도 300차례 구매 시도\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 10:58",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xOWFWZTl0V0pkUzYwRS1qeXVMT09LMVV6Wk04a2phNVZDejNGVUNUaFBmNS1XV2pOSmlUakhkbkRidF9sV1plUFB5b0VTZE1rM0pneURLNnFHVGPSAWBBVV95cUxQYWQxcnJlSU9IVEJneU9VblNMY3NfQ0RhRTlvQUE4SHN2RFBKMF9yZHA5MGpHTHZtUGdvcTZSeE5TX3BMTVg3anFLMGxqSnhmckVwYlZDNmw4RUtjelk3NGo?oc=5"
   },
   {
    "id": "e71daad60296",
