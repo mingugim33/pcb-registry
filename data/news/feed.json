@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-16 18:00",
+ "updated": "2026-12-16 18:15",
  "count": 4000,
  "items": [
+  {
+   "id": "5c286d69a7a4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성바이오로직스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 18:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801930"
+  },
+  {
+   "id": "b46b98cf1f6e",
+   "cat": "일반",
+   "tags": [],
+   "title": "청담르엘 배달 갈등에 배민도 나섰다…관리사무소에 협조 요청",
+   "desc": "서울 강남구 청담르엘아파트의 배달 오토바이 출입 제한을 둘러싼 갈등이 격화하자 배달의민족(배민)도 사태 해결에 나섰다. 업계에선 플랫폼의 대응만으로는 한계가 있어 입주민과 라이더, 정부가 함께 상생안을 마련하는 게…",
+   "src": "전자신문",
+   "date": "2026-12-16 18:01",
+   "url": "https://www.etnews.com/20261216000427"
+  },
+  {
+   "id": "78a1c6a03cf1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 목소리만 들리는 美中 정상회담... 트럼프, 반도체 수출통제 대신 확대 거론[이상은의 워싱턴나우] - 한국경제",
+   "desc": "中 목소리만 들리는 美中 정상회담... 트럼프, 반도체 수출통제 대신 확대 거론[이상은의 워싱턴나우] 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 18:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nTGtyRHNaa29VTTcwNHRWSWJOeTZDeW9qTm9aUkE0UlVsa1dpV2ZGMzNCUFV5eDdBWVJFTlNvRjZrb1htc2gxdlRfNE5teU9KX2s0SmhGendYdw?oc=5"
+  },
   {
    "id": "b69420527898",
    "cat": "공시",
@@ -45,6 +79,26 @@
    "src": "DART 공시",
    "date": "2026-12-16 17:57",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901917"
+  },
+  {
+   "id": "3ba99a60ab1e",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 문점옥씨 별세 外",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:56",
+   "url": "https://www.hankyung.com/article/2026121647031"
+  },
+  {
+   "id": "f20a9506796d",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 문화체육관광부 ; 공정거래위원회 ; 금융감독원 등",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:56",
+   "url": "https://www.hankyung.com/article/2026121647001"
   },
   {
    "id": "b36cac167d7a",
@@ -101,6 +155,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901899"
   },
   {
+   "id": "a7fc7769b004",
+   "cat": "사회",
+   "tags": [],
+   "title": "내년부터 변호사 광고에 'OO 출신' 못 쓴다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:49",
+   "url": "https://www.hankyung.com/article/2026121645811"
+  },
+  {
    "id": "a1e8bdf3185e",
    "cat": "공시",
    "tags": [
@@ -111,6 +175,16 @@
    "src": "DART 공시",
    "date": "2026-12-16 17:48",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000451"
+  },
+  {
+   "id": "54fdb9cc3e35",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 궁궐·왕릉 방문객 2000만명 돌파",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:48",
+   "url": "https://www.hankyung.com/article/2026121645791"
   },
   {
    "id": "eacb35319c1b",
@@ -125,6 +199,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901847"
   },
   {
+   "id": "5b2d294a819e",
+   "cat": "사회",
+   "tags": [],
+   "title": "'曺 탄핵'에 법원장 첫 사의…고려대, 학생총회까지 소집",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:47",
+   "url": "https://www.hankyung.com/article/2026121645801"
+  },
+  {
    "id": "30d9f0ea4205",
    "cat": "경제",
    "tags": [],
@@ -133,6 +217,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-16 17:46",
    "url": "https://www.hankyung.com/article/2026121645901"
+  },
+  {
+   "id": "4fb4ce24bbc5",
+   "cat": "사회",
+   "tags": [
+    "공시"
+   ],
+   "title": "서울, 공공시설에 '동네 거실' 만든다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:46",
+   "url": "https://www.hankyung.com/article/2026121645731"
   },
   {
    "id": "0c1ee83c5235",
@@ -155,6 +251,26 @@
    "src": "DART 공시",
    "date": "2026-12-16 17:45",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801891"
+  },
+  {
+   "id": "58b5711c982c",
+   "cat": "사회",
+   "tags": [],
+   "title": "'퇴직금 미지급' 쿠팡CFS 前·現대표 1심 무죄",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:45",
+   "url": "https://www.hankyung.com/article/2026121645711"
+  },
+  {
+   "id": "8c9336aff86d",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 행복공감봉사단, 취약계층에 생필품 전달",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:45",
+   "url": "https://www.hankyung.com/article/202612164658i"
   },
   {
    "id": "c7525635739b",
@@ -197,6 +313,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-16 17:41",
    "url": "https://www.hankyung.com/article/2026121645511"
+  },
+  {
+   "id": "e3ef763353de",
+   "cat": "일반",
+   "tags": [],
+   "title": "'3배 수익률' 1등 ETF만 믿었는데…1억 넣은 개미들은 반토막 났다",
+   "desc": "올해 상반기 국내 상장지수펀드(ETF) 시장에서 가장 높은 성적을 거뒀던 상품에 6개월 전 1억원을 투자했다면 현재 남은 돈은 5000만원에도 못 미치는 것으로 나타났다. ETF가 여러 종목에 투자하는 방식으로 위험…",
+   "src": "전자신문",
+   "date": "2026-12-16 17:40",
+   "url": "https://www.etnews.com/20261216000421"
   },
   {
    "id": "34a3ba2bf050",
@@ -257,6 +383,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901892"
   },
   {
+   "id": "1afc2ca59739",
+   "cat": "증권",
+   "tags": [],
+   "title": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:38",
+   "url": "https://www.hankyung.com/article/2026121646121"
+  },
+  {
    "id": "809ecc2ae2b7",
    "cat": "업무",
    "tags": [
@@ -267,6 +403,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 17:37",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yYTVPeFUwdW1iRlJaSlROdkdzQXVrZjc1ZkRtRGxQUkxOQ2JoUlIteHB0TnlNYzR5T1VuM2V0VFVvNzRmVTlzMkR1Y0JySEVXdVUydEx6SkwyaFZJX1dn?oc=5"
+  },
+  {
+   "id": "d3594a8414d9",
+   "cat": "증권",
+   "tags": [],
+   "title": "한국 증시 흔드는 MSCI ETF 분배금",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:37",
+   "url": "https://www.hankyung.com/article/2026121646111"
+  },
+  {
+   "id": "bb21f2584d47",
+   "cat": "증권",
+   "tags": [],
+   "title": "미래에셋證 'MAPS'에 토큰화 자산 플랫폼 열어",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:36",
+   "url": "https://www.hankyung.com/article/2026121646181"
   },
   {
    "id": "681a21479ec2",
@@ -313,6 +469,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801885"
   },
   {
+   "id": "72a144a7eefa",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "약세장 버티는 고배당주…삼전, 올 배당금 11배 늘리나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:35",
+   "url": "https://www.hankyung.com/article/2026121646141"
+  },
+  {
+   "id": "d99d8c45efca",
+   "cat": "증권",
+   "tags": [],
+   "title": "내년부터 모든 증권사 유동성 규제…종투사 3년·중소형 5년 걸쳐 상향",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 17:35",
+   "url": "https://www.hankyung.com/article/2026121645776"
+  },
+  {
    "id": "da7b42fe9bf9",
    "cat": "업무",
    "tags": [
@@ -345,6 +523,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-16 17:34",
    "url": "https://www.hankyung.com/article/2026121645421"
+  },
+  {
+   "id": "a8437ec01f31",
+   "cat": "업무",
+   "tags": [],
+   "title": "TSMC, 텍사스에 공장 건설…30.5조원 투자",
+   "desc": "세계 최대 파운드리(반도체 위탁생산) 업체인 대만 TSMC가 미국 텍사스주에 공장을 건설할 계획인 것으로 알려졌다. 총 투자 금액은 226억 달러(약 30조5000억원)다. 15일(현지시간) 로이터·블룸버그통신 등에…",
+   "src": "전자신문",
+   "date": "2026-12-16 17:34",
+   "url": "https://www.etnews.com/20261216000420"
   },
   {
    "id": "da8749408bc4",
@@ -591,6 +779,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216901864"
   },
   {
+   "id": "7cdc51bd42a9",
+   "cat": "사회",
+   "tags": [],
+   "title": "2억 넘는 코인 빚 1260만원만 갚고 끝?…개인회생 사연 '논란'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:25",
+   "url": "https://www.hankyung.com/article/2026121643447"
+  },
+  {
    "id": "02a98e6423db",
    "cat": "공시",
    "tags": [
@@ -611,6 +809,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-16 17:22",
    "url": "https://www.hankyung.com/article/2026121641957"
+  },
+  {
+   "id": "18f3d4e549a0",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산, 재정 투입없이 '중리산 관광단지' 짓는다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:22",
+   "url": "https://www.hankyung.com/article/2026121644891"
   },
   {
    "id": "4477d4b6e849",
@@ -645,6 +853,26 @@
    "url": "https://www.hankyung.com/article/202612163635i"
   },
   {
+   "id": "1fb95f8bdefe",
+   "cat": "사회",
+   "tags": [],
+   "title": "울산 부유식 해상풍력 '속도'…22개 공공기관·기업 뭉쳤다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:21",
+   "url": "https://www.hankyung.com/article/2026121644961"
+  },
+  {
+   "id": "be3d482c073b",
+   "cat": "사회",
+   "tags": [],
+   "title": "경주에 둥지 튼 '국내 유일' 중수로해체연구소",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:21",
+   "url": "https://www.hankyung.com/article/2026121644901"
+  },
+  {
    "id": "c42ebd60ae89",
    "cat": "공시",
    "tags": [
@@ -655,6 +883,46 @@
    "src": "DART 공시",
    "date": "2026-12-16 17:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801858"
+  },
+  {
+   "id": "dbf7be5b2e74",
+   "cat": "사회",
+   "tags": [],
+   "title": "대구의료원장에 차순도 前계명대 의무부총장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:20",
+   "url": "https://www.hankyung.com/article/2026121644931"
+  },
+  {
+   "id": "bb8365108acb",
+   "cat": "사회",
+   "tags": [],
+   "title": "에스엘이충곤재단, DGIST에 발전기금 5억",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:20",
+   "url": "https://www.hankyung.com/article/2026121644941"
+  },
+  {
+   "id": "0e762a9a94c3",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"한류는 韓 정부가 만든 것\"…파친코 작가 발언에 '발칵'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:20",
+   "url": "https://www.hankyung.com/article/202612164319H"
+  },
+  {
+   "id": "ebe955ae62aa",
+   "cat": "사회",
+   "tags": [],
+   "title": "에어부산, 진에어·에어서울과 연탄 봉사",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:20",
+   "url": "https://www.hankyung.com/article/2026121644951"
   },
   {
    "id": "da6bb5276c3b",
@@ -677,6 +945,46 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 17:19",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xZ0Jjd05wQ1FxUEFvZGkyZUVXNkN1LTc5OGRWdEdrSVNIZlQ5SW5Mdk02aHpfakk4ZnVxRXBLQ0lLRnZiZEp2ZWt2SGxkSHY1YjAtNFF0aVMwaUpScWJlcGNGR1lCMFVpSnc?oc=5"
+  },
+  {
+   "id": "5b2ec5b8905b",
+   "cat": "사회",
+   "tags": [],
+   "title": "상주, 귀농귀촌 활성화 평가 '전국 1위'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:19",
+   "url": "https://www.hankyung.com/article/2026121644971"
+  },
+  {
+   "id": "49a4bef7a088",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"경기도가 흔들리면 韓 경제도 흔들릴 것\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:19",
+   "url": "https://www.hankyung.com/article/2026121644461"
+  },
+  {
+   "id": "bd96d489f31a",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 일찍 찾아온 산타할아버지",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:18",
+   "url": "https://www.hankyung.com/article/2026121644501"
+  },
+  {
+   "id": "cfe3adeecfe0",
+   "cat": "사회",
+   "tags": [],
+   "title": "전남광주 'GGM' 재도약 시동…생산 확대·추가 투자 나선다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:18",
+   "url": "https://www.hankyung.com/article/2026121644491"
   },
   {
    "id": "05555456318b",
@@ -721,6 +1029,36 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-16 17:17",
    "url": "https://www.hankyung.com/article/202612164296i"
+  },
+  {
+   "id": "7ef7db4d0d2b",
+   "cat": "사회",
+   "tags": [],
+   "title": "인천 인스파이어 리조트, 격투기 팬 잡아볼까",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:17",
+   "url": "https://www.hankyung.com/article/2026121644471"
+  },
+  {
+   "id": "d82931ba93d5",
+   "cat": "사회",
+   "tags": [],
+   "title": "개항 150년 만에…부산항 年 물동량 역대 최대",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:17",
+   "url": "https://www.hankyung.com/article/2026121644481"
+  },
+  {
+   "id": "1f50b098a240",
+   "cat": "사회",
+   "tags": [],
+   "title": "세종, AI·로봇 접목한 '미래형 아파트' 관심",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 17:17",
+   "url": "https://www.hankyung.com/article/2026121644511"
   },
   {
    "id": "c0ed1c04427d",
@@ -42448,362 +42786,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-10 17:23",
    "url": "https://www.hankyung.com/article/2026121026441"
-  },
-  {
-   "id": "55ae9b8c37c4",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"배달 수수료 15% 상한제 도입 신중해야\"",
-   "desc": "[지디넷코리아]배달플랫폼의 수수료 상한제 도입에 앞서, 현행 상생요금제가 외식업주의 실질적인 수익 개선으로 이어졌는지 검증해야 한다는 학계 주장이 나왔다. 또 일률적인 가격 규제가 소비자 부담 증가와 배달종사자 보상…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 17:21",
-   "url": "https://zdnet.co.kr/view/?no=20261210171538"
-  },
-  {
-   "id": "928914f03f53",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)포톤 - 유상증자최종발행가액확정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:21",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900896"
-  },
-  {
-   "id": "27d19dd7b023",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)제리코파트너스 - 유상증자결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:20",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000710"
-  },
-  {
-   "id": "0ad25a2d0c87",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] 패션과 AI의 만남…젠틀몬스터 '인텔리전트 아이웨어' 출시",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:19",
-   "url": "https://www.hankyung.com/article/202612102581i"
-  },
-  {
-   "id": "0f0491a60b20",
-   "cat": "사회",
-   "tags": [],
-   "title": "경남, 창업·벤처투자 '1조 시대' 연다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 17:18",
-   "url": "https://www.hankyung.com/article/2026121025351"
-  },
-  {
-   "id": "b380d3989f44",
-   "cat": "사회",
-   "tags": [],
-   "title": "'오징어 사라진 바다에 로또가…' 동해안서 벌어지는 일",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 17:17",
-   "url": "https://www.hankyung.com/article/2026121025311"
-  },
-  {
-   "id": "005cb72f6133",
-   "cat": "사회",
-   "tags": [],
-   "title": "DIMF, 15일 뮤지컬 클래스",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 17:17",
-   "url": "https://www.hankyung.com/article/2026121025331"
-  },
-  {
-   "id": "eb65c4be552b",
-   "cat": "사회",
-   "tags": [],
-   "title": "거제 도민행복주택 완공",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 17:17",
-   "url": "https://www.hankyung.com/article/2026121025321"
-  },
-  {
-   "id": "8429f3b7ee55",
-   "cat": "경제",
-   "tags": [
-    "신소재"
-   ],
-   "title": "페인트 회사가 전고체전지 핵심 소재를?…29곳 뽑힌 '세계일류기업' 어디",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:16",
-   "url": "https://www.hankyung.com/article/202612102586i"
-  },
-  {
-   "id": "fb06c394765c",
-   "cat": "경제",
-   "tags": [],
-   "title": "배터리協 \"비위행위 직원 20여명 적발…조직 쇄신할 것\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:16",
-   "url": "https://www.hankyung.com/article/202612102574i"
-  },
-  {
-   "id": "80c06662316a",
-   "cat": "사회",
-   "tags": [],
-   "title": "'수성알파시티·간송미술관·라이온즈파크' 잇는 복합벨트 추진",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 17:16",
-   "url": "https://www.hankyung.com/article/2026121025341"
-  },
-  {
-   "id": "4d82878ee6d4",
-   "cat": "사회",
-   "tags": [],
-   "title": "경남대에 '이노베이션아카데미' 개소",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-10 17:16",
-   "url": "https://www.hankyung.com/article/2026121025301"
-  },
-  {
-   "id": "7997a5a27453",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)아스플로 - 주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:14",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000679"
-  },
-  {
-   "id": "7dbd338a0599",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)금호건설 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:13",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800879"
-  },
-  {
-   "id": "a486f2759eb7",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)한울소재과학 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:11",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000667"
-  },
-  {
-   "id": "feebd519ff11",
-   "cat": "업무",
-   "tags": [],
-   "title": "SuperALD opens a $75 million display ALD equipment base in Foshan",
-   "desc": "Chinese atomic layer deposition (ALD) equipment maker SuperALD (also known as Yuansu Technology) has opened its new disp…",
-   "src": "OLED-Info",
-   "date": "2026-12-10 17:11",
-   "url": "https://www.oled-info.com/superald-opens-75-million-display-ald-equipment-base-foshan"
-  },
-  {
-   "id": "cf488d7a4de6",
-   "cat": "IT",
-   "tags": [],
-   "title": "정부, 공공 클라우드 수요 늘린다…민간 투자 촉진",
-   "desc": "[지디넷코리아]정부가 인공지능(AI) 경쟁력 강화를 위해 클라우드 산업 육성에 속도를 낸다. 공공기관의 민간 클라우드 이용을 확대해 시장 수요를 창출하고 AI 데이터센터 구축과 기업 투자를 지원한다는 전략이다.권은태…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 17:10",
-   "url": "https://zdnet.co.kr/view/?no=20261210170620"
-  },
-  {
-   "id": "66275ffe8616",
-   "cat": "IT",
-   "tags": [],
-   "title": "화웨이 저우하오제, 중국-아프리카 에너지 협력의 새로운 기회 모색",
-   "desc": "[지디넷코리아]요하네스버그, 2026년 12월 10일 /PRNewswire/ -- 2026년 11월 후난성 웨양에서 제3회 중국-아프리카 에너지 협력 프로젝트 홍보 콘퍼런스(third China-Africa Ener…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 17:10",
-   "url": "https://zdnet.co.kr/view/?no=20261210171014"
-  },
-  {
-   "id": "c450b0f3e603",
-   "cat": "IT",
-   "tags": [],
-   "title": "Xinhua Silk Road: 산둥성 린이시, 한국에서 무역 및 투자 협력 추진",
-   "desc": "[지디넷코리아]베이징, 2026년 12월 10일 /PRNewswire/ -- 중국 동부 산둥성 린이시(Linyi City) 대표단이 11월 24일부터 27일까지 무역과 경제 협력을 증진하고 투자를 유치하기 위해 한국…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 17:10",
-   "url": "https://zdnet.co.kr/view/?no=20261210171004"
-  },
-  {
-   "id": "b50ea59ef21b",
-   "cat": "업무",
-   "tags": [],
-   "title": "반도체가 채운 곳간…나라살림 45조 '역대급 흑자'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-10 17:09",
-   "url": "https://www.hankyung.com/article/202612102517i"
-  },
-  {
-   "id": "967ad1017bd5",
-   "cat": "IT",
-   "tags": [],
-   "title": "배터리산업협회 \"직원 20여명 비위 연루\"…조직 쇄신 추진",
-   "desc": "[지디넷코리아]한국배터리산업협회가 외부 전문기관 조사에서 연구비 부정사용 등 비위행위를 확인하고 인사 조치와 조직 개편에 나선다.협회는 지난 7월부터 외부 독립 전문기관을 통해 자체조사를 진행한 결과, 연구비 부정사…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 17:07",
-   "url": "https://zdnet.co.kr/view/?no=20261210170701"
-  },
-  {
-   "id": "9fc9c9af37b9",
-   "cat": "일반",
-   "tags": [],
-   "title": "“밀크티가 1ℓ라고?”… 中서 난리 난 초대형 음식 열풍",
-   "desc": "중국 젊은 세대를 중심으로 초대형 먹거리가 새로운 트랜드로 떠오르고 있다. 7일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)는 중국 내 초대형 먹거리 소비가 인기를 끌면서 젊은 층의 외식 문화에도 새로운 흐름이…",
-   "src": "전자신문",
-   "date": "2026-12-10 17:05",
-   "url": "https://www.etnews.com/20261209000469"
-  },
-  {
-   "id": "8121dfa2b387",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)미래에셋비전스팩6호 - 기타시장안내(관리종목지정우려종목)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:03",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900851"
-  },
-  {
-   "id": "95213f48eb61",
-   "cat": "IT",
-   "tags": [],
-   "title": "메가존클라우드, AWS 컨설팅 역량 입증…글로벌 파트너 어워드 3관왕",
-   "desc": "[지디넷코리아]메가존클라우드가 아마존웹서비스(AWS) 파트너 어워드에서 3관왕에 오르며 인공지능(AI)과 클라우드 기반 기업 디지털 전환 지원 역량을 인정받았다.메가존클라우드는 미국 라스베이거스에서 열린 'AWS 리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 17:03",
-   "url": "https://zdnet.co.kr/view/?no=20261210170227"
-  },
-  {
-   "id": "c43b33181537",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)금호건설 - [기재정정]투자판단관련주요경영사항",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:02",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800798"
-  },
-  {
-   "id": "e1520c180d19",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)이엠앤아이 - [기재정정]최대주주변경을수반하는주식양수도계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:02",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900833"
-  },
-  {
-   "id": "cc1d64864e85",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)더코디 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:01",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000653"
-  },
-  {
-   "id": "faac0c28d8d9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)금호건설 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:01",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800829"
-  },
-  {
-   "id": "af5aadfee301",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)계룡건설산업 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 17:00",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210800802"
-  },
-  {
-   "id": "1e7861447c40",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)토탈소프트 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 16:58",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210900836"
-  },
-  {
-   "id": "75197428d55f",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"뇌에 전선 꽂아 원격 조종\"…살아있는 '비둘기 드론'에 술렁",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-10 16:58",
-   "url": "https://www.hankyung.com/article/2026121024517"
-  },
-  {
-   "id": "672a77867257",
-   "cat": "일반",
-   "tags": [],
-   "title": "NIGT·현대차 정몽구 재단, 기후테크 9개팀 육성…민간 매칭 200억원",
-   "desc": "국가녹색기술연구소(NIGT)가 현대차 정몽구 재단과 3년간 기후테크 연구팀 9곳의 사업화를 지원해 약 200억원 규모의 민간 매칭 성과를 냈다. 지원팀 가운데 3곳은 신규 법인을 설립했고, 3곳은 기술이전을 추진하고…",
-   "src": "전자신문",
-   "date": "2026-12-10 16:56",
-   "url": "https://www.etnews.com/20261210000474"
-  },
-  {
-   "id": "33c990be680a",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"수능만점 AI도 입사하면 신입사원\"…MS가 제시한 '일잘러 AI' 활용법",
-   "desc": "[지디넷코리아]\"수능에서 만점을 받는 인공지능(AI)도 회사에 처음 들어오면 신입사원과 크게 다르지 않습니다. 우리 회사의 업무 맥락을 모르기 때문이죠. 일의 맥락을 잘 쌓아서 AI에 전달해 줄 수 있어야 비로소 일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-10 16:55",
-   "url": "https://zdnet.co.kr/view/?no=20261210165353"
   }
  ]
 }
