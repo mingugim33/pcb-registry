@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 02:15",
+ "updated": "2026-12-17 02:30",
  "count": 4000,
  "items": [
+  {
+   "id": "aeb5fc79990f",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성, 美에 'AI 반도체 턴키' 거점 구축…메모리 생산은 언급 안 했다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 02:07",
+   "url": "https://www.hankyung.com/article/202612174964i"
+  },
   {
    "id": "9ef9c86e18d7",
    "cat": "업무",
@@ -13,6 +23,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 02:00",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdUFLVjQ2Q0JlYVFyRERvcHhjWjVoUnRFNFhNNzk4VjF3bDZoenNvQk1FWFkydzdtZktwWnRFQWNKeklZQWNYX0JuN2pqNEZWNGx3UU45UV9jMVA4TndVY1BxQkZGOVBHOFFteU5ZbVp6RHdjQXMyY3NqMmZnN2FLdkVn?oc=5"
+  },
+  {
+   "id": "c33bf3260332",
+   "cat": "업무",
+   "tags": [],
+   "title": "'HBM 수주 올인' 삼성전자, 美 텍사스 반도체 투자 3.6배로 확대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 01:21",
+   "url": "https://www.hankyung.com/article/202612174959i"
   },
   {
    "id": "7dfec5e78b52",
@@ -1000,7 +1020,7 @@
    "id": "45d13e817f4f",
    "cat": "업무",
    "tags": [],
-   "title": "수출업체 弗 매도 줄자 이틀 새 30원 오른 환율",
+   "title": "수출업체 달러 매도 줄자 이틀 새 30원 오른 환율",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 18:05",
@@ -1010,7 +1030,7 @@
    "id": "21c44bc4c7f3",
    "cat": "경제",
    "tags": [],
-   "title": "황종우 \"전략물자 수송선·북극항로로 경제안보 지킬것\"",
+   "title": "황종우 장관 \"전략물자 수송선·북극항로로 경제안보 지킬것\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 18:04",
@@ -1040,7 +1060,7 @@
    "id": "449d26beec55",
    "cat": "경제",
    "tags": [],
-   "title": "'비상용'으로 남겨둔 석탄발전, LNG로 바꿔 수도권·호남 배치",
+   "title": "'비상용' 석탄발전 남겨두고 일부 LNG로 바꿔 수도권 배치",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 18:03",
@@ -1486,7 +1506,7 @@
    "id": "0e0014e2f71f",
    "cat": "경제",
    "tags": [],
-   "title": "노인은 은퇴포기, 청년은 구직포기",
+   "title": "6070 은퇴 포기, 2030 구직 포기",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-16 17:43",
@@ -42730,30 +42750,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-10 18:48",
    "url": "https://www.hankyung.com/article/202612102918i"
-  },
-  {
-   "id": "837b63491191",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[기획-ASEAN 트레이드] 캄보디아 교역 710억 달러 돌파…수출 44% 쏠린 美 관세가 변수 - 국제통상신문",
-   "desc": "[기획-ASEAN 트레이드] 캄보디아 교역 710억 달러 돌파…수출 44% 쏠린 美 관세가 변수 국제통상신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-10 18:46",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oSnFfemcwWmNtX1FmbTZ3Rzd5S1pyd0pDdTFsR05zV0I0YTYyWVBtbmRma0VXVkJZUGpsYmppSG5TMjdJN20zNVBzdFE5Zk1vOXBRZzYxVEpTZTZVRWluOV8zQldGT29q?oc=5"
-  },
-  {
-   "id": "7ac255082a2c",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)샘표식품 - [첨부정정]증권신고서(합병)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-10 18:44",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261210000784"
   }
  ]
 }
