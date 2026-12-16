@@ -1,7 +1,117 @@
 {
  "month": "2026-12",
- "count": 9714,
+ "count": 9736,
  "items": [
+  {
+   "id": "6a24f3562c50",
+   "cat": "업무",
+   "tags": [],
+   "title": "카카오톡, 외부 쇼핑몰 개방…오픈 쇼핑으로 네이버·쿠팡에 도전장",
+   "desc": "카카오가 카카오톡에 외부 쇼핑몰을 개방했다. 폐쇄된 정책을 포기하고 네이버와 쿠팡으로 재편된 양대 경쟁 구도에 출사표를 던진 셈이다.이용자는 개별 쇼핑몰 앱이나 홈페이지에 접속하지 않고 카카오톡 대화창에서 인공지능(…",
+   "src": "디일렉",
+   "date": "2026-12-16 13:42",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66917"
+  },
+  {
+   "id": "4fb63d320aed",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"中 인민해방군, 美 수출 통제에도 엔비디아 반도체 확보 총력\" - 뉴스핌",
+   "desc": "\"中 인민해방군, 美 수출 통제에도 엔비디아 반도체 확보 총력\" 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 13:42",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PT1RqUV9mOW4zLUdoNi1kZHBpYzhPZFVnMXEyOUY3anJDRzZELV90aXNSQmt5XzMzNWlQOVY0d0VpaVRuMFZXLVNlRGVTaUg1X3lBbUJCWjRpbVVW?oc=5"
+  },
+  {
+   "id": "77d345c3e609",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)울산에너루트2호 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000179"
+  },
+  {
+   "id": "d8df109bc80f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)탑런토탈솔루션 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000174"
+  },
+  {
+   "id": "dc52e8013321",
+   "cat": "업무",
+   "tags": [],
+   "title": "[속보] \"미중, 반도체 분야 협력과 호혜·윈윈 실현 동의\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 13:36",
+   "url": "https://www.hankyung.com/article/2026121636207"
+  },
+  {
+   "id": "4d1076926a5f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)울산에너루트2호 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000176"
+  },
+  {
+   "id": "89ca7f6c817a",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI 코딩 에이전트가 악성코드 퍼뜨린다…신종 공급망 공격 등장",
+   "desc": "AI 코딩 에이전트를 실행하는 것만으로 악성코드에 감염될 수 있는 새로운 공급망 공격이 등장했다. 이스라엘 AI 에이전트 보안 기업 에어 시큐리티(Air Security)는 최근 신종 자가복제형 악성코드를 발견해 '…",
+   "src": "디일렉",
+   "date": "2026-12-16 13:35",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66914"
+  },
+  {
+   "id": "40ac4d010299",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 트럼프 \"대만정책 불변…대만 지도자 행동 지지 안해\"[신화통신]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 13:35",
+   "url": "https://www.hankyung.com/article/2026121636167"
+  },
+  {
+   "id": "37be669fdd21",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] \"미중 정상, 한반도·일본 문제 등 의견 교환\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-16 13:34",
+   "url": "https://www.hankyung.com/article/2026121636117"
+  },
+  {
+   "id": "d9c697a42b5b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)울산에너루트2호 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-16 13:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000173"
+  },
   {
    "id": "e1e2fc6bfc49",
    "cat": "IT",
@@ -23,6 +133,30 @@
    "src": "DART 공시",
    "date": "2026-12-16 13:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000167"
+  },
+  {
+   "id": "59b1ef5dad85",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI 에이전트에 CPU 서버 빌려준다…클라우드플레어 10% 급등",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-16 13:30",
+   "url": "https://www.hankyung.com/article/202612163598i"
+  },
+  {
+   "id": "2967b759c228",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 오라클·아마존에 파격 금융 조건…中 수출통제 매출 공백 메우기 - 중앙이코노미뉴스",
+   "desc": "엔비디아, 오라클·아마존에 파격 금융 조건…中 수출통제 매출 공백 메우기 중앙이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 13:30",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4akQyWl95YTR1MVpEbkdBZXdMOHJpMXFyS1h5MV92OFBLVTBGWmhEaHBVOGw4eXVOVGp2dC0xc0E3N25tTjVSUm9lZ1RjS0liMFZ2YTJIa2c5Zk5ZYnVpcU96V3VzNGNHTkZsa0Q4OUVsdw?oc=5"
   },
   {
    "id": "6b41db36e19d",
@@ -91,6 +225,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261216114524"
   },
   {
+   "id": "c8f84f75f5d4",
+   "cat": "사회",
+   "tags": [],
+   "title": "면직 통지 받은 박상용 \"검사 아니더라도 끝까지 싸울 것\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-16 13:18",
+   "url": "https://www.hankyung.com/article/202612163520H"
+  },
+  {
+   "id": "2ed34939b12a",
+   "cat": "업무",
+   "tags": [],
+   "title": "세키스이코리아, 2030년 매출 두 배 목표…주력은 반도체로",
+   "desc": "자동차 전면 유리용 필름을 주력으로 판매해 온 세키스이코리아가 반도체 소재 사업을 앞세워 2030년까지 매출을 2025회계연도 대비 두 배 이상으로 늘린다. 2030년에는 반도체 소재 매출이 자동차 소재 매출을 넘어…",
+   "src": "디일렉",
+   "date": "2026-12-16 13:17",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66855"
+  },
+  {
    "id": "2f7c6d8bcfa2",
    "cat": "IT",
    "tags": [],
@@ -99,6 +253,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 13:07",
    "url": "https://zdnet.co.kr/view/?no=20261216092246"
+  },
+  {
+   "id": "0cd6244c09b1",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "韓 디스플레이, '칩플레이션' 속 3분기까지 외형 성장…수익성은 주춤",
+   "desc": "한국 디스플레이 산업이 올해 3분기 누적 기준 외형 성장을 이어갔다. 다만 메모리 가격 급등에 따른 완제품 원가 압박 속에서 8.6세대 신규 라인 가동에 따른 감가상각비 증가와 인력 효율화 등 일회성 비용이 반영되며…",
+   "src": "전자신문",
+   "date": "2026-12-16 13:07",
+   "url": "https://www.etnews.com/20261216000224"
   },
   {
    "id": "b02daa9be049",
@@ -141,6 +307,31 @@
    "src": "전자신문",
    "date": "2026-12-16 13:00",
    "url": "https://www.etnews.com/20261216000110"
+  },
+  {
+   "id": "9bd48093c723",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황, 'CES 2027'서 대외 활동 재개…'AI 서버 임대' 전환 전략 주목",
+   "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 가전·IT 전시회 'CES 2027'을 통해 대외 활동을 본격 재개한다. 지난달 사생활 논란으로 사임했다가 복귀한 이후 첫 대…",
+   "src": "전자신문",
+   "date": "2026-12-16 12:59",
+   "url": "https://www.etnews.com/20261216000215"
+  },
+  {
+   "id": "a5a651633fe4",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "엔비디아, 中 수출 허용 AI 칩마저 출하 중단…주가 52주 신저가",
+   "desc": "엔비디아가 미국 정부의 수출 통제 규정에 맞춰 사양을 낮춘 중국향 인공지능(AI) 칩 출하마저 중단했다. 규제 기준선 안에서 저사양 제품으로 중국 시장을 공략해 온 기존 전략의 급선회로, 실적 타격 우려가 커지며 주…",
+   "src": "전자신문",
+   "date": "2026-12-16 12:58",
+   "url": "https://www.etnews.com/20261216000214"
   },
   {
    "id": "101bd61725fc",
@@ -201,6 +392,18 @@
    "src": "디일렉",
    "date": "2026-12-16 12:49",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66910"
+  },
+  {
+   "id": "1d01b927bdc2",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "1년 새 안철수 재산 '4000억' 불었다…안랩 주가 급등 '대박'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-16 12:43",
+   "url": "https://www.hankyung.com/article/2026121635527"
   },
   {
    "id": "451e9a1717c1",
@@ -363,6 +566,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-16 11:41",
    "url": "https://www.hankyung.com/article/202612163434H"
+  },
+  {
+   "id": "f8a6a67dd58f",
+   "cat": "일반",
+   "tags": [],
+   "title": "11월 취업자 9만4000명 증가…5개월 만에 10만명 밑돌아",
+   "desc": "11월 취업자 수 증가폭이 5개월 만에 10만명 아래로 떨어졌다. 제조업 고용이 증가 전환했으나 기상여건 악화로 농림어업과 건설업 취업자 감소폭이 확대됐다. 청년층 고용률 하락세가 지속된 가운데 정부는 국민일자리 프…",
+   "src": "전자신문",
+   "date": "2026-12-16 11:40",
+   "url": "https://www.etnews.com/20261216000185"
   },
   {
    "id": "cefd63d601d8",
@@ -1042,6 +1255,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-16 10:34",
    "url": "https://zdnet.co.kr/view/?no=20261216101730"
+  },
+  {
+   "id": "80ecde9785e6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대구세관, 美 관세 위기 대응 앞장…수출기업 지원 ‘대상’ - 조세금융신문",
+   "desc": "대구세관, 美 관세 위기 대응 앞장…수출기업 지원 ‘대상’ 조세금융신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 10:34",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GMnJJSXFxQTBjU2tjdFVpQXJkUjhJaVlnNzNNcTNDWWoxaUdGYkVnakJKb0VUSVJWM01mQlkyZnFhSGJNX1FIWlVOeUxJcXBlMUNqa2xsdVBQdHVRLV96SmpNMA?oc=5"
   },
   {
    "id": "d0d7e099586d",
@@ -3273,6 +3498,18 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51Nzh1NnVZamFhbHhiaUQ5S2VERDNNNVZPSVR1UmhBSjdIcV8ybVpCWHlBYXZieENKVWxfaVgtc1dLZWZDbEVNcmtaMEZlNEg3ZEM1UXlfOWpjSXhha3ZXQklNWjNwZHR4NEtuREQxcVFtaHlvYnfSAWZBVV95cUxQRGY0N0tfbzFYWVczNDE0a2JtczhJaTRVaGQ4T0FPWGZYVWx3cGplYXdjeXVRQTlzbTFudEcxLXBySGZiS2I2dlQwRjRlTXM1aDZfVWdycG1nOHF4cGVCZm5RaS1BWlE?oc=5"
   },
   {
+   "id": "0345a506582a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관, 2주만에 다시 방미 “관세 관련 美 오해 부분 있다” - 동아일보",
+   "desc": "김정관, 2주만에 다시 방미 “관세 관련 美 오해 부분 있다” 동아일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 04:30",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZjQ3S19vMVhZVzM0MTRrYm1zOElpNFVoZDhPQU9YZlhVbHdwamVhd2N5dVFBOXNtMW50RzEtcHJIZmJLYjZ2VDBGNGVNczVoNl9VZ3JwbWc4cXhwZUJmblFpLUFaUdIBZkFVX3lxTFBEZjQ3S19vMVhZVzM0MTRrYm1zOElpNFVoZDhPQU9YZlhVbHdwamVhd2N5dVFBOXNtMW50RzEtcHJIZmJLYjZ2VDBGNGVNczVoNl9VZ3JwbWc4cXhwZUJmblFpLUFaUQ?oc=5"
+  },
+  {
    "id": "d3da9696d6b0",
    "cat": "업무",
    "tags": [
@@ -5479,6 +5716,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 17:48",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12MkVXR3NCaTRwYWk5Sy1rZGhBTXpLbXR1cms1ZDl2U1ZVNW5xdjkzTDFsNDVPaG9jS0VXZWc1NHBQWWVtMnc?oc=5"
+  },
+  {
+   "id": "21f4c0d0158d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음 - 매일경제",
+   "desc": "자국 이기주의 경연장 된 G20…관세·전쟁 파열음 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-15 17:48",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OMDRISGl4MjliaVljaWJZNmZxMW10Nm9NTzRfQm14QmtCQU0tcGFNQXlsTWh2aDRNejNFLUJnc3hjbDJRUktlMHhIVGRNRTg4OXc?oc=5"
   },
   {
    "id": "eaaa62ae6f79",
