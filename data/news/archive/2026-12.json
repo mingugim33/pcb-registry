@@ -1,7 +1,69 @@
 {
  "month": "2026-12",
- "count": 11103,
+ "count": 11114,
  "items": [
+  {
+   "id": "4b1beb499727",
+   "cat": "일반",
+   "tags": [],
+   "title": "소총 든 인도산 '전투용 휴머노이드' 등장?",
+   "desc": "인도에서 소총을 든 휴머노이드 로봇이 등장했습니다. 지난 14일(현지시간) 인도 뉴델리에서 열린 전승절 기념행사에서 현지 로봇 개발업체 제너럴 오토노미의 이족보행 로봇 '타라'가 공개됐습니다. 키 143cm, 무게…",
+   "src": "전자신문",
+   "date": "2026-12-17 22:30",
+   "url": "https://www.etnews.com/20261217000346"
+  },
+  {
+   "id": "3b141280bf1d",
+   "cat": "일반",
+   "tags": [],
+   "title": "20억 복권 당첨된 20대, 길거리에 돈 뿌리고 다닌다는데…이유가",
+   "desc": "복권 당첨으로 약 20억원을 거머쥔 중국의 20대 남성이 거리에서 폐지를 수집하는 노인들에게 현금을 나눠주고 있어 관심을 모으고 있다. 과거 가난했던 어린 시절의 기억이 이 같은 나눔의 배경이다. 17일 홍콩 사우스…",
+   "src": "전자신문",
+   "date": "2026-12-17 22:19",
+   "url": "https://www.etnews.com/20261217000520"
+  },
+  {
+   "id": "09ec946d0b1f",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] ECB 올해 세번째 금리 인상…예금금리 연 2.75%",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 22:18",
+   "url": "https://www.hankyung.com/article/2026121774897"
+  },
+  {
+   "id": "52d3e60eaf56",
+   "cat": "국제",
+   "tags": [],
+   "title": "무허가 보육시설서 키우던 라쿤…4개월 아기 공격해 '사망'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 22:18",
+   "url": "https://www.hankyung.com/article/2026121774707"
+  },
+  {
+   "id": "cea770fe00bb",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "모더나·머크 mRNA 백신, 방광암 2상서 성과…프리마켓서 주가 급등",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 22:15",
+   "url": "https://www.hankyung.com/article/2026121774847"
+  },
+  {
+   "id": "078ec3341d62",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"2조7500억 토해내라\"…EU 철퇴 맞은 '이 앱'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 22:07",
+   "url": "https://www.hankyung.com/article/2026121774797"
+  },
   {
    "id": "648ef4f3d525",
    "cat": "IT",
@@ -13,6 +75,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261217220110"
   },
   {
+   "id": "c545364ba192",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 얼굴 새긴 금화 내놨더니…102억 '잭팟' 터졌다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 22:04",
+   "url": "https://www.hankyung.com/article/2026121774507"
+  },
+  {
+   "id": "cc9c287b49c8",
+   "cat": "증권",
+   "tags": [],
+   "title": "'잘돼도 걱정, 안 돼도 걱정'…네카오 개미들의 복잡한 속내 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 22:00",
+   "url": "https://www.hankyung.com/article/2026121768026"
+  },
+  {
    "id": "fa85651a5d54",
    "cat": "IT",
    "tags": [],
@@ -21,6 +103,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 21:59",
    "url": "https://zdnet.co.kr/view/?no=20261217215908"
+  },
+  {
+   "id": "c309f83dfaea",
+   "cat": "증권",
+   "tags": [],
+   "title": "빌 애크먼 “美 주식 터무니없이 싸다”…기술주에 몰리는 저가 매수세 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 21:58",
+   "url": "https://www.hankyung.com/article/202612177480i"
   },
   {
    "id": "b549a7776a6c",
@@ -63,6 +155,16 @@
    "url": "https://www.hankyung.com/article/2026121774617"
   },
   {
+   "id": "e54da80e665e",
+   "cat": "국제",
+   "tags": [],
+   "title": "하루 10시간 게임하고 월 20만원…아프리카에 뜬 '신종 알바'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 21:17",
+   "url": "https://www.hankyung.com/article/2026121774347"
+  },
+  {
    "id": "4b2f72ce0a4e",
    "cat": "국제",
    "tags": [
@@ -73,6 +175,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 21:04",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53QzI5Z2h5a2U5TmNqT1cyU3FWVVQtc25sejNFNXlEQmlvZmE5UUNVR0ZIb3lUV2k4N1ZOdjZ0NUdzQzB5dUkzODhCTWd2WFk4?oc=5"
+  },
+  {
+   "id": "b8d114af5bc5",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 영국 기준금리 연 4%로 동결",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 21:04",
+   "url": "https://www.hankyung.com/article/2026121774597"
   },
   {
    "id": "48d1d97bb8e3",
