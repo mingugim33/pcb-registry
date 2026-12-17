@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 21:15",
+ "updated": "2026-12-17 21:30",
  "count": 4000,
  "items": [
+  {
+   "id": "ca467b84ab21",
+   "cat": "IT",
+   "tags": [],
+   "title": "한화, 자체 개발중인 발사체 HLV-1 2031년까지 29기 쏘나",
+   "desc": "[지디넷코리아]한화에어로스페이스가 오는 2031년까지 자체 개발 중인 발사체 HLV-1을 총 31기(비행모델 2기 포함) 발사할 계획인 것으로 파악돼 비상한 관심을 끌었다.오승호 한화에어로스페이스 발사체연구센터장은…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 21:24",
+   "url": "https://zdnet.co.kr/view/?no=20261217212456"
+  },
   {
    "id": "4b2f72ce0a4e",
    "cat": "국제",
@@ -23,6 +33,16 @@
    "src": "전자신문",
    "date": "2026-12-17 20:56",
    "url": "https://www.etnews.com/20261217000519"
+  },
+  {
+   "id": "da63bc351327",
+   "cat": "업무",
+   "tags": [],
+   "title": "Material Science to lead a $6.3 million Korean project to develop next-generation blue OLED emitters, with LG Display",
+   "desc": "Korea-based OLED material maker Material Science has been selected to lead a government-backed project to develop next-g…",
+   "src": "OLED-Info",
+   "date": "2026-12-17 20:55",
+   "url": "https://www.oled-info.com/material-science-lead-63-million-korean-project-develop-next-generation-blue"
   },
   {
    "id": "5e822c7cb0bb",
@@ -266,8 +286,8 @@
    "id": "b2765f2c6d70",
    "cat": "국제",
    "tags": [],
-   "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 - m.edaily.co.kr",
-   "desc": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 m.edaily.co.kr",
+   "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 - 이데일리",
+   "desc": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 이데일리",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 19:10",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5"
@@ -1103,6 +1123,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 17:48",
    "url": "https://www.hankyung.com/article/2026121771581"
+  },
+  {
+   "id": "156730966b67",
+   "cat": "국제",
+   "tags": [],
+   "title": "중국, 미중 무역휴전 연장 시사…후속 협상 일정은 미공개 - 직썰",
+   "desc": "중국, 미중 무역휴전 연장 시사…후속 협상 일정은 미공개 직썰",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 17:48",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TTXFkR0lnVGpIOHhfX1JVdWR2U0xFNjNiMUNwX2VaM0h4aWxvUHl3cE01eFNLOUFfSzBfLVRYMHZyNHJod0VWN3J4Ti02U0xRNV9MMWNPUHlPYTJ5QVNIQXJkTEVvZnlQ0gFsQVVfeXFMT19aTGV4Vko1SldjeGtiLVUzQkxLMFp1MFRtYVpDYmVTdmRuZWxmS2dNa2l3LTJVQXJuczRiVjcyZ0t1S3hxRVUzN2JhYWZVMnczenlBY1ZIM21aQTQ4U3NKcE9PeFRfeGEtMk51?oc=5"
   },
   {
    "id": "c40b68059d9b",
@@ -42586,40 +42616,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-12 07:42",
    "url": "https://www.hankyung.com/article/2026121255277"
-  },
-  {
-   "id": "18d15fe8c45b",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"회사에 주식 팔았다가 날벼락\"…50대 공무원 당황한 이유 [고정삼의 절세GPT]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-12 07:30",
-   "url": "https://www.hankyung.com/article/2026121143806"
-  },
-  {
-   "id": "d102b0c00ce0",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "코스트코, 관세 환급금 4억8,900만 달러 회수…CFO 밝혀 - 뉴스 및 통계 - IndexBox",
-   "desc": "코스트코, 관세 환급금 4억8,900만 달러 회수…CFO 밝혀 - 뉴스 및 통계 IndexBox",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 07:20",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWg1aXJ0WFZQbGQ1RzVabjk0WXZBZ3l3TExQOVFlVTZQOWEzX2tNcEhfNjFITm03TzF6cncwUFVLRHBCZWZONUhfdWhrMUswWDBlb2FGbDhPVDFQQk9Bbld1Z3kyLVpTZGhlQzdnd0t3dm0tdEJIUzJ1a2RvM2pjSXN3bw?oc=5"
-  },
-  {
-   "id": "65b5b4faff47",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "마크롱·올트먼·안젤리나 졸리도 털렸다…\"여권정보 유출\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-12 07:18",
-   "url": "https://www.hankyung.com/article/2026121255167"
   }
  ]
 }
