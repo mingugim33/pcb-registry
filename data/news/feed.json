@@ -1,7 +1,93 @@
 {
- "updated": "2026-12-17 12:45",
+ "updated": "2026-12-17 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "1979aa40792b",
+   "cat": "업무",
+   "tags": [],
+   "title": "P&H Tech to supply its OLED capping layer material to a new panel maker in 2027, expects its revenues to double",
+   "desc": "Korea-based OLED material maker P&H Tech says that it will start supplying its high-refractive-index capping layer (CPL)…",
+   "src": "OLED-Info",
+   "date": "2026-12-17 13:00",
+   "url": "https://www.oled-info.com/ph-tech-supply-its-oled-capping-layer-material-new-panel-maker-2027-expects-its"
+  },
+  {
+   "id": "2a20726a9e1e",
+   "cat": "업무",
+   "tags": [],
+   "title": "PoC 공개 3일 뒤 포티웹 치명적 취약점 공격 개시",
+   "desc": "포티넷이 '포티웹(FortiWeb)' 관리 인터페이스 내 치명적 취약점(CVE-2026-142383)에 대한 보안 권고를 발표한지 6일 만에 실제 공격 사례가 속속 나오고 있다.공개된 개념 증명(PoC) 이후 최소…",
+   "src": "디일렉",
+   "date": "2026-12-17 12:58",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66975"
+  },
+  {
+   "id": "d250c0c3d5c2",
+   "cat": "IT",
+   "tags": [],
+   "title": "웹젠 'R2 오리진', 겨울 한정 이벤트 던전 개방",
+   "desc": "[지디넷코리아]웹젠이 겨울을 맞아 기간 한정 던전을 선보이고 캐릭터 성장 지원 이벤트를 진행한다. 스팟 쟁탈전에 참여하는 길드를 위한 추가 보상도 마련했다.웹젠(대표 김태영)은 MMORPG 'R2 오리진'에 이벤트…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 12:55",
+   "url": "https://zdnet.co.kr/view/?no=20261217115542"
+  },
+  {
+   "id": "3dbe4b7b20f3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "크라우드웍스, 산업부 'AI 가전 데이터 구축 플랫폼' 과제 수주",
+   "desc": "AI 테크 기업 크라우드웍스가 산업통상부 'AI 응용제품 신속 상용화 지원 사업(AX스프린트)' 중 하나인 'AI 가전 데이터 구축·활용 플랫폼' 과제를 수주, 사업에 착수했다고 17일 밝혔다.해당 과제는 AI 가전…",
+   "src": "디일렉",
+   "date": "2026-12-17 12:54",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66976"
+  },
+  {
+   "id": "196049adde4f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HJ중공업 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 12:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800232"
+  },
+  {
+   "id": "937eaf6530c0",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔씨, 임직원 물품·IT기기 1867점 기부…지역사회 지원",
+   "desc": "[지디넷코리아]엔씨가 임직원들의 자발적인 참여로 모은 개인 물품과 회사 보유 IT기기를 기부했다. 기부 물품 판매 수익금 일부는 지역사회 문제 해결을 지원하는 데 사용한다.엔씨(공동대표 김택진·박병무)는 아름다운가게…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 12:46",
+   "url": "https://zdnet.co.kr/view/?no=20261217115438"
+  },
+  {
+   "id": "583a092df23b",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "DDR5까지 현물가 하락…내년 고정거래가격 하락 전망",
+   "desc": "D램 현물가격 하락세가 DDR4에 이어 DDR5로 확산하고 있다. 메모리 가격 급등으로 PC와 스마트폰 등 소비자용 D램 수요가 줄어든 데다 중국 클라우드서비스사업자(CSP)의 서버용 D램 구매 수요도 둔화하고 있는…",
+   "src": "디일렉",
+   "date": "2026-12-17 12:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66972"
+  },
+  {
+   "id": "e934093e857c",
+   "cat": "IT",
+   "tags": [],
+   "title": "워게이밍 '월드 오브 탱크', 연말 맞아 이용자 전원에 전차 무료 제공",
+   "desc": "[지디넷코리아]워게이밍이 연말을 맞아 게임 이용자에게 신규 전차를 무료로 제공한다. 전투 참여에 따른 경험치 보너스와 게임 내 재화 등 성장 지원 혜택도 마련했다.워게이밍(대표 빅터 키슬리)은 MMO 액션게임 '월드…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 12:34",
+   "url": "https://zdnet.co.kr/view/?no=20261217115314"
+  },
   {
    "id": "f9cf9bc9ca73",
    "cat": "국제",
@@ -291,10 +377,8 @@
   {
    "id": "4ea955855779",
    "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "외국인 9일째 순매도…\"더 팔 수 있다\" 전망 나온 이유 [분석+]",
+   "tags": [],
+   "title": "11조 폭탄 던진 외국인, '이 종목'은 조용히 쓸어 담았다 [분석+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-17 11:44",
@@ -4157,6 +4241,16 @@
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQm9nQk5aaTRYbTVaenBIUTVhVUNxMkNHLUMwVEZXSFk1dXV3V2MyVWVFLUJPS2x2aUNuY0lXaEJJNWlVT2c4LVphMl9zWnFZS2RJbEVvRXlYSnRXbHRrT0gybW1PNFhUemo5dGlwbDRxUTJQNWdCdjhHb3lhVDZ6emsyWWRwWVotNFpQNDN0ZlJfV1YwaEhUZTZBWk5OY3ZKbmVLeTZPSzdHVy1XVlBTUV9jNGNqUDhXLWc?oc=5"
   },
   {
+   "id": "62f012e4d561",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"러트닉 미 상무, 지난해 8월 '한국 삼성 지분 15%를 미국 정부에 넘겨라' 요구\" - 뉴시스",
+   "desc": "\"러트닉 미 상무, 지난해 8월 '한국 삼성 지분 15%를 미국 정부에 넘겨라' 요구\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 19:51",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zeW5qYnVHTkVRbi1ZcG10RGx1UGEtRi1qS0MxcmZkczJMaFRsdnU0eGxocW1qeG5qel9uZWdlTngzczc5VUJjMlJuR3dWTEJIT19kc2tnaVBUcnhaWVBrbNIBeEFVX3lxTE9QZHk4cDNsc0ltRlR6cFJsSnhvNURXRklXaXpZVmJXNUFxTXN4OGotU2JCVHVQOFBHQkhILWFDTkdOT01SaHh5MHZGYjRtRVhXZ19aUE03clVHSHF0aUg5eFhVNE8xenRlaG90SGExQlRsaHVtNFp4dw?oc=5"
+  },
+  {
    "id": "859a14889cda",
    "cat": "IT",
    "tags": [
@@ -5301,6 +5395,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-16 17:37",
    "url": "https://www.hankyung.com/article/2026121646111"
+  },
+  {
+   "id": "42b33a826189",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 관세 환급 시작됐지만…수출 중소기업엔 여전히 높은 '문턱' - MTN 머니투데이방송",
+   "desc": "美 관세 환급 시작됐지만…수출 중소기업엔 여전히 높은 '문턱' MTN 머니투데이방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-16 17:37",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LYkVzd0pZaGh6NkNhbURzQ2Q2OXpCLVBuVkI0RVlkcklVVF9LUUZsRC05LXBIQUh2X1g3OTFIckNHclFmUkZ1Zld2Tk9ySUR4dVRFaXJMOVJVYUpL?oc=5"
   },
   {
    "id": "bb21f2584d47",
@@ -42643,108 +42749,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-11 13:15",
    "url": "https://www.hankyung.com/article/2026121142937"
-  },
-  {
-   "id": "fdfc27f82944",
-   "cat": "일반",
-   "tags": [],
-   "title": "전입신고 도중 “YES24” 언급한 李…“정부24” 답변에 한바탕 웃음",
-   "desc": "전입신고를 하던 이재명 대통령이 '정부24'를 온라인 서점 'YES24'로 잘못 말해 한바탕 웃음을 터뜨렸다. 이 대통령은 11일 오전 청와대 전입신고를 위해 서울 종로구 청운효자동주민센터를 찾았다. 이 대통령은 이…",
-   "src": "전자신문",
-   "date": "2026-12-11 13:14",
-   "url": "https://www.etnews.com/20261211000202"
-  },
-  {
-   "id": "a2e665dee903",
-   "cat": "일반",
-   "tags": [],
-   "title": "“숨길 이유 없었다”…당당히 자신 알린 수능만점자 “친구·가족이 든든한 증인”",
-   "desc": "인공지능(AI) 기기를 이용한 수능 부정행위 논란으로 만점자 신원 공개가 조심스러워진 가운데, 자신의 성적을 당당히 공개한 고교생이 눈길을 끌고 있다. 전남광주 문성고에 재학 중인 박준혁(18)군은 2027학년도 대…",
-   "src": "전자신문",
-   "date": "2026-12-11 13:13",
-   "url": "https://www.etnews.com/20261211000201"
-  },
-  {
-   "id": "22ce8cc3d225",
-   "cat": "업무",
-   "tags": [],
-   "title": "거래소, 파두 상장 전 '두 달 매출 1600만원' 자료 받았었다",
-   "desc": "한국거래소가 파두 상장 두 달여 전에 파두의 두 달 매출이 1600만원이라는 자료를 받았던 것으로 확인됐다. 거래소는 이후 파두의 그해 예상 매출을 1150억원으로 적어 상장위원회에 보고했다.당시 파두 상장 심사를…",
-   "src": "디일렉",
-   "date": "2026-12-11 13:11",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66705"
-  },
-  {
-   "id": "9fe82e7f4d8a",
-   "cat": "IT",
-   "tags": [],
-   "title": "한빛소프트 '에이카 온라인', 클래식 서버로 4개 지역 통합 전장 구축",
-   "desc": "[지디넷코리아]한빛소프트가 에이카 온라인의 전성기 콘텐츠를 재현한 클래식 서버를 선보인다. 한국과 대만, 홍콩, 마카오 이용자가 함께 참여하는 통합 서버를 구축해 대규모 국가전 콘텐츠를 제공할 계획이다.한빛소프트(대…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 13:05",
-   "url": "https://zdnet.co.kr/view/?no=20261211130014"
-  },
-  {
-   "id": "15f7872ef89e",
-   "cat": "IT",
-   "tags": [],
-   "title": "스마일게이트 '크로스파이어' 신작, 2027년 출시…원작 '뮤턴트 모드' 재해석",
-   "desc": "[지디넷코리아]스마일게이트와 미국 개발사 댓츠노문은 온라인 1인칭 FPS '크로스파이어'를 바탕으로 싱글플레이 신작을 개발하고 있다. 댓츠노문은 원작의 '뮤턴트 모드'에서 서로 다른 진영이 공동의 적에 맞서 힘을 합…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 13:03",
-   "url": "https://zdnet.co.kr/view/?no=20261211105543"
-  },
-  {
-   "id": "fbbf820ab49c",
-   "cat": "업무",
-   "tags": [],
-   "title": "Visionox's latest green pTSF OLED devices offer 31% higher efficiency and 57% longer lifetime than a production phosphorescent green",
-   "desc": "At the IDW'26 conference on December 4, Visionox presented new results from its green pTSF (phosphor-assisted TADF-sensi…",
-   "src": "OLED-Info",
-   "date": "2026-12-11 13:00",
-   "url": "https://www.oled-info.com/visionoxs-latest-green-ptsf-oled-devices-offer-31-higher-efficiency-and-57"
-  },
-  {
-   "id": "7222aa2d6ee8",
-   "cat": "경제",
-   "tags": [],
-   "title": "소 출하 10마리 중 7마리 모바일 접수…종이없앤 도축장 출하시간 절반 '뚝'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 12:48",
-   "url": "https://www.hankyung.com/article/202612102864i"
-  },
-  {
-   "id": "944ab1fee43d",
-   "cat": "IT",
-   "tags": [],
-   "title": "엑스엘게임즈 '아키에이지 크로니클', 신규 레이드·격투 클래스 업데이트",
-   "desc": "[지디넷코리아]엑스엘게임즈가 아키에이지 크로니클에 신규 레이드와 격투 클래스 콘텐츠를 선보인다. 계정 단위 아이템 및 하우징 부지 공유 등 이용자 의견을 반영한 편의 기능도 도입한다.엑스엘게임즈는 자사가 개발하고 직…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 12:47",
-   "url": "https://zdnet.co.kr/view/?no=20261211124443"
-  },
-  {
-   "id": "fea3562dc04c",
-   "cat": "사회",
-   "tags": [],
-   "title": "얼굴 드러낸 '수능 만점자' 박준혁 군…\"증인 있기에 떳떳\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 12:47",
-   "url": "https://www.hankyung.com/article/202612114215i"
-  },
-  {
-   "id": "d29b07f5dbf7",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 국방수권법 절차 표결 부결…대중 반도체 통제 3법 연내 입법 불투명",
-   "desc": "미국 국방수권법(NDAA)이 하원 본회의 심의를 위한 절차 표결에서 부결됐다. 법안 자체에 대한 최종 표결은 아니다. NDAA에 담긴 대중국 반도체 수출통제 강화 조항 등의 연내 입법 여부도 불투명해졌다. 10일(현…",
-   "src": "전자신문",
-   "date": "2026-12-11 12:42",
-   "url": "https://www.etnews.com/20261211000183"
   }
  ]
 }
