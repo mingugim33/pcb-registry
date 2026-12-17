@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-17 18:00",
+ "updated": "2026-12-17 18:15",
  "count": 4000,
  "items": [
+  {
+   "id": "3c1a4cb4f779",
+   "cat": "업무",
+   "tags": [],
+   "title": "네이버 AI비서 '버드', 이용자 개인정보 미국으로 보낸다",
+   "desc": "네이버가 개인정보 보호를 강점으로 내세워 출시한 인공지능(AI) 비서 '버드'가 이용자 개인정보를 미국 오픈AI와 구글에 전송하는 것으로 확인됐다. 이용자 요청 처리와 답변 생성 업무에 해외 AI 모델을 활용하기 때…",
+   "src": "디일렉",
+   "date": "2026-12-17 18:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66986"
+  },
   {
    "id": "6408373d06aa",
    "cat": "업무",
@@ -1778,6 +1788,18 @@
    "src": "DART 공시",
    "date": "2026-12-17 15:47",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900478"
+  },
+  {
+   "id": "3255ad5ac0c3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "삼성, 美 반도체에 180조원 투자… 관세 압박 대응하고 AI 고객사 잡는다 - 한국일보",
+   "desc": "삼성, 美 반도체에 180조원 투자… 관세 압박 대응하고 AI 고객사 잡는다 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 15:47",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nenVzamZxWm10SXgxaG90elBvSVNBLTE3MmxRNTNrWGhtVnZ3VWQ2VGpXQnEwd1NVdV9xcEJVdDZMcWhFT1l1LVhCa3FQQnlkS0p4MWVGSlNBNHUwTmt4emVUMHhFcGNTY05ZLUV6VWNYNlHSAXNBVV95cUxOZ3p1c2pmcVptdEl4MWhvdHpQb0lTQS0xNzJsUTUza1hobVZ2d1VkNlRqV0JxMHdTVXVfcXBCVXQ2THFoRU9ZdS1YQmtxUEJ5ZEtKeDFlRkpTQTR1ME5reHplVDB4RXBjU2NOWS1FelVjWDZR?oc=5"
   },
   {
    "id": "d16d0275f485",
@@ -42666,28 +42688,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-11 17:53",
    "url": "https://www.hankyung.com/article/2026121151571"
-  },
-  {
-   "id": "1341260adc0f",
-   "cat": "경제",
-   "tags": [],
-   "title": "올해도 '金징어' 두 달새 가격 2배 뛰어",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 17:53",
-   "url": "https://www.hankyung.com/article/2026121151561"
-  },
-  {
-   "id": "2b58d8bbd8f3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)아이티엠반도체 - 주요사항보고서(자기전환사채만기전취득결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-11 17:53",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000674"
   }
  ]
 }
