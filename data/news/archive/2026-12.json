@@ -1,7 +1,73 @@
 {
  "month": "2026-12",
- "count": 10686,
+ "count": 10703,
  "items": [
+  {
+   "id": "51df0175a8b7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)삼영이엔씨 - [기재정정]주요사항보고서(감자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 14:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000323"
+  },
+  {
+   "id": "7996938f3cb8",
+   "cat": "IT",
+   "tags": [],
+   "title": "[기고] 정해진 등급, 정해지지 않은 이야기",
+   "desc": "[지디넷코리아]챗GPT 등장 이후 인공지능(AI)과 신기술, 혁신적인 서비스의 개발을 해하지 않으면서도 이용자의 권리와 개인정보를 보호하려면 어떤 것을 고려해야 할 지에 대한 논의가 최근 활발해진 분위기다. 급변하는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:58",
+   "url": "https://zdnet.co.kr/view/?no=20261217135957"
+  },
+  {
+   "id": "72147832b47c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "50% 관세로도 못 막은 韓 철강…美 업계 추가 규제 압박 - www.edaily.co.kr",
+   "desc": "50% 관세로도 못 막은 韓 철강…美 업계 추가 규제 압박 www.edaily.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 14:57",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTEF0ZWtNZlRxNkpYWFdjZVZ0WHE3cmUwdTFjc25fNW40TndmeVFhUTJkRU5ybzNsZkVQY2s5cGFKc3FWLVFqc291Q0VYNV83QlhYQ1lkSF83UWZHalQ1ZFluUDdJVmVXZDRWX19SLVREOVlHcjNwcm13ZG4tNGR4dw?oc=5"
+  },
+  {
+   "id": "1fb4d8df49d8",
+   "cat": "IT",
+   "tags": [],
+   "title": "2000만원대 미니 전기 픽업트럭 등장…SUV·버기로도 변신",
+   "desc": "[지디넷코리아]스위스 전기차 제조업체 마이크로가 1만 5000유로(약 2160만원)짜리 초소형 전기 픽업트럭을 선보여 눈길을 끌고 있다.자동차 전문매체 일렉트렉은 16일(현지시간) 마이크로가 공개한 전기 미니 픽업트…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:56",
+   "url": "https://zdnet.co.kr/view/?no=20261217144941"
+  },
+  {
+   "id": "fb5ff7a166ba",
+   "cat": "IT",
+   "tags": [],
+   "title": "창작자 지원서 퍼블리싱까지…스마일게이트, '크로노 서울' 글로벌 서비스 맡는다",
+   "desc": "[지디넷코리아]스마일게이트 스토브가 서울을 배경으로 한 국내 인디게임의 글로벌 퍼블리싱을 맡는다. 창작자 지원 프로그램을 통해 개발사와 맺은 인연이 9년 만에 퍼블리싱 계약으로 이어졌다.스마일게이트 스토브(이하 스토…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:47",
+   "url": "https://zdnet.co.kr/view/?no=20261217121627"
+  },
+  {
+   "id": "17930e901578",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "콜롬비아, 미국과의 무역 협정 발표···일부 관세 철폐 - 국제뉴스",
+   "desc": "콜롬비아, 미국과의 무역 협정 발표···일부 관세 철폐 국제뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 14:44",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wY29qLWlQMDlwSE1OdWtNVjNyQ1p6VWtuNTZJcnNKVm1FOHZSMDVLbEZvYzlEcUJGalY1WkxJOTNYdmVhV0xvYW5VQU5LVHF1VTBDQ2xkM1V6aWNyZmpJRlNpY2pJUkFXQWNXTWdR?oc=5"
+  },
   {
    "id": "0712307dec34",
    "cat": "업무",
@@ -15,6 +81,40 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uVDZBLVJwckNiWXRtczhadi1Td0dSRWRRUE94VGg2TkJxMjRMVTlTcWFmTmVQdnk4VnR3cDFiaFRJeWhhSE5tVjRrWQ?oc=5"
   },
   {
+   "id": "5775e79f9a29",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "더 똑똑한 냉장고·밥솥 만든다…크라우드웍스, AI 가전 데이터 구축",
+   "desc": "[지디넷코리아]크라우드웍스가 가전 제조사의 인공지능(AI) 학습 데이터 확보 부담을 줄이고 AI 가전 상용화 지원에 나선다.크라우드웍스는 산업통상부 'AI 응용제품 신속 상용화 지원사업(AX스프린트)'으로 'AI 가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:42",
+   "url": "https://zdnet.co.kr/view/?no=20261217144227"
+  },
+  {
+   "id": "b82e5b43a3c7",
+   "cat": "IT",
+   "tags": [],
+   "title": "공정위, 설 명절 ‘하도급대금’ 적기 지급 독려…미지급 대금 신속 조치",
+   "desc": "[지디넷코리아]공정거래위원회는 새해 설 명절을 앞두고 중소 하도급업체가 대금을 제때 지급받을 수 있도록 18일부터 50일간 ‘미지급 하도급대금 해결센터’를 설치·운영한다.공정위는 명절 이전에 하도급대금이 지급되도록…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:41",
+   "url": "https://zdnet.co.kr/view/?no=20261217144139"
+  },
+  {
+   "id": "b124a0ddeed0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 산업부장관 \"기존 관세합의 존중돼야\"...러트닉 면담 - 디지털투데이",
+   "desc": "김정관 산업부장관 \"기존 관세합의 존중돼야\"...러트닉 면담 디지털투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 14:41",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zZ3FyMkJTbVYyRFVaMXBLNlBrU2NqMnlxTkRTNXgxZmt6cVY3Z1BCVXFoNG1na2xoU1F0LUtDcGdOMmxMMF9Lc2o4S3hVTFJOMVBNOG9vaTh3bXFJMl9tZUUwUzZTeElsLUtLaXlheUpWREU?oc=5"
+  },
+  {
    "id": "e27db3361809",
    "cat": "사회",
    "tags": [],
@@ -23,6 +123,38 @@
    "src": "한국경제 사회",
    "date": "2026-12-17 14:38",
    "url": "https://www.hankyung.com/article/202612176380i"
+  },
+  {
+   "id": "cd2521e58f28",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨 '던전앤파이터 모바일', 신규 전직 퇴마사·어벤저 추가",
+   "desc": "[지디넷코리아]넥슨이 프리스트(남)의 신규 전직 2종을 선보이며 캐릭터 선택지를 확대했다. 원작 인기 캐릭터를 직접 조작해 다른 이용자와 겨룰 수 있는 대전 콘텐츠도 마련했다.넥슨코리아(공동대표 강대현·김정욱)는 모…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:35",
+   "url": "https://zdnet.co.kr/view/?no=20261217121513"
+  },
+  {
+   "id": "854462309606",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "글로벌 인플루언서 1천500명 서울에 모인다…K브랜드 해외 진출 지원",
+   "desc": "[지디넷코리아]글로벌 인플루언서들이 국내 뷰티·패션·푸드 브랜드의 제품을 직접 체험하고 이를 콘텐츠로 제작해 해외 소비자에게 알리는 행사가 서울에서 열린다. 국내 유망 브랜드와 글로벌 크리에이터 간 협업을 통해 해외…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:33",
+   "url": "https://zdnet.co.kr/view/?no=20261217143336"
+  },
+  {
+   "id": "f938ff2d24e1",
+   "cat": "증권",
+   "tags": [],
+   "title": "이선엽 \"반도체 다음은 로봇…美가 중국 막는 곳에 기회 있다\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 14:33",
+   "url": "https://www.hankyung.com/article/202612176426i"
   },
   {
    "id": "7c5eafd17a45",
@@ -69,6 +201,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261217121358"
   },
   {
+   "id": "f9d1ce2daef3",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오후시황] 외국인 5000억 팔자 코스피 오름폭 축소…보험·보안주는 강세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 14:25",
+   "url": "https://www.hankyung.com/article/202612176302i"
+  },
+  {
    "id": "5f432535a5b4",
    "cat": "업무",
    "tags": [
@@ -101,6 +245,16 @@
    "src": "전자신문",
    "date": "2026-12-17 14:21",
    "url": "https://www.etnews.com/20261217000326"
+  },
+  {
+   "id": "4ac967173ce9",
+   "cat": "증권",
+   "tags": [],
+   "title": "윤지호 “성장주 쏠림 벗어나라…내년엔 배당·자사주가 투자 키워드”",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 14:21",
+   "url": "https://www.hankyung.com/article/202612176362i"
   },
   {
    "id": "a63a949f8a9a",
@@ -177,6 +331,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261217121216"
   },
   {
+   "id": "9ee33357512b",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"엔비디아만으로 1.4조\"…소캠 테마주 이틀연속 강세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 14:14",
+   "url": "https://www.hankyung.com/article/202612176313i"
+  },
+  {
    "id": "618cfa67a611",
    "cat": "IT",
    "tags": [],
@@ -185,6 +351,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-17 14:12",
    "url": "https://www.hankyung.com/article/202612176339i"
+  },
+  {
+   "id": "1a1a23ee6eb2",
+   "cat": "증권",
+   "tags": [],
+   "title": "서학 초고수들, 엔비디아 대거 사들여…앤트로픽은 '팔자'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 14:12",
+   "url": "https://www.hankyung.com/article/202612176221i"
   },
   {
    "id": "7813e735fc58",
@@ -600,6 +776,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 13:30",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45TzhZN3g1T2tFbWVtTE5PX1E4V3BZMy1TczQ2ZUtscHAwalczWEV2cXlTM3RYS0NEbVlQdkhsdklDUHpYY2FpS1M3cnpyVURxVjE0QkpFV0N2T3dOUlpCemJKaU1JUU0?oc=5"
+  },
+  {
+   "id": "1e6a82a1d0ed",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "산업장관, 미국 상무장관에 \"관세, 기존 합의 수준 존중돼야\" - 연합뉴스 한민족센터",
+   "desc": "산업장관, 미국 상무장관에 \"관세, 기존 합의 수준 존중돼야\" 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 13:30",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MeEY3ZHYzMXg0WkQ2U1lEMnBocE4yd3l4R3NPWVdaUHh6MlJ0YVFTNlhJQ3MtTDQxckJyZ19lUTZkbkwxSlgySUZjcVE1RUc2bVRWN0JlRWNzYlYzLWx6WmRZZ2NSdldZMExqSkVqTzdVZTJl?oc=5"
   },
   {
    "id": "f6a596026e65",
