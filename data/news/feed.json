@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-17 10:30",
+ "updated": "2026-12-17 10:45",
  "count": 4000,
  "items": [
+  {
+   "id": "8dfbfee5e7d8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미래컴퍼니 - 단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 10:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900128"
+  },
+  {
+   "id": "023734cd1813",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한세예스24홀딩스 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 10:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800162"
+  },
+  {
+   "id": "7d4c0bb4e76c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이센스 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 10:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000140"
+  },
   {
    "id": "79ff64b2620a",
    "cat": "IT",
@@ -23,6 +59,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217102827"
   },
   {
+   "id": "6032c2c2b454",
+   "cat": "일반",
+   "tags": [],
+   "title": "“부모는 정서적 학대자”…10대 딸 가출 부추긴 제미나이에 소송",
+   "desc": "미국 메릴랜드주에서 한 여성이 딸에게 부모와 연을 끊도록 유도했다며 구글의 인공지능(AI) 챗봇을 상대로 법적 대응에 나섰다. 15일(현지시간) 월스트리트저널(WSJ)에 따르면 자폐증이 있는 키모라 딘(18)의 어머…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:27",
+   "url": "https://www.etnews.com/20261217000163"
+  },
+  {
    "id": "76e80c764b5c",
    "cat": "IT",
    "tags": [],
@@ -33,6 +79,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217102410"
   },
   {
+   "id": "42ae9f6cd498",
+   "cat": "일반",
+   "tags": [],
+   "title": "[단독] 카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장",
+   "desc": "카카오가 '카나나 스페이스'로 예고했던 인공지능(AI) 에이전트 명칭을 '하츠'로 바꿔 오는 29일 출시한다. 짧고 친근한 이름을 앞세워 먼저 출사표를 낸 피클과 메타 '뮤즈', 오픈AI '닷츠', 네이버 '버드'…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:25",
+   "url": "https://www.etnews.com/20261217000160"
+  },
+  {
    "id": "a8ff2ac4e501",
    "cat": "IT",
    "tags": [],
@@ -41,6 +97,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:24",
    "url": "https://zdnet.co.kr/view/?no=20261217101501"
+  },
+  {
+   "id": "c5d4ae6b0703",
+   "cat": "업무",
+   "tags": [],
+   "title": "韓 반도체 기술 유출 국정원에 제보…삼성전자 출신 기술자, 中서 징역 8년",
+   "desc": "중국에서 반간첩법 위반 혐의로 체포된 삼성전자 출신 한국인 반도체 기술자가 구금 약 3년 만에 징역 8년을 선고받았다. 해당 기술자는 한국의 반도체 기술이 중국으로 유출되는 정황을 국가정보원에 제보한 것으로 알려졌다…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:24",
+   "url": "https://www.etnews.com/20261217000157"
+  },
+  {
+   "id": "c71f2991415f",
+   "cat": "국제",
+   "tags": [],
+   "title": "하버드 울고 예일 웃었다…美 연구비 판도 바꾼 트럼프",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 10:24",
+   "url": "https://www.hankyung.com/article/202612175455i"
   },
   {
    "id": "867466acfb03",
@@ -61,6 +137,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:21",
    "url": "https://zdnet.co.kr/view/?no=20261217101749"
+  },
+  {
+   "id": "4ad278c479b6",
+   "cat": "일반",
+   "tags": [],
+   "title": "현대차그룹, 총 232명 정기 임원인사…현대오토에버 대표에 삼성SDS 출신 신계영 영입",
+   "desc": "현대차그룹이 17일 2026년 정기 임원인사를 단행했다. 11월 사장단·대표이사 인사를 포함한 올해 총 승진·선임 규모는 232명으로 전년(220명)보다 12명 늘었다. 직급별로는 사장 1명, 부사장 13명, 전무…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:21",
+   "url": "https://www.etnews.com/20261217000154"
+  },
+  {
+   "id": "25d7517832e9",
+   "cat": "일반",
+   "tags": [],
+   "title": "올해 증시 30일 폐장…내년 1월 4일 10시 개장",
+   "desc": "한국거래소는 올해 증권·파생상품시장이 이달 30일 거래를 마치고 31일 휴장한다고 17일 밝혔다. 새해 첫 거래일인 1월 4일에는 증권시장 정규장이 평소보다 한 시간 늦은 10시에 열린다. 올해 12월 말이 배당기준…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:21",
+   "url": "https://www.etnews.com/20261217000153"
   },
   {
    "id": "3a952b5fcc82",
@@ -365,6 +461,16 @@
    "url": "https://www.hankyung.com/article/202612175621i"
   },
   {
+   "id": "52a984edac3c",
+   "cat": "업무",
+   "tags": [],
+   "title": "'엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 09:58",
+   "url": "https://www.hankyung.com/article/202612175565i"
+  },
+  {
    "id": "53c3f370c019",
    "cat": "업무",
    "tags": [],
@@ -561,6 +667,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217093450"
   },
   {
+   "id": "c216d4437daa",
+   "cat": "국제",
+   "tags": [],
+   "title": "아스트라제네카, 美 리듬 112억달러에 인수…희소 비만치료제 시장 공략",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 09:38",
+   "url": "https://www.hankyung.com/article/202612175471i"
+  },
+  {
    "id": "7f61ec1e24be",
    "cat": "공시",
    "tags": [
@@ -719,6 +835,18 @@
    "url": "https://www.hankyung.com/article/202612175475i"
   },
   {
+   "id": "9eeed12a43e4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"파월 안 잘라, 중국 관세 낮출 것\"…증시 또 요동 - JTBC",
+   "desc": "트럼프 \"파월 안 잘라, 중국 관세 낮출 것\"…증시 또 요동 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 09:33",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43UGF6V3JjaEhmbHFXTkdlcTlRSUc5WWJoazBGLVBseHVMYTZRa280UG5nM1FVcllHWXkzQVIzb3czUnpJN25VT0d3VmpDTkNxV0hRY2ZvWFdoX1g1M3h1RGVJbTVRQ1VNemZSa205eVVnNHVRQWhxRzA0Zw?oc=5"
+  },
+  {
    "id": "e4ea7f42ce17",
    "cat": "업무",
    "tags": [
@@ -839,6 +967,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-17 09:24",
    "url": "https://www.hankyung.com/article/202612175379i"
+  },
+  {
+   "id": "21c79bc0d622",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "러트닉 만난 김정관, 15% 관세 유지 강조…대미투자 후속 협의 - 서울경제",
+   "desc": "러트닉 만난 김정관, 15% 관세 유지 강조…대미투자 후속 협의 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 09:24",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80emk4bUtoV3ZpWUwyY1hteW9pZ1FkWEhNYW44R2tscThfMUxSS3VHd2k2eXZUSENyTktGWnpBZWZHMVlFejN5WGhqWXJnb3U5Ymdz0gFTQVVfeXFMTzR6aThtS2hXdmlZTDJjWG15b2lnUWRYSE1hbjhHa2xxOF8xTFJLdUd3aTZ5dlRIQ3JOS0ZaekFlZkcxWUV6M3lYaGpZcmdvdTliZ3M?oc=5"
   },
   {
    "id": "938a63d02e2f",
@@ -42586,140 +42726,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 09:30",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyUnNrLVhBOGVzaHBMNDVIQllIeXdfcV9YaHBZUDJ4UTZjbDFMeU9wdEJURmU5VzBScGVCTWg5dHg3cTZQVmhFaC1vbmhBZF9iLU1tdGx6RjNiSXRuM3VYQTM2MENoWjF5al9Yd09fQXZYSlk2akluNUhGeUQ?oc=5"
-  },
-  {
-   "id": "1441d85a9480",
-   "cat": "경제",
-   "tags": [],
-   "title": "세계 시장 휩쓸고도 웃지 못했다…중국이 꺼내든 '새 전략' [차이나 워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 09:30",
-   "url": "https://www.hankyung.com/article/202612113704i"
-  },
-  {
-   "id": "33693c653efb",
-   "cat": "사회",
-   "tags": [],
-   "title": "플랫폼 넘어 '디지털 로펌'으로…법무법인 오킴스, '로킷' 고도화한다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 09:29",
-   "url": "https://www.hankyung.com/article/202612113593i"
-  },
-  {
-   "id": "2e7c2f3a1c5d",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI 안전 규범도 주도권 경쟁…영국, 국제 기준 마련 시동",
-   "desc": "[지디넷코리아]영국이 인공지능(AI) 안전에 관한 국제 기준 마련에 나섰다. 미국과 중국이 AI 기술 주도권을 놓고 경쟁하는 가운데 영국은 안전성 평가 역량을 앞세워 국제 AI 규범 수립을 주도한다는 구상이다.10일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 09:28",
-   "url": "https://zdnet.co.kr/view/?no=20261211082735"
-  },
-  {
-   "id": "c76edaec3ec7",
-   "cat": "업무",
-   "tags": [],
-   "title": "한진 ‘디지털이지오더’, 라이브커머스 전환 후 주문 87%↑",
-   "desc": "[지디넷코리아]한진이 소상공인 온라인 판매 지원 서비스 ‘디지털이지오더’를 라이브커머스 중심으로 개편한 뒤 주문과 거래액이 늘었다. 개별 온라인몰을 구축해 주던 방식에서 판매·마케팅·물류를 함께 지원하는 모델로 전환…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 09:28",
-   "url": "https://zdnet.co.kr/view/?no=20261211090847"
-  },
-  {
-   "id": "36962580bdf1",
-   "cat": "IT",
-   "tags": [],
-   "title": "신라젠, 항암바이러스 면역 회피 기술 일본 특허 등록 결정",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-11 09:28",
-   "url": "https://www.hankyung.com/article/202612113714i"
-  },
-  {
-   "id": "78f225bb2cfa",
-   "cat": "경제",
-   "tags": [],
-   "title": "조원태 한진그룹 회장, 한국로날드맥도날드하우스 이사 선임",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 09:28",
-   "url": "https://www.hankyung.com/article/202612113657g"
-  },
-  {
-   "id": "e77a23b1d4b2",
-   "cat": "국제",
-   "tags": [],
-   "title": "네타냐후 실각에…팔레스타인 \"협력 기대\" 하마스 \"저항\" 고수",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 09:27",
-   "url": "https://www.hankyung.com/article/2026121136917"
-  },
-  {
-   "id": "6b42cb48e869",
-   "cat": "IT",
-   "tags": [],
-   "title": "나스닥, 토큰화 주식 거래 시장 연다…내년 2분기 플랫폼 출범 목표",
-   "desc": "[지디넷코리아]나스닥이 내년 2분기 토큰화 주식 전용 거래 플랫폼 출시를 추진한다. 상장기업이 직접 토큰화 여부와 방식을 결정하고 투자자는 기존 주주 권리를 유지할 수 있도록 하는 것이 특징이다. 블록체인 기술을 활…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 09:25",
-   "url": "https://zdnet.co.kr/view/?no=20261211073845"
-  },
-  {
-   "id": "aa4503a91b2e",
-   "cat": "IT",
-   "tags": [],
-   "title": "GTA6, 출시 21일 만에 6000만 장 판매 추정",
-   "desc": "[지디넷코리아]락스타게임즈의 ‘GTA6’가 출시 21일 만에 약 6000만장 팔린 것으로 추정된다고 게임스팟이 10일(현지시간) 보도했다.보도에 따르면 알리네아 애널리틱스는 ‘GTA6’의 출시 후 21일간 누적 판매…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 09:25",
-   "url": "https://zdnet.co.kr/view/?no=20261211090758"
-  },
-  {
-   "id": "2103f39e8a33",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "한국 대기업 절반 이상 “내년 최대 위험은 미중 갈등”…관세부터 원가 상승까지 - 재경일보",
-   "desc": "한국 대기업 절반 이상 “내년 최대 위험은 미중 갈등”…관세부터 원가 상승까지 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 09:23",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02MGNVX1hVZ0NQQ0V6VDV5XzNISlR4SmhnWFZFVDBMdWFaME9hU2h0c2cwSWFod1JZR0UwSHliZmNYSjJUTlE5S1A2dw?oc=5"
-  },
-  {
-   "id": "c5113930b7ad",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼전닉스만 당한 게 아니다…주가 '와르르' 개미 피마른다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-11 09:22",
-   "url": "https://www.hankyung.com/article/2026121136846"
-  },
-  {
-   "id": "1b829e4b51d9",
-   "cat": "국제",
-   "tags": [],
-   "title": "'집 보러 오는 사람이 없어요'…7% 이자에 질린 미국인들 결국",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 09:16",
-   "url": "https://www.hankyung.com/article/202612113576i"
-  },
-  {
-   "id": "49ba0c478d79",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "코스피, 4%대 급락해 5100선으로 밀려…삼전닉스 5~6%대↓",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-11 09:16",
-   "url": "https://www.hankyung.com/article/2026121135556"
   }
  ]
 }

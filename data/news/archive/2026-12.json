@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 10446,
+ "count": 10459,
  "items": [
+  {
+   "id": "8dfbfee5e7d8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미래컴퍼니 - 단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 10:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900128"
+  },
+  {
+   "id": "023734cd1813",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한세예스24홀딩스 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 10:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800162"
+  },
+  {
+   "id": "7d4c0bb4e76c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이센스 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 10:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000140"
+  },
   {
    "id": "79ff64b2620a",
    "cat": "IT",
@@ -23,6 +59,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217102827"
   },
   {
+   "id": "6032c2c2b454",
+   "cat": "일반",
+   "tags": [],
+   "title": "“부모는 정서적 학대자”…10대 딸 가출 부추긴 제미나이에 소송",
+   "desc": "미국 메릴랜드주에서 한 여성이 딸에게 부모와 연을 끊도록 유도했다며 구글의 인공지능(AI) 챗봇을 상대로 법적 대응에 나섰다. 15일(현지시간) 월스트리트저널(WSJ)에 따르면 자폐증이 있는 키모라 딘(18)의 어머…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:27",
+   "url": "https://www.etnews.com/20261217000163"
+  },
+  {
    "id": "76e80c764b5c",
    "cat": "IT",
    "tags": [],
@@ -33,6 +79,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217102410"
   },
   {
+   "id": "42ae9f6cd498",
+   "cat": "일반",
+   "tags": [],
+   "title": "[단독] 카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장",
+   "desc": "카카오가 '카나나 스페이스'로 예고했던 인공지능(AI) 에이전트 명칭을 '하츠'로 바꿔 오는 29일 출시한다. 짧고 친근한 이름을 앞세워 먼저 출사표를 낸 피클과 메타 '뮤즈', 오픈AI '닷츠', 네이버 '버드'…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:25",
+   "url": "https://www.etnews.com/20261217000160"
+  },
+  {
    "id": "a8ff2ac4e501",
    "cat": "IT",
    "tags": [],
@@ -41,6 +97,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:24",
    "url": "https://zdnet.co.kr/view/?no=20261217101501"
+  },
+  {
+   "id": "c5d4ae6b0703",
+   "cat": "업무",
+   "tags": [],
+   "title": "韓 반도체 기술 유출 국정원에 제보…삼성전자 출신 기술자, 中서 징역 8년",
+   "desc": "중국에서 반간첩법 위반 혐의로 체포된 삼성전자 출신 한국인 반도체 기술자가 구금 약 3년 만에 징역 8년을 선고받았다. 해당 기술자는 한국의 반도체 기술이 중국으로 유출되는 정황을 국가정보원에 제보한 것으로 알려졌다…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:24",
+   "url": "https://www.etnews.com/20261217000157"
+  },
+  {
+   "id": "c71f2991415f",
+   "cat": "국제",
+   "tags": [],
+   "title": "하버드 울고 예일 웃었다…美 연구비 판도 바꾼 트럼프",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 10:24",
+   "url": "https://www.hankyung.com/article/202612175455i"
   },
   {
    "id": "867466acfb03",
@@ -61,6 +137,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:21",
    "url": "https://zdnet.co.kr/view/?no=20261217101749"
+  },
+  {
+   "id": "4ad278c479b6",
+   "cat": "일반",
+   "tags": [],
+   "title": "현대차그룹, 총 232명 정기 임원인사…현대오토에버 대표에 삼성SDS 출신 신계영 영입",
+   "desc": "현대차그룹이 17일 2026년 정기 임원인사를 단행했다. 11월 사장단·대표이사 인사를 포함한 올해 총 승진·선임 규모는 232명으로 전년(220명)보다 12명 늘었다. 직급별로는 사장 1명, 부사장 13명, 전무…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:21",
+   "url": "https://www.etnews.com/20261217000154"
+  },
+  {
+   "id": "25d7517832e9",
+   "cat": "일반",
+   "tags": [],
+   "title": "올해 증시 30일 폐장…내년 1월 4일 10시 개장",
+   "desc": "한국거래소는 올해 증권·파생상품시장이 이달 30일 거래를 마치고 31일 휴장한다고 17일 밝혔다. 새해 첫 거래일인 1월 4일에는 증권시장 정규장이 평소보다 한 시간 늦은 10시에 열린다. 올해 12월 말이 배당기준…",
+   "src": "전자신문",
+   "date": "2026-12-17 10:21",
+   "url": "https://www.etnews.com/20261217000153"
   },
   {
    "id": "3a952b5fcc82",
@@ -365,6 +461,16 @@
    "url": "https://www.hankyung.com/article/202612175621i"
   },
   {
+   "id": "52a984edac3c",
+   "cat": "업무",
+   "tags": [],
+   "title": "'엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 09:58",
+   "url": "https://www.hankyung.com/article/202612175565i"
+  },
+  {
    "id": "53c3f370c019",
    "cat": "업무",
    "tags": [],
@@ -561,6 +667,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217093450"
   },
   {
+   "id": "c216d4437daa",
+   "cat": "국제",
+   "tags": [],
+   "title": "아스트라제네카, 美 리듬 112억달러에 인수…희소 비만치료제 시장 공략",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 09:38",
+   "url": "https://www.hankyung.com/article/202612175471i"
+  },
+  {
    "id": "7f61ec1e24be",
    "cat": "공시",
    "tags": [
@@ -719,6 +835,18 @@
    "url": "https://www.hankyung.com/article/202612175475i"
   },
   {
+   "id": "9eeed12a43e4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"파월 안 잘라, 중국 관세 낮출 것\"…증시 또 요동 - JTBC",
+   "desc": "트럼프 \"파월 안 잘라, 중국 관세 낮출 것\"…증시 또 요동 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 09:33",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43UGF6V3JjaEhmbHFXTkdlcTlRSUc5WWJoazBGLVBseHVMYTZRa280UG5nM1FVcllHWXkzQVIzb3czUnpJN25VT0d3VmpDTkNxV0hRY2ZvWFdoX1g1M3h1RGVJbTVRQ1VNemZSa205eVVnNHVRQWhxRzA0Zw?oc=5"
+  },
+  {
    "id": "e4ea7f42ce17",
    "cat": "업무",
    "tags": [
@@ -839,6 +967,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-17 09:24",
    "url": "https://www.hankyung.com/article/202612175379i"
+  },
+  {
+   "id": "21c79bc0d622",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "러트닉 만난 김정관, 15% 관세 유지 강조…대미투자 후속 협의 - 서울경제",
+   "desc": "러트닉 만난 김정관, 15% 관세 유지 강조…대미투자 후속 협의 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 09:24",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80emk4bUtoV3ZpWUwyY1hteW9pZ1FkWEhNYW44R2tscThfMUxSS3VHd2k2eXZUSENyTktGWnpBZWZHMVlFejN5WGhqWXJnb3U5Ymdz0gFTQVVfeXFMTzR6aThtS2hXdmlZTDJjWG15b2lnUWRYSE1hbjhHa2xxOF8xTFJLdUd3aTZ5dlRIQ3JOS0ZaekFlZkcxWUV6M3lYaGpZcmdvdTliZ3M?oc=5"
   },
   {
    "id": "938a63d02e2f",
