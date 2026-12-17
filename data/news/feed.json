@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-18 07:30",
+ "updated": "2026-12-18 07:45",
  "count": 4000,
  "items": [
+  {
+   "id": "84503d7e8eff",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"아빠 저 청조예요\"…전청조, 父 사기 수익금 받았나",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 07:25",
+   "url": "https://www.hankyung.com/article/202612187661H"
+  },
   {
    "id": "914e6e30f852",
    "cat": "국제",
@@ -45,6 +55,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 07:04",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOG11blpmRExEbkhPTXp2MjhuemQydFREd1p3aGhZVDh3TE1MSnB3X05TRXJEQ25qenBiamZjakVfMzVQVEtlVUZmY2cyOVlqYXZoOTdUVUQ4bjh6US02Vm9VZ3pJOVNXRWh1eXY5ZUJzNlJjc2ZiRGR0QjhqLW9XYndQUU1ob3BIcUxqMzVHYldMdE0wLVFQeWozaHdrb1R6V0hab0tMVWFHYVMwTkpIR3dwRDVGZU5zeGVacS1UZVdlNmUyUm15TDJkZ0REd0l4U0N0ZkRTS0xDYloxZjFOS29kZUlJN1NUTGhGLXRrNU5UYTlmSlpLMndLcktSb1FpdDVfY2doZmxzbVZOQ3pwWXllQzM3N1k?oc=5"
+  },
+  {
+   "id": "810e77fdbcb1",
+   "cat": "사회",
+   "tags": [],
+   "title": "고려대 학생총회 2년 만에 개최…조희대 탄핵 규탄 안건 논의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 07:04",
+   "url": "https://www.hankyung.com/article/2026121876497"
+  },
+  {
+   "id": "85b6a4f52f91",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"분리수거 얼마면 돼\"…2030 사이서 '인기 폭발'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 07:00",
+   "url": "https://www.hankyung.com/article/2026121771891"
   },
   {
    "id": "3b8c2fdca9cf",
@@ -157,7 +187,7 @@
    "id": "9a0a1b64948b",
    "cat": "사회",
    "tags": [],
-   "title": "회원 60명인데 7표로 회장 당선…상인 38명의 서명은 누구 표일까 [판결문 속의 세상]",
+   "title": "7표 받고 회장 됐는데…상인 38명의 서명이 불러온 반전 [판결문 속의 세상]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-18 06:00",
@@ -42573,36 +42603,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-12 16:27",
    "url": "https://zdnet.co.kr/view/?no=20261212162701"
-  },
-  {
-   "id": "a80c4f30257c",
-   "cat": "사회",
-   "tags": [],
-   "title": "조희대 탄핵 반발 고교까지 번졌다…대구과학고 첫 시국선언",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-12 16:27",
-   "url": "https://www.hankyung.com/article/2026121258507"
-  },
-  {
-   "id": "19fe870347a9",
-   "cat": "경제",
-   "tags": [],
-   "title": "일본 사진 올렸다가 뭇매 맞은 김유정…'48만원 점퍼' 알고 보니 [트렌드+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-12 16:20",
-   "url": "https://www.hankyung.com/article/2026121258477"
-  },
-  {
-   "id": "ce4f41f6fab5",
-   "cat": "IT",
-   "tags": [],
-   "title": "윤지원 SDT 대표 \"대규모 인프라, 검증거쳐 단계별로 구축해야\"",
-   "desc": "[지디넷코리아]윤지원 SDT 대표가 정찰위성 영상을 국내에서 직접 수신·분석하고 장기간 보호하는 '군 전용 AI·양자 하이브리드 데이터센터' 구축을 제안하고 나섰다. 단계별로 구축하는 방안도 덧붙였다.윤지원 SDT…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-12 16:04",
-   "url": "https://zdnet.co.kr/view/?no=20261212160444"
   }
  ]
 }
