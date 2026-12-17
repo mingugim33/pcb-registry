@@ -1,7 +1,143 @@
 {
  "month": "2026-12",
- "count": 10703,
+ "count": 10722,
  "items": [
+  {
+   "id": "bc296d5bfca9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)키움증권 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 15:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000343"
+  },
+  {
+   "id": "610e715a0d33",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'관세 쇼크' 낙폭 다 메웠다…8주 연속 '킹달러' 질주 - 이데일리",
+   "desc": "'관세 쇼크' 낙폭 다 메웠다…8주 연속 '킹달러' 질주 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 15:11",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2dBMzkyOThoVVI5ZU1Ld0tkREtYUzNIRHRQSFdFZ2FwZ1NmcVlpaHNmR1hKLVc2aDJlX2lqVHpjdXd0TDBiOWk3b09yWHhUVjFNdnBaSHhXYUo0VDNEekkwcXRlZTNBelFCX1ZXRG90all0clZHSjBZMGhRMXM0Sg?oc=5"
+  },
+  {
+   "id": "21b61fc7c670",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)남화토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 15:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900346"
+  },
+  {
+   "id": "d6313602646c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KSS해운 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 15:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800383"
+  },
+  {
+   "id": "9e1ee77b55a0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)두산에이치투이노베이션 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 15:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000347"
+  },
+  {
+   "id": "f9ddec1c1024",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 재무장관 \"Fed, 백미러만 본다\"…과잉 긴축 경계 목소리",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 15:08",
+   "url": "https://www.hankyung.com/article/2026121765277"
+  },
+  {
+   "id": "7dd75b87f56a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KSS해운 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 15:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800378"
+  },
+  {
+   "id": "bdac7e31fe9a",
+   "cat": "국제",
+   "tags": [],
+   "title": "10센트 동전보다 가볍다…美 로키산맥서 신종 땃쥐 발견",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 15:06",
+   "url": "https://www.hankyung.com/article/202612175690i"
+  },
+  {
+   "id": "783886435521",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)더코디 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 15:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000327"
+  },
+  {
+   "id": "151a84b54795",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)버넥트 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 15:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900379"
+  },
+  {
+   "id": "6176bd464367",
+   "cat": "업무",
+   "tags": [],
+   "title": "[동의대학교 앵커사업단 피지컬 AI Open UIC]옥승호 동의대 로봇공학과 교수 “피지컬 AI 전문인력 양성”",
+   "desc": "동의대는 피지컬 AI Open UIC를 통해 기업 현장에서 재직자와 함께 문제를 찾아 풀 수 있는 인재를 기른다. 사업을 맡은 옥승호 로봇공학과 교수는 “부산과 울산, 경남의 제조 및 물류 현장에서 로봇 활용 수요가…",
+   "src": "전자신문",
+   "date": "2026-12-17 15:00",
+   "url": "https://www.etnews.com/20261217000248"
+  },
+  {
+   "id": "f739169e0a00",
+   "cat": "업무",
+   "tags": [],
+   "title": "[동의대학교 앵커사업단 피지컬 AI Open UIC] 동의대, 지역 제조 현장에 피지컬 AI 심는다",
+   "desc": "동의대학교가 피지컬 인공지능(AI)을 지역성장인재양성체계(앵커) 신규 자율 과제로 확정했다. 지역 제조·물류산업에 피지컬 AI를 심는 Open UIC(University-Industry Collaboration)를…",
+   "src": "전자신문",
+   "date": "2026-12-17 15:00",
+   "url": "https://www.etnews.com/20261217000245"
+  },
   {
    "id": "51df0175a8b7",
    "cat": "공시",
@@ -47,6 +183,38 @@
    "url": "https://zdnet.co.kr/view/?no=20261217144941"
   },
   {
+   "id": "b7b602d9deb0",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 3배 전기료에 신음하는 유럽…제조업 경쟁력 '흔들'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 14:51",
+   "url": "https://www.hankyung.com/article/202612176497i"
+  },
+  {
+   "id": "fd42ff83d045",
+   "cat": "업무",
+   "tags": [],
+   "title": "LS전선, 제조부터 사무까지 AI 전환 확대",
+   "desc": "LS전선이 인공지능(AI)을 활용한 업무 혁신에 속도를 낸다. 임직원이 직접 업무 개선 과제를 발굴하고 해결하는 현업 중심의 AI 전환(AX)을 추진한다.LS전선은 최근 경기도 안성시 LS미래원에서 '제1회 AX 스…",
+   "src": "디일렉",
+   "date": "2026-12-17 14:50",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66981"
+  },
+  {
+   "id": "c12164d3a53b",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "11조 던진 외국인…매도세 약화? “반도체 팔자” 아직 안끝났다",
+   "desc": "외국인 투자자들이 국내 증시에서 9거래일 연속 순매도에 나서며 11조원이 넘는 자금을 회수했다. 이에 삼성전자의 외국인 보유 지분율은 2020년 이후 가장 낮은 수준으로 내려갔다. 과거 장기간 순매도 사례와 견주면…",
+   "src": "전자신문",
+   "date": "2026-12-17 14:48",
+   "url": "https://www.etnews.com/20261217000366"
+  },
+  {
    "id": "fb5ff7a166ba",
    "cat": "IT",
    "tags": [],
@@ -55,6 +223,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 14:47",
    "url": "https://zdnet.co.kr/view/?no=20261217121627"
+  },
+  {
+   "id": "38565457c324",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "메모리값 폭등에... 내년 스마트폰 출하량 14년 만에 10억대 밑으로",
+   "desc": "내년 세계 스마트폰 출하량이 14년 만에 10억대 아래로 떨어질 것이라는 전망이 나왔다. 반면에 스마트폰 평균판매가격(ASP)은 사상 최고치를 경신할 것으로 예상됐다.메모리 가격이 급등한 영향이 컸다. 제조사들이 수…",
+   "src": "디일렉",
+   "date": "2026-12-17 14:47",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66967"
+  },
+  {
+   "id": "1149117833f6",
+   "cat": "업무",
+   "tags": [],
+   "title": "에코프로, 내년 사업화 5대 중점기술 선정",
+   "desc": "에코프로가 차세대 소재 기술의 상용화를 앞당긴다.에코프로는 최근 그룹사 연구진과 경영진이 참여한 'R&D 보고 및 토론회'를 마무리하고 내년 사업화할 5대 중점기술을 선정했다고 17일 밝혔다.5대 중점기술은 차세대…",
+   "src": "디일렉",
+   "date": "2026-12-17 14:47",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66984"
   },
   {
    "id": "17930e901578",
@@ -177,6 +367,16 @@
    "src": "DART 공시",
    "date": "2026-12-17 14:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900347"
+  },
+  {
+   "id": "961e823dc536",
+   "cat": "일반",
+   "tags": [],
+   "title": "'재혼 황후', 로판 실사화 通했다",
+   "desc": "디즈니+ '재혼 황후'가 실사화가 어렵다던 로맨스 판타지로 글로벌 시청자를 모았다. 디즈니+ 한국 오리지널 시리즈 '재혼 황후'는 웹소설과 웹툰으로 글로벌 팬덤을 쌓은 로맨스 판타지(이하 로판) 원작을 실사",
+   "src": "전자신문",
+   "date": "2026-12-17 14:30",
+   "url": "https://www.etnews.com/20261217000339"
   },
   {
    "id": "a44f9099dbbc",
@@ -900,6 +1100,16 @@
    "src": "전자신문",
    "date": "2026-12-17 13:20",
    "url": "https://www.etnews.com/20261216000328"
+  },
+  {
+   "id": "e4ba7bb1d7fe",
+   "cat": "일반",
+   "tags": [],
+   "title": "원전 공론화위, 2040년 원전 비중 '30~50%' 권고…사실상 '유지·확대'",
+   "desc": "2040년 원전 발전량 비중을 30% 이상 50% 미만으로 계획하라는 공론화 권고안이 나왔다. 시민참여단 10명 중 8명은 30% 이상을 택해 사실상 원전 유지·확대를 주문했다. 원전 공론화위원회는 17일 이같은 내…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:20",
+   "url": "https://www.etnews.com/20261217000270"
   },
   {
    "id": "8df5367ced6a",
