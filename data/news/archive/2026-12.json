@@ -1,7 +1,133 @@
 {
  "month": "2026-12",
- "count": 10539,
+ "count": 10560,
  "items": [
+  {
+   "id": "93afe7cfae26",
+   "cat": "IT",
+   "tags": [],
+   "title": "한중일, 기후위기 극복·대기질 개선 등 기후·환경 현안 머리 맞댄다",
+   "desc": "[지디넷코리아]한중일 환경장관이 기후위기 극복과 대기질 개선, 순환 경제 등 동북아 주요 기후·환경 현안 해결을 위해 머리를 맞댄다.기후에너지환경부는 김성환 장관이 19일부터 20일까지 일본 요코하마 TKP 미나토미…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261217111048"
+  },
+  {
+   "id": "11952d968fa9",
+   "cat": "IT",
+   "tags": [],
+   "title": "유아이패스, 기업 자체 인프라서 AI 에이전트 운영 지원",
+   "desc": "[지디넷코리아]유아이패스가 기업이 직접 관리하는 인프라에서도 인공지능(AI) 에이전트를 운영하고 업무를 자동화할 수 있도록 제품 지원 범위를 확대했다.유아이패스는 에이전틱 AI 기능을 모든 고객 관리형 배포 옵션에서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 11:58",
+   "url": "https://zdnet.co.kr/view/?no=20261217103226"
+  },
+  {
+   "id": "14c8e1680da0",
+   "cat": "IT",
+   "tags": [],
+   "title": "앵커노드·업스테이지, AI 게임 에셋 벤치마크 오픈소스로 공개",
+   "desc": "[지디넷코리아]앵커노드와 업스테이지가 인공지능(AI)이 게임 그래픽 제작 규격을 얼마나 정확하게 이해하고 결과물을 검수할 수 있는지 평가하는 기준을 마련했다. 게임사와 AI 모델 개발사가 이를 활용할 수 있도록 평가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 11:58",
+   "url": "https://zdnet.co.kr/view/?no=20261217114719"
+  },
+  {
+   "id": "82a90a774e76",
+   "cat": "IT",
+   "tags": [],
+   "title": "펄어비스, 신작 '도깨비' 게임플레이 영상 공개…2028년 출시 목표",
+   "desc": "[지디넷코리아]펄어비스가 신작 '도깨비(DokeV)'의 개발 현황을 공개했다. 전통과 현대가 공존하는 한국을 배경으로 오픈월드를 구현했으며 도깨비와 함께하는 전투부터 스포츠, 전통 놀이 등 다양한 콘텐츠를 선보였다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 11:50",
+   "url": "https://zdnet.co.kr/view/?no=20261217114458"
+  },
+  {
+   "id": "9f8c931916dd",
+   "cat": "IT",
+   "tags": [],
+   "title": "HPE, 소버린 클라우드 제어 범위 넓힌다…운영·비용·복구 통합",
+   "desc": "[지디넷코리아]HPE가 규제 대상 기업과 정부 기관, 서비스 제공업체를 겨냥해 소버린 클라우드 제어 기능을 강화한다. 데이터 저장 위치뿐 아니라 클라우드 운영과 비용 관리, 장애·사이버 공격 이후 복구까지 단일 체계…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 11:49",
+   "url": "https://zdnet.co.kr/view/?no=20261217114920"
+  },
+  {
+   "id": "34629d7a541b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중소기업 75곳 상호관세 환급금 8217만 달러 수령…대행 지원 성과 - 데일리안",
+   "desc": "중소기업 75곳 상호관세 환급금 8217만 달러 수령…대행 지원 성과 데일리안",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 11:45",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRnktdXJtSkk1VTBLZHdpd25IRWJkeWlnMXhfazdYTlhwN05NU2xUbVhkclR0ejU2b25VRXFiRzRHQXM3ZVB2UDhiTmRSRHNVTXA2YUxnOTVEc0M1V3RmbXJYRk4zVllSMlBpSlZ1eHowQXNkamFlVFZNb0JmQ1N0c0VwNlRsck14c21qRDVDVVppa1hueDBJenF0ejVCQ3JrSXpJTndsTVNPOWVYbnpETTJzSmpHZ1E1NGdlTE9mbXh2WGhvX3J4NFdqVy14eXdORzZtUHREMHJPV2tCODAzUzJmalNYR1hTejhVNFNIU2VTMmxfeWZWOA?oc=5"
+  },
+  {
+   "id": "4ea955855779",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "외국인 9일째 순매도…\"더 팔 수 있다\" 전망 나온 이유 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 11:44",
+   "url": "https://www.hankyung.com/article/2026121755926"
+  },
+  {
+   "id": "7eb114165f3d",
+   "cat": "IT",
+   "tags": [],
+   "title": "결제·외환 IT 인프라 뜯어고칠 판…한은 세종 이전설에 총재·노조·부서장 총력 반발",
+   "desc": "[지디넷코리아]정부 제2차 공공기관 지방이전 계획에 한국은행 본점 지방 이전 가능성이 거론되자, 한은 총재와 노동조합에 이어 본부 부서장·지역본부장들까지 반대 목소리를 강하게 내고 있다. 권칠승 더불어민주당 정책위의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 11:41",
+   "url": "https://zdnet.co.kr/view/?no=20261217092747"
+  },
+  {
+   "id": "0277fa579227",
+   "cat": "IT",
+   "tags": [],
+   "title": "[AI 리더스] 드롭박스가 챗GPT부터 클로드까지 품는 이유",
+   "desc": "[지디넷코리아]\"기업 데이터가 드롭박스에 저장돼 있다는 이유만으로 고객을 붙잡아 둘 수 있다고 생각하지 않습니다. 고객이 특정 인프라나 AI에 종속되지 않고 업무에 가장 적합한 AI를 자유롭게 선택할 수 있도록 하는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 11:41",
+   "url": "https://zdnet.co.kr/view/?no=20261217102126"
+  },
+  {
+   "id": "24170a5c7269",
+   "cat": "IT",
+   "tags": [],
+   "title": "[ZD e게임] 크래프톤 '서브노티카2' 타르 트렉, 다시 바다로 뛰어들 이유",
+   "desc": "[지디넷코리아]크래프톤이 지난 2일 해양 생존 어드벤처 게임 '서브노티카2' 첫 대규모 업데이트 '타르 트렉'을 통해 한층 깊어진 바닷속 세계를 선보였다.앞서 해보기 출시 당시 준비된 콘텐츠를 모두 즐긴 기자에게 이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 11:41",
+   "url": "https://zdnet.co.kr/view/?no=20261217112419"
+  },
+  {
+   "id": "53b584b045b2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 산업장관, 美 러트닉 만나 \"기존 관세합의 존중해야\" - 뉴스후플러스",
+   "desc": "김정관 산업장관, 美 러트닉 만나 \"기존 관세합의 존중해야\" 뉴스후플러스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 11:39",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVc3RWNjJVNjFnMzRGVkttbUw0dVAyMy1nUmNOaUNhUmp3QXJyTVlhai1EX1ptdmxIMTVBMXpjYjNiUmpLNi1aS3lzZkM5SWFhakl5VVpwZTVhZTFkMFlzYkx1Si11WnRZUlFnT2Rn?oc=5"
+  },
+  {
+   "id": "cce4471ed7ba",
+   "cat": "IT",
+   "tags": [],
+   "title": "몽클로스, 美 타겟 입점 2주 만에 매출 3억원…추가 발주 13만개 확보",
+   "desc": "[지디넷코리아]국내에서 헤어케어 제품으로 인지도를 쌓은 뷰티 브랜드 몽클로스가 미국 시장에서는 바디케어 제품으로 두각을 나타내고 있다. 미국 대형 유통기업 타겟 입점 초기부터 주요 제품이 판매 순위 상위권에 오르면서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 11:35",
+   "url": "https://zdnet.co.kr/view/?no=20261217112959"
+  },
   {
    "id": "05c010beea44",
    "cat": "IT",
@@ -97,6 +223,16 @@
    "src": "DART 공시",
    "date": "2026-12-17 11:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000192"
+  },
+  {
+   "id": "5d18d3bc580a",
+   "cat": "증권",
+   "tags": [],
+   "title": "[오전시황] 반도체가 끌고 보험·보안주가 뛰었다...5100선 지키는 코스피",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 11:19",
+   "url": "https://www.hankyung.com/article/202612175936i"
   },
   {
    "id": "71ce14a3dbaa",
@@ -203,6 +339,36 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66971"
   },
   {
+   "id": "983528f62b88",
+   "cat": "증권",
+   "tags": [],
+   "title": "초고수들, 오전에 반도체 두고 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 11:07",
+   "url": "https://www.hankyung.com/article/202612175889i"
+  },
+  {
+   "id": "018a918b4a56",
+   "cat": "증권",
+   "tags": [],
+   "title": "진원생명과학, 상장폐지 결정 통지받아…22일부터 정리매매",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 11:06",
+   "url": "https://www.hankyung.com/article/2026121759216"
+  },
+  {
+   "id": "6b755062403f",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"AI 거품 터져도 살아남는다\"…세계 큰손들 '이 주식' 찍었다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 11:05",
+   "url": "https://www.hankyung.com/article/202612175841i"
+  },
+  {
    "id": "24a73207a09c",
    "cat": "국제",
    "tags": [
@@ -225,6 +391,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 11:01",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZEF0cjB3cHBvY2hMUWxBLVV3dXJIVE5zbTdkN0ZJRTgxTmhhZW9aclVwSDFndTV0Z0tnTFhNZEJWcjRycFplVGVLVGQ4TVR3UmtKenlR?oc=5"
+  },
+  {
+   "id": "dd32bc4a098b",
+   "cat": "증권",
+   "tags": [],
+   "title": "똑같은 S&P500 담았는데…수익률 12%P 차이",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 11:01",
+   "url": "https://www.hankyung.com/article/202612175879i"
   },
   {
    "id": "ea26f27b3dea",
@@ -307,6 +483,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217110026"
   },
   {
+   "id": "6034fb9ea2f9",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"AI 거품보다 무서운 건 따로 있어, 내년 증시 키워드는…\" 고수의 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-17 11:00",
+   "url": "https://www.hankyung.com/article/202612164305i"
+  },
+  {
    "id": "fe4460e68ed4",
    "cat": "공시",
    "tags": [
@@ -383,6 +569,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:54",
    "url": "https://zdnet.co.kr/view/?no=20261217100030"
+  },
+  {
+   "id": "e0bc6f06ca0c",
+   "cat": "경제",
+   "tags": [],
+   "title": "우리만 잘하면 뭐하나…협력사 한 곳 뚫리면 30곳 '우르르' 피해",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 10:54",
+   "url": "https://www.hankyung.com/article/202612175857i"
   },
   {
    "id": "f4be3796431b",
@@ -1733,6 +1929,18 @@
    "url": "https://www.hankyung.com/article/2026121754466"
   },
   {
+   "id": "a6c0a5e337c8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "삼성전자, 180조원 美 투자 발표…‘반도체 관세’ 돌파구 될까 - 뉴스버스",
+   "desc": "삼성전자, 180조원 美 투자 발표…‘반도체 관세’ 돌파구 될까 뉴스버스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 09:29",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tX2ZvMkZUZi1aQmtSWGRYN085WjlDS1JBV1F6X2ExWlZ6VE9VT21hbGpCbWkzYU5EczJ5aXFJRjZ1Q3QwNTdFUkJXeWFiZEIyeUEyT3ZSTnRkM09ObUwyV3N1YV82NTRRcFHSAW5BVV95cUxOTGxPMy1Bc2E3UWxhZG1qQzlwME8wZk5LMUVLY2JqcW0ycm1hVE9MemdqMTBLQzRIbElBdF9tQTB6d3Q4S3J0NWo4ZjgzRVJEeW9OOVdOTVBTZjNVbkVUZkRQTEFqQU9GODRiREVhQQ?oc=5"
+  },
+  {
    "id": "cd939fc773ef",
    "cat": "업무",
    "tags": [
@@ -2071,6 +2279,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 09:00",
    "url": "https://www.hankyung.com/article/202612175256i"
+  },
+  {
+   "id": "d0feaf95d09c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美제조업 생산, 8월 이후 첫 감소…관세·공급망 부담 여전 - 더구루",
+   "desc": "美제조업 생산, 8월 이후 첫 감소…관세·공급망 부담 여전 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 09:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SUDlpRXBRLS1QSkVMaEtaZGZJazYzVGMxdTlCRnB5WW9HUUpNeVVQYnhlZTd2SXAzS211cFRPMGVjZnduREZjd09VOXc4WkduX055Nndmb3BWLUR0b3JLbFM2UQ?oc=5"
   },
   {
    "id": "9b855467cc09",
