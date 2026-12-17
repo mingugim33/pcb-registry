@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "summary": "대만 최대 PCB·IC 기판 업체 중 하나로, AI 서버 칩용 고급 ABF 기판이 핵심이에요. 2026년 AI 수요로 매출과 이익이 크게 늘었고 대규모 증설을 진행 중이에요.",
  "facts": [
   {
@@ -36,6 +36,13 @@
  ],
  "news": [
   {
+   "title": "Wintake에서 21.5억 대만달러어치 생산 장비 취득 공시",
+   "src": "MarketScreener(MT Newswires)",
+   "date": "2026-12-15",
+   "url": "https://www.marketscreener.com/news/unimicron-technology-buys-equipment-worth-nt-2-15-billion-ce7850ded18aff27",
+   "text": "유니마이크론이 대만 장비 업체 Wintake International로부터 기계·장비를 21.5억 대만달러(약 1천억 원 안팎)에 사들였다고 공시했어요. 세부 용도는 공개되지 않았지만, 앞서 밝힌 고급 ABF 기판 증설 투자의 연장선으로 보입니다(추정)."
+  },
+  {
    "title": "11월 매출 또 사상 최대, 증권가 '4분기 전망치 웃돌 것'…자사주 3,000장 매입",
    "src": "旺得富理財網(中時)",
    "date": "2026-12-09",
@@ -62,13 +69,6 @@
    "date": "2026-11-25",
    "url": "https://wantrich.chinatimes.com/news/20261125900001-420101",
    "text": "대만 증권사 보고서들이 2027년 ABF 기판 공급 부족을 약 10~15%로 보고 유니마이크론을 매수 추천 종목에 넣었습니다. 차세대 광연결(NPO)용 기판은 층수·mSAP 공정이 늘어나 유니마이크론 같은 고급 기판 업체에 유리하다는 분석입니다. 유니마이크론과 삼성전기가 BT 기판 생산을 줄여 BT 공급도 빠듯하다고 전했습니다(증권사 의견)."
-  },
-  {
-   "title": "10월 매출 189.86억 대만달러, 전년 대비 67.6% 증가",
-   "src": "TechNews 財經",
-   "date": "2026-11-06",
-   "url": "https://finance.technews.tw/2026/11/06/unimicron-3037-202610-financial-report/",
-   "text": "1~10월 누적 매출도 40% 넘게 늘었어요."
   }
  ],
  "relation": "IC 기판·HDI 중심 회사라 대형·IT 패널용 소스보드(X-board)나 T-con 보드와는 거리가 있어요. 과거 PC 수요가 컸던 시절과 달리 지금은 PCB 라인도 AI 서버용 대형 기판으로 바꾸는 중이고, 삼성디스플레이와의 거래는 공개 출처에서 확인되지 않아요.",
@@ -125,6 +125,10 @@
   {
    "title": "欣興、南電、景碩、臻鼎、金像電、健鼎…PCB誰最快重回千金？ (旺得富理財網)",
    "url": "https://wantrich.chinatimes.com/news/20261209900099-420101"
+  },
+  {
+   "title": "MarketScreener: Unimicron Technology Buys Equipment Worth NT$2.15 Billion",
+   "url": "https://www.marketscreener.com/news/unimicron-technology-buys-equipment-worth-nt-2-15-billion-ce7850ded18aff27"
   }
  ],
  "largeIt": {
