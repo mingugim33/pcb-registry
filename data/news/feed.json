@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-17 11:15",
+ "updated": "2026-12-17 11:18",
  "count": 4000,
  "items": [
+  {
+   "id": "f729b8a8a76b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)현대바이오 - 투자판단관련주요경영사항 (거세저항성 전립선암 환자 대상 CPPCA07의 소규모 치료목적 사용승인 신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 11:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900202"
+  },
+  {
+   "id": "c6dea162654d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하츠 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 11:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000194"
+  },
   {
    "id": "58e09342b2a2",
    "cat": "업무",
@@ -15,6 +39,18 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHh6ZEs2MTZkY2NvazdSeVpZeVcwQWN6YWo0RlpxTlBkZ09vZHpBUHhvTXJSNVd1b052RmRqOXBVYTY5UEtGNENNODk0MTM0cFN6LXlSeVdhSFR6dVpNZ1JQY1IzaDE1ZU1BQ1B0a2FsbkxlVjZrbENmX1lqUUVGTjB6dGgwdmZnOE1hU2J4NA?oc=5"
   },
   {
+   "id": "e664e7e9b75b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비아트론 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 11:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900188"
+  },
+  {
    "id": "bc176c16e291",
    "cat": "업무",
    "tags": [
@@ -25,6 +61,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 11:09",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpNm1jUzNMYmtFYWhESkNjd0xZRFlhOFY4MTdUT1lNa0JEMUlXM0s2WWVDd0dHQnZoVWlVUHBrY3o1dFpPT1pXWmFvUndsX1VvcS11NTc1YmZEYTJFVV9kMzZUcjFGanR1U3J2UA?oc=5"
+  },
+  {
+   "id": "3d413de6933d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)호두나무 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 11:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000188"
   },
   {
    "id": "c5224f14d45b",
@@ -237,6 +285,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217105242"
   },
   {
+   "id": "9f9bc7b191d0",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "국제 스포츠 인재 양성 첫걸음… '글로벌 스포츠 리더십 과정' 1기 수료",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-17 10:52",
+   "url": "https://www.hankyung.com/article/202612175867i"
+  },
+  {
    "id": "79a543034a02",
    "cat": "IT",
    "tags": [],
@@ -369,6 +427,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-17 10:41",
    "url": "https://www.hankyung.com/article/2026121756777"
+  },
+  {
+   "id": "a9ec5711b30e",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "셰플러, 5년 연속 PGA 투어 올해의 선수…우즈와 어깨 나란히",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-17 10:40",
+   "url": "https://www.hankyung.com/article/202612175739i"
   },
   {
    "id": "f0b584bdd0b8",
@@ -645,6 +713,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 10:23",
    "url": "https://www.hankyung.com/article/202612175296g"
+  },
+  {
+   "id": "36e5acb727ce",
+   "cat": "국제",
+   "tags": [],
+   "title": "베트남 기업들은 위험을 적극적으로 관리하고 경쟁력을 강화하고 있습니다. - Vietnam.vn",
+   "desc": "베트남 기업들은 위험을 적극적으로 관리하고 경쟁력을 강화하고 있습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 10:23",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTFGeHZGWkxSYTRrZFJyQk1DN0FaVi16ckRMVnNMTlRxS0ptTzRrUW1VTFJSN3RZSXBWMHU0MHJ6c3VoZEgwVnhfdUEzZklKYzhIMkhxZjNCdjdGVW83SHBlQnVTbjkxSVNUU0J2UGpPYVlQZ0p3SGdlYkw0T25IMFV0cGFkdU03TkhVLWEwbXpkQQ?oc=5"
   },
   {
    "id": "464677505e33",
@@ -990,7 +1068,7 @@
    "id": "39b687e7eabd",
    "cat": "스포츠",
    "tags": [],
-   "title": "황제 돌아오자 '선데이 레드' 온라인 매출 30% 급증",
+   "title": "골프 황제 우즈 돌아오자 '선데이 레드' 온라인 매출 30% 급증",
    "desc": "",
    "src": "한국경제 스포츠",
    "date": "2026-12-17 10:00",
@@ -42659,76 +42737,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-11 10:41",
    "url": "https://www.hankyung.com/article/202612113941i"
-  },
-  {
-   "id": "8176080e1f99",
-   "cat": "일반",
-   "tags": [],
-   "title": "中 요리사 숨진 지 이틀 만에 한국인 가족도 피해… 美 뉴욕 지하철서 '몽둥이 습격'",
-   "desc": "미국 뉴욕 지하철에서 중국계 이민자 출신 요리사가 10대 청소년들의 집단폭행으로 숨진 지 불과 이틀 만에 한국인 가족이 몽둥이를 든 남성에게 공격당하는 사건이 발생한 것으로 전해졌다. 아시아계를 대상으로 한 폭력 사…",
-   "src": "전자신문",
-   "date": "2026-12-11 10:40",
-   "url": "https://www.etnews.com/20261211000125"
-  },
-  {
-   "id": "7839183d6361",
-   "cat": "IT",
-   "tags": [],
-   "title": "TTA, 공공 도입 민간 클라우드 품질점검 744건",
-   "desc": "[지디넷코리아]한국정보통신기술협회는 공공기관이 이용하는 민간 클라우드 등 디지털서비스의 품질점검을 올해 744건 완료했다고 11일 밝혔다. 이는 2022년 244건의 약 3배다. 같은 기간 디지털서비스 누적 계약금액…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 10:36",
-   "url": "https://zdnet.co.kr/view/?no=20261211103626"
-  },
-  {
-   "id": "c3446530c44f",
-   "cat": "일반",
-   "tags": [],
-   "title": "“딸에게 5000만원 쥐여줬더니 7년 뒤 6.6억 됐다”…아버지의 남다른 투자 비법",
-   "desc": "취업한 딸에게 종잣돈 5000만원을 건네고 매달 급여 중 250만원을 주식에 투자하도록 한 아버지의 사례가 관심을 끌고 있다. 7년간 투자를 이어간 결과 계좌 평가액은 6억6000만원을 넘어섰으며, 투자 원금과 비교…",
-   "src": "전자신문",
-   "date": "2026-12-11 10:34",
-   "url": "https://www.etnews.com/20261211000118"
-  },
-  {
-   "id": "cc5f8115516d",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"무조건 매장 늘리는 시대 끝\"…플랫폼 5곳이 낸 해답",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 10:34",
-   "url": "https://www.hankyung.com/article/202612113915g"
-  },
-  {
-   "id": "3054a029606d",
-   "cat": "경제",
-   "tags": [],
-   "title": "정용진 \"이마트, 최저배당 20% 올린다…연 4회 배당도\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 10:34",
-   "url": "https://www.hankyung.com/article/202612113912g"
-  },
-  {
-   "id": "1aae5eeec451",
-   "cat": "IT",
-   "tags": [],
-   "title": "LGU+, 스타벅스 1+1·배민 치킨 할인 쿠폰 닷새간 푼다",
-   "desc": "[지디넷코리아]LG유플러스가 오는 14일부터 18일까지 멤버십 행사 ‘플러스 위크’를 운영한다. 스타벅스 아메리카노 1+1, 배달의민족 자담치킨 9500원 할인, 다이소 최대 4000원 금액권 등 연말 모임과 쇼핑에…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 10:32",
-   "url": "https://zdnet.co.kr/view/?no=20261211103227"
-  },
-  {
-   "id": "0730474c9218",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"비싼 돈 들여 AI 깔아놓으면 뭐 하나\"…벼랑 끝 中企, 공동 대응 나섰다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 10:31",
-   "url": "https://www.hankyung.com/article/202612113895i"
   }
  ]
 }

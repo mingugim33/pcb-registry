@@ -1,7 +1,31 @@
 {
  "month": "2026-12",
- "count": 10518,
+ "count": 10525,
  "items": [
+  {
+   "id": "f729b8a8a76b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)현대바이오 - 투자판단관련주요경영사항 (거세저항성 전립선암 환자 대상 CPPCA07의 소규모 치료목적 사용승인 신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 11:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900202"
+  },
+  {
+   "id": "c6dea162654d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하츠 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 11:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000194"
+  },
   {
    "id": "58e09342b2a2",
    "cat": "업무",
@@ -15,6 +39,18 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWHh6ZEs2MTZkY2NvazdSeVpZeVcwQWN6YWo0RlpxTlBkZ09vZHpBUHhvTXJSNVd1b052RmRqOXBVYTY5UEtGNENNODk0MTM0cFN6LXlSeVdhSFR6dVpNZ1JQY1IzaDE1ZU1BQ1B0a2FsbkxlVjZrbENmX1lqUUVGTjB6dGgwdmZnOE1hU2J4NA?oc=5"
   },
   {
+   "id": "e664e7e9b75b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비아트론 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 11:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900188"
+  },
+  {
    "id": "bc176c16e291",
    "cat": "업무",
    "tags": [
@@ -25,6 +61,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 11:09",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpNm1jUzNMYmtFYWhESkNjd0xZRFlhOFY4MTdUT1lNa0JEMUlXM0s2WWVDd0dHQnZoVWlVUHBrY3o1dFpPT1pXWmFvUndsX1VvcS11NTc1YmZEYTJFVV9kMzZUcjFGanR1U3J2UA?oc=5"
+  },
+  {
+   "id": "3d413de6933d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)호두나무 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 11:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000188"
   },
   {
    "id": "c5224f14d45b",
@@ -237,6 +285,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217105242"
   },
   {
+   "id": "9f9bc7b191d0",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "국제 스포츠 인재 양성 첫걸음… '글로벌 스포츠 리더십 과정' 1기 수료",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-17 10:52",
+   "url": "https://www.hankyung.com/article/202612175867i"
+  },
+  {
    "id": "79a543034a02",
    "cat": "IT",
    "tags": [],
@@ -369,6 +427,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-17 10:41",
    "url": "https://www.hankyung.com/article/2026121756777"
+  },
+  {
+   "id": "a9ec5711b30e",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "셰플러, 5년 연속 PGA 투어 올해의 선수…우즈와 어깨 나란히",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-17 10:40",
+   "url": "https://www.hankyung.com/article/202612175739i"
   },
   {
    "id": "f0b584bdd0b8",
@@ -645,6 +713,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 10:23",
    "url": "https://www.hankyung.com/article/202612175296g"
+  },
+  {
+   "id": "36e5acb727ce",
+   "cat": "국제",
+   "tags": [],
+   "title": "베트남 기업들은 위험을 적극적으로 관리하고 경쟁력을 강화하고 있습니다. - Vietnam.vn",
+   "desc": "베트남 기업들은 위험을 적극적으로 관리하고 경쟁력을 강화하고 있습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 10:23",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTFGeHZGWkxSYTRrZFJyQk1DN0FaVi16ckRMVnNMTlRxS0ptTzRrUW1VTFJSN3RZSXBWMHU0MHJ6c3VoZEgwVnhfdUEzZklKYzhIMkhxZjNCdjdGVW83SHBlQnVTbjkxSVNUU0J2UGpPYVlQZ0p3SGdlYkw0T25IMFV0cGFkdU03TkhVLWEwbXpkQQ?oc=5"
   },
   {
    "id": "464677505e33",
