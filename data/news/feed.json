@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-17 21:30",
+ "updated": "2026-12-17 22:00",
  "count": 4000,
  "items": [
+  {
+   "id": "fa85651a5d54",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버 하이엔드, 연말 명품 할인 행사…최대 80%↓",
+   "desc": "[지디넷코리아]네이버가 크리스마스와 연말 선물 수요를 겨냥해 명품 브랜드 할인 행사를 마련했다. 패션부터 뷰티, 리빙까지 다양한 상품을 선보이고 할인 쿠폰과 추가 적립 혜택을 제공한다.네이버는 명품 브랜드 전문 서비…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 21:59",
+   "url": "https://zdnet.co.kr/view/?no=20261217215908"
+  },
+  {
+   "id": "b549a7776a6c",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 공소청사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 21:43",
+   "url": "https://www.hankyung.com/article/2026121774767"
+  },
+  {
+   "id": "d20b37580ac8",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국피지컬AI협회 \"모두의 AI 출시 환영\"",
+   "desc": "[지디넷코리아]한국피지컬AI협회(회장 유태준)는 지난 15일 출시한 대국민 인공지능 서비스 ‘모두의 AI(모두아이)’를 환영하고, 국산 AI 모델의 피지컬 AI 분야 활용 확대에 적극 나서겠다고 17일 밝혔다.‘모두…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 21:35",
+   "url": "https://zdnet.co.kr/view/?no=20261217213508"
+  },
   {
    "id": "ca467b84ab21",
    "cat": "IT",
@@ -11,6 +41,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 21:24",
    "url": "https://zdnet.co.kr/view/?no=20261217212456"
+  },
+  {
+   "id": "b6639000baea",
+   "cat": "사회",
+   "tags": [],
+   "title": "수시 논술시험에 AI 동원한 20대 구속기소…\"커닝 앱까지 제작\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 21:18",
+   "url": "https://www.hankyung.com/article/2026121774617"
   },
   {
    "id": "4b2f72ce0a4e",
@@ -23,6 +63,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 21:04",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53QzI5Z2h5a2U5TmNqT1cyU3FWVVQtc25sejNFNXlEQmlvZmE5UUNVR0ZIb3lUV2k4N1ZOdjZ0NUdzQzB5dUkzODhCTWd2WFk4?oc=5"
+  },
+  {
+   "id": "48d1d97bb8e3",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"비싼 호텔 케이크 안 부럽네\"…3000원대 제품까지 나왔다 [트렌드+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 21:00",
+   "url": "https://www.hankyung.com/article/202612176828g"
   },
   {
    "id": "961e552c5f21",
@@ -43,6 +93,36 @@
    "src": "OLED-Info",
    "date": "2026-12-17 20:55",
    "url": "https://www.oled-info.com/material-science-lead-63-million-korean-project-develop-next-generation-blue"
+  },
+  {
+   "id": "94d0c2ebdb4c",
+   "cat": "경제",
+   "tags": [],
+   "title": "나이 들어서도 일하고 싶다더니…은퇴한 60대의 '제2의 직업'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 20:50",
+   "url": "https://www.hankyung.com/article/202612177441g"
+  },
+  {
+   "id": "1ff704580538",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"틱톡은 24시간 슬롯머신\"…EU '중독성 기능'에 2.8조원 과징금",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 20:46",
+   "url": "https://www.hankyung.com/article/202612177448i"
+  },
+  {
+   "id": "e7aa11788d0f",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"하지 말라면 하지 마\"…카톡 업데이트했더니 또 무슨 일이 [이슈+]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 20:40",
+   "url": "https://www.hankyung.com/article/202612177414i"
   },
   {
    "id": "5e822c7cb0bb",
@@ -128,7 +208,7 @@
    "id": "235caabd9176",
    "cat": "IT",
    "tags": [],
-   "title": "\"임영웅 콘서트 간 내 사진 꾸며줘\"…60대까지 푹 빠졌다 [유지희의 ITMI]",
+   "title": "임영웅 콘서트 다녀온 65세 주부…요즘 '이 재미'에 눈떴다 [유지희의 ITMI]",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-17 20:00",
@@ -138,7 +218,7 @@
    "id": "44df5829ba6e",
    "cat": "경제",
    "tags": [],
-   "title": "'삼겹살 먹을 때 빠지면 섭섭한데'…겨울 밥상 물가 '비상' [프라이스&]",
+   "title": "삼겹살 단짝인데 '쌀 때 살걸'…일주일 새 가격 2배 뛰었다 [프라이스&]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 20:00",
@@ -222,7 +302,7 @@
    "id": "53d87db806be",
    "cat": "IT",
    "tags": [],
-   "title": "\"얼른 유료화돼서 원 없이 쓰고 싶다\"…50대도 반한 AI 비서 [현장+]",
+   "title": "\"얼른 돈 주고 원 없이 쓰고 싶다\"…50대도 반한 비서의 정체 [현장+]",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-17 19:30",
@@ -286,11 +366,23 @@
    "id": "b2765f2c6d70",
    "cat": "국제",
    "tags": [],
-   "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 - 이데일리",
-   "desc": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 이데일리",
+   "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 - m.edaily.co.kr",
+   "desc": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 m.edaily.co.kr",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 19:10",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5"
+  },
+  {
+   "id": "ecccbbc6a1df",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)우성머티리얼스 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 19:03",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800873"
   },
   {
    "id": "9d674a2ba8bb",
@@ -3050,6 +3142,18 @@
    "url": "https://www.hankyung.com/article/2026121755011"
   },
   {
+   "id": "b68d733a845e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "지리, 볼보 유럽공장 손댄다…'EU 관세장벽' 우회로 찾나 - 이데일리",
+   "desc": "지리, 볼보 유럽공장 손댄다…'EU 관세장벽' 우회로 찾나 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 15:57",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYV9tUW9qNVV2Uy1tazAxOU51MlRsVEZYNXd4WFFZM1hvT3FoX2JaVW1kRTZ1M2p6VmVJd01FZFhobFhUb1RTd2cyNTlMcEdKSVBYeGE0MEZPemVhQ0ZaZzdTeHpDdDh4aUljUUtRS2VzS3I4YjhNSVRncGZRbjNiVg?oc=5"
+  },
+  {
    "id": "f1cda0d59235",
    "cat": "IT",
    "tags": [],
@@ -5129,6 +5233,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 12:25",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyWjJ2MHplbm9MWEVsUnZ6RUFaZnJsbV9XM09HbFdzQ1pKMFozQ1p5WDdLVF84UXlJejFjQUtBMmZWdENRSGJFRWt3?oc=5"
+  },
+  {
+   "id": "50d772caf5f3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국-콜롬비아 무역협정 세부안 공개… 주요 수출품 관세 철폐 - CEO Economy",
+   "desc": "미국-콜롬비아 무역협정 세부안 공개… 주요 수출품 관세 철폐 CEO Economy",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 12:19",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLW0tSnc2SXVGMUNQdm91ZXV4NjNiRldOOVZKWE1SMEp6OVAtVFdWVENOTHRIcXIwUnVuVGx3dnU4UE9hUldfU3FJREZWQmxOaTNEeUV2SE4wc0Z0TmMzMDI5empsanlCRi1wZUpWanh5NFJEMV9sZF9DZjBGSklnZWF2R1l5UGRtc25DMTNIN2F6aVZlbDZfSDFuMnVPMncyQnlkOXpZNmE2U0ZoQTBiWnRxQQ?oc=5"
   },
   {
    "id": "1419e6293254",
@@ -7549,6 +7665,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 09:26",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41TXFTZzNIZEFUMDZsSldta04yemkzbG5sbUJnZ2oxcjhNUm14RVppaDR6Sjl1bUU0aElfRThEdlFEOFRjXzNOMTc3WG1PV21KWThQQ2g1d3ZxU3QxUVo1UzVJMlhJNVFrMTdsQXVDOUJVUQ?oc=5"
+  },
+  {
+   "id": "47c722670e4d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 산업장관, 美에 \"기존 관세 합의 존중\" 강조 - KB Think",
+   "desc": "김정관 산업장관, 美에 \"기존 관세 합의 존중\" 강조 KB Think",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 09:26",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJN1Itb04zRzVycld5ODdSY1ZVUE0tZXBMQ2pmR1JqVnZWR3E4RHR0cHZRSEJPYjBfTGdVQlY2S3VBLUxRazViZXNmMkJtcUVvejg2aWpfTXlrcDR4aXd6Y0xyX2xUTGlmNU5sRXFnbGRaV1dsNmNVWg?oc=5"
   },
   {
    "id": "d8cfe3c0bca3",
@@ -42482,140 +42610,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-12 08:58",
    "url": "https://zdnet.co.kr/view/?no=20261211172125"
-  },
-  {
-   "id": "634c53cae2df",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 트럼프 '과잉생산 관세'...韓 수출주도 성장까지 겨누나 - 한경매거진",
-   "desc": "美 트럼프 '과잉생산 관세'...韓 수출주도 성장까지 겨누나 한경매거진",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 08:50",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ODBGVU1CeUJuNXlmVFlOTHpnbnFpZDlITU9FWWNqVG1WekNKM1UxNjNqZzdIbHVDR2VQMUVRMDFZS3ZVUFNxNGxPNldJZHlWMHgwUE5wR3ZYY05VWFJiMFpSMFp1ektOel9OTA?oc=5"
-  },
-  {
-   "id": "74517b580294",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "그리어 \"한국, 中부품 세탁\"…표적관세 명분으로 한국차 겨눴다 - 이데일리",
-   "desc": "그리어 \"한국, 中부품 세탁\"…표적관세 명분으로 한국차 겨눴다 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 08:17",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLWROaHNZaVlXaEFLMEdzOFJHNVluQTE0N1h3SDQyU0lYdnVfbWhkUWRjcThXY2llejNYamNQWTFGb2FEMG9BMmItUFRnd01HWG1qUUhscTJZbmR6dC03bFlMZFlHQ2p4UmJKeDNzNUVJNGRqVGVCMjZPa3BRdFJDcg?oc=5"
-  },
-  {
-   "id": "05982f2211db",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\" - YTN",
-   "desc": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\" YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 08:05",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5SXdTejFDX19kQmJ2Zm5jNlRMMzlJMWoxZF9haGg4WUtJSDFNeFdnQ3dfSURweDFwN3plLXJNVW85aVFLWVU3LU4zcEtuNkt2cm1UT01xVFdqV3N6bFE?oc=5"
-  },
-  {
-   "id": "07ae25d6d274",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\" - YTN",
-   "desc": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\" YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 08:05",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWDIxMzRmMFFuOE5Kc1hFeFBocUlXUFRQTkpNSWcyVDd3VGFTUG1CRjR4SUc2LTY2c1ByMF80ZWRMb2x5a2V4d2V3S3VoVE1BZDZPcWxIXzdrajh1RFBKR05May1VWTcyR0pJWlpOSWZuZk83Mnc?oc=5"
-  },
-  {
-   "id": "aada3e8b3246",
-   "cat": "증권",
-   "tags": [],
-   "title": "국내 ETF 1200개 육박하는데…퇴직연금 장기투자 상품은 여전히 부족",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-12 08:00",
-   "url": "https://www.hankyung.com/article/202612113772i"
-  },
-  {
-   "id": "31ff100f094d",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-12 08:00",
-   "url": "https://www.hankyung.com/article/202612115131i"
-  },
-  {
-   "id": "a6f6c893c242",
-   "cat": "IT",
-   "tags": [],
-   "title": "선진국, 바이오시밀러 시장 육성…삼성에피스·셀트리온 '기대'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-12 08:00",
-   "url": "https://www.hankyung.com/article/202612114013i"
-  },
-  {
-   "id": "ec754f619f20",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "英, 중국 전기차 관세 인상하나…현대·기아차 빛 볼까 - 문화일보",
-   "desc": "英, 중국 전기차 관세 인상하나…현대·기아차 빛 볼까 문화일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 07:59",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxNDVwRHk5M3ZVMVh6V1huWXkyY2hWX2hGb2xHWWgwUXFZTWc4cFYxemJEanRGQU9aUVFXVUZTQ2VJcjgxbmkzd051UDNLTDd3?oc=5"
-  },
-  {
-   "id": "eeff8037b440",
-   "cat": "증권",
-   "tags": [],
-   "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-12 07:53",
-   "url": "https://www.hankyung.com/article/2026121255377"
-  },
-  {
-   "id": "41ec02b6fe53",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국, 한국에 '표적 관세' 칼 빼나…중국산 부품까지 문제 삼았다 - ABC뉴스",
-   "desc": "미국, 한국에 '표적 관세' 칼 빼나…중국산 부품까지 문제 삼았다 ABC뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 07:53",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MdThTblZiVlRiYmtEMzFzdXBnZzVuVkh3YTY0MXdRN0dZXzdBcWplQm1uUkIwZXRJRFM2SVNPTUl4dlh1dWxKR2xEY1E0OHdjdjQ0QnQ2ZU1iWVJIZHlwTVd4UFRWR1XSAWdBVV95cUxPTHU4U25WYlZUYmJrRDMxc3VwZ2c1blZId2E2NDF3UTdHWV83QXFqZUJtblJCMGV0SURTNklTT01JeHZYdXVsSkdsRGNRNDh3Y3Y0NEJ0NmVNYllSSGR5cE1XeFBUVkdV?oc=5"
-  },
-  {
-   "id": "93163af5c0ed",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국, 한국에 '표적 관세' 칼 빼나…중국산 부품까지 문제 삼았다 - ABC뉴스",
-   "desc": "미국, 한국에 '표적 관세' 칼 빼나…중국산 부품까지 문제 삼았다 ABC뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 07:47",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0T0wyb2xRZEpPbHdOOXQ2cC1MTVV5LTExTmN1WFotemV6TnFocUFCUzVsbzdpZ05wc1dxN0l3SHcyMXBXRkNXZG1vZkRKUHczYXhEb0h1UG81Uk04QnhtRVRmQdIBZ0FVX3lxTE9MdThTblZiVlRiYmtEMzFzdXBnZzVuVkh3YTY0MXdRN0dZXzdBcWplQm1uUkIwZXRJRFM2SVNPTUl4dlh1dWxKR2xEY1E0OHdjdjQ0QnQ2ZU1iWVJIZHlwTVd4UFRWR1U?oc=5"
-  },
-  {
-   "id": "c018ebf50c2f",
-   "cat": "사회",
-   "tags": [],
-   "title": "'엄태웅 아내' 윤혜진 \"먹여 살려줄 거냐고\" 토로한 이유",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-12 07:42",
-   "url": "https://www.hankyung.com/article/2026121255277"
   }
  ]
 }
