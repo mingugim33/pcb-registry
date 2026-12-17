@@ -1,7 +1,181 @@
 {
- "updated": "2026-12-17 08:45",
+ "updated": "2026-12-17 09:00",
  "count": 4000,
  "items": [
+  {
+   "id": "d6b0b9449841",
+   "cat": "IT",
+   "tags": [],
+   "title": "기업 주도형 양자컴퓨터 개발에 3년간 990억원 투입",
+   "desc": "[지디넷코리아]기업이 주도하는 국산 양자컴퓨터 개발이 추진된다.과학기술정보통신부는 17일 서울 반얀트리 호텔에서 정책 발표 2건을 발표한 뒤, 배경훈 부총리 주재로 7대 시드(SEED) 양자 산업계 간담회 등을 개최…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 09:00",
+   "url": "https://zdnet.co.kr/view/?no=20261216173018"
+  },
+  {
+   "id": "9b855467cc09",
+   "cat": "업무",
+   "tags": [],
+   "title": "금보원, 중소 금융사 보안 역량 제고...이달 20여곳 관제",
+   "desc": "금융보안원이 보안 인력과 예산이 부족한 중소금융사 380곳에 보안관제를 비롯해 인공지능(AI) 취약점 점검, 모의훈련, 교육 등 보안 서비스를 지원한다.금융보안원은 16일 여의도 금융투자협회 3층 불스홀에서 중소금융…",
+   "src": "디일렉",
+   "date": "2026-12-17 08:55",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66949"
+  },
+  {
+   "id": "d13c70280197",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자, CES서 북미 특화 주방가전 공개",
+   "desc": "삼성전자가 북미 시장을 겨냥한 주방가전 신제품을 공개한다.삼성전자는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에 앞서 4일 열리는 '더 퍼스트룩' 행사에서 2027년형 '비스포크 AI 3도어 프렌치도어'…",
+   "src": "디일렉",
+   "date": "2026-12-17 08:55",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66965"
+  },
+  {
+   "id": "cbf93060be39",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자, 美 테일러 투자 확대…파운드리 팹 총 4개에 첨단패키징까지",
+   "desc": "삼성전자가 미국 텍사스주 테일러에 파운드리 팹 2개와 어드밴스드패키징(첨단 패키징) 시설을 추가로 구축한다. 기존 팹 2개를 포함해 총 5개 반도체 제조시설을 갖춘 생산단지를 조성할 계획이다. 미국 반도체 사업 투자…",
+   "src": "디일렉",
+   "date": "2026-12-17 08:55",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66964"
+  },
+  {
+   "id": "1f59d2382f0f",
+   "cat": "업무",
+   "tags": [],
+   "title": "티오리, 24년간 숨어 있던 오라클 DB 취약점 찾았다",
+   "desc": "티오리 '진트(Xint)' 연구팀이 오라클 데이터베이스(DB)의 기본 설정에서 인증 없이 원격 코드를 실행할 수 있는 취약점을 발견했다고 16일 밝혔다. 이번 취약점은 'Oracle24Shell(CVE-2026-12…",
+   "src": "디일렉",
+   "date": "2026-12-17 08:54",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66946"
+  },
+  {
+   "id": "952332f328a0",
+   "cat": "IT",
+   "tags": [],
+   "title": "페니트리움바이오, 美 법인에 100억원 출자…항암제 임상 확대",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 08:54",
+   "url": "https://www.hankyung.com/article/202612175349i"
+  },
+  {
+   "id": "973dff0dce45",
+   "cat": "업무",
+   "tags": [],
+   "title": "디지키, 항공우주·위성통신 기술 영상 시리즈 공개",
+   "desc": "전자부품 유통업체 디지키가 항공우주와 국방, 위성통신, 우주탐사 분야의 기술 변화를 소개하는 동영상 시리즈를 공개했다.디지키는 17일 '항공우주와 탐사: 새로운 영역을 개척하는 시스템(Aerospace & Explo…",
+   "src": "디일렉",
+   "date": "2026-12-17 08:53",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66966"
+  },
+  {
+   "id": "3ddc0a9e6c0b",
+   "cat": "IT",
+   "tags": [],
+   "title": "우유·빵도 드론으로 배달…英 테스코 실험 나섰다",
+   "desc": "[지디넷코리아]영국 최대 슈퍼마켓 체인 테스코가 우유와 빵 등 식료품을 드론으로 배송하는 서비스 도입을 추진한다. 아마존에 이어 테스코도 드론 배송에 뛰어들면서 유통업계의 배송 경쟁이 하늘로 확대되는 모습이다.16일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:53",
+   "url": "https://zdnet.co.kr/view/?no=20261217085312"
+  },
+  {
+   "id": "c068688e8ba7",
+   "cat": "업무",
+   "tags": [],
+   "title": "해킹당한 호주 울워스, 연내 온라인몰 재개 어렵다…매출 타격 불가피",
+   "desc": "[지디넷코리아]사이버 공격을 당한 호주 최대 슈퍼마켓 체인 울워스의 온라인 쇼핑 서비스가 올해 안에 재개되기 어려울 전망이다. 공급망과 물류 시스템까지 타격을 입으면서 오프라인 매장에서도 육류와 신선식품 부족 현상이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:53",
+   "url": "https://zdnet.co.kr/view/?no=20261217085214"
+  },
+  {
+   "id": "3c6c0c5d5b0f",
+   "cat": "IT",
+   "tags": [],
+   "title": "기아 셀토스, 마힌드라·타타 제치고 '인도 올해의 차' 등극",
+   "desc": "[지디넷코리아]기아 신형 셀토스가 인도 토종 완성차 업체들을 제치고 현지 최고 권위 자동차 시상식에서 정상에 올랐다. 출시 1년도 채 되지 않아 12만 5000대 이상 판매된 데 이어 상품성도 인정받았다.기아는 16…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:51",
+   "url": "https://zdnet.co.kr/view/?no=20261217084710"
+  },
+  {
+   "id": "b534bc84c021",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아 주가 10월 고점 대비 반토막…시총 2조9000억달러 증발",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 08:51",
+   "url": "https://www.hankyung.com/article/202612175327i"
+  },
+  {
+   "id": "1898e2621aa3",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성페이·애플페이도 옛말 되나…1년만에 1000만명 몰린 '이것'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 08:50",
+   "url": "https://www.hankyung.com/article/202612164796i"
+  },
+  {
+   "id": "6ab5eb1caf0a",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "미 Fed 부의장, “불투명한 AI 자금조달, 증시 급락·신용경색 촉발 위험”",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 08:46",
+   "url": "https://www.hankyung.com/article/202612175310i"
+  },
+  {
+   "id": "cee3cdff4a2c",
+   "cat": "IT",
+   "tags": [],
+   "title": "G80 하이브리드, 한 번 주유로 1029km 달린다…가격 6880만원",
+   "desc": "[지디넷코리아]제네시스가 스포츠유틸리티차(SUV)에 이어 세단까지 하이브리드 라인업을 확대했다. 기존 가솔린 모델보다 출력과 연비를 동시에 높여 한 번 주유로 1000km 이상 달릴 수 있도록 했다.제네시스는 17일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:45",
+   "url": "https://zdnet.co.kr/view/?no=20261217084549"
+  },
+  {
+   "id": "bb10753d2767",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"갤럭시S27 울트라, 더 두껍고 무거워진다\"…이유는",
+   "desc": "[지디넷코리아]삼성전자가 내년 초 출시할 예정인 플래그십 스마트폰 ‘갤럭시S27 울트라’가 전작보다 다소 두껍고 무거워질 것이라는 전망이 나왔다.IT매체 폰아레나는 16일(현지시간) 유명 IT 팁스터 아이스유니버스가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 08:44",
+   "url": "https://zdnet.co.kr/view/?no=20261217080018"
+  },
+  {
+   "id": "d96d06ece054",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"나만의 위스키 선물\"…조니워커 블루 전국 각인 이벤트",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 08:43",
+   "url": "https://www.hankyung.com/article/202612175275g"
+  },
+  {
+   "id": "da9a7ea3c814",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "인도네시아, 올해 다섯 번째 금리 인상…루피아 급락 방어 총력",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 08:41",
+   "url": "https://www.hankyung.com/article/202612175298i"
+  },
   {
    "id": "cd3e4255005c",
    "cat": "업무",
@@ -11,6 +185,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 08:36",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QaURkOXo3UFRtQnQ3bmViZDVOSEtjLVhtcy1CNndDQ3dWQkNMbzEwbUtpMl9pdzZTNDl2UHBsR0plSzZK?oc=5"
+  },
+  {
+   "id": "8e85dfbbd77c",
+   "cat": "경제",
+   "tags": [],
+   "title": "소고기값 잡으려 기업 쪼개나…\"오히려 가격 오른다\" 경고",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 08:35",
+   "url": "https://www.hankyung.com/article/202612175273i"
   },
   {
    "id": "2f4cfa2508cb",
@@ -41,6 +225,16 @@
    "src": "디일렉",
    "date": "2026-12-17 08:27",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66957"
+  },
+  {
+   "id": "7d61498d12ef",
+   "cat": "경제",
+   "tags": [],
+   "title": "중국서만 1000억 팔렸다…대박 터진 '이 간식' 정체",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 08:26",
+   "url": "https://www.hankyung.com/article/202612175214g"
   },
   {
    "id": "5ee609f2d98e",
@@ -111,6 +305,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 08:21",
    "url": "https://zdnet.co.kr/view/?no=20261217074948"
+  },
+  {
+   "id": "c3216b3ea1f4",
+   "cat": "IT",
+   "tags": [],
+   "title": "프레스티지바이오파마, 러시아에 '투즈뉴' 15억원 추가 공급",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 08:21",
+   "url": "https://www.hankyung.com/article/202612175247i"
+  },
+  {
+   "id": "e27d91656be6",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"다이소, 너 떨고 있니\"…마사지건도 5000원, 온라인 접수 예고",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 08:21",
+   "url": "https://www.hankyung.com/article/202612175184g"
   },
   {
    "id": "790041bb9661",
@@ -205,6 +419,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-17 08:00",
    "url": "https://www.hankyung.com/article/202612164832H"
+  },
+  {
+   "id": "6c66ba65a52f",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 테스, '대당 30억원대' 신형 건식 세정장비 공급",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 08:00",
+   "url": "https://www.hankyung.com/article/202612164403i"
   },
   {
    "id": "505971bd92f6",
@@ -42496,245 +42720,6 @@
    "src": "전자신문",
    "date": "2026-12-11 06:00",
    "url": "https://www.etnews.com/20261210000440"
-  },
-  {
-   "id": "a1f7f671e86c",
-   "cat": "일반",
-   "tags": [],
-   "title": "37kg 로봇이 1.4톤 자동차를 끌면 벌어지는 일",
-   "desc": "자신보다 약 39배 무거운 자동차를 끄는 휴머노이드 로봇이 화제입니다. 지난 7일(현지시간) 중국 관영 신화통신은 무게 37.15kg의 휴머노이드 로봇이 1434kg에 달하는 자동차를 끌고 9.92m를 이동하는 영상…",
-   "src": "전자신문",
-   "date": "2026-12-11 06:00",
-   "url": "https://www.etnews.com/20261209000286"
-  },
-  {
-   "id": "be34d9e67b37",
-   "cat": "경제",
-   "tags": [],
-   "title": "아재들만 가는 곳인 줄 알았는데…2030 직장인 푹 빠진 취미 [권용훈의 트렌드워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 06:00",
-   "url": "https://www.hankyung.com/article/202612011967i"
-  },
-  {
-   "id": "b76336d11451",
-   "cat": "경제",
-   "tags": [],
-   "title": "살 빼려고 마운자로 맞았는데…뜻밖의 곳에 돈 쓰기 시작했다 [트렌드+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 06:00",
-   "url": "https://www.hankyung.com/article/202612102597g"
-  },
-  {
-   "id": "0e5ddd45b747",
-   "cat": "사회",
-   "tags": [],
-   "title": "'삼전닉스 때문에 우리만 피 봤다'…단단히 뿔난 이 동네",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 06:00",
-   "url": "https://www.hankyung.com/article/2026121027251"
-  },
-  {
-   "id": "0b58ceb1d854",
-   "cat": "사회",
-   "tags": [],
-   "title": "산재 사망 사고 줄었다는데…일하다 병든 사람 28% 급증",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 06:00",
-   "url": "https://www.hankyung.com/article/202612113130i"
-  },
-  {
-   "id": "e610ba3b0d2d",
-   "cat": "사회",
-   "tags": [],
-   "title": "80세 노인 점주 만만하게 봤다가…CCTV에 들통난 거짓말 [판결문 속의 세상]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 06:00",
-   "url": "https://www.hankyung.com/article/202612098858i"
-  },
-  {
-   "id": "8aff82c584ce",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "앤스로픽 사장 \"젠슨 황 추문보다 대중국 반도체 수출 통제가 중요\" - 아시아경제",
-   "desc": "앤스로픽 사장 \"젠슨 황 추문보다 대중국 반도체 수출 통제가 중요\" 아시아경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 05:39",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIZXE4bmJfV1FQNFMtSkUtTGdaWFppSTNZb1BTNWNrWW5oZlJtUHdZLVAydTZIdm5CenBaSDFqVGszU3NOLVJqSE96eGR5WThVTEJUeEsxYXVrcndSQjhUbw?oc=5"
-  },
-  {
-   "id": "2ed60805bb2c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아, 대만 공급망 관련 수출통제 위반 가능성 경고…대규모 벌금 우려:중수청일보 - 중수청일보",
-   "desc": "엔비디아, 대만 공급망 관련 수출통제 위반 가능성 경고…대규모 벌금 우려:중수청일보 중수청일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 05:37",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VNmNSR2FRUVVtMkxraGVQQ3c2TWFTbGxvbTFaT053T0plZFB0VC1xM0VPMjVETnNwWV9QNE9ZTU5TVzl2cVFMN9IBZEFVX3lxTE54dWJ2Wm1ha0hQd2xYdlQtdEozSzc0dXc0V2NGaGxoY1k5OG1MSWU1dWdId0VEd3NUcW01bUtvbk5hRUpwdFdWcGdlTHNVTU4wZld0Q2ZPa1VIbmJQT2RYdmtXMTQ?oc=5"
-  },
-  {
-   "id": "a18b536e4671",
-   "cat": "IT",
-   "tags": [],
-   "title": "[인사] 국토교통부",
-   "desc": "[지디넷코리아]◇국장급 전보 ▲주택공급통합지원센터장 김근오◇과장급 전보 ▲주택인허가지원과장 좌명한 ▲국토정보정책과장 박상민 ▲국토교통인재개발원 교육과장 이상미",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 05:21",
-   "url": "https://zdnet.co.kr/view/?no=20261211052136"
-  },
-  {
-   "id": "ad45ee1c6463",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "앤트로픽 사장, 황 CEO 논란에 “본질은 칩 수출통제” - 재경일보",
-   "desc": "앤트로픽 사장, 황 CEO 논란에 “본질은 칩 수출통제” 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 05:12",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yX2dpNkVLSzJKM1gyRmx0Q20yN3NWU1F6Y1JKaU9pbnAybFJVcmloZDNFYVVzWjlTVFV5aGNyUWNFbHVhYXA4b08wdw?oc=5"
-  },
-  {
-   "id": "0e3cb8c8c143",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "AI 투자 제동에 고금리까지…다우 1400P 급락 전환 [월가 업&다운]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-11 04:50",
-   "url": "https://www.hankyung.com/article/202612113170i"
-  },
-  {
-   "id": "0b60c227c6e1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아, 대만 공급망 관련 수출통제 위반 가능성 경고…대규모 벌금 우려:경찰연합신문 - 경찰연합신문",
-   "desc": "엔비디아, 대만 공급망 관련 수출통제 위반 가능성 경고…대규모 벌금 우려:경찰연합신문 경찰연합신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 04:40",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DX3FXa0hvQlVFRnQ2NzM1bGcwWEYyOHdFQlJFSnFyMkZlZTJOcWRhUy13WlVTamVRcUZoMEJxUHVrMFhxQ1hlWnVWQ00zaDFF0gFsQVVfeXFMTUVLd24wOTJEUTFEbDZvWFY5aDBObmo2REs3eDZoaExsM245Q2JHektHb00xT1ZrX196bldmdjFIUmx4cmdacGl2NGVHbnczNEFRTEJ4Qnc2T1ZIYl9LY2xRUkdJR3Y2UWx6OXJ2?oc=5"
-  },
-  {
-   "id": "47ea71f2cec1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 관세 공세에도 미 무역적자 확대…재정적자 축소 촉구 - 토큰포스트",
-   "desc": "트럼프 관세 공세에도 미 무역적자 확대…재정적자 축소 촉구 토큰포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 04:20",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EUENObEY2NDhhbVY2d0pBU0c4clNrNnpIQ1dvQVAtay1kaG50SVJwOVNoWmdFU3l3ZkQ2YTdRczFLUzVfc0NiSXdQVTJuSzZPTTFoNmVudktPb3lu0gFcQVVfeXFMTURQQ05sRjY0OGFtVjZ3SkFTRzhyU2s2ekhDV29BUC1rLWRobnRJUnA5U2haZ0VTeXdmRDZhN1FzMUtTNV9zQ2JJd1BVMm5LNk9NMWg2ZW52S09veW4?oc=5"
-  },
-  {
-   "id": "1175166b6aaf",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "대만 정부, 엔비디아와 수출통제 위반 의혹 관련 접촉 - 글로벌이코노믹",
-   "desc": "대만 정부, 엔비디아와 수출통제 위반 의혹 관련 접촉 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 04:00",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMUx4LXJaN0x5VThtcFVEMVJSWG1JYXpuZkdBOWlSZzlpRGRKd25VQ01sRmtUczZqRjBBRGU1ZjU4N0hQd1FoQlpJdmVFRGd5WUV1aFNJcFNTd2pZWldzVlhQZUVtZXl0aDJGczUxd3F2ZUl5TVloRlhZdlQwQ01lQW9B?oc=5"
-  },
-  {
-   "id": "32f333e4dea6",
-   "cat": "IT",
-   "tags": [],
-   "title": "ADGT, 아부다비 사업 확장 및 제조 계획 통해 UAE 소유 결제 기술 강화",
-   "desc": "[지디넷코리아]아부다비, 아랍에미리트, 2026년 12월 11일 /PRNewswire/ -- 어드밴스드 디지털 게이밍 테크놀로지(Advanced Digital Gaming Technology, ADGT)가 아랍에미리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 03:10",
-   "url": "https://zdnet.co.kr/view/?no=20261211031012"
-  },
-  {
-   "id": "debf573b3e7d",
-   "cat": "IT",
-   "tags": [],
-   "title": "호건 러벨스 캐드왈라더, ADGM 영업 허가 취득",
-   "desc": "[지디넷코리아]아부다비, 아랍에미리트, 2026년 12월 10일 /PRNewswire/ -- 호건 러벨스 캐드왈라더(Hogan Lovells Cadwalader)가 아부다비의 국제금융센터인 ADGM으로부터 영업 허가…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 03:10",
-   "url": "https://zdnet.co.kr/view/?no=20261211031002"
-  },
-  {
-   "id": "c11cd0d53026",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프·시진핑 정상회담 12월 14~15일, 미국·중국 관세와 한국 경제 전망 확인하세요 > 뉴스 - 진해신문",
-   "desc": "트럼프·시진핑 정상회담 12월 14~15일, 미국·중국 관세와 한국 경제 전망 확인하세요 > 뉴스 진해신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 02:56",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiWnFJVTRsbUdwUkRYaDRfSmNWYzlOWTFoazR2NUp2Q19abi1CWHliVUtMNlhqQ2pEWlJJOUQtRDZZVFRfSUZlblMyNElMY3pFSXlJTlE5OS1ETVR4bjE2UGI3S0htOHE2cWh6MjJNWTFISElzVGdUYmtyRUE?oc=5"
-  },
-  {
-   "id": "8a29f23fc139",
-   "cat": "IT",
-   "tags": [],
-   "title": "아트프라이스 바이 아트마켓닷컴, 미술사 24세기를 키워드 없이 탐색해 주는 독자 AI Artprice Visual Search 출시",
-   "desc": "[지디넷코리아] 생로맹오몽도르, 프랑스, 2026년 12월 11일 /PRNewswire/ -- 아트마켓닷컴(Artmarket.com, 93만이 넘는 아티스트가 망라된 아트프라이스(Artprice) 데이터베이스의 글로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 02:10",
-   "url": "https://zdnet.co.kr/view/?no=20261211021015"
-  },
-  {
-   "id": "339fde07db0d",
-   "cat": "IT",
-   "tags": [],
-   "title": "ADGM, 글로벌 금융 혁신 이끄는 AI 활용 사례 발굴 위해 핀AI 임팩트 어워드 신설",
-   "desc": "[지디넷코리아] 2026 아부다비 금융 주간에서 발표된 이 어워드는 실제 운영 환경에서 책임 있게 AI를 활용해 측정 가능한 성과를 거둔 사례 선정 아부다비, 아랍에미리트, 2026년 12월 11일 /PRNewswi…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 02:10",
-   "url": "https://zdnet.co.kr/view/?no=20261211021005"
-  },
-  {
-   "id": "928bf7eb484d",
-   "cat": "경제",
-   "tags": [],
-   "title": "값싼 중국AI반격 끝나나…美AI,성능에 가격도 앞서기 시작",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 01:21",
-   "url": "https://www.hankyung.com/article/202612113141i"
-  },
-  {
-   "id": "d9c88da2c980",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 中과 무역휴전 연장 예고…추가 관세 인상 가능성은 여전 - 우리경제신문",
-   "desc": "트럼프, 中과 무역휴전 연장 예고…추가 관세 인상 가능성은 여전 우리경제신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 01:16",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DazFJb3I5bkl0THFzR0VXenliU25pYy1vVTkwTncwRjR6RldsWGJpYUxtUlNCenlPbkdXNjNFQUlFcmdZR3BRdDA3MmI2TXBMU1UxRjE0dy0?oc=5"
-  },
-  {
-   "id": "9917266735ae",
-   "cat": "IT",
-   "tags": [],
-   "title": "3iQ, 아부다비에 중동 지역 첫 사무소 개설, 레이첼 페더 수석경영책임자 선임",
-   "desc": "[지디넷코리아]아랍에미리트 아부다비, 캐나다 토론토, 2026년 12월 10일 /PRNewswire/ -- 디지털 자산 투자 솔루션 분야의 글로벌 선도 기업 3iQ 코퍼레이션(3iQ Corp., '3iQ')이 오늘…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 01:10",
-   "url": "https://zdnet.co.kr/view/?no=20261211011014"
   }
  ]
 }
