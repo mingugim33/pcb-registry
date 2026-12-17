@@ -1,7 +1,109 @@
 {
- "updated": "2026-12-17 18:30",
+ "updated": "2026-12-17 19:00",
  "count": 4000,
  "items": [
+  {
+   "id": "bc5d09e74acb",
+   "cat": "IT",
+   "tags": [],
+   "title": "UST 국가연구소대학 어워즈 252명에 표창",
+   "desc": "[지디넷코리아]과학기술연합대학원대학교(UST·총장 강대임)는 17일 UST 강당에서 ‘2026 UST 국가연구소대학 어워즈'를 개최하고, 총 252명에게 표창을 수여했다.이번 시상식에서는 ▲ UST 올해의 교수상 1…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 18:55",
+   "url": "https://zdnet.co.kr/view/?no=20261217185548"
+  },
+  {
+   "id": "9bec40bb3678",
+   "cat": "국제",
+   "tags": [],
+   "title": "日여당, 안보 3문서 개정안 승인…핵잠수함 도입 내년도 결론",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 18:41",
+   "url": "https://www.hankyung.com/article/202612177351i"
+  },
+  {
+   "id": "300191b7c0d1",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '曺 탄핵심판 논의' 헌재 평의 8시간 반 만에 종료",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:28",
+   "url": "https://www.hankyung.com/article/2026121773627"
+  },
+  {
+   "id": "18bb4158bbf2",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'결제·물류 효율화' 이끄는 부산 AI 스타트업",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:25",
+   "url": "https://www.hankyung.com/article/2026121770621"
+  },
+  {
+   "id": "e3a3b37efac0",
+   "cat": "사회",
+   "tags": [],
+   "title": "경북도 '食부심' 앞세워 K푸드테크 미래 그린다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:24",
+   "url": "https://www.hankyung.com/article/2026121770581"
+  },
+  {
+   "id": "3e42fb26a142",
+   "cat": "사회",
+   "tags": [],
+   "title": "'18년 표류' 영일만대교 건설 다시 속도낸다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:23",
+   "url": "https://www.hankyung.com/article/2026121770601"
+  },
+  {
+   "id": "def5d63d6c1b",
+   "cat": "사회",
+   "tags": [],
+   "title": "대구시 신청사 건립기금 301억원 확보",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:23",
+   "url": "https://www.hankyung.com/article/2026121770571"
+  },
+  {
+   "id": "5cc4b0312f41",
+   "cat": "사회",
+   "tags": [],
+   "title": "한국로봇융합연구원 본원, 포항 이전·신축",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:23",
+   "url": "https://www.hankyung.com/article/2026121770561"
+  },
+  {
+   "id": "0469783e16d3",
+   "cat": "사회",
+   "tags": [],
+   "title": "포항에 LFP 배터리 재활용 기술개발 실증센터",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:22",
+   "url": "https://www.hankyung.com/article/2026121770551"
+  },
+  {
+   "id": "26b055b6eb53",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산시, AI 스마트 요양원 플랫폼 서비스",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:22",
+   "url": "https://www.hankyung.com/article/2026121770541"
+  },
   {
    "id": "38cc837749ef",
    "cat": "경제",
@@ -23,6 +125,26 @@
    "url": "https://www.hankyung.com/article/2026121771211"
   },
   {
+   "id": "b43028e17ff9",
+   "cat": "사회",
+   "tags": [],
+   "title": "아모레퍼시픽, 제1회 반기문글로벌환경상 대상",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:17",
+   "url": "https://www.hankyung.com/article/2026121771231"
+  },
+  {
+   "id": "fcfcbf731ad2",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 위창복씨 별세",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:17",
+   "url": "https://www.hankyung.com/article/2026121773451"
+  },
+  {
    "id": "1541e752584b",
    "cat": "업무",
    "tags": [],
@@ -31,6 +153,26 @@
    "src": "디일렉",
    "date": "2026-12-17 18:16",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67005"
+  },
+  {
+   "id": "daa4047cfe4f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 현대차 ; 현대건설 ; 언론중재위원회 등",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:16",
+   "url": "https://www.hankyung.com/article/2026121773431"
+  },
+  {
+   "id": "7bd8962b8c84",
+   "cat": "사회",
+   "tags": [],
+   "title": "주행 중인 차량에 '손목을 툭'…60대 男, 출소 후 50여일 만에 또",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:14",
+   "url": "https://www.hankyung.com/article/2026121773287"
   },
   {
    "id": "8eff87004a48",
@@ -155,6 +297,18 @@
    "url": "https://www.hankyung.com/article/2026121772531"
   },
   {
+   "id": "bfa86d08a521",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)네오위즈홀딩스 - [첨부정정]주요사항보고서(회사합병결정) (자회사의 주요경영사항) (소규모합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 18:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900860"
+  },
+  {
    "id": "b604d9a118dd",
    "cat": "국제",
    "tags": [],
@@ -165,6 +319,16 @@
    "url": "https://www.hankyung.com/article/2026121772401"
   },
   {
+   "id": "279a4f6518f5",
+   "cat": "IT",
+   "tags": [],
+   "title": "한미약품 새 대표에 'R&D 전문가' 최인영",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 18:07",
+   "url": "https://www.hankyung.com/article/2026121772541"
+  },
+  {
    "id": "6e49181a0712",
    "cat": "국제",
    "tags": [],
@@ -173,6 +337,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-17 18:06",
    "url": "https://www.hankyung.com/article/2026121772391"
+  },
+  {
+   "id": "6d084a682b3e",
+   "cat": "사회",
+   "tags": [],
+   "title": "결혼하면 신랑 신부에 각 50만원 씩…전남광주특별시 파격 지원",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 18:06",
+   "url": "https://www.hankyung.com/article/2026121770687"
   },
   {
    "id": "3c1a4cb4f779",
@@ -227,6 +401,16 @@
    "url": "https://www.hankyung.com/article/2026121772461"
   },
   {
+   "id": "336db1fce03b",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "김민선 \"美서도 '럭키세븐' 기운 이어갈 것…믿을 건 그린적중률\"",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-17 18:01",
+   "url": "https://www.hankyung.com/article/2026121771271"
+  },
+  {
    "id": "6408373d06aa",
    "cat": "업무",
    "tags": [],
@@ -257,6 +441,28 @@
    "url": "https://www.hankyung.com/article/2026121772587"
   },
   {
+   "id": "c53c66e6e38f",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "드라이버 슬라이스 고치려면 '골반 정렬·손목 각도'부터 잡아야 [이시우의 마스터클래스]",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-17 17:58",
+   "url": "https://www.hankyung.com/article/2026121771241"
+  },
+  {
+   "id": "5f896bdf09d5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)네오위즈 - [첨부정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000591"
+  },
+  {
    "id": "6561bddce20c",
    "cat": "경제",
    "tags": [],
@@ -265,6 +471,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 17:57",
    "url": "https://www.hankyung.com/article/2026121771811"
+  },
+  {
+   "id": "c7b65ee34e4b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에스케이에코플랜트 - [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000596"
   },
   {
    "id": "70e6c19e41df",
@@ -305,6 +523,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-17 17:56",
    "url": "https://www.hankyung.com/article/2026121771911"
+  },
+  {
+   "id": "bdef12ab7991",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이프로 - [기재정정]주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000595"
   },
   {
    "id": "5d3f4d1eaa3a",
@@ -357,6 +587,18 @@
    "url": "https://www.hankyung.com/article/2026121771901"
   },
   {
+   "id": "35dfe5e0f090",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)오픈놀 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900857"
+  },
+  {
    "id": "60db892d2099",
    "cat": "IT",
    "tags": [],
@@ -385,6 +627,42 @@
    "src": "한국경제 사회",
    "date": "2026-12-17 17:54",
    "url": "https://www.hankyung.com/article/2026121771941"
+  },
+  {
+   "id": "c804b9c6ed6d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엣지파운드리 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000593"
+  },
+  {
+   "id": "d48fddbc68ea",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD현대마린솔루션 - 타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800854"
+  },
+  {
+   "id": "0de71aef2a10",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)폴라리스AI파마 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000589"
   },
   {
    "id": "9ef683f27c44",
@@ -437,6 +715,18 @@
    "url": "https://www.hankyung.com/article/2026121771551"
   },
   {
+   "id": "fa8e86cc2604",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK - [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000592"
+  },
+  {
    "id": "76edc6314374",
    "cat": "일반",
    "tags": [],
@@ -455,6 +745,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-17 17:49",
    "url": "https://www.hankyung.com/article/2026121772241"
+  },
+  {
+   "id": "15decad678f6",
+   "cat": "IT",
+   "tags": [],
+   "title": "앤트로픽, 엔비디아 칩 구매 자금조달 추진",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 17:49",
+   "url": "https://www.hankyung.com/article/2026121771541"
   },
   {
    "id": "73d2eaf8de45",
@@ -487,6 +787,18 @@
    "url": "https://www.hankyung.com/article/2026121771611"
   },
   {
+   "id": "71863927722e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)노타 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900846"
+  },
+  {
    "id": "c5fea05ad744",
    "cat": "공시",
    "tags": [
@@ -517,6 +829,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 17:45",
    "url": "https://www.hankyung.com/article/2026121772771"
+  },
+  {
+   "id": "59fc22315b10",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "매킬로이, 137m 퍼터 샷 명장면…셰플러와 이색 대결 화제",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-17 17:45",
+   "url": "https://www.hankyung.com/article/202612177261i"
   },
   {
    "id": "282b155aa096",
@@ -715,6 +1037,16 @@
    "url": "https://www.hankyung.com/article/2026121771741"
   },
   {
+   "id": "a76f5c857220",
+   "cat": "IT",
+   "tags": [],
+   "title": "5번 주인 바뀌었지만…싸이월드 부활 또 무산",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 17:36",
+   "url": "https://www.hankyung.com/article/2026121771431"
+  },
+  {
    "id": "c92b7faddf79",
    "cat": "공시",
    "tags": [
@@ -737,6 +1069,26 @@
    "url": "https://www.hankyung.com/article/2026121771701"
   },
   {
+   "id": "2037a1cdf244",
+   "cat": "IT",
+   "tags": [],
+   "title": "토스 얼굴 결제 '페이스페이', 누적 가입자 1000만명 돌파",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 17:35",
+   "url": "https://www.hankyung.com/article/2026121771391"
+  },
+  {
+   "id": "d3ca0e67cc3e",
+   "cat": "IT",
+   "tags": [],
+   "title": "GPT 신모델, 손가락 움직임으로 폰 비번 간파",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 17:35",
+   "url": "https://www.hankyung.com/article/2026121771381"
+  },
+  {
    "id": "63fd3dddccb7",
    "cat": "경제",
    "tags": [],
@@ -755,6 +1107,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 17:34",
    "url": "https://www.hankyung.com/article/2026121771461"
+  },
+  {
+   "id": "f6c54b66e10a",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔씨, 이탈리아 리워드 플랫폼 인수",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 17:34",
+   "url": "https://www.hankyung.com/article/2026121771411"
+  },
+  {
+   "id": "6f3cc9f8b28f",
+   "cat": "IT",
+   "tags": [],
+   "title": "티머니모빌리티 정보 유출…결제내역 6만3000건 털려",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 17:34",
+   "url": "https://www.hankyung.com/article/2026121771421"
   },
   {
    "id": "4b7f155d3882",
@@ -5472,7 +5844,7 @@
    "id": "a9ec5711b30e",
    "cat": "스포츠",
    "tags": [],
-   "title": "셰플러, 5년 연속 PGA 투어 올해의 선수…우즈와 어깨 나란히",
+   "title": "셰플러, 5년 연속 PGA '올해의 선수'",
    "desc": "",
    "src": "한국경제 스포츠",
    "date": "2026-12-17 10:40",
@@ -42261,399 +42633,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-11 23:03",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KZWlqQ1JjWTRqTDhFbkZ4Y3FVd0xQdlFfZTZuZmVTYUNBY1FlWmc4RDdXMHBPOWhlUDJSUGQyZVRnWGFIaHY3RmZFLVl2NUxsY0hQUjI4NVRBWTc4aTFXMdIBeEFVX3lxTE9pZkFoMXdTWUhNc0h5TjZFWDNTQTlmVHI5aHFNNFNQS1FtZjQ2NWlmNlhkeU9CZ0NtdHpEb2J0WEE3dE9WblhpMURnT2VXWTY4RXRoWDNoUm1zbTVzWmVqdWVPLW9zRUVvNFFyUzRyUTBlYVQ2NDJ6Nw?oc=5"
-  },
-  {
-   "id": "d67b9d3a1f4f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장 - 한국일보",
-   "desc": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장 한국일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 22:59",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RNEhFMkVxLTIyUTRXZU1IREpuXzlJQ002Y3I1a2dMYjkwa084ZHc1N1g5VVBSX3NPTWpTT0taWWdEQ0p1WG8wNHZETlJsU3FqVlJER2xGOWljNlVjQTd6bmd2SUxzVV83TTF2WVpB0gFzQVVfeXFMUGhhaU1LX3VxeGVtNU13LVNjRGZjUWNqNHU5TjRmWF9sOGZwV3pCRnpsM3JwQS01YjdVcE1NNGlaZFBPNFk0am4xMDNFaGQwLXJrZHRsX2xLRGhtbEZiZ3dZajdCTmZuT0Jlc3RwU3dLN01Obw?oc=5"
-  },
-  {
-   "id": "5bd9ceaec9a5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장 - 한국일보",
-   "desc": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장 한국일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 22:59",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoYWlNS191cXhlbTVNdy1TY0RmY1FjajR1OU40ZlhfbDhmcFd6QkZ6bDNycEEtNWI3VXBNTTRpWmRQTzRZNGpuMTAzRWhkMC1ya2R0bF9sS0RobWxGYmd3WWo3Qk5mbk9CZXN0cFN3SzdNTm_SAXNBVV95cUxQaGFpTUtfdXF4ZW01TXctU2NEZmNRY2o0dTlONGZYX2w4ZnBXekJGemwzcnBBLTViN1VwTU00aVpkUE80WTRqbjEwM0VoZDAtcmtkdGxfbEtEaG1sRmJnd1lqN0JOZm5PQmVzdHBTd0s3TU5v?oc=5"
-  },
-  {
-   "id": "46abf76f3f8c",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "엔비디아, 준법감시 수장 인선 난항…젠슨 황 수출 규제 대응 시험대 - 제민일보",
-   "desc": "엔비디아, 준법감시 수장 인선 난항…젠슨 황 수출 규제 대응 시험대 제민일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 22:55",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mRUo5d29xbnR4Nm1rRnlCQ2cxX3ZmbW4xNlZDSGFmUjV5OUQwT2lsVkEwb3ljNHJaZTR4clpGTVRqNVRtU2t3Nmg2TUlIU0g0MUNTSjdOTnNxUjM5Sk5mZDZYVTNDZw?oc=5"
-  },
-  {
-   "id": "9b56fd4fd9a4",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "엔비디아, 준법감시 수장 인선 난항…젠슨 황 수출 규제 대응 시험대 - 제민일보",
-   "desc": "엔비디아, 준법감시 수장 인선 난항…젠슨 황 수출 규제 대응 시험대 제민일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 22:55",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUlBYQ2M5T01yeUtlN1VYbzNneHBBWGFkSGRaM2dXcVRHWTlMeWFqek5FSXVPeTcxdWJWQ2xBRWgwV3ZxVVNzNXo1ZjJxamU0aVM3TC1NVjBVcjdRY21CYVJHNElGUEk?oc=5"
-  },
-  {
-   "id": "e9dd93398d91",
-   "cat": "IT",
-   "tags": [],
-   "title": "앤트로픽, 클로드 일탈 행동 원인으로 사전학습 데이터 지목",
-   "desc": "[지디넷코리아]앤트로픽이 AI 모델의 일탈 행동 일부가 사전학습 데이터에서 비롯된다는 연구 결과를 공개했다. 앤트로픽 연구진은 현지 시각 12월 9일 정렬 과학 블로그에 '사전학습 데이터가 정렬 실패에 큰 역할을 할…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 22:49",
-   "url": "https://zdnet.co.kr/view/?no=20261211224922"
-  },
-  {
-   "id": "008342460a2a",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"대기업 가고 싶은데…\" 신입 뽑는 곳 따로 있었다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-11 22:34",
-   "url": "https://www.hankyung.com/article/2026121153997"
-  },
-  {
-   "id": "608056cf8a5c",
-   "cat": "일반",
-   "tags": [],
-   "title": "“엄마에게 들킬까 봐”…남자친구와 통화하던 15세 인도 소녀, 휴대전화 삼켰다",
-   "desc": "인도에서 남자친구와 몰래 통화하다 어머니에게 들킨 15세 소녀가 휴대전화를 통째로 삼키는 황당한 사건이 발생했다. 10일(현지시간) 타임스오브인디아에 따르면 사건은 지난 6일 인도 우타르프라데시주에서 일어났다. 소녀…",
-   "src": "전자신문",
-   "date": "2026-12-11 22:30",
-   "url": "https://www.etnews.com/20261211000300"
-  },
-  {
-   "id": "67dd4287e395",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美무역대표 “한국 부품 세탁”…표적 관세 필요성 주장 - 재경일보",
-   "desc": "美무역대표 “한국 부품 세탁”…표적 관세 필요성 주장 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 22:14",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KV0x1WDJBQ19iM3ozdXlKSjNTUVRvYllBbUFlVlVHZDBaRDlUVlRXQzYtMktubl9UYTRMc2dvRVoxYUFhV3d1ZHNZbw?oc=5"
-  },
-  {
-   "id": "3dd5da67f2ba",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 관세안, 중국·EU·인도·베트남 겨냥…교역 흐름은 재편 - 뉴스 및 통계 - IndexBox",
-   "desc": "미국 관세안, 중국·EU·인도·베트남 겨냥…교역 흐름은 재편 - 뉴스 및 통계 IndexBox",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 22:10",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXZQTDAyR040Vk5RRklsUnl5RzM4a1VNTFUwaFh2SXE5ZjdndjFndU54NVFXYzZHOGtMZGphWWMwc2FtZy1iekNtdklfcWcxbC1LUlUyMW83a2lzXzZmOTl1MXFaUlFUcTZEWTJOWkl0NC0zSl84dUpwZ0J6Vkh4bkx1NWlqS0U2aGxkTWY5TVJ6NXpKZ2lTOFJScTlXQ0tSNTQtOHk5VlVkQQ?oc=5"
-  },
-  {
-   "id": "c595833f5546",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"혹시 간호사냐\"…쓰러진 70대 CPR로 살린 여중생 3명",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 22:01",
-   "url": "https://www.hankyung.com/article/2026121153937"
-  },
-  {
-   "id": "2391d6cd5c34",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주",
-    "신생·주목"
-   ],
-   "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-11 22:00",
-   "url": "https://www.hankyung.com/article/2026121145866"
-  },
-  {
-   "id": "b96ec522a1a0",
-   "cat": "국제",
-   "tags": [],
-   "title": "13세 연하 남친인데 \"아들인가요?\"…매장 직원 말에 '발끈'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 21:58",
-   "url": "https://www.hankyung.com/article/2026121153927"
-  },
-  {
-   "id": "61dd4e9a5249",
-   "cat": "국제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "빌 게이츠 여권 털렸다…700만건 정보 뚫린 '이곳'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 21:44",
-   "url": "https://www.hankyung.com/article/2026121153607"
-  },
-  {
-   "id": "b1a5e7c44c31",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 21:39",
-   "url": "https://www.hankyung.com/article/2026121153867"
-  },
-  {
-   "id": "543e5c863db6",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당” - 경향신문",
-   "desc": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당” 경향신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 21:36",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VDhBaThwVC1tdnVyM2NFRWliS2lQZEJIdFNoTjR0eDdYbUdQeTU0U2h0TTByd25NSVNOelN5alNGODVBOWh1V3l0bzhGdmpnbFRUX05YazA1QQ?oc=5"
-  },
-  {
-   "id": "a5f1f1af2dec",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"잠깐 쉬었다 맞을게요\"…아동 성폭행범에 공개 태형 200대",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 21:35",
-   "url": "https://www.hankyung.com/article/2026121153827"
-  },
-  {
-   "id": "f46239b77bed",
-   "cat": "업무",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "ABB-STX엔진, AI 데이터센터 비상전원 솔루션 협력",
-   "desc": "ABB가 STX엔진과 손잡고 인공지능(AI) 데이터센터용 비상전원 시장을 공략한다.ABB코리아는 지난 7일 STX엔진과 AI 데이터센터용 비상전원 솔루션 기술 협력을 위한 양해각서(MOU)를 체결했다고 11일 밝혔다…",
-   "src": "디일렉",
-   "date": "2026-12-11 21:29",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66744"
-  },
-  {
-   "id": "ee6a376f4f8a",
-   "cat": "업무",
-   "tags": [],
-   "title": "에코프로, 제4회 '젊은 과학자상' 수상자 선정",
-   "desc": "에코프로가 올해 젊은 과학자상 수상자로 조창신 포항공과대학교(POSTECH) 교수와 고동연 한국과학기술원(KAIST) 교수를 선정했다.에코프로는 지난 10일 경북 포항캠퍼스에서 '제4회 에코프로 젊은 과학자상(EYS…",
-   "src": "디일렉",
-   "date": "2026-12-11 21:29",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66745"
-  },
-  {
-   "id": "422a8cded6e9",
-   "cat": "업무",
-   "tags": [],
-   "title": "방사청, 김일동 신임 청장 취임",
-   "desc": "방위사업청의 제15대 청장에 김일동 전 방위사업청 차장이 임명됐다. 개청 이래 두 번째로 내부 승진한 청장이다. 방위사업청은 11일 정부과천청사에서 김일동 신임 청장 취임식을 개최했다고 밝혔다. 김일동 청장은 대구대…",
-   "src": "디일렉",
-   "date": "2026-12-11 21:29",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66746"
-  },
-  {
-   "id": "8467d8b8b5af",
-   "cat": "IT",
-   "tags": [],
-   "title": "메타 뮤즈 출시 첫날 사용자 27만 명 몰려",
-   "desc": "[지디넷코리아]메타의 AI 에이전트 앱 '뮤즈'가 국내 출시 첫날 하루 사용자 27만 명을 모았고, 같은 날 AI 에이전트 앱 '피클'의 하루 사용자는 98만 명이었다. 앱과 결제 데이터 분석 솔루션 와이즈앱 리테일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 21:26",
-   "url": "https://zdnet.co.kr/view/?no=20261211212619"
-  },
-  {
-   "id": "a32ac4a538fd",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도 - 한겨레",
-   "desc": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도 한겨레",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 21:26",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5"
-  },
-  {
-   "id": "5b9527bf4859",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기 - 글로벌이코노믹",
-   "desc": "영국, 중국산 전기차 관세 인상 추진…비야디·체리 가격 인상 초읽기 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 21:24",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWd1NWZLZ2hEbFRlY3ZPVUhXVmNsLWVxT3gtSVhBVnJGV0RxbzdiQUh5T2tYd1RyemVSV29DYWxxMFlCbnkwMEEyYzlwRlRRWjZHNG80SzJmTXlPem1nOXNwZHVaN3ZadUpkaXp0SkF1N19Oa3RsWDFwaFBGMXMxYVd3?oc=5"
-  },
-  {
-   "id": "eeffd620b3c2",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "닛산, 미국에 14억 달러…관세 장벽 넘는 하이브리드 - OBC 뉴스",
-   "desc": "닛산, 미국에 14억 달러…관세 장벽 넘는 하이브리드 OBC 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 21:23",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyd0tfQXVvWk1obGRQME5DRTdlc2lxSC1VUkJzRVhJNVZrUmM4VkdVazRUVGY0cEcwbVVrdlBqdkZQYVZQUnlJMUpLQ0kzRXZzQm1KQUQzSlBuLTkzM1ByczVyQ0cxMU5uRGc?oc=5"
-  },
-  {
-   "id": "f827c95834fc",
-   "cat": "일반",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "'또 폭락' 코스피, 연말까지 이대로 쭉?…다음주가 더 중요해진 이유",
-   "desc": "국내 증시가 미국발 인공지능(AI) 투자 불안과 금리 인상 우려에 휩싸이며 또다시 급락했다. 코스피는 장 초반 매도 사이드카가 발동된 데 이어 낙폭을 키워 5% 넘게 하락 마감했다. AI 데이터센터 사업의 자금 조달…",
-   "src": "전자신문",
-   "date": "2026-12-11 21:19",
-   "url": "https://www.etnews.com/20261211000373"
-  },
-  {
-   "id": "8667011d68f9",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 21:13",
-   "url": "https://www.hankyung.com/article/2026121153577"
-  },
-  {
-   "id": "8aae5e78d543",
-   "cat": "IT",
-   "tags": [],
-   "title": "OPEC 국제개발기금, 4분기에 역대 최대 미화 18억 5000만 달러 규모 금융 지원 승인",
-   "desc": "[지디넷코리아] 빈, 2026년 12월 11일 /PRNewswire/ -- OPEC 국제개발기금(OPEC Fund for International Development, 이하 'OPEC 기금')이 4분기에 역대 최대…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 21:10",
-   "url": "https://zdnet.co.kr/view/?no=20261211211003"
-  },
-  {
-   "id": "4f6a0a903e4b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 무역대표 \"한국이 중국산 부품 세탁\"…\"표적 관세 필요\" - 공감신문",
-   "desc": "미국 무역대표 \"한국이 중국산 부품 세탁\"…\"표적 관세 필요\" 공감신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 21:08",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11LWlTVTcxeVhYTHlqejhmRzF5SjdTS1AxdGs2ZzNBQmNNMTB3OEE4d3NDcnFTY0QyeHlOX2IyRjBwQnNpcDVRdXRWeEp5RDZvaUFpaW5FUTYyN0ZMT3NOQ1VJbDNsZTBu?oc=5"
-  },
-  {
-   "id": "46ba8f128cee",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 무역대표 “한국차, 중국산 부품 쓰고 FTA로 미국 수출” - 재경일보",
-   "desc": "미국 무역대표 “한국차, 중국산 부품 쓰고 FTA로 미국 수출” 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 21:03",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uNzlIb1NZclZpTUNlcGRrdDNGa0xtbUhVRW94TVNiVXdadkNIQWxKaFY1dW53RmoxSUVnRGJuV0UzOWVKTjhOeWR2dw?oc=5"
-  },
-  {
-   "id": "b987e6970eb9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 무역대표 “한국 車, 중국산 부품 출처 세탁”…관세 확정 앞두고 압박 - 헤럴드경제",
-   "desc": "美 무역대표 “한국 車, 중국산 부품 출처 세탁”…관세 확정 앞두고 압박 헤럴드경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 21:01",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vS2ZXbm1ERXlhXzlFMlNzWHo0Nk1HSjBNOXdxX1RrVkVtbFVpUmdYMXhfOGJQUjg5UTgwUGw3SGFtLUJmaDRtRWN6U2xNZ1pOcWVHNE5B?oc=5"
-  },
-  {
-   "id": "bbecc6e98e4d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 USTR “한국, 중국산 부품 세탁”…표적 관세 압박 - 재경일보",
-   "desc": "美 USTR “한국, 중국산 부품 세탁”…표적 관세 압박 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 21:00",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiNURHVm1LNUtIZ3JMTDFZaThOSXpQTkV2TVBfYnhjbk5Nbl96cDNnRGJvQjRPZDNybWp1dFFDeXp6ekJUUlJoNFlkYw?oc=5"
-  },
-  {
-   "id": "096173221532",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 무역대표, 한국차 중국산 부품 사용 겨냥…표적 관세 필요성 강조 - 아주경제",
-   "desc": "美 무역대표, 한국차 중국산 부품 사용 겨냥…표적 관세 필요성 강조 아주경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 20:58",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SWTRycG1DOUZRRFVSWmFwV3JvQlItazUtS3NWcXdHb2ZOUTlZOHBhZTFnRHVZWWw4SDZnVTlwdVNZcXVRSHhabG9DZVBpN0dRWkM3Q0xMRlRlUdIBWEFVX3lxTE14T0E4bFk5QmVYX3NkdXVJNzJ2ZkhqUkJFNE9FYmlOM3VjZnJLckhDZ1JrY0Qta2U3LW80NllOVVVTNHAxVVVQZFBoaXc5QmlVVHh1S1JqSDE?oc=5"
-  },
-  {
-   "id": "db3bdf37a711",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"비즈니스 골프, 선배들까지만\"…골프장 떠나는 직장인들",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-11 20:57",
-   "url": "https://www.hankyung.com/article/2026121153477"
-  },
-  {
-   "id": "cc46fbe53d7a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[월드 e 브리핑] 미국 11월 재정적자 1,826억 달러…\"관세 수입 35% 급감\" - OBS경인TV",
-   "desc": "[월드 e 브리핑] 미국 11월 재정적자 1,826억 달러…\"관세 수입 35% 급감\" OBS경인TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 20:55",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LclNHaDFxNnc2dnRTQy1sT1RadUhWdm5XcDdGb1dMWEgyUzJLdVAzUEpvSExHT0RRUXFZTm9jQ29PdWFoMEYxLTAyWF9LYzg2QnJqSFRBX1k2WndzTlhNMFptU242YW5fRjhfbkdB?oc=5"
-  },
-  {
-   "id": "653615353f6a",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"펀치야, 잘 가\"…전 세계 울린 日 아기 원숭이, 세상 떠났다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 20:51",
-   "url": "https://www.hankyung.com/article/2026121153597"
-  },
-  {
-   "id": "84372504b12e",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"30년새 5배 불어난 사슴\"…농작물 피해만 600억 달해",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 20:39",
-   "url": "https://www.hankyung.com/article/2026121153117"
   }
  ]
 }
