@@ -1,7 +1,157 @@
 {
  "month": "2026-12",
- "count": 10655,
+ "count": 10672,
  "items": [
+  {
+   "id": "a44f9099dbbc",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "레고라, 율촌 손잡고 韓 법률 AI 시장 공략 속도",
+   "desc": "[지디넷코리아]법무법인 율촌이 자체 개발한 인공지능(AI) 서비스에 외부 법률 AI 플랫폼을 더해 변호사 업무 지원을 강화한다.레고라는 율촌이 법률 전문가용 AI 에이전트 플랫폼 '레고라'를 전사 도입했다고 17일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:28",
+   "url": "https://zdnet.co.kr/view/?no=20261217142819"
+  },
+  {
+   "id": "7acf76ae5197",
+   "cat": "IT",
+   "tags": [],
+   "title": "엠게임 '귀혼M', 신규 직업 예니체리·보스 대화차륜 추가",
+   "desc": "[지디넷코리아]엠게임이 마교 소속 신규 직업을 선보이고 고레벨 이용자를 위한 성장 콘텐츠를 확대한다. 신규 직업 육성을 지원하는 이벤트와 크리스마스 기념 이벤트도 마련했다.엠게임(대표 권이형)은 2D 횡스크롤 무협…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:27",
+   "url": "https://zdnet.co.kr/view/?no=20261217121358"
+  },
+  {
+   "id": "5f432535a5b4",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "LIG D&A, 아리랑 8호 탑재체 개발 수주",
+   "desc": "LIG 디펜스&에어로스페이스(D&A)는 한국항공우주연구원(KARI)과 다목적실용위성 8호(아리랑 8호) 탑재체 개발 계약을 체결했다고 17일 공시를 통해 밝혔다. 계약 금액은 2337억원이다. 지난해 매출의 5.43…",
+   "src": "디일렉",
+   "date": "2026-12-17 14:24",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66969"
+  },
+  {
+   "id": "6362c7dead3e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)안트로젠 - 투자판단관련주요경영사항(임상시험계획승인신청등결정) (ANT-301의 제1/2a상 임상시험계획승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 14:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900329"
+  },
+  {
+   "id": "a63a949f8a9a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한국항공우주 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 14:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800333"
+  },
+  {
+   "id": "9cb930cd39ea",
+   "cat": "업무",
+   "tags": [],
+   "title": "6년 만에 확 바뀌나…애플 '에어팟 맥스3' 내년 출시 전망",
+   "desc": "[지디넷코리아]애플의 차세대 무선 헤드폰 ‘에어팟 맥스 3’가 내년에 출시될 수 있다는 전망이 나왔다.IT매체 맥루머스는 16일(현지시간) 지금까지 나온 소문을 종합해 에어팟 맥스 3 출시 시기와 주요 사양을 전망했…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:17",
+   "url": "https://zdnet.co.kr/view/?no=20261217132003"
+  },
+  {
+   "id": "d9fc252357c1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)해성에어로보틱스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 14:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900278"
+  },
+  {
+   "id": "4447c84f92bc",
+   "cat": "업무",
+   "tags": [],
+   "title": "코아시아세미, 반도체 설계 7개 단계에 AI 적용",
+   "desc": "코아시아세미가 반도체 설계 과정에 인공지능(AI)을 적용한다. 한국과 대만 디자인센터에서 축적한 설계 경험을 데이터베이스(DB)로 만들고, 이를 활용한 자체 AI 에이전트도 개발했다.코아시아세미는 전체 18개 반도체…",
+   "src": "디일렉",
+   "date": "2026-12-17 14:16",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66983"
+  },
+  {
+   "id": "36e6babc71bf",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성 트라이폴드2 'Z자형' 적용 포기... 화면은 더 키운다",
+   "desc": "삼성전자가 내년 하반기 출시할 두 번 접는 스마트폰 갤럭시 Z 트라이폴드2의 화면 크기를 전작보다 키운다. 화면을 안팎으로 접는 'Z자형' 구조도 검토했으나 양쪽을 모두 안으로 접는 기존 인폴딩 방식을 유지하기로 했…",
+   "src": "디일렉",
+   "date": "2026-12-17 14:15",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66961"
+  },
+  {
+   "id": "2b436c3fa273",
+   "cat": "IT",
+   "tags": [],
+   "title": "젠지 '쵸비' 정지훈, 데뷔 첫 LCK 올해의 선수상…5관왕 달성",
+   "desc": "[지디넷코리아]젠지의 미드 라이너 '쵸비' 정지훈이 데뷔 후 처음으로 LCK 올해의 선수상을 수상했다. 올해 정규 시즌 최우수선수(MVP)와 올해의 미드 선수 등 5개 부문에서 수상하며 한 해를 마무리했다.라이엇게임…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:15",
+   "url": "https://zdnet.co.kr/view/?no=20261217121216"
+  },
+  {
+   "id": "618cfa67a611",
+   "cat": "IT",
+   "tags": [],
+   "title": "지투지바이오, 지엘파마에 총 1326억원 규모 치매치료제 기술수출",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 14:12",
+   "url": "https://www.hankyung.com/article/202612176339i"
+  },
+  {
+   "id": "7813e735fc58",
+   "cat": "IT",
+   "tags": [],
+   "title": "엑스그리드, 개방형 3DGS 기술과 크로스 플랫폼 XR 통합으로 VR 콘텐츠 생태계 발전 주도",
+   "desc": "[지디넷코리아]실제 공간 캡처부터 몰입형 경험 구현까지 주요 XR 플랫폼에서 VR 콘텐츠 제작자를 위한 개발 도구 확대 나서. 브뤼셀 2026년 12월 17일 /PRNewswire/ -- 확장현실(XR) 업계가 하드…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261217141023"
+  },
+  {
+   "id": "59634abf305c",
+   "cat": "IT",
+   "tags": [],
+   "title": "CGTN, 중국이 G20에서 제시한 에너지 풍요를 함께 누리는 세계 비전 조명",
+   "desc": "[지디넷코리아]시진핑 중국 국가주석이 G20 정상회의에서 제시한 에너지 풍요를 함께 누리는 세계에 대한 비전을 조명하는 기사를 CGTN이 게재했다. 이 기사에는 중국의 청정에너지 개발과 국제 협력이 어떻게 전 세계…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261217141012"
+  },
+  {
+   "id": "b003c9671f9e",
+   "cat": "IT",
+   "tags": [],
+   "title": "견고한 접착과 정밀 탈착을 동시에…테사와 트럼프, 전기차 배터리 위해 접착과 레이저 기술 결합",
+   "desc": "[지디넷코리아] 기술 협력: 테사와 트럼프가 소재, 공정, 레이저, 시스템 분야에서 전문 역량 결합에 나섰다. 배터리 셀에 집중: 양사는 셀 제조사와 공급업체, OEM을 대상으로 배터리 생산 공정에서 접착 및 온디맨…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261217141002"
+  },
   {
    "id": "be5fde3a2a0e",
    "cat": "공시",
@@ -91,6 +241,26 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSa3FtLXF5ek90Ul8xVkQ3czdvQnB2bUdSaDZhdGtnNVpuN0M5TzZ6UW9QellKaW4wR2ZRRktiYkF0UXNnMi1DcE51WG9wdDA0Yzd2NWMweFo5UlnSAWBBVV95cUxNbFhQdmhBRFhDWWRTLV9PbXA3UnRUUm1HVklvMi1kcHBXTVZVbm9YdU1WZFJZcmNQMERCUlBDM2pMVUJwN2gxaUI2TDFpYzh4X2tkZjZvT05zLWlwNW5oZjM?oc=5"
   },
   {
+   "id": "2381b043ae70",
+   "cat": "IT",
+   "tags": [],
+   "title": "[이달의 베스트 보고서]셀트리온, 리브스메드, 덴티움, 인바디",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 13:56",
+   "url": "https://www.hankyung.com/article/202611308828i"
+  },
+  {
+   "id": "6a9981dc0264",
+   "cat": "IT",
+   "tags": [],
+   "title": "[핫 컴퍼니]올릭스 \"간에서 지방·눈·뇌로 넓어지는 RNA 치료제 영토\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 13:54",
+   "url": "https://www.hankyung.com/article/202611308806i"
+  },
+  {
    "id": "b181925a83bb",
    "cat": "IT",
    "tags": [],
@@ -163,6 +333,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 13:49",
    "url": "https://zdnet.co.kr/view/?no=20261217134913"
+  },
+  {
+   "id": "30b126375a20",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버·쿠팡도 '화들짝'…28세 의대 중퇴생이 만든 앱 '대박' [손안의 패권전쟁④]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 13:49",
+   "url": "https://www.hankyung.com/article/202612174979g"
   },
   {
    "id": "30115213570a",
