@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 10722,
+ "count": 10732,
  "items": [
+  {
+   "id": "9ce9a74b125d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美하원, 트럼프 취임식 최대 기부업체 관세특혜 조사 추진 - 연합뉴스",
+   "desc": "美하원, 트럼프 취임식 최대 기부업체 관세특혜 조사 추진 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 15:22",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tR2RJWUxzWS1fdFUwRW5WX0swVDBDbm0zQnVEQjdaSkFvelA4dFVsQ1RDS2FRdFpfbWZUVXM5NzhBanVfX2Etd2JCaFlUTnN3UUczSkxXYThEaTDSAWBBVV95cUxOVFJOeXVIWEY5RGh3Z3NNazl1a3VwX0VteXduUTEwQkMwLW5LT1B3NWFxcmZQb2l0R3hxVDAwVWdZdHU2V2hQX1gwR2tvbmJnallZR0J4QWVZT0ZfMUk2Qzk?oc=5"
+  },
+  {
+   "id": "dd84271990ab",
+   "cat": "업무",
+   "tags": [],
+   "title": "코아시아세미, 'AI-네이티브' 설계전략 가동… 투트랙으로 생산성 40%↑",
+   "desc": "[지디넷코리아]반도체 디자인하우스 코아시아세미가 글로벌 설계 노하우를 인공지능(AI)으로 구현한 'AI-네이티브' 설계 전략을 본격 가동한다. 프론트엔드와 백엔드에 맞춘 투트랙 전략으로 중장기 전체 설계 생산성을 4…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 15:17",
+   "url": "https://zdnet.co.kr/view/?no=20261217145152"
+  },
   {
    "id": "bc296d5bfca9",
    "cat": "공시",
@@ -13,6 +35,26 @@
    "src": "DART 공시",
    "date": "2026-12-17 15:13",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000343"
+  },
+  {
+   "id": "d104b22a6626",
+   "cat": "IT",
+   "tags": [],
+   "title": "LGU+, 집 안 어디서나 보는 27인치 이동형 IPTV 출시",
+   "desc": "[지디넷코리아]LG유플러스는 집 안에서 이동하며 IPTV를 시청할 수 있는 이동형 TV U+tv 스탠드를 출시했다고 17일 밝혔다.U+tv 스탠드는 거실뿐 아니라 침실과 주방 등 집 안 어디서나 U+tv 실시간 방송…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 15:13",
+   "url": "https://zdnet.co.kr/view/?no=20261217095308"
+  },
+  {
+   "id": "3d72ccf9ee17",
+   "cat": "IT",
+   "tags": [],
+   "title": "라인게임즈, 협동 SF 호러 신작 'CODE EXIT' 비버롹스 2026 출품",
+   "desc": "[지디넷코리아]라인게임즈가 협동 SF 호러 신작의 최신 시연 빌드를 공개한다. 지난달 지스타에서 수집한 이용자 피드백을 반영했으며 정식 출시 전까지 국내외 게임 행사를 통해 게임성을 보완할 계획이다.라인게임즈(대표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 15:12",
+   "url": "https://zdnet.co.kr/view/?no=20261217121840"
   },
   {
    "id": "610e715a0d33",
@@ -51,6 +93,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800383"
   },
   {
+   "id": "c74e3ae96033",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, 차세대 HBM 'STCO' 플랫폼 공개…AI 서비스별 최적 메모리 제시",
+   "desc": "[지디넷코리아]SK하이닉스가 글로벌 연구진과 함께 차세대 고대역폭메모리(HBM) 물리적 특성과 인공지능(AI) 서버 성능 간 연관성을 분석하는 통합 플랫폼을 선보였다.SK하이닉스는 15일(현지시간) 미국 샌프란시스코…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 15:11",
+   "url": "https://zdnet.co.kr/view/?no=20261217144651"
+  },
+  {
    "id": "9e1ee77b55a0",
    "cat": "공시",
    "tags": [
@@ -85,6 +137,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800378"
   },
   {
+   "id": "f7f9c0a22c1b",
+   "cat": "IT",
+   "tags": [],
+   "title": "KAI, KF-21 개발비 최종 확정…10년 6개월 투입 비용 검증",
+   "desc": "[지디넷코리아]한국형 초음속 전투기 KF-21 체계개발에 10년 6개월간 투입된 실제 비용이 최종 확정됐다.한국항공우주산업(KAI)은 KF-21 체계개발사업 원가정산을 완료했다고 17일 밝혔다. 지난 7월 29일 체…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 15:07",
+   "url": "https://zdnet.co.kr/view/?no=20261217150759"
+  },
+  {
    "id": "bdac7e31fe9a",
    "cat": "국제",
    "tags": [],
@@ -93,6 +155,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-17 15:06",
    "url": "https://www.hankyung.com/article/202612175690i"
+  },
+  {
+   "id": "43ff38c4e992",
+   "cat": "IT",
+   "tags": [],
+   "title": "시놀로지 \"AI 시대 데이터 보호 핵심은 백업\"",
+   "desc": "[지디넷코리아]\"시놀로지는 올해 한국시장에서 전년 대비 30% 넘는 성장을 거뒀다. 영상보안 사업 매출도 4배 늘었고 관련 프로젝트도 2.5배 늘어났다. 이런 성장 흐름이 새해에도 이어질 것으로 전망한다.\"17일 오…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 15:05",
+   "url": "https://zdnet.co.kr/view/?no=20261217145738"
   },
   {
    "id": "783886435521",
@@ -117,6 +189,26 @@
    "src": "DART 공시",
    "date": "2026-12-17 15:04",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900379"
+  },
+  {
+   "id": "03649aeb7d7b",
+   "cat": "IT",
+   "tags": [],
+   "title": "HD현대, 필리핀 조선소 첫 결실…2030년 연 10척 건조 목표",
+   "desc": "[지디넷코리아]HD현대가 베트남에 이어 두 번째 해외 생산기지인 필리핀 조선소에서 첫 선박 건조를 마쳤다. 2030년까지 두 해외 거점의 연간 생산능력을 총 33척으로 끌어올려 일반 상선 시장 공략을 확대한다는 전략…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 15:03",
+   "url": "https://zdnet.co.kr/view/?no=20261217150313"
+  },
+  {
+   "id": "9e12fc07d29c",
+   "cat": "IT",
+   "tags": [],
+   "title": "크래프톤 '배틀그라운드모바일', 19일 학교대항전 치킨 교전 결선 개최",
+   "desc": "[지디넷코리아]크래프톤이 전국 학생들을 대상으로 진행한 배틀그라운드 모바일 학교대항전의 최종 우승팀을 가린다. 우승팀에는 장학금을 지급하고 소속 학교에는 치킨트럭을 지원한다.크래프톤(대표 김창한)은 '배틀그라운드 모…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-17 15:01",
+   "url": "https://zdnet.co.kr/view/?no=20261217121744"
   },
   {
    "id": "6176bd464367",
@@ -865,6 +957,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-17 13:49",
    "url": "https://www.hankyung.com/article/202612174979g"
+  },
+  {
+   "id": "62ed3f0673bb",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“中 때리더니 韓까지”… 브라질, 한국산 냉연 반덤핑 조사 - 매일경제",
+   "desc": "“中 때리더니 韓까지”… 브라질, 한국산 냉연 반덤핑 조사 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 13:49",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCNzBubmp6eHlkVzhCcEFrV2phSDlmemhjYVA2a05SMmQxQ081TUJIOFo4UkdKMHhnWllVTUltNmQ1OXJQRERlc1Rxd2ZHMWloYVlUNUVR?oc=5"
   },
   {
    "id": "30115213570a",
