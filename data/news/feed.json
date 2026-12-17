@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 23:30",
+ "updated": "2026-12-18 00:00",
  "count": 4000,
  "items": [
   {
@@ -13,6 +13,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217232514"
   },
   {
+   "id": "d1b9dba3a69a",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 이어 유럽도 금리 인상…내년 물가 전망 대폭 상향",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 23:24",
+   "url": "https://www.hankyung.com/article/202612177515i"
+  },
+  {
    "id": "d14c62479d85",
    "cat": "업무",
    "tags": [
@@ -23,6 +33,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 23:18",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZUUI4NkprTU1sbzg2eFlUX0FSQWF2XzJuMGZBbE9YODljdXpCSzdLaHdBMm9wRzlEVExLUDU2a3dkZ2JsYXpiSUxfSHRLN1R0clB2S0hRTE5vWlBPMU0wTUp4UmdZT2piTGlwblBJM3lmQQ?oc=5"
+  },
+  {
+   "id": "b03a095ad4d9",
+   "cat": "경제",
+   "tags": [],
+   "title": "美이어 유럽도 금리인상…영란은행은 '깜짝 동결'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 23:13",
+   "url": "https://www.hankyung.com/article/202612177508i"
   },
   {
    "id": "9493aacf413c",
@@ -388,7 +408,7 @@
    "id": "e7aa11788d0f",
    "cat": "IT",
    "tags": [],
-   "title": "\"하지 말라면 하지 마\"…카톡 업데이트했더니 또 무슨 일이 [이슈+]",
+   "title": "\"하지 말라면 하지 마\"…카톡 업데이트했다가 또 '부글부글' [이슈+]",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-17 20:40",
@@ -42586,28 +42606,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-12 10:42",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JeG5MaVJfal9aZ2N3RXhEZnR3cG0zQ3VlUzZpdzhYQ09pWXJBdzBKWTNkc2l6a1JNMU5PSi1BNkhvRDVPWFVqTzZzam1HRTJtRmJ1djdfQjBCX3ZaaUFSQWJ5aGZ1N3ZFa1RHdU56RHXSAXRBVV95cUxNZTNfR1gzS05qd0VYSi1iS3VieTZuMkpqUW1RMGdqZHVaRG90bGh0VUdkT1o2MkZ6eXJxTHlYWkFKRW0zdGdCeW5jQUtQMmJzcDU5Z1VpaC1YQWxDVDNRa09rc1VzeS1oeUR6cGhvSW5UelZqVg?oc=5"
-  },
-  {
-   "id": "855856fd7d09",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 양자컴퓨팅·첨단 반도체 수출통제 강화…국가안보 이유 - 데일리안",
-   "desc": "美, 양자컴퓨팅·첨단 반도체 수출통제 강화…국가안보 이유 데일리안",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 10:36",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZW1jVi0wNENGTUgzamROU2FBemFLVjhMZGYyZ3k3YUwyMXVxOUphVHpWOXpwMWtCV1UxN2hBN19VbkVmQ0tRZjVSQXdEZDZRX3B3TWxMbVVFWERjeHNtRFBGUnBOVGdKUHpnY24tNUNydWllbG5uaWlWTllSc0djWTlNejI3NlJSTU91NEFoYlJZWDZJN0dpVWwxRjRzb25GMW91dFRzblNCaHlBUjZHXzNVdHQ5Y01IVHhzQ2NfLTZ5SGJua21oVU5FbTVkTjRWdDJ3dGVjcnhlTnVVN2QteWdGeU1XTS0tRVpnMXIxLUdhY08zQnM3aExmcXpxWVp3VXhIZ2s4emNNYjQzTHROeWZ2WWRrWHZSLTBLbGw5TFV3UDA?oc=5"
-  },
-  {
-   "id": "e5ed3ff73cdb",
-   "cat": "IT",
-   "tags": [],
-   "title": "GSMA, 금융사기 막아낼 AI 기업에 상금 걸었다",
-   "desc": "[지디넷코리아]세계이동통신사업자연합회(GSMA)가 금융사기를 탐지하고 현지 언어로 맞춤형 금융 상담을 제공하는 AI 기업에 최대 4억3000만원을 지원한다. 모바일 금융이 확산한 아프리카와 아시아에서 금융 취약계층의…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-12 10:34",
-   "url": "https://zdnet.co.kr/view/?no=20261212103434"
   }
  ]
 }
