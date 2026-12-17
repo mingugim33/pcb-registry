@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 10648,
+ "count": 10655,
  "items": [
+  {
+   "id": "be5fde3a2a0e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)금호전기 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 14:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800302"
+  },
+  {
+   "id": "62966d46c28e",
+   "cat": "경제",
+   "tags": [],
+   "title": "HL그룹, CES 2027 참가…로봇·드론 신기술 공개",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 14:04",
+   "url": "https://www.hankyung.com/article/202612176314i"
+  },
   {
    "id": "702902fe5bd2",
    "cat": "IT",
@@ -11,6 +33,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 14:00",
    "url": "https://zdnet.co.kr/view/?no=20261217121103"
+  },
+  {
+   "id": "4e4e74d5a0f5",
+   "cat": "일반",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[경남창원 AX 대표 선도공장] 삼현, AI로 '가성불량' 잡고 공정 안정성 ↑…휴머노이드 양산 날개",
+   "desc": "대한민국 제조업 중심지 창원국가산업단지가 제조 특화 인공지능(AI) 모델을 현장 전반에 접목하고 AI 전환(AX)을 선도하는 실증산단으로 거듭난다. 모션컨트롤 전문기업 삼현은 산업통상부가 주관하고 경남테크노파크가 추…",
+   "src": "전자신문",
+   "date": "2026-12-17 14:00",
+   "url": "https://www.etnews.com/20261216000295"
+  },
+  {
+   "id": "59b4b93d6829",
+   "cat": "업무",
+   "tags": [],
+   "title": "애플, 마이크론과 85억달러 협력…미국산 D램 조달",
+   "desc": "자체 개발 5G 모뎀용 LPDDR5X, 2028년부터 공급 마이크론, 버지니아 공장에 10억달러 이상 추가 투자애플과 마이크론이 85억달러(약 11조5000억원) 규모의 미국산 메모리 반도체 공급 계약을 발표했다.…",
+   "src": "디일렉",
+   "date": "2026-12-17 13:58",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66968"
   },
   {
    "id": "7c384375d68b",
@@ -23,6 +67,28 @@
    "src": "DART 공시",
    "date": "2026-12-17 13:57",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900271"
+  },
+  {
+   "id": "e82ff8601bd5",
+   "cat": "경제",
+   "tags": [],
+   "title": "신세계 강남점, 국내 첫 매출 4조원…英 해러즈 어깨 나란히",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 13:57",
+   "url": "https://www.hankyung.com/article/202612176270g"
+  },
+  {
+   "id": "dbf974402c2d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코트라, 미국 상호관세 환급 지원체계 구축 토론회 - 연합뉴스",
+   "desc": "코트라, 미국 상호관세 환급 지원체계 구축 토론회 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 13:57",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSa3FtLXF5ek90Ul8xVkQ3czdvQnB2bUdSaDZhdGtnNVpuN0M5TzZ6UW9QellKaW4wR2ZRRktiYkF0UXNnMi1DcE51WG9wdDA0Yzd2NWMweFo5UlnSAWBBVV95cUxNbFhQdmhBRFhDWWRTLV9PbXA3UnRUUm1HVklvMi1kcHBXTVZVbm9YdU1WZFJZcmNQMERCUlBDM2pMVUJwN2gxaUI2TDFpYzh4X2tkZjZvT05zLWlwNW5oZjM?oc=5"
   },
   {
    "id": "b181925a83bb",
@@ -55,6 +121,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 13:51",
    "url": "https://zdnet.co.kr/view/?no=20261217135135"
+  },
+  {
+   "id": "fcc2ad50e4dc",
+   "cat": "일반",
+   "tags": [],
+   "title": "우주청 “2035년 발사 횟수 10배 늘리고 비용은 10%로 절감”",
+   "desc": "정부가 현재 연 1~2회에 불과한 국내 우주 발사 횟수를 2035년까지 20회 이상으로 확대하고, 발사 비용은 현재의 10분의 1 수준으로 줄인다. 이를 위해 발사체 다양화, 재사용 기술 확보, 발사 인프라 확충 전…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:51",
+   "url": "https://www.etnews.com/20261217000293"
   },
   {
    "id": "4300800b3f64",

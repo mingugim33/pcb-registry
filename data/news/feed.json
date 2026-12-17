@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-17 14:00",
+ "updated": "2026-12-17 14:15",
  "count": 4000,
  "items": [
+  {
+   "id": "be5fde3a2a0e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)금호전기 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 14:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800302"
+  },
+  {
+   "id": "62966d46c28e",
+   "cat": "경제",
+   "tags": [],
+   "title": "HL그룹, CES 2027 참가…로봇·드론 신기술 공개",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 14:04",
+   "url": "https://www.hankyung.com/article/202612176314i"
+  },
   {
    "id": "702902fe5bd2",
    "cat": "IT",
@@ -11,6 +33,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 14:00",
    "url": "https://zdnet.co.kr/view/?no=20261217121103"
+  },
+  {
+   "id": "4e4e74d5a0f5",
+   "cat": "일반",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[경남창원 AX 대표 선도공장] 삼현, AI로 '가성불량' 잡고 공정 안정성 ↑…휴머노이드 양산 날개",
+   "desc": "대한민국 제조업 중심지 창원국가산업단지가 제조 특화 인공지능(AI) 모델을 현장 전반에 접목하고 AI 전환(AX)을 선도하는 실증산단으로 거듭난다. 모션컨트롤 전문기업 삼현은 산업통상부가 주관하고 경남테크노파크가 추…",
+   "src": "전자신문",
+   "date": "2026-12-17 14:00",
+   "url": "https://www.etnews.com/20261216000295"
+  },
+  {
+   "id": "59b4b93d6829",
+   "cat": "업무",
+   "tags": [],
+   "title": "애플, 마이크론과 85억달러 협력…미국산 D램 조달",
+   "desc": "자체 개발 5G 모뎀용 LPDDR5X, 2028년부터 공급 마이크론, 버지니아 공장에 10억달러 이상 추가 투자애플과 마이크론이 85억달러(약 11조5000억원) 규모의 미국산 메모리 반도체 공급 계약을 발표했다.…",
+   "src": "디일렉",
+   "date": "2026-12-17 13:58",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66968"
   },
   {
    "id": "7c384375d68b",
@@ -23,6 +67,28 @@
    "src": "DART 공시",
    "date": "2026-12-17 13:57",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900271"
+  },
+  {
+   "id": "e82ff8601bd5",
+   "cat": "경제",
+   "tags": [],
+   "title": "신세계 강남점, 국내 첫 매출 4조원…英 해러즈 어깨 나란히",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 13:57",
+   "url": "https://www.hankyung.com/article/202612176270g"
+  },
+  {
+   "id": "dbf974402c2d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코트라, 미국 상호관세 환급 지원체계 구축 토론회 - 연합뉴스",
+   "desc": "코트라, 미국 상호관세 환급 지원체계 구축 토론회 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 13:57",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSa3FtLXF5ek90Ul8xVkQ3czdvQnB2bUdSaDZhdGtnNVpuN0M5TzZ6UW9QellKaW4wR2ZRRktiYkF0UXNnMi1DcE51WG9wdDA0Yzd2NWMweFo5UlnSAWBBVV95cUxNbFhQdmhBRFhDWWRTLV9PbXA3UnRUUm1HVklvMi1kcHBXTVZVbm9YdU1WZFJZcmNQMERCUlBDM2pMVUJwN2gxaUI2TDFpYzh4X2tkZjZvT05zLWlwNW5oZjM?oc=5"
   },
   {
    "id": "b181925a83bb",
@@ -55,6 +121,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 13:51",
    "url": "https://zdnet.co.kr/view/?no=20261217135135"
+  },
+  {
+   "id": "fcc2ad50e4dc",
+   "cat": "일반",
+   "tags": [],
+   "title": "우주청 “2035년 발사 횟수 10배 늘리고 비용은 10%로 절감”",
+   "desc": "정부가 현재 연 1~2회에 불과한 국내 우주 발사 횟수를 2035년까지 20회 이상으로 확대하고, 발사 비용은 현재의 10분의 1 수준으로 줄인다. 이를 위해 발사체 다양화, 재사용 기술 확보, 발사 인프라 확충 전…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:51",
+   "url": "https://www.etnews.com/20261217000293"
   },
   {
    "id": "4300800b3f64",
@@ -2529,7 +2605,7 @@
    "id": "f066652c3892",
    "cat": "경제",
    "tags": [],
-   "title": "'이 정도면 사람 아니야?'…현대차 로봇의 놀라운 진화 [영상]",
+   "title": "'이 정도면 사람 아니야?'…현대차 아틀라스의 놀라운 진화 [영상]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 09:43",
@@ -3080,11 +3156,9 @@
   {
    "id": "0b81ee7d7a54",
    "cat": "일반",
-   "tags": [
-    "통상·관세"
-   ],
+   "tags": [],
    "title": "한국세라믹기술원, 국산 표준물질로 K-배터리 품질 경쟁력 높인다",
-   "desc": "한국세라믹기술원(KICET·원장 윤종석)이 산업통상부 국가기술표준원 지원을 받아 리튬인산철(LFP) 배터리용 양극재 인증표준물질을 개발했다. 세계 최초로 LFP 양극재 성분 분석의 기준이 되는 물질을 확보하면서 국내…",
+   "desc": "최근 리튬인산철(LFP) 배터리의 중요성이 커지고 있다. 가격 경쟁력과 안전성이 뛰어나 전기차와 에너지저장장치(ESS) 분야에서 활용이 빠르게 늘고 있기 때문이다. 이에 국내 소재·배터리 기업들도 LFP 배터리 시장…",
    "src": "전자신문",
    "date": "2026-12-17 09:05",
    "url": "https://www.etnews.com/20261216000275"
@@ -42673,80 +42747,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 14:27",
    "url": "https://zdnet.co.kr/view/?no=20261211142501"
-  },
-  {
-   "id": "b50d1a087b80",
-   "cat": "IT",
-   "tags": [],
-   "title": "한국IT서비스산업협회, 국내 IT서비스 기업 268곳 담은 편람 발간",
-   "desc": "[지디넷코리아]한국IT서비스산업협회(대표 신장호)는 국내 IT서비스 기업 268곳의 주요 서비스와 프로젝트 수행 실적을 담은 '2025년도 IT서비스기업 편람'을 발간했다고 밝혔다.협회는 국내 IT서비스 기업이 어떤…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 14:24",
-   "url": "https://zdnet.co.kr/view/?no=20261211142455"
-  },
-  {
-   "id": "0b75ec1d282c",
-   "cat": "IT",
-   "tags": [],
-   "title": "강유정 문체부 장관 후보자, 교통법규 위반부터 후원금 논란에 \"막론하고 송구\"",
-   "desc": "[지디넷코리아]강유정 문화체육관광부 장관 후보자가 인사청문회에서 각종 신상 논란을 둘러싸고 여야 의원들의 질타를 받았다. 야당이 강 후보자의 준법 의식과 도덕성을 집중적으로 문제 삼은 가운데 여당에서도 고위공직자로서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 14:20",
-   "url": "https://zdnet.co.kr/view/?no=20261211141552"
-  },
-  {
-   "id": "58ffed40b89f",
-   "cat": "사회",
-   "tags": [],
-   "title": "저커버그는 넷째 얻는데…불륜·이혼에 재산 넘긴 실리콘밸리 거물들",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 14:20",
-   "url": "https://www.hankyung.com/article/2026121143867"
-  },
-  {
-   "id": "ca6f52de21f5",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아, 중국 수출통제 위반 조사로 재무 리스크 확대 - Traders Union",
-   "desc": "엔비디아, 중국 수출통제 위반 조사로 재무 리스크 확대 Traders Union",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 14:19",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXFHZGhHak5zTjd2ZThmRG5FYzBiZG40bmppTjRoNXZWdlpRVkxrTkNON1Q2bm1iMDFpZEd1Yk1GV3lERl9yUGprcWxjSjY5VXNqU3VieHBUQVZsd0tzM1phVDE0a3pyaVBaRm40N3lWTXQ3dUJveThtdnF5QU1vRkFjS3lhV1JVS19YMVRicTVUaUJSWWJKODRwU0dvU08xdGsxN244S203UlN2SXJfQzhYRQ?oc=5"
-  },
-  {
-   "id": "730efe78ccf1",
-   "cat": "업무",
-   "tags": [],
-   "title": "'차남' 이규민, '장녀' 이민경 승진...원익그룹 임원 인사 단행",
-   "desc": "이용한 원익그룹 회장의 차남인 이규민 원익IPS 전무가 부사장으로 승진했다. 장녀인 이민경 원익H&X 상무는 전무로 올라섰다. 지난해에 이어 올해도 오너 2세의 승진 인사가 이뤄진 것이다. 장남인 이규엽 원익큐엔씨(…",
-   "src": "디일렉",
-   "date": "2026-12-11 14:18",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66713"
-  },
-  {
-   "id": "b569449b4ec5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)제일엠앤에스 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-11 14:18",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000281"
-  },
-  {
-   "id": "8038710ff4ec",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"반도체 하락에 3배 베팅\"…초고수 서학개미의 선택은",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-11 14:17",
-   "url": "https://www.hankyung.com/article/202612114384i"
   }
  ]
 }
