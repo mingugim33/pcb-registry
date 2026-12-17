@@ -1,7 +1,76 @@
 {
  "month": "2026-12",
- "count": 10620,
+ "count": 10636,
  "items": [
+  {
+   "id": "20e5f47292e4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)세보엠이씨 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 13:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900258"
+  },
+  {
+   "id": "d71aad007a21",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)지투지바이오 - 투자판단관련주요경영사항 (장기지속형 치매치료제(donepezil)GB5001의 유럽 라이선스 계약체결)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 13:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900259"
+  },
+  {
+   "id": "bfcb728edd06",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[중국 특징주] BYD, 중국 전기차에 영국 관세 인상 가능성 경고 - 뉴스핌",
+   "desc": "[중국 특징주] BYD, 중국 전기차에 영국 관세 인상 가능성 경고 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 13:38",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ITUI4V0xwZ2Y4MnJrejg3aTlURzBwZ3FBSGdMcXRiMmFJVzB1MzQ2YXl5c2ZWbGlGNFZONjNSMkpsR0JrWjY3em5MTGNxMkpNVFd0MnBOMUx6QVBW?oc=5"
+  },
+  {
+   "id": "90f0bb15f3e1",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "2030 월드컵도 48개국 체재…亞티켓 8+1장 유지",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-17 13:36",
+   "url": "https://www.hankyung.com/article/202612176235i"
+  },
+  {
+   "id": "cf1e8578bca9",
+   "cat": "업무",
+   "tags": [],
+   "title": "엣지에이아이, 뉴로모픽 반도체 설계 완료…2028년 양산 목표",
+   "desc": "국내 인공지능(AI) 반도체 설계업체 엣지에이아이가 인간의 뇌 신경망을 모방한 뉴로모픽 반도체 설계를 마쳤다. 수도계량기 원격 검침 시장을 겨냥한 초저전력 반도체다.17일 엣지에이아이에 따르면 이 회사는 지난달 대만…",
+   "src": "디일렉",
+   "date": "2026-12-17 13:34",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66973"
+  },
+  {
+   "id": "4f0506316baf",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "산업장관, 미국 상무장관에 \"관세, 기존 합의 수준 존중돼야\" - 연합뉴스TV",
+   "desc": "산업장관, 미국 상무장관에 \"관세, 기존 합의 수준 존중돼야\" 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 13:30",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45TzhZN3g1T2tFbWVtTE5PX1E4V3BZMy1TczQ2ZUtscHAwalczWEV2cXlTM3RYS0NEbVlQdkhsdklDUHpYY2FpS1M3cnpyVURxVjE0QkpFV0N2T3dOUlpCemJKaU1JUU0?oc=5"
+  },
   {
    "id": "f6a596026e65",
    "cat": "IT",
@@ -35,6 +104,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217120456"
   },
   {
+   "id": "324387294f44",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] SC제일은행 \"인터넷뱅킹 부가서비스에서 고객 236명 정보유출\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 13:24",
+   "url": "https://www.hankyung.com/article/2026121762207"
+  },
+  {
    "id": "b01c03503718",
    "cat": "사회",
    "tags": [],
@@ -43,6 +122,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-17 13:23",
    "url": "https://www.hankyung.com/article/2026121761697"
+  },
+  {
+   "id": "bf33b50bda52",
+   "cat": "일반",
+   "tags": [],
+   "title": "은행권, 점포 '디지털 리모델링' 경쟁 심화…영업점 IT 투자 확대",
+   "desc": "은행권이 점포를 줄이는 대신 기존 영업점을 '디지털 리모델링'하고 있다. 점포 폐쇄 관련 규제가 강화되고 내년부터 개점 시간마저 늦춰지면서 화상상담 창구와 셀프 기기, 전산 인프라를 확충해 점포당 업무 범위와 서비스…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:23",
+   "url": "https://www.etnews.com/20261217000275"
   },
   {
    "id": "a70d06386b57",
@@ -55,6 +144,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261217132249"
   },
   {
+   "id": "0ca89051de39",
+   "cat": "일반",
+   "tags": [],
+   "title": "나경원·김기현 등 국힘 의원 4명, 尹 체포 방해 혐의 첫 재판서 부인",
+   "desc": "윤석열 전 대통령에 대한 체포영장 집행을 방해한 혐의로 재판에 넘겨진 국민의힘 의원 4명이 첫 재판에서 혐의를 전면 부인했다. 나경원·김기현·윤상현·권영진 국민의힘 의원은 17일 서울중앙지법 형사합의35부(백대현 부…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:21",
+   "url": "https://www.etnews.com/20261217000272"
+  },
+  {
    "id": "23fc71fd2886",
    "cat": "IT",
    "tags": [],
@@ -65,6 +164,38 @@
    "url": "https://zdnet.co.kr/view/?no=20261217112427"
   },
   {
+   "id": "c7fa998f98a5",
+   "cat": "업무",
+   "tags": [],
+   "title": "어린이집서 '9㎏ 라쿤' 공격에 '생후 4개월 美 아기' 사망",
+   "desc": "미국 플로리다주의 한 가정형 어린이집에서 생후 4개월 된 여자아이가 반려동물로 기르던 라쿤(미국너구리)의 공격을 받아 숨지는 사건이 발생했다. 해당 어린이집을 운영하던 부부는 아동 과실치사 및 방임 등의 혐의로 경찰…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:20",
+   "url": "https://www.etnews.com/20261216000373"
+  },
+  {
+   "id": "9804a63cf8b9",
+   "cat": "일반",
+   "tags": [],
+   "title": "“생후 27일 아기를 영하 5도에 노출”…명문대 진학 내건 中 '찬 공기 목욕' 훈련?",
+   "desc": "중국의 한 유아교육기관이 영유아를 영하의 날씨에 얇은 옷차림으로 장시간 노출하는 이른바 '찬 공기 목욕' 훈련을 실시해 논란이 확산하고 있다. 해당 기관은 이 훈련이 아이들의 체력을 키우고 명문대 진학에도 도움이 된…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:20",
+   "url": "https://www.etnews.com/20261216000328"
+  },
+  {
+   "id": "8df5367ced6a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관, 美 러트닉 만나 “기존 합의한 관세 수준 존중 돼야” - 브릿지경제",
+   "desc": "김정관, 美 러트닉 만나 “기존 합의한 관세 수준 존중 돼야” 브릿지경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 13:18",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BNU9qWUM3MXBHMjh5SFNmQ0V4dFpYZFpsS0NxemF2bmpBTWRkMTJ4RjM2RERtVk1fU1pPUm1QaGt5elFvdmZFWU16ZnNkRDBFOVdfQWJXTURPZw?oc=5"
+  },
+  {
    "id": "2cf5774b4f36",
    "cat": "IT",
    "tags": [],
@@ -73,6 +204,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 13:17",
    "url": "https://zdnet.co.kr/view/?no=20261217091729"
+  },
+  {
+   "id": "3072cfd11ee2",
+   "cat": "일반",
+   "tags": [],
+   "title": "중국차 시승하다 눈물 흘린 독일 전문가…“독일차는 끝났구나, 베낄 것이 없다”",
+   "desc": "중국산 고급 스포츠유틸리티차량(SUV)을 시승하던 독일 자동차 전문가가 눈물을 흘렸다. 중국 자동차의 기술력이 자국 업체들을 위협할 수준으로 올라섰다는 평가와 함께, 경쟁에서 밀려 공장 폐쇄와 대규모 감원을 앞둔 독…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:17",
+   "url": "https://www.etnews.com/20261217000268"
   },
   {
    "id": "f25930695e5d",
@@ -95,6 +236,26 @@
    "src": "DART 공시",
    "date": "2026-12-17 13:16",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800237"
+  },
+  {
+   "id": "b314b0cc96b1",
+   "cat": "일반",
+   "tags": [],
+   "title": "국힘, 헌재 앞 현장 최고위…“曺 보복 탄핵 즉시 기각해야”",
+   "desc": "국민의힘이 17일 헌법재판소 앞에서 현장 최고위원회의를 열고 조희대 대법원장 탄핵심판의 신속한 기각을 촉구했다. 더불어민주당이 제시한 탄핵소추 사유를 반박하는 대국민 보고서와 탄핵 기각을 촉구하는 친전도 헌재에 전달…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:14",
+   "url": "https://www.etnews.com/20261217000266"
+  },
+  {
+   "id": "64479ff6c7aa",
+   "cat": "일반",
+   "tags": [],
+   "title": "통합 대한항공, 새날개 달았다…“글로벌 톱10 메가 캐리어 비상”",
+   "desc": "'통합 대한항공'으로 17일 출범했다. 국내 1·2위 대한항공과 아시아나항공 결합으로 올해 매출은 27조원으로 확대된다. 여객기 규모를 232대로 늘린 만큼 글로벌 10위권 '초대형 항공사'(메가 캐리어)로서 위상을…",
+   "src": "전자신문",
+   "date": "2026-12-17 13:12",
+   "url": "https://www.etnews.com/20261217000264"
   },
   {
    "id": "75a131df2b4d",
@@ -309,6 +470,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 12:12",
    "url": "https://zdnet.co.kr/view/?no=20261217121014"
+  },
+  {
+   "id": "1ef6fef5a9a2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국과 콜롬비아가 관세 인하에 합의했다. - Vietnam.vn",
+   "desc": "미국과 콜롬비아가 관세 인하에 합의했다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 12:12",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPemQ1ZFlRZDMyNW55NEFIZU41T19yZVkzb256TmxJamhCNWswb1FKR29rdzFjRS1nN2FMLTQ4RnVzMDVCWWlLNFBsdVZ0V2NXSXpoaFdnaC1PYVBXbHlwdTVDUFE1ZmdvcWJrcE0xYW9pTmM3VkFkOXZFN3U4azU3cjhYYw?oc=5"
   },
   {
    "id": "173ac073f2be",
