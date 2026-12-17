@@ -1,7 +1,67 @@
 {
  "month": "2026-12",
- "count": 11069,
+ "count": 11081,
  "items": [
+  {
+   "id": "5e822c7cb0bb",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"딸 이름 팔아 3100만원 꿀꺽\"…장윤정 母 2심서도 징역형",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 20:36",
+   "url": "https://www.hankyung.com/article/2026121774437"
+  },
+  {
+   "id": "bdfce159ee7f",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG to unveil its brightest 45-inch 5K2K OLED gaming monitor at CES 2027, with a 1,700-nit tandem WOLED panel",
+   "desc": "LG Electronics will unveil its third-generation 45-inch 5K2K OLED gaming monitor, the UltraGear evo GX9 (45GX950C), at C…",
+   "src": "OLED-Info",
+   "date": "2026-12-17 20:35",
+   "url": "https://www.oled-info.com/lg-unveil-its-brightest-45-inch-5k2k-oled-gaming-monitor-ces-2027-1700-nit"
+  },
+  {
+   "id": "7699a9c92a68",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 고려대 학생총회 개의 인원 2000명 못채워…무산 가능성",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 20:33",
+   "url": "https://www.hankyung.com/article/2026121774467"
+  },
+  {
+   "id": "aa02cae7cd24",
+   "cat": "경제",
+   "tags": [],
+   "title": "KB자산운용 대표에 이현경 미래운용 부사장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 20:15",
+   "url": "https://www.hankyung.com/article/2026121774001"
+  },
+  {
+   "id": "f54498594c95",
+   "cat": "경제",
+   "tags": [],
+   "title": "美, 중국차 금지법 상원 통과…2042년까지 금지 후 연장 가능",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 20:14",
+   "url": "https://www.hankyung.com/article/202612177420i"
+  },
+  {
+   "id": "054262d4c413",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 겨울밤 수놓은 DDP 빛의 향연",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 20:09",
+   "url": "https://www.hankyung.com/article/2026121774111"
+  },
   {
    "id": "1a58eb554a2b",
    "cat": "업무",
@@ -11,6 +71,36 @@
    "src": "한국경제 국제",
    "date": "2026-12-17 20:05",
    "url": "https://www.hankyung.com/article/2026121774197"
+  },
+  {
+   "id": "6bee6bb305f5",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울시가 1426억 지원했더니…1조8000억 '놀라운 성과'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-17 20:02",
+   "url": "https://www.hankyung.com/article/202612176170g"
+  },
+  {
+   "id": "235caabd9176",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"임영웅 콘서트 간 내 사진 꾸며줘\"…60대까지 푹 빠졌다 [유지희의 ITMI]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 20:00",
+   "url": "https://www.hankyung.com/article/202612175854i"
+  },
+  {
+   "id": "44df5829ba6e",
+   "cat": "경제",
+   "tags": [],
+   "title": "'삼겹살 먹을 때 빠지면 섭섭한데'…겨울 밥상 물가 '비상' [프라이스&]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 20:00",
+   "url": "https://www.hankyung.com/article/202612176674i"
   },
   {
    "id": "88fc2cb9e5e4",
@@ -65,6 +155,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 19:43",
    "url": "https://zdnet.co.kr/view/?no=20261217170832"
+  },
+  {
+   "id": "3c748fd1d968",
+   "cat": "경제",
+   "tags": [],
+   "title": "한은 \"세종 이전에 최소 9600억…대외신인도 하락 우려\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 19:41",
+   "url": "https://www.hankyung.com/article/2026121774027"
+  },
+  {
+   "id": "53d87db806be",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"얼른 유료화돼서 원 없이 쓰고 싶다\"…50대도 반한 AI 비서 [현장+]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 19:30",
+   "url": "https://www.hankyung.com/article/202612176668H"
   },
   {
    "id": "6e74b0b2554c",
@@ -497,6 +607,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 18:07",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11Rm5jaFBtdWtyazF5YnBqTnFEUkhGdWdtZGxId1g0bkE1dkRZMUFULTdZYU1iS1ZReEtsd0ZZb3RiVVRDRjJOSWZzc29XZW51eVBZ0gFTQVVfeXFMTXVGbmNoUG11a3JrMXlicGpOcURSSEZ1Z21kbEh3WDRuQTV2RFkxQVQtN1lhTWJLVlF4S2x3RllvdGJVVENGMk5JZnNzb1dlbnV5UFk?oc=5"
+  },
+  {
+   "id": "ee46a511fcc0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "수출기업 “美 관세보다 中 경쟁 더 걱정” - 서울경제",
+   "desc": "수출기업 “美 관세보다 中 경쟁 더 걱정” 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 18:07",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hN2RqbV9HWDlDTVlKWFJZeDJOOE10dlVsemd5M25zMmIzOTFFNWt2Z2c4aHROejlpbEM2UHdxVEpWY0dlYW5pckhJaDV2alJ5RHfSAVNBVV95cUxNdUZuY2hQbXVrcmsxeWJwak5xRFJIRnVnbWRsSHdYNG5BNXZEWTFBVC03WWFNYktWUXhLbHdGWW90YlVUQ0YyTklmc3NvV2VudXlQWQ?oc=5"
   },
   {
    "id": "6e49181a0712",
