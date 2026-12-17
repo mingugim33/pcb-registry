@@ -1,7 +1,32 @@
 {
- "updated": "2026-12-18 08:00",
+ "updated": "2026-12-18 08:15",
  "count": 4000,
  "items": [
+  {
+   "id": "409059fb880b",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "엔비디아 주가 12% 급등…러트닉, 중국 반도체 수출 통제와 황 CEO 옹호 - 파이낸스투데이",
+   "desc": "엔비디아 주가 12% 급등…러트닉, 중국 반도체 수출 통제와 황 CEO 옹호 파이낸스투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 08:06",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZ2xqeXRpdTBpN3M3QjJZQXFDVnp1ZU4weGJmQ04zZkU3ZFpsWS10M3ptVld4a1BXN0N1U05wbUZvenRrWHpJRzhzajJLYVdiVlZES2ZLZDZaOHRyOTk5dTEyaXNYU2hXSldmYQ?oc=5"
+  },
+  {
+   "id": "a47c85a53f51",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "스위스 기업인들, 트럼프에 롤렉스·금괴 선물…관세 인하 로비 의혹 - 알파경제",
+   "desc": "스위스 기업인들, 트럼프에 롤렉스·금괴 선물…관세 인하 로비 의혹 알파경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 08:01",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JU3YwUFZ6RmxReFpmTW01MGpBcGM2TV9maW9TR2U1TXliSEdqbEctZ0xRQ09kQ3N1N2RCLW9kb09oYW9VTFk1Wmc4WXE3R2F2ZjczM0pqaEtINExoQ1ZhMUt0V3hNMkJDMTdPUUZ3?oc=5"
+  },
   {
    "id": "52ec72768561",
    "cat": "업무",
@@ -51,6 +76,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-18 07:41",
    "url": "https://www.hankyung.com/article/2026121876787"
+  },
+  {
+   "id": "ff187abdcebf",
+   "cat": "경제",
+   "tags": [],
+   "title": "호르무즈 위기 넘어 내년 공급 과잉 주시…원유시장, 지정학 충격 내성 키웠다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 07:34",
+   "url": "https://www.hankyung.com/article/202612187679i"
   },
   {
    "id": "1436ea83bfd4",
@@ -108,7 +143,7 @@
    "id": "0103349d51d3",
    "cat": "경제",
    "tags": [],
-   "title": "충격테스트까지 거쳐 완성…1500만개 넘게 팔린 '케이크' 정체 [씬메이커]",
+   "title": "\"만든 사람도 예약 실패\"…1500만개 팔린 '대박 케이크' 정체 [씬메이커]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-18 07:05",
@@ -269,9 +304,9 @@
   },
   {
    "id": "dccef454bf18",
-   "cat": "업무",
+   "cat": "경제",
    "tags": [],
-   "title": "\"임원 연봉동결\" 삼성, 13년만에 또 비상…'갤럭시 적자' 경고음 [테크로그]",
+   "title": "임원 600여명 연봉 인상 포기했는데…삼성의 '씁쓸한 현실' [테크로그]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-18 06:00",
@@ -316,6 +351,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-18 06:00",
    "url": "https://www.hankyung.com/article/2026121771621"
+  },
+  {
+   "id": "211e90c1a3d4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관 “기존 한미 관세합의 존중해야” - 세계일보",
+   "desc": "김정관 “기존 한미 관세합의 존중해야” 세계일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zWDFIR1VqSEFfa2x0YUd1a0c2RV9LYTQxTVhfcGM4RUFUOHB0OUd4Rll0MUNRS0FzbVdpa1JYTmwwNjlhSUgzQmo0SEhxTGVTR3ljVWNTcXU?oc=5"
   },
   {
    "id": "1954ac802a3f",
@@ -426,7 +473,7 @@
    "cat": "업무",
    "tags": [],
    "title": "필에너지, 이형노 대표 선임...각자대표 체제 전환",
-   "desc": "필에너지가 내년부터 각자대표 체제로 전환한다. 경영관리와 사업 부문을 분리해 경영 전문성을 높이고 배터리 장비 사업을 확대할 계획이다.필에너지는 17일 이사회를 열고 이형노 사업총괄 부사장을 사장으로 승진시키고 대표…",
+   "desc": "필에너지가 내년부터 각자대표 체제로 전환한다. 경영관리와 사업 부문을 분리해 경영 전문성을 높이고 배터리 장비 사업을 확대한다.필에너지는 17일 이사회를 열고 이형노 사업총괄 부사장을 사장으로 승진시키고 대표이사로…",
    "src": "디일렉",
    "date": "2026-12-18 01:49",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67006"
@@ -42557,46 +42604,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-12 19:20",
    "url": "https://www.hankyung.com/article/2026121259157"
-  },
-  {
-   "id": "6dba3e6cb6c5",
-   "cat": "일반",
-   "tags": [],
-   "title": "“입만 뻐끔거려 문자 보낸다”…삼성·아마존도 투자한 '무음 발화 헤드폰'",
-   "desc": "소리를 내지 않고 입만 움직여도 머릿속에서 떠올린 문장을 문자로 입력할 수 있는 헤드폰이 등장했다. 인공지능(AI)과 전파 감지 기술을 결합한 제품으로, 주변 사람에게 방해를 주지 않고 AI 챗봇이나 스마트기기와 소…",
-   "src": "전자신문",
-   "date": "2026-12-12 19:00",
-   "url": "https://www.etnews.com/20261211000284"
-  },
-  {
-   "id": "08feebe944a9",
-   "cat": "일반",
-   "tags": [],
-   "title": "키 205cm에 50kg 운반…세계 최장신 휴머노이드",
-   "desc": "키 2m가 넘고 50kg 이상의 물체를 운반할 수 있는 휴머노이드 로봇이 등장했습니다. 지난 7일(현지시간) 중국 청두 휴머노이드 로봇 혁신센터는 산업 현장에 특화된 로봇 '훙후 2호(Honghu-2)'를 공개했습니…",
-   "src": "전자신문",
-   "date": "2026-12-12 19:00",
-   "url": "https://www.etnews.com/20261210000494"
-  },
-  {
-   "id": "ff2d5dfb8427",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI에게 어디까지 자율성을 허용할 것인가",
-   "desc": "[지디넷코리아]1994년 2월, 미국 연방수사국(FBI)은 중앙정보국(CIA)에서 30년 넘게 근무한 앨드리치 에임스(Aldrich Ames)를 간첩 혐의로 체포했다. 미국 정보기관의 핵심 기밀에 접근할 수 있었던…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-12 18:10",
-   "url": "https://zdnet.co.kr/view/?no=20261212181028"
-  },
-  {
-   "id": "ded95c73a129",
-   "cat": "국제",
-   "tags": [],
-   "title": "상사가 AI로 '스토킹'…신고했더니 오히려 부하 해고한 테슬라 [김대영의 노무스쿨]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-12 18:00",
-   "url": "https://www.hankyung.com/article/202612114929g"
   }
  ]
 }
