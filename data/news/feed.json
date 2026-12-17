@@ -1,7 +1,139 @@
 {
- "updated": "2026-12-17 17:30",
+ "updated": "2026-12-17 17:45",
  "count": 4000,
  "items": [
+  {
+   "id": "c5fea05ad744",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼부토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800834"
+  },
+  {
+   "id": "4c457d962151",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)키스트론 - [기재정정]타법인주식및출자증권처분결정(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900839"
+  },
+  {
+   "id": "6c2e911ea2c5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800822"
+  },
+  {
+   "id": "d35c7072cc50",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동부건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800814"
+  },
+  {
+   "id": "c92b7faddf79",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)티와이홀딩스 - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800823"
+  },
+  {
+   "id": "4b7f155d3882",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800829"
+  },
+  {
+   "id": "1518810eb607",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동부건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800810"
+  },
+  {
+   "id": "e12350e6705c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱글로벌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800805"
+  },
+  {
+   "id": "89d0e7939080",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티켐 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900659"
+  },
+  {
+   "id": "e30c040884cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)태영건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800800"
+  },
+  {
+   "id": "8e1858c2ced1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑셀세라퓨틱스 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000574"
+  },
   {
    "id": "f5edc7d39684",
    "cat": "업무",
@@ -45,6 +177,18 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14dUxRWV9BZTd2TmFWZkdxYXJfR3ZIT1dGZE8wMkZoM1YzVXNNeXROZUJXYXd5N3ZoSHpHYzZydXFzVmxpOGhUa0lmRFl4SEg4RXpyZ1AyZGVLdEp3UGkwbTJwOElrekdWbnU2U3BkNUc5Zw?oc=5"
   },
   {
+   "id": "c3a23ab5c1f9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)젠큐릭스 - 투자판단관련주요경영사항 (Droplex cMET Exon14 Skipping Test 식약처 제조품목 허가)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900742"
+  },
+  {
    "id": "25722783a5bb",
    "cat": "업무",
    "tags": [
@@ -79,6 +223,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261217171834"
   },
   {
+   "id": "c3599353083f",
+   "cat": "경제",
+   "tags": [],
+   "title": "SK하이닉스, AI 서비스별 맞춤형 HBM 설계 플랫폼 'STCO' 공개",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 17:17",
+   "url": "https://www.hankyung.com/article/202612176941i"
+  },
+  {
+   "id": "424ebf2288d8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티켐 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900655"
+  },
+  {
    "id": "7c05cdb8b237",
    "cat": "업무",
    "tags": [
@@ -92,6 +258,18 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5VFJ5dktDVjhCYmtFT1g3clk2aXhOcC0tdDJVRmUzY3p2UnlYdThwc3hFTUl3VTVOQlFZOGZ3WTZUa0FPWkZWTDFjRDJ1b1R6QkEyT0U3NUU1Sl9BaXpTMlRNOW5CYU1CY3NvR000YWpoQQ?oc=5"
   },
   {
+   "id": "b242f331abd7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제너셈 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-17 17:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900732"
+  },
+  {
    "id": "42db4f6a358a",
    "cat": "공시",
    "tags": [
@@ -102,6 +280,18 @@
    "src": "DART 공시",
    "date": "2026-12-17 17:15",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217900689"
+  },
+  {
+   "id": "3911351e8ead",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "교도소서 스마트폰 쓰고 투자까지…“'테라·루나 사태' 권도형, 옥중 특혜 누려”",
+   "desc": "가상자산 테라·루나 폭락 사태로 수감된 권도형 테라폼랩스 설립자가 미국 교도소에서 스마트폰을 사용하는 등 각종 특혜를 누리고 있다는 의혹이 제기됐다. 수감 중 인터넷에 접속해 프로그래밍은 물론 투자 활동까지 하고 있…",
+   "src": "전자신문",
+   "date": "2026-12-17 17:15",
+   "url": "https://www.etnews.com/20261217000471"
   },
   {
    "id": "b1a71cb228f2",
@@ -126,6 +316,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261217170934"
   },
   {
+   "id": "f56ea155d57b",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "“메모리값 79% 폭락해도 끄떡없다”…'AI 둠스데이' 버틸 1등 투자처는?",
+   "desc": "인공지능(AI) 산업의 성장세를 낙관하던 월가의 분위기가 달라지면서 AI 시장이 급격히 위축되는 상황에서도 실적을 지켜낼 수 있는 기업들이 투자자들의 주목을 받고 있다. 16일(현지시간) 미국 투자은행 번스타인의 마…",
+   "src": "전자신문",
+   "date": "2026-12-17 17:11",
+   "url": "https://www.etnews.com/20261217000466"
+  },
+  {
    "id": "c611927d0051",
    "cat": "IT",
    "tags": [],
@@ -134,6 +336,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 17:10",
    "url": "https://zdnet.co.kr/view/?no=20261217171003"
+  },
+  {
+   "id": "095896c7e073",
+   "cat": "경제",
+   "tags": [],
+   "title": "프렌치 시크가 반한 서울의 안목…\"한국 읽어야 다음 세대가 보이죠\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 17:07",
+   "url": "https://www.hankyung.com/article/2026121770471"
   },
   {
    "id": "de13bc29ef2e",
@@ -148,6 +360,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000494"
   },
   {
+   "id": "a63efe882839",
+   "cat": "IT",
+   "tags": [],
+   "title": "우주항공청 \"재사용 발사체, 세계 3번째 타이틀 도전\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 17:06",
+   "url": "https://www.hankyung.com/article/202612177030i"
+  },
+  {
    "id": "545d95dbf92e",
    "cat": "IT",
    "tags": [],
@@ -156,6 +378,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 17:04",
    "url": "https://zdnet.co.kr/view/?no=20261217170403"
+  },
+  {
+   "id": "6b3eba128821",
+   "cat": "일반",
+   "tags": [],
+   "title": "[2026 AI·데이터인의 밤] 레몬헬스케어, 의료데이터 생태계 구축",
+   "desc": "레몬헬스케어는 16일 서울 강남구 그랜드 머큐어 임피리얼 팰리스 호텔에서 열린 '2026 AI·데이터인의 밤'에서 의료데이터 표준화와 활용 생태계 확산에 기여한 공로로 데이터 산업 발전 유공 기업으로 선정, 전자신문…",
+   "src": "전자신문",
+   "date": "2026-12-17 17:04",
+   "url": "https://www.etnews.com/20261217000459"
   },
   {
    "id": "6fd4427e5710",
@@ -270,6 +502,16 @@
    "src": "전자신문",
    "date": "2026-12-17 17:00",
    "url": "https://www.etnews.com/20261217000120"
+  },
+  {
+   "id": "77186ae42822",
+   "cat": "경제",
+   "tags": [],
+   "title": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 17:00",
+   "url": "https://www.hankyung.com/article/202612176657i"
   },
   {
    "id": "90bd3aff07f1",
@@ -430,6 +672,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66990"
   },
   {
+   "id": "d3f8940ca1c3",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔씨, 伊 리워드 플랫폼 '스크램블리' 1683억에 인수",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-17 16:47",
+   "url": "https://www.hankyung.com/article/202612176956i"
+  },
+  {
    "id": "2fa16a5bf139",
    "cat": "업무",
    "tags": [],
@@ -448,6 +700,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 16:46",
    "url": "https://zdnet.co.kr/view/?no=20261217164532"
+  },
+  {
+   "id": "244884aa0885",
+   "cat": "경제",
+   "tags": [],
+   "title": "콘서트도 아닌데 입장권 완판…개막 전부터 줄 선 '이 행사' [현장+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 16:45",
+   "url": "https://www.hankyung.com/article/202612176372g"
   },
   {
    "id": "5ea2f2a533f2",
@@ -584,6 +846,16 @@
    "src": "DART 공시",
    "date": "2026-12-17 16:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800613"
+  },
+  {
+   "id": "02e083bd930b",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 곽노정 SK하이닉스 사장 \"D램·낸드 계약가격 낮아진 건 아냐\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 16:29",
+   "url": "https://www.hankyung.com/article/202612176870i"
   },
   {
    "id": "c94b74a97716",
@@ -789,7 +1061,7 @@
    "id": "2febdf7cbfc7",
    "cat": "경제",
    "tags": [],
-   "title": "\"남의 부처 업무도 내 일처럼\"…규제 빗장 부수는 이소영",
+   "title": "\"남의 부처 업무도 내 일처럼\"…규제 빗장 부수는 이소영 장관",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 16:10",
@@ -941,7 +1213,7 @@
    "id": "710597c8856f",
    "cat": "경제",
    "tags": [],
-   "title": "\"중앙은행 독립성 지켜야\"…한은 지방 이전 '작심 비판' 나선 전·현직 총재",
+   "title": "지방 이전 '작심 비판' 나선 전·현직 총재 4人...\"중앙은행 독립성 지켜야\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 16:06",
@@ -42422,262 +42694,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-11 17:45",
    "url": "https://zdnet.co.kr/view/?no=20261211143159"
-  },
-  {
-   "id": "9c0a4c44a1ce",
-   "cat": "경제",
-   "tags": [],
-   "title": "180만명이 찾는 '피클', 임직원은 6명에 불과",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 17:45",
-   "url": "https://www.hankyung.com/article/2026121151121"
-  },
-  {
-   "id": "03a9842a3da4",
-   "cat": "업무",
-   "tags": [],
-   "title": "\"전례 없는 일\"…2.6조원 과징금 철퇴에 애플 반발",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 17:45",
-   "url": "https://www.hankyung.com/article/202612101721i"
-  },
-  {
-   "id": "70dc4b73e028",
-   "cat": "증권",
-   "tags": [],
-   "title": "“2년전 회귀 中증시, 내년 담아라” [한경 프리미엄9 TODAY]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-11 17:44",
-   "url": "https://www.hankyung.com/article/2026121151511"
-  },
-  {
-   "id": "73b4dde01260",
-   "cat": "IT",
-   "tags": [],
-   "title": "배달앱 알레르기 정보 누가 관리하나…플랫폼 3사 방식 제각각",
-   "desc": "[지디넷코리아]배달 플랫폼을 통한 음식 주문이 일상화하면서 영양성분과 알레르기 유발 식품 등 소비자 안전 정보에 대한 관리 필요성이 커지고 있다. 오프라인 매장에서는 정상적으로 제공되는 정보가 배달앱에서는 일부 누락…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 17:43",
-   "url": "https://zdnet.co.kr/view/?no=20261211171222"
-  },
-  {
-   "id": "89fead313b19",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"국민 두렵지 않은가\"…曺 탄핵에 대학가 시국선언 잇따라",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 17:42",
-   "url": "https://www.hankyung.com/article/202612114796H"
-  },
-  {
-   "id": "f9c8b8746d6d",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)바이오플러스 - 주요사항보고서(타법인주식및출자증권양도결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-11 17:41",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000661"
-  },
-  {
-   "id": "8fadbf8333e5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)세화피앤씨 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-11 17:41",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901315"
-  },
-  {
-   "id": "ec836aaa8791",
-   "cat": "IT",
-   "tags": [],
-   "title": "[단독] 카카오 자율주행 트럭, 내년 제주서 달린다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-11 17:41",
-   "url": "https://www.hankyung.com/article/2026121150841"
-  },
-  {
-   "id": "90b7a257006a",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 대법, 14일 이상민 '내란사건' 상고심 생중계 결정",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 17:41",
-   "url": "https://www.hankyung.com/article/2026121151417"
-  },
-  {
-   "id": "f0cdd20fb212",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"안전 빙자한 현대판 유배지\"…DL이앤씨 노조 폭로 봤더니",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 17:41",
-   "url": "https://www.hankyung.com/article/2026121145267"
-  },
-  {
-   "id": "3c9a28e427b9",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"거짓말 장관에 나라 못 맡겨\"…진보성향 단체들도 등 돌렸다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-11 17:41",
-   "url": "https://www.hankyung.com/article/202612114804H"
-  },
-  {
-   "id": "597adcc97f19",
-   "cat": "증권",
-   "tags": [],
-   "title": "3조 넘게 던진 외국인…5천피 또 위태",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-11 17:41",
-   "url": "https://www.hankyung.com/article/2026121151051"
-  },
-  {
-   "id": "e63d6d4deb23",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美무역대표 “한국 자동차, 중국산 부품 원산지 세탁”…관세 압박 강화 - 뉴스앤포스트",
-   "desc": "美무역대표 “한국 자동차, 중국산 부품 원산지 세탁”…관세 압박 강화 뉴스앤포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 17:41",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZcU43eVRIVlVJWHNxTnBqT3JoUXpId2tsSmZfQlMtWjJfbkd3ZC1YR05IeXJ3Z25DOTJRUWw3S3ZMbFVQUU03RUVDTTl1MjBQMmNfcE9EWUNmVDBDZU81M0syV1hFU2ZyMGRrQ0NaZFNma1k?oc=5"
-  },
-  {
-   "id": "20cebda13d39",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美무역대표 “한국 자동차, 중국산 부품 원산지 세탁”…관세 압박 강화 - 뉴스앤포스트",
-   "desc": "美무역대표 “한국 자동차, 중국산 부품 원산지 세탁”…관세 압박 강화 뉴스앤포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-11 17:41",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FOURqVlJMQzd6Sks0NzZfWk02aHRRc3FBLU41NXptN3gzVnR5OFlnZnZfMHE4dDdoLTROQllJeERxX1A2X3RLUGNoM2w1aEV0RVg0WThuTE8tLXQyNTdhTDBNZFZqYWJxMjQ1U2pUQQ?oc=5"
-  },
-  {
-   "id": "5e27ba4e7fd2",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)신테카바이오 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-11 17:40",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211000592"
-  },
-  {
-   "id": "4c4a1b1bfecc",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)DL - [기재정정]회사분할결정(종속회사의주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-11 17:40",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211801340"
-  },
-  {
-   "id": "9b4aa86266a1",
-   "cat": "경제",
-   "tags": [],
-   "title": "현대차그룹, 협력사에 8.5조 상생 지원",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 17:40",
-   "url": "https://www.hankyung.com/article/2026121150771"
-  },
-  {
-   "id": "c430980c5e4c",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-11 17:40",
-   "url": "https://www.hankyung.com/article/2026121151081"
-  },
-  {
-   "id": "50747921cce9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)MSDI - 최대주주변경",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-11 17:39",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261211901266"
-  },
-  {
-   "id": "8c9561b4ba6e",
-   "cat": "경제",
-   "tags": [],
-   "title": "한투, 2년 고심 끝에 카디프생명 품었다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 17:39",
-   "url": "https://www.hankyung.com/article/2026121150811"
-  },
-  {
-   "id": "1d8efdfb7fd5",
-   "cat": "경제",
-   "tags": [],
-   "title": "'가성비칩'에 사활 건 빅테크…\"자체칩 출하 85% 급증\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-11 17:39",
-   "url": "https://www.hankyung.com/article/2026121150731"
-  },
-  {
-   "id": "8ac24e0ec66b",
-   "cat": "IT",
-   "tags": [],
-   "title": "사상 초유 '330조' 움직이는 곳이…中 뒤흔든 '파격 전망'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-11 17:39",
-   "url": "https://www.hankyung.com/article/2026121150881"
-  },
-  {
-   "id": "80186184f3f0",
-   "cat": "IT",
-   "tags": [],
-   "title": "IBM, 양자컴 수익 자신감…\"10년 내 매출 300억弗\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-11 17:39",
-   "url": "https://www.hankyung.com/article/2026121150861"
-  },
-  {
-   "id": "8086bc0dd3e0",
-   "cat": "IT",
-   "tags": [
-    "공시"
-   ],
-   "title": "사이냅소프트, 공시 분석 AI에 재무 수치 검증 기능 추가",
-   "desc": "[지디넷코리아]사이냅소프트가 기업 공시 분석 서비스 '다트포인트 AI'에 답변 속 재무 수치를 검증하고 오류를 바로잡는 기능을 추가했다. 후속 보고서에서 이전 회계기간 수치가 달라졌을 때 이를 찾아 전문가 검토를 거…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-11 17:38",
-   "url": "https://zdnet.co.kr/view/?no=20261211173834"
   }
  ]
 }
