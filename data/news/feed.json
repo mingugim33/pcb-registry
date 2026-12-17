@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-17 20:00",
+ "updated": "2026-12-17 20:15",
  "count": 4000,
  "items": [
+  {
+   "id": "1a58eb554a2b",
+   "cat": "업무",
+   "tags": [],
+   "title": "中외교부, 한국인 반도체 기술자 징역 8년에 \"법대로 처리\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 20:05",
+   "url": "https://www.hankyung.com/article/2026121774197"
+  },
+  {
+   "id": "88fc2cb9e5e4",
+   "cat": "국제",
+   "tags": [],
+   "title": "청동 절도 기승…3400만원어치 '묘지 명판까지 떼어 가'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 19:57",
+   "url": "https://www.hankyung.com/article/2026121774067"
+  },
   {
    "id": "db4e19adc8b4",
    "cat": "업무",
@@ -99,6 +119,26 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5"
   },
   {
+   "id": "9d674a2ba8bb",
+   "cat": "국제",
+   "tags": [],
+   "title": "2041년까지 中 자동차 못 팔게 한다…美 상원 만장일치 통과 [이상은의 워싱턴나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 19:02",
+   "url": "https://www.hankyung.com/article/202612177387i"
+  },
+  {
+   "id": "af08558ef05a",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 상원, 중국산 자동차 \"2041년까지 판매금지\" 통과.. 17일 최종표결[워싱턴나우+]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-17 18:59",
+   "url": "https://www.hankyung.com/article/202612177355i"
+  },
+  {
    "id": "bc5d09e74acb",
    "cat": "IT",
    "tags": [],
@@ -112,7 +152,7 @@
    "id": "9bec40bb3678",
    "cat": "국제",
    "tags": [],
-   "title": "日여당, 안보 3문서 개정안 승인…핵잠수함 도입 내년도 결론",
+   "title": "일본도 핵잠수함 띄우나…내년 중 도입 여부 결정",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-17 18:41",
@@ -418,7 +458,7 @@
    "id": "b604d9a118dd",
    "cat": "국제",
    "tags": [],
-   "title": "정상회담 하루 만에…美中 \"무역휴전 연장\"",
+   "title": "정상회담 하루 뒤…\"美中 무역휴전 연장\"",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-17 18:07",
@@ -479,8 +519,10 @@
   {
    "id": "ac7edb06acc2",
    "cat": "국제",
-   "tags": [],
-   "title": "채권시장 몰려가는 큰손들…Fed긴축에 美경기둔화 우려",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 채권시장 몰려가는 큰손…블랙록, 6년만에 강세 베팅",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-17 18:05",
@@ -606,7 +648,7 @@
    "id": "70e6c19e41df",
    "cat": "증권",
    "tags": [],
-   "title": "건설업 꺾이면 내수 못 살리는데…정부는 부양 대신 규제 늘렸다",
+   "title": "건설업 꺾이면 내수 못 살리는데…정부는 지원 대신 규제 늘렸다",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-17 17:56",
@@ -42591,52 +42633,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-12 05:02",
    "url": "https://www.hankyung.com/article/202612125454i"
-  },
-  {
-   "id": "774f1cf0595a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 상무부, ‘효성동나이’ 반덤핑관세율 상향 - TIN뉴스",
-   "desc": "美 상무부, ‘효성동나이’ 반덤핑관세율 상향 TIN뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 04:43",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBJTHRoVi1CblgwZ3lWcVdnOEllelJBbU5RWmRsTUw2S2Nwa2FBRDNBQ3hfcmlWQnhHdmotendERWpzRW42?oc=5"
-  },
-  {
-   "id": "b50df65289ed",
-   "cat": "업무",
-   "tags": [],
-   "title": "미국, 양자컴퓨팅용 첨단 반도체·장비 수출 제한한다 - 이코노미블록",
-   "desc": "미국, 양자컴퓨팅용 첨단 반도체·장비 수출 제한한다 이코노미블록",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 04:41",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZOFRWNWo3dWNFM3p5RDRjNjBoSzJPbEF3aloxM2V2OHByeGxtU1NEOXZScU9nQklaeTN4Q2twVGRyVnBwNklVLTFkdE0?oc=5"
-  },
-  {
-   "id": "290c52520fec",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "허술한 미국 수출 통제에 엔비디아 첨단 AI 칩 중국 유입 - 토큰포스트",
-   "desc": "허술한 미국 수출 통제에 엔비디아 첨단 AI 칩 중국 유입 토큰포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 04:23",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZUHFCd2JNSXJvMWdOOWo3cGxtdkJGdURjbmxMXzNRRG03cExDVXlLOVZDcUhvbEE3bFdCOVg2dl9DcUltai1jdmRkcjFPVTRLSVRQdzAwZ9IBXEFVX3lxTE81YndoOTZkLUlmRGExRHN3U1J6dHgxMUVqRkhOQlBCcl9TeTZNRmNRb3ExejBYeVZkdGZxMlBoQnAweUpWWUYyVFRXYVVubWdiblA4NWNiUGFDbG9P?oc=5"
-  },
-  {
-   "id": "926a92007acc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "관세로 인한 경계감으로 10월 미국 컨테이너 수입 감소 - TradingView",
-   "desc": "관세로 인한 경계감으로 10월 미국 컨테이너 수입 감소 TradingView",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 02:58",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByZldFM3NYa1ZaVzhQazBGemVXQTBYMzNINk9VczVJaWVSREJILU05V1VmcnVlZExVZWFiWjlpLUd4dnNLQUpEYkxDX2tfOGNyVEV5aUFXbGhUNDFWdWpRenRWaVpkNnlTeDBtQ203N2ZxRGxUME1n?oc=5"
   }
  ]
 }
