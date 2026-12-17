@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 19:30",
+ "updated": "2026-12-17 19:45",
  "count": 4000,
  "items": [
   {
@@ -85,6 +85,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-17 18:41",
    "url": "https://www.hankyung.com/article/202612177351i"
+  },
+  {
+   "id": "0ce20e7da658",
+   "cat": "경제",
+   "tags": [],
+   "title": "백화점 한 곳서 4조 벌었다…정유경의 '승부수' 통했다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-17 18:33",
+   "url": "https://www.hankyung.com/article/2026121771451"
   },
   {
    "id": "300191b7c0d1",
@@ -314,7 +324,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "들라크루아전 찾은 신동빈 “따뜻한 전시”",
+   "title": "신동빈 회장도 직접 가봤다…롯데월드타워 7층에 무슨 일이",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 18:09",
@@ -391,6 +401,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-17 18:07",
    "url": "https://www.hankyung.com/article/2026121772541"
+  },
+  {
+   "id": "dde7edf596d8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "수출기업 “美 관세보다 中 경쟁 더 걱정” - 서울경제",
+   "desc": "수출기업 “美 관세보다 中 경쟁 더 걱정” 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 18:07",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11Rm5jaFBtdWtyazF5YnBqTnFEUkhGdWdtZGxId1g0bkE1dkRZMUFULTdZYU1iS1ZReEtsd0ZZb3RiVVRDRjJOSWZzc29XZW51eVBZ0gFTQVVfeXFMTXVGbmNoUG11a3JrMXlicGpOcURSSEZ1Z21kbEh3WDRuQTV2RFkxQVQtN1lhTWJLVlF4S2x3RllvdGJVVENGMk5JZnNzb1dlbnV5UFk?oc=5"
   },
   {
    "id": "6e49181a0712",
@@ -741,8 +763,10 @@
   {
    "id": "7ade2c32afa4",
    "cat": "경제",
-   "tags": [],
-   "title": "삼성, 텍사스에 AI칩 요새 구축…'초격차 턴키'로 TSMC 추격",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "TSMC에 밀리고 中에 쫓기더니…이재용의 '181조 승부수'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 17:53",
@@ -1084,7 +1108,7 @@
    "id": "922f9e8205fd",
    "cat": "경제",
    "tags": [],
-   "title": "우리銀, 1.4만건 정보 유출…SC제일銀도 뚫려",
+   "title": "우리은행, 1.4만건 정보 유출…SC제일은행도 뚫려",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 17:36",
@@ -1104,7 +1128,7 @@
    "id": "a76f5c857220",
    "cat": "IT",
    "tags": [],
-   "title": "5번 주인 바뀌었지만…싸이월드 부활 또 무산",
+   "title": "[단독] 5번 주인 바뀌었지만…싸이월드 부활 또 무산",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-17 17:36",
@@ -1166,7 +1190,7 @@
    "id": "c359320fc328",
    "cat": "경제",
    "tags": [],
-   "title": "지방 편의점 외국인 특수…부산 매출 두 배로 '껑충'",
+   "title": "외국인들 한국 편의점서 뭐 사나 봤더니…'뜻밖의 1위'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 17:34",
@@ -1218,7 +1242,7 @@
    "id": "a22eb7fe636f",
    "cat": "경제",
    "tags": [],
-   "title": "\"겨울옷 세 벌 사도 1만5000원\"…다이소 또 일냈다",
+   "title": "패딩 조끼가 단돈 5000원이라니…다이소 내놓자 '품절 대란'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-17 17:33",
@@ -3209,8 +3233,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "'관세 쇼크' 낙폭 다 메웠다…8주 연속 '킹달러' 질주 - 이데일리",
-   "desc": "'관세 쇼크' 낙폭 다 메웠다…8주 연속 '킹달러' 질주 이데일리",
+   "title": "'관세 쇼크' 낙폭 다 메웠다…8주째 '킹달러' 질주 - 이데일리",
+   "desc": "'관세 쇼크' 낙폭 다 메웠다…8주째 '킹달러' 질주 이데일리",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 15:11",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2dBMzkyOThoVVI5ZU1Ld0tkREtYUzNIRHRQSFdFZ2FwZ1NmcVlpaHNmR1hKLVc2aDJlX2lqVHpjdXd0TDBiOWk3b09yWHhUVjFNdnBaSHhXYUo0VDNEekkwcXRlZTNBelFCX1ZXRG90all0clZHSjBZMGhRMXM0Sg?oc=5"
@@ -4681,6 +4705,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 13:04",
    "url": "https://zdnet.co.kr/view/?no=20261217115743"
+  },
+  {
+   "id": "b6eca256b8f7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "김정관, 美 러트닉 만나 “기존 한미 관세합의 존중해야” - 메트로신문",
+   "desc": "김정관, 美 러트닉 만나 “기존 한미 관세합의 존중해야” 메트로신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 13:04",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDWXRWODVXbDBsRWpxZHZ4ZnluTEhSTWdxMzRZQy1TTTcwR0hnMy1GbmtsdDZaR1JlSUNOc3BKWmRUX2wxM25XNEhmVGp5VjQ2eGRfZnRLajlaaHdUczUwMQ?oc=5"
   },
   {
    "id": "1979aa40792b",
@@ -42601,42 +42637,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-12 01:35",
    "url": "https://www.hankyung.com/article/202612125445i"
-  },
-  {
-   "id": "200a4c353e57",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "영국, 중국산 전기차 관세 EU 수준으로 올리는 방안 논의 - 재경일보",
-   "desc": "영국, 중국산 전기차 관세 EU 수준으로 올리는 방안 논의 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 00:43",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vVmg0TWo4NlFOdUtETTlLRkhxUVpLSENjYUpia3dwRmdqU2pabWtYcnpNN0ZFMS0yNWxNelZrS09DWmR2Sm9fX2YwZw?oc=5"
-  },
-  {
-   "id": "c4a4f10ec36e",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-12 00:29",
-   "url": "https://www.hankyung.com/article/202612125431i"
-  },
-  {
-   "id": "ba127aeb968e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "그리어 미 무역대표 \"한국차, 중국산 부품 세탁\"…관세 압박 강화 - MTN 머니투데이방송",
-   "desc": "그리어 미 무역대표 \"한국차, 중국산 부품 세탁\"…관세 압박 강화 MTN 머니투데이방송",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 00:28",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hdDNobDRFQUlDWlVNNWtOaXFzNllHMWh5SlcxQ2R0alBrdHRoU0VwajdVMUZpUzhxU1lQUUJmaTNsRnBJYXpudGxyT0x3ODZwNWV1NF9fMkpHZFhFNTRN?oc=5"
   }
  ]
 }
