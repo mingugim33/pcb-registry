@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 11571,
+ "count": 11577,
  "items": [
+  {
+   "id": "581f7d1b7f02",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 16:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000317"
+  },
+  {
+   "id": "07984853f10e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)도화엔지니어링 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800650"
+  },
+  {
+   "id": "aa82b708753b",
+   "cat": "국제",
+   "tags": [],
+   "title": "하루 11시간 일하던 가장의 죽음…15세 가해자 석방에 '시끌'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 15:51",
+   "url": "https://www.hankyung.com/article/2026121891717"
+  },
+  {
+   "id": "3204a0db5461",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘한-페루 경제협력 2.0’ 본격 가동…방산 연계, 조선산업 상생모델 구축",
+   "desc": "[지디넷코리아]‘한-페루 경제협력 2.0’ 시대가 본격 열린다.산업통상부는 이재명 대통령의 페루 국빈 방문을 계기로 ▲한-페루 조선산업 전략적 상생모델 구축 ▲2027년 상반기 한-페루 FTA 공동위 개최 합의 등…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 15:49",
+   "url": "https://zdnet.co.kr/view/?no=20261218154924"
+  },
   {
    "id": "5594300fe91f",
    "cat": "공시",
@@ -25,6 +71,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 15:43",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000295"
+  },
+  {
+   "id": "e41fc3da83f1",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부, AI 기본법 현장 목소리 반영…기업별 책임 다시 나눈다",
+   "desc": "[지디넷코리아]정부가 인공지능(AI) 기본법 시행 1년도 채 되지 않아 사업자별 책임체계를 재설계하는 제도 개선에 나섰다. AI 모델을 개발하는 기업부터 서비스를 제공하는 기업, 실제 업무에 활용하는 기관까지 역할에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 15:42",
+   "url": "https://zdnet.co.kr/view/?no=20261218152813"
   },
   {
    "id": "a68ed7503a4b",
@@ -71,6 +127,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 15:34",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUVNaLThCRGZZR0ZOd0wwWVNIb1lRU1U1b2Rkajk5UGtlN1hYQlZ3SDRNZkdrRFhsNVZnb3BBdUlxQmZRTllrNXFQcHBQb3JBcHYxd2g5aWRVQUIzWmo5c9IBeEFVX3lxTE9WZkdhRVdSaGROejRUaUxnMmZhSUZsRjJwdnJVRmxiWk1NRkVJQzRfVVhFMFpXYXNGQ1ZpblVGUVFTVkNoRGlTWlZXdGtRM2szUno4cjNNMURCSUFXcVl2QWhSZl93UjlUVzBZU1h3SVJVVndqamQzRw?oc=5"
+  },
+  {
+   "id": "03b25de22e8d",
+   "cat": "IT",
+   "tags": [],
+   "title": "발기부전, 단순 성기능 문제 아니다…\"심혈관 질환의 경고 신호\"",
+   "desc": "[지디넷코리아]남성의 발기부전이 심혈관 질환 발생 위험을 예측할 수 있는 중요한 단서가 될 수 있다는 새로운 진료 지침이 나왔다.IT매체 기즈모도는 미국심장협회(AHA)와 미국심장학회(ACC)가 심혈관 질환 예방을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 15:33",
+   "url": "https://zdnet.co.kr/view/?no=20261218135644"
   },
   {
    "id": "836177d728c4",
