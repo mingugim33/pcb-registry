@@ -1,7 +1,59 @@
 {
  "month": "2026-12",
- "count": 11434,
+ "count": 11441,
  "items": [
+  {
+   "id": "c114cab2e6b3",
+   "cat": "업무",
+   "tags": [],
+   "title": "동화일렉트로라이트, 美 ESS용 전해액 3만톤 추가 수주",
+   "desc": "동화일렉트로라이트가 미국 에너지저장장치(ESS) 배터리용 전해액 공급을 확대한다.동화일렉트로라이트는 글로벌 배터리 셀 제조사들과 ESS 배터리용 전해액 3만톤(t) 규모의 추가 공급 계약을 체결했다고 18일 밝혔다.…",
+   "src": "디일렉",
+   "date": "2026-12-18 12:56",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67040"
+  },
+  {
+   "id": "c64a404850cb",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대",
+   "desc": "현대자동차그룹이 글로벌 투자 유치에 힘입어 새만금 인공지능(AI) 데이터센터 사업비를 기존 5조8000억원에서 10조원으로 확대했다.현대차그룹은 18일 정부세종청사에서 새만금개발청과 전북특별자치도, 군산시 등 관계…",
+   "src": "디일렉",
+   "date": "2026-12-18 12:56",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67038"
+  },
+  {
+   "id": "4ab3edbaf1a5",
+   "cat": "IT",
+   "tags": [],
+   "title": "[ZD SW 투데이] KISO, AI 캐릭터 챗봇 서비스 자율정책 가이드라인 공개",
+   "desc": "[지디넷코리아]지디넷코리아가 소프트웨어(SW) 업계의 다양한 소식을 한눈에 볼 수 있는 'ZD SW 투데이'를 마련했습니다. SW뿐 아니라 클라우드, 보안, 인공지능(AI) 등 여러 분야에서 활발히 활동하고 있는 기…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 12:53",
+   "url": "https://zdnet.co.kr/view/?no=20261218090552"
+  },
+  {
+   "id": "de63247394f2",
+   "cat": "IT",
+   "tags": [],
+   "title": "엠게임, 자사주 41만6834주 소각 결정…올해 주주환원 약 124억원",
+   "desc": "[지디넷코리아]엠게임이 올해 두 번째로 취득한 자사주 41만6834주를 전량 소각하기로 하면서 올해 배당과 자사주 취득 결정 금액을 합한 주주환원 규모가 약 124억원을 기록했다.엠게임은 발행주식 총수의 2.22%에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 12:50",
+   "url": "https://zdnet.co.kr/view/?no=20261218124056"
+  },
+  {
+   "id": "3c86b1f80273",
+   "cat": "IT",
+   "tags": [],
+   "title": "화이트스캔 ‘WhiteOS’, CES 2027 스마트 커뮤니티 혁신상 수상",
+   "desc": "[지디넷코리아]화이트스캔이 도시 상황을 실시간으로 분석하고 인구 변화와 대응 방안별 영향을 예측하는 도시 AI 플랫폼 ‘WhiteOS’로 CES 2027 혁신상을 받았다.화이트스캔은 ‘WhiteOS’가 ‘CES 20…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 12:36",
+   "url": "https://zdnet.co.kr/view/?no=20261218123652"
+  },
   {
    "id": "85557e66535d",
    "cat": "공시",
@@ -65,6 +117,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-18 12:00",
    "url": "https://www.hankyung.com/article/2026121886157"
+  },
+  {
+   "id": "22c2902910da",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상무부, 한국산 용접강관 반덤핑 최종판정…세아제강 0%로 관세 없이 정산, 현대스틸파이프 등 6개사 2.35% - https://www.newscenterkorea.com/",
+   "desc": "美 상무부, 한국산 용접강관 반덤핑 최종판정…세아제강 0%로 관세 없이 정산, 현대스틸파이프 등 6개사 2.35% https://www.newscenterkorea.com/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 11:59",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4X3k3VHNGZ3RMckVmWXdPZlVKYmtCV2g3SjZmaFZLLUFobUphQjR2a3huSHNKeWtsakJxMElMRlNGbC1VUTNpMHV3bGx3cVVmWmRpRzNnZlc0bGNiNDBtSmRlcVFJTUN3WFBpcWplZTkxdw?oc=5"
   },
   {
    "id": "22be0dedce04",
@@ -2838,6 +2902,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-18 05:15",
    "url": "https://www.hankyung.com/article/202612187587i"
+  },
+  {
+   "id": "cde7c9c3fe9b",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국, 중국 폴리실리콘 수입 규제…국내 태양광 반사이익 기대 - 매일경제 마켓",
+   "desc": "미국, 중국 폴리실리콘 수입 규제…국내 태양광 반사이익 기대 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 04:41",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4Vm9mSm10T1pkWFRnWGlDZDlUU0QtWU1IbzVrdlhHanZWT191dExGQndwUkxIZDBlTDZLWlg1NnRIYmZjUVBuR2NLTTBDUGhWQVE?oc=5"
   },
   {
    "id": "ad0f458fe3bb",
