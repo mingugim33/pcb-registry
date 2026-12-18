@@ -1,7 +1,67 @@
 {
  "month": "2026-12",
- "count": 11523,
+ "count": 11538,
  "items": [
+  {
+   "id": "978ba3737b7a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에너토크 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900484"
+  },
+  {
+   "id": "bf198b888438",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대퓨처넷 - 최대주주등소유주식변동신고서(최대주주변경시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800529"
+  },
+  {
+   "id": "e73428a4c487",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한섬 - 최대주주등소유주식변동신고서(최대주주변경시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800519"
+  },
+  {
+   "id": "eda6602befc7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)신테카바이오 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900450"
+  },
+  {
+   "id": "4a53daa14f9f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)푸른로보틱스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900459"
+  },
   {
    "id": "4b809cfe6345",
    "cat": "업무",
@@ -13,6 +73,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 14:58",
    "url": "https://zdnet.co.kr/view/?no=20261218135422"
+  },
+  {
+   "id": "2d9b73fa14c8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)도화엔지니어링 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 14:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800487"
   },
   {
    "id": "5557017da988",
@@ -35,6 +107,42 @@
    "url": "https://zdnet.co.kr/view/?no=20261218145546"
   },
   {
+   "id": "07ba4ec26fae",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)티엘아이 - 주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 14:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000215"
+  },
+  {
+   "id": "d472718c9ad2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HS화성 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800456"
+  },
+  {
+   "id": "68a800f884fe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)남화토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 14:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900437"
+  },
+  {
    "id": "d8d2945c8e17",
    "cat": "국제",
    "tags": [
@@ -45,6 +153,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 14:46",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GYjZwTGlyNEhERElxVldlMC1nSnNNX3piOGVqTnJ6c2xzaWhFbkprRVc4RFllQkF3Snk0c1BmQjdkSmp6dml5RWViRnI5WUpfVjBNa29RMElZb1VDSElUQVB5azQ2N2M?oc=5"
+  },
+  {
+   "id": "d62069d12c6e",
+   "cat": "증권",
+   "tags": [],
+   "title": "한 달 새 46% 뛴 노타…국산 AI 확산에 내년 매출 두 배 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:45",
+   "url": "https://www.hankyung.com/article/202612188942i"
+  },
+  {
+   "id": "f909184d7e6d",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 반도체 랠리 못 따라가는 코스피…오늘밤 역대 최대 옵션만기 [오후시황]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:44",
+   "url": "https://www.hankyung.com/article/202612188899i"
   },
   {
    "id": "119104a328ad",
@@ -171,6 +299,26 @@
    "url": "https://www.hankyung.com/article/202612188891i"
   },
   {
+   "id": "46afad421296",
+   "cat": "증권",
+   "tags": [],
+   "title": "타이거리서치 \"금융사 블록체인 도입, 협력 기관·규제 검토부터\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:24",
+   "url": "https://www.hankyung.com/article/2026121888636"
+  },
+  {
+   "id": "751b91753979",
+   "cat": "증권",
+   "tags": [],
+   "title": "바로팜 자회사 비알피랩스, 영업사원 신입 채용",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:21",
+   "url": "https://www.hankyung.com/article/2026121888787"
+  },
+  {
    "id": "bb0e380b5723",
    "cat": "IT",
    "tags": [],
@@ -191,6 +339,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 14:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900387"
+  },
+  {
+   "id": "d7a6e1fe47f2",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"알투스, 캔톤 재단 회원사 합류…기관용 블록체인 논의 참여\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:14",
+   "url": "https://www.hankyung.com/article/2026121888436"
   },
   {
    "id": "7cc2157a8f9f",
@@ -235,6 +393,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 14:10",
    "url": "https://zdnet.co.kr/view/?no=20261218135336"
+  },
+  {
+   "id": "43a8cc55011f",
+   "cat": "증권",
+   "tags": [],
+   "title": "토큰증권(STO)으로 누가 돈을 벌까? [조윤남의 사이클투자]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:10",
+   "url": "https://www.hankyung.com/article/202612176823i"
   },
   {
    "id": "4c06a2f85d91",

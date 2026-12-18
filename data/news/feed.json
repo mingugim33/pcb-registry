@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-18 15:00",
+ "updated": "2026-12-18 15:15",
  "count": 4000,
  "items": [
+  {
+   "id": "978ba3737b7a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에너토크 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900484"
+  },
+  {
+   "id": "bf198b888438",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대퓨처넷 - 최대주주등소유주식변동신고서(최대주주변경시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800529"
+  },
+  {
+   "id": "e73428a4c487",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한섬 - 최대주주등소유주식변동신고서(최대주주변경시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800519"
+  },
+  {
+   "id": "eda6602befc7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)신테카바이오 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900450"
+  },
+  {
+   "id": "4a53daa14f9f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)푸른로보틱스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 15:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900459"
+  },
   {
    "id": "4b809cfe6345",
    "cat": "업무",
@@ -13,6 +73,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 14:58",
    "url": "https://zdnet.co.kr/view/?no=20261218135422"
+  },
+  {
+   "id": "2d9b73fa14c8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)도화엔지니어링 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 14:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800487"
   },
   {
    "id": "5557017da988",
@@ -35,6 +107,42 @@
    "url": "https://zdnet.co.kr/view/?no=20261218145546"
   },
   {
+   "id": "07ba4ec26fae",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)티엘아이 - 주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 14:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000215"
+  },
+  {
+   "id": "d472718c9ad2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HS화성 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800456"
+  },
+  {
+   "id": "68a800f884fe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)남화토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 14:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900437"
+  },
+  {
    "id": "d8d2945c8e17",
    "cat": "국제",
    "tags": [
@@ -45,6 +153,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 14:46",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GYjZwTGlyNEhERElxVldlMC1nSnNNX3piOGVqTnJ6c2xzaWhFbkprRVc4RFllQkF3Snk0c1BmQjdkSmp6dml5RWViRnI5WUpfVjBNa29RMElZb1VDSElUQVB5azQ2N2M?oc=5"
+  },
+  {
+   "id": "d62069d12c6e",
+   "cat": "증권",
+   "tags": [],
+   "title": "한 달 새 46% 뛴 노타…국산 AI 확산에 내년 매출 두 배 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:45",
+   "url": "https://www.hankyung.com/article/202612188942i"
+  },
+  {
+   "id": "f909184d7e6d",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 반도체 랠리 못 따라가는 코스피…오늘밤 역대 최대 옵션만기 [오후시황]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:44",
+   "url": "https://www.hankyung.com/article/202612188899i"
   },
   {
    "id": "119104a328ad",
@@ -171,6 +299,26 @@
    "url": "https://www.hankyung.com/article/202612188891i"
   },
   {
+   "id": "46afad421296",
+   "cat": "증권",
+   "tags": [],
+   "title": "타이거리서치 \"금융사 블록체인 도입, 협력 기관·규제 검토부터\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:24",
+   "url": "https://www.hankyung.com/article/2026121888636"
+  },
+  {
+   "id": "751b91753979",
+   "cat": "증권",
+   "tags": [],
+   "title": "바로팜 자회사 비알피랩스, 영업사원 신입 채용",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:21",
+   "url": "https://www.hankyung.com/article/2026121888787"
+  },
+  {
    "id": "bb0e380b5723",
    "cat": "IT",
    "tags": [],
@@ -191,6 +339,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 14:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900387"
+  },
+  {
+   "id": "d7a6e1fe47f2",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"알투스, 캔톤 재단 회원사 합류…기관용 블록체인 논의 참여\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:14",
+   "url": "https://www.hankyung.com/article/2026121888436"
   },
   {
    "id": "7cc2157a8f9f",
@@ -235,6 +393,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 14:10",
    "url": "https://zdnet.co.kr/view/?no=20261218135336"
+  },
+  {
+   "id": "43a8cc55011f",
+   "cat": "증권",
+   "tags": [],
+   "title": "토큰증권(STO)으로 누가 돈을 벌까? [조윤남의 사이클투자]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 14:10",
+   "url": "https://www.hankyung.com/article/202612176823i"
   },
   {
    "id": "4c06a2f85d91",
@@ -1492,7 +1660,7 @@
    "id": "ad549b654363",
    "cat": "증권",
    "tags": [],
-   "title": "오른 종목 팔고, 내린 종목 샀다…초고수의 역발상 투자",
+   "title": "오른 반도체 팔고, 내린 로봇·화장품 샀다…초고수의 역발상 투자",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-18 10:53",
@@ -3282,10 +3450,8 @@
   {
    "id": "d2ea2e273b53",
    "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[마켓라이브] 美 반도체 급등에도 코스피는 '출렁'...사흘째 상승 시험대",
+   "tags": [],
+   "title": "[마켓라이브] 美 반도체 랠리 못 따라가는 코스피…오늘밤 역대 최대 옵션만기",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-18 08:13",
@@ -42477,170 +42643,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-14 07:41",
    "url": "https://www.hankyung.com/article/2026121472086"
-  },
-  {
-   "id": "5faa815b6969",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"AI 토큰 가격 급반등…삼전닉스 메모리 수요 확대 기대\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 07:40",
-   "url": "https://www.hankyung.com/article/2026121472196"
-  },
-  {
-   "id": "fa201a842a07",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"삼성전자, 4분기 실적 기대치 밑돌 전망…목표가↓\"-키움",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 07:40",
-   "url": "https://www.hankyung.com/article/2026121472186"
-  },
-  {
-   "id": "19bb12e1eb76",
-   "cat": "경제",
-   "tags": [],
-   "title": "정년 65세로 늘리면 노후 지갑 두둑해진다…한은의 달라진 분석",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 07:39",
-   "url": "https://www.hankyung.com/article/2026121472057"
-  },
-  {
-   "id": "65c72d6d4a15",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)메디포스트 - 투자판단관련주요경영사항(임상시험계획승인신청) (무릎 골관절염 환자를 대상으로 SMUP-IA-01의 국내 임상2b상 임상시험계획승인신청(IND))",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 07:39",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900007"
-  },
-  {
-   "id": "87dc252ab61e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)CG인바이츠 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 07:38",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900001"
-  },
-  {
-   "id": "fa58e9696b06",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)녹십자홀딩스 - 주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 07:36",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000002"
-  },
-  {
-   "id": "cb439df1c5c4",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)유수홀딩스 - 투자판단관련주요경영사항",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 07:36",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800003"
-  },
-  {
-   "id": "8d70e04bd8b1",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼성전자 버리고 미국행…퇴직연금 1위 휩쓴 '이 종목'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 07:30",
-   "url": "https://www.hankyung.com/article/202612114432i"
-  },
-  {
-   "id": "867324e47d0f",
-   "cat": "증권",
-   "tags": [],
-   "title": "글로벌 로봇 양산 경쟁에…휴머노이드 ETF '질주'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 07:30",
-   "url": "https://www.hankyung.com/article/202612135996i"
-  },
-  {
-   "id": "148399adb013",
-   "cat": "경제",
-   "tags": [],
-   "title": "어쩐지 중국인 많이 보이더라 …'역대 최대' 신기록 눈앞",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 07:28",
-   "url": "https://www.hankyung.com/article/2026121471947"
-  },
-  {
-   "id": "584d5fd46fad",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "35% 관세 폭탄 피하려 빗장 푼 베트남, 미국산 공산품 관세 0% 승부수 - 글로벌이코노믹",
-   "desc": "35% 관세 폭탄 피하려 빗장 푼 베트남, 미국산 공산품 관세 0% 승부수 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 07:28",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUGRFc0QzUG9uQzViU2pNV01HaEtGOTZ5N1FnTF9sZWtPUXRMYTQtS3J2d0lxQWp3c1pacU14SWw3QW10cEhrQ3ptMFo2ZVhwMUpNR1N2TkNsUjA4Z1hPZUdFMzRFUUhnRkpJMXlsMmtzdE1mdmplNVVSUEhvLVR4b1Jn?oc=5"
-  },
-  {
-   "id": "4301c585ed85",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美무역대표 “베트남, 美공산품 관세 전면 철폐…새 시장 열린다” - 이투데이",
-   "desc": "美무역대표 “베트남, 美공산품 관세 전면 철폐…새 시장 열린다” 이투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 07:22",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vd0RDUjJtTS1ibFF6RFU5RE13aTVHcmFGU3ZUNS0yZkdtMGhPUHRXbzFkc1A0SHlfc3R4NFF6WkZBd2FDX09nSl9ESW9rS2JRNzhhRQ?oc=5"
-  },
-  {
-   "id": "45341eafca76",
-   "cat": "연예",
-   "tags": [],
-   "title": "정영주 \"내 생활 같던 '재혼황후'…카메라 앞 공연하는 느낌이었죠\" [인터뷰+]",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-14 07:21",
-   "url": "https://www.hankyung.com/article/202612074588H"
-  },
-  {
-   "id": "b6e162aa5510",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프-또럼, G20서 무역협정 서명 초읽기...'최대 35% 관세 폭탄' 풀리나 - 아세안데일리 뉴스",
-   "desc": "트럼프-또럼, G20서 무역협정 서명 초읽기...'최대 35% 관세 폭탄' 풀리나 아세안데일리 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 07:05",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sSkdXNnYyMHhlMEd1OC1tWTdJSENOQU5tU3lmWWJHSWFHYzVMZnBmUkRpTFdtOHZVaF9jRGVpS2JPR0FNa1IxWTlhSFFXUW1yWjBRYWoxZ1RaZXZ5NExtQUlncWlGWGt6QzhzeGh5YTlSZw?oc=5"
-  },
-  {
-   "id": "d3a8fefb1dd5",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"퇴사하면 어떡해야 하나\"…특급 비서와 '생이별 걱정' 왜? [리멤버 오피스워]",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-14 07:00",
-   "url": "https://www.hankyung.com/article/202612114394g"
   }
  ]
 }
