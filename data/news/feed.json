@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-18 16:00",
+ "updated": "2026-12-18 16:15",
  "count": 4000,
  "items": [
+  {
+   "id": "6a56145b0dcd",
+   "cat": "업무",
+   "tags": [],
+   "title": "센시리온, 美 네트워크서모스탯에 환경 센서 공급 확대",
+   "desc": "센시리온이 미국 냉난방공조(HVAC) 제어기기 제조사 네트워크서모스탯과 협력을 확대한다. 기존 온습도 센서에 이어 이산화탄소(CO₂) 센서 적용 제품군을 늘린다.센시리온은 네트워크서모스탯의 상업용 HVAC 제어기기와…",
+   "src": "디일렉",
+   "date": "2026-12-18 16:14",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67065"
+  },
+  {
+   "id": "33f9d31ae442",
+   "cat": "업무",
+   "tags": [],
+   "title": "졸업 전부터 모셔간다…보안 전공생, 취업난에도 '행복한 비명'",
+   "desc": "고려대 스마트보안학부 4학년 A씨는 이른 취업 때문에 고민이다. 졸업을 한 학기 앞두고 대기업 보안팀 입사가 확정됐는데, 취업 절차를 밟느라 학업을 이어가기 힘들어서다. 그는 담당 교수에게 물었다. \"기말고사를 치르…",
+   "src": "디일렉",
+   "date": "2026-12-18 16:14",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67048"
+  },
   {
    "id": "581f7d1b7f02",
    "cat": "공시",
@@ -15,6 +35,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000317"
   },
   {
+   "id": "f482424a1b66",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, 정부와 용인 반도체 클러스터 상생협력 강화",
+   "desc": "SK하이닉스가 기후에너지환경부, 경기도, 안성시, 한국농어촌공사 등과 용인 반도체 클러스터 방류수 관련 상생협력 강화 협약을 체결했다고 18일 밝혔다.SK하이닉스는 내년 2월 용인 반도체 클러스터 첫 클린룸을 오픈한…",
+   "src": "디일렉",
+   "date": "2026-12-18 16:00",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67062"
+  },
+  {
    "id": "07984853f10e",
    "cat": "공시",
    "tags": [
@@ -25,6 +55,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 15:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800650"
+  },
+  {
+   "id": "098e8d1827df",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK에코플랜트, 공정거래 자율준수 평가 4년 연속 'AAA'",
+   "desc": "SK에코플랜트가 지난 17일 공정거래위원회(공정위) 주관 올해 공정거래 자율준수 프로그램(CP) 등급평가에서 최고 등급인 'AAA' 등급을 획득했다고 18일 밝혔다.4년 연속 최고(AAA) 등급을 받은 것이다. 김영…",
+   "src": "디일렉",
+   "date": "2026-12-18 15:59",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67059"
   },
   {
    "id": "aa82b708753b",
@@ -47,6 +87,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 15:49",
    "url": "https://zdnet.co.kr/view/?no=20261218154924"
+  },
+  {
+   "id": "008799c0db8e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"中수출통제 봐줘 무역전쟁 안나\"…美집안싸움서 드러난 中영향력 - 뉴스1",
+   "desc": "\"中수출통제 봐줘 무역전쟁 안나\"…美집안싸움서 드러난 中영향력 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 15:48",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lbFp2aWd5dlE3RlZiT2gwTmJCa19fRTlfY1M0SVI3TzM5eUtyMVBmMjFVVFppV2hUbjFNWkx2Q2FqVjUxaktrRGs3RlFxRXk1UndMWXlCWHo?oc=5"
   },
   {
    "id": "5594300fe91f",
@@ -42601,58 +42653,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 08:43",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aNFFPQ2VUQnFSa2ZNNmFmZnBzWWtWN0Ffa3l6UDl2UFZRSGRMbm03YWNyUXpUekxVV29weUJUNktNd1lZcXhTcktkbGlxNzE1dlVzRGRlRHpwa1FhN2hOTEpyRWsydnA4ZFVFdlpn?oc=5"
-  },
-  {
-   "id": "2298468badbe",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "“베트남, 美 공산품 관세 0% 철폐”…G20서 협정 서명 - 아시아투데이",
-   "desc": "“베트남, 美 공산품 관세 0% 철폐”…G20서 협정 서명 아시아투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 08:43",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EbV9DYW9MUXVFellIeVRlU0JJQXExZmZ6UXJOMmxSZnhIWV9xcnJSQmk0RVlycEZaVTJMR2hBUThtSXZVNE4tcm5uT3VNZEdMRDBKVmlBOFZvNkdlXzRhMWNjY3dsbU5tVkNBTQ?oc=5"
-  },
-  {
-   "id": "77314765d0ea",
-   "cat": "IT",
-   "tags": [],
-   "title": "기업 전략 실행 전 소비자 반응 미리 본다…달파·KAIST, ‘소셜 월드모델’ 공동연구",
-   "desc": "[지디넷코리아]달파가 KAIST 김재철AI대학원 신기정 교수의 데이터마이닝 연구실과 '소셜 월드모델' 분야 공동연구에 나선다. 대규모 데이터에서 관계와 패턴을 분석하는 학술 역량에 달파의 산업 경험·AI 연구 역량을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 08:42",
-   "url": "https://zdnet.co.kr/view/?no=20261214084219"
-  },
-  {
-   "id": "154d8b6087d0",
-   "cat": "IT",
-   "tags": [],
-   "title": "에이비엘바이오 ABL103, 유방암 초기 임상서 반응률 75%",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-14 08:41",
-   "url": "https://www.hankyung.com/article/202612147398i"
-  },
-  {
-   "id": "7449f79fb758",
-   "cat": "경제",
-   "tags": [],
-   "title": "2028년까지 기다릴 수도 없고…삼성 매장 갔다가 '당황' [테크로그]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 08:39",
-   "url": "https://www.hankyung.com/article/202612147040g"
-  },
-  {
-   "id": "2513e688565c",
-   "cat": "일반",
-   "tags": [],
-   "title": "[AI·SW마에스트로 창업 우수팀] ①버디버디에서 팀만듦…공방 18곳 만나 사업 전환, 유료 결제 284건 성과",
-   "desc": "과학기술정보통신부가 주최하고 정보통신기획평가원(IITP)과 한국정보산업연합회(FKII)가 주관하는 인공지능(AI)·소프트웨어(SW)마에스트로 사업이 교육생의 창업·사업화까지 지원 영역을 넓혔다. 올해 처음 도입한 창…",
-   "src": "전자신문",
-   "date": "2026-12-14 08:37",
-   "url": "https://www.etnews.com/20261214000013"
   }
  ]
 }
