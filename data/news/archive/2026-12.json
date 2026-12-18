@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 11835,
+ "count": 11844,
  "items": [
+  {
+   "id": "d4dc2cc0d33a",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 칼바람 불어도 후끈…서울광장 스케이트장 개장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 18:42",
+   "url": "https://www.hankyung.com/article/202612189659i"
+  },
   {
    "id": "2281915a8863",
    "cat": "공시",
@@ -25,6 +35,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 18:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218801014"
+  },
+  {
+   "id": "2b79a6a1cc5e",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전기, 엔비디아 '루빈 GPU'용 FC-BGA 샘플 투입",
+   "desc": "[지디넷코리아]삼성전기는 18일 세종사업장에서 엔비디아 루빈 그래픽처리장치(GPU)용 반도체 기판 플립칩(FC)-볼그리드어레이(BGA) 샘플 투입식을 개최했다고 밝혔다. 엔비디아 관계자는 세종사업장 신규 공장 공사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 18:32",
+   "url": "https://zdnet.co.kr/view/?no=20261218181943"
   },
   {
    "id": "c70a46838dda",
@@ -95,6 +115,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218801015"
   },
   {
+   "id": "c942736c290c",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] LS증권",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 18:21",
+   "url": "https://www.hankyung.com/article/2026121896306"
+  },
+  {
    "id": "815c87768420",
    "cat": "공시",
    "tags": [
@@ -147,6 +177,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 18:14",
    "url": "https://zdnet.co.kr/view/?no=20261218181443"
+  },
+  {
+   "id": "f8bbbe30f2f3",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울북부지법 판사들 \"탄핵소추권, 정치적 수단 남용 안돼\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 18:11",
+   "url": "https://www.hankyung.com/article/2026121896207"
   },
   {
    "id": "a8e26d80e944",
@@ -239,6 +279,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 18:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000480"
+  },
+  {
+   "id": "fc4e15432baf",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"차도로 밀어놓고 빈소서 오열\"…분통 터진 유족들",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:58",
+   "url": "https://www.hankyung.com/article/2026121892967"
   },
   {
    "id": "870439159b6f",
@@ -335,6 +385,16 @@
    "url": "https://www.hankyung.com/article/2026121895441"
   },
   {
+   "id": "0a75ae140a0e",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"엔비디아 칩 너무 비싸\"…빅테크, 자체 가성비칩 쏟아낸다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:53",
+   "url": "https://www.hankyung.com/article/2026121895561"
+  },
+  {
    "id": "80e2f3cbbdfa",
    "cat": "공시",
    "tags": [
@@ -369,6 +429,26 @@
    "src": "DART 공시",
    "date": "2026-12-18 17:52",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800946"
+  },
+  {
+   "id": "35ef3619fc39",
+   "cat": "IT",
+   "tags": [],
+   "title": "'자금난' 네오클라우드 AI 생태계 약한 고리 됐다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:52",
+   "url": "https://www.hankyung.com/article/2026121895541"
+  },
+  {
+   "id": "3dc4612ffa42",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔비디아 '빈틈' 파고드는 韓NPU",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:52",
+   "url": "https://www.hankyung.com/article/2026121895551"
   },
   {
    "id": "f875e72c62f0",
@@ -2357,6 +2437,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 16:15",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900712"
+  },
+  {
+   "id": "090566138bb2",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국 상무부 장관이 의회에서 증언했습니다. - Vietnam.vn",
+   "desc": "미국 상무부 장관이 의회에서 증언했습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 16:15",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qX24zVFpYS3ZtNkJLS0x4MVR4bEwxd2dTNHUtdUliMjlqUW1qeHZsZWQzUmlOQ3lWdURjZjFRWjl1R3lCZjk0R1JmVFlSRlI2VF81N1FVOVFwYWh4MVRScnpZYmdabDVqWktwcGEtUExzMlJlTUZQdFE4UlliNHc?oc=5"
   },
   {
    "id": "6a56145b0dcd",

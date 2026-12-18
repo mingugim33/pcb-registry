@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-18 18:45",
+ "updated": "2026-12-18 19:00",
  "count": 4000,
  "items": [
+  {
+   "id": "d4dc2cc0d33a",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 칼바람 불어도 후끈…서울광장 스케이트장 개장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 18:42",
+   "url": "https://www.hankyung.com/article/202612189659i"
+  },
   {
    "id": "2281915a8863",
    "cat": "공시",
@@ -25,6 +35,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 18:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218801014"
+  },
+  {
+   "id": "2b79a6a1cc5e",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전기, 엔비디아 '루빈 GPU'용 FC-BGA 샘플 투입",
+   "desc": "[지디넷코리아]삼성전기는 18일 세종사업장에서 엔비디아 루빈 그래픽처리장치(GPU)용 반도체 기판 플립칩(FC)-볼그리드어레이(BGA) 샘플 투입식을 개최했다고 밝혔다. 엔비디아 관계자는 세종사업장 신규 공장 공사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 18:32",
+   "url": "https://zdnet.co.kr/view/?no=20261218181943"
   },
   {
    "id": "c70a46838dda",
@@ -95,6 +115,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218801015"
   },
   {
+   "id": "c942736c290c",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] LS증권",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 18:21",
+   "url": "https://www.hankyung.com/article/2026121896306"
+  },
+  {
    "id": "815c87768420",
    "cat": "공시",
    "tags": [
@@ -147,6 +177,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 18:14",
    "url": "https://zdnet.co.kr/view/?no=20261218181443"
+  },
+  {
+   "id": "f8bbbe30f2f3",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울북부지법 판사들 \"탄핵소추권, 정치적 수단 남용 안돼\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 18:11",
+   "url": "https://www.hankyung.com/article/2026121896207"
   },
   {
    "id": "a8e26d80e944",
@@ -239,6 +279,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 18:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000480"
+  },
+  {
+   "id": "fc4e15432baf",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"차도로 밀어놓고 빈소서 오열\"…분통 터진 유족들",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:58",
+   "url": "https://www.hankyung.com/article/2026121892967"
   },
   {
    "id": "870439159b6f",
@@ -335,6 +385,16 @@
    "url": "https://www.hankyung.com/article/2026121895441"
   },
   {
+   "id": "0a75ae140a0e",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"엔비디아 칩 너무 비싸\"…빅테크, 자체 가성비칩 쏟아낸다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:53",
+   "url": "https://www.hankyung.com/article/2026121895561"
+  },
+  {
    "id": "80e2f3cbbdfa",
    "cat": "공시",
    "tags": [
@@ -369,6 +429,26 @@
    "src": "DART 공시",
    "date": "2026-12-18 17:52",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800946"
+  },
+  {
+   "id": "35ef3619fc39",
+   "cat": "IT",
+   "tags": [],
+   "title": "'자금난' 네오클라우드 AI 생태계 약한 고리 됐다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:52",
+   "url": "https://www.hankyung.com/article/2026121895541"
+  },
+  {
+   "id": "3dc4612ffa42",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔비디아 '빈틈' 파고드는 韓NPU",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:52",
+   "url": "https://www.hankyung.com/article/2026121895551"
   },
   {
    "id": "f875e72c62f0",
@@ -682,7 +762,7 @@
    "id": "b999fa5c30fe",
    "cat": "IT",
    "tags": [],
-   "title": "'GPU 제국'에 찾아온 겨울…엔비디아, 더이상 甲 아니다",
+   "title": "'부르는 게 값이었는데'…천하의 엔비디아에 무슨 일이",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-18 17:43",
@@ -1048,7 +1128,7 @@
    "id": "c12e68f98fbe",
    "cat": "IT",
    "tags": [],
-   "title": "카톡 '셀프선물' 늘어난 이유는",
+   "title": "\"나한테 이 정도는 써도 되잖아\"…카톡서 4100만개나 팔렸다",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-18 17:27",
@@ -2357,6 +2437,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 16:15",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900712"
+  },
+  {
+   "id": "090566138bb2",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국 상무부 장관이 의회에서 증언했습니다. - Vietnam.vn",
+   "desc": "미국 상무부 장관이 의회에서 증언했습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 16:15",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qX24zVFpYS3ZtNkJLS0x4MVR4bEwxd2dTNHUtdUliMjlqUW1qeHZsZWQzUmlOQ3lWdURjZjFRWjl1R3lCZjk0R1JmVFlSRlI2VF81N1FVOVFwYWh4MVRScnpZYmdabDVqWktwcGEtUExzMlJlTUZQdFE4UlliNHc?oc=5"
   },
   {
    "id": "6a56145b0dcd",
@@ -42602,109 +42692,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 13:59",
    "url": "https://zdnet.co.kr/view/?no=20261214135908"
-  },
-  {
-   "id": "a2438c7774ed",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "엔비디아 B300 서버, 중국서 웃돈…美 수출 규제에 암시장가 폭등 - 디지털투데이",
-   "desc": "엔비디아 B300 서버, 중국서 웃돈…美 수출 규제에 암시장가 폭등 디지털투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 13:51",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qN1lhQTA3SDlwTElHWG9uUmhRNGJKNTRaV0xqdXlwTjUxWDlPT3U0T0JRNHVlMnZkWm1aa2VnREVpUnJJQ1NoZjNuTTNjOE9pbnV0R2xrOFlOZk9PVFMwUjBhOFlNcnUzVlY5TlZXN1k4Zzg?oc=5"
-  },
-  {
-   "id": "4d61e7574cca",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)HDC - 투자판단관련주요경영사항 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 13:48",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800392"
-  },
-  {
-   "id": "6b57032eecff",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 獨소재업체 수출통제 명단서 제외…EU와 '제재 맞교환' 관측 - 뉴스1",
-   "desc": "中, 獨소재업체 수출통제 명단서 제외…EU와 '제재 맞교환' 관측 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 13:48",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oQTNZNmRuR09NWEc2VGtrSFlxUnJFTGZ6S0RWaDZJQ1FMc3RzeXlrUGFoNlZLM0VzVHRFS1lqd1hsTkhnVUxSNHNLMWVYZTkxbU1jVXoyOFBzR25oQ1E?oc=5"
-  },
-  {
-   "id": "0a3c794849d4",
-   "cat": "업무",
-   "tags": [],
-   "title": "'광속' AI 데이터센터 시대 성큼…1.6TbE 표준 승인",
-   "desc": "전기전자공학자협회 표준화기구(IEEE SA)가 1.6테라비트 이더넷(1.6TbE)으로 불리는 'IEEE P802.3dj' 표준을 최종 승인했다. IEEE P802.3dj 표준 승인은 AI 데이터센터의 성능 병목 원인…",
-   "src": "디일렉",
-   "date": "2026-12-14 13:47",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66791"
-  },
-  {
-   "id": "f4d3b23a02cd",
-   "cat": "업무",
-   "tags": [],
-   "title": "반도체, 사상 첫 전체 수출 과반 '독주'…ICT 역대 최대 속 대기업·AI 쏠림",
-   "desc": "단일 품목인 반도체 수출이 630억달러로 사상 처음 우리나라 전체 수출의 절반을 넘어섰다. 글로벌 인공지능(AI) 투자 특수로 정보통신산업(ICT) 수출과 무역수지가 나란히 역대 최대 기록을 갈아치웠지만 중소·중견기…",
-   "src": "전자신문",
-   "date": "2026-12-14 13:47",
-   "url": "https://www.etnews.com/20261214000300"
-  },
-  {
-   "id": "724cb30d2703",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한섬 - 최대주주변경",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 13:46",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800338"
-  },
-  {
-   "id": "aef9621d76a7",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 서울중앙지법 부장판사회의, 의결 정족수 미달로 폐회",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 13:45",
-   "url": "https://www.hankyung.com/article/2026121484167"
-  },
-  {
-   "id": "5e33943f8c44",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)IPARK현대산업개발 - 투자판단관련주요경영사항",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 13:44",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800369"
-  },
-  {
-   "id": "04ba9a9eed00",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)에스트래픽 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 13:43",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900357"
   }
  ]
 }
