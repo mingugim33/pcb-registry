@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-18 10:15",
+ "updated": "2026-12-18 10:27",
  "count": 4000,
  "items": [
+  {
+   "id": "655f8c72598b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대모비스 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 10:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000058"
+  },
+  {
+   "id": "60ec6e65ba8c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 청문회서 책임 공방...러트닉 \"대중 수출통제, 무역팀 주도\" - 중앙이코노미뉴스",
+   "desc": "엔비디아 청문회서 책임 공방...러트닉 \"대중 수출통제, 무역팀 주도\" 중앙이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 10:16",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85MFpVb3VaeE5DVVhFbW9qUWltTGdzLUxKMFIzYURucjl1YUJBYnJBRkRGa0VMdlNURUV1LWFBS3dGLXZpOUdWZWM2QldSMElyOTBneVdnNEFQSXVCc3d6LVlFdjQ1QWFYR3dIS0ZJS3owZw?oc=5"
+  },
+  {
+   "id": "6ec97b8f439d",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 측 \"답변서 거의 마무리…탄핵소추권 남용에 초점\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 10:13",
+   "url": "https://www.hankyung.com/article/2026121882077"
+  },
   {
    "id": "e754a7c40be1",
    "cat": "공시",
@@ -18,7 +52,7 @@
    "id": "d4a0d0b466d3",
    "cat": "국제",
    "tags": [],
-   "title": "“공무원 45만명 감축”…'프랑스의 밀레이' 대선 변수로",
+   "title": "지지율 순식간에 5배 뛰었다…프랑스 대선판 뒤흔든 이 남자",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-18 10:06",
@@ -652,8 +686,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "러트닉 “대중 수출통제 지연, 베선트 탓”…공화당도 거센 질타 - 한겨레",
-   "desc": "러트닉 “대중 수출통제 지연, 베선트 탓”…공화당도 거센 질타 한겨레",
+   "title": "러트닉 “대중 수출통제 지연, 베선트 탓”…공화당서도 뭇매 - 한겨레",
+   "desc": "러트닉 “대중 수출통제 지연, 베선트 탓”…공화당서도 뭇매 한겨레",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 08:56",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZMEY0ejBaZ0JOSlJZZkR1LTdEMW5fd1ozQlNJcnhONHRKaGRYTm9fVV9XTGcxcHEyZXl3QmtsQWNROVNRSkU3R1U2cGc4MTRQN1g1bVVJVVpzaE0ySm5NX2paUjJuYlUzMEV3TTNwMA?oc=5"
@@ -42577,38 +42611,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 11:23",
    "url": "https://zdnet.co.kr/view/?no=20261213112319"
-  },
-  {
-   "id": "d1dd9e7d734f",
-   "cat": "IT",
-   "tags": [],
-   "title": "라온메타-동물보건사협회, AI 가상실습 콘텐츠 공동개발",
-   "desc": "[지디넷코리아]라온메타가 한국동물보건사협회와 인공지능(AI), 확장현실(XR) 기반 가상실습 플랫폼 '메타데미'로 동물보건사 임상실습 교육 콘텐츠를 공동 개발, 보급한다.이들은 이런 내용의 'AI 동물보건 가상실습…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 11:20",
-   "url": "https://zdnet.co.kr/view/?no=20261213111815"
-  },
-  {
-   "id": "0456de4cf2b8",
-   "cat": "일반",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "오픈AI, 내년 초 상장 추진…AI 기기 출시 내년으로 연기",
-   "desc": "인공지능(AI) 모델 챗GPT 개발사 오픈AI가 내년 연초를 상장 목표 시점으로 설정한 것으로 나타났다. 오픈AI는 최근 내년 상반기 중에 기업공개(IPO)를 하겠다는 방침을 관련 업계에 공유했다고 비즈니스 인사이더…",
-   "src": "전자신문",
-   "date": "2026-12-13 11:18",
-   "url": "https://www.etnews.com/20261213000056"
-  },
-  {
-   "id": "aba670e4883f",
-   "cat": "일반",
-   "tags": [],
-   "title": "조희대 탄핵 후폭풍에 연말 국회 '개점휴업'…민생·일몰법안 처리도 비상",
-   "desc": "헌정사상 첫 대법원장 탄핵소추 후폭풍으로 연말 국회가 사실상 개점휴업 상태에 빠졌다. 더불어민주당은 민생법안 처리에 속도를 내며 국면 전환에 나섰지만, 국민의힘은 국회 일정 전면 보이콧과 장외투쟁을 예고했다. 여야…",
-   "src": "전자신문",
-   "date": "2026-12-13 11:16",
-   "url": "https://www.etnews.com/20261213000055"
   }
  ]
 }
