@@ -1,7 +1,141 @@
 {
- "updated": "2026-12-18 08:45",
+ "updated": "2026-12-18 09:00",
  "count": 4000,
  "items": [
+  {
+   "id": "ab0a2d44f5e2",
+   "cat": "업무",
+   "tags": [],
+   "title": "'사상 최대 실적' 마이크론…\"D램·낸드, 2028년까지 공급난\"",
+   "desc": "[지디넷코리아]마이크론이 2027~2028년에도 D램·낸드 공급 부족이 이어질 것이라고 전망했다. 견조한 고객사 인공지능(AI) 수요와 더불어, 고대역폭메모리(HBM) 비중 확대에 따른 D램 공급제약이 심화되고 있다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:57",
+   "url": "https://zdnet.co.kr/view/?no=20261218084935"
+  },
+  {
+   "id": "9b3cf93d0efd",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "러트닉 “대중 수출통제 지연, 베선트 탓”…공화당도 거센 질타 - 한겨레",
+   "desc": "러트닉 “대중 수출통제 지연, 베선트 탓”…공화당도 거센 질타 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 08:56",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZMEY0ejBaZ0JOSlJZZkR1LTdEMW5fd1ozQlNJcnhONHRKaGRYTm9fVV9XTGcxcHEyZXl3QmtsQWNROVNRSkU3R1U2cGc4MTRQN1g1bVVJVVpzaE0ySm5NX2paUjJuYlUzMEV3TTNwMA?oc=5"
+  },
+  {
+   "id": "f6bf82f8f290",
+   "cat": "업무",
+   "tags": [],
+   "title": "LS일렉트릭, 반도체 변압기 美 특허 확보…AI 데이터센터 공략",
+   "desc": "[지디넷코리아]LS일렉트릭이 인공지능(AI) 데이터센터의 전력설비 크기와 제조 비용을 줄일 수 있는 반도체 변압기 기술로 북미 직류(DC) 배전 시장 공략에 나선다.LS일렉트릭은 최근 미국 특허청(USPTO)으로부터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:53",
+   "url": "https://zdnet.co.kr/view/?no=20261218085302"
+  },
+  {
+   "id": "9a119a41aaff",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SNT에너지 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 08:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800093"
+  },
+  {
+   "id": "ba35ee0dbe8e",
+   "cat": "증권",
+   "tags": [],
+   "title": "[오늘의 증권가 콜] '원전 본계약 지연' 두산에너빌리티·현대건설 하향",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 08:48",
+   "url": "https://www.hankyung.com/article/202612187865i"
+  },
+  {
+   "id": "afdb5ac0de55",
+   "cat": "IT",
+   "tags": [],
+   "title": "케이블TV, 매출따라 콘텐츠 대가 조정 제시...\"투자 늘리면 최대 15% 더\"",
+   "desc": "[지디넷코리아]케이블TV 업계가 방송채널사용사업자(PP)에 지급하는 콘텐츠 사용료를 매출에 연동하는 방안을 내놨다. 콘텐츠 투자를 늘린 채널에는 사용료를 최대 15% 더 지급하고 경쟁 플랫폼에 실시간 방송을 동시 송…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:47",
+   "url": "https://zdnet.co.kr/view/?no=20261217220639"
+  },
+  {
+   "id": "33be8c28e9f4",
+   "cat": "IT",
+   "tags": [],
+   "title": "현대차, 신형 싼타페 계약 시작…가솔린 3856만원부터",
+   "desc": "[지디넷코리아]현대자동차가 인공지능(AI) 음성비서와 차세대 하이브리드 시스템을 적용한 신형 싼타페의 계약을 시작한다. 시작 가격은 가솔린 3856만원, 하이브리드 4314만원이다.현대차는 중형 스포츠유틸리티차(SU…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:46",
+   "url": "https://zdnet.co.kr/view/?no=20261218084003"
+  },
+  {
+   "id": "8ae477017a0e",
+   "cat": "증권",
+   "tags": [],
+   "title": "누보, 상장 후 첫 현금배당 실시…\"주주환원 지속할 것\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 08:45",
+   "url": "https://www.hankyung.com/article/2026121878746"
+  },
+  {
+   "id": "503b17dd173b",
+   "cat": "업무",
+   "tags": [],
+   "title": "2세대 갤럭시Z트라이폴드 어떻게 나올까",
+   "desc": "[지디넷코리아]많은 스마트폰 업체들이 2027년과 2028년 폴더블폰 제품군을 대폭 확대하고 성능을 개선할 것으로 예상되는 가운데, 이 시장 선두주자인 삼성전자도 내년에 최소 4종의 신형 폴더블폰을 출시할 전망이다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:43",
+   "url": "https://zdnet.co.kr/view/?no=20261218081707"
+  },
+  {
+   "id": "32e9cb48d69c",
+   "cat": "IT",
+   "tags": [],
+   "title": "EU, 틱톡에 2.7조원 과징금…‘무한 스크롤’ 없애라",
+   "desc": "[지디넷코리아]유럽연합(EU)이 동영상 플랫폼 틱톡에 19억 1000만 유로(약 2조 7489억원) 과징금을 부과하고 무한 스크롤 등 이용자 중독을 유발할 수 있는 기능을 제거하라고 명령했다. 이용자의 과도한 소셜미…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:43",
+   "url": "https://zdnet.co.kr/view/?no=20261218083039"
+  },
+  {
+   "id": "b1f0fbc1d994",
+   "cat": "IT",
+   "tags": [],
+   "title": "박용근 KAIST 교수, 미국 국립발명학술원 펠로우에",
+   "desc": "[지디넷코리아]박용근 KAIST 물리학과 교수가 미국 국립발명학술원(NAI)로부터 2026년 펠로우로 선정됐다.NAI 펠로우는 학술원이 발명가에게 수여하는 최고 영예다. 특허를 기반으로 한 발명이 과학기술 발전과 산…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:42",
+   "url": "https://zdnet.co.kr/view/?no=20261218084251"
+  },
+  {
+   "id": "10b9206399e7",
+   "cat": "IT",
+   "tags": [],
+   "title": "동화일렉트로라이트, 美 ESS용 전해액 3만톤 추가 수주",
+   "desc": "[지디넷코리아]동화일렉트로라이트가 미국에서 에너지저장장치(ESS)용 전해액 3만톤을 추가 수주했다. 인공지능(AI) 데이터센터 투자 확대로 전력저장 수요가 늘면서 현지 공급 물량을 확대하고 있다.동화기업 계열사 동화…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:40",
+   "url": "https://zdnet.co.kr/view/?no=20261218084022"
+  },
+  {
+   "id": "88a9f3334ebd",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 확산 속 내년 채용 화두는 ‘진짜 인재 검증’",
+   "desc": "[지디넷코리아]생성형 AI가 채용 시장 전반에 확산하는 가운데 내년 채용의 핵심 과제로 'AI 포장 검증'과 '조직적합성 검증'이 꼽혔다.한국바른채용인증원은 지난 8~15일 8일간 공공기관·민간기업 인사담당자와 채용…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 08:38",
+   "url": "https://zdnet.co.kr/view/?no=20261218083813"
+  },
   {
    "id": "1975bbdea4d8",
    "cat": "국제",
@@ -11,6 +145,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-18 08:37",
    "url": "https://www.hankyung.com/article/202612187776i"
+  },
+  {
+   "id": "d7c6c7754685",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 반도체 '불기둥'에도 코스피는 주춤…사흘째 상승 시험대",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 08:37",
+   "url": "https://www.hankyung.com/article/202612187831i"
   },
   {
    "id": "e9951ef54c04",
@@ -61,6 +205,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 08:23",
    "url": "https://zdnet.co.kr/view/?no=20261218082346"
+  },
+  {
+   "id": "fc338eabc76d",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"SKT, 대규모 희망퇴직에 4분기 적자전환…내년 이익 반등\"-IBK",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 08:22",
+   "url": "https://www.hankyung.com/article/2026121878236"
   },
   {
    "id": "982ae45fb524",
@@ -126,6 +280,16 @@
    "url": "https://www.hankyung.com/article/202612187703i"
   },
   {
+   "id": "d2ea2e273b53",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마켓라이브] 美 반도체 '불기둥'에도 코스피는 주춤…사흘째 상승 시험대",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 08:13",
+   "url": "https://www.hankyung.com/article/202612187803i"
+  },
+  {
    "id": "1925575eeb67",
    "cat": "IT",
    "tags": [],
@@ -169,6 +333,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 08:01",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JU3YwUFZ6RmxReFpmTW01MGpBcGM2TV9maW9TR2U1TXliSEdqbEctZ0xRQ09kQ3N1N2RCLW9kb09oYW9VTFk1Wmc4WXE3R2F2ZjczM0pqaEtINExoQ1ZhMUt0V3hNMkJDMTdPUUZ3?oc=5"
+  },
+  {
+   "id": "ea7a396e023e",
+   "cat": "증권",
+   "tags": [],
+   "title": "올해 국내 주식형 펀드에 42조원 순유입…수익률 1위 펀드는?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 08:00",
+   "url": "https://www.hankyung.com/article/202612177077i"
   },
   {
    "id": "52ec72768561",
@@ -234,7 +408,7 @@
    "id": "1436ea83bfd4",
    "cat": "증권",
    "tags": [],
-   "title": "\"삼전닉스, 2년 내 공급과잉 우려 시기상조…신규 팹도 시간 필요\"-KB",
+   "title": "삼전닉스 호황 2년 뒤 끝난다고?…\"기우일 뿐\" 반박 나왔다",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-18 07:29",
@@ -352,7 +526,7 @@
    "id": "9b3edf11d723",
    "cat": "증권",
    "tags": [],
-   "title": "AI 반도체 이틀째 질주에…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑]",
+   "title": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-18 06:58",
@@ -394,7 +568,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "뉴욕 증시 급등했지만...'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]",
+   "title": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-18 06:30",
@@ -42415,188 +42589,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-13 06:00",
    "url": "https://zdnet.co.kr/view/?no=20261212182512"
-  },
-  {
-   "id": "66ce82f9fc80",
-   "cat": "일반",
-   "tags": [],
-   "title": "“딱 한 번 만났는데 집요한 협박”…헤어진 여성 살해한 20대 프랑스 남성",
-   "desc": "프랑스의 한 남성이 과거 온라인으로 교제했던 여성을 살해한 혐의로 미국에서 체포됐다. 두 사람은 실제로 단 한 번 만난 사이였으며, 피해 여성은 결별 이후 상대방으로부터 위협을 받고 있다며 경찰에 도움을 요청했지만…",
-   "src": "전자신문",
-   "date": "2026-12-13 06:00",
-   "url": "https://www.etnews.com/20261210000271"
-  },
-  {
-   "id": "13a455a75c09",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"식당 망하게 만들겠다\"…직원 남편의 1억 요구에 '날벼락' [사장님 고충백서]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-13 06:00",
-   "url": "https://www.hankyung.com/article/202612103088i"
-  },
-  {
-   "id": "1218d70c63cf",
-   "cat": "IT",
-   "tags": [],
-   "title": "넥슨, 메이플스토리 겨울 쇼케이스 개최…최고 레벨 350으로 확장",
-   "desc": "[지디넷코리아]넥슨이 ‘메이플스토리’ 캐릭터 최고 레벨을 6년 만에 300에서 350으로 높인다. 내년 1월에는 직업 계열이나 직업군에 관계없이 원하는 직업으로 바꿀 수 있는 ‘직업 변경권’을 내놓는다.넥슨은 12일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 05:58",
-   "url": "https://zdnet.co.kr/view/?no=20261213011720"
-  },
-  {
-   "id": "ff4a74cd325c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 수입 배터리 안보 조사…중국 견제 강화하나",
-   "desc": "[지디넷코리아]트럼프 행정부가 전기차와 전력망 등에 쓰이는 수입 배터리와 관련 제품을 대상으로 국가안보 조사에 착수했다. 해외 공급망 의존이 미국 산업에 미치는 위험을 살펴보는 것으로, 조사 결과에 따라 추가 관세로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 05:57",
-   "url": "https://zdnet.co.kr/view/?no=20261213020503"
-  },
-  {
-   "id": "5594e3965ac6",
-   "cat": "국제",
-   "tags": [],
-   "title": "美, 수입 배터리 안보 조사…중국 견제 강화하나 - 지디넷코리아",
-   "desc": "美, 수입 배터리 안보 조사…중국 견제 강화하나 지디넷코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-13 05:57",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZN2xpR0N3Q3ZQNUNtdm9XYXRtRW5OSHhZcDNkRVBrUC1QakdPbjNPMEJ5NnI0dkpDVWFCX0Eta3RuRnJSMlhqckhwMEw5M0NqTFVneEhn?oc=5"
-  },
-  {
-   "id": "19cc5fe9da16",
-   "cat": "IT",
-   "tags": [],
-   "title": "슈퍼마이크로, DCBBS 선제 관리 서비스에 SuperCloud Software Suite와 AI 기반 운영을 통합해 GPU 및 AI 인프라 가동률 99.9% 보장",
-   "desc": "[지디넷코리아] 전담 전문가, 최적화된 프로세스, 지능형 예비 부품 관리, AI 기반 예측 분석을 결합해 사후 대응 중심의 지원을 선제적 인프라 관리로 전환하고 가동률 99.9% 보장 DCBBS Mission Cri…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 04:10",
-   "url": "https://zdnet.co.kr/view/?no=20261213041014"
-  },
-  {
-   "id": "0cd2335eb18d",
-   "cat": "IT",
-   "tags": [],
-   "title": "두바이 세계 경찰 서밋, 140개국에서 6만 명 이상 참가",
-   "desc": "[지디넷코리아]두바이, 아랍에미리트, 2026년 12월 13일 /PRNewswire/ -- 2022년부터 2026년까지 두바이에서 다섯 차례 열린 세계 경찰 서밋(World Police Summit)에 전 세계 14…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 04:10",
-   "url": "https://zdnet.co.kr/view/?no=20261213041004"
-  },
-  {
-   "id": "b5439b060f1d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기 - 글로벌이코노믹",
-   "desc": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-13 03:50",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLWNRSHFlSHJGNXl0N0NUV1RwNVFRNFBYZlFLXzNxMm9LZkYxaXAyaG9KMDNBNE01dzI3MFY0WURKUEtIbEtXNDNBMEowLUdFWDJPZmZTUzhhbEgwWFpyLUJmNzhTMTJyOVBoMjNtYjZCM2lnUTk4RW9pbHpjLUxXdQ?oc=5"
-  },
-  {
-   "id": "97846ff48355",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "트럼프 관세 인하 기대에 美 알루미늄 할증료 급락 - 글로벌이코노믹",
-   "desc": "트럼프 관세 인하 기대에 美 알루미늄 할증료 급락 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-13 01:00",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZzhCanhVd2s5Mm55VzdRTUMwSXdBQWMxWkQ0NllwcVdyLWE5TFpGRGdjQWl4eWtuV21vYjU0a2U0cU5iLTNtdHFzWlEtQ0RKTWpvc2FvRjFiTXdFTjZUSHF0SzUxekhLY0ZyenJFSENEZUsweDlmMEFCb0VaeTlJUnpB?oc=5"
-  },
-  {
-   "id": "c94f4404a363",
-   "cat": "IT",
-   "tags": [],
-   "title": "아마존, 내년 모바일 AI 기기 시장 진출…AI 안경 내놓을까",
-   "desc": "[지디넷코리아]아마존이 내년부터 모바일 인공지능(AI) 기기 시장에 진출할 예정이다.아스테크니카 등 외신은 11일(현지시간) 파노스 파나이 아마존 기기 및 서비스 부분 수석 부사장이 블룸버그 통신 파워 온 팟캐스트를…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 00:10",
-   "url": "https://zdnet.co.kr/view/?no=20261212073632"
-  },
-  {
-   "id": "1f5ed8431905",
-   "cat": "업무",
-   "tags": [],
-   "title": "엔비디아, AI 서버 안 팔고 빌려준다",
-   "desc": "엔비디아가 일부 클라우드 기업에 인공지능(AI) 반도체를 판매하는 대신 이를 탑재한 서버를 빌려주는 방식으로 사업 모델을 바꾼다. 장비의 소유권을 직접 갖고 어디에서 누가 사용하는지 관리하겠다는 것이다.미국의 수출…",
-   "src": "디일렉",
-   "date": "2026-12-13 00:05",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66735"
-  },
-  {
-   "id": "f939799f174b",
-   "cat": "업무",
-   "tags": [],
-   "title": "태성, 심텍 소캠 기판용 도금장비 첫 공급",
-   "desc": "태성이 심텍에 소캠(SOCAMM) 기판용 비아 필(Via Fill) 동도금장비를 첫 공급한다. 기존 습식(WET) 공정 장비 사업을 도금 공정까지 확대한 것이다.태성은 심텍으로부터 소캠 기판 양산라인용 동도금장비를…",
-   "src": "디일렉",
-   "date": "2026-12-13 00:04",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66736"
-  },
-  {
-   "id": "ac7e33d6d381",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국은 양자 컴퓨팅 기술에 대한 수출 통제를 강화할 것을 제안했다. - Vietnam.vn",
-   "desc": "미국은 양자 컴퓨팅 기술에 대한 수출 통제를 강화할 것을 제안했다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 23:54",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3lwUWQ5aTFBT2xES25OZmdTR19ManR5em45V2hKN1I4R25Rbk5rVE5QcjBvbXVoNUxxRWEyUWJaUzU2ZHluc0Z2dS1nUng2WURHRUZUQ1FyUU03TzRxM0ZlSEd6VkNRNWQ2RlRMV19NSEo3RTRybFZ1STRpOFZzRi1XZkxwaFYxcEY3N0FaLUhEMmM?oc=5"
-  },
-  {
-   "id": "0fe0c1aae129",
-   "cat": "사회",
-   "tags": [],
-   "title": "[부고]김태정(삼성글로벌리서치 부사장)씨 모친상",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-12 23:35",
-   "url": "https://www.hankyung.com/article/202612125984i"
-  },
-  {
-   "id": "3587128c585d",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "엔비디아 젠슨 황, 미국 의회 압박에 직면…AI 반도체 수출 규제 쟁점 부상 - 제민일보",
-   "desc": "엔비디아 젠슨 황, 미국 의회 압박에 직면…AI 반도체 수출 규제 쟁점 부상 제민일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-12 23:10",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PcDdRY2VTSnhVZ252TUFIa29lS3NzTmRLYkp3ME1RLUhPUm9YUC1uSG1wN24tZ0FYZTUtWXp2ODlKN1JFcEh2M2FBZ3J6ZWtudng1T2s4VEJ3OXlESjc1WVdQa1NPNHM?oc=5"
-  },
-  {
-   "id": "13c3ba6592ba",
-   "cat": "일반",
-   "tags": [],
-   "title": "영국서 북한까지 '히치하이킹'으로 가려는 남성…왜?",
-   "desc": "키 2m가 넘고 50kg 이상의 물체를 운반할 수 있는 휴머노이드 로봇이 등장했습니다. 지난 7일(현지시간) 중국 청두 휴머노이드 로봇 혁신센터는 산업 현장에 특화된 로봇 '훙후 2호(Honghu-2)'를 공개했습니…",
-   "src": "전자신문",
-   "date": "2026-12-12 22:30",
-   "url": "https://www.etnews.com/20261210000443"
-  },
-  {
-   "id": "345de769488c",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI 에이전트가 바꾼 경쟁 공식…국산 AI에 기회",
-   "desc": "[지디넷코리아]인공지능(AI) 에이전트 확산으로 국산 AI 모델에도 기회가 생겼다. 높은 성능뿐 아니라 적은 비용으로 업무를 처리하는 능력도 중요해지고 있어서다.글로벌 AI 모델 중개 플랫폼 오픈라우터가 지난 8일(…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-12 22:22",
-   "url": "https://zdnet.co.kr/view/?no=20261211172924"
   }
  ]
 }
