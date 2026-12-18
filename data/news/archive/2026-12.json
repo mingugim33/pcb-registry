@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 11419,
+ "count": 11425,
  "items": [
+  {
+   "id": "adaafdae77f3",
+   "cat": "경제",
+   "tags": [],
+   "title": "쇼호스트·카메라도 필요 없다…AI에 푹 빠진 홈쇼핑 업계 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 12:00",
+   "url": "https://www.hankyung.com/article/202612177385i"
+  },
+  {
+   "id": "2757ef5b3db2",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 12:00",
+   "url": "https://www.hankyung.com/article/2026121886157"
+  },
   {
    "id": "d0b85108e39f",
    "cat": "공시",
@@ -185,6 +205,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800281"
   },
   {
+   "id": "0404542d4417",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"대만 잠수함 웃음거리 됐다\"…한경 보도 인용한 中 관영매체",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 11:15",
+   "url": "https://www.hankyung.com/article/202612188135i"
+  },
+  {
    "id": "bd487601a94c",
    "cat": "공시",
    "tags": [
@@ -195,6 +225,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 11:14",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900264"
+  },
+  {
+   "id": "ad05b4ebb135",
+   "cat": "경제",
+   "tags": [],
+   "title": "하루 만에 67만명…7년 만의 '어벤져스' 귀환에 대박 터진다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 11:14",
+   "url": "https://www.hankyung.com/article/202612187760g"
   },
   {
    "id": "37b583e90b5b",
@@ -267,6 +307,18 @@
    "src": "DART 공시",
    "date": "2026-12-18 11:03",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000084"
+  },
+  {
+   "id": "30766fe9bc7a",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "금요일만 되면 불안했던 개미들…코스피 '급락 징크스' 깨나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-18 11:03",
+   "url": "https://www.hankyung.com/article/2026121884536"
   },
   {
    "id": "c8c41382d6c0",
@@ -1642,6 +1694,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 09:07",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBidXZaV0hyTWJkVFdyZ3p3Y0NLaHFiNWxxS2xTa1pSMU1MMVd5NXF4TnNXU2tDdzJEV2daam1EX2pUbWFwd2xKUTRWVXU0VFZSR1VkbHE5MG1hQjhnNkhrd1hkdXZDUk81RVVz?oc=5"
+  },
+  {
+   "id": "d0ab89c9d43c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "러트닉, 엔비디아 칩 중국 유출 책임 공방…상원 \"수출통제 실패\" 맹공 - 뉴스로드",
+   "desc": "러트닉, 엔비디아 칩 중국 유출 책임 공방…상원 \"수출통제 실패\" 맹공 뉴스로드",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 09:07",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rNy1YOUluZ3FkNHRZck5NWHZFN01Lc000ZGdPb1NYNG10ZmFNclY4WFBrM25hellzR0VJd3djQ0x2R2UxZW5BeHFvakpUYl83MEtIUUc0QTBFdE5wMGd5UDgyX2pPRndzM21B?oc=5"
   },
   {
    "id": "cac7258a63de",
