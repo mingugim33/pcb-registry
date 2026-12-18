@@ -1,7 +1,273 @@
 {
  "month": "2026-12",
- "count": 11732,
+ "count": 11774,
  "items": [
+  {
+   "id": "870439159b6f",
+   "cat": "IT",
+   "tags": [],
+   "title": "원스토어 노사, 부산 이전 협상안 가결…\"부산 근무·퇴직 선택 구성원 권익 보호\"",
+   "desc": "[지디넷코리아]본사 부산 이전을 두고 협의를 이어온 원스토어 노사가 조합원 표결을 거쳐 후속 절차를 밟는다. 노동조합은 투표 참여 조합원 과반이 찬성한 협상안을 바탕으로 회사와 협의를 이어가고, 부산에서 근무를 계속…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 17:56",
+   "url": "https://zdnet.co.kr/view/?no=20261218175628"
+  },
+  {
+   "id": "170d2f2d3217",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)우리금융지주 - 주요사항보고서(상각형조건부자본증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000489"
+  },
+  {
+   "id": "d9c5e75cd380",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비케이홀딩스 - 주요사항보고서(유형자산양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000483"
+  },
+  {
+   "id": "d7d864036624",
+   "cat": "업무",
+   "tags": [],
+   "title": "이글루, 자율형 보안운영 플랫폼 '에어 웍스' 내년 1분기 출시",
+   "desc": "이글루코퍼레이션은 한국인터넷진흥원(KISA)의 '2026년 인공지능(AI) 보안 유망기업 육성 지원사업'을 통해 자율형 보안운영센터(SOC) 구현을 위한 에이전틱 AI 플랫폼 시제품 개발을 완료했다고 18일 밝혔다.…",
+   "src": "디일렉",
+   "date": "2026-12-18 17:54",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67078"
+  },
+  {
+   "id": "80e2f3cbbdfa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)형지글로벌 - 주권매매거래정지기간변경 (주식의 병합, 분할 등 전자등록 변경, 말소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900956"
+  },
+  {
+   "id": "b3141e56ae25",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)형지글로벌 - 주요사항보고서(감자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000459"
+  },
+  {
+   "id": "d5b8874b2611",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)일양약품 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800946"
+  },
+  {
+   "id": "f875e72c62f0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이치브이엠 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900926"
+  },
+  {
+   "id": "679fe5548fe3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엣지파운드리 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000486"
+  },
+  {
+   "id": "d3eab9d2cc16",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대동 - [기재정정]주요사항보고서(회생절차개시신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000482"
+  },
+  {
+   "id": "5daea7dd9908",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)넥사다이내믹스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900953"
+  },
+  {
+   "id": "2ebb56a1c744",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이텍 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000469"
+  },
+  {
+   "id": "56eec8ba074e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)덕양에너젠 - 타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900923"
+  },
+  {
+   "id": "585e275f0183",
+   "cat": "IT",
+   "tags": [],
+   "title": "직장인 10명 중 7명 \"새해엔 AI 활용법 배우겠다\"",
+   "desc": "[지디넷코리아]직장인들은 내년 자기계발·관리에 연간 약 345만원(월평균 약 28만 8000원)을 쓸 계획인 것으로 나타났다.스페이스애드는 직장인 950명을 대상으로 진행한 '2027 직장인 자기계발·관리 트렌드'…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 17:49",
+   "url": "https://zdnet.co.kr/view/?no=20261218174953"
+  },
+  {
+   "id": "d33b49af0910",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)바이오솔루션 - 투자판단관련주요경영사항(임상시험계획승인신청) (펠렛형 동종 연골세포치료제(카티로이드)의 미국 제1/2상 임상시험계획 승인 신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900938"
+  },
+  {
+   "id": "4f13b22a71ba",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '투표지분류기 입찰비리' 선관위 전현직 공무원 2명 구속영장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:48",
+   "url": "https://www.hankyung.com/article/2026121895897"
+  },
+  {
+   "id": "b3110ac8f32e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)농업회사법인주원산오리 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000484"
+  },
+  {
+   "id": "24d8d5655059",
+   "cat": "IT",
+   "tags": [],
+   "title": "블리자드, '디아블로이모탈' 신규 업데이트 '불길속의통치' 적용",
+   "desc": "[지디넷코리아]블리자드 엔터테인먼트가 디아블로 이모탈에서 1년간 이어온 이야기의 마무리를 선보인다. 신규 지역과 우두머리를 추가하고 클랜 간 대결 콘텐츠도 개편한다.블리자드 엔터테인먼트는 액션 RPG '디아블로 이모…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 17:47",
+   "url": "https://zdnet.co.kr/view/?no=20261218171914"
+  },
+  {
+   "id": "a0303e065ba3",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 외교부 ; 해양수산부 ; NH투자증권 등",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:47",
+   "url": "https://www.hankyung.com/article/2026121895881"
+  },
+  {
+   "id": "5d25b28506ec",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 배영숙씨 별세 外",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:47",
+   "url": "https://www.hankyung.com/article/2026121895831"
+  },
+  {
+   "id": "092671853562",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 새해는 양의 해…“내년엔 더 잘될거양”",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:46",
+   "url": "https://www.hankyung.com/article/2026121895121"
+  },
+  {
+   "id": "b702036d1d3d",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG 세탁건조기, 中매체 비교평가서 中하이얼·日도시바 제쳐",
+   "desc": "[지디넷코리아]LG전자 세탁건조기가 중국 매체의 비교평가에서 중국·일본 제품을 제치고 가장 좋은 평가를 받았다. 5대 인버터 부품과 히트펌프 저온 건조, 스팀 구김 방지 기술 등이 좋은 평가를 받았다. 18일 업계에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 17:44",
+   "url": "https://zdnet.co.kr/view/?no=20261218174439"
+  },
+  {
+   "id": "f786b5d20dc4",
+   "cat": "IT",
+   "tags": [],
+   "title": "서울대, LG와 '로봇 연구소' 세운다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:44",
+   "url": "https://www.hankyung.com/article/2026121895101"
+  },
+  {
+   "id": "9faf49675fb4",
+   "cat": "사회",
+   "tags": [],
+   "title": "100억대 보이스피싱 자금세탁 조직 검거",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:44",
+   "url": "https://www.hankyung.com/article/2026121895081"
+  },
   {
    "id": "2bbf2713a844",
    "cat": "공시",
@@ -13,6 +279,96 @@
    "src": "DART 공시",
    "date": "2026-12-18 17:43",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900958"
+  },
+  {
+   "id": "b999fa5c30fe",
+   "cat": "IT",
+   "tags": [],
+   "title": "'GPU 제국'에 찾아온 겨울…엔비디아, 더이상 甲 아니다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:43",
+   "url": "https://www.hankyung.com/article/2026121895621"
+  },
+  {
+   "id": "b32347c3ca3f",
+   "cat": "사회",
+   "tags": [],
+   "title": "주말 영하 8도 '꽁꽁'…일요일 전국 눈·비",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:43",
+   "url": "https://www.hankyung.com/article/2026121895111"
+  },
+  {
+   "id": "1f117e346b0e",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"50분 줄서라고요\"…'컬리푸드페스타' 가보니",
+   "desc": "[지디넷코리아]온라인에서 장을 볼 때마다 맛이 궁금했던 식품들을 한자리에서 비교해 볼 수 있다면 어떨까. 컬리가 연말을 맞아 소비자들이 직접 상품을 맛보고 취향에 맞는 먹거리를 찾을 수 있는 자리를 마련했다.18일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 17:42",
+   "url": "https://zdnet.co.kr/view/?no=20261218173451"
+  },
+  {
+   "id": "f45a2b1688f5",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔씨, 다시 '김택진 원톱 체제'…리니지 넘어설 신작 개발 속도",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:39",
+   "url": "https://www.hankyung.com/article/2026121895291"
+  },
+  {
+   "id": "36ea462bf34a",
+   "cat": "IT",
+   "tags": [],
+   "title": "'자고 일어나면 해킹' 초유의 상황…결국 '특단 카드' 꺼냈다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:35",
+   "url": "https://www.hankyung.com/article/2026121894951"
+  },
+  {
+   "id": "4a80486894dc",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨, '서든어택' 챔피언십 시즌2 결승·쇼케이스 19일 개최",
+   "desc": "[지디넷코리아]넥슨이 서든어택 공식 이스포츠 대회 결승전과 연말 쇼케이스를 한자리에서 개최한다. 나이트와 블랙이 첫 팀 우승에 도전하는 가운데 새해 게임 서비스 방향도 공개한다.넥슨코리아(공동대표 강대현·김정욱)는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 17:34",
+   "url": "https://zdnet.co.kr/view/?no=20261218171641"
+  },
+  {
+   "id": "6062c2ac8398",
+   "cat": "사회",
+   "tags": [],
+   "title": "고대 '曺 탄핵 규탄' 대학가 번지나…\"與, 기각 땐 책임져야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:34",
+   "url": "https://www.hankyung.com/article/2026121894821"
+  },
+  {
+   "id": "100bde2b336c",
+   "cat": "IT",
+   "tags": [],
+   "title": "류컬렉티브, ‘메이메이제이’ 온·오프라인 접점 늘린다",
+   "desc": "[지디넷코리아]류컬렉티브가 이탈리아 컨템포러리 여성복 브랜드 '메이메이제이'의 국내 유통·마케팅을 확대하고 있다. 해외 디자이너 브랜드를 발굴해 한국 시장에 소개하는 류컬렉티브는 올해 8월 이탈리아 카나 이탈리안 쇼…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 17:32",
+   "url": "https://zdnet.co.kr/view/?no=20261218173212"
+  },
+  {
+   "id": "f1acc3f51e1a",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"가게 주인도 안 올리는 수익을\"…윤남노, 예약권 '되팔이'에 분노",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:30",
+   "url": "https://www.hankyung.com/article/202612189430H"
   },
   {
    "id": "498a25a891c6",
@@ -67,6 +423,16 @@
    "url": "https://www.hankyung.com/article/2026121894551"
   },
   {
+   "id": "3d665e1dae32",
+   "cat": "IT",
+   "tags": [],
+   "title": "모더나·머크 들썩…\"mRNA 백신 방광암 재발 방지\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:28",
+   "url": "https://www.hankyung.com/article/2026121894721"
+  },
+  {
    "id": "231ad9f6995d",
    "cat": "IT",
    "tags": [
@@ -99,6 +465,36 @@
    "src": "한국경제 경제",
    "date": "2026-12-18 17:27",
    "url": "https://www.hankyung.com/article/202612189412i"
+  },
+  {
+   "id": "c12e68f98fbe",
+   "cat": "IT",
+   "tags": [],
+   "title": "카톡 '셀프선물' 늘어난 이유는",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:27",
+   "url": "https://www.hankyung.com/article/2026121894541"
+  },
+  {
+   "id": "bfebc90dd962",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부 인증 'K마크' 1호 제품 나온다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:27",
+   "url": "https://www.hankyung.com/article/2026121894571"
+  },
+  {
+   "id": "69df084a2abc",
+   "cat": "IT",
+   "tags": [],
+   "title": "[단독] 'AI 비서' 네이버 버드, 구매경험 담아 리뷰 쓴다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 17:27",
+   "url": "https://www.hankyung.com/article/2026121894601"
   },
   {
    "id": "7855cf4b2b04",
@@ -163,6 +559,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-18 17:25",
    "url": "https://www.hankyung.com/article/2026121894521"
+  },
+  {
+   "id": "fd1db782bcde",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"자궁 나이 43세→28세\"…167억어치 팔린 '임신 영양제' 실체",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:24",
+   "url": "https://www.hankyung.com/article/202612189415H"
   },
   {
    "id": "1acf94891ab1",
@@ -477,6 +883,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261218152555"
   },
   {
+   "id": "348327261cd2",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울남부지법 판사들 \"탄핵소추 사법권 독립 침해…깊은 유감\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 17:06",
+   "url": "https://www.hankyung.com/article/2026121894137"
+  },
+  {
    "id": "56601e38a499",
    "cat": "업무",
    "tags": [],
@@ -677,6 +1093,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 16:51",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900787"
+  },
+  {
+   "id": "871598b927b3",
+   "cat": "사회",
+   "tags": [],
+   "title": "고대 이어 서울대도…'대법원장 탄핵 규탄' 학생총회 추진 움직임",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 16:51",
+   "url": "https://www.hankyung.com/article/202612189277H"
   },
   {
    "id": "b98069488e84",
@@ -1015,6 +1441,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-18 16:34",
    "url": "https://www.hankyung.com/article/202612188957i"
+  },
+  {
+   "id": "a62474995ed6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "(참고자료)미 연방대법원, IEEPA 관세 위법·무효 판결 - 서울Pn",
+   "desc": "(참고자료)미 연방대법원, IEEPA 관세 위법·무효 판결 서울Pn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 16:33",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QaFczMXFWcERsYkFHb0d0M2tMZ2dEcmx5enhsNVpZdEZPV3ZXWk1JbktnZkJzSHN6dW5sVkh2VlNZWDJ6QjJzYm5zRFRsdmM5TUxZa0xBVHlOOTVVUEQtb0ZFcnVnNVBpcS05aXhvNGlSX25ITDV5SnBR?oc=5"
   },
   {
    "id": "2a29728f2434",
@@ -3499,6 +3937,19 @@
    "src": "한국경제 경제",
    "date": "2026-12-18 11:14",
    "url": "https://www.hankyung.com/article/202612187760g"
+  },
+  {
+   "id": "b32fcf4e5651",
+   "cat": "국제",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "엔비디아, 수출통제 완화 위해 조직적 로비·비밀 여론전...젠슨 황 딸도 관여 - YTN 사이언스",
+   "desc": "엔비디아, 수출통제 완화 위해 조직적 로비·비밀 여론전...젠슨 황 딸도 관여 YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 11:14",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM1dNcGtHZkJpNzFlUmR4bDhlTElXcXVOWlBrQzBUN0RMQlcwX2ljVllaOVZ1TTdSNEIyS0dDRGdGc291eTJUSFAzelBaMlVqZWFnU3hQZkV0dWM5T29TblJoZ3EwMjVDUEE3XzFMc2pZSlZBanlyekpoQVRBZ2NxVlQ5TXB1WXlMUGdETw?oc=5"
   },
   {
    "id": "37b583e90b5b",
