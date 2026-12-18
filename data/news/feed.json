@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 22:45",
+ "updated": "2026-12-18 23:45",
  "count": 4000,
  "items": [
   {
@@ -11,6 +11,16 @@
    "src": "전자신문",
    "date": "2026-12-18 22:30",
    "url": "https://www.etnews.com/20261217000426"
+  },
+  {
+   "id": "9c17f4fd2e1f",
+   "cat": "업무",
+   "tags": [],
+   "title": "Korea awards up to $14.9 million to SN Display's hybrid perovskite-OLED microdisplay project",
+   "desc": "Korea's Ministry of SMEs and Startups has selected SN Display to lead the main research phase of a project to develop hy…",
+   "src": "OLED-Info",
+   "date": "2026-12-18 22:24",
+   "url": "https://www.oled-info.com/korea-awards-149-million-sn-displays-hybrid-perovskite-oled-microdisplay"
   },
   {
    "id": "fa6d55754799",
@@ -26,7 +36,7 @@
    "id": "00157b911305",
    "cat": "IT",
    "tags": [],
-   "title": "\"연봉만 2억원\" 꿈의 직업 뭐길래…직장인 50만명 월급 '깜짝'",
+   "title": "'우리 회사로 와주세요\"…'연봉 2.7억' 꿈의 직업 뭐길래",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-18 22:18",
@@ -42664,18 +42674,6 @@
    "src": "디일렉",
    "date": "2026-12-14 14:19",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66765"
-  },
-  {
-   "id": "d2ce61ba1221",
-   "cat": "업무",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "삼성전자, 리벨리온에 3000억원 투자 추진",
-   "desc": "삼성전자가 국내 인공지능(AI) 반도체 설계기업 리벨리온에 3000억원 규모의 지분 투자를 추진한다. 투자가 성사되면 삼성전자의 국내 비상장 벤처기업 투자 가운데 최대 규모가 될 전망이다.14일 업계에 따르면 삼성전…",
-   "src": "디일렉",
-   "date": "2026-12-14 14:19",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66770"
   }
  ]
 }
