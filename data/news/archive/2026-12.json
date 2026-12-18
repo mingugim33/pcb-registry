@@ -1,7 +1,47 @@
 {
  "month": "2026-12",
- "count": 11873,
+ "count": 11880,
  "items": [
+  {
+   "id": "92a26845dae5",
+   "cat": "일반",
+   "tags": [],
+   "title": "'회피 기술' 터득한 로봇...16초간 공격 10번 다 피했다",
+   "desc": "휘두르는 막대기를 몸을 숙이거나 뛰어올라 피하는 휴머노이드 로봇이 등장했습니다. 최근 미국 UC버클리 연구진은 로봇이 사람과 같은 공간에서 안전하게 활동할 수 있도록 전신 안전 제어 기술 '슈퍼세이프'를 개발했습니다…",
+   "src": "전자신문",
+   "date": "2026-12-18 22:30",
+   "url": "https://www.etnews.com/20261217000426"
+  },
+  {
+   "id": "fa6d55754799",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 22:21",
+   "url": "https://www.hankyung.com/article/2026121897947"
+  },
+  {
+   "id": "00157b911305",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"연봉만 2억원\" 꿈의 직업 뭐길래…직장인 50만명 월급 '깜짝'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 22:18",
+   "url": "https://www.hankyung.com/article/2026121897877"
+  },
+  {
+   "id": "3b30c0693123",
+   "cat": "업무",
+   "tags": [],
+   "title": "“메모리 없어서 못판다” 역대급 실적 마이크론의 자신감…“삼전닉스도 끄떡 없다”",
+   "desc": "메모리 반도체 현물가격이 하락하면서 슈퍼사이클 정점론이 제기되고 있지만, 미국 마이크론은 역대 최대 실적을 기록하며 정반대의 시장 전망을 내놨다. 인공지능(AI) 데이터센터 투자가 메모리 수요를 끌어올리면서 2028…",
+   "src": "전자신문",
+   "date": "2026-12-18 22:08",
+   "url": "https://www.etnews.com/20261218000472"
+  },
   {
    "id": "bab28c2f19e0",
    "cat": "국제",
@@ -11,6 +51,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-18 22:03",
    "url": "https://www.hankyung.com/article/2026121897897"
+  },
+  {
+   "id": "51696a2c7aeb",
+   "cat": "경제",
+   "tags": [],
+   "title": "연봉 8000만원 남편 대신 아내 카드 썼더니…'뜻밖의 효과' [연말정산의 고수]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 22:00",
+   "url": "https://www.hankyung.com/article/2026120245736"
+  },
+  {
+   "id": "8570315690b2",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"네이버 블로그 아예 안 봤다\"…추천 요청했더니 '뜻밖의 결과'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 21:45",
+   "url": "https://www.hankyung.com/article/2026121897677"
   },
   {
    "id": "dd1c2e74e934",
@@ -31,6 +91,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 21:25",
    "url": "https://zdnet.co.kr/view/?no=20261218212308"
+  },
+  {
+   "id": "5e171f443792",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "물가 급상승에 맥도날드도 못먹자 트럼프 농·축산물 관세폐지 - JTBC",
+   "desc": "물가 급상승에 맥도날드도 못먹자 트럼프 농·축산물 관세폐지 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 21:25",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OcDgyTU9BdHFsVGVtWUZwWVZ0Zk5WNHZkaV94Zk9TWGtQZHJOaFZ0bnZfN0RaR0N6a0NZVmZ4XzEwVEdmbnMwZWhnZld1aVpGYUJlNTh6LUxHV3FKa0N4aE9ydzlpZnM1UXc?oc=5"
   },
   {
    "id": "41d02742c054",
