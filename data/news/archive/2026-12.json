@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 11711,
+ "count": 11732,
  "items": [
+  {
+   "id": "2bbf2713a844",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서한 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900958"
+  },
   {
    "id": "498a25a891c6",
    "cat": "공시",
@@ -13,6 +25,46 @@
    "src": "DART 공시",
    "date": "2026-12-18 17:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900937"
+  },
+  {
+   "id": "5a08bd5a885e",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"한은, 결정된 것 없는데 파업 거론 과해\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:29",
+   "url": "https://www.hankyung.com/article/2026121894661"
+  },
+  {
+   "id": "cdaefc58c551",
+   "cat": "경제",
+   "tags": [],
+   "title": "새만금 투자 2배 늘린 현대차, '피지컬 AI 두뇌' 속도전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:29",
+   "url": "https://www.hankyung.com/article/2026121894591"
+  },
+  {
+   "id": "de53d9a48312",
+   "cat": "업무",
+   "tags": [],
+   "title": "마이크론, 분기 영업익 역대 최대…\"2028년까지 메모리 공급부족\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:29",
+   "url": "https://www.hankyung.com/article/2026121894751"
+  },
+  {
+   "id": "09384541c942",
+   "cat": "경제",
+   "tags": [],
+   "title": "경영진 300명 모았다…LG전자, 내년 전략점검",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:28",
+   "url": "https://www.hankyung.com/article/2026121894551"
   },
   {
    "id": "231ad9f6995d",
@@ -39,6 +91,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800933"
   },
   {
+   "id": "608ec79400c2",
+   "cat": "경제",
+   "tags": [],
+   "title": "전기 만드는 기술 넘어 파는 기술로…日 재생에너지 산업의 새 경쟁력",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:27",
+   "url": "https://www.hankyung.com/article/202612189412i"
+  },
+  {
+   "id": "7855cf4b2b04",
+   "cat": "경제",
+   "tags": [],
+   "title": "건강에 지갑 여는 3040, 백화점 '웰니스 매장' 경쟁",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:26",
+   "url": "https://www.hankyung.com/article/2026121894501"
+  },
+  {
+   "id": "5ca22a0b0e73",
+   "cat": "경제",
+   "tags": [],
+   "title": "풀무원 냉동김밥 中서 '열풍'…2년 만에 580만 줄 팔려",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:26",
+   "url": "https://www.hankyung.com/article/2026121894511"
+  },
+  {
    "id": "d34b3f9fe56a",
    "cat": "공시",
    "tags": [
@@ -61,6 +143,26 @@
    "src": "DART 공시",
    "date": "2026-12-18 17:25",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900924"
+  },
+  {
+   "id": "54f4ff7a5550",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"외국인 몰리는 마트까지 강제 휴업, 시대착오적\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:25",
+   "url": "https://www.hankyung.com/article/2026121894481"
+  },
+  {
+   "id": "2f2a94945a8f",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"가락시장 경매 채소, 온라인 주문 받아요\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:25",
+   "url": "https://www.hankyung.com/article/2026121894521"
   },
   {
    "id": "1acf94891ab1",
@@ -451,6 +553,16 @@
    "url": "https://www.oled-info.com/chinas-nite-ships-86-gen-vacuum-drying-system-tcl-csots-t8-inkjet-printed-oled"
   },
   {
+   "id": "fc72b12e9acf",
+   "cat": "경제",
+   "tags": [],
+   "title": "고객 돈이 공장 투자비 넘었다…마이크론의 달라진 증설 공식 [김주완의 글로벌머니 X파일]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 17:00",
+   "url": "https://www.hankyung.com/article/202612188815i"
+  },
+  {
    "id": "9c516ea2adfd",
    "cat": "업무",
    "tags": [],
@@ -521,6 +633,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 16:54",
    "url": "https://zdnet.co.kr/view/?no=20261218002732"
+  },
+  {
+   "id": "d16d92d7175c",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대지에프홀딩스, 현대홈쇼핑지주 흡수합병…배당수익 1000억원 기대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 16:53",
+   "url": "https://www.hankyung.com/article/202612189310g"
   },
   {
    "id": "83551392e80d",
@@ -1713,6 +1835,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000246"
   },
   {
+   "id": "26b6db8b5b24",
+   "cat": "일반",
+   "tags": [],
+   "title": "김민석, 전남광주 찾아 “예산 확보 총력”…당내 갈등엔 “어려울수록 절제해야”",
+   "desc": "더불어민주당이 전남광주통합특별시 출범 이후 첫 예산 성과를 강조하며 지역 균형발전과 첨단산업 육성에 속도를 내겠다고 밝혔다. 김민석 민주당 대표는 당내 갈등과 조희대 대법원장 탄핵 정국을 둘러싼 논란과 관련해 “어려…",
+   "src": "전자신문",
+   "date": "2026-12-18 15:23",
+   "url": "https://www.etnews.com/20261218000369"
+  },
+  {
    "id": "54224bf98627",
    "cat": "공시",
    "tags": [
@@ -2311,6 +2443,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800393"
   },
   {
+   "id": "5b9dabdd109d",
+   "cat": "일반",
+   "tags": [],
+   "title": "내년 정책금융 260조5000억원 공급…국민성장펀드와 역할 분담, AI·벤처 집중 지원",
+   "desc": "금융당국이 내년 정책금융을 국민성장펀드와 상호 보완적인 이원화 구조로 운용하며 벤처·중소기업 육성과 기업 경영애로 해소, 인공지능(AI) 분야에 자금을 집중적으로 투입한다. 비수도권 자금 공급 비중도 끌어올리고 초광…",
+   "src": "전자신문",
+   "date": "2026-12-18 14:08",
+   "url": "https://www.etnews.com/20261218000299"
+  },
+  {
    "id": "bd60d68361a7",
    "cat": "국제",
    "tags": [],
@@ -2339,6 +2481,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-18 14:04",
    "url": "https://www.hankyung.com/article/202612187965i"
+  },
+  {
+   "id": "93e25ff0fcc8",
+   "cat": "국제",
+   "tags": [],
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "desc": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 14:04",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vTkMxaE1TOHlLU3JFQUgxVmJ0VUpYMU1jQnV6S2FkN2Z3UUx6b3lvV3dHREVVbmZTYWVjNTdLMFp3U3BVS1pBd21BTDJiY2lyZVNfdzJlT2hZc1pB?oc=5"
   },
   {
    "id": "3e5e4e264ee7",
@@ -2775,6 +2927,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261218131003"
   },
   {
+   "id": "5c7c0f5af5e7",
+   "cat": "일반",
+   "tags": [],
+   "title": "장동혁, 한동훈 '당게 사건' 정조준…“가족 아닌 3명 아이디가 본질”",
+   "desc": "장동혁 국민의힘 대표가 18일 한동훈 무소속 의원의 제명 사유인 이른바 '당원 게시판(당게) 사건' 조사 내용을 공개하며 공세를 재개했다. 장 대표는 이날 법원에 제출할 답변서를 통해 한 의원이 당게 사건에 직접 연…",
+   "src": "전자신문",
+   "date": "2026-12-18 13:07",
+   "url": "https://www.etnews.com/20261218000257"
+  },
+  {
    "id": "15cc5e004f92",
    "cat": "공시",
    "tags": [
@@ -3075,6 +3237,16 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tYTN6MGptQVFoY0ZvZW00d0tuZURoMV9HRnYtWERfNklhZTBydWVRQUZsVGFLVTlibndfT0NDSHM1UDJzaXl6TWZrTHIyWUxDUm94d1A0aExPa1RzbTd6V3AyNjY0WkxfRmJORXpXVmFjZw?oc=5"
   },
   {
+   "id": "fc6c95e8db52",
+   "cat": "일반",
+   "tags": [],
+   "title": "정부, 대미투자 1호 사업 76억달러 추가 집행…22일까지 송금",
+   "desc": "정부가 한미전략투자 1호 사업인 미국 텍사스 가스복합화력발전 프로젝트에 76억달러를 추가 투입한다. 지난 9월 송금한 1차 투자금 24억달러를 포함하면 누적 투자금은 100억달러에 달하게 된다. 재정경제부와 한미전략…",
+   "src": "전자신문",
+   "date": "2026-12-18 11:42",
+   "url": "https://www.etnews.com/20261218000234"
+  },
+  {
    "id": "d0b85108e39f",
    "cat": "공시",
    "tags": [
@@ -3209,6 +3381,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261218102222"
   },
   {
+   "id": "207ef18d51fd",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI 해킹에 AI로 맞선다…정부 보안 특파모 내년 1월 가동",
+   "desc": "정부가 내년 1월부터 보안 특화 인공지능(AI) 파운데이션 모델(특파모)을 가동한다. AI를 활용한 해킹에 대응해 국가 보안체계를 상시 예방과 능동 방어 중심으로 전환한다. 개인정보보호위원회·과학기술정보통신부 등 관…",
+   "src": "전자신문",
+   "date": "2026-12-18 11:25",
+   "url": "https://www.etnews.com/20261218000224"
+  },
+  {
    "id": "4aa5e42f5b20",
    "cat": "공시",
    "tags": [
@@ -3253,6 +3435,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 11:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800254"
+  },
+  {
+   "id": "e025b0812f4a",
+   "cat": "일반",
+   "tags": [],
+   "title": "국힘, 서울역서 장외 여론전…정점식 “李 대통령, 대법원장 탄핵에 침묵, 비겁하다”",
+   "desc": "국민의힘이 18일 서울역에서 현장 원내대책회의를 열고 조희대 대법원장 탄핵소추의 부당성을 알리는 장외 여론전을 이어갔다. 이재명 대통령의 한준호 행정안전부 장관 임명을 두고도 '국민에 대한 선전포고'라며 대여 공세…",
+   "src": "전자신문",
+   "date": "2026-12-18 11:19",
+   "url": "https://www.etnews.com/20261218000220"
   },
   {
    "id": "d80081d1c3fe",
@@ -4107,6 +4299,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261218091050"
   },
   {
+   "id": "6dd1290ac5f7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한-페루, 방산 넘어 조선·핵심광물 협력 확대…중남미 시장 공략",
+   "desc": "한국과 페루가 방위산업을 중심으로 구축한 협력 관계를 민간 조선과 항공우주, 핵심광물, 기후변화 대응 등 전략산업 전반으로 확대한다. 잠수함 공동생산을 추진하고 아연 장기 공급망도 확보한다. 자유무역협정(FTA) 현…",
+   "src": "전자신문",
+   "date": "2026-12-18 10:15",
+   "url": "https://www.etnews.com/20261218000171"
+  },
+  {
    "id": "e2af28d0f983",
    "cat": "증권",
    "tags": [],
@@ -4701,6 +4905,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-18 09:20",
    "url": "https://www.hankyung.com/article/202612188030i"
+  },
+  {
+   "id": "4cbca2dc5ead",
+   "cat": "일반",
+   "tags": [],
+   "title": "현대차 '더 뉴 싼타페' 가솔린 3856만원·하이브리드 4314만원부터",
+   "desc": "현대자동차가 18일 중형 SUV '더 뉴 싼타페'의 계약을 시작한다. 판매 가격은 가솔린 2.5 터보 기준 3856만원부터, 1.6 터보 하이브리드는 4314만원부터다. 개별소비세 5% 기준 가솔린 2.5 터보 모델…",
+   "src": "전자신문",
+   "date": "2026-12-18 09:20",
+   "url": "https://www.etnews.com/20261218000092"
   },
   {
    "id": "c509a2c34e41",
