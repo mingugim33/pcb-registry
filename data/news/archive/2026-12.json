@@ -1,7 +1,195 @@
 {
  "month": "2026-12",
- "count": 11460,
+ "count": 11491,
  "items": [
+  {
+   "id": "f550ab43619a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)F&F - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800388"
+  },
+  {
+   "id": "f72a4730c74d",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG전자, 확대경영회의 개최...류재철 CEO 주재 사업 점검",
+   "desc": "[지디넷코리아]LG전자가 류재철 최고경영자(CEO) 주재로 18일 경기 평택 디지털파크에서 전사 확대경영회의를 개최한다. 확대경영회의에선 국내외 경영진이 전체 경영현황과 중장기 전략방향을 점검한다. 본사·사업본부 임…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:56",
+   "url": "https://zdnet.co.kr/view/?no=20261218135659"
+  },
+  {
+   "id": "10c482785df4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HL D&I - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800401"
+  },
+  {
+   "id": "24d09102f349",
+   "cat": "업무",
+   "tags": [],
+   "title": "엠게임, 자사주 41만6834주 소각…올해 주주환원 124억원",
+   "desc": "엠게임이 오는 28일 20억원 규모의 자사주 41만6834주를 소각한다. 올해 들어 두 번째 자사주 소각이다.소각 대상은 지난 6월 26일 이사회 결의에 따라 6월 30일부터 7월 24일까지 장내에서 매입한 주식 전…",
+   "src": "디일렉",
+   "date": "2026-12-18 13:53",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67039"
+  },
+  {
+   "id": "2b88fa724a2f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)메가스터디교육 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000139"
+  },
+  {
+   "id": "65342113ec79",
+   "cat": "업무",
+   "tags": [],
+   "title": "일은 AI가 하고 책임은 사람이 진다…AI 비서 약관 '논란'",
+   "desc": "인공지능(AI) 비서가 이용자의 지시와 달리 상품을 구매하거나 이메일을 발송해 피해를 입혔다면 누가 책임져야 할까.국내외 주요 AI 비서 서비스 업체들이 이용약관을 통해 AI가 수행한 업무에 대한 책임을 이용자에게…",
+   "src": "디일렉",
+   "date": "2026-12-18 13:52",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67037"
+  },
+  {
+   "id": "c38c12a2648a",
+   "cat": "IT",
+   "tags": [],
+   "title": "현대지에프홀딩스, 홈쇼핑지주 흡수합병…지배구조 정리",
+   "desc": "[지디넷코리아]현대백화점그룹 지주회사인 현대지에프홀딩스가 현대홈쇼핑지주를 흡수합병한다. 중간 지주회사를 없애 지배구조를 단순화하고 계열사 배당과 현금성 자산을 직접 확보해 주주환원과 재무구조 개선에 활용한다는 계획이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:52",
+   "url": "https://zdnet.co.kr/view/?no=20261218133506"
+  },
+  {
+   "id": "3bdf440e2677",
+   "cat": "IT",
+   "tags": [],
+   "title": "그라비티, ‘레퀴엠M’ 유럽-튀르키예 정식 출시",
+   "desc": "[지디넷코리아]그라비티가 다크 판타지 모바일 MMORPG ‘레퀴엠M’의 서비스 지역을 한국에 이어 유럽과 튀르키예로 확대했다.그라비티는 ‘레퀴엠M’을 유럽과 튀르키예에 정식 출시했다고 18일 밝혔다. 이용자는 한국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:51",
+   "url": "https://zdnet.co.kr/view/?no=20261218135152"
+  },
+  {
+   "id": "d4b3ce1afd29",
+   "cat": "국제",
+   "tags": [],
+   "title": "이제 푸틴의 자산을 몰수할 때다[이번주 WSJ]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 13:50",
+   "url": "https://www.hankyung.com/article/202612188754i"
+  },
+  {
+   "id": "8176044593e5",
+   "cat": "IT",
+   "tags": [],
+   "title": "레드햇, 양자내성암호 준비도 무료 진단…기업 보안체계 전환 지원",
+   "desc": "[지디넷코리아]레드햇이 양자컴퓨팅 기술 발전에 따른 기업의 보안 위협 대응 지원에 나섰다.레드햇은 레드햇 컨설팅을 통해 '양자내성암호 준비도 진단' 서비스를 무상으로 출시했다고 18일 밝혔다.최근 양자컴퓨팅 기술 발…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:48",
+   "url": "https://zdnet.co.kr/view/?no=20261218134752"
+  },
+  {
+   "id": "b61ab71a5c90",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD한국조선해양 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800383"
+  },
+  {
+   "id": "763bd5474af5",
+   "cat": "IT",
+   "tags": [
+    "공시"
+   ],
+   "title": "폴라리스AI핸디, 기관 그룹웨어에 양자보안 적용…공공시장 공략",
+   "desc": "[지디넷코리아]폴라리스AI핸디가 국내 양자보안 전문기업들의 기술을 공공기관 그룹웨어에 접목하며 차세대 공공 보안시장 공략에 나선다.폴라리스AI핸디는 국내 양자보안 전문기업 기술·솔루션을 결합한 차세대 공공기관 그룹웨…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:42",
+   "url": "https://zdnet.co.kr/view/?no=20261218134201"
+  },
+  {
+   "id": "9d48133ea97d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD현대중공업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800375"
+  },
+  {
+   "id": "9517a875d0a5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)현대홈쇼핑지주 - 회사합병결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000148"
+  },
+  {
+   "id": "378bca899e33",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)산일전기 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800369"
+  },
+  {
+   "id": "6bf4ce3dfc36",
+   "cat": "IT",
+   "tags": [],
+   "title": "굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원",
+   "desc": "[지디넷코리아]굿어스데이터가 오라클 인공지능(AI) 데이터베이스(DB) 기술을 활용해 의료기관의 업무 혁신 지원에 나섰다.자연어 기반 병원 운영 지표 조회부터 내부 규정 검색, 업무 시스템 연계까지 지원해 의료기관의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:37",
+   "url": "https://zdnet.co.kr/view/?no=20261218133613"
+  },
+  {
+   "id": "93850754f2a8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "반도체 수출통제에 관한 미 의회의 상식적인 판단[이번주 WSJ]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 13:36",
+   "url": "https://www.hankyung.com/article/202612188699i"
+  },
   {
    "id": "7d2578bdaa4d",
    "cat": "업무",
@@ -25,6 +213,36 @@
    "src": "DART 공시",
    "date": "2026-12-18 13:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800368"
+  },
+  {
+   "id": "20aab03baf84",
+   "cat": "IT",
+   "tags": [],
+   "title": "브리스캔영, 금융권 특화 CEO 선임 검증 솔루션 출시",
+   "desc": "[지디넷코리아]브리스캔영어쏘시에이츠(이하 브리스캔영)가 금융회사 이사회의 객관적인 CEO 선임을 돕는 특화 검증 솔루션 '리더십 디시전 인텔리전스'를 출시한다. 후보 발굴부터 비교·평가, 판단 근거 확보까지 전 과정…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:30",
+   "url": "https://zdnet.co.kr/view/?no=20261218133059"
+  },
+  {
+   "id": "b6bc9f37084b",
+   "cat": "국제",
+   "tags": [],
+   "title": "日 금리 인상에 엔화 반등…달러당 160엔대 복귀",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 13:29",
+   "url": "https://www.hankyung.com/article/202612188723i"
+  },
+  {
+   "id": "2af41237f8eb",
+   "cat": "사회",
+   "tags": [],
+   "title": "교육부 차관, 수능 서·논술형 도입 신중론…\"사교육 유발 최소화해야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 13:29",
+   "url": "https://www.hankyung.com/article/202612188692i"
   },
   {
    "id": "793b995448de",
@@ -69,6 +287,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261218131735"
   },
   {
+   "id": "6e03ead399d3",
+   "cat": "일반",
+   "tags": [],
+   "title": "빨리 걷기 vs 느리게 걷기, 20년 더 산다면?…47만명 분석했더니 놀라운 결과",
+   "desc": "평소 보행 속도가 빠른 사람이 천천히 걷는 사람보다 더 오래 살 가능성이 크다는 연구 결과가 공개됐다. 영국 성인 약 47만명을 대상으로 한 분석에서 체질량지수(BMI)와 상관없이 이 같은 차이가 확인됐다. 16일…",
+   "src": "전자신문",
+   "date": "2026-12-18 13:15",
+   "url": "https://www.etnews.com/20261217000473"
+  },
+  {
+   "id": "a2da706070d0",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] \"생명나눔 함께해요\"…명동 거리에 등장한 이색 산타들",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 13:15",
+   "url": "https://www.hankyung.com/article/202612188701i"
+  },
+  {
    "id": "e03919172620",
    "cat": "업무",
    "tags": [],
@@ -77,6 +315,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 13:12",
    "url": "https://zdnet.co.kr/view/?no=20261218131132"
+  },
+  {
+   "id": "510c71d6dffb",
+   "cat": "사회",
+   "tags": [],
+   "title": "개그맨 꿈꾸던 남희석 딸…서울대·이대 약대 동시 합격 '경사'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 13:12",
+   "url": "https://www.hankyung.com/article/202612188667H"
   },
   {
    "id": "28a77a5d6120",
@@ -145,6 +393,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000122"
   },
   {
+   "id": "a6b325f36e6a",
+   "cat": "국제",
+   "tags": [],
+   "title": "'팍스 실리카' 주도 美 국무부 헬버그 경제차관 사임 [이상은의 워싱턴나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 12:58",
+   "url": "https://www.hankyung.com/article/202612188651i"
+  },
+  {
    "id": "c114cab2e6b3",
    "cat": "업무",
    "tags": [],
@@ -165,6 +423,16 @@
    "src": "디일렉",
    "date": "2026-12-18 12:56",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67038"
+  },
+  {
+   "id": "b35baf1bf44c",
+   "cat": "국제",
+   "tags": [],
+   "title": "日 금리 1.5%로 인상…'잃어버린 30년' 이전으로 돌아갔다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-18 12:56",
+   "url": "https://www.hankyung.com/article/202612188672i"
   },
   {
    "id": "4ab3edbaf1a5",
@@ -209,6 +477,16 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzbzV2STBVZzg3NkZGa0hrcTlncUJFRmlSc1k0Y2YyZzc0eHRncUpIX05DVzJSYzBQb0VDZVF0RVNQdjE2cFhxRWQ5d3I3Nms3VXJtcGNZVkpUeEh5cWF2Y1dMVm9NY0I1b3psR1JQNNIBckFVX3lxTE1KVHpIZTEwaUJTTzFBT2hJLXpEU04zcWEweXhUTHhzVUN5ejNNNG5ISVNFSDQ3QzBvLXVPMmM0ZS1sTkRKQ19neEp0TUlsbE51Ym1qcUFLSlZ3MTdKejk3S2NkX2FmWTl2SXcyVFNHUDQ4Zw?oc=5"
   },
   {
+   "id": "8bedeebe1544",
+   "cat": "IT",
+   "tags": [],
+   "title": "노보노디스크, 위고비 후속 비만약 '글렘웨이' 시판허가",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 12:46",
+   "url": "https://www.hankyung.com/article/202612188663i"
+  },
+  {
    "id": "db1d64bde1ee",
    "cat": "경제",
    "tags": [],
@@ -227,6 +505,26 @@
    "src": "한국경제 연예",
    "date": "2026-12-18 12:43",
    "url": "https://www.hankyung.com/article/202612188653H"
+  },
+  {
+   "id": "f0952e3d46cf",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] \"연말 선물은 여기서\"…서울역에 열린 비밀의 성탄역",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 12:39",
+   "url": "https://www.hankyung.com/article/202612188656i"
+  },
+  {
+   "id": "7e1b6b7b4d2e",
+   "cat": "사회",
+   "tags": [],
+   "title": "'고려대 대자보 훼손' 30대男 검거…\"술 취해 내용도 모르고 범행\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 12:38",
+   "url": "https://www.hankyung.com/article/202612188432i"
   },
   {
    "id": "3c86b1f80273",
@@ -251,6 +549,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900321"
   },
   {
+   "id": "f34e75514441",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 평택 위험물 창고 붕괴 나머지 고립자 1명도 숨진 채 발견",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 12:31",
+   "url": "https://www.hankyung.com/article/2026121886547"
+  },
+  {
    "id": "ed4c3d830d3f",
    "cat": "IT",
    "tags": [],
@@ -271,6 +579,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-18 12:16",
    "url": "https://www.hankyung.com/article/2026121886077"
+  },
+  {
+   "id": "e6c52b99a39b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국·인도, 잠정 무역협정 공동성명 서명… 관세율 17%로 - CEO Economy",
+   "desc": "미국·인도, 잠정 무역협정 공동성명 서명… 관세율 17%로 CEO Economy",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 12:12",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3J0LWdPSWZHWTJ3dVJHczVSb21nMEFuc0JrejVCbTVKWFVjN3NDRFZnYWZOY2x3Q3loSE1nR2ZHUE5QdlBuTEEzSzBaSFdpamRhT0VwY0s4OGE2bW5QTFRkV2ZOWHhOUVBBRTd6Njlyay0wQlpYWHFWSFBWVy01cHdKNXZZbDg0M3pyMzRMUkJZR2xIWmo4R1VGYjVKV01OVUQ3UVF3bXdLQjA1dXMzV1RR?oc=5"
   },
   {
    "id": "6d0ed2d99aa6",
@@ -1181,6 +1501,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 10:29",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Xbld6bzlvZFFzSWx0bzZLUWZIT2FRRE1tZUNTYkE3aDFhVnNKaTFGdWV5TV9zWEl2MU1uaTkweWYyZGhtSTlQWGJzaHFaZkFHYzB6bzRlMVBSYjkzaVdocS11X2t1RDdZS2tnYmhnVGk2YXpOWkVuYdIBeEFVX3lxTE1Xbld6bzlvZFFzSWx0bzZLUWZIT2FRRE1tZUNTYkE3aDFhVnNKaTFGdWV5TV9zWEl2MU1uaTkweWYyZGhtSTlQWGJzaHFaZkFHYzB6bzRlMVBSYjkzaVdocS11X2t1RDdZS2tnYmhnVGk2YXpOWkVuYQ?oc=5"
+  },
+  {
+   "id": "4508252384f3",
+   "cat": "일반",
+   "tags": [],
+   "title": "엔씨, 김택진 단독대표 체제 전환",
+   "desc": "엔씨(NC)가 박병무 공동대표 퇴임과 함께 김택진 단독대표 체제로 전환한다고 18일 밝혔다. 김 대표는 사내 구성원에게 보낸 서한에서 “내년 국내외 게임산업 환경이 어느 때보다 급격한 변화를 맞을 것으로 예상된다”며…",
+   "src": "전자신문",
+   "date": "2026-12-18 10:29",
+   "url": "https://www.etnews.com/20261218000185"
   },
   {
    "id": "2cb0c30629b1",
