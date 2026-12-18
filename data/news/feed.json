@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-18 12:30",
+ "updated": "2026-12-18 12:45",
  "count": 4000,
  "items": [
+  {
+   "id": "85557e66535d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)특수건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 12:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900321"
+  },
+  {
+   "id": "ed4c3d830d3f",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔씨, 김택진 단독대표 체제로…매출 3조 시대 정조준",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 12:28",
+   "url": "https://www.hankyung.com/article/202612188644i"
+  },
   {
    "id": "b9f3ea4a0f51",
    "cat": "국제",
@@ -43,6 +65,30 @@
    "src": "한국경제 국제",
    "date": "2026-12-18 12:00",
    "url": "https://www.hankyung.com/article/2026121886157"
+  },
+  {
+   "id": "22be0dedce04",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "LG화학, 美 고흡수성수지 반덤핑 재심서 덤핑마진 0.00% 예비판정…최종 확정 시 관세 없이 정산·예치관세 0 - www.newscenterkorea.com",
+   "desc": "LG화학, 美 고흡수성수지 반덤핑 재심서 덤핑마진 0.00% 예비판정…최종 확정 시 관세 없이 정산·예치관세 0 www.newscenterkorea.com",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 11:52",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YYmRHWUY2ai1VeFd6QmlWbXk5YmFWZlNSTDZad1czZmtiTzVfaEU1Rmd6bmR0LTVBaGQyVkMtRDdYd3VtQTdab2IxS3pUSURDMFRicFpkOE9ZN1JOYVZHSW5XS0V6d0tsREdSc3JtcUpGUQ?oc=5"
+  },
+  {
+   "id": "7855e1499cb2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "포스코·KG스틸 태국 법인, 美 상무부 '도금강판 우회수출' 예비 긍정판정…2026년 4월 2일 이후 반입분 관세 청산 정지 - https://www.newscenterkorea.com/",
+   "desc": "포스코·KG스틸 태국 법인, 美 상무부 '도금강판 우회수출' 예비 긍정판정…2026년 4월 2일 이후 반입분 관세 청산 정지 https://www.newscenterkorea.com/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 11:43",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tYTN6MGptQVFoY0ZvZW00d0tuZURoMV9HRnYtWERfNklhZTBydWVRQUZsVGFLVTlibndfT0NDSHM1UDJzaXl6TWZrTHIyWUxDUm94d1A0aExPa1RzbTd6V3AyNjY0WkxfRmJORXpXVmFjZw?oc=5"
   },
   {
    "id": "d0b85108e39f",
@@ -371,6 +417,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-18 11:02",
    "url": "https://www.hankyung.com/article/2026121884597"
+  },
+  {
+   "id": "7629446e9d24",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 상원의원이 공급 부족 상품에 대한 관세 재검토를 제안했습니다. - Vietnam.vn",
+   "desc": "미국 상원의원이 공급 부족 상품에 대한 관세 재검토를 제안했습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 11:02",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNF9PMFZycDlsdFVicGFRck50Z3BIQll1bUpSY2FWT1FzbkdtaGwtQUJVTm5TV1pINEZJQmNEdkRpMk5JRUoxVU96VTd3TTh2WFNtQW5qTG15Z2RWNlVidnN6cjhWbW9vOU1KRDFyYTQ3UWYyWndzUm9OSG9MRmZGMnlOTDVyTmRHRnNQSk9nVzhUbEp0OEZaLTEwd1VSdXpQMmZ5RDFR?oc=5"
   },
   {
    "id": "af616ebc8450",
@@ -42585,56 +42643,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-13 18:10",
    "url": "https://www.hankyung.com/article/2026121367301"
-  },
-  {
-   "id": "f547962b6bd6",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성 갤럭시 16년 연속 1위…다이소 100위권 신규 진입",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-13 18:10",
-   "url": "https://www.hankyung.com/article/2026121367321"
-  },
-  {
-   "id": "63491a4d022f",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"딸기값 왜 이래?\"…1만8000원 주고 사 먹었는데 '대반전'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:08",
-   "url": "https://www.hankyung.com/article/2026121367311"
-  },
-  {
-   "id": "17e717f0f45e",
-   "cat": "경제",
-   "tags": [],
-   "title": "삼익·콜텍 '악기 위탁생산'…K팝 덕에 수출 60% 뛰었다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:08",
-   "url": "https://www.hankyung.com/article/2026121368111"
-  },
-  {
-   "id": "4af1eef5be22",
-   "cat": "경제",
-   "tags": [],
-   "title": "불협화음 낸 영창…신사업 하모니 맞춘 삼익",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:04",
-   "url": "https://www.hankyung.com/article/2026121368121"
-  },
-  {
-   "id": "9e8fef1b59dc",
-   "cat": "증권",
-   "tags": [],
-   "title": "韓 완구 '팜팔스', 구글 검색량 급증",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-13 18:04",
-   "url": "https://www.hankyung.com/article/2026121368131"
   }
  ]
 }
