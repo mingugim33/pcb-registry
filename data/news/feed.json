@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 02:15",
+ "updated": "2026-12-19 03:00",
  "count": 4000,
  "items": [
   {
@@ -13,6 +13,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 02:03",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ENkJFeUNnaHhveWdHTV8yVzUtYTRzVUtrVllQOFZPOEV3VlhrNHF2LUp1ZUdoRXE1cTUxSWRacFR2bTlYRVFlZE93QTN5ZWJVWWJMaVhkNzEwb1HSAWBBVV95cUxPUzFaT0ZMY2J1V0FhSmVlSHdWUXMxT2x5cElSOUR2b2dzVGw0VjhzbVN4UFN0NFN3b1RpVHJLbFZEalBrMDRlVkRnWi1ENzBtN3l1bXY0Tk9FOWZRQXdyREc?oc=5"
+  },
+  {
+   "id": "9db0f6ed8d79",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, AI 클라우드 하위 고객까지 심사 요구…수출통제 강화 - 연합뉴스",
+   "desc": "엔비디아, AI 클라우드 하위 고객까지 심사 요구…수출통제 강화 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 02:03",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TMVpPRkxjYnVXQWFKZWVId1ZRczFPbHlwSVI5RHZvZ3NUbDRWOHNtU3hQU3Q0U3dvVGlUcktsVkRqUGswNGVWRGdaLUQ3MG03eXVtdjROT0U5ZlFBd3JER9IBYEFVX3lxTE9TMVpPRkxjYnVXQWFKZWVId1ZRczFPbHlwSVI5RHZvZ3NUbDRWOHNtU3hQU3Q0U3dvVGlUcktsVkRqUGswNGVWRGdaLUQ3MG03eXVtdjROT0U5ZlFBd3JERw?oc=5"
+  },
+  {
+   "id": "39c15ea6333c",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"칩 전쟁서 美약점 쥔 中…러트닉 청문회의 불편한 진실\" - 연합뉴스",
+   "desc": "\"칩 전쟁서 美약점 쥔 中…러트닉 청문회의 불편한 진실\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 01:40",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyZUluWHhsV0RUOGVNLWZaaW1Ob3E3M1RpQXQ2MnotNUVKTi1FMjJiRlkwNWMtQUJaZnA5dktRUlBhRFZFNThYYXJzak92cjBXcWlIQnU2anhnZXZyZzJlT9IBYEFVX3lxTFAyZUluWHhsV0RUOGVNLWZaaW1Ob3E3M1RpQXQ2MnotNUVKTi1FMjJiRlkwNWMtQUJaZnA5dktRUlBhRFZFNThYYXJzak92cjBXcWlIQnU2anhnZXZyZzJlTw?oc=5"
   },
   {
    "id": "abd878b3bd3e",
@@ -866,7 +888,7 @@
    "id": "35ef3619fc39",
    "cat": "IT",
    "tags": [],
-   "title": "'자금난' 네오클라우드 AI 생태계 약한 고리 됐다",
+   "title": "'자금난' 네오클라우드, AI 생태계 약한 고리 됐다",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-18 17:52",
@@ -1334,7 +1356,7 @@
    "id": "90c8f2e69c02",
    "cat": "경제",
    "tags": [],
-   "title": "상상인저축銀 통장 비밀번호 털렸다",
+   "title": "상상인플러스저축은행 통장 비밀번호 털렸다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-18 17:36",
@@ -42662,26 +42684,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-14 14:28",
    "url": "https://www.hankyung.com/article/2026121485737"
-  },
-  {
-   "id": "6883435202d4",
-   "cat": "증권",
-   "tags": [],
-   "title": "서학 초고수, 반도체 지수 상승에 베팅…마이크론·엔비디아 샀다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 14:27",
-   "url": "https://www.hankyung.com/article/202612148362i"
-  },
-  {
-   "id": "9d733a580cba",
-   "cat": "IT",
-   "tags": [],
-   "title": "MS 클라우드 스토리지 장애 11시간 만에 복구…원인 조사 지속",
-   "desc": "[지디넷코리아]마이크로소프트(MS)의 클라우드 서비스 애저에서 발생한 스토리지 장애가 약 11시간 만에 복구됐다. MS는 장애를 일으킨 소프트웨어 오류의 근본 원인을 조사 중이다.14일 마이크로소프트(MS) 애저 공…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 14:24",
-   "url": "https://zdnet.co.kr/view/?no=20261214142225"
   }
  ]
 }
