@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-18 10:30",
+ "updated": "2026-12-18 10:45",
  "count": 4000,
  "items": [
+  {
+   "id": "7d67d0b23e99",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 4개월 영아 학대살해 '해든이 사건' 친모 징역10년 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-18 10:43",
+   "url": "https://www.hankyung.com/article/2026121883657"
+  },
+  {
+   "id": "398457e0091e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HJ중공업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 10:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800212"
+  },
+  {
+   "id": "82a5f0647e26",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코닉오토메이션 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 10:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900211"
+  },
+  {
+   "id": "8b2e83bdaa8a",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프 “반도체 산업 미국으로 돌아와”…한국·대만에 빼앗겼다 주장 - 주간시사매거진",
+   "desc": "트럼프 “반도체 산업 미국으로 돌아와”…한국·대만에 빼앗겼다 주장 주간시사매거진",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 10:31",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRUDRVelZIMTBVLXl3OExFOTlmN1JsQ2YxaVFHTTllVzBYTEJQdnhJSVlta2Q3YTllQ0JHUmZUT3RLUzBaVUR4MEZRZTlYZThQUGVyUkVGNFg2djZqUEljQ2RwV2xDUU1FSGJtM2FR?oc=5"
+  },
+  {
+   "id": "0c52798abedb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)원 - 합병등종료보고서 (주식의포괄적교환ㆍ이전)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 10:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000073"
+  },
   {
    "id": "b93163380126",
    "cat": "IT",
@@ -31,6 +87,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 10:27",
    "url": "https://zdnet.co.kr/view/?no=20261218084409"
+  },
+  {
+   "id": "439b4dce2847",
+   "cat": "IT",
+   "tags": [],
+   "title": "구조조정 마친 엔씨…3년 만에 '김택진 원톱' 체제로",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 10:25",
+   "url": "https://www.hankyung.com/article/202612188279i"
   },
   {
    "id": "e3655c27dc2e",
@@ -171,6 +237,16 @@
    "url": "https://www.hankyung.com/article/2026121882077"
   },
   {
+   "id": "ba5f05b8e8f5",
+   "cat": "IT",
+   "tags": [],
+   "title": "8개월 만에 '4200억 잭팟'…2030 열광한 '아재 게임'의 반전",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 10:13",
+   "url": "https://www.hankyung.com/article/202612188174g"
+  },
+  {
    "id": "721af1026035",
    "cat": "IT",
    "tags": [],
@@ -225,6 +301,16 @@
    "url": "https://www.hankyung.com/article/202612188205i"
   },
   {
+   "id": "af70fbeea5f0",
+   "cat": "IT",
+   "tags": [],
+   "title": "[파이프라인 집중분석]크로스포인트 “삼양바이오팜과 세계 최초 siRNA 항암제 도전… 약물전달 혁신”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 10:06",
+   "url": "https://www.hankyung.com/article/202611308816i"
+  },
+  {
    "id": "5113ca236a99",
    "cat": "경제",
    "tags": [],
@@ -243,6 +329,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 10:05",
    "url": "https://zdnet.co.kr/view/?no=20261218092607"
+  },
+  {
+   "id": "26ef830afff0",
+   "cat": "IT",
+   "tags": [],
+   "title": "[유망 기업]메디웨일 “눈으로 심혈관질환 위험 예측… 美 진출로 성장 속도”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 10:04",
+   "url": "https://www.hankyung.com/article/202611308811i"
   },
   {
    "id": "d347c7cea665",
@@ -42515,98 +42611,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-13 13:30",
    "url": "https://www.hankyung.com/article/2026121364877"
-  },
-  {
-   "id": "5810c72974bb",
-   "cat": "사회",
-   "tags": [],
-   "title": "曺 탄핵에 105개 대학서 시국선언…온라인 지도까지 등장",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-13 13:08",
-   "url": "https://www.hankyung.com/article/2026121364687"
-  },
-  {
-   "id": "469bc3222ffe",
-   "cat": "일반",
-   "tags": [],
-   "title": "[지역 자율형 디지털 혁신 프로젝트] 부산 조선기자재산업 발전 로드맵",
-   "desc": "부산시와 부산정보산업진흥원은 '지역 자율형 디지털 혁신 프로젝트' 사업 일환으로 '부산 조선기자재산업 발전 로드맵'을 수립했다. 조선해양기자재연구원에 위탁해 수립한 로드맵은 대내외 환경 분석을 토대로 중장기 발전 방…",
-   "src": "전자신문",
-   "date": "2026-12-13 13:00",
-   "url": "https://www.etnews.com/20261210000434"
-  },
-  {
-   "id": "cd3d7d1b2392",
-   "cat": "일반",
-   "tags": [],
-   "title": "[지역 자율형 디지털 혁신 프로젝트] 조선기자재 생산성 향상·현장 안전관리 강화",
-   "desc": "조선기자재기업 생산성을 높이고 현장 안전도 확보할 수 있는 일거양득 인공지능(AI) 서비스가 개발됐다. 중견기업에 이어 여러 중소기업 현장 실증을 완료해 상용화 가능성도 높다. 부산광역시와 부산정보산업진흥원은 '20…",
-   "src": "전자신문",
-   "date": "2026-12-13 13:00",
-   "url": "https://www.etnews.com/20261210000431"
-  },
-  {
-   "id": "694d8cbe7725",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"1500원 넘던 게 엊그제인데\"…환율 전망 '대반전' [노정동의 어쩌다 투자자]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-13 13:00",
-   "url": "https://www.hankyung.com/article/2026121144836"
-  },
-  {
-   "id": "c14dd435c432",
-   "cat": "일반",
-   "tags": [],
-   "title": "IBK연금보험·KDB생명 합병설…관건은 '자본건전성'",
-   "desc": "IBK연금보험과 KDB생명 합병설이 화두로 떠오른 가운데 자본건전성이 변수가 될 전망이다. 양사의 합병을 가정할 경우 건전성 수치가 금융당국 규제 수준을 밑도는 것으로 나타났다. 13일 금융권에 따르면 IBK기업은행…",
-   "src": "전자신문",
-   "date": "2026-12-13 12:57",
-   "url": "https://www.etnews.com/20261211000189"
-  },
-  {
-   "id": "42f490c7c541",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "캐나다·인도 자유무역협정 타결…95% 이상 품목 관세 인하, 2030년 교역액 두 배 목표 - VOCO News",
-   "desc": "캐나다·인도 자유무역협정 타결…95% 이상 품목 관세 인하, 2030년 교역액 두 배 목표 VOCO News",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-13 12:48",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kNHEtVkw1Uk43OXEzUlRvNWtXdG9idl9KRlcwQkprbFg0cTJhZGM3YUJDTkExa3VvV3RZdWJQWVByVXl6X0NYTzlhMjZNRVliUWx4VG0zTkZpQVpJN0JQaVRtR1ZzalVqR1d2N3RkMG9wS25zVHFGbDhMUQ?oc=5"
-  },
-  {
-   "id": "6872a3c24638",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 광화문광장에 나선 오세훈 시장…대법원장 탄핵 규탄 1인 시위",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-13 12:38",
-   "url": "https://www.hankyung.com/article/202612136465i"
-  },
-  {
-   "id": "e1cd8f95030a",
-   "cat": "IT",
-   "tags": [],
-   "title": "할머니 레시피대로 만들었는데…美식품업체 원가절감 꼼수",
-   "desc": "[지디넷코리아]미국 식품기업들이 제품 용량을 줄이거나 원재료 구성을 바꾸면서 수십년간 대대로 전해 내려온 가정식 레시피까지 영향을 받고 있다. 할머니와 어머니에게 물려받은 조리법대로 음식을 만들어도 예전과 같은 맛을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 12:34",
-   "url": "https://zdnet.co.kr/view/?no=20261213114257"
-  },
-  {
-   "id": "1fab50e6e50f",
-   "cat": "IT",
-   "tags": [],
-   "title": "일주일간 이어진 사이버 공격에…울워스 일부 매장 매대 ‘텅텅’",
-   "desc": "[지디넷코리아]호주 식료품 유통업체 울워스그룹이 지난 일주일간 발생한 사이버 공격으로 일부 매장에서 식료품 공급에 차질을 빚고 있다.12일(현지시간) 블룸버그 등 외신에 따르면 호주 멜버른 피셔맨스벤드에 위치한 매장…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 12:33",
-   "url": "https://zdnet.co.kr/view/?no=20261213110815"
   }
  ]
 }
