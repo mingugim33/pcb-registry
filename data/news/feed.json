@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-18 14:45",
+ "updated": "2026-12-18 15:00",
  "count": 4000,
  "items": [
+  {
+   "id": "4b809cfe6345",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "에스엔디스플레이, 'XR' 발광소재 국책과제 수행...수요기업 삼성디스플레이",
+   "desc": "[지디넷코리아]에스엔디스플레이가 중소벤처기업부 '딥테크 챌린지 프로젝트(DCP) 생태계혁신형 2단계'의 'R·G 페로브스카이트-B OLED 하이브리드 디스플레이 생태계 혁신' 국책과제 주관기관에 선정됐다고 18일 밝…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 14:58",
+   "url": "https://zdnet.co.kr/view/?no=20261218135422"
+  },
+  {
+   "id": "5557017da988",
+   "cat": "업무",
+   "tags": [],
+   "title": "시스코, 최고 등급 취약점 해킹 알고도 한 달 간 '쉬쉬'",
+   "desc": "시스코시스템즈가 자사 방화벽의 치명적 보안 취약점이 실제 해킹에 악용되고 있다는 사실을 파악하고도 한 달가량 지나서야 공식 보안 권고문을 발표해 논란이 일고 있다. 시스코는 이미 지난 9월 해당 취약점을 수정한 소프…",
+   "src": "디일렉",
+   "date": "2026-12-18 14:56",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67049"
+  },
+  {
+   "id": "29f0a750540c",
+   "cat": "IT",
+   "tags": [],
+   "title": "위세아이텍, 공공데이터 고도화 공로 과기정통부 장관 표창",
+   "desc": "[지디넷코리아]위세아이텍이 공공데이터포털 개편과 범정부 데이터 인프라 운영에 기여한 공로로 과학기술정보통신부 장관 표창을 받았다.위세아이텍은 지난 16일 열린 '2026 AI·데이터인의 밤'에서 데이터 산업 발전 유…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 14:56",
+   "url": "https://zdnet.co.kr/view/?no=20261218145546"
+  },
+  {
+   "id": "d8d2945c8e17",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관료 퇴출 압박까지…’대중국 수출통제 허물기’ 엔비디아 로비전 - 연합뉴스TV",
+   "desc": "관료 퇴출 압박까지…’대중국 수출통제 허물기’ 엔비디아 로비전 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 14:46",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GYjZwTGlyNEhERElxVldlMC1nSnNNX3piOGVqTnJ6c2xzaWhFbkprRVc4RFllQkF3Snk0c1BmQjdkSmp6dml5RWViRnI5WUpfVjBNa29RMElZb1VDSElUQVB5azQ2N2M?oc=5"
+  },
   {
    "id": "119104a328ad",
    "cat": "업무",
@@ -51,6 +95,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-18 14:39",
    "url": "https://www.hankyung.com/article/202612188537i"
+  },
+  {
+   "id": "3d43a0cb771c",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"삼성 갤럭시S27 프로, 6.5인치 화면에 울트라급 베젤\"",
+   "desc": "[지디넷코리아]삼성전자가 내년 초 출시할 차세대 스마트폰 갤럭시S27 프로 화면이 전작보다 더 커질 것이란 전망이 제기됐다. 안드로이드헤드라인, GSM아레나 등 외신은 17일(현지시간) 프랑스·독일 기반 디스플레이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 14:37",
+   "url": "https://zdnet.co.kr/view/?no=20261218112355"
   },
   {
    "id": "5e7587ca67e1",
@@ -42587,56 +42641,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-14 07:00",
    "url": "https://www.hankyung.com/article/202612114394g"
-  },
-  {
-   "id": "8fb42a413d2d",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"본전 찾으려면 레버리지 뿐\"…독해진 개미들, 아찔한 베팅",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 07:00",
-   "url": "https://www.hankyung.com/article/202612075235i"
-  },
-  {
-   "id": "44353178450f",
-   "cat": "증권",
-   "tags": [],
-   "title": "'반도체 피크아웃' 논란 후 첫 실적…마이크론에 쏠린 눈",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 07:00",
-   "url": "https://www.hankyung.com/article/202612114914i"
-  },
-  {
-   "id": "384cf0402def",
-   "cat": "업무",
-   "tags": [],
-   "title": "美무역대표 “바이든 정부서 韓반도체 중국 내 생산 확대 방치” - 이데일리",
-   "desc": "美무역대표 “바이든 정부서 韓반도체 중국 내 생산 확대 방치” 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 06:57",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHpkMkNfSHpMcHAteXdRMmJhMnB6LV8za3I2T3lRUmNOb1dUZGczbG9NMUtWTzRWZnR5UUZhWURoU0tqelZjbTRyLV8tSk5GNkRWcmY1aGJsS3Z4SkZWeVVjS00xVHVpa0R1dTRIeWdyemI2R1hnSUhkZjNnZG13QQ?oc=5"
-  },
-  {
-   "id": "161413bc7241",
-   "cat": "국제",
-   "tags": [],
-   "title": "트럼프 \"이재명 대통령 만날 것\"…핵잠·전작권 등 논의 가능성",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-14 06:55",
-   "url": "https://www.hankyung.com/article/2026121471587"
-  },
-  {
-   "id": "764705f1b0d7",
-   "cat": "국제",
-   "tags": [],
-   "title": "시진핑, G20 참석차 美 마이애미 도착…15일 트럼프와 만찬 - 직썰",
-   "desc": "시진핑, G20 참석차 美 마이애미 도착…15일 트럼프와 만찬 직썰",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 06:53",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxTDNZb2F5Nlhha3U4YW03WDZmc253NmNLOU5qZzVUbGRMSUlVMHdBUWVIdEY5UVJkNnZaQmlqSjIyOUJFcjZySEtTVV9CV2NGVEg3bzFuZXBZbXhnSy0zdXFkX1ZJei1u0gFsQVVfeXFMTlE5TDZ0WUVMeGdGXzN2cW84aVB6dE9oWTI0dTR2dHhpNEtBNFZ3ZGh3eHNaanhQdEdNNXJ1MU0yTWJDR1FEbV9ROS1fcjMzemFLOWJNclZ1aWxXa0hfSDE1VU1weUhUOGtfeGQw?oc=5"
   }
  ]
 }
