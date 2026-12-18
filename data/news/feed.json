@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-18 11:30",
+ "updated": "2026-12-18 11:45",
  "count": 4000,
  "items": [
+  {
+   "id": "d0b85108e39f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비츠로테크 - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 11:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900302"
+  },
   {
    "id": "a7494692b705",
    "cat": "공시",
@@ -57,6 +69,18 @@
    "src": "DART 공시",
    "date": "2026-12-18 11:28",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900259"
+  },
+  {
+   "id": "79b4222f734c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 수출통제 풀려 로비비 8배↑…비판 관료 찍어내고 335억 기부까지 - 헤럴드경제",
+   "desc": "엔비디아, 수출통제 풀려 로비비 8배↑…비판 관료 찍어내고 335억 기부까지 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 11:28",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5acVYyX0s1TXNrWHpsTm9sV0x3UFhkUlhZdTc0Rk5paWpvNVYza2dfSmU2SGVKb1U5bTZqN25DbGlKMXdMY0wzcmUtT2tDeXkzc2tSNnZ3?oc=5"
   },
   {
    "id": "caf2dce924f8",
@@ -163,6 +187,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900264"
   },
   {
+   "id": "37b583e90b5b",
+   "cat": "업무",
+   "tags": [],
+   "title": "LS일렉트릭, 반도체 변압기 美 특허 확보",
+   "desc": "LS일렉트릭이 반도체 변압기(SST) 핵심 기술을 확보했다. 인공지능(AI) 데이터센터를 중심으로 확대하는 북미 직류 배전 시장을 공략한다.LS일렉트릭은 최근 미국 특허청(USPTO)으로부터 SST 핵심 기술 특허를…",
+   "src": "디일렉",
+   "date": "2026-12-18 11:11",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67031"
+  },
+  {
+   "id": "a75b5926195a",
+   "cat": "업무",
+   "tags": [],
+   "title": "엠오티, 배터리 부품 생산장비 37억원 수주",
+   "desc": "엠오티가 배터리 부품 생산장비 시장에서 신규 고객사를 확보했다.엠오티는 국내 배터리 부품 전문기업과 37억원 규모의 자동화 장비 공급 계약을 체결했다고 18일 밝혔다. 배터리 외장재와 안전 부품을 생산하는 장비다.엠…",
+   "src": "디일렉",
+   "date": "2026-12-18 11:11",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67030"
+  },
+  {
    "id": "5ae88b7881f0",
    "cat": "사회",
    "tags": [],
@@ -239,6 +283,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800255"
   },
   {
+   "id": "0be90744925a",
+   "cat": "IT",
+   "tags": [],
+   "title": "사주에 AI 캐릭터 입혔더니…인스타·당근 제쳤다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 11:01",
+   "url": "https://www.hankyung.com/article/202612188334i"
+  },
+  {
    "id": "e243ccb0c456",
    "cat": "일반",
    "tags": [],
@@ -267,6 +321,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-18 10:59",
    "url": "https://www.hankyung.com/article/2026121883807"
+  },
+  {
+   "id": "db0048eb69c6",
+   "cat": "IT",
+   "tags": [],
+   "title": "서울대·LG전자, 미래 로봇 함께 만든다…공동연구센터 설립",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 10:59",
+   "url": "https://www.hankyung.com/article/202612188416i"
   },
   {
    "id": "2490f998d256",
@@ -555,6 +619,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900211"
   },
   {
+   "id": "fd495b754975",
+   "cat": "IT",
+   "tags": [],
+   "title": "“카나프테라퓨틱스, 황반변성 신약 임상 준비 속도…기술수출 협의 중”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-18 10:38",
+   "url": "https://www.hankyung.com/article/202612188328i"
+  },
+  {
    "id": "7b52fb169131",
    "cat": "IT",
    "tags": [],
@@ -692,7 +766,7 @@
    "id": "439b4dce2847",
    "cat": "IT",
    "tags": [],
-   "title": "구조조정 마친 엔씨…3년 만에 '김택진 원톱' 체제로",
+   "title": "구조 개편 마친 엔씨…3년 만에 '김택진 원톱' 체제로",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-18 10:25",
@@ -1915,6 +1989,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-18 08:32",
    "url": "https://www.hankyung.com/article/202612187804i"
+  },
+  {
+   "id": "1dd4762e66c8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프의 관세 압박 통했나…삼성전자, 미국에 130조 원 추가 투자 - 폴리타임즈",
+   "desc": "트럼프의 관세 압박 통했나…삼성전자, 미국에 130조 원 추가 투자 폴리타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 08:31",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5TUpxZHRLRllPbkJhT203SU56ZWM2eFFsZjRuU0xpNjktSk12YnRIZ1lBYU5zTzJ5WndwTDJhd1NoNUwtWTlwbTk2dlV5WFA3MUpNd3VSNDVtZjJFUEFjd2lERElYeVViMDJqZw?oc=5"
   },
   {
    "id": "cccdbb499d3a",
@@ -42547,90 +42633,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-13 17:55",
    "url": "https://www.hankyung.com/article/2026121367771"
-  },
-  {
-   "id": "58e5c584f950",
-   "cat": "국제",
-   "tags": [],
-   "title": "日 정부는 데이터센터 건설에 수천억 지원",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-13 17:55",
-   "url": "https://www.hankyung.com/article/2026121367781"
-  },
-  {
-   "id": "efd8202eed64",
-   "cat": "경제",
-   "tags": [],
-   "title": "중고도 아닌데 \"LG 가전이 20만원대?\"…깜짝 승부수 통했다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 17:54",
-   "url": "https://www.hankyung.com/article/2026121367981"
-  },
-  {
-   "id": "ea133e30e15a",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"포퓰리즘에 글로벌 재정위기 올 수도…내년 佛대선이 시험대\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-13 17:52",
-   "url": "https://www.hankyung.com/article/2026121367431"
-  },
-  {
-   "id": "3f54ab523495",
-   "cat": "국제",
-   "tags": [],
-   "title": "美, 아시아 동맹 이원화…韓 방어선서 밀릴수도",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-13 17:50",
-   "url": "https://www.hankyung.com/article/2026121367451"
-  },
-  {
-   "id": "17bb00d318e3",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] 1700원대 얼마만이냐…기름값 30주째 하락",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 17:49",
-   "url": "https://www.hankyung.com/article/2026121367761"
-  },
-  {
-   "id": "af506bdb4b7b",
-   "cat": "업무",
-   "tags": [],
-   "title": "내년 황·비료·농산물 대란…원자재 충격 더 세게 온다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-13 17:49",
-   "url": "https://www.hankyung.com/article/2026121367441"
-  },
-  {
-   "id": "467883149c8a",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "美 레버리지 3배 ETF 88% 폭락에도…\"월급 타면 물타기\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-13 17:49",
-   "url": "https://www.hankyung.com/article/2026121367841"
-  },
-  {
-   "id": "88da29392cc3",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "\"월급으로 계속 물탑니다\"…88% 폭락에도 못 놓는 '이 종목'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-13 17:48",
-   "url": "https://www.hankyung.com/article/2026121367711"
   }
  ]
 }
