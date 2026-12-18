@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-18 13:01",
+ "updated": "2026-12-18 13:15",
  "count": 4000,
  "items": [
+  {
+   "id": "28a77a5d6120",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대동 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000124"
+  },
+  {
+   "id": "15cc5e004f92",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대동 - 주요사항보고서(회생절차개시신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000120"
+  },
+  {
+   "id": "91ec28e086f6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)사운드백신 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000122"
+  },
   {
    "id": "c114cab2e6b3",
    "cat": "업무",
@@ -35,6 +71,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261218090552"
   },
   {
+   "id": "25be7eab3c1b",
+   "cat": "연예",
+   "tags": [],
+   "title": "이소라, 90년대 명곡 다시 부른다…고품격 리메이크 예고",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-18 12:51",
+   "url": "https://www.hankyung.com/article/202612188668H"
+  },
+  {
    "id": "de63247394f2",
    "cat": "IT",
    "tags": [],
@@ -43,6 +89,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 12:50",
    "url": "https://zdnet.co.kr/view/?no=20261218124056"
+  },
+  {
+   "id": "147fe1bb6cda",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "현대제철, 美 전기요금 상계관세 소송 패소…세 차례 환송 끝 상무부 손 들어준 법원 - 팝콘뉴스",
+   "desc": "현대제철, 美 전기요금 상계관세 소송 패소…세 차례 환송 끝 상무부 손 들어준 법원 팝콘뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 12:46",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzbzV2STBVZzg3NkZGa0hrcTlncUJFRmlSc1k0Y2YyZzc0eHRncUpIX05DVzJSYzBQb0VDZVF0RVNQdjE2cFhxRWQ5d3I3Nms3VXJtcGNZVkpUeEh5cWF2Y1dMVm9NY0I1b3psR1JQNNIBckFVX3lxTE1KVHpIZTEwaUJTTzFBT2hJLXpEU04zcWEweXhUTHhzVUN5ejNNNG5ISVNFSDQ3QzBvLXVPMmM0ZS1sTkRKQ19neEp0TUlsbE51Ym1qcUFLSlZ3MTdKejk3S2NkX2FmWTl2SXcyVFNHUDQ4Zw?oc=5"
+  },
+  {
+   "id": "f6e7a83f5b6e",
+   "cat": "연예",
+   "tags": [],
+   "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-18 12:43",
+   "url": "https://www.hankyung.com/article/202612188653H"
   },
   {
    "id": "3c86b1f80273",
@@ -136,8 +204,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "LG화학, 美 고흡수성수지 반덤핑 재심서 덤핑마진 0.00% 예비판정…최종 확정 시 관세 없이 정산·예치관세 0 - https://www.newscenterkorea.com/",
-   "desc": "LG화학, 美 고흡수성수지 반덤핑 재심서 덤핑마진 0.00% 예비판정…최종 확정 시 관세 없이 정산·예치관세 0 https://www.newscenterkorea.com/",
+   "title": "LG화학, 美 고흡수성수지 반덤핑 재심서 덤핑마진 0.00% 예비판정…최종 확정 시 관세 없이 정산·예치관세 0 - www.newscenterkorea.com",
+   "desc": "LG화학, 美 고흡수성수지 반덤핑 재심서 덤핑마진 0.00% 예비판정…최종 확정 시 관세 없이 정산·예치관세 0 www.newscenterkorea.com",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 11:52",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YYmRHWUY2ai1VeFd6QmlWbXk5YmFWZlNSTDZad1czZmtiTzVfaEU1Rmd6bmR0LTVBaGQyVkMtRDdYd3VtQTdab2IxS3pUSURDMFRicFpkOE9ZN1JOYVZHSW5XS0V6d0tsREdSc3JtcUpGUQ?oc=5"
@@ -1459,6 +1527,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800151"
   },
   {
+   "id": "52553c38db26",
+   "cat": "국제",
+   "tags": [],
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "desc": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 09:51",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwUmZOeW1Xbnl2VTZBY0EtVjRlRXdoaGVuMUZlaHpWOUk4NVFyN2hSSmVUanQtc0JaVVhiYnZnLVU4c3N3R05OeE1lMmFXUkM0b2dJWndqWElWSm9ueWt1UWp6WlFKZWhnOVhxNzRJYVU?oc=5"
+  },
+  {
    "id": "6840718c8ff1",
    "cat": "IT",
    "tags": [],
@@ -1477,6 +1555,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 09:44",
    "url": "https://zdnet.co.kr/view/?no=20261218091653"
+  },
+  {
+   "id": "8984a95ce1ad",
+   "cat": "업무",
+   "tags": [],
+   "title": "[구리 시황] AI 반도체주 반등에 구리 3.5% 상승…콩고 수출 제한도 영향 - 산업일보",
+   "desc": "[구리 시황] AI 반도체주 반등에 구리 3.5% 상승…콩고 수출 제한도 영향 산업일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 09:44",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFByUjUzeDZ4c3VQb3NfS1dDVXItR3lKVFRQcV9fM3BUWVJZNm50bWNWNzFMczlzTVQtRldCOFkwQkdGelM0?oc=5"
   },
   {
    "id": "ad7fcd48bc71",
@@ -42567,86 +42655,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-13 18:27",
    "url": "https://www.hankyung.com/article/2026121367471"
-  },
-  {
-   "id": "54f9233b071d",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"韓 데이터센터 건설 환경 꼴찌…큰손 MS 떠나면 산업계 피해\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:27",
-   "url": "https://www.hankyung.com/article/2026121367791"
-  },
-  {
-   "id": "1e84b6d0afa2",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"美 추가 긴축, 채권값에 이미 반영…지금은 5년물 투자 적기\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:26",
-   "url": "https://www.hankyung.com/article/2026121367211"
-  },
-  {
-   "id": "48dbcd049788",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"韓 중동 건설 신화 잘 알아…AI·로봇·방산으로 협력 이어가자\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:25",
-   "url": "https://www.hankyung.com/article/2026121367221"
-  },
-  {
-   "id": "bad23bef1783",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] 삼성, CES서 '비스포크 AI 냉장고' 공개",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:24",
-   "url": "https://www.hankyung.com/article/2026121367961"
-  },
-  {
-   "id": "0b2de6802e84",
-   "cat": "국제",
-   "tags": [],
-   "title": "[포토] 잿더미로 변한 세르비아 공장",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-13 18:24",
-   "url": "https://www.hankyung.com/article/2026121367511"
-  },
-  {
-   "id": "7ef13dae645f",
-   "cat": "경제",
-   "tags": [],
-   "title": "韓 재산 세수 비중, 3년째 OECD 1위",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:19",
-   "url": "https://www.hankyung.com/article/2026121367891"
-  },
-  {
-   "id": "5d14fb73ed57",
-   "cat": "경제",
-   "tags": [],
-   "title": "미래기금, '국채 조달금리' 웃도는 수익률 목표로",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:19",
-   "url": "https://www.hankyung.com/article/2026121367861"
-  },
-  {
-   "id": "7a98a1b0f7b6",
-   "cat": "경제",
-   "tags": [],
-   "title": "개편된 소비자물가 촉각…금통위 의사록도 공개",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 18:18",
-   "url": "https://www.hankyung.com/article/2026121368031"
   }
  ]
 }

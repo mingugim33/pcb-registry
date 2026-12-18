@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 11441,
+ "count": 11449,
  "items": [
+  {
+   "id": "28a77a5d6120",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대동 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000124"
+  },
+  {
+   "id": "15cc5e004f92",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대동 - 주요사항보고서(회생절차개시신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000120"
+  },
+  {
+   "id": "91ec28e086f6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)사운드백신 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000122"
+  },
   {
    "id": "c114cab2e6b3",
    "cat": "업무",
@@ -35,6 +71,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261218090552"
   },
   {
+   "id": "25be7eab3c1b",
+   "cat": "연예",
+   "tags": [],
+   "title": "이소라, 90년대 명곡 다시 부른다…고품격 리메이크 예고",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-18 12:51",
+   "url": "https://www.hankyung.com/article/202612188668H"
+  },
+  {
    "id": "de63247394f2",
    "cat": "IT",
    "tags": [],
@@ -43,6 +89,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 12:50",
    "url": "https://zdnet.co.kr/view/?no=20261218124056"
+  },
+  {
+   "id": "147fe1bb6cda",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "현대제철, 美 전기요금 상계관세 소송 패소…세 차례 환송 끝 상무부 손 들어준 법원 - 팝콘뉴스",
+   "desc": "현대제철, 美 전기요금 상계관세 소송 패소…세 차례 환송 끝 상무부 손 들어준 법원 팝콘뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 12:46",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzbzV2STBVZzg3NkZGa0hrcTlncUJFRmlSc1k0Y2YyZzc0eHRncUpIX05DVzJSYzBQb0VDZVF0RVNQdjE2cFhxRWQ5d3I3Nms3VXJtcGNZVkpUeEh5cWF2Y1dMVm9NY0I1b3psR1JQNNIBckFVX3lxTE1KVHpIZTEwaUJTTzFBT2hJLXpEU04zcWEweXhUTHhzVUN5ejNNNG5ISVNFSDQ3QzBvLXVPMmM0ZS1sTkRKQ19neEp0TUlsbE51Ym1qcUFLSlZ3MTdKejk3S2NkX2FmWTl2SXcyVFNHUDQ4Zw?oc=5"
+  },
+  {
+   "id": "f6e7a83f5b6e",
+   "cat": "연예",
+   "tags": [],
+   "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-18 12:43",
+   "url": "https://www.hankyung.com/article/202612188653H"
   },
   {
    "id": "3c86b1f80273",
@@ -1459,6 +1527,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800151"
   },
   {
+   "id": "52553c38db26",
+   "cat": "국제",
+   "tags": [],
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "desc": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 09:51",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwUmZOeW1Xbnl2VTZBY0EtVjRlRXdoaGVuMUZlaHpWOUk4NVFyN2hSSmVUanQtc0JaVVhiYnZnLVU4c3N3R05OeE1lMmFXUkM0b2dJWndqWElWSm9ueWt1UWp6WlFKZWhnOVhxNzRJYVU?oc=5"
+  },
+  {
    "id": "6840718c8ff1",
    "cat": "IT",
    "tags": [],
@@ -1477,6 +1555,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-18 09:44",
    "url": "https://zdnet.co.kr/view/?no=20261218091653"
+  },
+  {
+   "id": "8984a95ce1ad",
+   "cat": "업무",
+   "tags": [],
+   "title": "[구리 시황] AI 반도체주 반등에 구리 3.5% 상승…콩고 수출 제한도 영향 - 산업일보",
+   "desc": "[구리 시황] AI 반도체주 반등에 구리 3.5% 상승…콩고 수출 제한도 영향 산업일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 09:44",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFByUjUzeDZ4c3VQb3NfS1dDVXItR3lKVFRQcV9fM3BUWVJZNm50bWNWNzFMczlzTVQtRldCOFkwQkdGelM0?oc=5"
   },
   {
    "id": "ad7fcd48bc71",
