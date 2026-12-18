@@ -1,7 +1,83 @@
 {
- "updated": "2026-12-18 13:15",
+ "updated": "2026-12-18 13:30",
  "count": 4000,
  "items": [
+  {
+   "id": "7d2578bdaa4d",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "SK하이닉스, 용인 반도체 클러스터 상생협력 강화…정부와 협약 체결",
+   "desc": "[지디넷코리아]SK하이닉스는 기후에너지환경부, 경기도, 안성시, 한국농어촌공사 등과 '용인 반도체 클러스터 일반산업단지 방류수 관련 상생협력 강화를 위한 관계기관 협약(MOU)'을 체결했다고 18일 밝혔다. SK하이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:30",
+   "url": "https://zdnet.co.kr/view/?no=20261218104238"
+  },
+  {
+   "id": "8eb7c5376a07",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대지에프홀딩스 - 회사합병결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800368"
+  },
+  {
+   "id": "793b995448de",
+   "cat": "IT",
+   "tags": [],
+   "title": "인크로스, 크리테오 올해의 신규 비즈니스 챔피언 수상",
+   "desc": "[지디넷코리아]통합 마케팅 전문 기업 인크로스가 크리테오 신규 사업 누적 매출을 전년 동기 대비 125% 늘리며 광고 사업 경쟁력을 입증했다.인크로스는 글로벌 커머스 인텔리전스 플랫폼 크리테오가 주최한 크리테오 에이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:20",
+   "url": "https://zdnet.co.kr/view/?no=20261218111956"
+  },
+  {
+   "id": "4a7bbab0ffb8",
+   "cat": "IT",
+   "tags": [],
+   "title": "어피닛 인도 손자회사 트루크레딧, 첫 상장 비전환사채 발행",
+   "desc": "[지디넷코리아]어피닛의 인도 금융 손자회사 트루크레딧이 첫 상장 비전환사채(NCD)를 발행해 봄베이증권거래소(BSE) 도매채권시장 부문에 상장했다. 발행 규모는 25억루피(약 365억원)로, 인도 자본시장에서 제도권…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:19",
+   "url": "https://zdnet.co.kr/view/?no=20261218131914"
+  },
+  {
+   "id": "f90b2f5f7935",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대지에프홀딩스 - 주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-18 13:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000127"
+  },
+  {
+   "id": "7ae89e8e27b5",
+   "cat": "IT",
+   "tags": [],
+   "title": "인젠트, 과기정통부 장관상 수상…데이터 보안·AI 윤리경영 인정",
+   "desc": "[지디넷코리아]인젠트가 데이터 보호와 인공지능(AI) 윤리경영 성과를 인정받아 소프트웨어(SW) 업계 환경·사회·지배구조(ESG) 경영 평가에서 중기업 부문 대상을 차지했다.인젠트는 서울 서초구 플렌티컨벤션에서 열린…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:17",
+   "url": "https://zdnet.co.kr/view/?no=20261218131735"
+  },
+  {
+   "id": "e03919172620",
+   "cat": "업무",
+   "tags": [],
+   "title": "최윤범, 李대통령 페루 순방 동행…핵심광물 협력 확대",
+   "desc": "[지디넷코리아]최윤범 고려아연 회장이 이재명 대통령의 페루 순방에 동참해 핵심광물 공급망 협력 확대에 나섰다. 고려아연이 16년간 투자해 온 현지 광산에서도 당초 예상을 웃도는 광물 자원량이 확인되면서 독자 개발 가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:12",
+   "url": "https://zdnet.co.kr/view/?no=20261218131132"
+  },
   {
    "id": "28a77a5d6120",
    "cat": "공시",
@@ -15,6 +91,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000124"
   },
   {
+   "id": "e90adf9a6c81",
+   "cat": "IT",
+   "tags": [],
+   "title": "슈퍼마이크로, AI 데이터센터용 20PB급 초고용량 Petascale 올플래시 스토리지 서버 선보여",
+   "desc": "[지디넷코리아] 업계 최고 수준의 스토리지 집적도: 소형 4U 시스템에 NVMe SSD를 최대 160개 장착할 수 있으며 최대 20PB의 원시 저장 용량 제공 성능 향상 및 공간•전력 최대 90% 절감: 42U 랙…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:10",
+   "url": "https://zdnet.co.kr/view/?no=20261218131014"
+  },
+  {
+   "id": "46e636268a4a",
+   "cat": "IT",
+   "tags": [],
+   "title": "FuguScalper, FXT Social Trading에서 수익률 1500%* 돌파 후 FXT를 우선 거래 중개사로 선정",
+   "desc": "[지디넷코리아] 알고리즘 기반 금 거래 전략 한시적 제공과 함께 주문 체결, 유동성, 정교한 자금 배분의 중요성 강조 시드니, 2026년 12월 18일 /PRNewswire/ -- 후구트레이더(FuguTrader)가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-18 13:10",
+   "url": "https://zdnet.co.kr/view/?no=20261218131003"
+  },
+  {
    "id": "15cc5e004f92",
    "cat": "공시",
    "tags": [
@@ -25,6 +121,16 @@
    "src": "DART 공시",
    "date": "2026-12-18 13:05",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000120"
+  },
+  {
+   "id": "c5cc896cbfe5",
+   "cat": "경제",
+   "tags": [],
+   "title": "동부이촌동 겨냥한 '이곳'…프리미엄 빵집으로 승부",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 13:04",
+   "url": "https://www.hankyung.com/article/202612187857g"
   },
   {
    "id": "91ec28e086f6",
@@ -103,6 +209,16 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzbzV2STBVZzg3NkZGa0hrcTlncUJFRmlSc1k0Y2YyZzc0eHRncUpIX05DVzJSYzBQb0VDZVF0RVNQdjE2cFhxRWQ5d3I3Nms3VXJtcGNZVkpUeEh5cWF2Y1dMVm9NY0I1b3psR1JQNNIBckFVX3lxTE1KVHpIZTEwaUJTTzFBT2hJLXpEU04zcWEweXhUTHhzVUN5ejNNNG5ISVNFSDQ3QzBvLXVPMmM0ZS1sTkRKQ19neEp0TUlsbE51Ym1qcUFLSlZ3MTdKejk3S2NkX2FmWTl2SXcyVFNHUDQ4Zw?oc=5"
   },
   {
+   "id": "db1d64bde1ee",
+   "cat": "경제",
+   "tags": [],
+   "title": "137년 전통 프랑스 빵집이 돌아왔다…광화문 직장인 '들썩'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-18 12:45",
+   "url": "https://www.hankyung.com/article/202612188367g"
+  },
+  {
    "id": "f6e7a83f5b6e",
    "cat": "연예",
    "tags": [],
@@ -170,7 +286,7 @@
    "id": "adaafdae77f3",
    "cat": "경제",
    "tags": [],
-   "title": "쇼호스트·카메라도 필요 없다…AI에 푹 빠진 홈쇼핑 업계 [권용훈의 트렌드워치]",
+   "title": "임성근 셰프인 줄 알았는데…홈쇼핑 방송 중 '놀라운 사실' [권용훈의 트렌드워치]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-18 12:00",
@@ -42541,120 +42657,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-13 20:23",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mOG1Ca0MyTEsxSkZZQXBrWjJoektWNnpnZ1hzc1F2WndJRjZhQ2taSWRWYXdQeUNJQWdzVWhlc1ZiUmZlSUdjOGJST2hkaGJ5MWdvZ1otdmZfTjJsY3dQYdIBb0FVX3lxTFA4bWpCNDNTUWNUUmRsSUUyWlhoV2ktZlFLTTcxT21BSjdlV2xITFJFN3RWdDZ2RzQtQnBIY2QxUnczWlV0YnpNbDN2WktKLWFsYzg2c0ZPbFRHakkwRGpGRmMyZmJvaWo1bkluN0g3SQ?oc=5"
-  },
-  {
-   "id": "142d751fae64",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼전닉스에 매도 폭탄 쏟아졌는데…증권가서 나온 뜻밖의 전망",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-13 20:22",
-   "url": "https://www.hankyung.com/article/2026121368947"
-  },
-  {
-   "id": "989cde30a8b9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 멕시코 산업 과잉생산 지목…301조 추가 관세 검토 - 재경일보",
-   "desc": "美 멕시코 산업 과잉생산 지목…301조 추가 관세 검토 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-13 20:18",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HcExqRWVObVBxeFpabkxTWUFjeUNVMHhDcERTd3R2TlRvQ0lMMXQ1c2RvZDRkTVFTYjdqVG5uWnkxUERLWDRudVpqZw?oc=5"
-  },
-  {
-   "id": "54d7a662b072",
-   "cat": "국제",
-   "tags": [],
-   "title": "'식인 호랑이' 동물원 탈출하자…특공대에 코끼리까지 나섰다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-13 20:03",
-   "url": "https://www.hankyung.com/article/2026121368657"
-  },
-  {
-   "id": "d2a745b17179",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-13 20:00",
-   "url": "https://www.hankyung.com/article/2026121151996"
-  },
-  {
-   "id": "baaddffdb594",
-   "cat": "IT",
-   "tags": [],
-   "title": "테이텀,‘2026 정보보호산업인의 밤’서 과기정통부 장관 표창과 장관상 2관왕",
-   "desc": "[지디넷코리아]클라우드∙AI 보안 전문 기업 테이텀시큐리티(이하 테이텀, 대표 양혁재)가 지난 9일 서울 양재동 엘타워에서 열린 ‘2026 정보보호산업인의 밤’에서 ‘정보보호산업발전 유공 과학기술정보통신부 장관 표창…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 19:53",
-   "url": "https://zdnet.co.kr/view/?no=20261213195329"
-  },
-  {
-   "id": "1d8113658c0b",
-   "cat": "경제",
-   "tags": [],
-   "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 '술렁'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-13 19:52",
-   "url": "https://www.hankyung.com/article/2026121368677"
-  },
-  {
-   "id": "c7d1b47d597c",
-   "cat": "사회",
-   "tags": [],
-   "title": "광주 아파트 2명 살해 피의자, 지난달엔 교제폭력 수사받아",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-13 19:34",
-   "url": "https://www.hankyung.com/article/2026121368637"
-  },
-  {
-   "id": "1863bec827dd",
-   "cat": "IT",
-   "tags": [],
-   "title": "[박준성의 SW] 2026년 에이전트 코딩 결산과 2027년 과제",
-   "desc": "[지디넷코리아]2026년은 에이전트 코딩이 시연에서 일상 업무로 넘어온 해였다. 연초만 해도 \"AI가 정말 쓸 만한 코드를 만드느냐\"가 논쟁거리였다면, 연말에는 \"AI가 만든 코드를 어떻게 검증하고 관리하느냐\"가 핵…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-13 19:18",
-   "url": "https://zdnet.co.kr/view/?no=20261213191815"
-  },
-  {
-   "id": "fc196e521aa3",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"아이에게 사주지 마세요\"…전문가들 경고 쏟아진 성탄 선물",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-13 18:33",
-   "url": "https://www.hankyung.com/article/2026121368397"
-  },
-  {
-   "id": "fb5bdf44cf72",
-   "cat": "일반",
-   "tags": [],
-   "title": "李대통령, G20 참석 위해 美로 출국…트럼프 정상회담 이뤄질까",
-   "desc": "이재명 대통령이 G20(주요 20개국) 정상회의 참석을 위해 한국을 떠났다. 이 대통령은 G20과 페루 정상회담을 통해 첨단산업·방산 등 다양한 분야에서 국익을 우선한 외교를 선보이겠다는 각오다. 이 대통령은 13일…",
-   "src": "전자신문",
-   "date": "2026-12-13 18:30",
-   "url": "https://www.etnews.com/20261213000084"
-  },
-  {
-   "id": "888bfb40ab01",
-   "cat": "IT",
-   "tags": [],
-   "title": "초진 병원 지역 제한…지방 환자 소외 우려",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-13 18:27",
-   "url": "https://www.hankyung.com/article/2026121367471"
   }
  ]
 }
