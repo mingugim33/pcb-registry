@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-18 20:30",
+ "updated": "2026-12-18 20:45",
  "count": 4000,
  "items": [
+  {
+   "id": "50f4c72a386d",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국 의회, AI 칩 수출 관련 조사 확대. - Vietnam.vn",
+   "desc": "미국 의회, AI 칩 수출 관련 조사 확대. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 20:31",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlR2S0Uzb0JhZkVPOWFKRlZycGZlWEV6b3hfeC1YeVZuYU1GcktXOENOR01xdVFHNFozTDlzSFNzZkJKQUkzQ2ZNVEd1aDd3Z19WZE81TkgtOVl0OUQtV2VacWRUaWc5bUU1THFUSU5iRjYwdVVqXzFENm9WSVBWbjN6TQ?oc=5"
+  },
   {
    "id": "5dd47a43b4fe",
    "cat": "IT",
@@ -113,6 +123,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-18 18:42",
    "url": "https://www.hankyung.com/article/202612189659i"
+  },
+  {
+   "id": "7fe664f8bdc1",
+   "cat": "일반",
+   "tags": [],
+   "title": "모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드",
+   "desc": "대국민 무료 인공지능(AI) 에이전트 서비스 '모두의 AI' 3종 일평균 활성 이용자가 63만명, 전체 이용자는 203만명을 넘어섰다. 과학기술정보통신부는 모두의 AI 일평균 전체 이용자와 활성 이용자 수는 각각 2…",
+   "src": "전자신문",
+   "date": "2026-12-18 18:35",
+   "url": "https://www.etnews.com/20261218000455"
   },
   {
    "id": "2281915a8863",
@@ -1164,9 +1184,9 @@
   },
   {
    "id": "de53d9a48312",
-   "cat": "업무",
+   "cat": "경제",
    "tags": [],
-   "title": "마이크론, 분기 영업익 역대 최대…\"2028년까지 메모리 공급부족\"",
+   "title": "마이크론 70조 벌고도 주가 '뚝'…삼성전자도 발목 잡혔다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-18 17:29",
@@ -42670,28 +42690,6 @@
    "src": "DART 공시",
    "date": "2026-12-14 14:06",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800429"
-  },
-  {
-   "id": "02e60266ec26",
-   "cat": "업무",
-   "tags": [],
-   "title": "두산 5세 경영 역량 시험대…장손 박상수 vs 연장자 박상우",
-   "desc": "두산의 5세 경영은 선대와 다른 양상으로 전개될 가능성이 있다. 형제간 나이 차가 컸던 3세 때는 장손이 먼저 회장에 올라 장기 재임하고도 동생들에게 회장직을 넘겨줄 수 있었다. 5세에서는 동갑내기 사촌이 경쟁하는…",
-   "src": "디일렉",
-   "date": "2026-12-14 14:03",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66763"
-  },
-  {
-   "id": "c3b5f0c4b02c",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)대성하이텍 - 단일판매ㆍ공급계약체결(자율공시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 14:03",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900414"
   }
  ]
 }
