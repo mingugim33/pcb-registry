@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 12094,
+ "count": 12097,
  "items": [
+  {
+   "id": "4d2eb6b9ce81",
+   "cat": "IT",
+   "tags": [],
+   "title": "이글루, '자율형 SOC' 구현 에이전틱 AI 플랫폼 시제품 개발",
+   "desc": "[지디넷코리아]이글루코퍼레이션이 사이버보안 에이전틱 AI 플랫폼 ‘에어 웍스(AiR works)’를 개발하고 사업화에 나선다.인공지능(AI) 기반 보안 운영·분석 플랫폼 기업 이글루코퍼레이션(대표 이득춘)은 한국인터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-19 22:40",
+   "url": "https://zdnet.co.kr/view/?no=20261219224040"
+  },
+  {
+   "id": "a5e79249fef7",
+   "cat": "일반",
+   "tags": [],
+   "title": "8.5m 캣타워에 1800평 정원까지…'고양이 박물관' 등장",
+   "desc": "벨기에에 초대형 고양이 박물관이 등장했습니다. 지난달 12일 브뤼셀 인근 아세에 문을 연 '캣랜드'는 약 1200평 규모로 22개의 테마 전시실을 갖췄습니다. 이 박물관은 고대 이집트의 고양이 미라부터 인터넷 밈으로…",
+   "src": "전자신문",
+   "date": "2026-12-19 22:30",
+   "url": "https://www.etnews.com/20261217000493"
+  },
   {
    "id": "67243090313b",
    "cat": "IT",
@@ -559,6 +579,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-19 16:46",
    "url": "https://zdnet.co.kr/view/?no=20261219160748"
+  },
+  {
+   "id": "0f8c4e73f51a",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "무역협상 테이블에 오른 주한미군 - 인터내셔널포커스",
+   "desc": "무역협상 테이블에 오른 주한미군 인터내셔널포커스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 16:43",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhRVh1WGhsRnQzNDlVMkhYT1NXekY2Z2NYZEpJdk9DMHdXVzdKLTdEMF9zaldjTEpqY1BmcW1aYlkxd0N0VHoyU1hWRENuZzVqdmg1aEtn?oc=5"
   },
   {
    "id": "300f18f1879c",
