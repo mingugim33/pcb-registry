@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 12092,
+ "count": 12094,
  "items": [
+  {
+   "id": "67243090313b",
+   "cat": "IT",
+   "tags": [],
+   "title": "휴네시온, AI 파운데이션 기반 의료 네트워크 위협탐지 플랫폼 공동 개발",
+   "desc": "[지디넷코리아]정보보안 전문기업 휴네시온(대표 정동섭)은 차의과학대학교, 미소정보기술과 함께 AI 파운데이션 모델 기반 위협탐지와 생성형 AI 지원 기술을 결합한 의료 네트워크 위협탐지 플랫폼을 공동 개발하고 실제…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-19 22:03",
+   "url": "https://zdnet.co.kr/view/?no=20261219220316"
+  },
   {
    "id": "b2c04c7f35ec",
    "cat": "IT",
@@ -295,6 +305,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 18:46",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KaEdZX3psd2YyenlqOHJOQVQ4OFVBX0JlekU1elV4UVRHM1BRRkpIRktyNDJWQ0FueW84ekpneWExX0NjdFktcm1WanlzVTVUb3VFZQ?oc=5"
+  },
+  {
+   "id": "65f11a945e13",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 한국산 합성고무에 반덤핑 관세 5년 더 부과 결정 - KBS 뉴스",
+   "desc": "중국, 한국산 합성고무에 반덤핑 관세 5년 더 부과 결정 KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 18:45",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRS3VlVGZyTmpfbnRJanFLVmJwRDhXc1ZhckxvOVIxV1hlalh0b0hBZHQ2MjJlZU4zdGJ4b012czRVRS0zRTVBSUotVE1FdEM2UVU3c083QjB0VGs?oc=5"
   },
   {
    "id": "29653f78d290",
