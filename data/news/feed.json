@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-20 06:45",
+ "updated": "2026-12-20 07:00",
  "count": 4000,
  "items": [
+  {
+   "id": "40c3bc6c2242",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 국토교통부",
+   "desc": "[지디넷코리아]◇과장급 전보 ▲항공기술과장 이호준 ▲공항안전관리단장 최승욱",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 06:56",
+   "url": "https://zdnet.co.kr/view/?no=20261220065607"
+  },
   {
    "id": "c572b60b5195",
    "cat": "업무",
@@ -42716,18 +42726,6 @@
    "src": "DART 공시",
    "date": "2026-12-14 17:09",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900987"
-  },
-  {
-   "id": "5c9c290d6cf5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)KD - 주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 17:09",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000390"
   }
  ]
 }
