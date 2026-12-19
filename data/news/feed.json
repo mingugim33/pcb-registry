@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-19 15:15",
+ "updated": "2026-12-19 15:30",
  "count": 4000,
  "items": [
+  {
+   "id": "c2140e4added",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 추가 수출규제 대상에 대만인 설립 등 日기업 3곳 포함 - 연합뉴스 한민족센터",
+   "desc": "美 추가 수출규제 대상에 대만인 설립 등 日기업 3곳 포함 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 15:19",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbWhvT2tyM0RuYmtTbVczaGRjWFpva2lHeThOSEhHeHNhUDhoUzF1dkgzRnFVVTBla1JqOGlNQTI4UlJENXYxeGtkSGFaRlp0cmgtRGlnVzc0b29VUk1wUGthTEp0eUZkS04tbzN6d1paRFFD?oc=5"
+  },
+  {
+   "id": "cec394472dcc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[미중 관세전쟁] 트럼프 '빅딜' 성과 미미…통상·기술 갈등 지속 전망 - 넘버스",
+   "desc": "[미중 관세전쟁] 트럼프 '빅딜' 성과 미미…통상·기술 갈등 지속 전망 넘버스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 15:12",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JR1Vkb0hfc0VBRkFUd2ZzRm1yWGQyQ2xZUlBhSmp2YkRreXk5bzlpYVFHZGZwRk5xOGd0V2xtQlRnWlJiUjJTSllmMWoyZG8xd2FiOFVwLXVodU80WGhlLVlzQlVoOE9GMktj?oc=5"
+  },
   {
    "id": "33c4bf0c6194",
    "cat": "증권",
@@ -11,6 +35,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-19 15:04",
    "url": "https://www.hankyung.com/article/2026121902957"
+  },
+  {
+   "id": "1df91bc4088b",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨 '던전앤파이터', 반복 파밍 구조 손본다…득템 재미 회복에 초점",
+   "desc": "[지디넷코리아]넥슨이 PC 온라인 액션 RPG '던전앤파이터(이하 던파)' 신규 시즌 '제국 전쟁'에서 파밍 구조를 대대적으로 개편한다. 반복 플레이 과정에서도 아이템 획득에 대한 기대감을 유지할 수 있도록 보상 체…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-19 15:04",
+   "url": "https://zdnet.co.kr/view/?no=20261219145802"
   },
   {
    "id": "a98ab5d831ca",
@@ -42666,36 +42700,6 @@
    "src": "DART 공시",
    "date": "2026-12-14 15:56",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800757"
-  },
-  {
-   "id": "0166cc035119",
-   "cat": "경제",
-   "tags": [],
-   "title": "일주일치 일을 8시간 만에 '끝'…10m까지 키 크는 로봇의 정체",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 15:56",
-   "url": "https://www.hankyung.com/article/202612148868i"
-  },
-  {
-   "id": "03defb41411b",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"AI 데이터센터 식혀라\"…삼성·LG, 공조시장 승부수",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 15:55",
-   "url": "https://www.hankyung.com/article/2026121478311"
-  },
-  {
-   "id": "ef53e030634e",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"사장님 먼저 퇴근하세요\"…카카오, 소상공인 돕는 AI 에이전트 공개",
-   "desc": "[지디넷코리아]카카오가 인공지능(AI) 에이전트 ‘AI 비즈니스 매니저’, ‘카나나 상담매니저’를 통해 소상공인의 업무 효율을 지원한다. 사장님의 요청을 듣고 쿠폰·가게 정보를 바꾸고, 새벽에 들어오는 손님의 문의에…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 15:54",
-   "url": "https://zdnet.co.kr/view/?no=20261214122824"
   }
  ]
 }
