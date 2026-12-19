@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-19 18:15",
+ "updated": "2026-12-19 18:30",
  "count": 4000,
  "items": [
+  {
+   "id": "c4d4bf795005",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "비트코인 폭락에 투자자 '비명'…평가손실 538조 넘었다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-19 18:04",
+   "url": "https://www.hankyung.com/article/2026121904007"
+  },
   {
    "id": "cf92c151027d",
    "cat": "국제",
@@ -918,6 +930,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 10:47",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDSjd4b1QtN3o3b2NBWl90VmpKSFh6Z3NmZlBjNk55Vzd6dHFqdHZSZmhjT2JTU1hMRGgtMmpHX29ZOGhKNTd6c3Z2a29lZU5JMTYxeHBUeVJ2TnAtdVJDXzJZbi11RldaU3c?oc=5"
+  },
+  {
+   "id": "a380c15c4d47",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "캐나다, 미국과 관세 인하 합의 임박 - 데일리바이트",
+   "desc": "캐나다, 미국과 관세 인하 합의 임박 데일리바이트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 10:47",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk9nelNNR2xGNGZzM21FUzhGNFNRQ0xXelRhMWd4cjlaNjlyUjNiTHV2bDhkUmFYVVhtbDJTTHYtMUhUVnRiYzVrX2FsaTN3WlFQRlNjM3NjeTRFU3FGa1hkRjhZNnlnbUUtZGh6TGd2dVVsOERTTDNSU0pKMUVBN3dHckhSQnFBN3M2NzRqcDhBUlRDdGM2Sw?oc=5"
   },
   {
    "id": "b42e9f2be26c",
@@ -42680,28 +42704,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-14 16:18",
    "url": "https://www.hankyung.com/article/202612148947i"
-  },
-  {
-   "id": "bfff07dab79d",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"이게 자율주행 테스트\"…테슬라, 허술한 사이버캡 테스트 논란",
-   "desc": "[지디넷코리아]자율주행 차량은 일반 도로에 투입되기 전에 광범위하고 엄격한 테스트를 거쳐 안전성을 검증해야 한다. 충분한 검증 없이 운행할 경우 운전자와 보행자에게 위험을 초래할 수 있기 때문이다. 이런 가운데 테슬…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 16:17",
-   "url": "https://zdnet.co.kr/view/?no=20261214153841"
-  },
-  {
-   "id": "a99cdaa62a6f",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "국제유가 급락세에…한전 주가 6.79% 상승",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 16:16",
-   "url": "https://www.hankyung.com/article/202612148895i"
   }
  ]
 }
