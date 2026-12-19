@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 07:45",
+ "updated": "2026-12-20 08:15",
  "count": 4000,
  "items": [
   {
@@ -61,6 +61,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-20 07:00",
    "url": "https://www.hankyung.com/article/202612152011i"
+  },
+  {
+   "id": "00e13a0b508b",
+   "cat": "사회",
+   "tags": [],
+   "title": "합의로 끝내더라도, 판정으로 끝내라 [이상엽의 중재인사이드]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-20 07:00",
+   "url": "https://www.hankyung.com/article/202612188318i"
   },
   {
    "id": "40c3bc6c2242",
@@ -130,7 +140,7 @@
    "id": "e953bfe78ebc",
    "cat": "사회",
    "tags": [],
-   "title": "\"당일 퇴사 통보 열받네\"...분노한 사장님 \"3200만원 내놔\"[사장님 고충백서]",
+   "title": "당일 퇴사 통보에 분노한 사장님, 급기야…\"3200만원 내놔\" [사장님 고충백서]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-20 06:00",
@@ -1347,6 +1357,18 @@
    "src": "전자신문",
    "date": "2026-12-19 13:51",
    "url": "https://www.etnews.com/20261219000026"
+  },
+  {
+   "id": "ff386d10b2c4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "시진핑과 관세 담판 원하는 트럼프…중국은 정상 간 협상 ‘부정적’ - JTBC",
+   "desc": "시진핑과 관세 담판 원하는 트럼프…중국은 정상 간 협상 ‘부정적’ JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 13:42",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EWm1DSkhXdFR3OE9WVHJDeXJGS2ltS283V09WUmRZc2FlT2xVdmhRdEZYWFludXRSdnp4OTZwSGU4QW01c3E1ZVdjaHVyVGwzSXA4ODhRQ2w1Qk5maUpiUDBjU3RxUzM2M0g2ODNreHcxelVGVWZZaXBsVQ?oc=5"
   },
   {
    "id": "e7aef47517bb",
@@ -42702,26 +42724,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 17:17",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwYWhYX1lPRDFtUUdiX0FpZlVXTFVUOVZFYnc0STRDU0JRM1BOTzdkXzR2TVV4Rnk0eVhvTWZROEdJOWp3YmVVczVtU3hXdHBwU3JpdDNSby1JaHo2RjQ3VGc3WFN2V3ZTMkotVkc1Yw?oc=5"
-  },
-  {
-   "id": "ca02d51a9fae",
-   "cat": "업무",
-   "tags": [],
-   "title": "지엔소프트, 국세청 해외정보교환시스템 운영 사업 3년 연속 수주",
-   "desc": "공공 인공지능(AI) 기업 지엔소프트가 국세청 '2027년 해외정보교환시스템(AXIS) 운영·유지관리 사업'을 단독 수주했다고 14일 밝혔다. 지난 2025년 이후 3년 연속 사업을 맡게 됐다.AXIS는 한·미 금융…",
-   "src": "디일렉",
-   "date": "2026-12-14 17:16",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66818"
-  },
-  {
-   "id": "deffd6cbb861",
-   "cat": "업무",
-   "tags": [],
-   "title": "카카오게임즈, 라인게임즈에 270억원 투입한다",
-   "desc": "카카오게임즈가 라인게임즈에 270억원을 투자한다. 일본 라인야후가 카카오게임즈 경영권을 인수한 지 6개월 만이다. 양사는 자본 관계를 맺고 PC·콘솔 게임 개발과 글로벌 퍼블리싱 사업에서 협력한다. 라인게임즈는 14…",
-   "src": "디일렉",
-   "date": "2026-12-14 17:15",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66819"
   }
  ]
 }
