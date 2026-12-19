@@ -1,7 +1,31 @@
 {
  "month": "2026-12",
- "count": 12035,
+ "count": 12042,
  "items": [
+  {
+   "id": "9fb9ba585232",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "삼성폰 3분기 누적 1.8억대 생산...애플에 1100만대 우위",
+   "desc": "[지디넷코리아]올해 3분기 누적 삼성전자 스마트폰 생산량이 1억 8260만대라는 집계가 나왔다. 같은 기간 애플의 1억 7120만대보다 1140만대 많다. 일반적으로 4분기에 애플이 강세를 보였다는 점을 고려하면 연…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-19 17:23",
+   "url": "https://zdnet.co.kr/view/?no=20261219170929"
+  },
+  {
+   "id": "c1dd1806a72e",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "인세리브로, 퀀티뉴엄과 신약 분야 응용 연구 MOU",
+   "desc": "[지디넷코리아]물리학, 인공지능(AI), 양자컴퓨팅을 융합한 신약개발 기술 전문 바이오텍 기업 인세리브로(대표 조은성)가 풀스택 양자컴퓨팅 글로벌 기업 퀀티뉴엄과 신약개발에 양자컴퓨팅을 활용하기 위한 연구 협력 양해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-19 17:23",
+   "url": "https://zdnet.co.kr/view/?no=20261219161105"
+  },
   {
    "id": "6532d4f2183c",
    "cat": "업무",
@@ -13,6 +37,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 16:55",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTJRdTc2X2FyYkpwTUt5MVRpN3hlRDlFamRhOG1UbHJNOFdiSVVZSWE4MWh6VFpwQzJ3dEV5TnRIOEFWeDhmNHVPVGhIbDUyYUJYbXlJUl96X1JCUXl0VUo5ODlxOXhnQl9XY3hkcU5XbjNYOG0weDJaTDVSdUJTbXl3?oc=5"
+  },
+  {
+   "id": "06359bfac2e7",
+   "cat": "업무",
+   "tags": [],
+   "title": "최신폰 놔두고 10년전 아이폰7 열광하는 日 10대들…“옛날폰이 뭔가 다르다는데”",
+   "desc": "스마트폰 카메라 기술이 발전하는 가운데 일본 10대들 사이에서는 오히려 10년 전 출시된 애플의 아이폰7이 인기를 끌고 있다. 최신 스마트폰으로는 구현하기 어려운 거친 화질과 빛바랜 색감이 새로운 감성으로 주목받으면…",
+   "src": "전자신문",
+   "date": "2026-12-19 16:50",
+   "url": "https://www.etnews.com/20261219000059"
+  },
+  {
+   "id": "a709f8696cf3",
+   "cat": "일반",
+   "tags": [],
+   "title": "귀갓길 아시안 이어 노숙인까지…美 뉴욕 청소년 강력범죄에 '충격'",
+   "desc": "미국 뉴욕 지하철에서 40대 남성이 청소년들의 집단폭행으로 숨진 사건의 여파가 가시기도 전에 10대 소년 5명이 노숙인을 집단폭행해 숨지게 한 혐의로 기소된 사실이 공개됐다. 사회적 취약계층을 폭행하는 모습을 촬영하…",
+   "src": "전자신문",
+   "date": "2026-12-19 16:50",
+   "url": "https://www.etnews.com/20261218000379"
   },
   {
    "id": "9635866a8619",
@@ -33,6 +77,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-19 16:42",
    "url": "https://zdnet.co.kr/view/?no=20261219164207"
+  },
+  {
+   "id": "40dfaa43b137",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-19 16:27",
+   "url": "https://www.hankyung.com/article/2026121893846"
   },
   {
    "id": "47fea40da0cd",
@@ -373,6 +427,16 @@
    "url": "https://www.hankyung.com/article/2026121902727"
   },
   {
+   "id": "d70ec4fb79d2",
+   "cat": "업무",
+   "tags": [],
+   "title": "日 반도체, 확장서 '속도 조절'로…히로시마 팹 채용 절반으로 축소",
+   "desc": "일본 정부 보조금을 업고 팹 증설에 속도를 내던 현지 반도체 거점들이 지역의 주거·교통·인력 수용 한계에 부딪히면서 외형 확장 일변도에서 '확장 속도 조절'로 기조가 바뀌고 있다. 19일 업계에 따르면 마이크론의 일…",
+   "src": "전자신문",
+   "date": "2026-12-19 14:18",
+   "url": "https://www.etnews.com/20261218000457"
+  },
+  {
    "id": "18951f6839db",
    "cat": "국제",
    "tags": [],
@@ -632,6 +696,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 11:19",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONExjSWFIaGFjNXh0dlZKN1NramZhR2FCZll5OWFfdi1pVHpXaUU4NFJ1R3g5Q3QyUGxWLWh4aWRXaUlweVdoRWEzVktya0RnVlF5V3h2b3BJM0tXdzUyY2Y5TTFZakxSU09QQUs3ZUxVZTM2dENZbXMySGE4cnBKTw?oc=5"
+  },
+  {
+   "id": "ae317ca08cfc",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상무부, 수출통제 명단에 한국 기업 추가…’앨리스 황’ 관련? - 연합뉴스TV",
+   "desc": "美 상무부, 수출통제 명단에 한국 기업 추가…’앨리스 황’ 관련? 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 11:19",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0Vnc5NG0wdURIekpVTU5fVW5CWkdhVXhrZ0dFbFNBSGRJQXZzWnk2REZFT2hjZUwtOWMta2tHQW9qMkZNcDZWMmFlWGwxaUFkcjU4QWZqRThhQ1BYVm5tTTFhMGMwams?oc=5"
   },
   {
    "id": "27799ea40df4",
