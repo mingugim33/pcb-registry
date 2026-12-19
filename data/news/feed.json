@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-19 19:00",
+ "updated": "2026-12-19 19:15",
  "count": 4000,
  "items": [
+  {
+   "id": "7eebf9654691",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 한국산 합성고무 반덤핑 관세 5년 연장 - 경북매일",
+   "desc": "중국, 한국산 합성고무 반덤핑 관세 5년 연장 경북매일",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 19:03",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HMnVfTGFYT0o0VllTQjBsUTVUTTlUSjltellYeHozckdJN01rUHNQdVByNVhwYTlwM1Y1azhzc3VKVG1mN2NrRUkyOTY2dEpLUDVwbTN5WGU1Zw?oc=5"
+  },
   {
    "id": "7839753bc7ec",
    "cat": "업무",
@@ -87,6 +99,36 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkUTNkN0pQMnJ6cVpvNTJ4b1dPbmpEZVRZdWticGtiVllGaTgzbnVwdkgyTGhVeUx5SFNQVUNyTzlnX0tNMTFyUXRHYklDdXM5TG1PSHdnTjZ6TjVvOEdlR0xkUmxqTU5NTGZF?oc=5"
   },
   {
+   "id": "b208bb63361f",
+   "cat": "경제",
+   "tags": [],
+   "title": "한국서 236억어치 팔았다…독일서 건너온 신발의 정체 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-19 18:00",
+   "url": "https://www.hankyung.com/article/202612164824i"
+  },
+  {
+   "id": "3cb0b07a850a",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"아픈 거 맞아?\" 직원 미행까지…병가 냈더니 탐정 붙인 회사 [김대영의 노무스쿨]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-19 18:00",
+   "url": "https://www.hankyung.com/article/202612189207g"
+  },
+  {
+   "id": "ebdc9e87aac3",
+   "cat": "사회",
+   "tags": [],
+   "title": "'활동 재개' 백종원, 미국서 포착…LA 피자 푸드트럭 운영",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-19 17:48",
+   "url": "https://www.hankyung.com/article/2026121903927"
+  },
+  {
    "id": "836375d2ec57",
    "cat": "IT",
    "tags": [],
@@ -122,7 +164,7 @@
    "id": "ad3ba77c5d8e",
    "cat": "사회",
    "tags": [],
-   "title": "'용감하고 겸손한 멋쟁이' 대진연과 혈세 1500만원의 연결고리 [혈세 누수 탐지기]",
+   "title": "시국선언 논란의 대진연…혈세 1500만원의 연결고리 [혈세 누수 탐지기]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-19 17:30",
@@ -10483,6 +10525,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 19:41",
    "url": "https://www.hankyung.com/article/2026121774027"
+  },
+  {
+   "id": "597b0af7f18b",
+   "cat": "국제",
+   "tags": [],
+   "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 - 마켓인",
+   "desc": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의 마켓인",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-17 19:39",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIeXBuTGs5am9LMzJOanVFblh2TFFxNDhTa0w5YXFlck9BMlVuZzhZTHJKclVOOUZCc0xVRWFSXzhieGswWVFVNUhOUjJjd1NxR19UN1pYX1hyaU5hWjk1b2taWHpVNmRVLW96aDhZeGZ2bGc?oc=5"
   },
   {
    "id": "3c46663999d9",
@@ -42656,58 +42708,6 @@
    "src": "전자신문",
    "date": "2026-12-14 16:30",
    "url": "https://www.etnews.com/20261214000332"
-  },
-  {
-   "id": "9d96d1d3776f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)라인게임즈 - 유상증자결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 16:29",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000350"
-  },
-  {
-   "id": "70063c1869bf",
-   "cat": "사회",
-   "tags": [],
-   "title": "[인사] 지니언스",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 16:28",
-   "url": "https://www.hankyung.com/article/2026121490146"
-  },
-  {
-   "id": "ffca84ab4bed",
-   "cat": "업무",
-   "tags": [],
-   "title": "전화·TV·카톡으로 AI 쓴다...'모두의AI' 15일 전국민 서비스",
-   "desc": "대국민 인공지능(AI) 서비스 '모두의 AI'가 '모두아이'라는 약칭으로 15일 공식 출범한다. 과학기술정보통신부는 14일 서울 광진구 파이팩토리에서 배경훈 부총리 겸 과기정통부 장관과 SK텔레콤·KT·카카오 최고경…",
-   "src": "디일렉",
-   "date": "2026-12-14 16:25",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66814"
-  },
-  {
-   "id": "c9f707c9f39f",
-   "cat": "IT",
-   "tags": [],
-   "title": "정재헌 SKT \"어르신도 평소처럼 전화로 AI 쓴다\"",
-   "desc": "[지디넷코리아]정재헌 SK텔레콤 대표가 15일 출시하는 ‘모두의 AI’ 서비스 에이닷올을 두고 “앱 사용이 익숙하지 않은 어르신은 평소처럼 전화를 걸어 궁금한 것을 묻고 자신에게 필요한 복지 정보를 쉽게 알아볼 수…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 16:25",
-   "url": "https://zdnet.co.kr/view/?no=20261214162352"
-  },
-  {
-   "id": "7e9102613fe6",
-   "cat": "IT",
-   "tags": [],
-   "title": "국립고궁박물관·국립국악원, ‘궁중 유물악기 편종·편경 학술발표회’ 개최",
-   "desc": "[지디넷코리아]국립고궁박물관과 국립국악원이 궁중 유물악기인 편종과 편경의 제작 재료와 음향을 5년간 공동으로 조사한 결과를 공개한다.국가유산청 국립고궁박물관은 국립국악원과 오는 17일 오후 2시 국립국악원 우면당에서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 16:25",
-   "url": "https://zdnet.co.kr/view/?no=20261214161504"
   }
  ]
 }
