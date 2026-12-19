@@ -1,7 +1,30 @@
 {
  "month": "2026-12",
- "count": 11945,
+ "count": 11949,
  "items": [
+  {
+   "id": "de35c80784f0",
+   "cat": "국제",
+   "tags": [],
+   "title": "책상 50개 깐 브린, 4.5m에 연구진 모은 저커버그…빅테크의 '창업자 모드' [김인엽의 AI 프런티어]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-19 10:00",
+   "url": "https://www.hankyung.com/article/202612199868i"
+  },
+  {
+   "id": "0a226998bee0",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주",
+    "신생·주목"
+   ],
+   "title": "“젠슨 황 사임 후 엔비디아 매일 사들여”…주식투자 성공비법 공개한 아이돌",
+   "desc": "비투비 멤버 겸 뮤지컬 배우 이창섭이 엔비디아 주가 급락 당시 적극적인 매수에 나서 수익을 거뒀다고 밝혔다. 18일 유튜브 채널 '이창섭&저창섭'에 공개된 영상 '주식으로 X억 날린 썰 푼다'에서 이창섭은 뮤지컬 배…",
+   "src": "전자신문",
+   "date": "2026-12-19 09:57",
+   "url": "https://www.etnews.com/20261219000007"
+  },
   {
    "id": "b1c29c1ef2ca",
    "cat": "업무",
@@ -13,6 +36,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 09:49",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nUTJLQjF0ODVBSkstejU2ajhjUm10T1o3QVlESGYxR0pwSVJleWtkT2tOQndGdmphS2pVVl81a3JUeHVhSHBaaWVqZFR0c0F3VVZVZS1QOA?oc=5"
+  },
+  {
+   "id": "e2f721a32bc1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 정부, 중소 수입업체에도 ‘트럼프 상호관세’ 환급…대상 확대 - 헤럴드경제",
+   "desc": "미국 정부, 중소 수입업체에도 ‘트럼프 상호관세’ 환급…대상 확대 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 09:49",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QMVBnSTJIQ1dQOGxHU3lXSFdKOENVandGcERRcWxBbGIxSkFScjZ0MTNxUllMYk5xZjdzWEcyM3RRbGp0ZXlneUNENkFlenpURHZoRTRn?oc=5"
   },
   {
    "id": "31a0ed2a15e8",
@@ -65,6 +100,16 @@
    "src": "전자신문",
    "date": "2026-12-19 09:30",
    "url": "https://www.etnews.com/20261218000125"
+  },
+  {
+   "id": "9915131d23b3",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"저력 믿는다\"…내년 580조 최대 영업익 딛고 53만전자 갈까 [강경주의 테크X]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-19 09:30",
+   "url": "https://www.hankyung.com/article/2026121885806"
   },
   {
    "id": "3097d0f362c7",
