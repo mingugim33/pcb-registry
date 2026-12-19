@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 13:00",
+ "updated": "2026-12-19 13:15",
  "count": 4000,
  "items": [
   {
@@ -21,6 +21,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-19 12:22",
    "url": "https://www.hankyung.com/article/2026121902007"
+  },
+  {
+   "id": "193a0af10384",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이 대통령-트럼프 '마러라고 정상회담' 110분여간 진행",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-19 12:14",
+   "url": "https://www.hankyung.com/article/2026121901987"
   },
   {
    "id": "7ae832e93440",
@@ -144,6 +154,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-19 11:01",
    "url": "https://www.hankyung.com/article/2026121900507"
+  },
+  {
+   "id": "451d5cc23692",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국은 중소기업을 위한 수입 관세 환급 혜택을 확대하고 있습니다. - Vietnam.vn",
+   "desc": "미국은 중소기업을 위한 수입 관세 환급 혜택을 확대하고 있습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 11:01",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWkwtb0dTUDNtLURlMXo3S1ZjeGNlZWgtTFNtam9lZGlTWE9LV2JSWmlueWVNRjhEeDc0Y3Y2WGo4QW05WV9pOGs0U19XeFp5dGRTeEVXYTNPUlgtX3JMUjJDMkpVVzlmTjFsc0NwWTdQclRSN05JWUQtWGY5NnNSR0pTRQ?oc=5"
   },
   {
    "id": "08d8de96e9ce",
@@ -42667,28 +42689,6 @@
    "src": "DART 공시",
    "date": "2026-12-14 15:40",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900702"
-  },
-  {
-   "id": "a9c06c24c3f1",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "삼성전자, 16일부터 글로벌 전략회의",
-   "desc": "삼성전자가 오는 16일부터 하반기 글로벌 전략회의를 열고 내년 사업계획을 논의한다. 메모리 반도체 가격 급등으로 수익성이 악화한 스마트폰·TV, 가전 사업의 실적 개선과 반도체 공급 확대, 로봇·냉난방공조 등 신사업…",
-   "src": "디일렉",
-   "date": "2026-12-14 15:40",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66751"
-  },
-  {
-   "id": "bd7c2aa5f941",
-   "cat": "IT",
-   "tags": [],
-   "title": "식당 예약 전화까지 대신 걸어준다…놀라운 비서의 정체 [이슈+]",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-14 15:40",
-   "url": "https://www.hankyung.com/article/202612148443g"
   }
  ]
 }
