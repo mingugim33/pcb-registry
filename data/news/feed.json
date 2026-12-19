@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-19 13:15",
+ "updated": "2026-12-19 13:30",
  "count": 4000,
  "items": [
+  {
+   "id": "14d278bdc8e1",
+   "cat": "경제",
+   "tags": [],
+   "title": "박주미·한가인이 아시아나에 작별 인사를 건넨 이유 [김소연의 얼굴전략]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-19 13:00",
+   "url": "https://www.hankyung.com/article/202612188988g"
+  },
   {
    "id": "471b458e2c99",
    "cat": "IT",
@@ -44,9 +54,9 @@
   },
   {
    "id": "1368a80384a7",
-   "cat": "경제",
+   "cat": "업무",
    "tags": [],
-   "title": "올리브영 가방이 무신사 입장권으로…'1등'을 광고에 쓰는 법 [권용훈의 트렌드워치]",
+   "title": "아이폰→ 갤럭시, 맥도날드→버거킹…무신사도 작정했다 [권용훈의 트렌드워치]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-19 12:00",
@@ -1032,6 +1042,19 @@
    "src": "한국경제 국제",
    "date": "2026-12-18 23:16",
    "url": "https://www.hankyung.com/article/2026121898017"
+  },
+  {
+   "id": "4a338aa8822c",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "마이크론, 사상 최대 실적에도 대중 수출 규제 우려로 급락 - 데일리바이트",
+   "desc": "마이크론, 사상 최대 실적에도 대중 수출 규제 우려로 급락 데일리바이트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 23:09",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTEQzak03Y2l2Y0VXVXJiUENtMDdnTDIzWF9BVEo0R1FqMF90azVpVTNUTW5ic21TLXQtZ1Q2U0M2YlRNSmpST08xd09QMGtzY1Jvd2NwREFxRWU5NVpIMjRQTjVqTTZtb1Z1WGl3RnJxbnVtMlZYYVFJN24zYmZfNE1FRGtyckhrU0taRFZHTmxMNTQ?oc=5"
   },
   {
    "id": "92a26845dae5",
@@ -42665,30 +42688,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 15:41",
    "url": "https://zdnet.co.kr/view/?no=20261214153550"
-  },
-  {
-   "id": "054e9120686c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "K배터리 공급망도 들여다보는 美..현지 생산 ESS에 관세 부과되나 - 머니투데이",
-   "desc": "K배터리 공급망도 들여다보는 美..현지 생산 ESS에 관세 부과되나 머니투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 15:40",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0bWF4RGhOX1NOVURFdDN4RmZtSnNfQzFlaHRjQkZGQUZBWi1ZelFGOWxqU3hwY2NGSjM0QklraUI2Yy10QS1ob3VNd1FUSU5ieDZiVEFzTXV1SG1LbXdYVXJfaV9NN2lXVmFHZtIBckFVX3lxTE5CSnpfU2xWQXpPX29icXVNV0dmT0oyTTV6Y2d1YU1kU1F4R21iVHlQcFp3X2pVTV9KRUxqVVVzMUJtTUlCckFuYkdWYVAwR09kSHR6TjlTdkdaY0lHaGpJbnBlUWhYRnVkQ01XWlV5MHhaQQ?oc=5"
-  },
-  {
-   "id": "5c8eec56c409",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)유디엠텍 - 유상증자최종발행가액확정 (제3자배정-소액공모)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 15:40",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214900702"
   }
  ]
 }
