@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-19 16:15",
+ "updated": "2026-12-19 16:30",
  "count": 4000,
  "items": [
+  {
+   "id": "47fea40da0cd",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-19 16:25",
+   "url": "https://www.hankyung.com/article/2026121903517"
+  },
+  {
+   "id": "ffc734c0a1a1",
+   "cat": "IT",
+   "tags": [],
+   "title": "스페이스X, 그록 이용자 유족에 피소…\"도박 부추겨\"",
+   "desc": "[지디넷코리아]인공지능(AI) 챗봇 그록 이용자 유가족이 스페이스X를 상대로 손해배상청구 소송을 제기했다. 이들은 그록이 스포츠 도박을 부추기고 자살 방법까지 알려줬다고 주장했다. 19일(현지시간) 월스트리트저널(W…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-19 16:17",
+   "url": "https://zdnet.co.kr/view/?no=20261219104144"
+  },
   {
    "id": "cca797157a64",
    "cat": "국제",
@@ -11,6 +31,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-19 16:09",
    "url": "https://www.hankyung.com/article/2026121903417"
+  },
+  {
+   "id": "8b18f7abbb3a",
+   "cat": "IT",
+   "tags": [],
+   "title": "허용한 AI 행동도 멈출 수 있어야 한다",
+   "desc": "[지디넷코리아]2010년 세계 보안업계를 충격에 빠뜨린 악성코드가 발견됐다. 스턱스넷(Stuxnet)으로 알려진 이 악성코드는 일반적인 정보 탈취나 시스템 장애 유발을 넘어, 산업제어시스템의 동작을 조작하도록 설계됐…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-19 16:08",
+   "url": "https://zdnet.co.kr/view/?no=20261219160835"
   },
   {
    "id": "2b13ff917c89",
@@ -42672,38 +42702,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-14 16:01",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIaVhQRFpZTEtJbm5KRmM3Ymtic09JdTRpanlFR1FSRWdONTJDNjFZNDd6WUN5SDdiXzhBV3RGRXVYYUJLRlRMb3dWQmhmaFg2bDdyTWI3MHVaNE01Wi10MF9FT3N4Z3kyZ0pzVGtaaVg3a0U?oc=5"
-  },
-  {
-   "id": "4277c4d9fa27",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI 3대 강국 도약 뒷받침…'클라우드·데이터 진흥주간' 개막",
-   "desc": "[지디넷코리아]인공지능(AI) 시대 국내 클라우드·데이터 산업의 발전 방향을 모색하는 자리가 마련된다.정부와 산업계가 AI 인프라와 데이터 분야 최신 기술 동향 및 정책 성과를 공유하고 산업 간 협력 확대에 나선다.…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 16:01",
-   "url": "https://zdnet.co.kr/view/?no=20261214104057"
-  },
-  {
-   "id": "48807f7a3bec",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)에이프로젠바이오로직스 - 유상증자또는주식관련사채등의발행결과(자율공시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 16:00",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214800806"
-  },
-  {
-   "id": "9c2420eca4a4",
-   "cat": "일반",
-   "tags": [],
-   "title": "정부, 글로벌 빅테크와와 시험 부정행위 대응…AI 답변 차단·수사 공조 추진",
-   "desc": "정부가 인공지능(AI)을 활용한 수학능력시험 부정행위 방지를 위해 오픈AI 등 글로벌 빅테크와 공조를 본격화한다. 빅테크의 협조를 바탕으로 AI가 정답을 알려줄 수 없게 보호장치(가드레일) 개발부터 필요시 자료 제공…",
-   "src": "전자신문",
-   "date": "2026-12-14 16:00",
-   "url": "https://www.etnews.com/20261214000350"
   }
  ]
 }
