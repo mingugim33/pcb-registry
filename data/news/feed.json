@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-20 09:15",
+ "updated": "2026-12-20 09:30",
  "count": 4000,
  "items": [
+  {
+   "id": "14cb4a426f15",
+   "cat": "IT",
+   "tags": [],
+   "title": "비트코인 4만 7천달러 회복…숏 포지션 청산에 상승세",
+   "desc": "[지디넷코리아]비트코인 가격이 하루 만에 6% 이상 상승하며 4만 7000 달러 선을 회복했다. 비트코인 가격 하락에 베팅한 투자자 포지션이 대거 청산되면서 가격 상승을 견인한 것으로 분석된다. 20일 코인마켓캡에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 09:29",
+   "url": "https://zdnet.co.kr/view/?no=20261220075201"
+  },
+  {
+   "id": "30ec7f504fca",
+   "cat": "IT",
+   "tags": [],
+   "title": "스마일게이트 로스트아크' 2부 23일 출격…'동료·전투력 개편'으로 새 판",
+   "desc": "[지디넷코리아]스마일게이트가 '로스트아크 2026 윈터 쇼케이스'를 열고 23일부터 순차 적용되는 2부 대규모 업데이트 로드맵을 공개했다.19일 공개된 이번 2부는 스토리·레이드·성장·경제·모험·클래스 등 게임의 전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 09:28",
+   "url": "https://zdnet.co.kr/view/?no=20261219211422"
+  },
+  {
+   "id": "941a0f741244",
+   "cat": "IT",
+   "tags": [],
+   "title": "[AI 고속도로] 클라우드도 무한하지 않다…AI 열풍에 용량 부족 심화",
+   "desc": "[지디넷코리아]필요할 때 원하는 만큼 자원을 늘릴 수 있다는 퍼블릭 클라우드의 '무한 확장' 공식이 인공지능(AI) 열풍 앞에서 흔들리고 있다.그래픽처리장치(GPU)를 비롯한 AI 인프라 수요가 급증하면서 특정 지역…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 09:27",
+   "url": "https://zdnet.co.kr/view/?no=20261219114438"
+  },
+  {
+   "id": "10f7a3c44e08",
+   "cat": "IT",
+   "tags": [],
+   "title": "단일 표준 없는 AI 에이전트 결제…美 빅테크 '생태계 묶기' 가속",
+   "desc": "[지디넷코리아]인공지능(AI) 에이전트가 상품 탐색부터 결제까지 대신 수행하는 환경이 본격화하면서, 글로벌 빅테크와 카드사들이 차세대 결제 인프라의 주도권을 쥐기 위한 초기 표준 경쟁에 돌입했다. 시장을 통일한 단일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 09:26",
+   "url": "https://zdnet.co.kr/view/?no=20261220090353"
+  },
+  {
+   "id": "4024aabf01a8",
+   "cat": "국제",
+   "tags": [],
+   "title": "서울 제치고 타이베이 1위…日연말연시 해외여행지 지각변동",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 09:16",
+   "url": "https://www.hankyung.com/article/202612200743i"
+  },
+  {
+   "id": "889b3cb9d212",
+   "cat": "업무",
+   "tags": [],
+   "title": "카카오페이, 스미싱·악성앱까지 잡는다…생활 보안 확대",
+   "desc": "카카오페이가 이용자의 일상적인 디지털 환경까지 보안 관리 영역을 확대한다. 스미싱과 악성 애플리케이션(앱), 개인정보 유출 등 금융사고로 이어질 수 있는 위험 요소를 사전에 점검할 수 있도록 보안 서비스를 강화했다.…",
+   "src": "전자신문",
+   "date": "2026-12-20 09:00",
+   "url": "https://www.etnews.com/20261218000287"
+  },
+  {
+   "id": "8f98aa5be1a1",
+   "cat": "일반",
+   "tags": [],
+   "title": "해킹 확산에…증권업계도 '2단계 인증' 도입",
+   "desc": "금융권 전반에 해킹 공격이 확산되자 증권업계가 보안 강화를 위해 자사 시스템에 접속할 때 '2단계 인증'을 도입한다. 업계에 따르면 넥스트레이드는 이달 15일부터 자사 정보포털에 로그인 시 2차 인증을 적용했다. 정…",
+   "src": "전자신문",
+   "date": "2026-12-20 09:00",
+   "url": "https://www.etnews.com/20261218000274"
+  },
+  {
+   "id": "786a5828a367",
+   "cat": "IT",
+   "tags": [],
+   "title": "LGU+ 신임 임원 첫 공식 일정은 ‘산타’…홍범식 대표 동참",
+   "desc": "[지디넷코리아]LG유플러스 신임 임원들이 승진 후 첫 공식 일정으로 홍범식 대표와 함께 산타 옷을 입고 아이들에게 크리스마스 선물을 건넸다.LG유플러스는 지난 17일 서울 용산구 아동양육시설 영락보린원에서 홍 대표를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 09:00",
+   "url": "https://zdnet.co.kr/view/?no=20261220085707"
+  },
   {
    "id": "91edfd4a44b3",
    "cat": "IT",
@@ -11,6 +91,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-20 08:53",
    "url": "https://zdnet.co.kr/view/?no=20261220082636"
+  },
+  {
+   "id": "6a31dc6327bf",
+   "cat": "국제",
+   "tags": [],
+   "title": "자금 해외서 끌어오는 日 기업…외화채 발행액 국내채의 1.5배",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 08:51",
+   "url": "https://www.hankyung.com/article/202612200704i"
   },
   {
    "id": "9c5d55c40358",
@@ -2520,6 +2610,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-19 06:00",
    "url": "https://www.hankyung.com/article/202612012874i"
+  },
+  {
+   "id": "56b73b27ed01",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "골드만, 중국 대미 수출 40%↑…관세 반발 경고 - BeInCrypto",
+   "desc": "골드만, 중국 대미 수출 40%↑…관세 반발 경고 BeInCrypto",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 05:28",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pbmhORW9aUzF0Z2VkSGRSOEdkZzZmZnRxMmxWS21EaEFucnM2cE8zOUJ0UXFHQzhvLW5CaEhBZDRCUHNDSlZoaGVGdXlVUWtGSHFCUW5HVUphbXV6ZlprRlRkVzBlc2ZpZVpMajBZUXJPdlgxMDJEaWtoWmg?oc=5"
   },
   {
    "id": "cd5f290ed219",
@@ -42614,114 +42716,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-14 17:29",
    "url": "https://www.hankyung.com/article/202612149001H"
-  },
-  {
-   "id": "8d5f7fb0ed7e",
-   "cat": "IT",
-   "tags": [],
-   "title": "여기어때, 日 돗도리현과 협력…내년 3월까지 최대 22만원 쿠폰팩",
-   "desc": "[지디넷코리아]여기어때는 일본 돗토리현과 함께 국내 여행객의 소도시 여행 수요를 겨냥해 내년 3월 말까지 최대 22만원 상당의 쿠폰팩을 지급하는 기획전을 실시한다고 14일 밝혔다.돗토리행 비행기 표를 예매하면 2만원…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 17:27",
-   "url": "https://zdnet.co.kr/view/?no=20261214103457"
-  },
-  {
-   "id": "d78541a19fec",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)삼부토건 - 타법인주식및출자증권처분결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 17:27",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214801106"
-  },
-  {
-   "id": "40f32650e204",
-   "cat": "IT",
-   "tags": [],
-   "title": "올해 내가 가장 많이 읽은 작품은…리디, 연말 결산 서비스 '리캡' 공개",
-   "desc": "[지디넷코리아]리디가 이용자의 한 해 콘텐츠 감상 기록을 분석해 개인별 취향과 독서 습관을 보여주는 연말 결산 서비스를 선보인다.팬덤 플랫폼 기업 리디(대표 배기식)는 연말 결산 서비스 '리디 리캡'을 오픈한다고 1…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 17:26",
-   "url": "https://zdnet.co.kr/view/?no=20261214172649"
-  },
-  {
-   "id": "b0259236516a",
-   "cat": "업무",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "하이퍼엑셀, '2026 대한민국 기술대상' 장관상 수상",
-   "desc": "[지디넷코리아]인공지능(AI) 반도체 스타트업 하이퍼엑셀이 대규모언어모델(LLM) 추론에 특화된 독자 아키텍처 기술력을 인정받아 정부 포상을 받았다.하이퍼엑셀은 LLM 추론에 최적화된 독자 AI 반도체 아키텍처로 ‘…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 17:26",
-   "url": "https://zdnet.co.kr/view/?no=20261214172409"
-  },
-  {
-   "id": "90038344ed43",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[마이애미 G20] 트럼프와 각 세운 캐나다…카니, 무역협상 주목 - 뉴시스",
-   "desc": "[마이애미 G20] 트럼프와 각 세운 캐나다…카니, 무역협상 주목 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 17:26",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CODJlUTlLOUY4R2xwbEVnNUNQeDkwNjB6REJGUUw0aFF0LUxKLUFrYjBPalhkcVh3UXlRdFR3YnJtZGU5dF82eVEtaVpuZngtUHNicVlOd3JFZVRrdktYYtIBeEFVX3lxTE5TeFQydF9KNkpGZ3BSYmJ0OFd6aGlkbEwxTFN1OExYRUdfeld4MVhyV081Q3pfajBuVkdObkQ3TTM2bWtndklma1hwRWJDSmEtTjUzXy1YajJoc2tfSmwxMGFReTNzcUNDVk9ITzByVk0ySWwzZWFmMA?oc=5"
-  },
-  {
-   "id": "ffd97ced7ac7",
-   "cat": "IT",
-   "tags": [],
-   "title": "정부 \"모두의 AI, 챗봇·공공서비스 유료화 없다\"",
-   "desc": "[지디넷코리아]정부가 대국민 인공지능(AI) 서비스 '모두의 AI' 기본 기능을 앞으로도 사용량 제한 없이 무료로 제공할 뜻을 밝혔다.이진수 과학기술정보통신부 인공지능정책기획관은 14일 서울 광진구 파이팩토리에서 열…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 17:25",
-   "url": "https://zdnet.co.kr/view/?no=20261214172158"
-  },
-  {
-   "id": "bbf2a3d79c84",
-   "cat": "IT",
-   "tags": [],
-   "title": "데브시스터즈, 서울빛초롱축제서 '쿠키런의 달콤한 밤' 특별전 개최",
-   "desc": "[지디넷코리아]데브시스터즈가 서울 청계천에서 쿠키런 지식재산권(IP)과 한국 전통문화를 결합한 빛 조형물을 선보였다. 게임 속 캐릭터와 배경을 오프라인 공간에 구현하며 국내외 관람객과 접점을 넓히고 있다.데브시스터즈…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 17:24",
-   "url": "https://zdnet.co.kr/view/?no=20261214165415"
-  },
-  {
-   "id": "4d1791b9721b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)시선AI - [기재정정]자기전환사채매도결정 (4회차)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 17:23",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901096"
-  },
-  {
-   "id": "2fbc54e28ea6",
-   "cat": "업무",
-   "tags": [],
-   "title": "한국서도 '운전자 없는 택시' 달린다...라이드플럭스, 시범 서비스",
-   "desc": "한국에서도 운전자 없는 자율주행택시가 처음 운행된다.자율주행 AI 소프트웨어 기업 라이드플럭스는 15일부터 서울 상암동에서 운전석을 비운 자율주행택시를 일반 시민 대상으로 운행한다고 밝혔다. 운전석은 비우지만 국토교…",
-   "src": "디일렉",
-   "date": "2026-12-14 17:22",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66820"
-  },
-  {
-   "id": "7ea7b5837ed0",
-   "cat": "국제",
-   "tags": [],
-   "title": "베트남, 하노이에 1조2167억원 규모 트럼프 타워 건설 승인 - 뉴시스",
-   "desc": "베트남, 하노이에 1조2167억원 규모 트럼프 타워 건설 승인 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 17:22",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oSDZRd1hqZG5mU2lZSkhmRldwMTVDX1kzSW5mNURJYVE3R25jb1Y5U3FuMGhsZWNWa09jLWkyMkJPdklROWVCOVJhaFpFa2NkRk1vcU10aHdfbTQ5dm5jR9IBeEFVX3lxTE83SkZSMXpYdGQ3Z2M5MjBJYXN4UHprV0c3UW51RUpJdU93N3RfZ2xBSWU4ZjlXaGZ5VTJIZzFCZ1BNU3VZRFlFZnY5bEhBRVl2QzVqS1VEbWU0TkFMd2R3MHJ6cmYxUndsSkw3SjgxSEhhU0hSdUJoaA?oc=5"
   }
  ]
 }
