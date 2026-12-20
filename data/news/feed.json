@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 10:45",
+ "updated": "2026-12-20 10:51",
  "count": 4000,
  "items": [
   {
@@ -45,6 +45,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261220092902"
   },
   {
+   "id": "fb7c7fabb65e",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"한국 스벅에서만 판대\"…사흘 만에 15만잔 불티",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 10:25",
+   "url": "https://www.hankyung.com/article/202612200822i"
+  },
+  {
+   "id": "2865188a81e7",
+   "cat": "경제",
+   "tags": [],
+   "title": "내년만 기다려야 하나…삼전닉스 '역대급 돈벼락' 터진다 [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 10:12",
+   "url": "https://www.hankyung.com/article/2026122008027"
+  },
+  {
    "id": "35698acd982e",
    "cat": "IT",
    "tags": [],
@@ -53,6 +73,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-20 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261219170440"
+  },
+  {
+   "id": "acba14a2c2b5",
+   "cat": "경제",
+   "tags": [],
+   "title": "“60억 자산가인데 은퇴 후 생활비가 걱정”…60대 부부의 재테크 전략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 10:00",
+   "url": "https://www.hankyung.com/article/202612187719i"
+  },
+  {
+   "id": "bc84194805d5",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "190만원짜리 포켓몬 카드 역대급 '폭락'…리셀 열풍 식어가나 [프라이스&]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 10:00",
+   "url": "https://www.hankyung.com/article/202612190475i"
   },
   {
    "id": "9ac63d8e5811",
@@ -42678,48 +42720,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-14 17:38",
    "url": "https://www.hankyung.com/article/202612149226i"
-  },
-  {
-   "id": "06738c398c61",
-   "cat": "경제",
-   "tags": [],
-   "title": "현대차·기아, 전기차 생태계 상생 지원 늘린다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 17:38",
-   "url": "https://www.hankyung.com/article/2026121491921"
-  },
-  {
-   "id": "f82526c39697",
-   "cat": "업무",
-   "tags": [],
-   "title": "New on OLED-Info: the OLED Audio Brief, the latest OLED news in a few minutes",
-   "desc": "You can now listen to the OLED news on our website. The OLED Audio Brief is a short spoken summary of our latest stories…",
-   "src": "OLED-Info",
-   "date": "2026-12-14 17:37",
-   "url": "https://www.oled-info.com/new-oled-info-oled-audio-brief-latest-oled-news-few-minutes"
-  },
-  {
-   "id": "290edcb2010c",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)프리티 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 17:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000429"
-  },
-  {
-   "id": "d6ab4a07af9a",
-   "cat": "IT",
-   "tags": [],
-   "title": "MBK 계열사 전 직원, 한앤컴 공개매수 정보 유출 유죄 확정",
-   "desc": "[지디넷코리아]한국앤컴퍼니 공개매수 과정에서 취득한 미공개정보를 지인에게 전달한 MBK파트너스 계열사 전 직원이 대법원에서 징역형 집행유예를 확정받았다.14일 법조계에 따르면 대법원 1부는 최근 자본시장법 위반 혐의…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 17:37",
-   "url": "https://zdnet.co.kr/view/?no=20261214173143"
   }
  ]
 }
