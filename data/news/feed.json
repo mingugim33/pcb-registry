@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-20 18:15",
+ "updated": "2026-12-20 18:30",
  "count": 4000,
  "items": [
+  {
+   "id": "bfc8260f0167",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 삼성전자, 신형 비스포크 AI 콤보 첫선",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 18:17",
+   "url": "https://www.hankyung.com/article/2026122012521"
+  },
+  {
+   "id": "81657d58e263",
+   "cat": "IT",
+   "tags": [],
+   "title": "대기업 해킹 신고 1년새 10배 늘었다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-20 18:16",
+   "url": "https://www.hankyung.com/article/2026122012511"
+  },
+  {
+   "id": "b3673de8f346",
+   "cat": "경제",
+   "tags": [],
+   "title": "인천공항 입성한 웰더마, 30개국에 수출",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 18:16",
+   "url": "https://www.hankyung.com/article/2026122012501"
+  },
+  {
+   "id": "d1187d240f97",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG이노텍, 로봇용 센싱 솔루션 최초 공개",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 18:15",
+   "url": "https://www.hankyung.com/article/2026122012541"
+  },
+  {
+   "id": "70608a94056e",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"국가 AI데이터센터, 기업성장에 큰 도움\"",
+   "desc": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 18:13",
+   "url": "https://zdnet.co.kr/view/?no=20261220181326"
+  },
+  {
+   "id": "91fdfdccec01",
+   "cat": "경제",
+   "tags": [],
+   "title": "내년 경제정책·공공기관 이전 이번주 윤곽",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 18:10",
+   "url": "https://www.hankyung.com/article/2026122012151"
+  },
   {
    "id": "c42263fd1807",
    "cat": "국제",
@@ -11,6 +71,66 @@
    "src": "한국경제 국제",
    "date": "2026-12-20 18:06",
    "url": "https://www.hankyung.com/article/2026122013317"
+  },
+  {
+   "id": "a85d969f60c7",
+   "cat": "IT",
+   "tags": [],
+   "title": "'약값 10억' 부담 확 낮춘다…'생체 내 CAR-T' 개발 열풍",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-20 17:59",
+   "url": "https://www.hankyung.com/article/2026122012581"
+  },
+  {
+   "id": "aec619ef5b0e",
+   "cat": "경제",
+   "tags": [],
+   "title": "HBM 미세결함 잡는 '테라헤르츠'가 뜬다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:59",
+   "url": "https://www.hankyung.com/article/2026122012561"
+  },
+  {
+   "id": "a16b1edb2a51",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI로 신약 개발 기간 단축…글로벌사도 임상 대행 의뢰\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-20 17:58",
+   "url": "https://www.hankyung.com/article/2026122012571"
+  },
+  {
+   "id": "dcc3b187e633",
+   "cat": "경제",
+   "tags": [],
+   "title": "K뷰티 열풍에…ODM社 몸값도 '껑충'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:58",
+   "url": "https://www.hankyung.com/article/2026122012591"
+  },
+  {
+   "id": "7bb156fc85c7",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:51",
+   "url": "https://www.hankyung.com/article/2026122013211"
+  },
+  {
+   "id": "90a7014ba0ff",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] LG전자, 메타 인스타그램 전용칩 개발",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:50",
+   "url": "https://www.hankyung.com/article/2026122012861"
   },
   {
    "id": "af480da09460",
@@ -33,6 +153,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-20 17:46",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0teEZmR1BiUTY0bjV6b2otZlZPQlZNcWx5ZmRNNm5rbHVFZ0RKcF81MldmaTYxUkhOQS1vaGFValdTWnc0QjBDaFNmejVQYUVKblHSAVNBVV95cUxQb2RGYkJYVUtIMjM4ZUx2eVdKLXFsWnJvVzdrOHVQTVNYek9nMG1PSkRRLXd5VzZuazBmTTh2aFRYVlV4R05rbUhLWms4TjVRTEdrSQ?oc=5"
+  },
+  {
+   "id": "4acce5da9ec9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 한국산 합성고무 EPDM 반덤핑관세 5년 연장… 금호폴리켐 12.5% - 한국공공정책신문",
+   "desc": "중국, 한국산 합성고무 EPDM 반덤핑관세 5년 연장… 금호폴리켐 12.5% 한국공공정책신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-20 17:45",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RV3prT1VXZUlvbWVDektwVng3VU1TR1o5MHFHSVhiMXVtc1djMThCaExNVW9Kd1FjR2lCb0w5eGpZeUI3?oc=5"
   },
   {
    "id": "951ee690a6d7",
@@ -65,6 +197,36 @@
    "url": "https://www.hankyung.com/article/2026122012691"
   },
   {
+   "id": "ab37deff49d5",
+   "cat": "경제",
+   "tags": [],
+   "title": "'한 장에 190만원' 난리더니…포켓몬 카드 '이상 신호' 포착",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:42",
+   "url": "https://www.hankyung.com/article/2026122012631"
+  },
+  {
+   "id": "0b1f9a9003ce",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"여보, 올해 가기 전에 한우 먹자\"…내년에 더 비싸진다는데",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:41",
+   "url": "https://www.hankyung.com/article/2026122012611"
+  },
+  {
+   "id": "1b7013707da5",
+   "cat": "경제",
+   "tags": [],
+   "title": "'한 팩에 2만원대'…비싸서 못 먹는다던 '겨울 별미' 반전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:41",
+   "url": "https://www.hankyung.com/article/2026122012621"
+  },
+  {
    "id": "b9a1e42e011f",
    "cat": "사회",
    "tags": [],
@@ -73,6 +235,28 @@
    "src": "한국경제 사회",
    "date": "2026-12-20 17:40",
    "url": "https://www.hankyung.com/article/2026122012241"
+  },
+  {
+   "id": "c6c413278d89",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "천연고무값 50% 급등…車 타이어 교체비 뛴다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:40",
+   "url": "https://www.hankyung.com/article/2026122012651"
+  },
+  {
+   "id": "7cb2f0f6e01f",
+   "cat": "경제",
+   "tags": [],
+   "title": "일조량 부족한 상추·깻잎…일주일 새 두 배 넘게 뛰어",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:40",
+   "url": "https://www.hankyung.com/article/2026122012661"
   },
   {
    "id": "bd42d5b375d0",
@@ -177,6 +361,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-20 17:31",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VVk9qM1QzTjVqMWtyWU5jNG1KY1V5RWlkVDg2STE1M3NKdDhkc0ZKOWRlZl9fU3FPckhuanhEU3lEUmtnd1lUQ1lWU1hpTVlpNU5B?oc=5"
+  },
+  {
+   "id": "0d050f663f6b",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"비트코인 3개 중 1개 해킹 위험권\"…'디지털 金' 신화 뒤흔드는 AI",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:30",
+   "url": "https://www.hankyung.com/article/2026122011901"
+  },
+  {
+   "id": "631c9afe6032",
+   "cat": "경제",
+   "tags": [],
+   "title": "중앙 관리자 없는 비트코인 암호체계 바꿀 수 있을까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:27",
+   "url": "https://www.hankyung.com/article/2026122011891"
   },
   {
    "id": "623c9ac5c539",
@@ -42517,219 +42721,6 @@
    "src": "디일렉",
    "date": "2026-12-14 20:02",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=66828"
-  },
-  {
-   "id": "6dae7749b333",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"전세계서 2300조 날아갈 수도\"…한국이 유독 위험한 이유",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 20:02",
-   "url": "https://www.hankyung.com/article/202612149510i"
-  },
-  {
-   "id": "37a5ab4c6cda",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "배민, 세스코와 배달통 위생 관리 나선다…라이더 500명에 키트 지원",
-   "desc": "[지디넷코리아]배달의민족이 종합 환경위생 기업 세스코와 손잡고 배달통 위생 관리에 나선다. 라이더에게 배달통 살균·세정·탈취 제품을 무상으로 제공하고 위생 관리 인증 마크를 부착해 소비자가 안심하고 배달 음식을 이용…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 20:01",
-   "url": "https://zdnet.co.kr/view/?no=20261214195727"
-  },
-  {
-   "id": "1ebe576a5b5a",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)KD - 최대주주변경",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 20:00",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901238"
-  },
-  {
-   "id": "c1d00840b48d",
-   "cat": "경제",
-   "tags": [],
-   "title": "홈쇼핑 즐기던 4060 '우르르'…어른들의 '핫플' 등극한 곳",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 20:00",
-   "url": "https://www.hankyung.com/article/202612148776g"
-  },
-  {
-   "id": "e511d85a713c",
-   "cat": "경제",
-   "tags": [],
-   "title": "우리은행 '신규 마통 한도' 1000만원으로 축소",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 19:56",
-   "url": "https://www.hankyung.com/article/2026121495021"
-  },
-  {
-   "id": "5cfeb6530cf8",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 외국인 1만2000명 법무부 전자여행허가 신청 정보 유출",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 19:46",
-   "url": "https://www.hankyung.com/article/2026121495087"
-  },
-  {
-   "id": "f3748f539df0",
-   "cat": "증권",
-   "tags": [],
-   "title": "'주식 괜히 팔았나'…개미들 귀 번쩍 뜨일 '파격 전망' 떴다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-14 19:44",
-   "url": "https://www.hankyung.com/article/2026121495037"
-  },
-  {
-   "id": "20efcb68788c",
-   "cat": "IT",
-   "tags": [],
-   "title": "배달 수수료 상한제 딜레마…라이더·소비자 부담은",
-   "desc": "[지디넷코리아]외식업주의 비용 부담을 줄이기 위한 배달플랫폼 수수료 상한제 논의에서 배달비의 규제 대상 포함 여부가 쟁점으로 떠올랐다. 중개수수료뿐 아니라 배달비까지 일률적으로 제한할 경우 라이더 소득이 감소하거나…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 19:42",
-   "url": "https://zdnet.co.kr/view/?no=20261214191921"
-  },
-  {
-   "id": "bdcf4f0d809d",
-   "cat": "IT",
-   "tags": [],
-   "title": "[인사] 한국정보산업연합회",
-   "desc": "[지디넷코리아]<승진>▲상무 이영로[본부장] ▲산업혁신본부장 정종석 ▲미래인재양성본부장 곽재광<보임>[본부장급] ▲전략기획본부장 손정배[실장급]▲경영관리실장 정경민 ▲회원협력실장 김가영 ▲정책전략실장 안아원 ▲AX협…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 19:35",
-   "url": "https://zdnet.co.kr/view/?no=20261214193552"
-  },
-  {
-   "id": "5dd56efdbce4",
-   "cat": "사회",
-   "tags": [],
-   "title": "헌재, 29일 첫 변론준비기일…주심 재판관은 정계선",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 19:33",
-   "url": "https://www.hankyung.com/article/2026121495001"
-  },
-  {
-   "id": "46f543ffc1aa",
-   "cat": "일반",
-   "tags": [],
-   "title": "인스타 AI 계정 17배 '껑충'…AI 인플루언서 확산에 마케팅 시장 재편",
-   "desc": "생성형 인공지능(AI)이 광고·마케팅 시장의 판도를 바꾸고 있다. AI 인플루언서가 증가하는 가운데 국내 AI 기업도 광고 제작부터 캠페인 기획, 실시간 판매 방송까지 사업 영역을 다변화하고 있다. 14일 피처링이…",
-   "src": "전자신문",
-   "date": "2026-12-14 19:32",
-   "url": "https://www.etnews.com/20261214000514"
-  },
-  {
-   "id": "fdf266d7549a",
-   "cat": "IT",
-   "tags": [],
-   "title": "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
-   "desc": "[지디넷코리아]인공지능(AI) 전문기업 페르소나AI(대표 유승재)가 정부의 대국민 인공지능 서비스인 ‘모두의 AI’ 사업을 통해 AI 에이전트 대중화에 나선다.과학기술정보통신부가 추진하는 ‘모두의 AI’는 15일 정…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 19:29",
-   "url": "https://zdnet.co.kr/view/?no=20261214192935"
-  },
-  {
-   "id": "300a466e7ca3",
-   "cat": "사회",
-   "tags": [],
-   "title": "10대 성폭행 후 연인으로 길들인 30대 男…피해자 고소로 '실형'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 19:29",
-   "url": "https://www.hankyung.com/article/2026121494927"
-  },
-  {
-   "id": "94806298b28c",
-   "cat": "사회",
-   "tags": [],
-   "title": "수정테이프로 '찰칵'…경찰 앞 부정행위 시연한 '세무냥이'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 19:17",
-   "url": "https://www.hankyung.com/article/2026121494837"
-  },
-  {
-   "id": "6f1701bd2278",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)동성제약 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 19:17",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214801235"
-  },
-  {
-   "id": "3bdd97da774f",
-   "cat": "IT",
-   "tags": [],
-   "title": "최수연 \"세제 혜택\"·정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들",
-   "desc": "[지디넷코리아]최수연 네이버 대표가 개인정보 유출 사고를 예방하기 위해 투자하는 기업에 세제 혜택을 제공해달라고 정부에 제안했다. 정신아 카카오 대표는 이용자를 대신해 판단하고 행동하는 인공지능(AI) 에이전트의 등…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 19:05",
-   "url": "https://zdnet.co.kr/view/?no=20261214184417"
-  },
-  {
-   "id": "7274a679f7c8",
-   "cat": "국제",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "14일 VN지수 +0.12% 美-베 무역협상 타결 기대감에 대형주 강세, 투자심리↑[대니얼오의 베트남증시] - 시티타임스 CityTimes",
-   "desc": "14일 VN지수 +0.12% 美-베 무역협상 타결 기대감에 대형주 강세, 투자심리↑[대니얼오의 베트남증시] 시티타임스 CityTimes",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 19:04",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1THNYYmRuZHJQU2FGamM5UG5UVWQzSEpiX204dXo0RGhBbU5KeWFMQmt1cUVjU3lVRVhvdXd0eEhfQk9rT0p0STUwNjNnMk8yb1pDMzI5QkV5R0Y2Szc0WEdXU3BDMkVxSm1remVn0gFyQVVfeXFMUGN6TVh6SUlkOExkWmhPVW0yMjhCX291YUVTU0lfb2NVMWdkbDlCLWpGdE56SzA4SkZHWDZaRkp6Vlo0LWRvUEdVaXpaUlRKUTFQS0k0cEJha0pORkhBdDZWTGNacVBiNFhyenB2WFpsMlN3?oc=5"
-  },
-  {
-   "id": "baeb62b8f9e8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 - IndexBox",
-   "desc": "캐나다 관세 완화 기대에 미국 알루미늄 비용 하락 - 뉴스 및 통계 IndexBox",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 19:00",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGdmSURQTjJ4Z041cDdtZTJOS3R2dVA4cDRjM01Eb3Q2emhwbWVEd09WajJDVmR1NmVHRmRodVFRdzhEQ0xlcDNXVVBmdXBpbV9RSUpSUE1KWGFsWTdOcHR1d0xNN1drZklrNmcyc05pN2N4NlRMNUJRb2hNa0s5R3l0WTY0MHc5NXktMWdmcWx3MUlOTThrdk5wUQ?oc=5"
-  },
-  {
-   "id": "4d19c1851430",
-   "cat": "사회",
-   "tags": [],
-   "title": "대학·고교 이어 중학교까지…대법원장 탄핵 반대 확산",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 18:59",
-   "url": "https://www.hankyung.com/article/2026121494717"
-  },
-  {
-   "id": "8675221f577d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[베트남 주간 이슈] 美 관세 리스크 끝물? ‘20% 방어’ 기대감…95조 북남고속철·LNG·메트로 등 대형 인프라에 한국 기업 속속 합류 - 인사이드비나",
-   "desc": "[베트남 주간 이슈] 美 관세 리스크 끝물? ‘20% 방어’ 기대감…95조 북남고속철·LNG·메트로 등 대형 인프라에 한국 기업 속속 합류 인사이드비나",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 18:58",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzWUp5elE3c0E1SDFFQXk5eUNkVnkxaW9XLWpndFh2NmtvZnRtMXVSeEhhZ0V5LVZVeGFqcEVXeWFtMjVRcS1pTk00TGxlNkZzN3BFTkJ2MXhrdzg2UURrRW0zUXJBWWFwZHZHbg?oc=5"
   }
  ]
 }

@@ -1,7 +1,67 @@
 {
  "month": "2026-12",
- "count": 12288,
+ "count": 12308,
  "items": [
+  {
+   "id": "bfc8260f0167",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 삼성전자, 신형 비스포크 AI 콤보 첫선",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 18:17",
+   "url": "https://www.hankyung.com/article/2026122012521"
+  },
+  {
+   "id": "81657d58e263",
+   "cat": "IT",
+   "tags": [],
+   "title": "대기업 해킹 신고 1년새 10배 늘었다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-20 18:16",
+   "url": "https://www.hankyung.com/article/2026122012511"
+  },
+  {
+   "id": "b3673de8f346",
+   "cat": "경제",
+   "tags": [],
+   "title": "인천공항 입성한 웰더마, 30개국에 수출",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 18:16",
+   "url": "https://www.hankyung.com/article/2026122012501"
+  },
+  {
+   "id": "d1187d240f97",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG이노텍, 로봇용 센싱 솔루션 최초 공개",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 18:15",
+   "url": "https://www.hankyung.com/article/2026122012541"
+  },
+  {
+   "id": "70608a94056e",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"국가 AI데이터센터, 기업성장에 큰 도움\"",
+   "desc": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 18:13",
+   "url": "https://zdnet.co.kr/view/?no=20261220181326"
+  },
+  {
+   "id": "91fdfdccec01",
+   "cat": "경제",
+   "tags": [],
+   "title": "내년 경제정책·공공기관 이전 이번주 윤곽",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 18:10",
+   "url": "https://www.hankyung.com/article/2026122012151"
+  },
   {
    "id": "c42263fd1807",
    "cat": "국제",
@@ -11,6 +71,66 @@
    "src": "한국경제 국제",
    "date": "2026-12-20 18:06",
    "url": "https://www.hankyung.com/article/2026122013317"
+  },
+  {
+   "id": "a85d969f60c7",
+   "cat": "IT",
+   "tags": [],
+   "title": "'약값 10억' 부담 확 낮춘다…'생체 내 CAR-T' 개발 열풍",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-20 17:59",
+   "url": "https://www.hankyung.com/article/2026122012581"
+  },
+  {
+   "id": "aec619ef5b0e",
+   "cat": "경제",
+   "tags": [],
+   "title": "HBM 미세결함 잡는 '테라헤르츠'가 뜬다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:59",
+   "url": "https://www.hankyung.com/article/2026122012561"
+  },
+  {
+   "id": "a16b1edb2a51",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"AI로 신약 개발 기간 단축…글로벌사도 임상 대행 의뢰\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-20 17:58",
+   "url": "https://www.hankyung.com/article/2026122012571"
+  },
+  {
+   "id": "dcc3b187e633",
+   "cat": "경제",
+   "tags": [],
+   "title": "K뷰티 열풍에…ODM社 몸값도 '껑충'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:58",
+   "url": "https://www.hankyung.com/article/2026122012591"
+  },
+  {
+   "id": "7bb156fc85c7",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:51",
+   "url": "https://www.hankyung.com/article/2026122013211"
+  },
+  {
+   "id": "90a7014ba0ff",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] LG전자, 메타 인스타그램 전용칩 개발",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:50",
+   "url": "https://www.hankyung.com/article/2026122012861"
   },
   {
    "id": "af480da09460",
@@ -33,6 +153,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-20 17:46",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0teEZmR1BiUTY0bjV6b2otZlZPQlZNcWx5ZmRNNm5rbHVFZ0RKcF81MldmaTYxUkhOQS1vaGFValdTWnc0QjBDaFNmejVQYUVKblHSAVNBVV95cUxQb2RGYkJYVUtIMjM4ZUx2eVdKLXFsWnJvVzdrOHVQTVNYek9nMG1PSkRRLXd5VzZuazBmTTh2aFRYVlV4R05rbUhLWms4TjVRTEdrSQ?oc=5"
+  },
+  {
+   "id": "4acce5da9ec9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 한국산 합성고무 EPDM 반덤핑관세 5년 연장… 금호폴리켐 12.5% - 한국공공정책신문",
+   "desc": "중국, 한국산 합성고무 EPDM 반덤핑관세 5년 연장… 금호폴리켐 12.5% 한국공공정책신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-20 17:45",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RV3prT1VXZUlvbWVDektwVng3VU1TR1o5MHFHSVhiMXVtc1djMThCaExNVW9Kd1FjR2lCb0w5eGpZeUI3?oc=5"
   },
   {
    "id": "951ee690a6d7",
@@ -65,6 +197,36 @@
    "url": "https://www.hankyung.com/article/2026122012691"
   },
   {
+   "id": "ab37deff49d5",
+   "cat": "경제",
+   "tags": [],
+   "title": "'한 장에 190만원' 난리더니…포켓몬 카드 '이상 신호' 포착",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:42",
+   "url": "https://www.hankyung.com/article/2026122012631"
+  },
+  {
+   "id": "0b1f9a9003ce",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"여보, 올해 가기 전에 한우 먹자\"…내년에 더 비싸진다는데",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:41",
+   "url": "https://www.hankyung.com/article/2026122012611"
+  },
+  {
+   "id": "1b7013707da5",
+   "cat": "경제",
+   "tags": [],
+   "title": "'한 팩에 2만원대'…비싸서 못 먹는다던 '겨울 별미' 반전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:41",
+   "url": "https://www.hankyung.com/article/2026122012621"
+  },
+  {
    "id": "b9a1e42e011f",
    "cat": "사회",
    "tags": [],
@@ -73,6 +235,28 @@
    "src": "한국경제 사회",
    "date": "2026-12-20 17:40",
    "url": "https://www.hankyung.com/article/2026122012241"
+  },
+  {
+   "id": "c6c413278d89",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "천연고무값 50% 급등…車 타이어 교체비 뛴다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:40",
+   "url": "https://www.hankyung.com/article/2026122012651"
+  },
+  {
+   "id": "7cb2f0f6e01f",
+   "cat": "경제",
+   "tags": [],
+   "title": "일조량 부족한 상추·깻잎…일주일 새 두 배 넘게 뛰어",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:40",
+   "url": "https://www.hankyung.com/article/2026122012661"
   },
   {
    "id": "bd42d5b375d0",
@@ -177,6 +361,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-20 17:31",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VVk9qM1QzTjVqMWtyWU5jNG1KY1V5RWlkVDg2STE1M3NKdDhkc0ZKOWRlZl9fU3FPckhuanhEU3lEUmtnd1lUQ1lWU1hpTVlpNU5B?oc=5"
+  },
+  {
+   "id": "0d050f663f6b",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"비트코인 3개 중 1개 해킹 위험권\"…'디지털 金' 신화 뒤흔드는 AI",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:30",
+   "url": "https://www.hankyung.com/article/2026122011901"
+  },
+  {
+   "id": "631c9afe6032",
+   "cat": "경제",
+   "tags": [],
+   "title": "중앙 관리자 없는 비트코인 암호체계 바꿀 수 있을까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 17:27",
+   "url": "https://www.hankyung.com/article/2026122011891"
   },
   {
    "id": "623c9ac5c539",
