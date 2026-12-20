@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-20 22:00",
+ "updated": "2026-12-20 22:15",
  "count": 4000,
  "items": [
+  {
+   "id": "e338dab5e03e",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG이노텍, CES 2027서 피지컬 AI 센싱·핸즈 솔루션 전시",
+   "desc": "LG이노텍이 CES 2027에서 로봇과 자율주행 등 피지컬 인공지능(AI)에 적용할 수 있는 솔루션을 선보인다고 20일 밝혔다. 센싱, 통신(커넥티비티), 엣지 AI 컴퓨팅, 제어 등 핵심 원천기술을 담은 피지컬 A…",
+   "src": "디일렉",
+   "date": "2026-12-20 22:12",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67096"
+  },
   {
    "id": "ef27fc6abed8",
    "cat": "IT",
@@ -11,6 +21,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-20 21:58",
    "url": "https://zdnet.co.kr/view/?no=20261220215820"
+  },
+  {
+   "id": "12a529f3fab6",
+   "cat": "사회",
+   "tags": [],
+   "title": "롯데리아 여직원 '불법 촬영'…탈의실 노린 '30대 남성' 수사",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-20 21:52",
+   "url": "https://www.hankyung.com/article/2026122014527"
   },
   {
    "id": "adc79ed0e243",
@@ -58,7 +78,7 @@
    "id": "d9eda92aa43b",
    "cat": "사회",
    "tags": [],
-   "title": "\"성심당 갈래요\" 삼전닉스 뺨친다…우송정보대 몰린 이유",
+   "title": "1명 뽑는데 120명 몰렸다…대전 '이 대학'에 뭐가 있길래",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-20 20:55",
@@ -68,7 +88,7 @@
    "id": "45f6e88ba71d",
    "cat": "국제",
    "tags": [],
-   "title": "\"우산을 파이프로 착각\"…한국계 교사에 총 쏜 美 요원",
+   "title": "우산 든 사람한테 수갑까지…한국계 교사에 총 쏜 美 요원",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-20 20:43",
@@ -1241,6 +1261,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-20 15:15",
    "url": "https://zdnet.co.kr/view/?no=20261220151531"
+  },
+  {
+   "id": "12cf547854e0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 한국산 합성고무(EPDM) 반덤핑 관세 5년 연장… 금호폴리켐 12.5%·롯데베르살리스 21.1% - https://www.newscenterkorea.com/",
+   "desc": "중국, 한국산 합성고무(EPDM) 반덤핑 관세 5년 연장… 금호폴리켐 12.5%·롯데베르살리스 21.1% https://www.newscenterkorea.com/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-20 15:14",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBzUWY2ZF93cnZXUmc5TUZlNjJ1eXRlWXZSLUJmbHNyM0VxYW55WlNSRWxyMkZ6M1p1Y0ptM3RKQmNTYTJOSGYzUWNvZWxLQnFTMEkxRDdoc3BveXptNGpRN2F4NGZIQWJQeExMS1hodW96UQ?oc=5"
   },
   {
    "id": "fdbbf0f19e33",
@@ -42667,42 +42699,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 01:30",
    "url": "https://www.hankyung.com/article/202612159633i"
-  },
-  {
-   "id": "29afcb9fd507",
-   "cat": "국제",
-   "tags": [],
-   "title": "etaxkorea - 조세금융신문",
-   "desc": "etaxkorea 조세금융신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 00:57",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14R1U1UWFaUGRVZE84RHZrbGROaUh5dHJnOGt4blhIaXN1S2x6dzN0djBiYms3cFdGaGIwZFh2TkQwVWZNVTh4MDBsa1l1WFlYbkdrelBoT2VmUTd5LWlkbA?oc=5"
-  },
-  {
-   "id": "03ce0aa112e8",
-   "cat": "국제",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "엔비디아칩 위협하는 中희토류…미중정상, 수출통제 논의 주목 - 연합뉴스",
-   "desc": "엔비디아칩 위협하는 中희토류…미중정상, 수출통제 논의 주목 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 00:51",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JQlk4cjY2Zk42QlhMQ2Z3MU1oV2lRTWF1VVdfb1VnQUNZTWo0Q1MtQWVwRFl3WktZcWhzbHk3N0FLY0tLV3RoLTRFRFdMemtPLVdLYzN1ajA0MkHSAWBBVV95cUxQcTRrZ05Vc3ZyRUZoUGtieEtYemQtWG1OTmg2VjNybDh5dVEzWXRGQllRNkR5bWo2YW9oZ3VxNWE1U1Q1MVd2RVBJZ0RCVkxGdlpsX3RhUXYtYlNnXy00Mmc?oc=5"
-  },
-  {
-   "id": "b5c7f998cd6a",
-   "cat": "국제",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "엔비디아칩 위협하는 中희토류…미중정상, 수출통제 논의 주목 - 연합뉴스",
-   "desc": "엔비디아칩 위협하는 中희토류…미중정상, 수출통제 논의 주목 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 00:51",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNGtnTlVzdnJFRmhQa2J4S1h6ZC1YbU5OaDZWM3JsOHl1UTNZdEZCWVE2RHltajZhb2hndXE1YTVTVDUxV3ZFUElnREJWTEZ2WmxfdGFRdi1iU2dfLTQyZ9IBYEFVX3lxTFBxNGtnTlVzdnJFRmhQa2J4S1h6ZC1YbU5OaDZWM3JsOHl1UTNZdEZCWVE2RHltajZhb2hndXE1YTVTVDUxV3ZFUElnREJWTEZ2WmxfdGFRdi1iU2dfLTQyZw?oc=5"
   }
  ]
 }
