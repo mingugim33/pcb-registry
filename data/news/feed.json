@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-21 01:15",
+ "updated": "2026-12-21 01:30",
  "count": 4000,
  "items": [
+  {
+   "id": "90ccd5ceb693",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 러 볼쇼이 극장 250주년…공연 보는 푸틴",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 00:38",
+   "url": "https://www.hankyung.com/article/2026122013151"
+  },
   {
    "id": "22321c68d4dd",
    "cat": "업무",
@@ -97,6 +107,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-20 21:52",
    "url": "https://www.hankyung.com/article/2026122014527"
+  },
+  {
+   "id": "3043425e2495",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 대만 반도체 발언에 대만 반발…미 상무부, 47곳 수출통제 - 한국사회복지저널",
+   "desc": "트럼프 대만 반도체 발언에 대만 반발…미 상무부, 47곳 수출통제 한국사회복지저널",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-20 21:33",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxX0xwdTRpWkNBWWMxMFVWMF9ld201R1g2OFdpbEpFOFk4enEwX0F0QUtpTmR4RjhVWDFoR3lQWThmRmZKWUdSSnRoQ3N0dWFYbnlhWlBycE5PdXFGVmNMZk8wNW54QUVSYWZtTg?oc=5"
   },
   {
    "id": "adc79ed0e243",
@@ -468,7 +490,7 @@
    "id": "ca99133cf58b",
    "cat": "국제",
    "tags": [],
-   "title": "AI 비서가 주식도 알아서 사고 판다",
+   "title": "AI 비서가 주식도 알아서 사고판다",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-20 18:20",
@@ -42669,30 +42691,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 03:39",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TNTgtb1dURFlnMWpWY3ZwYzl5WlNXb05tNklOcmlxRjFPYVZIOEhxMVFhZ21aQllYcFU0b2VpUFBFNDlhVzI1NnJ3bjBobnZxYklPY3dSdjVobXM?oc=5"
-  },
-  {
-   "id": "1c593e029861",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[G20 정상회의] 트럼프 \"관세\" vs 시진핑 \"개방\"…보호무역·자유무역 대조 - 뉴스핌",
-   "desc": "[G20 정상회의] 트럼프 \"관세\" vs 시진핑 \"개방\"…보호무역·자유무역 대조 뉴스핌",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 03:15",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMXF5OHU2bkVWVzk4Z011RlotRmlOUlpqMlFnNktQY2k1RkFFbkhYaktvVWg4YzNLellPLUxqOTgtWVRzRGZ5TG1nRzJ5SHBleDBaRVVCTEYwU0Zw?oc=5"
-  },
-  {
-   "id": "b6ba7f107918",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"관세 덕분\" vs 시진핑 \"보호주의로 못 지켜\"…G20 첫날 면전 반박 - 이데일리",
-   "desc": "트럼프 \"관세 덕분\" vs 시진핑 \"보호주의로 못 지켜\"…G20 첫날 면전 반박 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 02:48",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9ZdTlOV0xkSExvWHhIUFZ3bVhjSzNJUWhEQU9EWlNSTWlqbkxOV3dYSklXZXpFY1NMd2pxTTNKdERDUTBJRjgtdFZhWTNXbzkzTGw1T0RCUlJnc2pMNF9vYzFHaGhHV3k3cXMxb0ZOUi1BblN0SWdwcEJhdGdTYw?oc=5"
   }
  ]
 }
