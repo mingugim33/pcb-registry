@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-21 07:45",
+ "updated": "2026-12-21 08:15",
  "count": 4000,
  "items": [
+  {
+   "id": "579806e2e76d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[김대호 진단] 미국 반도체 수출규제 3법... 삼전닉스 정조준? - 글로벌이코노믹",
+   "desc": "[김대호 진단] 미국 반도체 수출규제 3법... 삼전닉스 정조준? 글로벌이코노믹",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 08:11",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1pSMDRTdEc3MWhyeGVuM1k3ZlZqaVdNZUZNYmhVZHBUaVBhNllNY3d1S25VLWFPN0p6ZFVJMnZHLUxDMWhLR2p6WF82bDIzSkJEZlBjdnZnakFhVGd5cFhzanJOY2MzN2o0N0tnUlV0TE1MakpteVVzTE51c0txSDFxdDk?oc=5"
+  },
+  {
+   "id": "7635b57712bb",
+   "cat": "업무",
+   "tags": [],
+   "title": "덕산일렉테라, 코스닥 상장예비심사 청구",
+   "desc": "덕산테코피아의 배터리 전해액 자회사 덕산일렉테라가 한국거래소에 상장예비심사 청구서를 제출했다고 21일 밝혔다. 대표주관사는 NH투자증권, 공동주관사는 한국투자증권이다.구체적인 상장 시점과 공모가, 자금 조달액 등은…",
+   "src": "디일렉",
+   "date": "2026-12-21 08:08",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67104"
+  },
+  {
+   "id": "d6e866533022",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"이 당연한 얘기를…\" SBS 뉴스에 소신 발언한 MBC 아나운서",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 08:00",
+   "url": "https://www.hankyung.com/article/202612211671H"
+  },
+  {
+   "id": "02ce7c90d506",
+   "cat": "사회",
+   "tags": [],
+   "title": "검사했더니 \"AI 확률 96%\"…'브레인 악셀' 폭로 또 나왔다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 07:36",
+   "url": "https://www.hankyung.com/article/202612211638H"
+  },
   {
    "id": "f786c3826bdc",
    "cat": "업무",
@@ -27,14 +69,44 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtd3kzaGtOVTY0cW1fYWVhZW5Wazhic0IxdjJHYi02YkZrV1Q5eS1QNHZXNzRjdTRjeHpCbHNPWFJaRnJLM1pfaUtJZUc3R2Z2ajE2TWNxNldNU2NYZ3VaV0dTZUVZZXYzMW5fTHBUanFkbEk?oc=5"
   },
   {
+   "id": "40a2866feac6",
+   "cat": "사회",
+   "tags": [],
+   "title": "잇따르는 어린이 사망 사고…경찰, 우회전 일시정지 집중 단속",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 07:25",
+   "url": "https://www.hankyung.com/article/2026122116297"
+  },
+  {
+   "id": "7abfe85e98a8",
+   "cat": "사회",
+   "tags": [],
+   "title": "男 배우 팬미팅서 난투극…\"진심으로 사과\" 소속사 고개 숙였다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 07:21",
+   "url": "https://www.hankyung.com/article/202612211626H"
+  },
+  {
    "id": "41318aa8e741",
    "cat": "증권",
    "tags": [],
-   "title": "\"와이지엔터, 텐센트 지분 변동은 협력 강화 신호\"-하나",
+   "title": "텐센트가 YG 주식 전량 팔았다는데…증권가 '반전 분석'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-21 07:12",
    "url": "https://www.hankyung.com/article/2026122116236"
+  },
+  {
+   "id": "3ad4aef21265",
+   "cat": "사회",
+   "tags": [],
+   "title": "대학가 '조희대 대법원장 탄핵 규탄' 물결 거리로…23일 총궐기",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 07:11",
+   "url": "https://www.hankyung.com/article/2026122116007"
   },
   {
    "id": "5d0ed8aa41b6",
@@ -42605,88 +42677,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-15 06:08",
    "url": "https://www.hankyung.com/article/2026121596747"
-  },
-  {
-   "id": "36490efaf8ce",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"관세는 보상\" vs 시진핑 \"보호주의 불가\"…G20 첫날 정면충돌 - 뉴시안",
-   "desc": "트럼프 \"관세는 보상\" vs 시진핑 \"보호주의 불가\"…G20 첫날 정면충돌 뉴시안",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 06:05",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySjBBNHVkazl2ZFpxYy1PbFBGazB4RllpcU9qQnlCUUViM0tJMkl3NEpyRFRSdl9uRWIyVkdSNVgtSVJKTkg4SUI5QnpleDN5Y3gzYVhBQ0dwM3h4QTR4MHBKRWZJX1JZajRHaw?oc=5"
-  },
-  {
-   "id": "dda92832e412",
-   "cat": "업무",
-   "tags": [],
-   "title": "다카이치 日 총리, 트럼프 편들며 中 면전 비판… \"핵심광물 자의적 수출 제한이 공급망 위협\" - 위키리크스한국",
-   "desc": "다카이치 日 총리, 트럼프 편들며 中 면전 비판… \"핵심광물 자의적 수출 제한이 공급망 위협\" 위키리크스한국",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 06:05",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Wc1FvOTZMLVpLWWpaUUVWcTlaazFpTVBXWnFmdTZoU3VpSVdIOWlGTGl5aWJVYVY0MThhMThtRTZRX2tpb3VhaXNhYXQ4dUZFUWlGeEtfak5zOVZsUFlyT2o3LTZpQW14ZFhVYUJnSEE?oc=5"
-  },
-  {
-   "id": "6920754cf66b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “관세로 美경제 호황” vs 시진핑 “보호주의로 경쟁력 못 지켜”…미중 통상·AI 신경전 - ER 이코노믹리뷰",
-   "desc": "트럼프 “관세로 美경제 호황” vs 시진핑 “보호주의로 경쟁력 못 지켜”…미중 통상·AI 신경전 ER 이코노믹리뷰",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 06:05",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rTTlqSW5JZXA0SUhzdzRybHYyb2RFdXNJNWw2YlVLdU00c1NGSnZ4YkptNlJJWGdrYVgzY0tGZ3RTR01RaUdVMmlZTFNWOGdaU0ppMW9KUlNHbl9URlZGS2RaRXB0cEoyeVI0ZQ?oc=5"
-  },
-  {
-   "id": "6e4a43e46620",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "룰라, 미국 안방서 관세 문제 정조준…\"관세는 무역을 무기화한 것\" - news.sbs.co.kr",
-   "desc": "룰라, 미국 안방서 관세 문제 정조준…\"관세는 무역을 무기화한 것\" news.sbs.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 06:03",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb1djbGZQN2s0SUlsM2ZDZndfbHgyd0E2WHp4b01qZk1tZGJjSGlWV1lqck5hS090SW9CTEtBRW9kUldmbnFRODBDeWtCT29kNGtiVW9fX0NNQV9sT0tUbnRPd0xXR2RVSy1odU03Mmo3NGFwRTJHNlRRU1U3ei1pSjRWa1RJQQ?oc=5"
-  },
-  {
-   "id": "5fb6f3ae1cb1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "G20 정상회의 개막…미중 정상, 나란히 앉아 관세 신경전 - KBS 뉴스",
-   "desc": "G20 정상회의 개막…미중 정상, 나란히 앉아 관세 신경전 KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 06:03",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9scUNMejFTc1duUV9HOTJiU2o1dnlqNHM3SG11TFlsRGFBZk1kZ210ZjlLX0ptaTlWS2FfMG8wV09GX2ZmTEJvdlh0M01NTF82X01GZzRKY29OYWE2d0JwdTgzV2Q2dw?oc=5"
-  },
-  {
-   "id": "bdf33910a3be",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "G20 정상회의 개막…미중 정상, 나란히 앉아 관세 신경전 - KBS 뉴스",
-   "desc": "G20 정상회의 개막…미중 정상, 나란히 앉아 관세 신경전 KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 06:03",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lWmZiNmxHQURsNXh6WmlLVm1fS1BreWxQbFBpeV9SZjVqNlFqNDFCN0pET1BHUUFMMTUxSTgzcUJPaEQyQTJSamRObm5rOHQyT1E3QXYxS09Lc2s?oc=5"
-  },
-  {
-   "id": "5e2d05a4239c",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "앤트로픽, 국내 IT서비스 3사·메가존과 '클로드' 공급 확대",
-   "desc": "[지디넷코리아]앤트로픽이 국내 주요 정보기술(IT) 서비스·클라우드 업체와 손잡고 인공지능(AI) 서비스 '클로드'의 기업 대상 판매망을 확대한다.앤트로픽은 한국과 일본 파트너사 9곳과 '클로드 파트너 네트워크' 리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 06:00",
-   "url": "https://zdnet.co.kr/view/?no=20261214174309"
   }
  ]
 }
