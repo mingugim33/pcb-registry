@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-20 12:45",
+ "updated": "2026-12-20 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "7d9eed4d5175",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[해외토픽] AISI, 2027년 철강 관세 유지·강화 요구 - 페로타임즈",
+   "desc": "[해외토픽] AISI, 2027년 철강 관세 유지·강화 요구 페로타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-20 12:53",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lX0ZWcWlvV0h2MUpMQ3NVcEFWeG5tbExsSUw2Z0gtVmNka2dCY0FaSzYxVDNPZVY5amxpTVczUnhjdFIxM21yTk5SMklIVDNBVjZqeGZyd3NjZnhTbjdPMHR6RDJjbFBhc2d3RA?oc=5"
+  },
+  {
+   "id": "1bcd6b61a8e9",
+   "cat": "IT",
+   "tags": [],
+   "title": "구찌 부진에 직원 탓한 CEO…\"스스로 일어서지 못해\"",
+   "desc": "[지디넷코리아]프랑스 명품 그룹 케링의 루카 데 메오 최고경영자(CEO)가 구찌의 실적 부진에 대한 책임을 직원들에게 돌렸다. 비용 절감과 경영 효율화 작업이 이어지는 가운데 직원들의 업무 부담이 커지고 사기도 저하…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 12:44",
+   "url": "https://zdnet.co.kr/view/?no=20261220081057"
+  },
+  {
+   "id": "cbb40004c3d6",
+   "cat": "IT",
+   "tags": [],
+   "title": "전 세계 도시를 저울에 올렸더니…중국이 전체 무게의 25% 차지",
+   "desc": "[지디넷코리아]우리 도시와 마을의 실제 무게는 얼마나 될까네덜란드 레이던대학교 연구진이 이끄는 국제 연구팀이 전 세계 약 180만 개 정착지의 질량을 조사한 데이터 세트 '머티리얼시티즈(MaterialCities)'…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 12:39",
+   "url": "https://zdnet.co.kr/view/?no=20261219071329"
+  },
+  {
+   "id": "79db0b1f1df8",
+   "cat": "IT",
+   "tags": [],
+   "title": "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표",
+   "desc": "[지디넷코리아]지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 12:38",
+   "url": "https://zdnet.co.kr/view/?no=20261220122833"
+  },
   {
    "id": "40153ed79c07",
    "cat": "증권",
@@ -16,7 +58,7 @@
    "id": "ca291c69aacb",
    "cat": "IT",
    "tags": [],
-   "title": "황정아 의원 \"화이트해커가 취약점 점거시 접근권한 인정 법안 발의 추진\"",
+   "title": "황정아 의원 \"화이트해커 취약점 점검시 접근권한 인정 추진\"",
    "desc": "[지디넷코리아]사전에 등록된 화이트해커가 한국인터넷진흥원(KISA)에 사전 신고한 범위와 수칙을 지켜 AI 등으로 취약점을 점검할 때 정당한 접근권한을 인정하는 내용의 법안이 발의될 예정이다. 이들 해커를 통해 점검…",
    "src": "ZDNet Korea",
    "date": "2026-12-20 12:28",
@@ -133,6 +175,26 @@
    "src": "전자신문",
    "date": "2026-12-20 12:00",
    "url": "https://www.etnews.com/20261218000321"
+  },
+  {
+   "id": "6b7bf8ce1d6f",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"차선 잘 안 보이는데\" 걱정…운전대도 없는 차에 탔더니 [영상]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 12:00",
+   "url": "https://www.hankyung.com/article/202612189372g"
+  },
+  {
+   "id": "3d0e9185afea",
+   "cat": "업무",
+   "tags": [],
+   "title": "고환율 수혜는 반도체·조선 등만…82개 업종 중 65개 '원가 부담'↑",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 11:51",
+   "url": "https://www.hankyung.com/article/202612200885i"
   },
   {
    "id": "4a49b5477ca9",
@@ -42646,66 +42708,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-14 18:02",
    "url": "https://www.hankyung.com/article/2026121492221"
-  },
-  {
-   "id": "0a492db41d60",
-   "cat": "IT",
-   "tags": [],
-   "title": "안경에 들어간 카톡·티맵…'AI 글라스' 합종연횡 본격화",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-14 18:01",
-   "url": "https://www.hankyung.com/article/2026121492091"
-  },
-  {
-   "id": "27b24f058b0e",
-   "cat": "국제",
-   "tags": [],
-   "title": "[포토] 막 열린 G20 정상회의…구호단체 반대 시위",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-14 18:01",
-   "url": "https://www.hankyung.com/article/2026121492701"
-  },
-  {
-   "id": "819a5c541303",
-   "cat": "업무",
-   "tags": [],
-   "title": "반도체 담보로 306조 빚잔치…빌린 곳도 빌려준 곳도 '비상'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 18:00",
-   "url": "https://www.hankyung.com/article/2026121492731"
-  },
-  {
-   "id": "11d224e057f9",
-   "cat": "경제",
-   "tags": [],
-   "title": "1조2000억 손실에 '금 투자' 꺼리더니…한은이 움직인 이유",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 18:00",
-   "url": "https://www.hankyung.com/article/2026121494001"
-  },
-  {
-   "id": "faea2b03be4f",
-   "cat": "국제",
-   "tags": [],
-   "title": "스페이스X가 '만리장벽' 쌓는 이유",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-14 18:00",
-   "url": "https://www.hankyung.com/article/2026121492671"
-  },
-  {
-   "id": "c735bccd75bb",
-   "cat": "국제",
-   "tags": [],
-   "title": "마두로 데자뷔…美 \"쿠바 지도부 망명하라\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-14 17:59",
-   "url": "https://www.hankyung.com/article/2026121492711"
   }
  ]
 }
