@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-20 16:45",
+ "updated": "2026-12-20 16:58",
  "count": 4000,
  "items": [
+  {
+   "id": "170edf35b4c1",
+   "cat": "증권",
+   "tags": [],
+   "title": "VIP는 왜 최대 주주측 지분 60%인 LF를 상대로 주주 행동주의를 개시했나?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 16:53",
+   "url": "https://www.hankyung.com/article/202612163978i"
+  },
   {
    "id": "b484137561b0",
    "cat": "국제",
@@ -85,10 +95,22 @@
    "url": "https://www.etnews.com/20261218000265"
   },
   {
+   "id": "00285b384fa8",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "금값 34%나 폭락하자…한은, 13년 만에 결단 내렸다 [투자톡]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 16:00",
+   "url": "https://www.hankyung.com/article/2026121882356"
+  },
+  {
    "id": "2ceae06cf728",
    "cat": "증권",
    "tags": [],
-   "title": "\"해저케이블 성장 기대\"...LS마린솔루션, 영업이익 전망치 22.8% ↑",
+   "title": "\"해저케이블 성장 기대\"…LS마린솔루션, 영업이익 전망치 22.8% ↑",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-20 15:53",
@@ -6037,6 +6059,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 17:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iMzRtWmcyV2JBSVBOTG9yU1BCNlpCUmFDSm5KZEQ0UHVJSHg1X3dkRFdKOGxaRlFWZDM5QThhNWR6VExqQ2FWWlM5RDl3ZmF6N3VfU28xYVFjV1lqVy1CSUd6Y0NPUmI0dFE?oc=5"
+  },
+  {
+   "id": "e175cb8417ea",
+   "cat": "국제",
+   "tags": [],
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "desc": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-18 17:00",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjRNOC1WMDdkNVJPSU5pdElhaVRvbFlJbmtUWlNaV0J4cEVfb3BPd05YcU9MajZob0Y0S0JmOHVPbER4N05zdXdBNHNKTWNZOHhydXFyY0hRTFlnVGd4eHluUmxxVTJfVTY0MXBhRjc1UzRmU1BFOXBFSFJ1ZlVDb0ZtU2NJVGVMOF8wR1hIN0Z6cUN3WUxwTQ?oc=5"
   },
   {
    "id": "9c516ea2adfd",
@@ -42692,38 +42724,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-14 18:30",
    "url": "https://www.hankyung.com/article/2026121491981"
-  },
-  {
-   "id": "449f36f770a9",
-   "cat": "경제",
-   "tags": [],
-   "title": "'3개월치 월급 사라졌다' 비명…직장인들 지갑 털린 이유",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 18:29",
-   "url": "https://www.hankyung.com/article/2026121493481"
-  },
-  {
-   "id": "2b688a000741",
-   "cat": "사회",
-   "tags": [],
-   "title": "안전보건공단, 체험형 안전교육 확대",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 18:29",
-   "url": "https://www.hankyung.com/article/2026121492001"
-  },
-  {
-   "id": "e1ea0f39ab8e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)모바일어플라이언스 - 주권매매거래정지해제 (상장폐지에 따른 정리매매 개시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 18:28",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214901229"
   }
  ]
 }
