@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 12353,
+ "count": 12355,
  "items": [
+  {
+   "id": "a412bf14a6c8",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "홍현지 '스크린 챔피언'…골프존 차이나 첫 정상",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-20 20:35",
+   "url": "https://www.hankyung.com/article/2026122013771"
+  },
   {
    "id": "591bb2119a97",
    "cat": "IT",
@@ -31,6 +41,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-20 19:50",
    "url": "https://www.hankyung.com/article/2026122013857"
+  },
+  {
+   "id": "c78442e932fe",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'관세 15%' 넘어 '무역적자' 청구서…통상당국 2라운드 협상 - 이데일리",
+   "desc": "'관세 15%' 넘어 '무역적자' 청구서…통상당국 2라운드 협상 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-20 19:49",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmVSdFNZcjJ6Vnl6WmY0RTB2S2IyNi1BaHZmQXVVc1Q2YnJJTXc3VTE2Q0ZwX3kxMXJVQktxRnprcjNuNkVZenRTU0dpTXRneEtXR0R5WmZnMUNsNXNac0Rwa0VDWWJ1RGlwNkNiTk0wT2JmaUtmU1hNSWM1ZWxTdQ?oc=5"
   },
   {
    "id": "694911f45217",
