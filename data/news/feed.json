@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 09:30",
+ "updated": "2026-12-20 09:45",
  "count": 4000,
  "items": [
   {
@@ -83,6 +83,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261220085707"
   },
   {
+   "id": "90e8f934c93a",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 SEC, 디파이 규제 완화 시사…“디지털자산의 큰 승리”",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 09:00",
+   "url": "https://www.hankyung.com/article/202612189259i"
+  },
+  {
+   "id": "42f5f9bb4d39",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"전문가가 알아서 굴려준다\"…퇴직연금 '운용 경쟁' 시대 [김연지의 연금빌드업]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 09:00",
+   "url": "https://www.hankyung.com/article/2026121767486"
+  },
+  {
    "id": "91edfd4a44b3",
    "cat": "IT",
    "tags": [],
@@ -101,6 +121,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-20 08:51",
    "url": "https://www.hankyung.com/article/202612200704i"
+  },
+  {
+   "id": "b3544a2621bf",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"답 없는 실업급여를 어찌할꼬\"…수급자 3명 중 1명 60세 이상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 08:49",
+   "url": "https://www.hankyung.com/article/2026122006937"
   },
   {
    "id": "9c5d55c40358",
@@ -148,7 +180,7 @@
    "id": "10b92a780b06",
    "cat": "증권",
    "tags": [],
-   "title": "미련 없이 12조 던진 외국인…'고맙다 개미들, 잘 먹고 갑니다' [분석+]",
+   "title": "미련 없이 12조 던진 외국인…'개미들 고마워, 잘 먹고 갑니다' [분석+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-20 07:39",
@@ -168,7 +200,7 @@
    "id": "7c33de669dbd",
    "cat": "경제",
    "tags": [],
-   "title": "'아빠는 노후 걱정 없잖아요'…일자리 뺏긴 청년 현실 되나",
+   "title": "'아빠는 계속 돈 벌 수 있잖아요'…우려했던 일 현실 되나",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-20 07:27",
@@ -307,6 +339,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-20 06:00",
    "url": "https://www.hankyung.com/article/202612136616i"
+  },
+  {
+   "id": "181d1c23718c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장 - 조세금융신문",
+   "desc": "中, 한·미·EU산 합성고무 반덤핑 관세 5년 연장 조세금융신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-20 03:55",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aWlhvMVRydjJ4TU1WbDJwTlM4Y2pESGU3d0t4bzl6WGp3bWZGa19zend3ckZMOGdrbEFnWk85VlI1Znhwck9DbWtIM0k3WTlTWVZMQkxXZVdUSnhIZ3hhZFlQQQ?oc=5"
   },
   {
    "id": "72ee813be813",
@@ -42674,48 +42718,6 @@
    "src": "DART 공시",
    "date": "2026-12-14 17:33",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000452"
-  },
-  {
-   "id": "7240f7ebaf2b",
-   "cat": "IT",
-   "tags": [],
-   "title": "대신정보통신, 한 달 새 공공 IT 1028억원 수주…역대 최대 매출 전망",
-   "desc": "[지디넷코리아]대신정보통신이 공공 IT 수주 확대와 보안 사업 성장에 힘입어 이번 회계연도에 창사 이래 최대 매출을 거둘 것으로 전망했다.대신정보통신은 최근 한 달간 공공 정보화 사업 4건을 수주했다고 14일 밝혔다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 17:32",
-   "url": "https://zdnet.co.kr/view/?no=20261214173218"
-  },
-  {
-   "id": "cd5e5b2173f9",
-   "cat": "IT",
-   "tags": [],
-   "title": "위메이드 ‘나이트 크로우’, 화포 들고 사막으로…내년 상반기 로드맵 공개",
-   "desc": "[지디넷코리아]위메이드가 MMORPG ‘나이트 크로우’에 대형 권총을 쓰는 화포 계열 클래스와 사막 필드 ‘메르사디아’를 내년 4월 추가한다. 상반기 중 최고 등급 장비인 ‘신화 무기’와 소규모 대인전 콘텐츠도 선보…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-14 17:30",
-   "url": "https://zdnet.co.kr/view/?no=20261214170051"
-  },
-  {
-   "id": "7334c47bf9dd",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)KD - 주요사항보고서(감자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-14 17:29",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261214000422"
-  },
-  {
-   "id": "dce5bd34dcd0",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"광고 끊길 각오했다\"…검사 출신 이영훈 변호사 '소신 발언'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-14 17:29",
-   "url": "https://www.hankyung.com/article/202612149001H"
   }
  ]
 }
