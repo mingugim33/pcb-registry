@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-20 15:15",
+ "updated": "2026-12-20 15:30",
  "count": 4000,
  "items": [
+  {
+   "id": "c40e6b068609",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"정비소 가기 전 고장 파악\"…현대차, 전 차종 원격 진단 확대",
+   "desc": "[지디넷코리아]현대자동차가 정비소에 차량을 입고하기 전 고장 원인을 파악하고 필요한 부품까지 미리 확보하는 원격 진단 서비스를 확대한다. 차량 데이터를 기반으로 정비 서비스 운영 방식을 개선해 고객의 대기 시간과 정…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 15:15",
+   "url": "https://zdnet.co.kr/view/?no=20261220151531"
+  },
   {
    "id": "fdbbf0f19e33",
    "cat": "업무",
@@ -13,6 +23,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-20 15:12",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa29sX2taeVhsalBMVElwMEhmdUYybkdsUGt1YWNxem5tcE9XcTJmMVpkUm1fenk1OVExWHpQb2xFbEM2NlRla3ROUVY2MmMyNnRldldIWnZuQlNWTm5SejdTTFlpdHA3RUtXbHU1Z0xSNXlmaG5wVTNYQmd3MWhabVB3Sy16NEFzZFE?oc=5"
+  },
+  {
+   "id": "6465aeeb0285",
+   "cat": "IT",
+   "tags": [],
+   "title": "1분 동안 말하면 충분…AI로 치매 위험 신호 찾아낸다",
+   "desc": "[지디넷코리아]미국 연구진이 1분 분량의 발화 데이터를 분석해 인지기능 저하 징후를 찾아내는 인공지능(AI) 기술을 개발했다. 기존 치매 선별검사에 걸리는 시간을 줄이고 일상에서도 인지기능 변화를 확인할 수 있을 것…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 15:10",
+   "url": "https://zdnet.co.kr/view/?no=20261219224921"
+  },
+  {
+   "id": "6fed1bc2f40d",
+   "cat": "IT",
+   "tags": [],
+   "title": "한중일 환경협력, 몽골 등 3+X로 확대…실질적 환경개선 성과로",
+   "desc": "[지디넷코리아]한중일 3국 환경장관은 3국 중심의 환경협력 성과를 몽골·아세안 등 아시아 전역으로 확대하기로 합의했다. 3국은 지난해 우리나라의 제안으로 신설된 ‘3국 기후변화 정책대화’를 활용해 3국의 온실가스 감…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-20 15:09",
+   "url": "https://zdnet.co.kr/view/?no=20261220150920"
   },
   {
    "id": "2dec87452096",
@@ -42696,36 +42726,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-14 18:20",
    "url": "https://www.hankyung.com/article/2026121492361"
-  },
-  {
-   "id": "06b737edac2b",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] 케이뱅크-SBI홀딩스 스테이블코인 협력",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 18:19",
-   "url": "https://www.hankyung.com/article/2026121492351"
-  },
-  {
-   "id": "e1c962c18632",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"인스타 스토리가 안 올라가요\"…전세계 곳곳 '먹통 사태'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-14 18:18",
-   "url": "https://www.hankyung.com/article/202612149410g"
-  },
-  {
-   "id": "1091548cef81",
-   "cat": "경제",
-   "tags": [],
-   "title": "보험 설명서 첫 장에는 '요약표'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 18:18",
-   "url": "https://www.hankyung.com/article/2026121492391"
   }
  ]
 }
