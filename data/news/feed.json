@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-20 19:00",
+ "updated": "2026-12-20 19:15",
  "count": 4000,
  "items": [
+  {
+   "id": "571a5a560c0b",
+   "cat": "국제",
+   "tags": [],
+   "title": "유럽, 내달 러 LNG 수입 차단…한겨울 가스값 더 뛰나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 19:02",
+   "url": "https://www.hankyung.com/article/2026122013141"
+  },
+  {
+   "id": "e1f5a69bc4cd",
+   "cat": "국제",
+   "tags": [],
+   "title": "9세 소년이 뽑은 카드 한 장…28년 뒤 '75억'에 팔렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 18:47",
+   "url": "https://www.hankyung.com/article/2026122013417"
+  },
   {
    "id": "1fa5d1c5c15c",
    "cat": "증권",
@@ -71,6 +91,36 @@
    "src": "한국경제 증권",
    "date": "2026-12-20 18:24",
    "url": "https://www.hankyung.com/article/2026122012401"
+  },
+  {
+   "id": "fee6c8f95269",
+   "cat": "국제",
+   "tags": [],
+   "title": "유엔 사무총장 공석…65년만에 대행 체제",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 18:21",
+   "url": "https://www.hankyung.com/article/2026122013111"
+  },
+  {
+   "id": "cd8a4d915b61",
+   "cat": "국제",
+   "tags": [],
+   "title": "日 금리 뛰자 뒤집힌 '엔캐리'…달러 빌려 엔화로 바꾼다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 18:20",
+   "url": "https://www.hankyung.com/article/2026122013121"
+  },
+  {
+   "id": "ca99133cf58b",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 비서가 주식도 알아서 사고 판다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 18:20",
+   "url": "https://www.hankyung.com/article/2026122013101"
   },
   {
    "id": "bfc8260f0167",
@@ -42665,58 +42715,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-14 21:10",
    "url": "https://zdnet.co.kr/view/?no=20261214211002"
-  },
-  {
-   "id": "708dacfc25b8",
-   "cat": "경제",
-   "tags": [],
-   "title": "통합 대한항공 '빈틈' 노리는 LCC들…노선 늘리고 공간 넓히고 마일리지 쌓아준다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 21:05",
-   "url": "https://www.hankyung.com/article/202612148856g"
-  },
-  {
-   "id": "212968d53d0d",
-   "cat": "업무",
-   "tags": [],
-   "title": "KAI, 항공 분야 국제 평가 5회 연속 최고 등급 획득",
-   "desc": "한국항공우주산업(KAI)은 항공 전자 부문의 국제 평가 모델인 능력 성숙도 통합 모델(CMMI)에서 최고 등급인 레벨 5를 받았다고 14일 밝혔다. CMMI는 소프트웨어와 시스템 공학 분야의 개발 역량을 평가하는 대…",
-   "src": "디일렉",
-   "date": "2026-12-14 21:03",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66817"
-  },
-  {
-   "id": "fa68000c6e58",
-   "cat": "업무",
-   "tags": [],
-   "title": "HD현대사이트솔루션, 북미서 올해의 제품상 수상",
-   "desc": "HD현대사이트솔루션은 북미 물류·산업 장비 전문 매체 'Material Handling 24/7'이 주관하는 올해의 제품상 지게차 부문에 대형 전동 지게차 신모델이 선정됐다고 14일 밝혔다. 올해의 제품상은 제조·유…",
-   "src": "디일렉",
-   "date": "2026-12-14 21:03",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66821"
-  },
-  {
-   "id": "90971c12af13",
-   "cat": "업무",
-   "tags": [
-    "공시"
-   ],
-   "title": "LIG D&A, 방사청과 2524억 규모 무전기 후속 양산 계약",
-   "desc": "LIG 디펜스&에어로스페이스(D&A)는 방위사업청과 전술 다대역 다기능 무전기(TMMR) 2차 후속 양산 계약을 체결했다고 14일 공시를 통해 밝혔다. 계약 금액은 2524억3800만원이다. 지난해 매출의 5.86%…",
-   "src": "디일렉",
-   "date": "2026-12-14 21:03",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66824"
-  },
-  {
-   "id": "6161095fc371",
-   "cat": "업무",
-   "tags": [],
-   "title": "국산 항공관제레이더, 육해공군 전력화 완료",
-   "desc": "국내 기술로 개발한 항공관제레이더(PAR)가 육해공군 비행 기지의 노후 외산 장비를 모두 대체했다.방위사업청은 PAR의 마지막 설치 대상 비행 기지에 대한 수락 검사를 완료했다고 14일 밝혔다.PAR은 해외에서 도입…",
-   "src": "디일렉",
-   "date": "2026-12-14 21:03",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66825"
   }
  ]
 }
