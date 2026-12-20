@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-20 21:15",
+ "updated": "2026-12-20 21:30",
  "count": 4000,
  "items": [
+  {
+   "id": "adc79ed0e243",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "SK넥실리스-솔루스첨단소재, 유럽 동박 특허전 장기화",
+   "desc": "SK넥실리스와 솔루스첨단소재의 유럽 동박 특허 분쟁이 장기화할 전망이다. 유럽 통합특허법원(UPC)이 지난 10월에 이어 별도의 동박 특허침해 소송에서 판결을 내렸다.20일 업계에 따르면 UPC 독일 뮌헨 지역부는…",
+   "src": "디일렉",
+   "date": "2026-12-20 21:29",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67100"
+  },
+  {
+   "id": "1258c3ac482b",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"기프티콘은 돈 더 내라\"…뚜레쥬르 케이크 사려다 '멈칫'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 21:23",
+   "url": "https://www.hankyung.com/article/2026122014467"
+  },
+  {
+   "id": "a5eb8f6c9d31",
+   "cat": "경제",
+   "tags": [],
+   "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-20 20:55",
+   "url": "https://www.hankyung.com/article/202612201437i"
+  },
+  {
+   "id": "d9eda92aa43b",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"성심당 갈래요\" 삼전닉스 뺨친다…우송정보대 몰린 이유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-20 20:55",
+   "url": "https://www.hankyung.com/article/2026122014357"
+  },
+  {
+   "id": "45f6e88ba71d",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"우산을 파이프로 착각\"…한국계 교사에 총 쏜 美 요원",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 20:43",
+   "url": "https://www.hankyung.com/article/2026122014117"
+  },
   {
    "id": "a412bf14a6c8",
    "cat": "스포츠",
@@ -31,6 +83,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-20 20:21",
    "url": "https://zdnet.co.kr/view/?no=20261220201123"
+  },
+  {
+   "id": "2c1c028e3c9d",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"의원·보좌진 성적 관계 금지\"…美의회 칼 빼들었다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-20 20:21",
+   "url": "https://www.hankyung.com/article/2026122014237"
+  },
+  {
+   "id": "e854ee7fa578",
+   "cat": "증권",
+   "tags": [],
+   "title": "외인 5.7조 던져도 버틴 코스피…개미 반도체 팔고 로봇주에 베팅 [한경우의 돈 되는 데이터]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 20:00",
+   "url": "https://www.hankyung.com/article/2026121892736"
   },
   {
    "id": "88e5d08dbe9f",
@@ -328,11 +400,11 @@
   },
   {
    "id": "5efe0d67c104",
-   "cat": "IT",
+   "cat": "경제",
    "tags": [],
-   "title": "\"삼전닉스, 美가 허락한 곳에만 HBM 팔아야\"",
+   "title": "'내 삼전닉스 어쩌나'…중국 잡겠다며 美서 나온 초강수",
    "desc": "",
-   "src": "한국경제 IT·과학",
+   "src": "한국경제 경제",
    "date": "2026-12-20 18:19",
    "url": "https://www.hankyung.com/article/2026122013181"
   },
@@ -42633,82 +42705,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 00:21",
    "url": "https://www.hankyung.com/article/202612159620i"
-  },
-  {
-   "id": "96ab9c6744cd",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"진정한 반등 위해 더 큰 투매 필요\"…15일 앤트로픽 보호예수 해제 [박신영의 개장전 요것만]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 00:17",
-   "url": "https://www.hankyung.com/article/202612159621i"
-  },
-  {
-   "id": "82b3f5a1a4e3",
-   "cat": "IT",
-   "tags": [],
-   "title": "리지우드 인프라스트럭처, 피터 램수메어 파트너로 영입",
-   "desc": "[지디넷코리아] 유틸리티, 전력, 수자원, 에너지 및 관련 운송 분야에서 20년에 가까운 투자 및 사업 운영 경험 보유 뉴욕, 2026년 12월 14일 /PRNewswire/ -- 미국 중소형 기업 시장(lower…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 00:10",
-   "url": "https://zdnet.co.kr/view/?no=20261215001003"
-  },
-  {
-   "id": "9c388338f505",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미중 회담 앞두고 美 반도체·양자 수출통제…中 \"필요한 조치\" - 뉴스1",
-   "desc": "미중 회담 앞두고 美 반도체·양자 수출통제…中 \"필요한 조치\" 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 00:03",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fdWxHVEZsWVdlX2dGNmtsWklPaG1MdldEd2JtQ05qeEVtbTZuVV80RUZRd1pRalZCSTBxWjFzNFlZcnlHdWxsQVN4QWp5eWF0VW9kWU1VZDlIUWJhS0E?oc=5"
-  },
-  {
-   "id": "c9fcb053ac8c",
-   "cat": "업무",
-   "tags": [],
-   "title": "스마트폰 불황에도 \"아이폰은 달라\"…씨티 애플 목표가 상향",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-14 23:44",
-   "url": "https://www.hankyung.com/article/202612149605i"
-  },
-  {
-   "id": "70b9325cfae5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미중 정상회담 앞두고…중, 미국 반도체 기술 수출통제 반발 - news.sbs.co.kr",
-   "desc": "미중 정상회담 앞두고…중, 미국 반도체 기술 수출통제 반발 news.sbs.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 23:36",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlQ4dXk4RkltR3ROQjQzbzBVeVpxeWhRQ2ZyOXphNFlNRzEyLXhLelRPcHZnTlFSY0tEMXFwS1hBdVhYemYtNUxiaU5Yby1MUGxSWHl5RVRXZlA4cFN0dzZzSmRyRS1vdGE0eXNfb1UtZTMyQ3BvLVFVSGx2TzJZT05vZjduMWU4bG1ZdzI5NA?oc=5"
-  },
-  {
-   "id": "1d7a883a873f",
-   "cat": "국제",
-   "tags": [],
-   "title": "선로 추락한 남성 구했다…한국인 청년 용기에 독일 '감동'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-14 23:28",
-   "url": "https://www.hankyung.com/article/2026121496047"
-  },
-  {
-   "id": "fbfa1d4a8a35",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미중 정상회담 앞두고 기술 갈등 재점화...中, 美 첨단기술 수출 통제에 반발 - KBC광주방송",
-   "desc": "미중 정상회담 앞두고 기술 갈등 재점화...中, 美 첨단기술 수출 통제에 반발 KBC광주방송",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-14 23:22",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MVDlqQl9ZdjFreUJ4RDY0a05faVA5S1hWOHVwS3RQYU5DYzNzbzlLTWhFdG5iaTZ3YjlpMjRQOGtZbXhLVTZld0M5aGgzbkJhbFVsbkRVR2dmVF8wam1uQw?oc=5"
   }
  ]
 }
