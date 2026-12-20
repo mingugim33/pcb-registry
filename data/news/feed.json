@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 00:15",
+ "updated": "2026-12-21 01:15",
  "count": 4000,
  "items": [
   {
@@ -25,6 +25,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 00:01",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RajhfcVc2RFRyTW1MRXZxc2tKZnh0cGZlbnRMSzYtTGs2R1RRNWFFMGt5TS1LQVVKWTM5SnMzQUkwVW03OFZPSUlSaTNNaVJrZDhSTW0wNnZOTF9T?oc=5"
+  },
+  {
+   "id": "d04b4b6ae429",
+   "cat": "IT",
+   "tags": [],
+   "title": "'오래된 미래' 뉴로모픽…피지컬AI 타고 산업 현장으로 [허진의 테크토닉]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-20 23:59",
+   "url": "https://www.hankyung.com/article/202612201450i"
   },
   {
    "id": "6f365bdb34a0",
@@ -114,7 +124,7 @@
    "id": "27062cfd6aa5",
    "cat": "증권",
    "tags": [],
-   "title": "건설경기 죽을 판인데…또다른 '반도체 잭팟' 삼성 E&A '훨훨' [분석+]",
+   "title": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-20 21:00",
@@ -194,7 +204,7 @@
    "id": "e854ee7fa578",
    "cat": "증권",
    "tags": [],
-   "title": "외인 5.7조 던져도 버틴 코스피…개미 반도체 팔고 로봇주에 베팅 [한경우의 돈 되는 데이터]",
+   "title": "'7% 빠졌다고? 지금 사야지'…개미들 1136억 쓸어담은 종목 [한경우의 돈 되는 데이터]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-20 20:00",
@@ -488,7 +498,7 @@
    "id": "8afe8efb50dd",
    "cat": "경제",
    "tags": [],
-   "title": "글로벌 D램 시장 규모 내년 첫 1조弗 돌파하나",
+   "title": "글로벌 D램 시장 규모 내년 첫 1조달러 돌파하나",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-20 18:20",
@@ -548,7 +558,7 @@
    "id": "81657d58e263",
    "cat": "IT",
    "tags": [],
-   "title": "대기업 해킹 신고 1년새 10배 늘었다",
+   "title": "대기업 해킹 신고, 1년새 10배 늘었다",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-20 18:16",
@@ -640,7 +650,7 @@
    "id": "8cd7e939f5b2",
    "cat": "증권",
    "tags": [],
-   "title": "지분율 높아도 의결권은 3%…행동주의 펀드, 감사위원 정조준",
+   "title": "대주주 지분 많아도 의결권 3%…행동주의 펀드, 감사위원 정조준",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-20 18:07",
@@ -752,7 +762,7 @@
    "id": "90a7014ba0ff",
    "cat": "경제",
    "tags": [],
-   "title": "[단독] LG전자, 메타 인스타그램 전용칩 개발",
+   "title": "[단독] LG, 인스타그램 전용칩 개발",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-20 17:50",
@@ -774,7 +784,7 @@
    "id": "af480da09460",
    "cat": "국제",
    "tags": [],
-   "title": "\"무역적자 해결 못하면 미군 철수\"…트럼프, 한국에 '초강수'",
+   "title": "트럼프 \"무역적자 해결하라\" 으름장…삼전닉스 투자 압박 세질 듯",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-20 17:48",
@@ -850,7 +860,7 @@
    "id": "ab37deff49d5",
    "cat": "경제",
    "tags": [],
-   "title": "'한 장에 190만원' 난리더니…포켓몬 카드 '이상 신호' 포착",
+   "title": "'한 장에 190만원? 더 오르겠지'…3040, 석 달 만에 '비명'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-20 17:42",
@@ -1026,7 +1036,7 @@
    "id": "631c9afe6032",
    "cat": "경제",
    "tags": [],
-   "title": "중앙 관리자 없는 비트코인 암호체계 바꿀 수 있을까",
+   "title": "중앙 관리자 없는 비트코인…암호체계 바꿀 수 있을까",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-20 17:27",
@@ -42683,18 +42693,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 02:48",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaV9ZdTlOV0xkSExvWHhIUFZ3bVhjSzNJUWhEQU9EWlNSTWlqbkxOV3dYSklXZXpFY1NMd2pxTTNKdERDUTBJRjgtdFZhWTNXbzkzTGw1T0RCUlJnc2pMNF9vYzFHaGhHV3k3cXMxb0ZOUi1BblN0SWdwcEJhdGdTYw?oc=5"
-  },
-  {
-   "id": "b77425d7048f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 면전서 ‘관세’ 면박준 시진핑…“중국은 아프리카에 무관세” - 매일경제",
-   "desc": "트럼프 면전서 ‘관세’ 면박준 시진핑…“중국은 아프리카에 무관세” 매일경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 02:33",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtWHRrNzRrSmlBbnNOZUN1b0owZm9TNEE3T1k3TXJHSlNodmVKaGlKWVBpaUU2NDYzRFpzRHA4ajVUMFpQRzZEbS1XNmw5RDlxcnc?oc=5"
   }
  ]
 }
