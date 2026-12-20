@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 12426,
+ "count": 12433,
  "items": [
+  {
+   "id": "27c9a1ab4bb5",
+   "cat": "업무",
+   "tags": [],
+   "title": "대화 기억하고 먼저 말 거는 버추얼 펫…엔트레씨 ‘펫비’ 출시",
+   "desc": "[지디넷코리아]엔트레씨가 반려동물 플랫폼 서비스 '펫비(Petbbi)'를 구글 플레이스토어·애플 앱스토어에 정식 출시했다. 펫비는 실제 반려동물 사진으로 자신만의 버추얼 펫을 만들고, 대화·상호작용을 비롯해 콘텐츠…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20261220232824"
+  },
+  {
+   "id": "ba0b587dc92a",
+   "cat": "IT",
+   "tags": [],
+   "title": "달파, 470억원 시리즈A 투자유치…\"소셜 월드모델 상용화 가속\"",
+   "desc": "[지디넷코리아]달파가 470억원 규모의 시리즈 A 투자를 유치했다. 2024년 상반기 120억원 규모 프리 시리즈 A 이후 2년여 만의 후속 투자로, 누적 투자금은 603억원이 됐다.21일 회사에 따르면, 이번 투자…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 08:28",
+   "url": "https://zdnet.co.kr/view/?no=20261221082811"
+  },
+  {
+   "id": "ba141217a94c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, 대중 첨단 AI칩·반도체 수출통제 강화법 만장일치 가결 - 파이낸스스코프",
+   "desc": "美 상원, 대중 첨단 AI칩·반도체 수출통제 강화법 만장일치 가결 파이낸스스코프",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 08:25",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uQ3VhLVFSWGstVlllOXNsQndLR1drRlI4SFF1MVh4RDFCTU5uZUZINVYtT08zMzNzZTJ6dmx4NUprQ2s0Zld5U003Wnh3RVhZWm5CeU8wMWVJejVKcEU1RXJ4R01ZMFZhYUE?oc=5"
+  },
   {
    "id": "7b020d9f90e1",
    "cat": "업무",
@@ -13,6 +45,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 08:20",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByTzFsbEtsZ2s4aUdYUkVFNXQxV0tEYmdhZDdFWHk2YUxrbTBOQXg4Z1l6WGJSd2ljQUJGbXIyVTNLVDh5aWpSN3lyOU1XX3RHWDV0ZWhrYk9yU2NmUWladGJkS1p4Sy01RWc?oc=5"
+  },
+  {
+   "id": "5f45e8a61a19",
+   "cat": "경제",
+   "tags": [],
+   "title": "[밤 사이 해외 뉴스 영상] 올해 손실만 450억달러…오픈AI '빨간불'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 08:14",
+   "url": "https://www.hankyung.com/article/202612211729i"
   },
   {
    "id": "579806e2e76d",
@@ -49,6 +91,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67104"
   },
   {
+   "id": "0ca2378fa143",
+   "cat": "경제",
+   "tags": [],
+   "title": "[밤 사이 해외 뉴스] 美 AI 20% 쥔 공룡마저 '부도 위기'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 08:05",
+   "url": "https://www.hankyung.com/article/202612211674i"
+  },
+  {
    "id": "d6e866533022",
    "cat": "사회",
    "tags": [],
@@ -67,6 +119,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-21 07:44",
    "url": "https://www.hankyung.com/article/202612211635i"
+  },
+  {
+   "id": "e8e1396e10ff",
+   "cat": "경제",
+   "tags": [],
+   "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 07:44",
+   "url": "https://www.hankyung.com/article/2026122116367"
   },
   {
    "id": "02ce7c90d506",
@@ -5227,6 +5289,18 @@
    "src": "전자신문",
    "date": "2026-12-19 08:43",
    "url": "https://www.etnews.com/20261219000004"
+  },
+  {
+   "id": "df626138d5c1",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상무부, 엔비디아 파트너 등 51곳 수출 통제 명단 추가 - 머니투데이",
+   "desc": "美 상무부, 엔비디아 파트너 등 51곳 수출 통제 명단 추가 머니투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-19 08:42",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yakM1dW5PQzhVQXRwM2hYRDBTVGdvWG85a1NnS28tNlNPTTRKQnVhVkgtMUJHZmhpb3lONGZ2OXVBcFpMRUdRRHJadVdob2hkazJkQlc5aEdHMnRSOWJYVkVGREpJVXBD0gFuQVVfeXFMTWF1LWlIa0ROaEU3TjVIX3BrQi1oTG5YWVpaWmlrRWxySkVKR0EzT2JKODN5T1o1dzJnNU92aVRSZnFwM2ZQV05keTJ3QkZWR0VqYkxUemxMVmZVRTlVMnFfbHYtSFJfTXd0N08tMEE?oc=5"
   },
   {
    "id": "3fa546094195",
