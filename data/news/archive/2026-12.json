@@ -1,7 +1,77 @@
 {
  "month": "2026-12",
- "count": 12309,
+ "count": 12324,
  "items": [
+  {
+   "id": "1fa5d1c5c15c",
+   "cat": "증권",
+   "tags": [],
+   "title": "'명품 제국' 구찌에 무슨 일이 [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:31",
+   "url": "https://www.hankyung.com/article/2026122012351"
+  },
+  {
+   "id": "0c5f775bc434",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"연말 분위기 느끼려고요\"…비바람에도 해운대 '북적'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-20 18:28",
+   "url": "https://www.hankyung.com/article/2026122013347"
+  },
+  {
+   "id": "9736a933e76f",
+   "cat": "사회",
+   "tags": [],
+   "title": "시험 통과하고도 \"한국 못 가요\"…외국인들 일본행 택한 이유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-20 18:28",
+   "url": "https://www.hankyung.com/article/2026122012981"
+  },
+  {
+   "id": "cabe01054866",
+   "cat": "증권",
+   "tags": [],
+   "title": "주요 상장사 4곳 중 1곳, 감사위원 물갈이 되나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:27",
+   "url": "https://www.hankyung.com/article/2026122013031"
+  },
+  {
+   "id": "8d0ad7822be4",
+   "cat": "증권",
+   "tags": [],
+   "title": "쪼그라든 대주주 의결권…국민연금 입김 더 세질 수도",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:26",
+   "url": "https://www.hankyung.com/article/2026122013041"
+  },
+  {
+   "id": "1cf76c04d746",
+   "cat": "사회",
+   "tags": [],
+   "title": "前 헌법재판관 vs 尹 탄핵 선봉장…曺탄핵심판 대리인단 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-20 18:24",
+   "url": "https://www.hankyung.com/article/2026122012411"
+  },
+  {
+   "id": "aa9d33653f7e",
+   "cat": "증권",
+   "tags": [],
+   "title": "국힘 필리버스터 예고…일몰 법안 비상",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:24",
+   "url": "https://www.hankyung.com/article/2026122012401"
+  },
   {
    "id": "bfc8260f0167",
    "cat": "경제",
@@ -55,6 +125,16 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wZm5tZmFUSG1mSVpBUHBaejVIWElILVp0TEVFbnFxMTBWYzd4aDdMUXYtSHdyY3Z5Rlc1emd4eEVwUDBldlFJSUR5anNYM05NVnE2SklxUTBoTDdXMlVFMVRwUmhCZ0RJcUtn?oc=5"
   },
   {
+   "id": "96d261e7ea1c",
+   "cat": "증권",
+   "tags": [],
+   "title": "연말엔 배당주?…이젠 배당액 보고 나중에 사도 됩니다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:15",
+   "url": "https://www.hankyung.com/article/2026122011931"
+  },
+  {
    "id": "70608a94056e",
    "cat": "IT",
    "tags": [],
@@ -63,6 +143,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-20 18:13",
    "url": "https://zdnet.co.kr/view/?no=20261220181326"
+  },
+  {
+   "id": "1a9d40511570",
+   "cat": "증권",
+   "tags": [],
+   "title": "배당도 세후수익률이 관건…분리과세·절세계좌 활용을",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:11",
+   "url": "https://www.hankyung.com/article/2026122011921"
   },
   {
    "id": "91fdfdccec01",
@@ -75,6 +165,26 @@
    "url": "https://www.hankyung.com/article/2026122012151"
   },
   {
+   "id": "6ec04c9e99cd",
+   "cat": "증권",
+   "tags": [],
+   "title": "지분 60% 있어도 의결권 3%…'합산 3%룰'에 대주주 비상",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:08",
+   "url": "https://www.hankyung.com/article/2026122012851"
+  },
+  {
+   "id": "8cd7e939f5b2",
+   "cat": "증권",
+   "tags": [],
+   "title": "지분율 높아도 의결권은 3%…행동주의 펀드, 감사위원 정조준",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:07",
+   "url": "https://www.hankyung.com/article/2026122013021"
+  },
+  {
    "id": "c42263fd1807",
    "cat": "국제",
    "tags": [],
@@ -83,6 +193,48 @@
    "src": "한국경제 국제",
    "date": "2026-12-20 18:06",
    "url": "https://www.hankyung.com/article/2026122013317"
+  },
+  {
+   "id": "11d60e296c51",
+   "cat": "증권",
+   "tags": [],
+   "title": "환율·채권, 원·달러 환율 1350원 찍고 숨고르기",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:03",
+   "url": "https://www.hankyung.com/article/2026122012121"
+  },
+  {
+   "id": "c2788175bc29",
+   "cat": "증권",
+   "tags": [],
+   "title": "뉴욕·상하이 증시, 산타랠리 기대하는 뉴욕증시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:02",
+   "url": "https://www.hankyung.com/article/2026122012131"
+  },
+  {
+   "id": "5c1ce9cef1b8",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI 광통신 ETF 강세…반도체·CPU도 '들썩'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-20 18:01",
+   "url": "https://www.hankyung.com/article/2026122012171"
+  },
+  {
+   "id": "01b33b6c923f",
+   "cat": "사회",
+   "tags": [],
+   "title": "전국 대학가 '부글부글'…부산까지 번진 '조희대 탄핵' 규탄",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-20 18:00",
+   "url": "https://www.hankyung.com/article/2026122012447"
   },
   {
    "id": "a85d969f60c7",
