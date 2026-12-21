@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 12624,
+ "count": 12631,
  "items": [
+  {
+   "id": "cf75d835620e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국정밀기계 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 11:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900195"
+  },
+  {
+   "id": "fbf9b8f296fa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)포인트모바일 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 11:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900182"
+  },
+  {
+   "id": "2a880ff0631c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[친절한 경제] 뉴욕증시 반등, 미 상원 반도체 수출통제 강화…한국 기업은 무엇을 봐야 하나 - https://www.standingout.kr/",
+   "desc": "[친절한 경제] 뉴욕증시 반등, 미 상원 반도체 수출통제 강화…한국 기업은 무엇을 봐야 하나 https://www.standingout.kr/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 11:01",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PTjYyeEd6NUFOREZjc3ljLW5nUTd0bEFFQlZGLWNEek5fX0YzZWRxaXR5RURzUFcxRmZtd1pvUVNyVFVrWnB1QjVXaUFaM04wTUk4U215RlFVZVc3bjdwMmxNZGQyejR5ZV9n?oc=5"
+  },
+  {
+   "id": "03a86eafa62a",
+   "cat": "일반",
+   "tags": [],
+   "title": "인터엑스, 대기업서 검증된 '풀스택 AI 자율제조'로 코스닥 입성…“글로벌 시장 선도할 것”",
+   "desc": "풀스택 인공지능(AI) 기반 자율제조 전문기업 인터엑스(INTERX·대표 박정윤)가 21일 코스닥 시장에 상장했다. 인터엑스는 이날 오전 서울 여의도 한국거래소에서 상장기념식을 열고 첫 거래를 시작했다. 수요예측을…",
+   "src": "전자신문",
+   "date": "2026-12-21 11:00",
+   "url": "https://www.etnews.com/20261220000048"
+  },
   {
    "id": "9b1fd906db25",
    "cat": "IT",
@@ -21,6 +67,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 10:58",
    "url": "https://zdnet.co.kr/view/?no=20261221104921"
+  },
+  {
+   "id": "78b10ae0bdf8",
+   "cat": "업무",
+   "tags": [],
+   "title": "'韓도 대중 반도체통제 동참' 등 5법 상원 통과…내일 하원 표결(종합) - 뉴시스",
+   "desc": "'韓도 대중 반도체통제 동참' 등 5법 상원 통과…내일 하원 표결(종합) 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 10:57",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPcGpxX0pLQkJoVlgyR1Nja3BwOXk0dzZsbWIxZklKOTlpaXlFdkdZcFhuTnJpLTFDWWRvRlRFaHB2SkhXZkFrcTYzQS1MYzZzTThaOFRMTDlUVFFkVndYctIBeEFVX3lxTE5GaURuOTg3UmRKYnlPQUhHeENjdjhhN0dWanJsM2FFeTZEbVo2elpqRFczbUlsUWJHT3VJektKUmFhNHd1ZXhTbTI2aldkNGt5MElhVmNIbVg3V0RISXVwRWJ6Z0k4UXpZZmF2dDIwcWRsSzFKSEFMOQ?oc=5"
   },
   {
    "id": "ee990fd7197a",
@@ -95,6 +151,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 10:48",
    "url": "https://zdnet.co.kr/view/?no=20261221100006"
+  },
+  {
+   "id": "a763b138a050",
+   "cat": "일반",
+   "tags": [],
+   "title": "'듄3' 의상 디자이너 “달라이 라마서 영감”… 中 시사회 줄 취소",
+   "desc": "할리우드 SF 대작 '듄: 파트3'의 의상 디자이너가 극 중 주요 인물의 의상을 달라이 라마에게서 영감을 받아 제작했다고 밝힌 이후 중국에서 예정됐던 시사회와 사전 상영 행사가 줄줄이 취소됐다. 19일(현지시간) 로…",
+   "src": "전자신문",
+   "date": "2026-12-21 10:48",
+   "url": "https://www.etnews.com/20261221000170"
   },
   {
    "id": "4a66a8c3db4b",
@@ -2081,6 +2147,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-21 07:33",
    "url": "https://www.hankyung.com/article/202612201056i"
+  },
+  {
+   "id": "be562efb6763",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 우려 속 미국 상원, 수출 통제 법안 통과 - TradingView",
+   "desc": "엔비디아 우려 속 미국 상원, 수출 통제 법안 통과 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 07:32",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFWjFqX0IxTzk5aVRFQmhqd1hfdzFKaDJVeEszeXptTFRITXo0Rm1MTlZLU0NyMmI3eFBHSEEwUzBvNV9JOGFPQmFoMngxbmltUjhLWTVLaC0wZjAwREZDM1RvLWo1NkVEZk1yZDlZWTktckg1SUVFdQ?oc=5"
   },
   {
    "id": "6c5e4f632abb",
