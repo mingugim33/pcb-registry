@@ -1,7 +1,180 @@
 {
  "month": "2026-12",
- "count": 12515,
+ "count": 12537,
  "items": [
+  {
+   "id": "11cca615de19",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "오픈놀, 6개사와 'AI 컨닝' 방지 공동개발 나선다",
+   "desc": "[지디넷코리아]오픈놀은 자회사 현대아이티를 비롯해 코스닥 상장사 네이블·시선AI·엑스페릭스, AI 스타트업 유니유니와 'AI 기반 시험 부정행위 탐지·차단 통합 솔루션' 공동개발 업무협약(MOU)을 지난 18일 맺었…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 10:00",
+   "url": "https://zdnet.co.kr/view/?no=20261219210857"
+  },
+  {
+   "id": "c5b59c03b55b",
+   "cat": "IT",
+   "tags": [],
+   "title": "애자일소다, AI로 농협은행 여신·퇴직연금 서류 검증 자동화",
+   "desc": "[지디넷코리아]애자일소다가 인공지능(AI) 기반 문서 인식 기술을 앞세워 금융권 업무 혁신 지원에 나섰다.애자일소다는 NH농협은행이 자사 문서 인식 AI 솔루션 '에이전틱 OCR 2.1'을 도입해 여신심사와 퇴직연금…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:59",
+   "url": "https://zdnet.co.kr/view/?no=20261221095857"
+  },
+  {
+   "id": "2bb8b2264ab7",
+   "cat": "IT",
+   "tags": [],
+   "title": "자율주행차 수천대 굴려도 수익성 발목…\"차량값이 관건\"",
+   "desc": "[지디넷코리아]무인 자율주행차를 수천대 규모로 운행하더라도 초기 차량 도입 비용이 높으면 수익성을 확보하기 어렵다는 연구 결과가 나왔다. 정부가 내년 자율주행 실증 규모를 3000대로 확대할 예정인 가운데 실증 단계…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:55",
+   "url": "https://zdnet.co.kr/view/?no=20261221095508"
+  },
+  {
+   "id": "0cb66d5e8408",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[위클리오늘] 미국 상원, 대중국 반도체 수출통제 강화 법안 통과…한국 반도체 산업에도 파장 - 위클리오늘",
+   "desc": "[위클리오늘] 미국 상원, 대중국 반도체 수출통제 강화 법안 통과…한국 반도체 산업에도 파장 위클리오늘",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 09:55",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wRUtXSEo3cjBfbU5mY011ajMwMy10S0lkM0dkNThKdkgtanVMeVhBTFBMNUlNNTJvbUxYcnI2SWNXM0h1VzktRmRqT1ZOTEhWSVFtRXRVR2Z1SGJpMmNvU1VUa2VuUkk1T05BeHln?oc=5"
+  },
+  {
+   "id": "e02d8460a25d",
+   "cat": "IT",
+   "tags": [],
+   "title": "티빙, 한효주·공명 주연 ‘너의 그라운드’ 해외 독점 공개",
+   "desc": "[지디넷코리아]티빙은 한효주와 공명이 주연을 맡은 MBC 새 금토드라마 ‘너의 그라운드’를 해외 OTT 내 티빙 브랜드관에서 독점 공개한다고 21일 밝혔다.일본 디즈니+를 비롯해 아시아태평양 18개 국가 및 지역의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:54",
+   "url": "https://zdnet.co.kr/view/?no=20261221095425"
+  },
+  {
+   "id": "d7ba9a3a3019",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시",
+   "desc": "미국 상원이 중국의 첨단 인공지능(AI) 반도체 확보와 자체 생산을 제한하는 법안을 통과시켰다. 제3국을 통한 AI 반도체 우회 수출을 막고 동맹국의 반도체 제조장비 수출통제를 강화하는 것이 골자다.네덜란드 ASML…",
+   "src": "디일렉",
+   "date": "2026-12-21 09:53",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67109"
+  },
+  {
+   "id": "645a7f60b1de",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시 - 디일렉",
+   "desc": "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시 디일렉",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 09:53",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UdHhmT1FpVzdpTHJzRXh4MG5maVE1WnVsMGxXWlJoZDNNclJPMGY3eUhsT0Nnak5vX3JZMzhvYmZVai1uT1E2ZFFHcnI3VWtJa2h0NkI4MzNsYmFoemxSUnBtX3hZUQ?oc=5"
+  },
+  {
+   "id": "ea8b12c47fec",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT, 장기가입자 100가족에 겨울여행 선물",
+   "desc": "[지디넷코리아]KT가 장기 이용 고객과 가족 300명을 스키캠프에 초청했다. 캠프 참가 여부와 관계없이 응모자 전원에게는 숙박과 스키장 이용료를 할인받을 수 있는 쿠폰을 지급했다.KT는 지난 18일부터 사흘간 강원도…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:51",
+   "url": "https://zdnet.co.kr/view/?no=20261221095105"
+  },
+  {
+   "id": "57c1412f64dc",
+   "cat": "IT",
+   "tags": [],
+   "title": "bhc 치킨 판매량 1위는 올해도 ‘뿌링클’…콰삭킹 2위",
+   "desc": "[지디넷코리아]올해 bhc에서 가장 많이 팔린 치킨은 뿌링클인 것으로 나타났다. 바삭한 식감을 강조한 콰삭킹이 출시 이듬해 판매량 2위에 오르며 뒤를 이었다.bhc는 자사 판매 데이터를 분석한 ‘2026년 치킨 소비…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:50",
+   "url": "https://zdnet.co.kr/view/?no=20261221094054"
+  },
+  {
+   "id": "27b750d32653",
+   "cat": "IT",
+   "tags": [],
+   "title": "코오롱베니트, 스마트홈에 AI 에이전트 적용…말 한마디로 집안 제어",
+   "desc": "[지디넷코리아]코오롱베니트가 자체 개발한 인공지능(AI) 에이전트를 앞세워 스마트홈 서비스 고도화에 나선다.코오롱베니트는 AI 에이전트를 결합한 지능형 사물인터넷(AIoT) 서비스를 출시하고 코오롱글로벌의 스마트홈…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:50",
+   "url": "https://zdnet.co.kr/view/?no=20261221094948"
+  },
+  {
+   "id": "1d189c18464f",
+   "cat": "연예",
+   "tags": [],
+   "title": "리센느 원이 \"혼란스럽다\" 눈물의 고백…'안원잘부' 중단",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-21 09:49",
+   "url": "https://www.hankyung.com/article/202612211904H"
+  },
+  {
+   "id": "639545d66b55",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT, 연세의료원과 내년 상반기 의료 AI 에이전트 시범 도입",
+   "desc": "[지디넷코리아]KT와 연세의료원이 의료진과 연구자가 다양한 인공지능(AI) 서비스를 안전하게 활용할 수 있도록 의료 데이터 표준화에 나섰다.KT는 연세의료원과 지난 18일 서울 서대문구 연세의료원 은명대강당에서 'A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:48",
+   "url": "https://zdnet.co.kr/view/?no=20261221094706"
+  },
+  {
+   "id": "2c67dbbde721",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체 수출 규제.. '혼조세' - 글로벌이코노믹",
+   "desc": "[특징주] 삼성전자·SK하이닉스, 美 반도체 수출 규제.. '혼조세' 글로벌이코노믹",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 09:45",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeElMVjdHby1MQ0ZqbFRnUUxtTmpHb3ZZbll0SnhmeFdpS1F3aEliV2VhZERBdktMTmRoS0lMaE44RlRDN25XbWE5MEF3SDNROGJqTExXQjJTYjJDV2NqOWZ3STdsN2pHRFAtYnlZVEt6d1FTemloV3VFRDc2ZXdNOFFmLTc?oc=5"
+  },
+  {
+   "id": "b19a02e66f24",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "폴라리스오피스, 문서 넘어 AI 영상 시장 진출…힉스필드와 협력",
+   "desc": "[지디넷코리아]폴라리스오피스가 글로벌 인공지능(AI) 영상 플랫폼 기업 힉스필드와 손잡고 국내 기업용 이미지·영상 생성 AI 시장 공략에 나섰다.폴라리스오피스는 힉스필드와 기업용 AI 서비스 사업 확대를 위한 파트너…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:42",
+   "url": "https://zdnet.co.kr/view/?no=20261221094214"
+  },
+  {
+   "id": "c2a2b268bc34",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성 QD-OLED, 美 UL 컬러 성능 검증 통과",
+   "desc": "삼성디스플레이의 퀀텀닷 유기발광다이오드(QD-OLED)가 글로벌 인증기관 UL 솔루션즈의 컬러 성능 검증을 통과했다. TV용 패널은 기준 대비 120%, 모니터용 패널은 110% 이상의 컬러 볼륨을 기록했다.삼성디스…",
+   "src": "디일렉",
+   "date": "2026-12-21 09:41",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67103"
+  },
+  {
+   "id": "121e2307902c",
+   "cat": "IT",
+   "tags": [],
+   "title": "올리브영, 美 어바인에 3호점…내년 상반기 7곳으로",
+   "desc": "[지디넷코리아]CJ올리브영이 미국 캘리포니아주 오렌지카운티에 세 번째 매장을 열었다. 가족 고객이 찾는 야외형 쇼핑센터에서 한국 뷰티 브랜드를 소개하고 피부·두피 진단을 활용한 맞춤형 상품 추천에 나선다.올리브영은…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:40",
+   "url": "https://zdnet.co.kr/view/?no=20261221093016"
+  },
   {
    "id": "948348a1153a",
    "cat": "공시",
@@ -13,6 +186,40 @@
    "src": "DART 공시",
    "date": "2026-12-21 09:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800127"
+  },
+  {
+   "id": "08be2761578d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 상원, 대중 반도체 수출통제 강화 법안 만장일치 통과 - Howl.link",
+   "desc": "미 상원, 대중 반도체 수출통제 강화 법안 만장일치 통과 Howl.link",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 09:37",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9zNlp4UENhYTZkWF90MDd5SzBnblhKbnRFTm52RktmQmJrZ0l0dGdJRV9GUmdYREpWUHUw?oc=5"
+  },
+  {
+   "id": "b4bebefb2a18",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국타이어, 겨울용 타이어 사면 최대 5만원 돌려준다",
+   "desc": "[지디넷코리아]한국타이어앤테크놀로지(한국타이어)가 연말까지 겨울용 타이어 구매 고객에게 최대 5만원을 돌려준다.한국타이어는 오는 31일까지 전국 티스테이션과 더타이어샵 매장 및 온라인 쇼핑몰 티스테이션닷컴에서 제휴…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:35",
+   "url": "https://zdnet.co.kr/view/?no=20261221093522"
+  },
+  {
+   "id": "ff66cb1d45c7",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "아마존, 초고속 배송 드론 배송업체 ‘집라인’에 맡긴다",
+   "desc": "[지디넷코리아]아마존이 일부 초고속 배송 업무를 드론 배송업체 집라인에 맡기기로 했다. 아마존이 항공 배송을 위해 경쟁 드론 제조업체와 손잡은 것은 이번이 처음이다.20일(현지시간) 블룸버그 등 외신에 따르면 아마존…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:34",
+   "url": "https://zdnet.co.kr/view/?no=20261221091720"
   },
   {
    "id": "2ebeb9ad1b0f",
@@ -49,6 +256,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 09:31",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80SXZkZkNWbTFtemlWMUJTdUUxb0d2VFZ6cVZTNV8taThud19RYkpyWVpOdFlTUkNyYnpNazE0Ym5GZWloUUZtRi0tZFVNQ3JCT1k3T2N2NzBiVjBIRVNXRXRLU3dxRlZ0ZkZv?oc=5"
+  },
+  {
+   "id": "f6bfa3a8889b",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "차봇 모빌리티, ‘2026 벤처창업진흥유공’ 중기벤처부 장관상 수상",
+   "desc": "[지디넷코리아]차봇 모빌리티가 '2026 벤처창업진흥유공' 포상에서 중소벤처기업부 장관상을 받았다. 자동차 산업의 디지털 전환을 이끌며 사업 경쟁력을 높이고, 지속적인 투자 유치·재무관리 체계 고도화·수익성 개선으로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 09:31",
+   "url": "https://zdnet.co.kr/view/?no=20261221093111"
   },
   {
    "id": "2c438c87a626",
@@ -211,6 +430,19 @@
    "src": "한국경제 경제",
    "date": "2026-12-21 09:19",
    "url": "https://www.hankyung.com/article/202612211966g"
+  },
+  {
+   "id": "102b908d07a9",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[특징주] '삼전닉스' 장 초반 보합권⋯美 반도체 수출 규제 경계감 - 아이뉴스24",
+   "desc": "[특징주] '삼전닉스' 장 초반 보합권⋯美 반도체 수출 규제 경계감 아이뉴스24",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 09:19",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Iell3cXNDTHVkTHRObjdaV2oyWS1FVEd2UnJDOTdLdDJ4ZE1jM0VJNnpJaUJWalRmUWplVUdMVGV0eHVnQXZ4TlFzdw?oc=5"
   },
   {
    "id": "19f633df2ac9",
@@ -1131,6 +1363,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 06:22",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFBRQVFjbVYzMmhNRVdnVmxiZk14SGpBN1pZbmx3bTVYYXBCMnhGYkpDekVERGd0ZExtbXNfUGxwRGN3ZUpnNzZHdFlfYXhPR2hSaVdHc1RpZldMNzVMUlFNZnVQSlowNHEzMXprTGpyYVFkejA1M0ZtSlB4M0xieUVvS1c4V2ZwRFROVkJ0MDB0dDcwWExZVmphNUgwUdIBsgFBVV95cUxNXzllT09TQmowWnFDVWNUSkdnTUYzc0UwQmIwMDFYVDVDSzFtdUVxT1JGUmZRc0YxVzlBc3ZaWFBnQ1NGN3czUTdIXzc2dkdLZW1ZTXFleGZ1Z1VoLW5FXzQ0bHNNYTlETGhwRHhoNEdnUWVCYWhzOF9QSUU5WEgwNE9RTHVUeUM0ck0xMnRqSm83LWpMTXgtQXVfVVEta0MxQjA0cWQzVTNudGswMk1FX0xB?oc=5"
+  },
+  {
+   "id": "b1e7b16e5f99",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美상원, 中 첨단 AI칩 접근 막는 ‘수출통제법’ 만장일치 통과 - 쿠키뉴스",
+   "desc": "美상원, 中 첨단 AI칩 접근 막는 ‘수출통제법’ 만장일치 통과 쿠키뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 06:17",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyWEZ2UlFZRkFhX25yM0tJajg5V1FSakVSZHo2N2lDeHh1V2x5TWFFeHpzNWd1dUY4MkhxaE9DMkFwUVNZdDFCcTZ5S1dIQzNNME5PNjJQVl9GRU9wRjNDNktGSQ?oc=5"
   },
   {
    "id": "0bad60d0f9f6",
