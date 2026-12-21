@@ -1,7 +1,147 @@
 {
  "month": "2026-12",
- "count": 12847,
+ "count": 12864,
  "items": [
+  {
+   "id": "3bc7c5fd28aa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)롯데지주 - [기재정정]신규시설투자등 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:46",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800462"
+  },
+  {
+   "id": "bf3e38b77a8b",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "DCI 시장, AI 타고 IPoDWDM 적용 확산",
+   "desc": "데이터센터 간 연결(Data Center Interconnect, DCI) 시장에서 IPoDWDM(IP over DWDM) 도입이 늘고 있다. 특히 올해 들어 스케일 어크로스(Scale-across) DCI라는 새로…",
+   "src": "디일렉",
+   "date": "2026-12-21 15:45",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67141"
+  },
+  {
+   "id": "7de0995a30a3",
+   "cat": "업무",
+   "tags": [],
+   "title": "코오롱베니트, 자체 개발 AI 에이전트 결합 지능형 AIoT 서비스 출시",
+   "desc": "코오롱베니트가 AI 에이전트를 결합한 지능형 AIoT 서비스를 출시하고, '코오롱하늘채' 아파트의 스마트홈 플랫폼 '스마트 하늘채'에 적용한다고 21일 밝혔다. 해당 서비스는 내년 초 코오롱하늘채 아파트 일부 단지에…",
+   "src": "디일렉",
+   "date": "2026-12-21 15:44",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67144"
+  },
+  {
+   "id": "23baa4c9ea77",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미코 - 주요사항보고서(전환사채권발행결정) (자회사의 주요경영사항) (제6회차)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900437"
+  },
+  {
+   "id": "2edc41b145c2",
+   "cat": "업무",
+   "tags": [],
+   "title": "양자내성암호 'Y2K급 특수' 글쎄?…보안업계는 신중론",
+   "desc": "양자내성암호(PQC) 전환을 놓고 'Y2K 특수'에 버금가는 장밋빛 전망이 나오지만, 정작 보안업계는 신중한 반응이다. PQC 전환이 장기간에 걸쳐 단계적으로 진행되는 데다 정부의 전환 기준과 한국형 PQC(KPQC…",
+   "src": "디일렉",
+   "date": "2026-12-21 15:41",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67139"
+  },
+  {
+   "id": "eaefa72a0291",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화엔진 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800452"
+  },
+  {
+   "id": "c9531bdb0de9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)리가켐바이오 - 투자판단관련주요경영사항(임상시험계획승인신청) (BCMA 항체약물 접합체 (ADC) LCB43의 제 1a/1b상 임상시험의 미국 임상시험계획(IND) 승인 신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900434"
+  },
+  {
+   "id": "1d4bfedd5e58",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하나머티리얼즈 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900427"
+  },
+  {
+   "id": "53a7203d89f1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)롯데웰푸드 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800456"
+  },
+  {
+   "id": "5266d307de8d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800428"
+  },
+  {
+   "id": "4ecbb4751461",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)롯데지주 - [기재정정]신규시설투자등 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800445"
+  },
+  {
+   "id": "2de180d77e5e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)JW중외제약 - 투자판단관련주요경영사항 (당뇨병치료제 Bofanglutide Injection의 한국 식약처(MFDS) 제3상 임상시험 계획 승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800415"
+  },
   {
    "id": "dde00316c60f",
    "cat": "IT",
@@ -259,6 +399,16 @@
    "url": "https://www.hankyung.com/article/202612213009i"
   },
   {
+   "id": "59000b83036f",
+   "cat": "일반",
+   "tags": [],
+   "title": "美 바이오시밀러 대체조제 빗장 풀린다…삼바에피스·셀트리온 수혜",
+   "desc": "미국 의회가 식품의약국(FDA) 허가를 받은 바이오시밀러에 대해 약국 대체조제 대상으로 포함하는 법안을 통과시켰다. 비교 임상시험 요건도 완화돼 삼성바이오에피스·셀트리온 등 국내 기업이 후속 제품 개발 기간과 비용을…",
+   "src": "전자신문",
+   "date": "2026-12-21 15:07",
+   "url": "https://www.etnews.com/20261221000306"
+  },
+  {
    "id": "2383666c448d",
    "cat": "공시",
    "tags": [
@@ -269,6 +419,16 @@
    "src": "DART 공시",
    "date": "2026-12-21 15:06",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000168"
+  },
+  {
+   "id": "23dfae4f10e0",
+   "cat": "일반",
+   "tags": [],
+   "title": "비대면진료 초진 처방 10건 중 3건이 7일 초과…산업계, 정부 규제 근거 반박",
+   "desc": "오는 24일부터 비대면진료 초진 처방 상한(7일)이 시행되는 가운데, 시범기간 동안 초진 처방 10건 중 3건이 이 기준을 초과한 것으로 조사됐다. 업계는 정부가 처방일수를 제한하면서 만성질환자의 지속적인 약물치료와…",
+   "src": "전자신문",
+   "date": "2026-12-21 15:06",
+   "url": "https://www.etnews.com/20261221000305"
   },
   {
    "id": "3b4f92a78343",
@@ -421,6 +581,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800365"
   },
   {
+   "id": "caaa920bb5a1",
+   "cat": "연예",
+   "tags": [],
+   "title": "아이유, 정규 6집 전곡 가사 홀로 썼다…타이틀곡은 '언노운 퍼슨'",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-21 14:50",
+   "url": "https://www.hankyung.com/article/202612212886H"
+  },
+  {
    "id": "b984918aa34b",
    "cat": "IT",
    "tags": [],
@@ -451,6 +621,18 @@
    "src": "DART 공시",
    "date": "2026-12-21 14:48",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900354"
+  },
+  {
+   "id": "bc8296c91a32",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI 헬스케어주 강세에 HEM파마 20% 급등…장중 상한가 터치",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 14:48",
+   "url": "https://www.hankyung.com/article/202612212970i"
   },
   {
    "id": "91684e09e451",
@@ -4837,6 +5019,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 05:30",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MbUdtTVdTelVlaGlBdkFhUElrVU9ucEdhYUVTLXFhNEV5WmxCay0zS1VkOFAyLVdOM0QxUl9GUExVbDlDYkNCN0pBeGkxejhQTjZQWEpPZEt1Z9IBWEFVX3lxTE9KZW5KcDduNGMzVjBkRjMtWVNEdm9Uc3hKakJvREFWZ1RtZUdIZi1pQmJ6Tmh0V0xIc0I2MWdMdDg3a0lZNTBuLXpiWGljR0RrX05VYUVKajg?oc=5"
+  },
+  {
+   "id": "48a0fb22fcbc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, 만장일치로 대중 반도체 수출 규제 법안 통과 - m.ajuabc.co.kr",
+   "desc": "美 상원, 만장일치로 대중 반도체 수출 규제 법안 통과 m.ajuabc.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 05:30",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OUjRGamg1bUlKOGw4dkdpZGhfTW5YcjkwMDUwUlRiRm54TE5ZQzlUc05SYVlHOGVIVkFpZWhOSS1hRG9tLXdYd0w3ZlZqUUpZSjd5TV9vYjUtUkdGYXBOUy12ZG9Kb3RSb3pTOUFaYw?oc=5"
   },
   {
    "id": "7eb3532d7d60",
