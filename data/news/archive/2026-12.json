@@ -1,7 +1,203 @@
 {
  "month": "2026-12",
- "count": 12993,
+ "count": 13032,
  "items": [
+  {
+   "id": "519639927cb9",
+   "cat": "IT",
+   "tags": [],
+   "title": "스마일게이트, '카오스 제로 나이트메어' 2027년 로드맵 공개",
+   "desc": "[지디넷코리아]스마일게이트가 '카오스 제로 나이트메어'의 전투 콘텐츠를 확대하고 이용자의 성장 부담을 줄인다. 여러 전투원과 덱을 활용하는 신규 콘텐츠를 순차적으로 선보이고 현재 베타 운영 중인 멀티플레이도 정식 출…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 17:30",
+   "url": "https://zdnet.co.kr/view/?no=20261221171606"
+  },
+  {
+   "id": "c7ad7356097b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)대성하이텍 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900742"
+  },
+  {
+   "id": "5cf19e5d085e",
+   "cat": "IT",
+   "tags": [],
+   "title": "홍원식 전 남양유업 회장, 2심서 징역 5년 법정구속…형량 2년 늘어",
+   "desc": "[지디넷코리아]회삿돈을 사적으로 사용하고 거래업체로부터 수십억원의 리베이트를 받은 혐의 등으로 재판에 넘겨진 홍원식 전 남양유업 회장이 항소심에서 징역 5년을 선고받고 법정구속됐다.1심에서 무죄로 판단한 친인척 업체…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 17:29",
+   "url": "https://zdnet.co.kr/view/?no=20261221172240"
+  },
+  {
+   "id": "f8cb0d396c3f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑사이엔씨 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900726"
+  },
+  {
+   "id": "9aca89717848",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 상원, 대중 반도체 수출통제 법안 만장일치 통과 - 스페셜타임스",
+   "desc": "미 상원, 대중 반도체 수출통제 법안 만장일치 통과 스페셜타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 17:26",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByOWNGcF9DajNKQmJicG1hWnk4dzBaaDJjQzFRVHpFclVKVmFQVjBOZ1hTSEZkU0dmT1hCMTk5RVprWlF4UFhocC00NTZCN3owMVJQTWpkWWJrMElCTlFtSUwwTVJ2U0pVeFYtTV9nS3Q3Zw?oc=5"
+  },
+  {
+   "id": "2dc201335a67",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱글로벌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800721"
+  },
+  {
+   "id": "3908a1b32f7d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비트맥스 - 주요사항보고서 (중요한자산양수도결정(기타))",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000355"
+  },
+  {
+   "id": "abe3c45abc1e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)범양건영 - 기타시장안내 (상장폐지결정 효력정지 가처분 신청 취하에 따른 정리매매절차 재개)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800696"
+  },
+  {
+   "id": "575aa23f6bbd",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)GS건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800703"
+  },
+  {
+   "id": "bc399992b9ae",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\" - 연합뉴스",
+   "desc": "中, 美상원 반도체 수출통제법 통과에 반발…\"단호히 조치할 것\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 17:16",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56TzF3TElNQ2xlU3poNHZKdWdJUjlIclU2eWZwdm1qaHpfeGJkMHRWa3diV3F3cnRnQlFrb0lSVzNZcU9iMXpuRkx2bmhHbjNLd3MtVlQtTDVDMGvSAWBBVV95cUxOYllqdHBHVmZWQkNaOGlnb3FFYUNIci15cEhySjlMTDFwV2dUY1JwWlBrSFFrMjZrejRWTmpPNlBxa282bldGN3d5N2l5TzlyeWxKekdZMFVDajN3eFZYY3M?oc=5"
+  },
+  {
+   "id": "aa143c01e193",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "영국 FTSE, 미국 반도체 수출 규제 강화 움직임에 하락 - Investing.com 한국어",
+   "desc": "영국 FTSE, 미국 반도체 수출 규제 강화 움직임에 하락 Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 17:16",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Vc21uT3dlU3FuaEJ3RXA5Vmt2Z1ZQaW1GWmxPLXk0d1ZmY3ZKN05JWnViZDItYTVwb3FBbmhIYlA2VkhRYzdmVGQwZlVQOGw0NXVPcGR2X09rVVBKS01nUVRuQ3JzTFFSV0RabHllMEQ?oc=5"
+  },
+  {
+   "id": "bc4e530b0eee",
+   "cat": "IT",
+   "tags": [],
+   "title": "넷마블, '세븐나이츠 리버스' 새해 상반기 로드맵 공개",
+   "desc": "[지디넷코리아]넷마블이 '세븐나이츠 리버스' 오프라인 이용자 행사를 통해 2027년 상반기 업데이트 계획을 공개했다. 원작 인기 영웅을 재해석한 신규 영웅을 선보이고 전투와 성장, 길드 콘텐츠 등을 확대한다.넷마블(…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 17:15",
+   "url": "https://zdnet.co.kr/view/?no=20261221171408"
+  },
+  {
+   "id": "132991152422",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비트맥스 - 주요사항보고서 (중요한자산양수도결정(기타))",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000342"
+  },
+  {
+   "id": "da8b536c87a6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)스타플렉스 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900714"
+  },
+  {
+   "id": "33472ffb3462",
+   "cat": "업무",
+   "tags": [],
+   "title": "최원 어보브반도체 대표, 9개월 만에 무보수 벗어났다",
+   "desc": "국내 반도체 팹리스 어보브반도체의 최원 대표가 약 9개월 만에 보수를 받을 수 있게 됐다. 어보브반도체는 매년 주주총회에서 이사 보수한도를 승인받던 방식도 바꿨다. 정관에 전체 이사의 보수한도를 명시하고 개별 이사의…",
+   "src": "디일렉",
+   "date": "2026-12-21 17:12",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67158"
+  },
+  {
+   "id": "88aa5163ecf3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK하이닉스 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000336"
+  },
+  {
+   "id": "08d9f4ece48f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하이퍼코퍼레이션 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000328"
+  },
   {
    "id": "b52ef22151e5",
    "cat": "업무",
@@ -13,6 +209,60 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 17:07",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lREpuR0t2T09CTHVja1RYVUlhT0lIR3pCWmd3UlhCNWRHRi1nWVBKVE9MRjVUa2tHMXY3NXkyTjlfRGVVNjZzTTBIajl5WmUtbW1fcnB3VWpmU3M5bHJubXhrYVI?oc=5"
+  },
+  {
+   "id": "08658ff320b1",
+   "cat": "IT",
+   "tags": [],
+   "title": "새해 국가·공공·지역 정보보호 구매 예산 첫 1조 돌파...상용SW 1042억",
+   "desc": "[지디넷코리아]새해 2550여 곳의 국가기관 및 공공기관의 정보보호 구매(SW+HW) 예산이 처음으로 1조원을 넘을 전망이다.과기정통부가 21일 서울 강남 포스코센터에서 발표한 '2027년 공공부문 SW·ICT장비·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 17:07",
+   "url": "https://zdnet.co.kr/view/?no=20261221170725"
+  },
+  {
+   "id": "5b6c4945242f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼천리 - [기재정정]주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000327"
+  },
+  {
+   "id": "52f5abe2fe03",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)콘텐트리중앙 - 투자유의안내 (관리종목지정 우려 예고)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 17:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800675"
+  },
+  {
+   "id": "05b92e89423c",
+   "cat": "일반",
+   "tags": [],
+   "title": "코알랩, AI 감사 에이전트 개발…법인카드 이상 거래 찾고 HWP 의견서 쓴다",
+   "desc": "사무용 복합기 임차 계약의 검토 내용을 입력하자 인공지능(AI)이 기관 양식에 맞춰 HWP 형식의 한글 파일로 '일상감사 의견서'를 작성했다. 계약 기간 중 단가 조정 기준을 명시하고 소모품 공급 조건도 추가해 달라…",
+   "src": "전자신문",
+   "date": "2026-12-21 17:00",
+   "url": "https://www.etnews.com/20261218000312"
+  },
+  {
+   "id": "a068e13da778",
+   "cat": "일반",
+   "tags": [],
+   "title": "국정원, 보안 솔루션 취약점 AI로 검증…내년 상반기 시범사업",
+   "desc": "국가정보원이 국가·공공기관에 도입하는 정보보호 제품의 안전성 검증에 인공지능(AI)을 활용한다. 기존 시험 방식으로 발견하기 어려웠던 보안 솔루션의 잠재적 취약점까지 식별해 공공부문의 사이버보안 수준을 높일 것으로…",
+   "src": "전자신문",
+   "date": "2026-12-21 17:00",
+   "url": "https://www.etnews.com/20261204000236"
   },
   {
    "id": "beb730d2db5c",
@@ -37,6 +287,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:59",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xWU5HSEhpNFBxUHZWQ3R4ZEJManBrVDlkb3UxU0NGdzBCaUxacjhCbndvZlFHNFZ1YnpqVEZwNEhGMHdSWi1GWklqMXBhZHVJRFI4Umdub0hzelRPYTV1cXpqYTNmanFq0gFuQVVfeXFMUGVxcW1FOVB2VFhKbkVVcFpRQlVyY3JfYi1QLXdkMjNkZmg3djFiSnRTTk9aSnhocXA4aDlLNnZ0QU9UeV8xQ0Z0Ry1IRXpIMWVZTFVZUXc1Y1BranRvSGR1WDE5NUFNUHRISDNBOFE?oc=5"
+  },
+  {
+   "id": "5d8106580fe6",
+   "cat": "경제",
+   "tags": [],
+   "title": "신라면세점은 왜 아이돌 아닌 '말많은 배우' 김남길을 내세웠을까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 16:58",
+   "url": "https://www.hankyung.com/article/202612213438g"
   },
   {
    "id": "6e9dace5705f",
@@ -163,6 +423,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67157"
   },
   {
+   "id": "2b25440128e0",
+   "cat": "국제",
+   "tags": [],
+   "title": "인도 18세 미만 SNS 철퇴…구글·메타 비상 걸렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 16:49",
+   "url": "https://www.hankyung.com/article/2026122134167"
+  },
+  {
    "id": "581faa193348",
    "cat": "IT",
    "tags": [],
@@ -183,6 +453,16 @@
    "src": "DART 공시",
    "date": "2026-12-21 16:48",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800650"
+  },
+  {
+   "id": "2ebae6ba890b",
+   "cat": "일반",
+   "tags": [],
+   "title": "“칼국수도 욕심?”…'1만원 한장' 들고 서울서 먹을 수 있는 외식 메뉴 '딱 3개' 남았다",
+   "desc": "1만원으로 서울에서 먹을 수 있는 외식 메뉴가 김밥과 짜장면, 김치찌개 백반 등 3개만 남았다. 외식 물가가 지속적으로 오르면서 대표적인 서민 음식으로 꼽히던 칼국수마저 1만원을 넘어섰고, 전국 평균으로는 비빔밥도…",
+   "src": "전자신문",
+   "date": "2026-12-21 16:48",
+   "url": "https://www.etnews.com/20261221000364"
   },
   {
    "id": "e0ab846f1154",
@@ -219,6 +499,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:45",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVd05McmdPVVdPRDB5M29EUkt1SWpCOEpVNUJsMXlXS25BMjhTM0dCZ2VqR3dpcmZHVWhxcjNpdEdaR0ZPYWxBdi1qbjJ2QlZpdjdjSFN5aXMwUlo2SXJENzRtcXhJREpwbTVSWnhnc1V2S0k?oc=5"
+  },
+  {
+   "id": "e9436dbbbc6e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, 대중 AI칩 수출통제법 통과…동맹국 장비도 조인다 - 이데일리",
+   "desc": "美 상원, 대중 AI칩 수출통제법 통과…동맹국 장비도 조인다 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 16:45",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW8zTW5zcWgtcHZuQk9FWFJScVJncElDNFJaWUs3aTVPSzlvcUVHbjVmNHl2SG5TZDFzaVFoN214bE5VMVFsUXJ1NzRBaDJjYmE5dkxKMVJCYVl5ZkNqVUZVSlNHUnRIc1djSFFMbmNtOG9rRmV4ZnJZQUdDb1VFRQ?oc=5"
+  },
+  {
+   "id": "bbfbdc81d777",
+   "cat": "경제",
+   "tags": [],
+   "title": "'대출 옥죄기' 계속…이찬진 금감원장 \"내년에도 가계대출 총량규제 유효\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 16:44",
+   "url": "https://www.hankyung.com/article/202612212976i"
   },
   {
    "id": "ec7613509559",
@@ -367,6 +669,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-21 16:36",
    "url": "https://www.hankyung.com/article/202612213387i"
+  },
+  {
+   "id": "d3cd399345d9",
+   "cat": "일반",
+   "tags": [],
+   "title": "유언장 없이 세상 떠난 32세 '코인 억만장자'…'1.5조 유산' 받아도 문제, 왜?",
+   "desc": "암호화폐 사업으로 억만장자가 된 32세 사업가가 유언장에 서명하지 않은 채 갑작스럽게 세상을 떠나면서 유족과 회사 경영진, 투자자들이 유산과 경영권을 둘러싼 법정 다툼을 벌이고 있다. 사망 당시 약 1조5000억원에…",
+   "src": "전자신문",
+   "date": "2026-12-21 16:35",
+   "url": "https://www.etnews.com/20261221000281"
   },
   {
    "id": "ea0c27859235",
@@ -555,6 +867,16 @@
    "url": "https://www.hankyung.com/article/202612213311i"
   },
   {
+   "id": "1b92173159a1",
+   "cat": "IT",
+   "tags": [],
+   "title": "메타바이오메드, 지투지바이오 공개매수에 반격…주당 5500원 제시",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 16:25",
+   "url": "https://www.hankyung.com/article/202612213351i"
+  },
+  {
    "id": "4daa2aec819b",
    "cat": "공시",
    "tags": [
@@ -667,6 +989,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900536"
   },
   {
+   "id": "e89ff4095fb7",
+   "cat": "경제",
+   "tags": [],
+   "title": "프린시펄자산운용, 투자 전략 다변화로 한국 시장 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 16:16",
+   "url": "https://www.hankyung.com/article/202612212388i"
+  },
+  {
    "id": "58cddf0f8803",
    "cat": "공시",
    "tags": [
@@ -689,6 +1021,16 @@
    "src": "DART 공시",
    "date": "2026-12-21 16:15",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000238"
+  },
+  {
+   "id": "ffe62fdaff90",
+   "cat": "경제",
+   "tags": [],
+   "title": "배민·쿠팡이츠 앱 켜세요…굽네 인기 피자 3천원 싸진다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 16:15",
+   "url": "https://www.hankyung.com/article/202612213326g"
   },
   {
    "id": "d8ab1916a9c3",
@@ -735,6 +1077,26 @@
    "url": "https://www.hankyung.com/article/202612213087i"
   },
   {
+   "id": "e77df529ee44",
+   "cat": "IT",
+   "tags": [],
+   "title": "등본 떼고 기차표 사고…앱 대신 'AI 비서'가 다 해준다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 16:09",
+   "url": "https://www.hankyung.com/article/2026122120191"
+  },
+  {
+   "id": "2a44ba04bb7e",
+   "cat": "IT",
+   "tags": [],
+   "title": "토스, 네이버 맞수로…'네카오' 대체한다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 16:09",
+   "url": "https://www.hankyung.com/article/2026122120241"
+  },
+  {
    "id": "6699b9df999e",
    "cat": "공시",
    "tags": [
@@ -745,6 +1107,16 @@
    "src": "DART 공시",
    "date": "2026-12-21 16:08",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000236"
+  },
+  {
+   "id": "3564581e3045",
+   "cat": "IT",
+   "tags": [],
+   "title": "사이버안보 붕괴 위험에…美 'AI 암호해독 연구' 금지령",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 16:07",
+   "url": "https://www.hankyung.com/article/2026122120291"
   },
   {
    "id": "7c07657a3ac4",
@@ -793,6 +1165,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800486"
   },
   {
+   "id": "ea2f1dc0065d",
+   "cat": "IT",
+   "tags": [],
+   "title": "오픈AI \"이젠 방패의 시간\"…해킹 막는 K화이트해커 키운다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 16:05",
+   "url": "https://www.hankyung.com/article/2026122120281"
+  },
+  {
    "id": "372b7b47a207",
    "cat": "IT",
    "tags": [],
@@ -821,6 +1203,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-21 16:04",
    "url": "https://www.hankyung.com/article/202612213229H"
+  },
+  {
+   "id": "258a53765f58",
+   "cat": "IT",
+   "tags": [],
+   "title": "카카오·티맵, 안경 속으로…K테크 'AI 글라스 생태계' 넓힌다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 16:04",
+   "url": "https://www.hankyung.com/article/2026122120361"
   },
   {
    "id": "e90de4ac8fc6",
@@ -893,6 +1285,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:02",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0SDZFMlpueFNfZzFDQTB4MzRVMlk5NzRZYkhSYlEzd3I2RVp1WF9oY1E3OENtaTRxYUFjalh3Q2pENm00QmxGdGRYNHlaeWlJbkZEd1JmRklQUERlUE1yTWxzekpCeFR6?oc=5"
+  },
+  {
+   "id": "cbf9eead366f",
+   "cat": "IT",
+   "tags": [],
+   "title": "NBA 뛰는 '전술 AI'…선수들 모아놓고 \"3점슛으로 무너뜨리세요\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 16:02",
+   "url": "https://www.hankyung.com/article/2026122120351"
   },
   {
    "id": "6249f1b86a1d",
@@ -1009,6 +1411,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:00",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MTVB2bkJkaGhyd09XVWxFNmUwYU1xdnpjNGR0c1o1cklCYWdfc1RHTEgzM1dCUmNJTW05U1FsQTktUFFTUHlYbVFhWkZsamV1NUI4bEhQcXdHSEwzeVlv0gFfQVVfeXFMT0xNUHZuQmRoaHJ3T1dVbEU2ZTBhTXF2emM0ZHRzWjVySUJhZ19zVEdMSDMzV0JSY0lNbTlTUWxBOS1QUVNQeVhtUWFaRmxqZXU1QjhsSFBxd0dITDN5WW8?oc=5"
+  },
+  {
+   "id": "2fa7a95b2cf4",
+   "cat": "IT",
+   "tags": [],
+   "title": "사주풀이 AI 무당에 꽂힌 2030…인스타·당근보다 자주 찾는다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 16:00",
+   "url": "https://www.hankyung.com/article/2026122120341"
+  },
+  {
+   "id": "8b82926fd880",
+   "cat": "IT",
+   "tags": [],
+   "title": "리벨리온 \"엔비디아 GPU 비켜\"…NPU로 공공 AI시장 뚫는다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 15:59",
+   "url": "https://www.hankyung.com/article/2026122120431"
   },
   {
    "id": "608964c8e381",
