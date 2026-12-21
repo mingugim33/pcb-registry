@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-21 20:30",
+ "updated": "2026-12-21 21:01",
  "count": 4000,
  "items": [
+  {
+   "id": "df7dd3243d39",
+   "cat": "IT",
+   "tags": [],
+   "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
+   "desc": "[지디넷코리아]업스테이지에서 외부 해킹 공격으로 개발자 포털 '콘솔' 이용자 약 1%의 개인정보가 유출되는 사고가 발생했다.21일 업스테이지에 따르면 회사는 지난 15일 신원 미상의 해커가 사내 운영용 사이트를 통해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 20:45",
+   "url": "https://zdnet.co.kr/view/?no=20261221204251"
+  },
+  {
+   "id": "05d71aaf17ce",
+   "cat": "IT",
+   "tags": [],
+   "title": "오픈생활건강, 쇼핑몰 전면 개편…의료기기 넘어 산업용품까지",
+   "desc": "[지디넷코리아]의료기기 전문 쇼핑몰 오픈생활건강이 산업용품과 안전용품으로 판매 영역을 넓힌다. 기존 개인과 병원 중심에서 관공서, 학교, 건설현장, 식당 등으로 고객층을 확대한다는 전략이다.오픈생활건강은 온라인 쇼핑…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 20:35",
+   "url": "https://zdnet.co.kr/view/?no=20261221202800"
+  },
+  {
+   "id": "5132fe1fefb9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 상원, 대중 AI 반도체 수출통제법 만장일치 통과 - AMEET MEDIA",
+   "desc": "미 상원, 대중 AI 반도체 수출통제법 만장일치 통과 AMEET MEDIA",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 20:29",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZM01XZVVjbUdqdnY0cWltbHZOMl92QzlHM3hKdkpmRHB1Tk0yT2w1clJBclNJcVhsZWdXZ0tkRU5ZMFpKX0V3eU1XbF9LazdFT09NYTZYcTJxZzg3Z1A4RkY5VDZaNHdyWjd3Z25qSmdqMVRyZ2hV?oc=5"
+  },
   {
    "id": "29056fe95eed",
    "cat": "IT",
@@ -51,6 +83,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-21 19:46",
    "url": "https://www.hankyung.com/article/2026122138147"
+  },
+  {
+   "id": "681eb9de288a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 대중 반도체 수출 규제 강화…한국도 영향 - OBS경인TV",
+   "desc": "미 의회, 대중 반도체 수출 규제 강화…한국도 영향 OBS경인TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 19:45",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Rc0xod3pHbjJfbWF3TzFpekZXcnMxUmZpS1c4ajhodFpyVHdhalJCd1FxZ1l3S19fY0J2blU1aUxYLWJva3pBWTR0QjdGQnpkanI4ZTZyUUdNVWRXYXJPbjhYMW9JbTk1V3h2eXhn?oc=5"
   },
   {
    "id": "94444f977503",
@@ -1664,8 +1708,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "美 반도체 수출통제법 통과…중국 뚫은 K소부장 타격 받나 - 한국경제",
-   "desc": "美 반도체 수출통제법 통과…중국 뚫은 K소부장 타격 받나 한국경제",
+   "title": "美 반도체 수출통제법 상원 통과…中 뚫은 K소부장 타격 받나 - 한국경제",
+   "desc": "美 반도체 수출통제법 상원 통과…中 뚫은 K소부장 타격 받나 한국경제",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 17:39",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfX1BXeXhEWmh6MWdCekY3Q0w1MHFHQVliLWhYUW9FQlJIdU5FOUpqcGg2ekxNU2dhdWhqZk5aMzlLamFyVk9zNnNaRUhIa0JmT1JCeHBUU3NiZw?oc=5"
@@ -42664,48 +42708,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 18:06",
    "url": "https://www.hankyung.com/article/2026121519821"
-  },
-  {
-   "id": "615254c5c485",
-   "cat": "업무",
-   "tags": [],
-   "title": "LG이노텍, 반도체기판에 역대 최대 3조 투자",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 18:06",
-   "url": "https://www.hankyung.com/article/2026121519811"
-  },
-  {
-   "id": "29f32beb8b39",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 - YTN",
-   "desc": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 18:05",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4amhlbjNwM3U2VW8tNHNHdm9TRXUxVkd1NWg2eEFYNmplaXNDRE5qaWNOMG1oTkxlWk0zZ2drajZCT1dsZVhEd3VQSTA0bnZmZzNQZGdkdXQ5bHJCenc?oc=5"
-  },
-  {
-   "id": "d05fa0b75b4a",
-   "cat": "IT",
-   "tags": [],
-   "title": "M&A로 성장동력 찾는 제약·바이오…\"내년에도 거래 활발\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-15 18:05",
-   "url": "https://www.hankyung.com/article/2026121519791"
-  },
-  {
-   "id": "a8920504f065",
-   "cat": "경제",
-   "tags": [],
-   "title": "의료기기 진출한 에이피알…\"5년간 1만 대 판매할 것\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 18:05",
-   "url": "https://www.hankyung.com/article/2026121519771"
   }
  ]
 }
