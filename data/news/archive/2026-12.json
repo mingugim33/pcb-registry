@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 13232,
+ "count": 13239,
  "items": [
+  {
+   "id": "489ef4e7aa91",
+   "cat": "업무",
+   "tags": [],
+   "title": "앤앤에스피, IT·OT 통합 보안 플랫폼 '앤넷' 공급 확대",
+   "desc": "앤앤에스피가 정보기술(IT)과 운영기술(OT)의 보안을 통합 관리하는 플랫폼 '앤넷'을 글로벌 제조사와 에너지 관련 기관에 공급했다고 21일 밝혔다 .앤넷은 기업의 IT 인프라부터 현장의 OT 설비까지 보안 상태를…",
+   "src": "디일렉",
+   "date": "2026-12-21 19:17",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67168"
+  },
   {
    "id": "ef6c6841bbb8",
    "cat": "공시",
@@ -61,6 +71,16 @@
    "src": "DART 공시",
    "date": "2026-12-21 19:11",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000398"
+  },
+  {
+   "id": "c5eaef0950c2",
+   "cat": "IT",
+   "tags": [],
+   "title": "하이센스, 두바이에서 퓨어스마트 듀오 글로벌 데뷔로 소셜 키친 비전 구현",
+   "desc": "[지디넷코리아]칭다오, 중국, 2026년 12월 21일 /PRNewswire/ -- 글로벌 소비자 가전 및 생활 가전 분야의 선도 브랜드 하이센스(Hisense)가 두바이에서 퓨어스마트 듀오(PureSmart Duo…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 19:10",
+   "url": "https://zdnet.co.kr/view/?no=20261221191003"
   },
   {
    "id": "cf1f2ede3f01",
@@ -375,6 +395,16 @@
    "url": "https://www.hankyung.com/article/2026122136491"
   },
   {
+   "id": "9584599759a7",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG화학, 보육원에 성탄 선물 전달",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 18:22",
+   "url": "https://www.hankyung.com/article/2026122136521"
+  },
+  {
    "id": "99e03cf2a569",
    "cat": "증권",
    "tags": [],
@@ -395,6 +425,16 @@
    "url": "https://www.hankyung.com/article/2026122137021"
   },
   {
+   "id": "5e7103f59bc4",
+   "cat": "경제",
+   "tags": [],
+   "title": "이억원 '사람 살리는 금융' 캠페인 참여",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 18:21",
+   "url": "https://www.hankyung.com/article/2026122136531"
+  },
+  {
    "id": "7c34b032b7c8",
    "cat": "사회",
    "tags": [],
@@ -403,6 +443,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-21 18:20",
    "url": "https://www.hankyung.com/article/2026122137541"
+  },
+  {
+   "id": "4e7574f17586",
+   "cat": "국제",
+   "tags": [],
+   "title": "日 '평화헌법 수호' 히구치 도쿄대 교수 별세",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 18:19",
+   "url": "https://www.hankyung.com/article/2026122136461"
   },
   {
    "id": "37e9b574bbfc",
@@ -2957,6 +3007,18 @@
    "url": "https://www.hankyung.com/article/202612213351i"
   },
   {
+   "id": "38e7c7d43db7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, ‘반도체 수출통제법’ 통과 - 미디어데일",
+   "desc": "美 상원, ‘반도체 수출통제법’ 통과 미디어데일",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 16:25",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93TGd3d0t5YUwyV3d2aFJ0dW5OQ09oUDlPb0NhUmZzYzV0UEh3bEJpNjBCbzRRaVUyLXhvNU5CZ2lpRjhfS1prLUFQMTVLNTVOSC1HOU1MUHJsUV93UEl6V2o1bEN4SHUtdHo3OA?oc=5"
+  },
+  {
    "id": "4daa2aec819b",
    "cat": "공시",
    "tags": [
@@ -3617,6 +3679,18 @@
    "src": "DART 공시",
    "date": "2026-12-21 15:53",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000219"
+  },
+  {
+   "id": "1c6e8332700d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 수출통제 비껴간 삼성·SK, 메모리 호재 기대 - 영남경제",
+   "desc": "미국 수출통제 비껴간 삼성·SK, 메모리 호재 기대 영남경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 15:52",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11WnNNLVJCcG1JYngwS2hwMUtqZE1FTHZaVEZwWDB5cU9DQ3FyUE1ndmdOb0hCV2liY3pZYW1Kc0x0MHFnaVF5dkZ4OGVvSnhhYnlKODFYVDBuMk1NaTVlcUZKUU8ycEE?oc=5"
   },
   {
    "id": "989de6bc94d4",
