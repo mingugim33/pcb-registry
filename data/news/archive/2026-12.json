@@ -1,7 +1,337 @@
 {
  "month": "2026-12",
- "count": 12801,
+ "count": 12847,
  "items": [
+  {
+   "id": "dde00316c60f",
+   "cat": "IT",
+   "tags": [],
+   "title": "웹젠, 신작 2종 일본 코믹마켓 출품",
+   "desc": "[지디넷코리아]웹젠이 일본 서브컬처 행사에 신작 2종을 출품하며 현지 마케팅에 나선다. 원작 웹툰 팬들에게 게임화 소식을 알리고 지식재산권(IP) 인지도 확대에 나설 계획이다.웹젠은 오는 29일 일본 도쿄 빅사이트에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:30",
+   "url": "https://zdnet.co.kr/view/?no=20261221152739"
+  },
+  {
+   "id": "42af6472bfd9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)카스 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000149"
+  },
+  {
+   "id": "cc5039eab57f",
+   "cat": "IT",
+   "tags": [],
+   "title": "고객 대신 전화 거는 AI...통신사 고객센터도 바뀐다",
+   "desc": "[지디넷코리아]AI 비서가 이용자를 대신해 통신사 고객센터에 전화를 걸고 요금제를 비교하는 시대가 열리면서, 기업도 AI 에이전트를 새로운 고객으로 받아들여야 한다는 주장이 이목을 끈다.21일 SK브로드밴드가 뉴스룸…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:26",
+   "url": "https://zdnet.co.kr/view/?no=20261221151419"
+  },
+  {
+   "id": "e2c39c00daee",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"해남 절임배추가 중국산?\"…주문 4000건 취소에 농민들, 유튜버 고발",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 15:26",
+   "url": "https://www.hankyung.com/article/202612213148H"
+  },
+  {
+   "id": "3253559b965c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원 대중 반도체 수출규제안 가결…日·네덜란드 영향 우려 - 글로벌이코노믹",
+   "desc": "美 상원 대중 반도체 수출규제안 가결…日·네덜란드 영향 우려 글로벌이코노믹",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 15:26",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSHU2ZFhqVmVpVWFWRmR6SjNBSUNqSjVhOXVOdGdNNnJsNTlVa041R3pFaVRTRGNra2hEUVRmSnZPS2lNRS1kVGR2SU9peTdnQ1FjQkdoa1lPSDNvYlpERTFOcG1yS014VDNFbkRxZFpfNTJOY1NvTEp2bk5PLVpvdThR?oc=5"
+  },
+  {
+   "id": "420e921f0be8",
+   "cat": "IT",
+   "tags": [],
+   "title": "제논, NH투자증권에 AI 에이전트 구축…금융 AX 확대",
+   "desc": "[지디넷코리아]제논이 NH투자증권의 전사 인공지능(AI) 플랫폼 구축 사업을 수주하고 투자금융과 자산관리 업무를 지원하는 AI 에이전트 개발에 나선다.제논은 NH투자증권의 약 21억원 규모 '전사 엔터프라이즈 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:25",
+   "url": "https://zdnet.co.kr/view/?no=20261221152425"
+  },
+  {
+   "id": "cb3507b495eb",
+   "cat": "사회",
+   "tags": [],
+   "title": "'200억 배임·횡령' 홍원식 전 남양유업 회장, 2심 징역 5년 [CEO와 법정]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 15:24",
+   "url": "https://www.hankyung.com/article/202612213011i"
+  },
+  {
+   "id": "28b4da7c4fdc",
+   "cat": "업무",
+   "tags": [],
+   "title": "美, 중국 겨냥 반도체 통제 강화…K-반도체가 마주할 수 있는 변수는 - 오피니언뉴스",
+   "desc": "美, 중국 겨냥 반도체 통제 강화…K-반도체가 마주할 수 있는 변수는 오피니언뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 15:24",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5NERqUjhhLVBBTWNTdUdMSU1QRDRNODBZeFhhekVuRG9GUnVFQlUzeTRHcFVZYjJpYm5CdzZCLWlPSmFWd1pKTXQyVVFuc01ZS280VFAwaUdMU2lwZlFaVWF5Y1ZMY0JQRk9ZakpLSWU?oc=5"
+  },
+  {
+   "id": "b3a9b8085e2e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)롯데웰푸드 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800433"
+  },
+  {
+   "id": "bfc0e9c5e7e1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)엑시큐어하이트론 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800418"
+  },
+  {
+   "id": "41e0a8c86754",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코미코 - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000155"
+  },
+  {
+   "id": "2d2d9843579b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)엑시큐어하이트론 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800416"
+  },
+  {
+   "id": "918eb25c335a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)에쓰씨엔지니어링 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800410"
+  },
+  {
+   "id": "a35f705c0d91",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)CS - 회사합병결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900322"
+  },
+  {
+   "id": "7a88125122f0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HDC - 투자판단관련주요경영사항 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800414"
+  },
+  {
+   "id": "d02775fc24d3",
+   "cat": "IT",
+   "tags": [],
+   "title": "코난테크놀로지, 인터넷 연결 없이 문서 찾는 AI 모델 공개",
+   "desc": "[지디넷코리아]코난테크놀로지가 외부 인터넷 연결 없이도 기기에서 직접 문서를 검색할 수 있는 인공지능(AI) 모델을 공개했다.코난테크놀로지는 지난 17일 경량 임베딩 모델 '코난-임베딩-21'을 글로벌 AI 플랫폼…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:18",
+   "url": "https://zdnet.co.kr/view/?no=20261221151546"
+  },
+  {
+   "id": "09e26e3b6070",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)CS - 주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000108"
+  },
+  {
+   "id": "730c598c8a48",
+   "cat": "IT",
+   "tags": [],
+   "title": "'듄' 주연 티모시 샬라메의 생방송 일침…\"AI 안전장치 필요하다\"",
+   "desc": "[지디넷코리아]영화 '듄'의 주연 배우 티모시 샬라메가 TV 생방송에서 공개적으로 인공지능(AI) 안전장치 마련을 촉구해 주목받고 있다.20일(현지시간) 테크크런치 등 외신에 따르면, 티모시 샬라메는 인기 코미디 프…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:17",
+   "url": "https://zdnet.co.kr/view/?no=20261221144746"
+  },
+  {
+   "id": "c77600d697ca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)알체라 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000097"
+  },
+  {
+   "id": "881394a77e77",
+   "cat": "IT",
+   "tags": [],
+   "title": "민원 신청부터 식품정보 확인까지…QR코드로 편리해진 공공서비스",
+   "desc": "[지디넷코리아]정부가 QR코드를 활용해 국민의 생활 속 불편을 줄이고 행정업무 효율성을 높이는 디지털 서비스 확산에 속도를 낸다.행정안전부는 중앙·지방정부 및 공공기관 291곳에서 제출한 QR코드 활용사례 701건을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:13",
+   "url": "https://zdnet.co.kr/view/?no=20261221150840"
+  },
+  {
+   "id": "f1dfb823c645",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HS화성 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800404"
+  },
+  {
+   "id": "21e0b6b63431",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)IPARK현대산업개발 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800386"
+  },
+  {
+   "id": "c04827a6f3b6",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "듀발 부자, PNC 챔피언십 정상…10년 만에 '가족의 꿈' 이뤘다",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-21 15:07",
+   "url": "https://www.hankyung.com/article/202612213009i"
+  },
+  {
+   "id": "2383666c448d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한미글로벌 - [기재정정]주요사항보고서(타법인주식및출자증권양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 15:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000168"
+  },
+  {
+   "id": "3b4f92a78343",
+   "cat": "IT",
+   "tags": [],
+   "title": "공무원이 직접 AI 개발…행안부, 우수 지방정부 12곳에 15억원 지원",
+   "desc": "[지디넷코리아]정부가 공무원이 인공지능(AI)을 활용해 직접 행정 업무 도구를 개발하는 현장 중심의 혁신 확산에 나섰다.행정안전부는 'AI 정부 실험실 활용 우수 지방정부 공모'에서 제주특별자치도와 경남 김해시, 경…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:04",
+   "url": "https://zdnet.co.kr/view/?no=20261221150345"
+  },
+  {
+   "id": "632e2367d211",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 법관대표회의 \"사법독립, 공정한 재판 보장위한 헌법적 가치\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 15:04",
+   "url": "https://www.hankyung.com/article/2026122130737"
+  },
+  {
+   "id": "0a367f7d9403",
+   "cat": "IT",
+   "tags": [],
+   "title": "왜 마른 사람도 수면무호흡증 겪을까…베일 벗은 '코골이의 비밀'",
+   "desc": "[지디넷코리아]폐쇄성 수면 무호흡증이 비만뿐만 아니라 뇌의 수면과 호흡 조절 기능에 영향을 미치는 유전적 요인과도 관련이 있다는 연구 결과가 나왔다.폐쇄성 수면 무호흡증은 잠을 자는 동안 목 주변 근육이 이완되면서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:03",
+   "url": "https://zdnet.co.kr/view/?no=20261221134731"
+  },
+  {
+   "id": "e7488ea3989b",
+   "cat": "IT",
+   "tags": [],
+   "title": "노타, 서울 도시고속도로에 AI 영상관제 구축…CCTV 자동 확대",
+   "desc": "[지디넷코리아]노타가 서울 주요 도시고속도로에 사고 징후를 감지하고 CCTV로 현장을 자동 확대·분석하는 인공지능(AI) 관제 시스템을 구축했다.노타는 서울시설공단의 '도시고속도로 돌발상황감지시스템 도입 사업'을 통…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:03",
+   "url": "https://zdnet.co.kr/view/?no=20261221150306"
+  },
+  {
+   "id": "d030a5864167",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재, 재판관회의 개최 예고…曺 탄핵심판 논의하나",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 15:02",
+   "url": "https://www.hankyung.com/article/2026122130677"
+  },
+  {
+   "id": "28b34c1302f6",
+   "cat": "경제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "이찬진 \"금융사 해킹사고 반복 땐 제재…단종레 지금도 후회\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 15:00",
+   "url": "https://www.hankyung.com/article/2026122129606"
+  },
   {
    "id": "10a4b9c6ca74",
    "cat": "IT",
@@ -25,6 +355,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261221145452"
   },
   {
+   "id": "2b9e739e3159",
+   "cat": "경제",
+   "tags": [],
+   "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 14:54",
+   "url": "https://www.hankyung.com/article/202612212301g"
+  },
+  {
    "id": "bf44d74c47b1",
    "cat": "업무",
    "tags": [],
@@ -33,6 +373,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 14:53",
    "url": "https://zdnet.co.kr/view/?no=20261221142019"
+  },
+  {
+   "id": "f34ca15bb204",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 홍원식 전 남양유업 회장, '횡령·배임' 혐의 2심 징역 5년",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 14:52",
+   "url": "https://www.hankyung.com/article/2026122130067"
   },
   {
    "id": "8c4f7b588ec0",
@@ -45,6 +395,30 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 14:50",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BemRPYTl0SkVtU1NfVDBVX2JhMTM4ZklsN3lvT25veXRWRzhJVmFCUFI4Z0ZqQS1EbERxMTVRRlMtYmFka0EtX1hrQ2FSWnhmU1lsSGU4ZUNrd9IBX0FVX3lxTE5GaXZuZk95eUp2WWQ4aEhvLVVmNkpXYXBlaUstQVNpUjEzemxkV0dVM2FPZDlFQWFya3FkQjJaenhMTDFURXJERG5INm9JYjFBVXNuWk96S0ZpczVPZjE0?oc=5"
+  },
+  {
+   "id": "0d6063e21255",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)풍원정밀 - [기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 14:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000159"
+  },
+  {
+   "id": "2ff89a967a85",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대구백화점 - [기재정정]투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 14:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800365"
   },
   {
    "id": "b984918aa34b",
@@ -67,6 +441,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261221143408"
   },
   {
+   "id": "af3cb4a89284",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)퀄리타스반도체 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 14:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900354"
+  },
+  {
    "id": "91684e09e451",
    "cat": "업무",
    "tags": [],
@@ -75,6 +461,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 14:47",
    "url": "https://zdnet.co.kr/view/?no=20261221144647"
+  },
+  {
+   "id": "cd65285ba68e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)풍원정밀 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 14:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000137"
+  },
+  {
+   "id": "776156d9bffa",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 윤석열 '이종섭 호주도피' 2심, 특검 징역 5년 구형",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 14:46",
+   "url": "https://www.hankyung.com/article/2026122129897"
   },
   {
    "id": "81028505a4c2",
@@ -109,6 +517,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 14:44",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92UDY0UlhDdVpaMnpEVDkwVUt4TW9BMko0d3MwZkdLOV9MN04xaEN1YUFhaUNHRjMtdlNvOU8xWFNIa0FQcFdHeDdva1RlZHYyZ0dYT19YMG12M0xuOElGSnlDZl8xdw?oc=5"
+  },
+  {
+   "id": "f9d2a50bc5ba",
+   "cat": "사회",
+   "tags": [],
+   "title": "허경환, '품절남' 된다…\"결혼 준비 중 새 생명 찾아와\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 14:44",
+   "url": "https://www.hankyung.com/article/2026122129647"
   },
   {
    "id": "73dd0b20db15",
@@ -195,6 +613,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261218110403"
   },
   {
+   "id": "832b48f292d2",
+   "cat": "일반",
+   "tags": [],
+   "title": "내년 1분기 전기요금 동결…연료비 상승에도 19분기째 '+5원'",
+   "desc": "내년 1분기 전기요금이 현 수준으로 동결된다. 국제 에너지 가격 상승으로 연료비조정단가를 ㎾h당 12.9원까지 올려야 하지만 제도상 상한에 따라 5원만 적용한다. 한국전력은 내년 1~3월분 연료비조정단가를 현재와 같…",
+   "src": "전자신문",
+   "date": "2026-12-21 14:32",
+   "url": "https://www.etnews.com/20261221000285"
+  },
+  {
    "id": "879dc8031ec9",
    "cat": "IT",
    "tags": [],
@@ -203,6 +631,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 14:31",
    "url": "https://zdnet.co.kr/view/?no=20261221143114"
+  },
+  {
+   "id": "eb577e108572",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '사드기밀 유출' 정의용·정경두, 1심 선고유예…서주석 집유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 14:31",
+   "url": "https://www.hankyung.com/article/2026122129337"
+  },
+  {
+   "id": "d2b7abe0a5c6",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼성전자 28일까지 사라\"…연말 앞두고 개미들 '촉각' [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 14:30",
+   "url": "https://www.hankyung.com/article/2026122127806"
+  },
+  {
+   "id": "6284fd6ef398",
+   "cat": "증권",
+   "tags": [],
+   "title": "'요원한 미래 기술'의 반란…해킹 공포가 앞당긴 양자컴퓨팅 투자 열풍",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 14:30",
+   "url": "https://www.hankyung.com/article/202612212174i"
   },
   {
    "id": "a8eb5c18a445",
@@ -271,6 +729,30 @@
    "url": "https://www.etnews.com/20261221000279"
   },
   {
+   "id": "f56edeb92e0d",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…\"탈중국 공급망 구축\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 14:20",
+   "url": "https://www.hankyung.com/article/202612212883i"
+  },
+  {
+   "id": "c4100ec0384b",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"거래대금 줄어도 잘 버틴다\"…NH증권 목표가 '3만5000원'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 14:19",
+   "url": "https://www.hankyung.com/article/202612212768i"
+  },
+  {
    "id": "b6ca14e779e3",
    "cat": "공시",
    "tags": [
@@ -337,6 +819,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-21 14:13",
    "url": "https://www.hankyung.com/article/202612212843i"
+  },
+  {
+   "id": "91662492052f",
+   "cat": "증권",
+   "tags": [],
+   "title": "한국회계학회 동계학술대회 개최…AI 시대 재무보고의 미래 모색",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 14:11",
+   "url": "https://www.hankyung.com/article/2026122127737"
   },
   {
    "id": "348cf0b3c8dc",
@@ -541,6 +1033,16 @@
    "src": "전자신문",
    "date": "2026-12-21 13:54",
    "url": "https://www.etnews.com/20261221000255"
+  },
+  {
+   "id": "6b59eaaf41e7",
+   "cat": "국제",
+   "tags": [],
+   "title": "팬데믹 때 팔았던 항공주 다시 담는 버크셔…델타항공 지분 10% 돌파",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 13:54",
+   "url": "https://www.hankyung.com/article/202612212667i"
   },
   {
    "id": "75be2b93b6cb",
