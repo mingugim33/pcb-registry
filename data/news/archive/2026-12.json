@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 13402,
+ "count": 13409,
  "items": [
+  {
+   "id": "a4c06a950f03",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 무연탄 수입품에 100% 관세…한국산은 15% 상한 적용 - 조세일보",
+   "desc": "트럼프, 무연탄 수입품에 100% 관세…한국산은 15% 상한 적용 조세일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:12",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rNTcwUVhNRmJrcWo4TnpMbld2bllfaV9kV011alVDb3ZodUozempfdGtjZEp6UC1WdmRQRnpLV3JfMXVTLWRIRVUzWHJrVGM2a016UWJXNS1VSFFGSEZ6aU9xdjc4OVZtcVgxemE5WmtBTVZi?oc=5"
+  },
+  {
+   "id": "46147147a4f3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 중국 겨냥한 반도체 수출통제법 신속 통과 - 한겨레",
+   "desc": "미 의회, 중국 겨냥한 반도체 수출통제법 신속 통과 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:12",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkI3RDJmdnFEcWZwYmdUbVdjTmV5azN1V3U1cGc3b2w1eTlFQUhMYmJ6NDBPbEdSWE03TmZxbC12YVNHem9MQXNIN2ZjQWdNYUlTVDFGZHZkMmdETFQwcEhHamtUZERKSG1JZWhGREpaOHd1WGhKak5DWWxURHhmejF3?oc=5"
+  },
+  {
+   "id": "7dbb1c604157",
+   "cat": "경제",
+   "tags": [],
+   "title": "[밤 사이 해외 뉴스] 초보자가 몇 시간 만에…AI 해킹 91배 폭증",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 08:02",
+   "url": "https://www.hankyung.com/article/202612224209i"
+  },
+  {
+   "id": "82f84cc728c0",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘첨단 AI칩 중국 수출통제강화법’ 하원도 통과…트럼프 서명만 남아 - 채널A",
+   "desc": "‘첨단 AI칩 중국 수출통제강화법’ 하원도 통과…트럼프 서명만 남아 채널A",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:01",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qZERCMEFCSGQzNFVqWW9kODJXUFV2ODR5QnBtRGNfa3ZCc1B1cms5T0JLQ3Jmc0J4WGlEanRqNDd1WlZxWm03eExVY3l3aHp1VnpzVW1ZdzJBM1ZybmfSAWNBVV95cUxNV2dlSDdTTnBUbzItTzJuUXA3Q2hxU1N2UENJMkFnUXEzU3VGNmFsdFZKdGxGSjRHbTM2ZVVBZHAtSnp6dldmV1ktNDVsMjJKWEZodGdyYVdxaFllT2dPazBrTlk?oc=5"
+  },
   {
    "id": "c5b1f5a78ca4",
    "cat": "IT",
@@ -36,6 +82,18 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67189"
   },
   {
+   "id": "8cf76bd8f89c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 의회, 첨단 AI칩 수출통제 강화 법안 가결...트럼프 서명만 남아 - 오피니언뉴스",
+   "desc": "美 의회, 첨단 AI칩 수출통제 강화 법안 가결...트럼프 서명만 남아 오피니언뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 07:57",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XQ09KZXlWYUlaQ2xPbnBIV2QyUlZHWlFhVG11VWF1U1FrcFlFSU56NDNQd3pudHl3WW9PT0MwSVFTa0hCYmQtb3ZheWlxMjZpOFF3Q1hyUWU0cTlEQXMyY1hzeTF4ZzNndDJTczUyeUc?oc=5"
+  },
+  {
    "id": "04e73f056d3c",
    "cat": "업무",
    "tags": [
@@ -56,6 +114,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 07:55",
    "url": "https://zdnet.co.kr/view/?no=20261221224000"
+  },
+  {
+   "id": "237935a80364",
+   "cat": "경제",
+   "tags": [],
+   "title": "설에 '한우' 선물하려고 했는데…벌써부터 걱정되는 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 07:54",
+   "url": "https://www.hankyung.com/article/2026122241937"
+  },
+  {
+   "id": "dc050e3c2a26",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 상원 이어 하원도 331대0… 中 AI 고사시킬 초강력 기술 규제법 통과 - 조선일보",
+   "desc": "美 상원 이어 하원도 331대0… 中 AI 고사시킬 초강력 기술 규제법 통과 조선일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 07:54",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV0V6WDJJYjJoaXRCS0czdmg1alotWFBCV19wQlZpQkpjZmNOejF0ak80bjhiVFQxdkE0OXFlY2swU25yalVLN3RXZl93elRMNkFGbTNmSDRqdzdWU2h0Zld2OHFBaWI3em5lSWZxZkw1NklqQU91XzhKb1JoaFdHUTVTdU8wTDJG?oc=5"
   },
   {
    "id": "677fbcbfd491",
