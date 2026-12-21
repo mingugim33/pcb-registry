@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-21 13:15",
+ "updated": "2026-12-21 13:30",
  "count": 4000,
  "items": [
+  {
+   "id": "265e7c4fda5c",
+   "cat": "IT",
+   "tags": [],
+   "title": "콘진원, '2026 이스포츠 실태조사' 보고서 발간...산업·팬덤·지역 현황 집계",
+   "desc": "[지디넷코리아]문화체육관광부(장관 강유정)와 한국콘텐츠진흥원(원장 김윤지, 이하 콘진원)은 국내 이스포츠 산업의 현황과 소비 실태를 종합적으로 분석한 ‘2026 이스포츠 실태조사’ 보고서를 발간할 예정이라고 21일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:22",
+   "url": "https://zdnet.co.kr/view/?no=20261221132233"
+  },
+  {
+   "id": "dcbed8fd10dc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美상원, 반도체 수출통제법 통과…韓 영향도 주목 - 연합뉴스TV",
+   "desc": "美상원, 반도체 수출통제법 통과…韓 영향도 주목 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 13:19",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ia3B6RXdrcHlkU0FEck1TUFM2VGlFUW5QWjlqdzNKODVXQnhnV2drOUFzRGRCcEh5ZkplM3VqRUNKNVJ2ellHWHFvY010YjlMVDI0NXFJS1FrcEtMMFpGMF9kTjRtLU0?oc=5"
+  },
+  {
+   "id": "de37cd290887",
+   "cat": "IT",
+   "tags": [],
+   "title": "'붉은사막' 700만장 흥행…펄어비스, 수익원 다변화·자체 엔진 기술력 입증",
+   "desc": "[지디넷코리아]펄어비스가 오픈월드 액션 어드벤처 '붉은사막'으로 글로벌 누적 판매량 700만장을 달성하며 수익원 다변화에 성공했다. 오랜 기간 주력 수익원이던 '검은사막'에 이어 글로벌 흥행 지식재산권(IP)을 확보…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:13",
+   "url": "https://zdnet.co.kr/view/?no=20261221111008"
+  },
+  {
+   "id": "1667794a0129",
+   "cat": "국제",
+   "tags": [],
+   "title": "미 공화당, 엔비디아 중국 우회 공급 책임론 확산 - 스페셜경제",
+   "desc": "미 공화당, 엔비디아 중국 우회 공급 책임론 확산 스페셜경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 13:12",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDckliT3BPRTJaMWxqN2Zvbm5ETEZSLV9RVVNpR0V6dkVoWVEyY1dHVU10bE5MMWxuTUpIU0ZMcDFJRTFiYV84OFNJSGMxaGd2NG9VUFBhSmkwdHQyNDd4TzhqU3lRamY2Q0FtWA?oc=5"
+  },
   {
    "id": "b2092ba4e4d9",
    "cat": "공시",
@@ -506,7 +548,7 @@
    "id": "ab35e673b616",
    "cat": "IT",
    "tags": [],
-   "title": "[AI 리더스] 직원 뽑듯 AI도 채용한다…달라지는 회사 조직도",
+   "title": "[AI 리더스] 송호철 \"직원 뽑듯 AI도 채용…조직도가 달라진다\"",
    "desc": "[지디넷코리아]회사에 인사 담당자가 필요하다. 채용 메뉴를 열고 업무에 적합한 인재를 골랐다. 이름을 짓고 사내 이메일 주소를 발급한 뒤 인사팀에 배치했다. 새로 입사한 직원은 다름 아닌 인공지능(AI)이다.최근 지…",
    "src": "ZDNet Korea",
    "date": "2026-12-21 11:05",
@@ -2945,6 +2987,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 07:26",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cnM0WTlpWnBMQWExUE16VEx5RVdhQUM3Tk05bERfeVJVZEM4Q1ZsVGhOR2F3M1VqaUgzaDJEcHU5U1NkSFVGX0Q1OGVUdw?oc=5"
+  },
+  {
+   "id": "b2eecd3b32ef",
+   "cat": "국제",
+   "tags": [],
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "desc": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 07:26",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd0hTR2ZZaUdfZXU0OTVVd19vZUpleWs0SXY5Z01FRzhHMWZvQm8wX0ttR3BxeFRwNVR4NlFoTEIxM01JdDlkSEJnNEU0QUVJRFdjM0JaUW10eEVTZXZfRG9aX29wc3dsR2JMVGpmSXA5STRoLUpVQ3c2Ykp4c1UwVmd6WFlydi1PZnJHWE9SaGJNZW5iQUZScHBpMDJiWWVPcE1yTg?oc=5"
   },
   {
    "id": "40a2866feac6",
@@ -42618,60 +42670,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 11:03",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vZDlrTk96TTM3U21WSUlIQWQ1OUg1SEE2dHBNUHpUX09kUUExaDJIM1V4MGNpQlZGUEZ0WjNkZFlDZWI4MW5lZ0w0dk5zZWxTaHp5RFlaZHFhRlNS?oc=5"
-  },
-  {
-   "id": "1dbb034bd121",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한화시스템 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-15 11:03",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215800298"
-  },
-  {
-   "id": "43c576a22a88",
-   "cat": "IT",
-   "tags": [],
-   "title": "국가유산청, '역사·국가유산 왜곡 대응 전담팀' 출범",
-   "desc": "[지디넷코리아]국가유산청이 주변국의 한국 문화 관련 유산 지정·등재 동향을 살피고 인공지능(AI) 서비스에서 나타나는 한국 역사와 국가유산 왜곡에 대응할 전담팀을 꾸렸다.국가유산청은 역사·국가유산 왜곡 대응 전담팀(…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:02",
-   "url": "https://zdnet.co.kr/view/?no=20261215110247"
-  },
-  {
-   "id": "6e4a80dbace5",
-   "cat": "IT",
-   "tags": [],
-   "title": "말로 물으면 AI가 바로 답한다…액션파워, ‘이음큐브’에 실시간 음성인식 탑재",
-   "desc": "[지디넷코리아]액션파워가 과학기술정보통신부의 '모두의 AI' 프로젝트에서 KT 컨소시엄의 대국민 AI 서비스 '이음큐브'에 실시간 음성인식 기능을 구축했다. 국민이 별도 텍스트 입력 없이 음성으로 AI를 활용할 수…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:01",
-   "url": "https://zdnet.co.kr/view/?no=20261215110103"
-  },
-  {
-   "id": "c825aa2300d2",
-   "cat": "사회",
-   "tags": [],
-   "title": "배달기사 호소에도 \"출입 불가\"…초소까지 세운 청담동 아파트",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 11:01",
-   "url": "https://www.hankyung.com/article/2026121505517"
-  },
-  {
-   "id": "106bd64f95be",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"첨단 반도체 중국 수출 통제 매우 어려워\"...판매 허용에 무게 - YTN 사이언스",
-   "desc": "트럼프 \"첨단 반도체 중국 수출 통제 매우 어려워\"...판매 허용에 무게 YTN 사이언스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 11:01",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbExCWWwwVy0xbEo0NExBUnBKSDdUR0JidDlqdEFqTHdqcVpJNHpmc0xTMFFKTnZIZHFuZWRwUU14YmNIR05aZ0l1Q1BmZmFyMEg1eXJYZHZISTREWVBGcW9xSmR1T2FnOWlPbkFIdEp1UmJNdEIwaTVWXzZhZkVzNV9YMDZEejhSREVwdg?oc=5"
   }
  ]
 }
