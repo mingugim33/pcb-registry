@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 13417,
+ "count": 13426,
  "items": [
+  {
+   "id": "c0ccb9c16626",
+   "cat": "IT",
+   "tags": [],
+   "title": "노태문 \"평소는 배경처럼, 필요할 때 도움주는 AI 돼야\"",
+   "desc": "[지디넷코리아]노태문 삼성전자 디바이스경험(DX)부문장 대표이사 사장이 에이전틱 인공지능(AI)이 평소에는 배경처럼 스며들어 있다가 필요한 순간에 도움을 줘야 한다고 밝혔다. 신뢰와 투명성, 선택권을 강조했다. 다음…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 08:28",
+   "url": "https://zdnet.co.kr/view/?no=20261222080644"
+  },
   {
    "id": "c3aad6ece14c",
    "cat": "업무",
@@ -11,6 +21,16 @@
    "src": "디일렉",
    "date": "2026-12-22 08:21",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67171"
+  },
+  {
+   "id": "a49a91520219",
+   "cat": "사회",
+   "tags": [],
+   "title": "'딸 특혜 논란' 이지혜, 리센느와 연말 특별 무대 안 선다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 08:21",
+   "url": "https://www.hankyung.com/article/202612224221H"
   },
   {
    "id": "faf9afcc6e6e",
@@ -23,6 +43,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 08:18",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3RUVpSjFDdHhJbnZaTEZJTDdud0RKX3FDVnY4eENha1BYYnJSV3U5d05QVUhpdEJOcTIzdXdwTFV0MHJhdWhsVmllcF9zbWQ1MTZZRmZhbzk2TDRwUXFENFJnQ2ZiRDFIRFdtdHRia2Vkb2PSAWZBVV95cUxPSXJHVzBHOGREUVlLbTAyY3gyRUQwWlJtT1BwWGZ3cGxMa2w4Y01WYXR1QlBMR1pZM3RGVGlrX0lkVlpzbC1OcF84OHpPZFR5TGJvRzZHV1RVdmZXNDZ0ak9reGlrWGc?oc=5"
+  },
+  {
+   "id": "dfcb93a19564",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[오늘의 투자전략] 코스피 소폭 하락 출발할 전망⋯美 수출통제법 여파 - 이투데이",
+   "desc": "[오늘의 투자전략] 코스피 소폭 하락 출발할 전망⋯美 수출통제법 여파 이투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:17",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xVmRRYl9YSG9KNG5od09PTGNHLVZNMFhvTldVQVpleWtvZ2N4d2o2cFp3THpzU0htak1VMktnYUdWdEZHdGM2b010WTdYeU9jc1dQNg?oc=5"
   },
   {
    "id": "6ff7ae0ffdbe",
@@ -85,6 +117,42 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 08:12",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcllBWDUyVDc3dUtxTHlwZnRKZlBFQ1NSblZMVlk4Z0ZSRkdlUWE2R3pBS0FveE9vcHZSM2dQMC0zQUdtdThpUFlTbWJYWGN1Qk9zV1ZwMHhoclZWVzhad2NGc1VXMlNYM3dSZlN5V0R1YTBkaUNqSlFHRkNLT1lHSUlLcnotcWN3dTN5TXlIVG82eDhiTEh6ZDN5aC1DZ9IBsgFBVV95cUxOczdQRjZuaFd6QXZ5OHNfMURqRWo3VXREdThSMjNqdzFQUExUaEpQRWM1RF9wdHFIM3NBMWZUaTF4YjVGNml3aVJmTFFSMDNQa0k0OEJiUGVESXRFZHJjdUpaSlZhekd6cG5MYXdUWS1abXBFb1p6a19RYnVvdkVCdnA0WWZNMXNoRzZ6U0t5RWEweWtETlJITHpvbWx1dGN1dzBNMVIzVUdPaElNWjhHcHJn?oc=5"
+  },
+  {
+   "id": "75b0a554af9e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 무연탄 수입품에 100% 관세…한국산은 15% 상한 적용 - 조세일보",
+   "desc": "트럼프, 무연탄 수입품에 100% 관세…한국산은 15% 상한 적용 조세일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:12",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhUHJkRUY1WVZURlpvQ0hhMUdmaWdEYnhYR3NRQS13THQxaEpuNEtKQUN6OG82YjNYdENtczdzTEMxcjduc3hDNEFIRkk3T1Q3ZmIyNHRJX1dSanZxM3Y5a0Q0dExxUG5CMHdmR2ZQNA?oc=5"
+  },
+  {
+   "id": "b37272bcea26",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 수입 무연탄에 100% 관세…한국엔 '15% 상한' 유지(종합) - 연합뉴스",
+   "desc": "트럼프, 수입 무연탄에 100% 관세…한국엔 '15% 상한' 유지(종합) 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:12",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TakNsOUt3aGQxMXpoMmM2bmZYMzFXOUxuTVJZNVZNNllKcGxMaVVGZkNneEJ0UGx3cEowQVVJaVZGUFVYTklZQTZfNUpYd0RRS0Z3MGs3czhvSU3SAWBBVV95cUxPaDNEWGVsX0Y5MU5yckNjTXp6YUd5YTJUR3JTSi1qQ2N5MTJ3UG1Ob1E0YkF5Sm5BZmgzZlNGREEwQW1hX1hLM0p1ZWJnNm1qOXJxQ1RYUzFlRE9FQUlZbzk?oc=5"
+  },
+  {
+   "id": "8b890199d378",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 중국 AI 반도체 접근 더 죈다…수출통제 법안 가결 - 한국NGO신문",
+   "desc": "미 의회, 중국 AI 반도체 접근 더 죈다…수출통제 법안 가결 한국NGO신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:11",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxQXJaUlRLcmNKR2ZZVHdWT3BYQlhJTWJnX2hfRVlBYjBRaGt6LVZQamdpdkxVN2kzY01fQnNCc2FvRzdVLUkzSHo3dk53djlod2NpWFdiNkdVTFlOU1R2X2JTQlBfUl9v?oc=5"
   },
   {
    "id": "7dbb1c604157",
@@ -979,6 +1047,18 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCQlFvVm9FTjg0aDhoQkFMTXlETjRfY0JQQi00NnppaFZKWHZONmpCT21YUUJSWnVaNWpEYnFoRThlSmg4ZVJHSkp5U3JwSHl4VXFPTlY3N0hMTFVxaE5USThQTGpDVzVWOW9GWllaVzZYN1dLTDlr?oc=5"
   },
   {
+   "id": "fa8d96795d6a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 하원, 포괄적인 반도체 수출 통제 법안 표결 예정 - TradingView",
+   "desc": "미국 하원, 포괄적인 반도체 수출 통제 법안 표결 예정 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 01:24",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41TWxXbGNTZ1B2WElIUzRhSUh1OEFyZ09hX2Ewci1hNWhjdVRfSmgzaGQyTTZXZUd2NFh3X1lXdFR5WUFiNjRqMlZnYXVQSGVsdUJSWGg2bk1PeVoyNzVua19RdEQ2MWZSODhJRTZ4LUx3N3ZJbnBr?oc=5"
+  },
+  {
    "id": "0e392ba45e13",
    "cat": "경제",
    "tags": [
@@ -1077,6 +1157,16 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmc5ejZERksyaGVLdWtvMkQxb1NnSjBjSFJ1cEp4WGs3cEp2eDZURXFvV09XbUNMaHdSQ19GYWZxbG9oS3FmVnRMY0NwZ0NaU3BTMFJOOUVlMWFlLTItZzMzUlZYbC1rRFVPS0ZyZFpFOV9odGpqalVyWFcyV2hLUHZCZk00bGs0?oc=5"
   },
   {
+   "id": "96ddc5c84f8d",
+   "cat": "국제",
+   "tags": [],
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "desc": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 00:37",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41bTBaRDVMeC04QkF4VS0wZlJvYUxYOGRtSXhJS3BXZ1EwNm5Rdi1Ydm1pTTRkR2RXbllBbkp4ZFhvbG9JOXFyaGVMWVg0NEt5MnJCQkw5N0ZHbDluaVVvakpkX2xpeEF2cXk0RUI5NDgzSF8zZGZ3WA?oc=5"
+  },
+  {
    "id": "57dbffb51123",
    "cat": "업무",
    "tags": [
@@ -1121,6 +1211,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 00:18",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUlVYUh5WjFtU0RQdzg5Z0RvaS14OUpGcVpkUDBYeDFJdHlGOTZrX3liUm12QnNGQnB1ZVJiX2tZNHRDRk1UNm5RQlhYZ2dDZjdmNVZVNFAyTUlQOW5yZENJdFZBYkE3Yjc1OV91RDBVOWt1ZmlCMVprN2FObzJfY2NNbmVULWlHV2ZmcExDdWt1a2EzTWZKYQ?oc=5"
+  },
+  {
+   "id": "d5d0d864c3b8",
+   "cat": "국제",
+   "tags": [],
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
+   "desc": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 00:16",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVVViWllYWE5PR0ppakxBaF83Z1FWbWJIN2p2OEl1c21oTUd4a0N0b0FsUmtDS0M5UFoyYzhqWUJqVzJxdENiblJoTWJkbEx4cVJ4OVMzVTJWV2lYV0paRk1JTlpTWWhoVnRQZjVsS3RseXpGT2NJQmxXd21UOEtkNnQ5bXp0TGRpS3pKbHlFczZEVHNINnhOUDZtT3UyV1lPR1RNaQ?oc=5"
   },
   {
    "id": "45f98fc99171",
