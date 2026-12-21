@@ -1,7 +1,81 @@
 {
  "month": "2026-12",
- "count": 12783,
+ "count": 12801,
  "items": [
+  {
+   "id": "10a4b9c6ca74",
+   "cat": "IT",
+   "tags": [],
+   "title": "김현우 씨메스로보틱스 CTO, 과기정통부 장관 표창 수상",
+   "desc": "[지디넷코리아]씨메스로보틱스는 김현우 최고기술책임자(CTO)가 '피지컬 인공지능(AI) 발전 유공자 포상'에서 핵심기술 개발 분야 부총리 겸 과학기술정보통신부 장관 표창을 받았다고 21일 밝혔다.시상식은 이날 서울…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:57",
+   "url": "https://zdnet.co.kr/view/?no=20261221145719"
+  },
+  {
+   "id": "9c3bcb970846",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "플리토 AI 통번역 앱 '보글', 누적 가입자 12만 명 돌파",
+   "desc": "[지디넷코리아]플리토 인공지능(AI) 통번역 앱 '보글'이 숏폼 콘텐츠와 외국인 관광객 체험 행사 등을 통해 이용자 확보에 나서며 누적 가입자 12만 명을 돌파했다.플리토는 생성형 AI 콘텐츠 제작과 크리에이터 협업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:55",
+   "url": "https://zdnet.co.kr/view/?no=20261221145452"
+  },
+  {
+   "id": "bf44d74c47b1",
+   "cat": "업무",
+   "tags": [],
+   "title": "[영상] 모토로라 첫 와이드 폴더블폰 '레이저 플렉스 27' 실물 유출",
+   "desc": "[지디넷코리아]모토로라가 내년 1월 열리는 세계 최대 IT·가전 전시회 CES 2027에서 공개할 예정인 첫 와이드 폴더블폰 ‘레이저 플렉스 27’의 실물 이미지가 유출됐다.IT매체 안드로이드오쏘리티 등 외신은 20…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:53",
+   "url": "https://zdnet.co.kr/view/?no=20261221142019"
+  },
+  {
+   "id": "8c4f7b588ec0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 상원, AI 반도체 수출 통제 강화 법안 통과···“반도체 칩에 GPS 부착, 동맹국도 규제 적용” - 경향신문",
+   "desc": "미 상원, AI 반도체 수출 통제 강화 법안 통과···“반도체 칩에 GPS 부착, 동맹국도 규제 적용” 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 14:50",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BemRPYTl0SkVtU1NfVDBVX2JhMTM4ZklsN3lvT25veXRWRzhJVmFCUFI4Z0ZqQS1EbERxMTVRRlMtYmFka0EtX1hrQ2FSWnhmU1lsSGU4ZUNrd9IBX0FVX3lxTE5GaXZuZk95eUp2WWQ4aEhvLVVmNkpXYXBlaUstQVNpUjEzemxkV0dVM2FPZDlFQWFya3FkQjJaenhMTDFURXJERG5INm9JYjFBVXNuWk96S0ZpczVPZjE0?oc=5"
+  },
+  {
+   "id": "b984918aa34b",
+   "cat": "IT",
+   "tags": [],
+   "title": "디노도, AWS 금융 서비스 기술 컴피턴시 획득…금융권 AI 사업 강화",
+   "desc": "[지디넷코리아]디노도가 금융 서비스 분야 데이터 관리 기술과 고객 지원 역량을 인정받으며 금융권 인공지능(AI) 시장 공략에 속도를 낸다.디노도는 아마존웹서비스(AWS)의 'AWS 금융 서비스 기술 컴피턴시'를 획득…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:49",
+   "url": "https://zdnet.co.kr/view/?no=20261221144907"
+  },
+  {
+   "id": "037ffe8038f5",
+   "cat": "IT",
+   "tags": [],
+   "title": "인기 게임 '연운', 엔씨패밀리존에서 즐긴다",
+   "desc": "[지디넷코리아]엔씨(공동대표 김택진, 박병무)는 전국 PC방 가맹점 ‘엔씨패밀리존(NCFZ)’에서 ‘연운’ PC방 서비스를 시작한다고 21일 밝혔다.연운은 넷이즈 산하 에버스톤 스튜디오(Everstone Studio…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:48",
+   "url": "https://zdnet.co.kr/view/?no=20261221143408"
+  },
+  {
+   "id": "91684e09e451",
+   "cat": "업무",
+   "tags": [],
+   "title": "세일즈포스, 국내 AI 데이터 분석·앱 개발 인재 키운다",
+   "desc": "[지디넷코리아]세일즈포스가 한양대와 함께 인공지능(AI)으로 데이터를 분석하고 업무에 활용할 애플리케이션을 개발하는 청년 해커톤을 개최했다.세일즈포스는 지난 17일부터 양일간 서울 세일즈포스 코리아 사무실에서 '데이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:47",
+   "url": "https://zdnet.co.kr/view/?no=20261221144647"
+  },
   {
    "id": "81028505a4c2",
    "cat": "업무",
@@ -13,6 +87,28 @@
    "src": "디일렉",
    "date": "2026-12-21 14:44",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67119"
+  },
+  {
+   "id": "3eb9d3a89c09",
+   "cat": "IT",
+   "tags": [],
+   "title": "미닉스, 네이버 '넾다세일' 우수브랜드 선정…3100대 판매",
+   "desc": "[지디넷코리아]앳홈의 가전 브랜드 미닉스(Minix)가 네이버플러스 스토어 쇼핑행사인 하반기 '넾다세일'에서 우수 브랜드로 선정됐다. 행사기간 거래액이 직전 대비 2배 이상 늘며 가전 부문 상위 브랜드에 이름을 올렸…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:44",
+   "url": "https://zdnet.co.kr/view/?no=20261221100219"
+  },
+  {
+   "id": "2ce48976ce06",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 中HBM 굴기 막는다…TC본더에 하이브리드 본더까지 수출통제 추진 - 디일렉",
+   "desc": "美, 中HBM 굴기 막는다…TC본더에 하이브리드 본더까지 수출통제 추진 디일렉",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92UDY0UlhDdVpaMnpEVDkwVUt4TW9BMko0d3MwZkdLOV9MN04xaEN1YUFhaUNHRjMtdlNvOU8xWFNIa0FQcFdHeDdva1RlZHYyZ0dYT19YMG12M0xuOElGSnlDZl8xdw?oc=5"
   },
   {
    "id": "73dd0b20db15",
@@ -27,6 +123,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000135"
   },
   {
+   "id": "4d5fd1be0db1",
+   "cat": "업무",
+   "tags": [],
+   "title": "中 반도체 옥죄는 美 의회…삼전닉스에 불똥 튀나 [이슈+] - 에너지경제신문",
+   "desc": "中 반도체 옥죄는 美 의회…삼전닉스에 불똥 튀나 [이슈+] 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 14:43",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nODlmTFROV3lfWERndlFsdlJxV1RBUGNXc2NnUmVPdGZUR185UGdScjRuY05lVVdKZlNrNEVnM3RGRWxQdFE3UFhpMGRzeHJ0MHFzNFM4cmVvLTRuZHZ3UE5Sbw?oc=5"
+  },
+  {
+   "id": "d3a097569562",
+   "cat": "IT",
+   "tags": [],
+   "title": "지미션, 한국알파시스템·에스엘글로벌과 맞손…AI 사업 확대",
+   "desc": "[지디넷코리아]지미션이 한국알파시스템, 에스엘글로벌과 협력해 인공지능(AI)·빅데이터 사업 확대에 박차를 가한다. 각 사 AI 기술과 산업 현장 경험, 국내외 영업 네트워크를 결합해 공공·산업 분야 신규 사업 기회를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:42",
+   "url": "https://zdnet.co.kr/view/?no=20261221144156"
+  },
+  {
    "id": "22a5e48aa851",
    "cat": "업무",
    "tags": [
@@ -37,6 +153,56 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 14:41",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMcEozMG1HUFM2WWh4NWZSRVBHR1NtMGQ4dVJfbEIzaXM3bHdLT3dKMWYzYkhIYW1ZU1lvVUNhOXhPYzVCMDdnRnlCUmJBZDNoN3NRdW0zSUZMUC16RnlQajZSVWg2ZTVlR0E?oc=5"
+  },
+  {
+   "id": "00bc0f4a7bac",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성·SK, 메모리 고점론 '정면돌파'…설비투자·R&D 속도전",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:38",
+   "url": "https://zdnet.co.kr/view/?no=20261215175353"
+  },
+  {
+   "id": "dd5092548192",
+   "cat": "IT",
+   "tags": [],
+   "title": "다쏘시스템-한화오션, 조선 특화 AI 공동 개발 추진",
+   "desc": "[지디넷코리아]다쏘시스템과 한화오션이 선박 설계부터 생산까지 축적된 데이터를 활용해 조선 산업에 특화된 인공지능(AI)을 공동 개발한다.양사는 부산 동구 다쏘시스템 부산 테크노센터에서 조선 산업의 AI 전환(AX)을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:37",
+   "url": "https://zdnet.co.kr/view/?no=20261221143653"
+  },
+  {
+   "id": "828ef243ae6f",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"삼성전자, 내년 HBM 시장점유율 40%로 1위\"",
+   "desc": "[지디넷코리아]삼성전자가 새해 고대역폭메모리(HBM) 시장에서 SK하이닉스를 제치고 1위를 차지할 것이라고 시장조사업체 카운터포인트리서치가 21일 전망했다. 새해 업체별 HBM 시장 점유율 예상치는 ▲삼성전자 40%…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:37",
+   "url": "https://zdnet.co.kr/view/?no=20261221135750"
+  },
+  {
+   "id": "0cbb382ba8a4",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI가 AI에 일 시킨다…에이전트 패권전쟁 본격화",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:34",
+   "url": "https://zdnet.co.kr/view/?no=20261218110403"
+  },
+  {
+   "id": "879dc8031ec9",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨뮤지엄, 연말 맞아 '크리스마스 N 넥슨뮤지엄' 이벤트 실시",
+   "desc": "[지디넷코리아]넥슨뮤지엄(관장 박두산)은 크리스마스를 맞아 시즌 이벤트 ‘크리스마스 N 넥슨뮤지엄’을 실시한다고 21일 밝혔다.넥슨뮤지엄은 연말 제주를 찾는 여행객과 지역 관람객을 대상으로 날씨 걱정 없이 즐길 수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:31",
+   "url": "https://zdnet.co.kr/view/?no=20261221143114"
   },
   {
    "id": "a8eb5c18a445",
@@ -1875,6 +2041,18 @@
    "url": "https://www.etnews.com/20261221000141"
   },
   {
+   "id": "0aeb1f3d093e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "상원서 중국의 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 - Radio Seoul",
+   "desc": "상원서 중국의 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 Radio Seoul",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 10:26",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WZUlOZVl1MzE2d0hRMWt1WlY1ZU1yWHhycmJzTGxrZF81bDIxMm9jY1FTWm1aSVNxR2NaVHQybEZpN0JnSWQ1TWhlU3B5ZERabThzRHhOTzEwZw?oc=5"
+  },
+  {
    "id": "17a0ae50f563",
    "cat": "IT",
    "tags": [],
@@ -3449,6 +3627,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 08:28",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Zb1lUcnZFM3R4eEFNRTdlWU03TEFBcmx6dkZGZEt3X2xZQzRaa2JTakR4RWxkVG5jdVF3VmlJSGJyN0ZHSXdCVnZBOFYxbVBQY2Z2RFFnQmIwTmtRVUM2SGlMTDkxdkd1Yld30gFvQVVfeXFMTWNMRWk4bGw1QWlnZ2pNZGJ2U0RvWXdaSE9OX0RhX184YU1oN09nY1g1aUNmZTBPV0NpRWtJQk5XRWZ4cWtMMGI5TnpzR3JMLTI1MDRDOG1BZEFXa1JxWmVfWk5rNEcteVJRZ210ZDJZ?oc=5"
+  },
+  {
+   "id": "822852baba1e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 상원, 대중국 AI 반도체 수출통제법 만장일치 통과… '칩 위치검증·동맹 장비공조' 명문화 - https://www.newscenterkorea.com/",
+   "desc": "미국 상원, 대중국 AI 반도체 수출통제법 만장일치 통과… '칩 위치검증·동맹 장비공조' 명문화 https://www.newscenterkorea.com/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 08:26",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03eFpzMkRLZVBxWnV0V2JuU2FkRXJpT2hrUlVyTVhGOVBTQU1HcjIyeU4ybXNhRHFteFcxa002d1BJcUptcWtoOHI0X0xySlRvODJLb2N6dnlhTUpsWGNsZlBSU0hNdXNSTFctUFY5TmF2UQ?oc=5"
   },
   {
    "id": "ba141217a94c",
