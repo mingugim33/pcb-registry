@@ -1,7 +1,63 @@
 {
  "month": "2026-12",
- "count": 13357,
+ "count": 13366,
  "items": [
+  {
+   "id": "b21def6b73b6",
+   "cat": "사회",
+   "tags": [],
+   "title": "중대·부산대·연대 曺탄핵소추 규탄결의 채택…서울대 등 오늘 학생총회",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 07:08",
+   "url": "https://www.hankyung.com/article/2026122241487"
+  },
+  {
+   "id": "efe71b06fc92",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 하원, 반도체 수출통제법 가결…트럼프 승인 절차만 남아 - 뉴스핌",
+   "desc": "美 하원, 반도체 수출통제법 가결…트럼프 승인 절차만 남아 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 07:01",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEX2h6b3M1WGtmY3Y3YlR6UXBDd05wOFpnNXVLbjZCOGE5NWtzWWw4UzRZR01ueUpGUDBDeHc0UzN4bXJHZXRHbGJCVk8zazRkMFlpWUpDaDZ1ZXhL?oc=5"
+  },
+  {
+   "id": "72b0e5a638b5",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "이재용이 선택한 제네시스 야심작…'회장님 자리' 앉아봤다 [신차털기]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 07:00",
+   "url": "https://www.hankyung.com/article/202612213262g"
+  },
+  {
+   "id": "ce29b098fc42",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 무연탄 수입에 100% 관세…한국엔 15% 상한 유지 - 연합뉴스 한민족센터",
+   "desc": "트럼프, 무연탄 수입에 100% 관세…한국엔 15% 상한 유지 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 06:57",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1idjdDanhLWHNucEJZUFAtcTBvUnFLelVYMUJKOWtDOERPal9yMHg4akQ2QzFmSGtKZEhvMTl0QVF1c0Jwb2o4Z2x5RkN2bzRrUFFaMVQxWEJCODdhbTVyZkVUVzZTRWljZk82UWl4OFkzQ181?oc=5"
+  },
+  {
+   "id": "8bf889620f39",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 확산에 달라진 고용시장…글로벌기업 기술직 신규채용 29% 감소",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 06:47",
+   "url": "https://www.hankyung.com/article/2026122241147"
+  },
   {
    "id": "0066cf585bfa",
    "cat": "업무",
@@ -15,6 +71,36 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sbWJ0cnRvR3YxelAyZ3pZQy1tMzJCa3FNMlM1am1YNkpKdTdUemxGcTQyVk5IVi12YVRqUF9XOUIxODkzZ0p4LVJuNXUtZWZCX2Zwa19ycDJaMnJNaDFKOGpwQktZeDdxcGJFbi1sZlVTcE10?oc=5"
   },
   {
+   "id": "526c619b8fb4",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 06:30",
+   "url": "https://www.hankyung.com/article/2026120995596"
+  },
+  {
+   "id": "7b527f69ee23",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전닉스 이익 전망 꺾였지만…\"주가에 이미 반영됐다\" [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 06:30",
+   "url": "https://www.hankyung.com/article/2026122133956"
+  },
+  {
+   "id": "edf7c9d52665",
+   "cat": "증권",
+   "tags": [],
+   "title": "20년 중 17번 코스피 이겼다…코스닥 '28일' 주목하는 이유 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 06:30",
+   "url": "https://www.hankyung.com/article/2026122132326"
+  },
+  {
    "id": "079efc13c8b4",
    "cat": "국제",
    "tags": [
@@ -25,6 +111,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 06:29",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOOHRVTUJZQThoc3g4RnRUVE8tSUhLM04yNzJ6UmZaVmNnLWI2TU9HclNtWUNtb2MtTnBPblhqdnpJNDFhS3lvN185QWhMaUpkeDVDUnNjcW5JT0l1dGVDT1ZvZWZPQmw00gFuQVVfeXFMT3FjeUhPa3ZPREZRcGNrRVdidEpqYm5yZTFSbWQyNVM4NXpydGlLMlFPd05GN25ZQkg4eFcxeWY5ZFhzeVdIXzdTaU8tN0gwMEQxdk5zUUxvR0E4OUVtQ3BBb2ZhXzBIMXgwbFUzZGc?oc=5"
+  },
+  {
+   "id": "96f9d8c460e3",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 연세대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 06:23",
+   "url": "https://www.hankyung.com/article/2026122241097"
   },
   {
    "id": "4ae578fd14d2",
