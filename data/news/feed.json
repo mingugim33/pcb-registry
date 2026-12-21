@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-21 14:15",
+ "updated": "2026-12-21 14:23",
  "count": 4000,
  "items": [
+  {
+   "id": "b6ca14e779e3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HD현대 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 14:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800328"
+  },
+  {
+   "id": "e35856c7a390",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼호개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 14:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800317"
+  },
   {
    "id": "36bd3d6a737f",
    "cat": "공시",
@@ -3363,6 +3387,18 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67104"
   },
   {
+   "id": "f03c8b399254",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, 중국향 AI 칩 수출통제법 만장일치 통과…스페이스X 스타십 발사 연기 (12/21) - 네이버 프리미엄콘텐츠",
+   "desc": "美 상원, 중국향 AI 칩 수출통제법 만장일치 통과…스페이스X 스타십 발사 연기 (12/21) 네이버 프리미엄콘텐츠",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 08:07",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVEtncEF2amt3Tm1sNFhFMjh4VmpJNHh6THUtRjNqTTI2ZTlaVVdNdVFyTS1yei0zVkI1T2FtYkZ5ZDRKVWtfZjZZNWwxNV9MNmdWQlBIVENzLVQ1RXdLUWVHNkMtUjliUkNranBFazBtWUlrR2tOYzM5VHNPOUZHajR6eTd3SG8?oc=5"
+  },
+  {
    "id": "0ca2378fa143",
    "cat": "경제",
    "tags": [],
@@ -3733,6 +3769,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 06:17",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyWEZ2UlFZRkFhX25yM0tJajg5V1FSakVSZHo2N2lDeHh1V2x5TWFFeHpzNWd1dUY4MkhxaE9DMkFwUVNZdDFCcTZ5S1dIQzNNME5PNjJQVl9GRU9wRjNDNktGSQ?oc=5"
+  },
+  {
+   "id": "b5350061d745",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중 반도체·제조장비 수출통제 법안 美 상원 통과…“삼전닉스에도 영향” - www.dt.co.kr",
+   "desc": "대중 반도체·제조장비 수출통제 법안 美 상원 통과…“삼전닉스에도 영향” www.dt.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 06:11",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MZ1k1Vm5na2JILXJzRmpNVm1rLU9TYkc3UURuMDlaeElrSUdLR0FCVzFFWG1kME4xLWNRRW96c19TUGJIOGVvWExqeGU2QQ?oc=5"
   },
   {
    "id": "0bad60d0f9f6",
@@ -42632,46 +42680,6 @@
    "src": "전자신문",
    "date": "2026-12-15 12:00",
    "url": "https://www.etnews.com/20261215000133"
-  },
-  {
-   "id": "0e22821094c4",
-   "cat": "일반",
-   "tags": [],
-   "title": "KIST, 광자 양자컴퓨터 상용화 기반 마련했다...국산 '광양자칩' 개발",
-   "desc": "한국과학기술연구원(KIST·원장 오상록)이 '양자 기반 양자컴퓨터' 상용화의 기술 기반을 마련했다. 국내 기술로 양자정보 생성·연산에 필요한 광양자칩을 개발했다. 아울러 칩 내부에서 직접 생성한 빛으로 분자 에너지까…",
-   "src": "전자신문",
-   "date": "2026-12-15 12:00",
-   "url": "https://www.etnews.com/20261215000030"
-  },
-  {
-   "id": "5e620fc42c61",
-   "cat": "IT",
-   "tags": [],
-   "title": "두 개발자가 만든 서울 배경 좀비 슈팅…이펙트웨이브의 신작 이야기",
-   "desc": "[지디넷코리아]두 명의 개발자가 설립한 이펙트웨이브는 지난달 서울을 배경으로 한 신작 '좀비 서바이버: 서울(Zombie Survivor: Seoul)'을 출시했다.이 게임은 인사동과 탑골공원, 세운상가 등 서울의…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 12:00",
-   "url": "https://zdnet.co.kr/view/?no=20261215112638"
-  },
-  {
-   "id": "4becd1ba39a7",
-   "cat": "IT",
-   "tags": [],
-   "title": "숙련자 머릿속 지식을 AI로…SKAI가 그리는 미래 공장",
-   "desc": "[지디넷코리아]스카이월드와이드(SKAI)가 국산 그래프 데이터베이스(DB) 원천기술을 활용해 제조 현장의 인공지능(AI) 운영비 절감과 데이터 자산화에 나선다. 개별 생산라인과 숙련자에게 흩어진 제조 노하우를 AI가…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 12:00",
-   "url": "https://zdnet.co.kr/view/?no=20261215113620"
-  },
-  {
-   "id": "e226d11d7a17",
-   "cat": "증권",
-   "tags": [],
-   "title": "DB생명·삼성카드 등 소비자보호 '양호'…토스증권 등 9개사 '미흡'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-15 12:00",
-   "url": "https://www.hankyung.com/article/2026121506836"
   }
  ]
 }
