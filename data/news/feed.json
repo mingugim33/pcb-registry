@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-21 14:23",
+ "updated": "2026-12-21 14:30",
  "count": 4000,
  "items": [
+  {
+   "id": "a8eb5c18a445",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)파로스아이바이오 - 투자판단관련주요경영사항(임상시험계획변경승인) (BRAF, KRAS 또는 NRAS 돌연변이를 가진 진행성 고형암 환자를 대상으로 PHI501의 안전성, 내약성, 약동/약력학 및 예비 임상 활성을 평가하기 위한 제1상 임상시험계획(IND) 변경승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 14:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900333"
+  },
+  {
+   "id": "d1f965613075",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제테마 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 14:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000106"
+  },
+  {
+   "id": "d02c51436a03",
+   "cat": "IT",
+   "tags": [],
+   "title": "제약사 사전 평가부터 투자 파이프라인 선별까지…아이디바인, 보스턴 후속 PoC 추진",
+   "desc": "[지디넷코리아]아이디바인이 4대 과학기술원의 '보스턴 패스트 PoC 게이트웨이' 프로그램에 참여해 미국 제약·바이오 시장 사업화 가능성을 모색하고, 이달 열린 글로벌 론치패드 성과공유회에서 주요 성과를 발표했다. 해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:25",
+   "url": "https://zdnet.co.kr/view/?no=20261221142555"
+  },
+  {
+   "id": "3dbed5e26c29",
+   "cat": "IT",
+   "tags": [],
+   "title": "전체 고용 늘었지만 청년층은 감소…NIA, AI 직업군 분석",
+   "desc": "[지디넷코리아]인공지능(AI) 전환 특성에 따라 분류한 국내 직업 유형 5개 중 4개에서 청년층 고용보험 가입자 수가 감소한 것으로 나타났다. 전체 연령에서는 모든 직업 유형의 가입자 수가 증가해 연령대별 차이를 보…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:23",
+   "url": "https://zdnet.co.kr/view/?no=20261221142235"
+  },
   {
    "id": "b6ca14e779e3",
    "cat": "공시",
@@ -39,6 +83,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900303"
   },
   {
+   "id": "40b4d2f98c04",
+   "cat": "IT",
+   "tags": [],
+   "title": "한경닷컴, 통합회원 시스템 해킹에 개인정보 털려",
+   "desc": "[지디넷코리아]한경닷컴이 통합회원 관리 시스템에 대한 비정상적인 접근으로 회원 개인정보가 유출된 사실을 확인하고 21일 공식 공지했다.이날 게시한 '[공지] 개인정보 유출 안내 및 사과의 말씀'에 따르면, 유출 시점…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:15",
+   "url": "https://zdnet.co.kr/view/?no=20261221141524"
+  },
+  {
    "id": "de2018b6dfef",
    "cat": "공시",
    "tags": [
@@ -59,6 +113,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-21 14:13",
    "url": "https://www.hankyung.com/article/202612212843i"
+  },
+  {
+   "id": "348cf0b3c8dc",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔비디아 ‘ARC-PRO’ 국내 첫 도입…AI-RAN 실증망 가동",
+   "desc": "[지디넷코리아]국내 기업과 대학, 연구기관이 고가의 GPU 서버를 직접 구입하지 않고도 AI 연산이 기지국 통신 품질에 미치는 영향을 시험할 수 있게 됐다.한국지능정보사회진흥원(NIA)은 한국전자통신연구원(ETRI)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:08",
+   "url": "https://zdnet.co.kr/view/?no=20261221140858"
   },
   {
    "id": "7cb1bb6c7aa7",
@@ -93,6 +157,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800290"
   },
   {
+   "id": "7bcc454730ee",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성과 SK가 청년 빙하기를 깨는 쇄빙선이 되자",
+   "desc": "[지디넷코리아]국가는 인공지능(AI) 시대 생존을 위해 대대적인 세금을 들여 대기업을 지원하고 있다. 정부는 청년 일자리를 만들려고 온갖 노력을 다 기울이고 있다. 지금 대기업들은 이익이 나기 때문에 조기 퇴사 희망…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:06",
+   "url": "https://zdnet.co.kr/view/?no=20261218170443"
+  },
+  {
    "id": "4ef3c7f26b82",
    "cat": "사회",
    "tags": [],
@@ -101,6 +175,46 @@
    "src": "한국경제 사회",
    "date": "2026-12-21 14:05",
    "url": "https://www.hankyung.com/article/2026122128207"
+  },
+  {
+   "id": "5959519eee42",
+   "cat": "업무",
+   "tags": [],
+   "title": "배민, 라이더 교육장 첫 외부 개방…어린이 교통안전 교육 진행",
+   "desc": "[지디넷코리아]배달의민족이 라이더 안전교육 시설을 활용해 지역 어린이들의 교통안전 교육에 나섰다.배민의 물류 서비스를 전담하는 우아한청년들은 지난 19일 경기 하남 배민라이더스쿨에서 지역 어린이와 보호자를 대상으로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:05",
+   "url": "https://zdnet.co.kr/view/?no=20261221091858"
+  },
+  {
+   "id": "cfafd502e43d",
+   "cat": "IT",
+   "tags": [],
+   "title": "[부음] 윤동윤 전 체신부 장관 별세",
+   "desc": "[지디넷코리아]▲윤동윤(전 체신부 장관·향년 88세)씨 별세, 이상영씨 남편상, 윤경원·윤성원·윤지환씨 부친상=21일, 가톨릭대학교 서울성모병원 장례식장 12호실, 발인 23일 오전 9시, 장지 분당 추모공원. 02…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:04",
+   "url": "https://zdnet.co.kr/view/?no=20261221140445"
+  },
+  {
+   "id": "3ab0fbad918a",
+   "cat": "IT",
+   "tags": [],
+   "title": "카카오VX, '프렌즈 스크린 퀀텀' 캐나다 진출",
+   "desc": "[지디넷코리아]카카오 VX(공동대표 문태식·김창준)는 자체 기술력으로 실제 골프장 필드를 실감하도록 구현한 스크린골프 시스템 ’프렌즈 스크린 퀀텀(Q)’이 캐나다 서부에 진출했다고 21일 밝혔다. 회사 측에 따르면…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:04",
+   "url": "https://zdnet.co.kr/view/?no=20261221140422"
+  },
+  {
+   "id": "471576d09ab4",
+   "cat": "IT",
+   "tags": [],
+   "title": "새해 공공 SW·ICT장비 수요 7조 3000억원…AI 구축 사업 1조 돌파",
+   "desc": "[지디넷코리아]새해 공공부문 소프트웨어(SW)·ICT장비 사업 수요가 7조 3000억 원에 육박할 전망이다. 인공지능(AI) 관련 SW 구축 수요가 1조원을 넘어선 가운데 서버 등 컴퓨팅 장비 구매 계획도 크게 늘어…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 14:01",
+   "url": "https://zdnet.co.kr/view/?no=20261221091933"
   },
   {
    "id": "bc537774299f",
@@ -42562,124 +42676,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 12:41",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmcHBIdU85b2hlUXdfZEdaRFlJckpOTW9ha01BLV93Q0lQbFR2d2JZODY3cDJvT3ZVbVV3SHlVakV3WUVJLVNoUHpsbnkzRWtfVWs3XzRnMU1mbUw1OUpGbUd3QWVSMEk?oc=5"
-  },
-  {
-   "id": "68361758790b",
-   "cat": "증권",
-   "tags": [],
-   "title": "서학 초고수들, 하루 만에 반도체 지수 하락에 베팅…마이크론·엔비디아 저가 매수",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-15 12:36",
-   "url": "https://www.hankyung.com/article/202612150866i"
-  },
-  {
-   "id": "7a86d9f2362f",
-   "cat": "국제",
-   "tags": [],
-   "title": "미국·베트남, ‘무역협정’ 협상 20여 개월 만에 마무리…럼 서기장·트럼프 공동성명 서명 - 인사이드비나",
-   "desc": "미국·베트남, ‘무역협정’ 협상 20여 개월 만에 마무리…럼 서기장·트럼프 공동성명 서명 인사이드비나",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 12:31",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Xcl9mX0xkclZpcjROem5yQkZUSVJjUU1INC00ODZYci1CUE1vb0gwNzU2dkwwNmtrdUlra0luT29lVlRmTVhCOXc3QVh4Z2F6emEyWXdoMEJiNHVNZ2Z0NzgyY2VVNUpyQUQ4TA?oc=5"
-  },
-  {
-   "id": "9fecd7e10f44",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"엔비디아 中 유출 못 막으면서\"…美 수출규제 거부한 유럽",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-15 12:28",
-   "url": "https://www.hankyung.com/article/202612150411i"
-  },
-  {
-   "id": "818963bc95b9",
-   "cat": "사회",
-   "tags": [],
-   "title": "'나 혼자 산다' 역대급 늘었다는데…재산 들여다보니 '씁쓸'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 12:25",
-   "url": "https://www.hankyung.com/article/2026121508647"
-  },
-  {
-   "id": "ace1219ec7df",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국, 베트남·인도와 무역협정 서명…최대 35%·25% 관세 위협 속 합의 - 아시아투데이",
-   "desc": "미국, 베트남·인도와 무역협정 서명…최대 35%·25% 관세 위협 속 합의 아시아투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 12:14",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUzU1MGhlX3NEeExMV2RUb000ZEd5bVNjNmF1Wk5KNERaM2huSXRJZzJLRzk0OXlXbTdtc0lUTTE3cUUwOExpTFJfakFZRHBSVTItZlB4Z1Y4YUdNeEk0R2hiYW9fLTRwSXgxTGNn?oc=5"
-  },
-  {
-   "id": "3ac5302a3c03",
-   "cat": "IT",
-   "tags": [],
-   "title": "알리익스프레스, 연말 맞이 '메리 윈터' 프로모션 진행…겨울 레저 용품부터 연말 선물까지",
-   "desc": "[지디넷코리아] 12월 15일부터 18일까지 나흘간 진행… 전 카테고리 최대 60% 할인 및 베스트셀러 특가 운영 광군제 기간 스키 카테고리 거래액 전월 대비 310% 성장… 겨울 레저 상품 구성 강화 서울, 대한민…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 12:10",
-   "url": "https://zdnet.co.kr/view/?no=20261215121002"
-  },
-  {
-   "id": "afebb4431190",
-   "cat": "경제",
-   "tags": [],
-   "title": "딸기도 생크림도 뺐다…日 '크리스마스 케이크'에 무슨 일이?",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 12:07",
-   "url": "https://www.hankyung.com/article/2026121506727"
-  },
-  {
-   "id": "4d96fcc4dff9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국, G20 무대서 잇따라 무역협정…베트남 관세 0%, 튀르키예 F-35 승인 - 미주중앙일보",
-   "desc": "미국, G20 무대서 잇따라 무역협정…베트남 관세 0%, 튀르키예 F-35 승인 미주중앙일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 12:04",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ldHdiSHBpRmIwMHhDTmduT2tIQWtpLVlnT21DOHJKR0tSd0F1VkM5MkxwRHhtdzdiRU5oMUxMalVmQkZYT29XaUN2enZ3S1NsQXVXWndyZTJmeHlHcVAwWHZn?oc=5"
-  },
-  {
-   "id": "ad8968e38f27",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국, G20 무대서 잇따라 무역협정…베트남 관세 0%, 튀르키예 F-35 승인 - 중앙일보",
-   "desc": "미국, G20 무대서 잇따라 무역협정…베트남 관세 0%, 튀르키예 F-35 승인 중앙일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 12:04",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jcndhTHNwY21PdXp2N1h3azJSdEx5bGJrTURGVVI0SnlMejlOdkRTNXBJZ1BMXzJrQkt2WXMyLVVuZGhtOEYxMmxXYnNDc0xyUFZRc2Z3?oc=5"
-  },
-  {
-   "id": "047291825863",
-   "cat": "연예",
-   "tags": [],
-   "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-15 12:01",
-   "url": "https://www.hankyung.com/article/202612150812H"
-  },
-  {
-   "id": "da74796a1f60",
-   "cat": "일반",
-   "tags": [],
-   "title": "지커, 내년 한국 신차에 L2++급 자율주행 하드웨어 선탑재…2분기 9X·4분기 8X 출격",
-   "desc": "지커(Zeekr)가 내년 국내에 선보이는 신차에 테슬라 '감독형 FSD' 수준의 레벨2++ 도심 자율주행까지 구현할 수 있는 글로벌 표준 하드웨어를 선탑재한다. 크로스오버 GT '7GT'를 시작으로 2분기 '9X',…",
-   "src": "전자신문",
-   "date": "2026-12-15 12:00",
-   "url": "https://www.etnews.com/20261215000133"
   }
  ]
 }
