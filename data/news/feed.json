@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-21 22:30",
+ "updated": "2026-12-21 22:45",
  "count": 4000,
  "items": [
+  {
+   "id": "11b6db4ca261",
+   "cat": "일반",
+   "tags": [],
+   "title": "생방송 중 기자 휴대전화 낚아챈 도둑…본인 얼굴 뉴스에 생중계했다",
+   "desc": "브라질에서 생방송 뉴스를 진행하던 기자의 휴대전화를 훔쳐 달아난 절도 용의자가 자기 얼굴과 도주 장면을 전국에 생중계하는 황당한 사건이 발생했다. 20일(현지시간) 브라질 방송사 SBT와 일간지 폴랴 지 상파울루 등…",
+   "src": "전자신문",
+   "date": "2026-12-21 22:30",
+   "url": "https://www.etnews.com/20261221000341"
+  },
   {
    "id": "741dff4302be",
    "cat": "업무",
@@ -577,6 +587,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-21 19:00",
    "url": "https://www.hankyung.com/article/202612213490g"
+  },
+  {
+   "id": "72310176a79e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 수출통제 강화에 중국 “실리콘 장막 반대”…미·중 무역 휴전 흔들리나｜Global Money Club - 중앙일보",
+   "desc": "美 수출통제 강화에 중국 “실리콘 장막 반대”…미·중 무역 휴전 흔들리나｜Global Money Club 중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 18:58",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMnhOckxobEVpYXZFdHBpNGxNZVk1eFMyeGpFajNwdTVqeU1kWDhwOXhhMFlXVlhYbjFTaTRMM3BkSHgwZnhUUVFXYkpDdGFjQzR5d2RjSmQwYTQ?oc=5"
   },
   {
    "id": "997d0be9cecf",
@@ -42698,28 +42720,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 18:25",
    "url": "https://www.hankyung.com/article/2026121518641"
-  },
-  {
-   "id": "525284d70d4d",
-   "cat": "업무",
-   "tags": [],
-   "title": "법원, 유진테크에 ALD 장비 파트북 제출 요청...코쿠사이와 특허소송",
-   "desc": "[지디넷코리아]서울중앙지방법원이 유진테크에 반도체 원자층증착(ALD) 장비 '해리어-M' 파트북 국문 원본 제출을 요청했다. 재판부는 특허침해소송을 제기한 일본 코쿠사이의 특허 구성과 유진테크 장비 실제 구조가 일치…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 18:24",
-   "url": "https://zdnet.co.kr/view/?no=20261215182020"
-  },
-  {
-   "id": "0de267d4e4e7",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 골프장 모인 정상들…관세·우크라·AI 격론 - 광주타임즈",
-   "desc": "트럼프 골프장 모인 정상들…관세·우크라·AI 격론 광주타임즈",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 18:23",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94NFBRZFJ4aWVYQU9ibUVwVGlySUJEZFNKVjd5VEQtV2R5Q2x2N0V5U1BzUDVRSEVsM3FPcF9qeUZqWkdiakZNQ2ZTV3J0elN2Szh3N2dQanV6bEs1cVZ4dUhyUjhxZFNUb2c?oc=5"
   }
  ]
 }
