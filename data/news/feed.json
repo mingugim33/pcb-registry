@@ -1,7 +1,155 @@
 {
- "updated": "2026-12-21 13:30",
+ "updated": "2026-12-21 13:45",
  "count": 4000,
  "items": [
+  {
+   "id": "aef6a589dd31",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)엠디엠위탁관리부동산투자회사 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000092"
+  },
+  {
+   "id": "9276a758aaab",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)엠디엠위탁관리부동산투자회사 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000089"
+  },
+  {
+   "id": "6e83febda047",
+   "cat": "증권",
+   "tags": [],
+   "title": "서학 초고수들, 반도체 상승 베팅하며 엔비디아 집어…6% 내린 마이크론도 담아",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 13:37",
+   "url": "https://www.hankyung.com/article/202612212521i"
+  },
+  {
+   "id": "a8a83b5f2335",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)다스코 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800258"
+  },
+  {
+   "id": "60621e404767",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)퀄리타스반도체 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900272"
+  },
+  {
+   "id": "df405dd62af4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800264"
+  },
+  {
+   "id": "b2b2a30c557b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)삼표시멘트 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900267"
+  },
+  {
+   "id": "6b9188212785",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)오가닉티코스메틱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900256"
+  },
+  {
+   "id": "3c63d08e8226",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)오가닉티코스메틱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900254"
+  },
+  {
+   "id": "efab60f6f977",
+   "cat": "일반",
+   "tags": [],
+   "title": "지방세 개편안 與주도 행안위 의결…생애 첫 주택 취득세 감면 확대",
+   "desc": "생애 최초 주택 구매자에 대한 취득세 감면 혜택을 확대하는 지방세제 개편안이 21일 국회 행정안전위원회를 통과했다. 전기차 취득세 감면 한도는 내년부터 단계적으로 축소하고, 가상자산에 대한 지방소득세 부과는 2년 유…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:24",
+   "url": "https://www.etnews.com/20261221000240"
+  },
+  {
+   "id": "ee789792815e",
+   "cat": "일반",
+   "tags": [],
+   "title": "[단독] 금융권, 해커 '발신국·사용 AI'까지 공유…피해 없어도 즉시 전파",
+   "desc": "금융권 공동 해킹 관제망에서 공격자 인터넷프로토콜(IP) 주소뿐 아니라 공격 발신 국가와 공격에 쓰인 프런티어 인공지능(AI) 정보까지 공유된다. 실제 피해가 났는지와 관계없이, 공격이 탐지되면 곧바로 전 금융권에…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:24",
+   "url": "https://www.etnews.com/20261221000239"
+  },
+  {
+   "id": "a44cca0c3b71",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"최대 2만원 드립니다\"…네이버가 돈 뿌리는 이유",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 13:24",
+   "url": "https://www.hankyung.com/article/202612212363i"
+  },
+  {
+   "id": "ab4ddbba9d71",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)메가스터디교육 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000071"
+  },
   {
    "id": "265e7c4fda5c",
    "cat": "IT",
@@ -11,6 +159,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 13:22",
    "url": "https://zdnet.co.kr/view/?no=20261221132233"
+  },
+  {
+   "id": "f603bdf55a0a",
+   "cat": "일반",
+   "tags": [],
+   "title": "“청소부 맞아? 배우인 줄”…中 꽃중년 아저씨, 결국 직장 떠났다",
+   "desc": "중국에서 잘생긴 외모로 화제를 모은 55세 청소부가 직장을 그만두고 전업 인플루언서로 활동하는 방안을 고려하고 있다. 당초 유명세에 흔들리지 않고 맡은 일을 계속하겠다던 입장에서 달라진 행보다. 18일(현지시간) 홍…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:21",
+   "url": "https://www.etnews.com/20261221000236"
+  },
+  {
+   "id": "263a4ebbdfed",
+   "cat": "일반",
+   "tags": [],
+   "title": "'曺 탄핵' 저지에 범보수 맞손…국힘·개혁신당 “李 대통령, 입장 분명히 표명해야”",
+   "desc": "국민의힘과 개혁신당이 21일 조희대 대법원장 탄핵소추를 규탄하며 공동 대응에 나섰다. 미국·페루 순방을 마치고 귀국한 이재명 대통령을 향해서는 조 대법원장 탄핵에 대한 명확한 입장 표명을 촉구했다. 정점식 국민의힘…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:20",
+   "url": "https://www.etnews.com/20261221000233"
   },
   {
    "id": "dcbed8fd10dc",
@@ -45,6 +213,26 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDckliT3BPRTJaMWxqN2Zvbm5ETEZSLV9RVVNpR0V6dkVoWVEyY1dHVU10bE5MMWxuTUpIU0ZMcDFJRTFiYV84OFNJSGMxaGd2NG9VUFBhSmkwdHQyNDd4TzhqU3lRamY2Q0FtWA?oc=5"
   },
   {
+   "id": "7171437d51c4",
+   "cat": "IT",
+   "tags": [],
+   "title": "바이오솔루션, 美서 차세대 연골재생 치료제와 기존 수술법 직접 비교 도전장",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 13:12",
+   "url": "https://www.hankyung.com/article/202612212681i"
+  },
+  {
+   "id": "04098a0c7c3b",
+   "cat": "증권",
+   "tags": [],
+   "title": "상장협, 창립 53주년 맞아 새로운 '금빛 CI' 공개",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 13:09",
+   "url": "https://www.hankyung.com/article/202612212670i"
+  },
+  {
    "id": "b2092ba4e4d9",
    "cat": "공시",
    "tags": [
@@ -69,6 +257,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800240"
   },
   {
+   "id": "e11b746da5bd",
+   "cat": "일반",
+   "tags": [],
+   "title": "李대통령 지지율 29.3%…靑 “비상한 각오로 국정 뒷받침”",
+   "desc": "이재명 대통령의 국정 지지율이 연일 최저치를 경신하고 있다. 조희대 대법원장 탄핵 추진과 한준호 행정안전부 장관 임명 강행, 여당 내 갈등 등의 여파로 일부 여론조사에서는 취임 이후 처음으로 30%선마저 무너졌다.…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:02",
+   "url": "https://www.etnews.com/20261221000225"
+  },
+  {
    "id": "55bac8c7e3e9",
    "cat": "업무",
    "tags": [],
@@ -77,6 +275,18 @@
    "src": "OLED-Info",
    "date": "2026-12-21 13:00",
    "url": "https://www.oled-info.com/spotlight-boe-chinas-display-giant-its-86-gen-oled-bet-and-long-road-apples"
+  },
+  {
+   "id": "d5ab29e22569",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "아우디는 수입 관세를 절감하기 위해 미국에 더 많은 공장을 짓고 있다. - Vietnam.vn",
+   "desc": "아우디는 수입 관세를 절감하기 위해 미국에 더 많은 공장을 짓고 있다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 12:56",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZWpiXzd3UzNJaG9DdUt6WmhiX1p5c1ljZ2RrZW9Ba2hrTi1ZOXZwOHA4SGxBemhRSGE4bEZ3N1ludlNTcnNxVHYyeDBnM0ZraDhhWXg1a0tJLXh2N1FXcFJDQlRSUVNQcklxaDZ0Q0VlVmlzd1E5aW92VWUtcFFwRVhiWEJDUThJZEE?oc=5"
   },
   {
    "id": "c86605d22dbf",
@@ -611,6 +821,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 11:01",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PTjYyeEd6NUFOREZjc3ljLW5nUTd0bEFFQlZGLWNEek5fX0YzZWRxaXR5RURzUFcxRmZtd1pvUVNyVFVrWnB1QjVXaUFaM04wTUk4U215RlFVZVc3bjdwMmxNZGQyejR5ZV9n?oc=5"
+  },
+  {
+   "id": "e1e8bf9c0724",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 상원서 중국의 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 - YTN 사이언스",
+   "desc": "미 상원서 중국의 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 11:01",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWdNd2pLNDdPN3VSeXRBY0tpLVJadVRDbWhwdktLRnljUnRCeml2djJtTkdsbzNJa0Y4MVd6MHg4NDEzX3hGalFfZ2dYclotUkZtVDIzQkVQSWdHV2lvZ0U1enlkZHZzWGM3clR1ZnNDUEg1VlpmaFNyUnVBYkx1UnJSSTJwRUpOc3EwcQ?oc=5"
   },
   {
    "id": "03a86eafa62a",
@@ -2543,6 +2765,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-21 08:38",
    "url": "https://www.hankyung.com/article/202612211808i"
+  },
+  {
+   "id": "200f14f536d5",
+   "cat": "업무",
+   "tags": [],
+   "title": "PLC 해킹 문턱 낮아졌다…자동화 툴로 비전문가도 공격",
+   "desc": "공장 생산설비와 발전소, 수도시설 등을 제어하는 산업용 컴퓨터의 해킹 문턱이 낮아지고 있다. 고도의 해킹 기술이나 산업 공정에 대한 전문지식 없이도 설비를 정지시키거나 제어값을 조작하는 공격 사례가 잇따라 확인됐다.…",
+   "src": "디일렉",
+   "date": "2026-12-21 08:35",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67088"
   },
   {
    "id": "944ef69798ac",
@@ -42446,230 +42678,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 11:28",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RQmlQYVVQc3lNTkRyeWpmUU83bkFSWDV0X0h5R1cyWFBwWWpaT3Q2N0otbW12NTA3UU5kLWFEUW00SnRKYWtUV2N1ampEaGpMc25Z0gFYQVVfeXFMUEJlcktyanVRYm8zU1JpSkJTWnFrWG5pQWhGVVpqdktIOU9MMktXdllrcU9xaDlLcklVSGVGd3NQNlV3N1dicEdHeExLYnhocGFxekwyQktweQ?oc=5"
-  },
-  {
-   "id": "ce894f358ad7",
-   "cat": "IT",
-   "tags": [],
-   "title": "생기원·한기대, 리튬이온 이동성 개선 ‘차세대 배터리용 젤 전해질’ 개발",
-   "desc": "[지디넷코리아]국내 연구진이 기존 젤 전해질의 고질적 문제인 낮은 이온 이동성을 개선한 차세대 배터리용 젤 전해질을 개발했다.한국생산기술연구원(원장 손웅희) 권기옥 수석연구원과 한국기술교육대학교 화학생명공학전공 박수…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:27",
-   "url": "https://zdnet.co.kr/view/?no=20261215112736"
-  },
-  {
-   "id": "f2f5d3eb7407",
-   "cat": "IT",
-   "tags": [],
-   "title": "ADD, 국내 첫 10km급 차량형 이동식 양자암호통신 실증",
-   "desc": "[지디넷코리아]국방과학연구소(소장 직무대행 고덕곤)가 외부 통신망이나 전파의 도움 없이 차량 등에서 자체적으로 양자암호키를 생성하고, 암호화된 데이터를 실시간 송수신하는 ‘10km급 차량형 이동식 양자암호통신’ 기술…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:26",
-   "url": "https://zdnet.co.kr/view/?no=20261215112636"
-  },
-  {
-   "id": "72416c072c06",
-   "cat": "IT",
-   "tags": [],
-   "title": "[AI 리더스] 스콧 새너 교수 \"AI 3강 노리는 한국, 실패에도 투자하라\"",
-   "desc": "[지디넷코리아]\"차별화는 획일성에서 나오지 않습니다. 다양성에서 나옵니다. 지금 주목받지 못하는 연구자들에게서 다음 혁신이 나올 것입니다.\"스콧 새너 캐나다 토론토대 교수는 최근 지디넷코리아와 서면 인터뷰에서 한국이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:24",
-   "url": "https://zdnet.co.kr/view/?no=20261215104956"
-  },
-  {
-   "id": "8b9441545daf",
-   "cat": "IT",
-   "tags": [],
-   "title": "HS효성인포, AI 스토리지 성능 강화…데이터 접근 속도 최대 5.5배↑",
-   "desc": "[지디넷코리아]HS효성인포메이션시스템이 오브젝트 스토리지의 데이터 처리 성능과 분석 기능을 강화하며 기업 인공지능(AI) 인프라 구축 및 운영 지원에 나섰다.HS효성인포메이션시스템은 오브젝트 스토리지 'VSP 원 오…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:22",
-   "url": "https://zdnet.co.kr/view/?no=20261215112146"
-  },
-  {
-   "id": "08888752d146",
-   "cat": "IT",
-   "tags": [],
-   "title": "개보위, 정원 20명 증원 추진…조사 인력 보강",
-   "desc": "[지디넷코리아]개인정보보호위원회가 15일 과징금 투자 감경·유출조사·데이터 이전 동등성 심사 인력을 증원하는 내용의 직제 시행규칙 일부개정령안을 입법예고했다.과징금 투자 감경제도 운영에 필요한 인력 3명은 5급 2명…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:20",
-   "url": "https://zdnet.co.kr/view/?no=20261215111920"
-  },
-  {
-   "id": "8157f37f2a0b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관 산업부 장관, 美 관세 인상 가능성에 “오해한 부분 풀어야” - Chosunbiz",
-   "desc": "김정관 산업부 장관, 美 관세 인상 가능성에 “오해한 부분 풀어야” Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 11:18",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPazVKUkdIQlRsTXR4aHlsVUotME9Fd3JTenlZTjNid19CZDRxY0UwLTYyT1ZkRWltU2J1QnJSaDlZajZ6MDBMZnpJcGJMX2dnS1E5VUFrdExTTF93Z0cxT3UySFV2WkJwdVd6ODBOUHJ0Mk80Q1dQak8zcENHSVdnMlhMUjdvd9IBmgFBVV95cUxPeW5qOFlDcFFtNEtISEZsYnZxRDVwM1R4UW1ETnUwdktIT2k3Q1RmUXEzTjItWGVqUG9hVWlVVXJVNWh4RG4xTzRqUXdIb2xrWDIzeWFoT1ZkTTktQ2FrLVNlZ1NtSjB3SWx3TXlqZlpmNnpieUZHaU5vbmtpc1RZVjVzRE4xcGlkRk9OeElpTFcxcjJNcmQ1SEJB?oc=5"
-  },
-  {
-   "id": "db8b14009e63",
-   "cat": "경제",
-   "tags": [],
-   "title": "중소기업 유공자 포상 신청 기한 연장…31일까지 접수",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 11:18",
-   "url": "https://www.hankyung.com/article/202612150690i"
-  },
-  {
-   "id": "00f35ddfa916",
-   "cat": "연예",
-   "tags": [],
-   "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-15 11:17",
-   "url": "https://www.hankyung.com/article/2026121506557"
-  },
-  {
-   "id": "5fce2b73e8c8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국, G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인 - SBS 뉴스",
-   "desc": "미국, G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인 SBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 11:17",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZRGJNZ1FIa3pidW9reVcxRGNuVTkxS0JTblFPUmx6U19CbGVmNDhibExqZXpBMDdqdmNreDljXzdESjluWGU0ZGh6SEFsNW1oSHBabXJ2Rkw1VUJxdnk3THIwTjBxem1qWkE?oc=5"
-  },
-  {
-   "id": "06fae402a5a4",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\" - 서울이코노미뉴스",
-   "desc": "트럼프 \"관세로 호황\" vs 시진핑 \"보호주의 안 돼\" 서울이코노미뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 11:17",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaMkt6ZnN1SGd3ZFJrdXJHWUg0XzRGYkVaSHN4dk9DZEQyVUtzZmhlckJ5ZFhmQVZmallKdFZPM2xIS0N6TDJpYU54cmw4anZ4V0w1N0JHWl94Z1JTelMwRFdoWnpXWjNqa0JyeGhB?oc=5"
-  },
-  {
-   "id": "060953c70e06",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전 - 한겨레",
-   "desc": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전 한겨레",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 11:16",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54bHJqc00wYVd3azVIWlZtaV94ZFlJVktfY25oOGFUUkNjdXVLdVdlWHBhamtUbEdIczBzaC1oUXExYndrMG56ZjBxVUFQZ0tBUnNqc2ZGV1EtLTg3czAyeGVDNDNpLVAzOTBYbmhWdw?oc=5"
-  },
-  {
-   "id": "9879acd82284",
-   "cat": "IT",
-   "tags": [],
-   "title": "국가유산청, ‘근현대문화유산지구 지정지원 사업’ 대상지 5곳 선정",
-   "desc": "[지디넷코리아]국가유산청이 청주 충청북도청 본관 일원과 인천 부평 캠프마켓 일대 등 5개 지역의 근현대문화유산을 주변 지역과 함께 보존·활용할 수 있도록 지구 지정에 필요한 조사와 연구를 지원한다.국가유산청은 ‘20…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:15",
-   "url": "https://zdnet.co.kr/view/?no=20261215110610"
-  },
-  {
-   "id": "11b796ebea65",
-   "cat": "업무",
-   "tags": [],
-   "title": "다카이치 \"핵심광물 수출 제한, 공급망 위협”...시진핑엔 먼저 악수 - 한국면세뉴스",
-   "desc": "다카이치 \"핵심광물 수출 제한, 공급망 위협”...시진핑엔 먼저 악수 한국면세뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 11:15",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WVExvYUVxbDRGTEFSSG9SOTdzTDlaVW1BWEN2YUFuNjhsT3ZKRmJUNFlCMzI1cHlxVENtcmdEdU83OTh1NFA5SHdvVGtXQ3ByZ251TENGdVhRWnlRbWhaa0tpVGlha2xhSWc?oc=5"
-  },
-  {
-   "id": "7333252a2d72",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 안성 물품 제조공장서 불…대응 1단계 발령",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 11:15",
-   "url": "https://www.hankyung.com/article/2026121507017"
-  },
-  {
-   "id": "e6b84417800d",
-   "cat": "IT",
-   "tags": [],
-   "title": "아톤, 양자컴퓨터 위협 대비 '디지털자산 보안 플랫폼' 공개",
-   "desc": "[지디넷코리아]아톤이 디지털자산 발행·운영 플랫폼 '밴티지(VANTAGE)'에 자사 양자내성암호(PQC) 솔루션을 적용해 플랫폼 보안을 고도화했다고 14일 밝혔다밴티지에 적용된 솔루션은 종단간(E2E) 암호화 솔루션…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:14",
-   "url": "https://zdnet.co.kr/view/?no=20261215111110"
-  },
-  {
-   "id": "797cb32be308",
-   "cat": "IT",
-   "tags": [],
-   "title": "그래파이, ISO/IEC 42001 인증 획득…AI 경영 시스템 글로벌 표준 정립 선도",
-   "desc": "[지디넷코리아]그래파이는 AI 데이터 인프라 플랫폼 ‘아카식’의 검색·추론 기능 개발·운영 부문에 대해 인공지능(AI) 경영시스템 국제표준 ‘ISO/IEC 42001:2023’ 인증을 획득했다고 15일 밝혔다. AI…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:08",
-   "url": "https://zdnet.co.kr/view/?no=20261215110857"
-  },
-  {
-   "id": "b22b956c1822",
-   "cat": "IT",
-   "tags": [],
-   "title": "KISTI, AI 전환부터 기술사업화까지 통합 지원체계 구축 추진",
-   "desc": "[지디넷코리아]'모두의 AI'가 지역기업 혁신 성장으로 이어지도록 AI 전환부터 R&D 기술사업화까지 일괄 연계된 통합 지원체계 구축을 추진 중이다.한국과학기술정보연구원(KISTI)은 대통령 직속 국가인공지능전략위원…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 11:08",
-   "url": "https://zdnet.co.kr/view/?no=20261215105940"
-  },
-  {
-   "id": "0c4fa6e69ca0",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "초고수들, 8% 급락한 하나금융지주 샀다…왜?",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-15 11:08",
-   "url": "https://www.hankyung.com/article/202612150617i"
-  },
-  {
-   "id": "521eafc79a14",
-   "cat": "일반",
-   "tags": [],
-   "title": "국힘, 강남역·서초역서 장외투쟁 본격화…장동혁 “李대통령, 국민과 전쟁 선포한 것”",
-   "desc": "국민의힘이 15일 조희대 대법원장 탄핵소추에 반발해 본격적인 장외투쟁에 돌입했다. 당 지도부가 서울 강남역과 서초역을 잇달아 찾아 헌법재판소의 신속한 탄핵 기각을 촉구하는 한편 이재명 대통령의 한준호 행정안전부 장관…",
-   "src": "전자신문",
-   "date": "2026-12-15 11:07",
-   "url": "https://www.etnews.com/20261215000157"
-  },
-  {
-   "id": "125f4778630f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관 장관 “미국 과잉생산 관세, 오해부터 풀겠다” - 재경일보",
-   "desc": "김정관 장관 “미국 과잉생산 관세, 오해부터 풀겠다” 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 11:05",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VeHVCYno2cHhwaXdUN3o5NDdGMXIyYWdDUXppaU5RLUtuODdiTU5lcGhsZDZEbjRQaXZjQk5VNmNaYUNpQ2tCU21iYw?oc=5"
-  },
-  {
-   "id": "700151d75f40",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관, 15일 미국행…추가 관세·대미투자 '과제 산적' - 뉴스핌",
-   "desc": "김정관, 15일 미국행…추가 관세·대미투자 '과제 산적' 뉴스핌",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 11:03",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vZDlrTk96TTM3U21WSUlIQWQ1OUg1SEE2dHBNUHpUX09kUUExaDJIM1V4MGNpQlZGUEZ0WjNkZFlDZWI4MW5lZ0w0dk5zZWxTaHp5RFlaZHFhRlNS?oc=5"
   }
  ]
 }

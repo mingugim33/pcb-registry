@@ -1,7 +1,155 @@
 {
  "month": "2026-12",
- "count": 12709,
+ "count": 12730,
  "items": [
+  {
+   "id": "aef6a589dd31",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)엠디엠위탁관리부동산투자회사 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000092"
+  },
+  {
+   "id": "9276a758aaab",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)엠디엠위탁관리부동산투자회사 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000089"
+  },
+  {
+   "id": "6e83febda047",
+   "cat": "증권",
+   "tags": [],
+   "title": "서학 초고수들, 반도체 상승 베팅하며 엔비디아 집어…6% 내린 마이크론도 담아",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 13:37",
+   "url": "https://www.hankyung.com/article/202612212521i"
+  },
+  {
+   "id": "a8a83b5f2335",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)다스코 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800258"
+  },
+  {
+   "id": "60621e404767",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)퀄리타스반도체 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900272"
+  },
+  {
+   "id": "df405dd62af4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800264"
+  },
+  {
+   "id": "b2b2a30c557b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)삼표시멘트 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900267"
+  },
+  {
+   "id": "6b9188212785",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)오가닉티코스메틱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900256"
+  },
+  {
+   "id": "3c63d08e8226",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)오가닉티코스메틱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900254"
+  },
+  {
+   "id": "efab60f6f977",
+   "cat": "일반",
+   "tags": [],
+   "title": "지방세 개편안 與주도 행안위 의결…생애 첫 주택 취득세 감면 확대",
+   "desc": "생애 최초 주택 구매자에 대한 취득세 감면 혜택을 확대하는 지방세제 개편안이 21일 국회 행정안전위원회를 통과했다. 전기차 취득세 감면 한도는 내년부터 단계적으로 축소하고, 가상자산에 대한 지방소득세 부과는 2년 유…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:24",
+   "url": "https://www.etnews.com/20261221000240"
+  },
+  {
+   "id": "ee789792815e",
+   "cat": "일반",
+   "tags": [],
+   "title": "[단독] 금융권, 해커 '발신국·사용 AI'까지 공유…피해 없어도 즉시 전파",
+   "desc": "금융권 공동 해킹 관제망에서 공격자 인터넷프로토콜(IP) 주소뿐 아니라 공격 발신 국가와 공격에 쓰인 프런티어 인공지능(AI) 정보까지 공유된다. 실제 피해가 났는지와 관계없이, 공격이 탐지되면 곧바로 전 금융권에…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:24",
+   "url": "https://www.etnews.com/20261221000239"
+  },
+  {
+   "id": "a44cca0c3b71",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"최대 2만원 드립니다\"…네이버가 돈 뿌리는 이유",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 13:24",
+   "url": "https://www.hankyung.com/article/202612212363i"
+  },
+  {
+   "id": "ab4ddbba9d71",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)메가스터디교육 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 13:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000071"
+  },
   {
    "id": "265e7c4fda5c",
    "cat": "IT",
@@ -11,6 +159,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 13:22",
    "url": "https://zdnet.co.kr/view/?no=20261221132233"
+  },
+  {
+   "id": "f603bdf55a0a",
+   "cat": "일반",
+   "tags": [],
+   "title": "“청소부 맞아? 배우인 줄”…中 꽃중년 아저씨, 결국 직장 떠났다",
+   "desc": "중국에서 잘생긴 외모로 화제를 모은 55세 청소부가 직장을 그만두고 전업 인플루언서로 활동하는 방안을 고려하고 있다. 당초 유명세에 흔들리지 않고 맡은 일을 계속하겠다던 입장에서 달라진 행보다. 18일(현지시간) 홍…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:21",
+   "url": "https://www.etnews.com/20261221000236"
+  },
+  {
+   "id": "263a4ebbdfed",
+   "cat": "일반",
+   "tags": [],
+   "title": "'曺 탄핵' 저지에 범보수 맞손…국힘·개혁신당 “李 대통령, 입장 분명히 표명해야”",
+   "desc": "국민의힘과 개혁신당이 21일 조희대 대법원장 탄핵소추를 규탄하며 공동 대응에 나섰다. 미국·페루 순방을 마치고 귀국한 이재명 대통령을 향해서는 조 대법원장 탄핵에 대한 명확한 입장 표명을 촉구했다. 정점식 국민의힘…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:20",
+   "url": "https://www.etnews.com/20261221000233"
   },
   {
    "id": "dcbed8fd10dc",
@@ -45,6 +213,26 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDckliT3BPRTJaMWxqN2Zvbm5ETEZSLV9RVVNpR0V6dkVoWVEyY1dHVU10bE5MMWxuTUpIU0ZMcDFJRTFiYV84OFNJSGMxaGd2NG9VUFBhSmkwdHQyNDd4TzhqU3lRamY2Q0FtWA?oc=5"
   },
   {
+   "id": "7171437d51c4",
+   "cat": "IT",
+   "tags": [],
+   "title": "바이오솔루션, 美서 차세대 연골재생 치료제와 기존 수술법 직접 비교 도전장",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 13:12",
+   "url": "https://www.hankyung.com/article/202612212681i"
+  },
+  {
+   "id": "04098a0c7c3b",
+   "cat": "증권",
+   "tags": [],
+   "title": "상장협, 창립 53주년 맞아 새로운 '금빛 CI' 공개",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 13:09",
+   "url": "https://www.hankyung.com/article/202612212670i"
+  },
+  {
    "id": "b2092ba4e4d9",
    "cat": "공시",
    "tags": [
@@ -69,6 +257,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800240"
   },
   {
+   "id": "e11b746da5bd",
+   "cat": "일반",
+   "tags": [],
+   "title": "李대통령 지지율 29.3%…靑 “비상한 각오로 국정 뒷받침”",
+   "desc": "이재명 대통령의 국정 지지율이 연일 최저치를 경신하고 있다. 조희대 대법원장 탄핵 추진과 한준호 행정안전부 장관 임명 강행, 여당 내 갈등 등의 여파로 일부 여론조사에서는 취임 이후 처음으로 30%선마저 무너졌다.…",
+   "src": "전자신문",
+   "date": "2026-12-21 13:02",
+   "url": "https://www.etnews.com/20261221000225"
+  },
+  {
    "id": "55bac8c7e3e9",
    "cat": "업무",
    "tags": [],
@@ -77,6 +275,18 @@
    "src": "OLED-Info",
    "date": "2026-12-21 13:00",
    "url": "https://www.oled-info.com/spotlight-boe-chinas-display-giant-its-86-gen-oled-bet-and-long-road-apples"
+  },
+  {
+   "id": "d5ab29e22569",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "아우디는 수입 관세를 절감하기 위해 미국에 더 많은 공장을 짓고 있다. - Vietnam.vn",
+   "desc": "아우디는 수입 관세를 절감하기 위해 미국에 더 많은 공장을 짓고 있다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 12:56",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZWpiXzd3UzNJaG9DdUt6WmhiX1p5c1ljZ2RrZW9Ba2hrTi1ZOXZwOHA4SGxBemhRSGE4bEZ3N1ludlNTcnNxVHYyeDBnM0ZraDhhWXg1a0tJLXh2N1FXcFJDQlRSUVNQcklxaDZ0Q0VlVmlzd1E5aW92VWUtcFFwRVhiWEJDUThJZEE?oc=5"
   },
   {
    "id": "c86605d22dbf",
@@ -611,6 +821,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 11:01",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PTjYyeEd6NUFOREZjc3ljLW5nUTd0bEFFQlZGLWNEek5fX0YzZWRxaXR5RURzUFcxRmZtd1pvUVNyVFVrWnB1QjVXaUFaM04wTUk4U215RlFVZVc3bjdwMmxNZGQyejR5ZV9n?oc=5"
+  },
+  {
+   "id": "e1e8bf9c0724",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 상원서 중국의 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 - YTN 사이언스",
+   "desc": "미 상원서 중국의 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과 YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 11:01",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUWdNd2pLNDdPN3VSeXRBY0tpLVJadVRDbWhwdktLRnljUnRCeml2djJtTkdsbzNJa0Y4MVd6MHg4NDEzX3hGalFfZ2dYclotUkZtVDIzQkVQSWdHV2lvZ0U1enlkZHZzWGM3clR1ZnNDUEg1VlpmaFNyUnVBYkx1UnJSSTJwRUpOc3EwcQ?oc=5"
   },
   {
    "id": "03a86eafa62a",
@@ -2543,6 +2765,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-21 08:38",
    "url": "https://www.hankyung.com/article/202612211808i"
+  },
+  {
+   "id": "200f14f536d5",
+   "cat": "업무",
+   "tags": [],
+   "title": "PLC 해킹 문턱 낮아졌다…자동화 툴로 비전문가도 공격",
+   "desc": "공장 생산설비와 발전소, 수도시설 등을 제어하는 산업용 컴퓨터의 해킹 문턱이 낮아지고 있다. 고도의 해킹 기술이나 산업 공정에 대한 전문지식 없이도 설비를 정지시키거나 제어값을 조작하는 공격 사례가 잇따라 확인됐다.…",
+   "src": "디일렉",
+   "date": "2026-12-21 08:35",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67088"
   },
   {
    "id": "944ef69798ac",
