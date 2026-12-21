@@ -1,7 +1,47 @@
 {
  "month": "2026-12",
- "count": 12864,
+ "count": 12872,
  "items": [
+  {
+   "id": "df9712fba2fe",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨, '서든어택' 신규 콘텐츠 탈출전 공개…새해 1월 1일 시범 서비스",
+   "desc": "[지디넷코리아]넥슨이 온라인 FPS 게임 '서든어택'에 전리품을 획득하고 탈출하는 방식의 신규 콘텐츠를 도입한다. 시범 서비스 기간 이용자 의견을 수렴해 정식 서비스를 준비할 계획이다.넥슨코리아(공동대표 강대현·김정…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:55",
+   "url": "https://zdnet.co.kr/view/?no=20261221154836"
+  },
+  {
+   "id": "75e2377e2897",
+   "cat": "IT",
+   "tags": [],
+   "title": "홈플러스, 12월 급여도 지급 지연…노조 \"정부 나서라\"",
+   "desc": "[지디넷코리아]홈플러스가 자금 부족으로 12월 급여 지급을 미뤘다. 노조는 체불이 장기화하면서 직원들의 생계가 한계에 이르렀다며 정부에 지원 제도 개선과 경영 정상화 대책을 요구했다.마트산업노동조합 홈플러스지부는 2…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:54",
+   "url": "https://zdnet.co.kr/view/?no=20261221154913"
+  },
+  {
+   "id": "6d6cb55e75a0",
+   "cat": "IT",
+   "tags": [],
+   "title": "스타벅스, 지역아동 150여명 매장 초청…바리스타 체험 지원",
+   "desc": "[지디넷코리아]스타벅스가 연말을 맞아 지역아동센터 어린이들을 대상으로 문화체험 프로그램을 운영한다.스타벅스 코리아는 아동복지전문기관 초록우산과 함께 오는 30일까지 전국 7개 매장에서 ‘반짝반짝 키즈 클래스’를 진행…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:49",
+   "url": "https://zdnet.co.kr/view/?no=20261221095108"
+  },
+  {
+   "id": "5318e5b2488d",
+   "cat": "IT",
+   "tags": [],
+   "title": "신세계몰, '굿바이 2026' 연말 결산 행사…리빙·화장품 총출동",
+   "desc": "[지디넷코리아]신세계몰은 오는 27일까지 방한 의류와 연말 선물용 화장품, 새해맞이 리빙 상품을 중심으로 다양한 브랜드의 제품을 할인해주는 연말 결산 행사 '굿바이 2026, 헬로 신세계'를 실시한다고 21일 밝혔다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:49",
+   "url": "https://zdnet.co.kr/view/?no=20261221140722"
+  },
   {
    "id": "3bc7c5fd28aa",
    "cat": "공시",
@@ -59,6 +99,28 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67139"
   },
   {
+   "id": "d5284014a8dc",
+   "cat": "IT",
+   "tags": [],
+   "title": "스마일게이트 퓨처랩 '비버롹스 2026', 관람객 1만8000명 방문",
+   "desc": "[지디넷코리아]스마일게이트 퓨처랩이 개최한 인디게임 축제 비버롹스가 역대 최다 관람객 수를 기록했다.스마일게이트 퓨처랩(이사장 권혁빈)은 지난 18일부터 20일까지 서울 강남구 세텍에서 열린 인디게임 축제 '비버롹스…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:40",
+   "url": "https://zdnet.co.kr/view/?no=20261221153600"
+  },
+  {
+   "id": "493f3d2dbcdb",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "에니아이, DI동일서 200억원 투자 유치",
+   "desc": "[지디넷코리아]인공지능(AI) 조리로봇 스타트업 에니아이가 국내 제조기업 DI동일로부터 약 1500만 달러(약 200억원) 규모의 투자를 유치했다고 21일 밝혔다. 이번 투자로 에니아이의 시리즈 A 누적 투자금은 3…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:37",
+   "url": "https://zdnet.co.kr/view/?no=20261221153651"
+  },
+  {
    "id": "eaefa72a0291",
    "cat": "공시",
    "tags": [
@@ -69,6 +131,16 @@
    "src": "DART 공시",
    "date": "2026-12-21 15:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800452"
+  },
+  {
+   "id": "995f28c3db5c",
+   "cat": "IT",
+   "tags": [],
+   "title": "계정계까지 'AI 에이전트' 직접 연결…3년 내 AI 네이티브 뱅크로",
+   "desc": "[지디넷코리아]우리은행이 은행 코어 뱅킹(계정계)에 직접 연결돼 실제 업무를 수행하는 ‘인공지능(AI) 에이전트’ 기반 ‘AI 네이티브 뱅크(AI Native Bank)’로 거듭나겠다는 목표를 밝혔다.자체 데이터센터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 15:36",
+   "url": "https://zdnet.co.kr/view/?no=20261221143715"
   },
   {
    "id": "c9531bdb0de9",
@@ -1527,6 +1599,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-21 13:21",
    "url": "https://www.hankyung.com/article/2026122126797"
+  },
+  {
+   "id": "0389301ad296",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, 대중 반도체 수출통제 강화법 만장일치 가결 - K뉴스통신",
+   "desc": "美 상원, 대중 반도체 수출통제 강화법 만장일치 가결 K뉴스통신",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 13:21",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OVTRid3hBMFpZa052dW85bXhGY2R5SXRHQ09uOVZyVFNaM1pacEF6YndkTElaWXZGd3RvM0FkZGxYSmhEOHRQWmdNdXdHc1A2OFJrdFBiNmhwNDdRYktRdng2QWtZRkHSAWtBVV95cUxOQUgzbDlLY3ZqRm1hTGpxWS1JVGN0Z0I3SEZHVmEzRC1aMzE2enAxTVE5eTBIRnVjaWtWcDktY2xmZENKbFNaelFJZWVtV183cGkzMGhSa1RIbS16TDljSHV0anNrRm9jZC14aw?oc=5"
   },
   {
    "id": "263a4ebbdfed",
