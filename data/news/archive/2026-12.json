@@ -1,7 +1,79 @@
 {
  "month": "2026-12",
- "count": 12730,
+ "count": 12740,
  "items": [
+  {
+   "id": "f4adba192244",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국인이 사랑한 볼보, 전기차도 통했다…BMW 추월",
+   "desc": "[지디넷코리아]'안전한 패밀리카'로 국내 소비자들의 마음을 사로잡은 볼보자동차가 전기차 시장에서도 두각을 나타내고 있다. 중형 스포츠유틸리티차(SUV) XC60을 앞세워 독일차 중심의 국내 수입차 시장에 안착한 데…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:58",
+   "url": "https://zdnet.co.kr/view/?no=20261221110846"
+  },
+  {
+   "id": "4c6e1989e7a9",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"애플, 아이폰서 작동하는 AI 에이전트 개발 중\"…시리 진화하나",
+   "desc": "[지디넷코리아]애플이 차세대 인공지능(AI) 에이전트를 개발하고 전 세계 대규모 사용자에게 배포하는 방안을 추진하고 있다고 IT매체 나인투파이브맥이 최근 보도했다. 보도에 따르면 애플은 최근 공개한 채용 공고를 통해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:57",
+   "url": "https://zdnet.co.kr/view/?no=20261221094545"
+  },
+  {
+   "id": "7dad8e287c00",
+   "cat": "IT",
+   "tags": [],
+   "title": "씽크포비엘, AI 신뢰성 인재 발굴…트라이톤 시상식 개최",
+   "desc": "[지디넷코리아]인공지능(AI) 신뢰성을 직접 설계하고 검증하는 대학생 경진대회 '트라이톤'에서 국민대·성신여대 연합팀 'Axis'가 1위를 차지했다.AI 신뢰성 기술 기업 씽크포비엘과 신뢰할 수 있는 AI 국제연대…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:54",
+   "url": "https://zdnet.co.kr/view/?no=20261221114204"
+  },
+  {
+   "id": "75be2b93b6cb",
+   "cat": "IT",
+   "tags": [],
+   "title": "놀유니버스 \"외부 AI 에이전트 연동 확대…예약·결제는 신중\"",
+   "desc": "[지디넷코리아]놀유니버스가 외부 인공지능(AI) 에이전트 연동에 문호를 열면서도, 실제 결제로 이어지는 숙박·공연 예약 영역은 안전성을 충분히 검증한 뒤 단계적으로 연결하기로 했다.이철웅 놀유니버스 대표는 21일 서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:53",
+   "url": "https://zdnet.co.kr/view/?no=20261221123829"
+  },
+  {
+   "id": "82bf36ad5b56",
+   "cat": "IT",
+   "tags": [],
+   "title": "한글문화도시센터, AI 한글 콘텐츠 선보여",
+   "desc": "[지디넷코리아]세종시문화관광재단(대표 박영국) 한글문화도시센터는 올해 직원이 생성형 인공지능(AI)을 활용해 만든 한글 콘텐츠를 선보였다고 21일 밝혔다. 센터 측이 만든 대표적인 AI 한글 콘텐츠는 1728년 편찬…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:53",
+   "url": "https://zdnet.co.kr/view/?no=20261221135304"
+  },
+  {
+   "id": "7ea54165a990",
+   "cat": "업무",
+   "tags": [],
+   "title": "'메모리·수율' 발목...기대 밑도는 내년 폴더블폰 성장세",
+   "desc": "[지디넷코리아]삼성전자·애플 등 주요 스마트폰 기업이 내년에도 고부가 폴더블폰 출하량을 늘릴 계획이다. 다만 올 연말께 논의되고 있는 목표 출하량은 당초 예상을 밑도는 수준으로, 메모리 가격 급상승과 수율 등이 발목…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:46",
+   "url": "https://zdnet.co.kr/view/?no=20261221110231"
+  },
+  {
+   "id": "76832ac35b88",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 한국산 EPDM 반덤핑 관세 5년 연장 - www.famtimes.co.kr",
+   "desc": "중국, 한국산 EPDM 반덤핑 관세 5년 연장 www.famtimes.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 13:46",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43SW1KQ0JXUkdwVkFyeHNteGZlZ2tyZEdHSHF3WmVvOU5YVVZuR0VwQkNGaE5IVUlUa1BHdXV6U2ttTzF3NnIzNU80OVQtajNOUVh4RW1xQjJlUThTaXFwOUpwbkl6OXNXenUyN2JR?oc=5"
+  },
   {
    "id": "aef6a589dd31",
    "cat": "공시",
@@ -37,6 +109,16 @@
    "url": "https://www.hankyung.com/article/202612212521i"
   },
   {
+   "id": "f40c8a56647d",
+   "cat": "IT",
+   "tags": [],
+   "title": "앤트로픽의 ‘사다리 걷어 차기’ 논란…안전인가 독점인가",
+   "desc": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 오늘은 인공지능 업계를 발칵 뒤집어놓은 앤트로픽의 새로운 정책에 대해 깊이 있게 들여다보려고 해요. 최근 앤트로픽은 자사의 핵심 AI 모델인 '클로드'를 활용해 다른…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:36",
+   "url": "https://zdnet.co.kr/view/?no=20261221092306"
+  },
+  {
    "id": "a8a83b5f2335",
    "cat": "공시",
    "tags": [
@@ -47,6 +129,16 @@
    "src": "DART 공시",
    "date": "2026-12-21 13:35",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800258"
+  },
+  {
+   "id": "0b39a9ec771f",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부, 피지컬 AI 실증랩 만든다…내년 1월 가이드라인 1.0 배포",
+   "desc": "[지디넷코리아]정부가 피지컬 인공지능(AI) 경쟁력 강화를 위해 로봇 전용 실증랩을 구축하고 데이터 가이드라인을 마련한다.배경훈 부총리 겸 과학기술정보통신부 장관은 21일 더그랜드롯데 서울에서 열린 '피지컬 AI 얼…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 13:32",
+   "url": "https://zdnet.co.kr/view/?no=20261221125615"
   },
   {
    "id": "60621e404767",
@@ -387,6 +479,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 12:12",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oOW5Pei1fU3hUbEZnSHU1b3N4UHAyY1Rrb2wyNGs4VlRiNFI2bFFZZG40b3VvXzY4N3JxZnlmUmpwdVhDZXNpMzdwM3RKWnhuWmpBMmFQQlc5SVN0WGRBZ3NobFlkMVZ2ZU1YYkxRZnE?oc=5"
+  },
+  {
+   "id": "c4987cc5fb86",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'방위비 청구서' 내민 트럼프, 다음은 관세?…흔들리는 한미동맹 - 논객닷컴",
+   "desc": "'방위비 청구서' 내민 트럼프, 다음은 관세?…흔들리는 한미동맹 논객닷컴",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 12:05",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92c01zdVpRRXNrLUxsVDcwUzlONXFCVVpEVFJNMnlzZGVYRHVNb3o2UnFSU3pTVE1uQWN6V3BCRHNuRXptX1A2MnlkYmVtcmw2UmRLbzZVNjRxajZEWXZvUExRMFEtV2ViT0530gFrQVVfeXFMT3ZzTXN1WlFFc2stTGxUNzBTOU41cUJVWkRUUk0yeXNkZVhEdU1vejZScVJTelNUTW5BY3pXcEJEc25Fem1fUDYyeWRiZW1ybDZSZEtvNlU2NHFqNkRZdm9QTFEwUS1XZWJPTnc?oc=5"
   },
   {
    "id": "cc1e5f2e6704",
