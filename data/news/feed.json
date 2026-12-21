@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-21 12:45",
+ "updated": "2026-12-21 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "55bac8c7e3e9",
+   "cat": "업무",
+   "tags": [],
+   "title": "Spotlight on BOE - China's display giant, its 8.6-Gen OLED bet, and the long road into Apple's supply chain",
+   "desc": "BOE Technology Group is the world's largest display maker, and China's largest OLED producer by revenue and volume. It s…",
+   "src": "OLED-Info",
+   "date": "2026-12-21 13:00",
+   "url": "https://www.oled-info.com/spotlight-boe-chinas-display-giant-its-86-gen-oled-bet-and-long-road-apples"
+  },
+  {
+   "id": "c86605d22dbf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HJ중공업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 12:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800237"
+  },
+  {
+   "id": "571636bf5f4a",
+   "cat": "업무",
+   "tags": [],
+   "title": "美, 한국산 반도체 장비까지 中 수출 옥죈다…한미반도체·주성엔지니어링 영향권",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 12:41",
+   "url": "https://www.hankyung.com/article/202612212545i"
+  },
   {
    "id": "6f1f04a8fb62",
    "cat": "공시",
@@ -35,6 +67,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-21 12:21",
    "url": "https://www.hankyung.com/article/202612212639i"
+  },
+  {
+   "id": "0ec2340b39a6",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 전국법관대표회의 임시회의 정회…오후1시30분 속개",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 12:21",
+   "url": "https://www.hankyung.com/article/2026122126457"
   },
   {
    "id": "0b5586d475a8",
@@ -42626,48 +42668,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 11:00",
    "url": "https://www.hankyung.com/article/202612148338i"
-  },
-  {
-   "id": "c08e669f372e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[마이애미 G20] 트럼프 \"관세로 호황\"…시진핑 \"보호주의론 성장 불가\" - 뉴시스",
-   "desc": "[마이애미 G20] 트럼프 \"관세로 호황\"…시진핑 \"보호주의론 성장 불가\" 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 10:59",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYdUo2eG84SGNYVkFhRGFISFZBVlphbl9mWnlvMFdwNjI0LWhDemhEY25BM0pjcE53aWNyWkZlNENJVFVyc3JFQjZ5WUNYR203aWFXb2o5UUljNFpFZ3cxNNIBeEFVX3lxTE5hSmNfdElPeHVyUUIxTUlQc0QyZmI2eU9ZVlJManRoYVZkVS13NXdGajBBXzdtUFBPV2w2dV9TdDBRZlkyV21vN1hJcHhELVFUelB1bnJZMGcwZnBTN2lLYVpUWERsbm9GaVgwUUNJMUdhQW1yOWI4cw?oc=5"
-  },
-  {
-   "id": "a8cd10613cce",
-   "cat": "경제",
-   "tags": [],
-   "title": "가족 만류에도 하락장에 베팅하더니…'월가의 전설' 몰락",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 10:58",
-   "url": "https://www.hankyung.com/article/202612150606i"
-  },
-  {
-   "id": "28eff99a3e5f",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI와 이렇게 대화하면 더 안전하다?…170명 실험 결과 '반전'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-15 10:57",
-   "url": "https://www.hankyung.com/article/202612150585g"
-  },
-  {
-   "id": "c3bebc6013af",
-   "cat": "IT",
-   "tags": [],
-   "title": "소니뮤직, 겅호 최대주주 올라…그라비티 게임 사업 시너지 기대",
-   "desc": "[지디넷코리아]일본 소니뮤직엔터테인먼트(이하 소니뮤직)가 국내 게임사 그라비티의 모회사인 겅호온라인엔터테인먼트(이하 겅호) 최대주주에 올랐다.양사가 게임 공동 개발과 지식재산권(IP)을 활용한 신사업을 추진하면서 그…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 10:56",
-   "url": "https://zdnet.co.kr/view/?no=20261214145818"
   }
  ]
 }
