@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-21 22:45",
+ "updated": "2026-12-21 23:00",
  "count": 4000,
  "items": [
+  {
+   "id": "fdd1cb9dad99",
+   "cat": "IT",
+   "tags": [],
+   "title": "초이락, ‘헬로카봇 시즌17: 용사2’ 후반부 합체 카봇 ‘볼트킹’ 공개",
+   "desc": "[지디넷코리아]초이락컨텐츠컴퍼니(이하 초이락)가 크리스마스 시즌을 맞아 대형 2단 합체 완구 헬로카봇 '볼트킹'을 선보인다. 애니메이션 '헬로카봇 시즌17: 용사2' 후반부에서 카봇들의 왕 '카봇X'에 버금가는 위상…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 22:54",
+   "url": "https://zdnet.co.kr/view/?no=20261221225406"
+  },
+  {
+   "id": "ed1a0ba0fff9",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국인공지능법학회, 엄열 과기정통부 실장에 공로상 수여",
+   "desc": "[지디넷코리아]한국인공지능법학회(회장 최경진 가천대 교수)는 국내 인공지능법 발전에 공로를 세운 엄열 과학기술정보통신부 인공지능정책실장과 권창환 수원지방법원 안산지원 부장판사에게 20일 공로상을 수여했다.엄열 과기정…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 22:43",
+   "url": "https://zdnet.co.kr/view/?no=20261221224324"
+  },
+  {
+   "id": "22e0a080fd57",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] AI회사가 자기 AI로 남의 AI연구를 막으면 공정할까요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. AI 회사가 자기 AI로 남의 AI 연구를 막는다면, 과연 공정한 걸까요? 앤쓰로픽이 12월 18일 책임확장책임자 샘의 블로그를 통해 차기 오푸스부터 클로드로 다른…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 22:43",
+   "url": "https://zdnet.co.kr/view/?no=20261221093543"
+  },
+  {
+   "id": "997cfd094300",
+   "cat": "IT",
+   "tags": [],
+   "title": "이레산업, '2026 제9회 대한민국 강소기업 대상' 2관왕 쾌거",
+   "desc": "[지디넷코리아]특수 보안검색장비 전문기업 이레산업(I-Ray, 대표 방두영)이 한국강소기업기업협회가 21일 서울대 호암교수회관에서 개최한 ‘제9회 대한민국 강소기업 대상’에서 혁신상품 보안검색시스템 부문 대상과 (재…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 22:33",
+   "url": "https://zdnet.co.kr/view/?no=20261221223302"
+  },
   {
    "id": "11b6db4ca261",
    "cat": "일반",
@@ -3080,10 +3120,12 @@
   },
   {
    "id": "e9436dbbbc6e",
-   "cat": "업무",
-   "tags": [],
-   "title": "중국에 판 반도체 장비, 고장나도 못 고친다…美 상원 통제법 통과 - 이데일리",
-   "desc": "중국에 판 반도체 장비, 고장나도 못 고친다…美 상원 통제법 통과 이데일리",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, 대중 AI칩 수출통제법 통과…동맹국 장비도 조인다 - 이데일리",
+   "desc": "美 상원, 대중 AI칩 수출통제법 통과…동맹국 장비도 조인다 이데일리",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:45",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW8zTW5zcWgtcHZuQk9FWFJScVJncElDNFJaWUs3aTVPSzlvcUVHbjVmNHl2SG5TZDFzaVFoN214bE5VMVFsUXJ1NzRBaDJjYmE5dkxKMVJCYVl5ZkNqVUZVSlNHUnRIc1djSFFMbmNtOG9rRmV4ZnJZQUdDb1VFRQ?oc=5"
@@ -42678,48 +42720,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 18:26",
    "url": "https://www.hankyung.com/article/2026121518601"
-  },
-  {
-   "id": "cd134f1af12e",
-   "cat": "IT",
-   "tags": [],
-   "title": "에센스·아이크림 잘 팔렸다…GS샵, 스킨케어 주문액 12.3% 증가",
-   "desc": "[지디넷코리아]GS샵에서 올해 에센스와 아이크림 등 피부 관리 제품의 인기가 높아진 것으로 나타났다. GS샵은 이러한 소비 흐름에 맞춰 연말 TV홈쇼핑과 모바일 앱에서 뷰티 상품 판매를 강화한다.올해 1~11월 GS…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 18:25",
-   "url": "https://zdnet.co.kr/view/?no=20261215182549"
-  },
-  {
-   "id": "c4083505f5d5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "포스코 전기강판에 49.8% '관세 폭탄'…대만, 5년 부과 확정 - 한국신용신문",
-   "desc": "포스코 전기강판에 49.8% '관세 폭탄'…대만, 5년 부과 확정 한국신용신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 18:25",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NYTgtTXdQdjE1XzU4RjRuRVZ2ZXJjbHRaa2wwaWRLTTAwa2M4RGZ3b0NHYkRlcEJqSndhQ1M0TE44blFSMDFnUFJCa2tLNGd6dHBabzdYY1VYQkowYkVJSHl6TFkxT0MzTzhF?oc=5"
-  },
-  {
-   "id": "3d7973d45e1b",
-   "cat": "사회",
-   "tags": [],
-   "title": "인천공항, 구글 제미나이 체험부스 운영",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 18:25",
-   "url": "https://www.hankyung.com/article/2026121518651"
-  },
-  {
-   "id": "58507ee319e2",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 고향 돌아가는 쌍둥이 판다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 18:25",
-   "url": "https://www.hankyung.com/article/2026121518641"
   }
  ]
 }
