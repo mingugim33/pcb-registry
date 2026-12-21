@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-21 21:30",
+ "updated": "2026-12-21 21:45",
  "count": 4000,
  "items": [
+  {
+   "id": "a7f7b5d4a329",
+   "cat": "업무",
+   "tags": [],
+   "title": "코오롱그룹, 이규호 신임 회장 체제 출범",
+   "desc": "코오롱그룹은 21일 이사회 결의를 거쳐 이규호 코오롱 대표이사 부회장을 신임 회장으로 선임한다고 밝혔다. 이규호 회장은 코넬대학교 호텔경영학과 졸업 후 2012년 코오롱인더스트리 구미공장 차장으로 입사했다. 이후 코…",
+   "src": "디일렉",
+   "date": "2026-12-21 21:33",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67167"
+  },
+  {
+   "id": "ac08ba17a5b3",
+   "cat": "업무",
+   "tags": [],
+   "title": "KAI, AI 탑재 무인기와 FA-50 동반 비행 성공",
+   "desc": "한국항공우주산업(KAI)은 지난 18일 전남 고흥 상공에서 FA-50과 다목적 무인기 AAP-150의 유·무인 복합 비행 시험에 성공했다고 21일 밝혔다.AAP-150은 KAI가 2024년부터 자체 개발 중인 다목적…",
+   "src": "디일렉",
+   "date": "2026-12-21 21:33",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67169"
+  },
   {
    "id": "fdcc1fe50366",
    "cat": "업무",
@@ -13,6 +33,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 21:26",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56SmE3M3pUVS1BaXBEX1puOW5zY1luX1AxYlFaRzhaM0w4d0FWc2pLOEZaYkU1djBuWDlGX3RtNjBYT2hGV19JcmRueGRWZ21EZUNXaFF5cUMxQ1RGQURKclJaY2RfbHlBRWc?oc=5"
+  },
+  {
+   "id": "3b1ce56c5a87",
+   "cat": "경제",
+   "tags": [],
+   "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 21:25",
+   "url": "https://www.hankyung.com/article/202612213929i"
   },
   {
    "id": "a3ea590a637c",
@@ -42684,36 +42714,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 18:11",
    "url": "https://www.hankyung.com/article/2026121519621"
-  },
-  {
-   "id": "73bbcdfcd918",
-   "cat": "IT",
-   "tags": [],
-   "title": "예술이 시작되는 곳, 콤팩트한 작업 공간을 위한 휴이온의 신제품 Kamvas 12 (Gen 3) 출시",
-   "desc": "[지디넷코리아] 로스앤젤레스 2026년 12월 15일 /PRNewswire/ -- 휴이온(Huion)이 오늘 모든 판매 플랫폼에서 Kamvas 12 (Gen 3) 액정 태블릿을 공식 출시했다. 미술 애호가와 미술 전…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 18:10",
-   "url": "https://zdnet.co.kr/view/?no=20261215181003"
-  },
-  {
-   "id": "bba693b7d303",
-   "cat": "IT",
-   "tags": [],
-   "title": "'전 국민 무료 AI 나왔다' 들썩…기차표 예매 시켜봤더니",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-15 18:10",
-   "url": "https://www.hankyung.com/article/2026121519121"
-  },
-  {
-   "id": "1966af253048",
-   "cat": "IT",
-   "tags": [],
-   "title": "임성근 셰프도 AI로 구현…KT알파 쇼핑, 방송 제작에 AI 활용 확대",
-   "desc": "[지디넷코리아]홈쇼핑 방송에 인공지능(AI)으로 구현한 유명 셰프와 쇼호스트가 등장한다. 해외에 직접 나가지 않고도 현지 명소를 배경으로 여행 상품을 소개하고, 모델이 착용하지 않은 옷도 AI를 활용해 착장 영상으로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 18:09",
-   "url": "https://zdnet.co.kr/view/?no=20261215180830"
   }
  ]
 }
