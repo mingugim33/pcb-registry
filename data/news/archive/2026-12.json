@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 13179,
+ "count": 13186,
  "items": [
+  {
+   "id": "c92cbfc6db95",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG-한화, 방산 배터리 맞손…차세대 장갑차에 공급",
+   "desc": "LG에너지솔루션이 한화에어로스페이스에 방산용 배터리를 공급한다. 차륜형 장갑차 '타이곤(TIGON)' 하이브리드 모델(E-타이곤)에 탑재될 것으로 21일 확인됐다. 한화에어로스페이스의 대형 무인지상차량(H-UGV)도…",
+   "src": "디일렉",
+   "date": "2026-12-21 18:37",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67047"
+  },
+  {
+   "id": "a94f4d432d39",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KS인더스트리 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 18:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000389"
+  },
   {
    "id": "7bebe0c6449e",
    "cat": "공시",
@@ -39,6 +61,18 @@
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9idU1OZEVsaUZiZUdKZTZLNG91M3B0aU5XWHlPRl92ODFxX0xsYXowbWpIN1Z3bnRMVXhVUjdYZlhXc0EtSDJfVGRtTm8?oc=5"
   },
   {
+   "id": "29fc5c7b4feb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 강화에 中 “단호한 조치” 경고 - 서울경제",
+   "desc": "美 반도체 수출통제 강화에 中 “단호한 조치” 경고 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 18:25",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42eFlHR0FpRlo1ZzljTVN3bWRPenR6a0haTnhQNXFRdVBWUi1yaVZsaGhIQ1NDQVdyeG8xRnpWMm9nUWN4MDRjX1N2czBCSjZfa1HSAVNBVV95cUxNN0ZWWm5uWVp6V29SQUJQZ0hyeFRaUzJYNGpwSzVSU09MNklRUlEwZ2VSMXk4LVlOT1VObk90a2FDSTVBTmxuTkFPVEtGS0RnYkhSMA?oc=5"
+  },
+  {
    "id": "2e5adf77d527",
    "cat": "공시",
    "tags": [
@@ -49,6 +83,16 @@
    "src": "DART 공시",
    "date": "2026-12-21 18:16",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000391"
+  },
+  {
+   "id": "1003e88b1551",
+   "cat": "일반",
+   "tags": [],
+   "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
+   "desc": "아파트 내 배달 오토바이 출입 제한을 둘러싼 갈등이 고조되고 있다. 배달노조는 부당한 대우가 예상되는 배달을 불이익 없이 거절할 권리를 보장하라고 플랫폼 기업에 요구했다. 정부가 대책 마련에 나서면서 입주민과 라이더…",
+   "src": "전자신문",
+   "date": "2026-12-21 18:13",
+   "url": "https://www.etnews.com/20261221000387"
   },
   {
    "id": "68f80b7a9191",
@@ -167,6 +211,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 18:02",
    "url": "https://zdnet.co.kr/view/?no=20261221175211"
+  },
+  {
+   "id": "e15c58812802",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, ‘中 첨단 AI칩 수출통제법’ 통과 - 부산일보",
+   "desc": "美 상원, ‘中 첨단 AI칩 수출통제법’ 통과 부산일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 18:02",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FNTRjVFNjeW1YWkNYN2FWRjZKd1JjOWVIeFhsOXBtRXJiZmZ0ckNzdWhxbUVIaXlBWEZjTTl0dWZUQ1dnbENaMWl6QVAtcWoxUUR0a1l5NHlxa0VWQ19CZTBwa0JWWEdicDA2UTlRMHlWenFD?oc=5"
   },
   {
    "id": "50cc680aa19f",
@@ -743,6 +799,18 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aUxoRExlWWc0M1R0ZVRyNWlXU0YxSnVmRTZvTzNkSndRdDd6NW5oOE83LWR3Q2R0RGk5a3E4eHJyY2xDOTlmOHRSYmMzMVhfb1E?oc=5"
   },
   {
+   "id": "e597774640fe",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 美상원 반도체 수출통제법 통과에 반발‥\"단호히 조치할 것\" - MBC 뉴스",
+   "desc": "中, 美상원 반도체 수출통제법 통과에 반발‥\"단호히 조치할 것\" MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 17:45",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SHFVM0t1OS1ydl9UWnRPNGszWkF1OE1ZRGxySTVySWdIZWoxUUNuaHhLY3FZMkNhalJKeDdONlkweDZ6VHk2cjJJTDIyQzQ4UW5FdXlWc0syT1hrOW1TY0ljcXJEVUlmUjhlVWczQWNCS3hLUFHSAXZBVV95cUxQX0xlVmFEV3VnTTlDcHFORm5xZUNGcUxYMjVCM0ZaRm5lcFAwbTYzRFpYRG15WnJMSGZjbFFMS2hoSXpDdFc2TDFONWZoZ3pacnd3Y0s2VksxckRXX0hRZVJ3c21nTnNpMVZMa1haQkZtcTlIcmN3?oc=5"
+  },
+  {
    "id": "1cd338cecf39",
    "cat": "공시",
    "tags": [
@@ -843,6 +911,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-21 17:42",
    "url": "https://www.hankyung.com/article/2026122136771"
+  },
+  {
+   "id": "fde7d09d8268",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중, \"미 수출통제법은 불법 제제…단호히 조치할 것\" - mnews.sbs.co.kr",
+   "desc": "중, \"미 수출통제법은 불법 제제…단호히 조치할 것\" mnews.sbs.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 17:42",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zUE0yZjB1MHRCQ0E1NWdpeTVyTXJScUFsRmhfZFd1ZnhnQmEtSDBkUHlnV2tXUVVLa1NGemVUdDBYYWpvXzVZQ19ncUdzUUNUTDA3R0tMOHNBVFpVN2QtbDhCekZYTEJHNGc?oc=5"
   },
   {
    "id": "f0b8c4d742f8",
