@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-21 21:45",
+ "updated": "2026-12-21 22:00",
  "count": 4000,
  "items": [
+  {
+   "id": "82c76bbe80db",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스 협력사 간 특수배관 특허분쟁…BKM 잇단 패소",
+   "desc": "[지디넷코리아]SK하이닉스 협력사 간 반도체 공정 특수배관 특허분쟁에서 CNS시스템즈(씨앤에스시스템즈)가 또 웃었다. 특수배관업체 BKM(비케이엠)이 CNS시스템즈의 특허침해를 주장해왔지만 또 한 번 특허심판원 설득…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 21:45",
+   "url": "https://zdnet.co.kr/view/?no=20261221213254"
+  },
   {
    "id": "a7f7b5d4a329",
    "cat": "업무",
@@ -229,6 +239,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-21 20:00",
    "url": "https://www.hankyung.com/article/202612213624i"
+  },
+  {
+   "id": "a81959ce3015",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, 첨단 AI칩 수출통제 법안 가결… 발효시 韓도 영향권 - 세계일보",
+   "desc": "美 상원, 첨단 AI칩 수출통제 법안 가결… 발효시 韓도 영향권 세계일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 20:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ySWVFQXZ3RVczOFdSb2FGYk1xMFpPSnVuRTlYMlAxNk5lajVQVU5VbXVoSHpGbzdBdy1ub2tZbktIS2Z2c085bWJfNVdkS3VPWWZlWXFhYzBxMDlkakwtSVQyTUxKeWE3VHZ3?oc=5"
   },
   {
    "id": "11a279d2d6a7",
@@ -6289,6 +6311,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 11:38",
    "url": "https://zdnet.co.kr/view/?no=20261221113811"
+  },
+  {
+   "id": "a86131fc9081",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, 대중 반도체 수출통제 강화…韓 업계 긴장 - 센머니",
+   "desc": "美 상원, 대중 반도체 수출통제 강화…韓 업계 긴장 센머니",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 11:35",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGdk5taVl3UXYxZFlJUWxQSndjVXVnZ3FWN1ozQjF3aVgtSnFiMi1abHFOa2tpUWpSZXQzLTI2SmFIUVpreHZZMGVuR2lmczNBeXBBaDg3VGI2MU82QjBTOEFFbUQ4RXgteUJiUA?oc=5"
   },
   {
    "id": "c68c72763111",
@@ -42680,40 +42714,6 @@
    "src": "DART 공시",
    "date": "2026-12-15 18:13",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000503"
-  },
-  {
-   "id": "dde86f0f7bdf",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)티에스아이 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-15 18:12",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215901815"
-  },
-  {
-   "id": "d9e544b481df",
-   "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "이소영 \"낡은 규제 깨는 게 정부 역할…내년엔 스타트업 위해 싸우겠다\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 18:12",
-   "url": "https://www.hankyung.com/article/202612151754i"
-  },
-  {
-   "id": "22a14c81dd53",
-   "cat": "사회",
-   "tags": [],
-   "title": "거리로 나온 '조희대 탄핵 공방'…전국 총학, 정치권에 공개질의",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 18:11",
-   "url": "https://www.hankyung.com/article/2026121519621"
   }
  ]
 }
