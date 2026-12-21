@@ -1,7 +1,69 @@
 {
  "month": "2026-12",
- "count": 13291,
+ "count": 13300,
  "items": [
+  {
+   "id": "d3d34cdb069b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 2% 상승·대중 수출 규제 강화에도 연말 랠리 기대 - 뉴스핌",
+   "desc": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 2% 상승·대중 수출 규제 강화에도 연말 랠리 기대 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 23:29",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOUd4djI4RGdVR3ZEVFlPRjhFMG1EQ3Azelg3UUxIZFRJNmtjVm5GVVpzM1hCcTRZRm1kclZSRGZHM2dBcTJOQUxMVUY3YWJnN2didFFDd21qWkhL?oc=5"
+  },
+  {
+   "id": "82a0364a6630",
+   "cat": "사회",
+   "tags": [],
+   "title": "130명이 2384명 되기까지…'대통령 모교' 9시간의 기록 [현장+]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 23:19",
+   "url": "https://www.hankyung.com/article/202612213888H"
+  },
+  {
+   "id": "d1917b240a2c",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 중앙대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 23:14",
+   "url": "https://www.hankyung.com/article/2026122139857"
+  },
+  {
+   "id": "f564ab33dd08",
+   "cat": "IT",
+   "tags": [],
+   "title": "클룩, 방한 외국인 야간관광 예약 26.9%↑…10~11월은 33.6% 증가",
+   "desc": "[지디넷코리아]클룩이 올해 1~11월 방한 외국인 여행객의 야간관광 상품 예약 데이터를 분석한 결과, 예약 건수가 전년 동기 대비 26.9% 늘었다. 특히 10~11월에는 전년 동기 대비 33.6% 증가하며 연말이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 23:13",
+   "url": "https://zdnet.co.kr/view/?no=20261221231320"
+  },
+  {
+   "id": "dfcddceeb23d",
+   "cat": "IT",
+   "tags": [],
+   "title": "마리트, 해외 예약 1위 모두 일본 도시…중국 투어&액티비티 약 21배↑",
+   "desc": "[지디넷코리아]마이리얼트립이 올해 1~11월 해외여행 상품 예약 데이터를 분석한 결과, 일본 도시들이 항공권·숙박·투어&액티비티 세 부문 1위를 모두 차지했다. 중국 여행에서는 무비자 입국 시행 이후 2년 만에 현지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 23:06",
+   "url": "https://zdnet.co.kr/view/?no=20261221230621"
+  },
+  {
+   "id": "41046a210335",
+   "cat": "IT",
+   "tags": [],
+   "title": "인테이크, ‘제4회 K-푸드+ 수출탑’ 300만불 우수상",
+   "desc": "[지디넷코리아]인테이크가 농림축산식품부가 주최하고 한국농수산식품유통공사(aT)가 주관하는 '제4회 K-푸드+ 수출탑'에서 300만불 우수상을 받았다. 지난 4일 한국무역협회 주관 '제63회 무역의 날' 기념식에서 2…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 23:01",
+   "url": "https://zdnet.co.kr/view/?no=20261221230127"
+  },
   {
    "id": "fdd1cb9dad99",
    "cat": "IT",
@@ -11,6 +73,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 22:54",
    "url": "https://zdnet.co.kr/view/?no=20261221225406"
+  },
+  {
+   "id": "8fc8a4217ab8",
+   "cat": "사회",
+   "tags": [],
+   "title": "선관위 특검, 허철훈 재소환 조사 종료…11시간30분만에 종료",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-21 22:46",
+   "url": "https://www.hankyung.com/article/2026122139757"
   },
   {
    "id": "ed1a0ba0fff9",
@@ -51,6 +123,16 @@
    "src": "전자신문",
    "date": "2026-12-21 22:30",
    "url": "https://www.etnews.com/20261221000341"
+  },
+  {
+   "id": "0ee45dcb9889",
+   "cat": "국제",
+   "tags": [],
+   "title": "급식 밥 두 그릇 먹었다가…질책에 촬영까지 당한 고교생들",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 22:29",
+   "url": "https://www.hankyung.com/article/2026122139677"
   },
   {
    "id": "741dff4302be",
@@ -2989,6 +3071,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:51",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jVmlxeE1SVmtGSUdQMkVCVDFhcU1JRVdjQ3NLSkVKSG1uUEl3VkFfbElXUDhYUWpwS2RwOXZmMXZiTWhrV1hWdkVsc1dkNVpSMEtqWVpQMmQ0dWdtaTJCdVJJcnBaWmRiVVB0N3hn?oc=5"
+  },
+  {
+   "id": "424f4c57c142",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 미 반도체 수출통제법 통과에 “단호하게 반대···주권·이익 지키겠다” - 경향신문",
+   "desc": "중국, 미 반도체 수출통제법 통과에 “단호하게 반대···주권·이익 지키겠다” 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 16:51",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vaDRSR3BTV2tYbnhRTmxnNXZncUdRV1pkbmczT285Smw0VUdQWFR3M3RYNTlYdXd1TnA5TWdvVUtfWENzUUpoTXNFSm9ULUxmQVF1NXo4LUxPZ9IBX0FVX3lxTE1WN0VBRFduVlRObTh3TlhIZ0FOYVBhQzBIWEJ6RGZDOTFvUWNsc1NORWpQZUt2V3pBSlgycFlndVo1aFdBOEh0TWRPempvRGxLWkNhdkQyNmFEbmhXb21N?oc=5"
   },
   {
    "id": "31290ee6d836",
