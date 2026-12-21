@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-21 20:15",
+ "updated": "2026-12-21 20:30",
  "count": 4000,
  "items": [
+  {
+   "id": "29056fe95eed",
+   "cat": "IT",
+   "tags": [],
+   "title": "놀이공원 안 부럽네...바운스 유니버스 부산, 방문객 10만명 돌파",
+   "desc": "[지디넷코리아]부산 기장군 오시리아 관광단지에 들어선 대형 실내 테마파크 '바운스 유니버스 부산'이 개장 5개월여 만에 누적 방문객 10만명을 넘어섰다. 날씨에 관계없이 놀이시설을 이용할 수 있다는 점에서 가족 단위…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 20:26",
+   "url": "https://zdnet.co.kr/view/?no=20261221202300"
+  },
+  {
+   "id": "7d5a9bd2b1a6",
+   "cat": "IT",
+   "tags": [],
+   "title": "강남언니, 강남 이어 명동에 외국인 전용 뷰티센터 '언니가이드' 개소",
+   "desc": "[지디넷코리아]미용의료 플랫폼 강남언니가 외국인 관광객이 몰리는 서울 명동에 오프라인 거점을 마련했다. 강남에 이어 명동까지 서비스 접점을 확대해 한국을 찾는 외국인의 미용의료 수요를 흡수한다는 전략이다.강남언니 운…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 20:20",
+   "url": "https://zdnet.co.kr/view/?no=20261221201913"
+  },
+  {
+   "id": "d88e19c537dd",
+   "cat": "IT",
+   "tags": [],
+   "title": "SISA, IDC 마켓스케이프 2026 아시아태평양(일본 및 중국 제외) 관리형 보안 서비스 부문 메이저 플레이어로 선정",
+   "desc": "[지디넷코리아] 벵갈루루, 인도, 2026년 12월 21일 /PRNewswire/ -- 결제 생태계를 위한 사이버 보안 분야의 글로벌 선도 기업 SISA가 2026 IDC 마켓스케이프 아시아태평양(일본 및 중국 제외…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 20:10",
+   "url": "https://zdnet.co.kr/view/?no=20261221201004"
+  },
+  {
+   "id": "2ccb9c9b6c9c",
+   "cat": "경제",
+   "tags": [],
+   "title": "“다른 플랫폼도 배달 혜택 묶는데”…쿠팡 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 20:00",
+   "url": "https://www.hankyung.com/article/202612213624i"
+  },
   {
    "id": "11a279d2d6a7",
    "cat": "사회",
@@ -11,6 +51,46 @@
    "src": "한국경제 사회",
    "date": "2026-12-21 19:46",
    "url": "https://www.hankyung.com/article/2026122138147"
+  },
+  {
+   "id": "94444f977503",
+   "cat": "국제",
+   "tags": [],
+   "title": "헐값에 팔릴 뻔한 14세기 명작…'예상가 13억원' 경매 나온다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 19:42",
+   "url": "https://www.hankyung.com/article/2026122138077"
+  },
+  {
+   "id": "1666cf59977a",
+   "cat": "경제",
+   "tags": [],
+   "title": "우리은행, AI 에이전트 250여개 도입한다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 19:35",
+   "url": "https://www.hankyung.com/article/2026122138131"
+  },
+  {
+   "id": "05ddea2a132e",
+   "cat": "경제",
+   "tags": [],
+   "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-21 19:24",
+   "url": "https://www.hankyung.com/article/202612213804i"
+  },
+  {
+   "id": "71b6b8afe696",
+   "cat": "IT",
+   "tags": [],
+   "title": "아리바이오, 中 푸싱제약과 경구용 치매약 AR1001 글로벌 판권 본계약",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-21 19:23",
+   "url": "https://www.hankyung.com/article/202612213809i"
   },
   {
    "id": "489ef4e7aa91",
@@ -739,10 +819,8 @@
   {
    "id": "50cc680aa19f",
    "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "고객 대신 AI 동맹, 달라진 '구광모 메시지'",
+   "tags": [],
+   "title": "고객에서 AI 동맹으로…달라진 신년 메시지",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-21 18:01",
@@ -1036,7 +1114,7 @@
    "id": "8a55acfdb27b",
    "cat": "국제",
    "tags": [],
-   "title": "중동 확전에 유가 90달러 재돌파",
+   "title": "중동 포성 커지자 유가 90弗 재돌파",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-21 17:55",
@@ -1108,7 +1186,7 @@
    "id": "1db78714db8a",
    "cat": "경제",
    "tags": [],
-   "title": "'서울 갔으면 인생 달라졌겠죠'…'8년째 소득 0' 청년 수두룩",
+   "title": "'서울 갔으면 인생 달라졌겠죠'…지방 남았더니 '8년째 소득 0'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-21 17:54",
@@ -1186,7 +1264,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "ARM 담보로 오픈AI에 몰빵 투자…휘청거리는 '손정의 제국'",
+   "title": "Arm·오픈AI에 자산 75% 몰빵…휘청거리는 '손정의 제국'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-21 17:52",
@@ -1206,7 +1284,7 @@
    "id": "3b8ce2e8b421",
    "cat": "업무",
    "tags": [],
-   "title": "[단독] 메모리 기술력 자신감 붙었다…삼성, AI 불확실성에도 HBM 증산",
+   "title": "[단독] \"메모리 수요 여전히 강하다\"…삼성, AI 불확실성에도 HBM 증산",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-21 17:51",
@@ -1468,7 +1546,7 @@
    "id": "141fd1dfa71a",
    "cat": "경제",
    "tags": [],
-   "title": "위기마다 살아난 '불사조'…이번에도 반전 쓸까",
+   "title": "위기 때마다 살아난 '불사조'…이번엔",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-21 17:42",
@@ -1598,7 +1676,7 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "美 반도체 수출통제법 통과…중국 뚫은 K소부장 타격 받나",
+   "title": "美 반도체 수출통제법 상원 통과…中 뚫은 K소부장 타격 받나",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-21 17:39",
@@ -1754,7 +1832,7 @@
    "id": "6bac2cf2af30",
    "cat": "사회",
    "tags": [],
-   "title": "법관 대표들 \"曺탄핵에 유감\"",
+   "title": "법관 대표들 \"대법원장 탄핵에 깊은 유감\"",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-21 17:34",
@@ -1856,7 +1934,7 @@
    "id": "846d03bc6335",
    "cat": "IT",
    "tags": [],
-   "title": "'기적의 비만약' 등장에…당뇨 첫 치료제도 바꼈다",
+   "title": "'기적의 비만약' 등장에…1순위 당뇨 치료제도 교체",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-21 17:32",
@@ -2002,7 +2080,7 @@
    "id": "25d0c53b0675",
    "cat": "경제",
    "tags": [],
-   "title": "섬유기업 DI동일, 로봇 위탁생산 진출",
+   "title": "DI동일, 로봇 위탁생산 시장 진출",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-21 17:29",
@@ -42628,92 +42706,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-15 18:05",
    "url": "https://www.hankyung.com/article/2026121519771"
-  },
-  {
-   "id": "64bd9c632ca0",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] 삼성 TV, AI 스포츠 모드 선보여",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 18:05",
-   "url": "https://www.hankyung.com/article/2026121520421"
-  },
-  {
-   "id": "62398fd41caa",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 - YTN",
-   "desc": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 18:05",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xN3VmZm5CYm5va0JqMkJFS0c0ZVBnX1BNSnJ3Z1l3emdyV3E3c2RXR3hsczdZTlFjek1hS01oSTVZR0MtdS1UWk5zR1JfVUl5elZvRzgzelpmTTB0bnFB?oc=5"
-  },
-  {
-   "id": "c629c3935c46",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 - YTN",
-   "desc": "트럼프 \"대중 반도체 수출 통제 어려워\"...미중 만찬 앞두고 허용론 시사 YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 18:05",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQcFQ5cTZNQ3ZYOE8waEdSYld2bmlvaFFrNjI2eWNvanhZSHVwU1VqUTkyNjBIZmhGM01pYjYyeG1KTHJiZTNVUHM1ODc5S3hZZzhrZHlLa3NkS243M21VWTh2TlZuc3lwUlhwV2tRZW1reGJNS1E?oc=5"
-  },
-  {
-   "id": "a3ada59b4f1b",
-   "cat": "국제",
-   "tags": [],
-   "title": "韓 어뢰발사관 밀반출 의혹에 대만 \"노코멘트\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-15 18:04",
-   "url": "https://www.hankyung.com/article/2026121519601"
-  },
-  {
-   "id": "c06f63648db8",
-   "cat": "경제",
-   "tags": [],
-   "title": "HD현대일렉, 韓·美 공장 증설에 6000억 투자",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 18:04",
-   "url": "https://www.hankyung.com/article/2026121519781"
-  },
-  {
-   "id": "7bee6fcbd822",
-   "cat": "경제",
-   "tags": [],
-   "title": "19년만에 CI 바꾼 이스타 \"내년 中시장 공략\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 18:03",
-   "url": "https://www.hankyung.com/article/2026121519761"
-  },
-  {
-   "id": "72f5f5c0e49b",
-   "cat": "경제",
-   "tags": [],
-   "title": "KT&G 노리던 칼 아이컨의 몰락",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 18:03",
-   "url": "https://www.hankyung.com/article/2026121519061"
-  },
-  {
-   "id": "d010ccb96b43",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[마이애미 G20]미·중 관세 유예 연장 여부에 中 \"적절한 때 발표\" - 뉴시스",
-   "desc": "[마이애미 G20]미·중 관세 유예 연장 여부에 中 \"적절한 때 발표\" 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 18:02",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKLWR2a1d6WTBTamlRaE44S0RmV0dIRXBVeVM0ZmZxS0RvUEx5OHpveTlXSFJkaWRWMGtpMkxWenk5ZzdabHpGZ01SUi00NU1ic2hSWDZBa1dTWExIVEt1c9IBeEFVX3lxTE1aQkcyaU1GYXpYcFBmUlJ2M3NpT180anRSLWVEQjZDaVhtdFFGZ1JNRGRoM2Z5cTJZOVFFY2RhMWlQeTU2a3dIT19fQXRNQlJISllYU2VWby1qbGlmQk1aSGRjOG9CRklfa2JnQm1OZUZXRWlUTHdXbw?oc=5"
   }
  ]
 }
