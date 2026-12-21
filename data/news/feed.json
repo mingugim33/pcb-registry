@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-22 00:15",
+ "updated": "2026-12-22 01:00",
  "count": 4000,
  "items": [
+  {
+   "id": "cc067e4b94b9",
+   "cat": "경제",
+   "tags": [],
+   "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 00:07",
+   "url": "https://www.hankyung.com/article/202612214003i"
+  },
   {
    "id": "d4778ad6251d",
    "cat": "업무",
@@ -50,7 +60,7 @@
    "id": "d1917b240a2c",
    "cat": "사회",
    "tags": [],
-   "title": "[속보] 중앙대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+   "title": "중앙대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-21 23:14",
@@ -75,6 +85,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 23:06",
    "url": "https://zdnet.co.kr/view/?no=20261221230621"
+  },
+  {
+   "id": "8ad5526f67ca",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 상원, 엔비디아 스캔들 속 중국 겨냥 반도체 수출 통제 법안 통과 - Cryptopolitan",
+   "desc": "미 상원, 엔비디아 스캔들 속 중국 겨냥 반도체 수출 통제 법안 통과 Cryptopolitan",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 23:06",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XaG9uekZlZlZMRW5acU1xZ1VVMURISXlCUzE3dnB4QlZPMjBIZlNfVUFRNElydVJRU3lKUi11d19uX2dFcGhnUU9UNlJRNVJQN0tpckF4NUpsZkN6a2ZQU3ktaG1Ya1RnWS1YMnQwaDE0Z3ZhOTdJTFNxUVlhNTg?oc=5"
   },
   {
    "id": "41046a210335",
@@ -1059,7 +1081,7 @@
    "id": "0236fc6c7f32",
    "cat": "증권",
    "tags": [],
-   "title": "이찬진 금감원장 \"주식 장기투자 稅혜택 F4서 검토\"",
+   "title": "이찬진 \"주식 장기투자 稅혜택 F4서 검토\"",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-21 18:21",
@@ -1243,7 +1265,7 @@
    "id": "cd6d492a6a2d",
    "cat": "사회",
    "tags": [],
-   "title": "사라진 한국산 어뢰발사관…경찰, 대만에 국제공조 요청",
+   "title": "사라진 한국산 어뢰발사관 경찰, 대만에 공조 요청 채비",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-21 18:06",
@@ -3285,12 +3307,10 @@
   },
   {
    "id": "e9436dbbbc6e",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 상원, 대중 AI칩 수출통제법 통과…동맹국 장비도 조인다 - 이데일리",
-   "desc": "美 상원, 대중 AI칩 수출통제법 통과…동맹국 장비도 조인다 이데일리",
+   "cat": "업무",
+   "tags": [],
+   "title": "중국에 판 반도체 장비, 고장나도 못 고친다…美 상원 통제법 통과 - 이데일리",
+   "desc": "중국에 판 반도체 장비, 고장나도 못 고친다…美 상원 통제법 통과 이데일리",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:45",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW8zTW5zcWgtcHZuQk9FWFJScVJncElDNFJaWUs3aTVPSzlvcUVHbjVmNHl2SG5TZDFzaVFoN214bE5VMVFsUXJ1NzRBaDJjYmE5dkxKMVJCYVl5ZkNqVUZVSlNHUnRIc1djSFFMbmNtOG9rRmV4ZnJZQUdDb1VFRQ?oc=5"
@@ -42710,26 +42730,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-15 18:53",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9STktFZDBQYXdJQ05sTHpzUGNoMDNlSUtZUUtHU04zNDRHYnJ4U1ZZWGlmVGlIenFGN3V0eDJjdGxXdkRvcnpJeThfaHdwdG5tdGR0Q2tsZEo?oc=5"
-  },
-  {
-   "id": "be4e106cf279",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"한국선 29만원인데 중국은 6만원\"…후기 쏟아진 '마라자로'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 18:45",
-   "url": "https://www.hankyung.com/article/2026121520897"
-  },
-  {
-   "id": "6bab5aa49627",
-   "cat": "업무",
-   "tags": [],
-   "title": "한층 과감해진 시진핑, 힘 빠진 트럼프…中 과잉생산·환율조작 지적 못할 듯 [워싱턴나우+]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-15 18:43",
-   "url": "https://www.hankyung.com/article/202612151748i"
   }
  ]
 }
