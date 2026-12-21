@@ -1,7 +1,155 @@
 {
- "updated": "2026-12-21 16:15",
+ "updated": "2026-12-21 16:30",
  "count": 4000,
  "items": [
+  {
+   "id": "897db4b2b7af",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼천리 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000274"
+  },
+  {
+   "id": "9f8bd9e961f6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)오션이앤아이 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000276"
+  },
+  {
+   "id": "033a05d9b0c4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑스페릭스 - [기재정정]타법인주식및출자증권처분결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900576"
+  },
+  {
+   "id": "b33b8c5f0a11",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, ‘반도체 수출통제법’ 통과 - 미디어데일",
+   "desc": "美 상원, ‘반도체 수출통제법’ 통과 미디어데일",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 16:25",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15NHdLeWRCME9PUWw1NTlwUVVnRVAyaS13OEwzV1RkZXQzSlVVRHMxeEVlNmtkR2FYVEVjbk8wQzYtemNqUTNFYkVHdUxJS3hBMWVFNHVZNFFYZnJyX1QzelJqSGphTDJDM2Zr?oc=5"
+  },
+  {
+   "id": "4daa2aec819b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔젠바이오 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000255"
+  },
+  {
+   "id": "b5d222639b91",
+   "cat": "업무",
+   "tags": [],
+   "title": "큐빅셀, 삼성전자와 공동 개발한 홀로그램 검사장비 양산 추진",
+   "desc": "국내 검사장비 업체 큐빅셀이 삼성전자와 공동 개발한 첨단 패키징용 홀로그램 검사장비의 본격 양산을 추진한다. 기존 광학 장비로는 여러 차례 촬영해야 했던 반도체 적층 구조물을 한 번의 스캔으로 검사할 수 있는 장비다…",
+   "src": "디일렉",
+   "date": "2026-12-21 16:22",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67134"
+  },
+  {
+   "id": "a130662e77fb",
+   "cat": "IT",
+   "tags": [],
+   "title": "뉴빌리티, 미국 대학에 배달로봇 '뉴비' 50대 공급",
+   "desc": "[지디넷코리아]피지컬 인공지능(AI) 기업 뉴빌리티가 미국 대학 캠퍼스 4곳에 자율주행 배달로봇 뉴비 50대를 공급했다고 21일 밝혔다. 국내 로봇 기업이 미국 대학 캠퍼스 식음료 배달에 실외 자율주행 로봇을 상용…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:22",
+   "url": "https://zdnet.co.kr/view/?no=20261221162152"
+  },
+  {
+   "id": "3013bbf96df5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨메스로보틱스 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000212"
+  },
+  {
+   "id": "06c4abda2638",
+   "cat": "IT",
+   "tags": [],
+   "title": "ICT폴리텍대학, 경기지역 중소기업 맞춤형 ICT 인재 키운다",
+   "desc": "[지디넷코리아]ICT폴리텍대학이 경기지역 중소기업의 정보통신 전문인력 확보와 디지털·AI 전환을 지원하기 위해 기업 맞춤형 인재 양성에 나선다.ICT폴리텍대학은 21일 경기 수원시 경기지방중소벤처기업청에서 경기지방중…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:21",
+   "url": "https://zdnet.co.kr/view/?no=20261221162123"
+  },
+  {
+   "id": "732d258a5ac6",
+   "cat": "IT",
+   "tags": [],
+   "title": "새해 공공 AI 사업 2배 넘게 늘어난다…SW·장비 투자 동반 확대",
+   "desc": "[지디넷코리아]새해 공공 IT 시장에서 인공지능(AI) 관련 사업이 크게 확대된다. 공공부문 AI 사업 건수가 1년 만에 두 배 이상 늘어나는 가운데, 소프트웨어(SW) 개발과 서버 등 ICT 인프라 투자도 증가할…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:21",
+   "url": "https://zdnet.co.kr/view/?no=20261221161658"
+  },
+  {
+   "id": "a93f2424d4ef",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨메스로보틱스 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000210"
+  },
+  {
+   "id": "4c4ce36e4a61",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)범양건영 - 기타경영사항(자율공시) (상장폐지결정 등 효력정지 가처분 신청 취하)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800549"
+  },
+  {
+   "id": "1004631fc257",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔젠바이오 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900536"
+  },
   {
    "id": "58cddf0f8803",
    "cat": "공시",
@@ -109,6 +257,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800486"
   },
   {
+   "id": "372b7b47a207",
+   "cat": "IT",
+   "tags": [],
+   "title": "[써보고서] 공연장 vs 스튜디오용…젠하이저 490·480 PRO 착용해보니",
+   "desc": "[지디넷코리아]모니터링 헤드폰을 고를 때 가장 먼저 마주하는 선택지는 오픈형과 밀폐형이다. 같은 브랜드의 전문가용 제품이라도 하우징 구조에 따라 소리의 결이 달라지고, 작업환경에 따라 쓰임새가 뚜렷하게 갈린다. 기자…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:04",
+   "url": "https://zdnet.co.kr/view/?no=20261221152820"
+  },
+  {
+   "id": "d8812064be9d",
+   "cat": "IT",
+   "tags": [],
+   "title": "남동발전, 국내 최대 ‘해남 태양광 발전사업’ 5819억원 금융약정 체결",
+   "desc": "[지디넷코리아]해남군 문내면과 황산면 일원에 400MW급 태양광 발전소를 건설·운영하는 ‘해남 태양광 발전사업’ 금융약정 체결이 완료됐다.한국남동발전(사장 이현빈)은 공동 출자사인 모아미래도·한아건설과 추진하는 해남…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:04",
+   "url": "https://zdnet.co.kr/view/?no=20261221160405"
+  },
+  {
+   "id": "6f98cfd96f60",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"달라이라마에서 영감\" 한 마디에…'듄3' 中 시사회 줄취소",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 16:04",
+   "url": "https://www.hankyung.com/article/202612213229H"
+  },
+  {
    "id": "e90de4ac8fc6",
    "cat": "공시",
    "tags": [
@@ -167,6 +345,28 @@
    "src": "DART 공시",
    "date": "2026-12-21 16:02",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000192"
+  },
+  {
+   "id": "065aa4506345",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 中 수출통제법 상원 통과 … 삼성·SK, 中 반도체 생산·수출 막히나 - CEO스코어데일리",
+   "desc": "美, 中 수출통제법 상원 통과 … 삼성·SK, 中 반도체 생산·수출 막히나 CEO스코어데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 16:02",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0SDZFMlpueFNfZzFDQTB4MzRVMlk5NzRZYkhSYlEzd3I2RVp1WF9oY1E3OENtaTRxYUFjalh3Q2pENm00QmxGdGRYNHlaeWlJbkZEd1JmRklQUERlUE1yTWxzekpCeFR6?oc=5"
+  },
+  {
+   "id": "6249f1b86a1d",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"3200㎞ 거리서 찰칵\"…유로파 탐사선이 포착한 지구 [우주서 본 지구]",
+   "desc": "[지디넷코리아]얼음으로 뒤덮인 목성의 위성 ‘유로파’를 심층 탐사하기 위해 발사된 미국 항공우주국(NASA) 유로파 클리퍼 탐사선이 이달 초 지구를 근접 통과하면서 촬영한 지구 적외선 이미지가 공개됐다.과학매체 라이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:01",
+   "url": "https://zdnet.co.kr/view/?no=20261221132509"
   },
   {
    "id": "faa68fad38d8",
@@ -229,6 +429,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:00",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTlaU215eU4xQ1ozeEsxWU1JRHFhVFNKSUh3Yi1WVDdyY0tpMzRkYWY3ME9YZTRFY1RlTUxxeV9OV3pGaXQ0Z2lOTW9YWjYtSk9tdkRIZ015dktFdXZrYVRGTklGbEJxVVBzTjZ4T0xFRy1jWF9va1l3bVQ5Q1NmaUQzMXN4NkNzZklSV3VwRUt6NnNoSGJfeS1MWWRnYzhvaHV1RlU4SnAwNW430gFfQVVfeXFMT0xNUHZuQmRoaHJ3T1dVbEU2ZTBhTXF2emM0ZHRzWjVySUJhZ19zVEdMSDMzV0JSY0lNbTlTUWxBOS1QUVNQeVhtUWFaRmxqZXU1QjhsSFBxd0dITDN5WW8?oc=5"
+  },
+  {
+   "id": "7a7dccd6ad0d",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국레드햇 \"AI 발전에 기존 암호체계 안전성 장담 어려워…PQC 전환 서둘러야\"",
+   "desc": "[지디넷코리아]인공지능(AI) 발전으로 기존 암호체계의 안전성을 장담하기 어려워지면서 양자컴퓨터 상용화에 앞서 양자내성암호(PQC) 전환을 서둘러야 한다는 주장이 나왔다.김상곤 한국레드햇 이사는 21일 서울 여의도…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:00",
+   "url": "https://zdnet.co.kr/view/?no=20261221154859"
+  },
+  {
+   "id": "24fba968cd37",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버, '버드' 친구 초대 행사…최대 2만원 지급",
+   "desc": "[지디넷코리아]네이버는 지난 16일 출시한 인공지능(AI) 에이전트 버드 공개를 기념해 친구를 초대하면 포인트를 지급하는 '크리스마스 친구 초대' 행사를 시행한다고 21일 밝혔다.행사에 따른 적립금은 성탄절인 오는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:00",
+   "url": "https://zdnet.co.kr/view/?no=20261221143217"
   },
   {
    "id": "608964c8e381",
@@ -1287,6 +1507,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 14:43",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nODlmTFROV3lfWERndlFsdlJxV1RBUGNXc2NnUmVPdGZUR185UGdScjRuY05lVVdKZlNrNEVnM3RGRWxQdFE3UFhpMGRzeHJ0MHFzNFM4cmVvLTRuZHZ3UE5Sbw?oc=5"
+  },
+  {
+   "id": "c491e3cd41dc",
+   "cat": "업무",
+   "tags": [],
+   "title": "中 반도체 옥죄는 美 의회…삼전닉스에 불똥 튀나 [이슈+] - 에너지경제신문",
+   "desc": "中 반도체 옥죄는 美 의회…삼전닉스에 불똥 튀나 [이슈+] 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 14:43",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zbGh1OWI1R2g1SkV4WDNZSllhUFlnY2o2TV9qUl8zb1p0b3RieFNTODVtRXhxc1BnVkRWMDJlQUQybkE0cm1DY2FVMWRzSkRaV1FGdjNBODhxenM?oc=5"
   },
   {
    "id": "d3a097569562",
@@ -2357,6 +2587,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-21 12:00",
    "url": "https://www.hankyung.com/article/202612212366g"
+  },
+  {
+   "id": "e621d8e11a16",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'방위비 청구서' 내민 트럼프, 다음은 관세?…흔들리는 한미동맹 - 논객닷컴",
+   "desc": "'방위비 청구서' 내민 트럼프, 다음은 관세?…흔들리는 한미동맹 논객닷컴",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 11:59",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Gb0tIbUtqOWVOZnhwVkNwSjJlcmdRNUNZQU1YOVdsa2o2WHZEcDU0RDFlS1B2RTJTT1NScjRTVEhsVmxiblRobGQ5V25mekJJWFlWeEpEYXA3YmIwYll3RllwNDFFQWFW0gFrQVVfeXFMT3ZzTXN1WlFFc2stTGxUNzBTOU41cUJVWkRUUk0yeXNkZVhEdU1vejZScVJTelNUTW5BY3pXcEJEc25Fem1fUDYyeWRiZW1ybDZSZEtvNlU2NHFqNkRZdm9QTFEwUS1XZWJPTnc?oc=5"
   },
   {
    "id": "3a9ffac64e68",
@@ -42471,251 +42713,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-15 15:36",
    "url": "https://zdnet.co.kr/view/?no=20261215153515"
-  },
-  {
-   "id": "f50f394e7d43",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "ASML, 미중 수출규제 갈등에 휘말려…G20서 논의 전망 - Daum",
-   "desc": "ASML, 미중 수출규제 갈등에 휘말려…G20서 논의 전망 Daum",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 15:35",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXR3QydkxuMjZUdFdSeDF4LTlCdTM1YTJsU2gybDd3djBxeWFEZFVzcXNPd0xhQkN0SXNJeXZvWHFMdGJ6VGhFaDNKMA?oc=5"
-  },
-  {
-   "id": "3060deb4bf70",
-   "cat": "업무",
-   "tags": [],
-   "title": "[단독] SK, 일본 정부에 'TSMC급 지원' 받나…미야기에 첫 반도체 공장",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-15 15:34",
-   "url": "https://www.hankyung.com/article/202612151390i"
-  },
-  {
-   "id": "ac2e8a11f974",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"미래기금 일부, 국민연금에 넣자\"…김성주 국고 지원 제안",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-15 15:33",
-   "url": "https://www.hankyung.com/article/2026121514447"
-  },
-  {
-   "id": "f290ec33928d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "시진핑에 먼저 손 내민 다카이치, 돌아서선 中 수출규제 직격 - 파이낸셜뉴스",
-   "desc": "시진핑에 먼저 손 내민 다카이치, 돌아서선 中 수출규제 직격 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 15:31",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KRjkwUlBTc3lDQ25kSHdIRENCbEhISUFRbnVNUFdSYlpqUnFmZUgwdWtsbWRYbWU4RGNOWU9XdTdQWmxpaS1jMkRQVDJPVmc5MTFodGtpckxXZw?oc=5"
-  },
-  {
-   "id": "c0a5a294bfbc",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한신공영 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-15 15:30",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215800958"
-  },
-  {
-   "id": "7dfca9778557",
-   "cat": "일반",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "“AI·보안·미디어 급변…정보통신 법제도 재설계해야”",
-   "desc": "인공지능(AI) 에이전트 확산과 개인정보 유출, 글로벌 플랫폼 공세 등 급격한 정보통신 환경 변화에 대응할 법·제도 기반을 새로 마련해야 한다는 제언이 나왔다. 사후 제재와 부분 개정을 반복하는 방식으로는 기술·시장…",
-   "src": "전자신문",
-   "date": "2026-12-15 15:30",
-   "url": "https://www.etnews.com/20261215000323"
-  },
-  {
-   "id": "e3d27f9c475d",
-   "cat": "IT",
-   "tags": [],
-   "title": "6개월 만에 내려간 석유 최고가…유통업계도 가격 안정 동참",
-   "desc": "[지디넷코리아]정부가 약 6개월 만에 석유 최고가격을 인하한 가운데 석유유통업계도 소비자 유류비 부담 완화에 나섰다.한국석유유통협회는 15일 전국 석유대리점에 공문을 보내 석유제품 가격 안정과 원활한 공급에 협조해…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 15:30",
-   "url": "https://zdnet.co.kr/view/?no=20261215153053"
-  },
-  {
-   "id": "102c979d291f",
-   "cat": "IT",
-   "tags": [],
-   "title": "위메이드 인수 앞둔 네오펄스 \"사업 운영 안정성 최우선\"",
-   "desc": "[지디넷코리아]위메이드 경영권 인수를 추진하는 네오펄스 컨소시엄이 기존 사업의 안정성을 우선하고 중국을 포함한 글로벌 시장에서 사업 확대를 지원하겠다는 구상을 밝혔다. 위메이드는 잔금 지급 일정에 맞춰 임시주주총회를…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 15:30",
-   "url": "https://zdnet.co.kr/view/?no=20261215153003"
-  },
-  {
-   "id": "611322dc8a6c",
-   "cat": "IT",
-   "tags": [],
-   "title": "[김민표 칼럼] 피지컬 AI, 쉬워야 팔린다",
-   "desc": "[지디넷코리아]로봇 회사에 투자하는 VC(Venture Capital)들을 만나보면 한결같은 고민을 듣는다. 어떤 회사가 언제 J-curve를 그리며 매출이 본격적으로 터질지 아무도 확신하지 못한다는 것이다. 하지만…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 15:29",
-   "url": "https://zdnet.co.kr/view/?no=20261215145414"
-  },
-  {
-   "id": "337b29d36d9d",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)알멕 - 최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-15 15:28",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900944"
-  },
-  {
-   "id": "f629faf4920a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 배터리·ESS 수입 안보 조사…추가 관세 검토 - 투데이에너지",
-   "desc": "美, 배터리·ESS 수입 안보 조사…추가 관세 검토 투데이에너지",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 15:25",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qZlF0OGZuRnJTSE5wdS1Pckw0QXIxYWxONkxmTWc4aFAyd3p0aFFUOFlUS0lBWDdXcS1EVG9LYWhTZWJxZUlCRmVQZllLMXNrYXJsaVZvNHMwRzgyZFpIQUE4T01faVViQ1NKMg?oc=5"
-  },
-  {
-   "id": "e4a8f63ae36e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 배터리·ESS 수입 안보 조사…추가 관세 검토 - 투데이에너지",
-   "desc": "美, 배터리·ESS 수입 안보 조사…추가 관세 검토 투데이에너지",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 15:25",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBremduTFBYX1dyZ2FGbGVaYXFQSXM3ZEpNNkRVMk1NclZsejQ5TURHb1lWY0dqUTUycTVBeTRmTy1mZWljZ051S0M1emh0Y2xvYXZZSE52TTB6VzJjR2l3NnZYSWphRnR6NjktVXBR?oc=5"
-  },
-  {
-   "id": "b104850fae07",
-   "cat": "IT",
-   "tags": [],
-   "title": "민주당 의원들, '홈플러스 사태' 김병주 MBK 회장 기소 촉구",
-   "desc": "[지디넷코리아]홈플러스 사태와 관련해 김병주 MBK파트너스 회장 등 경영진의 기소 여부를 논의하는 사건심의위원회 개최를 앞두고 더불어민주당 의원들이 기소와 심의 결과 공개를 촉구했다.민주당 을지키는민생실천위원회 소속…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 15:24",
-   "url": "https://zdnet.co.kr/view/?no=20261215151253"
-  },
-  {
-   "id": "ad037f08cfc7",
-   "cat": "IT",
-   "tags": [],
-   "title": "회장 뽑는 이사회·목소리 내는 노조…달라진 포스코 인선 풍경",
-   "desc": "[지디넷코리아]포스코그룹의 차기 회장 선임 절차가 본격화하는 가운데 노동조합도 차기 수장에게 요구되는 자질과 경영 방향에 대해 목소리를 내기 시작했다. 현직 회장에 대한 우선심사제 폐지로 이사회의 역할이 커진 데다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 15:23",
-   "url": "https://zdnet.co.kr/view/?no=20261215145247"
-  },
-  {
-   "id": "8cea14f3a01b",
-   "cat": "업무",
-   "tags": [],
-   "title": "리벨리온 박성현 \"한국을 'NPU의 고향'으로...대형 상용화 한 발짝 남아\"",
-   "desc": "[지디넷코리아]국내 AI 반도체 기업 리벨리온이 국산 신경망처리장치(NPU)를 앞세워 공공부문 인공지능 전환(AX) 시장의 본격적인 포문을 연다.리벨리온은 15일 서울 용산구 서울드래곤시티에서 공공부문 AX 컨퍼런스…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-15 15:22",
-   "url": "https://zdnet.co.kr/view/?no=20261215151251"
-  },
-  {
-   "id": "bc5dd882240b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "시진핑·트럼프, G20서 관세정책 충돌…엇갈린 세계경제 해법 - 인터내셔널포커스",
-   "desc": "시진핑·트럼프, G20서 관세정책 충돌…엇갈린 세계경제 해법 인터내셔널포커스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-15 15:21",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hajhpQ2JSeGQtZkZKSmtuMTB4dGdrTDMwNVpuYTFKQkthRldqR3g4Uy1NdkNWemo0U1BPZTU4aTJJUEpraVBqV0RmTDdCb0RCVWZGZ3dn?oc=5"
-  },
-  {
-   "id": "03c45458c50e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)오픈엣지테크놀로지 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-15 15:18",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900917"
-  },
-  {
-   "id": "5bb52f22c2af",
-   "cat": "공시",
-   "tags": [
-    "신소재",
-    "공시"
-   ],
-   "title": "(코스닥)나래나노텍 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-15 15:18",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900918"
-  },
-  {
-   "id": "a0a29d6f376b",
-   "cat": "일반",
-   "tags": [],
-   "title": "아파트 지하에 '데이터센터' 생기자…“한겨울에도 에어컨 풀가동·45도 넘는 수돗물 콸콸”",
-   "desc": "일본 오사카의 한 대규모 아파트 단지 지하에 데이터센터가 들어선 뒤 곳곳에서 이상 현상이 발생하고 있다. 어린이집에서는 바닥이 뜨겁게 달아올라 아이들이 더위를 호소하는가 하면 병원에서는 수도꼭지를 틀자 45도가 넘는…",
-   "src": "전자신문",
-   "date": "2026-12-15 15:18",
-   "url": "https://www.etnews.com/20261215000288"
-  },
-  {
-   "id": "dad347a8bfd5",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 8중 추돌사고 30대 버스기사 \"브레이크 작동 안해\" 주장",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 15:16",
-   "url": "https://www.hankyung.com/article/2026121513787"
-  },
-  {
-   "id": "3d53d046f1f6",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)머큐리 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-15 15:15",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215900871"
-  },
-  {
-   "id": "69428534c071",
-   "cat": "업무",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "카카오게임즈, 라인게임즈 '드래곤 플라이트 키우기' 판권 확보",
-   "desc": "카카오게임즈가 라인게임즈에 270억원 규모의 지분 투자를 결정한 지 하루 만에 신작 게임의 글로벌 판권을 확보했다. 신작은 2012년 카카오톡 게임 플랫폼의 초기 흥행을 이끈 '드래곤 플라이트'의 지식재산권(IP)…",
-   "src": "디일렉",
-   "date": "2026-12-15 15:15",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66858"
   }
  ]
 }

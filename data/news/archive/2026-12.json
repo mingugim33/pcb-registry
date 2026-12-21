@@ -1,7 +1,155 @@
 {
  "month": "2026-12",
- "count": 12916,
+ "count": 12938,
  "items": [
+  {
+   "id": "897db4b2b7af",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼천리 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000274"
+  },
+  {
+   "id": "9f8bd9e961f6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)오션이앤아이 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000276"
+  },
+  {
+   "id": "033a05d9b0c4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑스페릭스 - [기재정정]타법인주식및출자증권처분결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900576"
+  },
+  {
+   "id": "b33b8c5f0a11",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 상원, ‘반도체 수출통제법’ 통과 - 미디어데일",
+   "desc": "美 상원, ‘반도체 수출통제법’ 통과 미디어데일",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 16:25",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15NHdLeWRCME9PUWw1NTlwUVVnRVAyaS13OEwzV1RkZXQzSlVVRHMxeEVlNmtkR2FYVEVjbk8wQzYtemNqUTNFYkVHdUxJS3hBMWVFNHVZNFFYZnJyX1QzelJqSGphTDJDM2Zr?oc=5"
+  },
+  {
+   "id": "4daa2aec819b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔젠바이오 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000255"
+  },
+  {
+   "id": "b5d222639b91",
+   "cat": "업무",
+   "tags": [],
+   "title": "큐빅셀, 삼성전자와 공동 개발한 홀로그램 검사장비 양산 추진",
+   "desc": "국내 검사장비 업체 큐빅셀이 삼성전자와 공동 개발한 첨단 패키징용 홀로그램 검사장비의 본격 양산을 추진한다. 기존 광학 장비로는 여러 차례 촬영해야 했던 반도체 적층 구조물을 한 번의 스캔으로 검사할 수 있는 장비다…",
+   "src": "디일렉",
+   "date": "2026-12-21 16:22",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67134"
+  },
+  {
+   "id": "a130662e77fb",
+   "cat": "IT",
+   "tags": [],
+   "title": "뉴빌리티, 미국 대학에 배달로봇 '뉴비' 50대 공급",
+   "desc": "[지디넷코리아]피지컬 인공지능(AI) 기업 뉴빌리티가 미국 대학 캠퍼스 4곳에 자율주행 배달로봇 뉴비 50대를 공급했다고 21일 밝혔다. 국내 로봇 기업이 미국 대학 캠퍼스 식음료 배달에 실외 자율주행 로봇을 상용…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:22",
+   "url": "https://zdnet.co.kr/view/?no=20261221162152"
+  },
+  {
+   "id": "3013bbf96df5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨메스로보틱스 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000212"
+  },
+  {
+   "id": "06c4abda2638",
+   "cat": "IT",
+   "tags": [],
+   "title": "ICT폴리텍대학, 경기지역 중소기업 맞춤형 ICT 인재 키운다",
+   "desc": "[지디넷코리아]ICT폴리텍대학이 경기지역 중소기업의 정보통신 전문인력 확보와 디지털·AI 전환을 지원하기 위해 기업 맞춤형 인재 양성에 나선다.ICT폴리텍대학은 21일 경기 수원시 경기지방중소벤처기업청에서 경기지방중…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:21",
+   "url": "https://zdnet.co.kr/view/?no=20261221162123"
+  },
+  {
+   "id": "732d258a5ac6",
+   "cat": "IT",
+   "tags": [],
+   "title": "새해 공공 AI 사업 2배 넘게 늘어난다…SW·장비 투자 동반 확대",
+   "desc": "[지디넷코리아]새해 공공 IT 시장에서 인공지능(AI) 관련 사업이 크게 확대된다. 공공부문 AI 사업 건수가 1년 만에 두 배 이상 늘어나는 가운데, 소프트웨어(SW) 개발과 서버 등 ICT 인프라 투자도 증가할…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:21",
+   "url": "https://zdnet.co.kr/view/?no=20261221161658"
+  },
+  {
+   "id": "a93f2424d4ef",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨메스로보틱스 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000210"
+  },
+  {
+   "id": "4c4ce36e4a61",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)범양건영 - 기타경영사항(자율공시) (상장폐지결정 등 효력정지 가처분 신청 취하)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800549"
+  },
+  {
+   "id": "1004631fc257",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔젠바이오 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-21 16:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900536"
+  },
   {
    "id": "58cddf0f8803",
    "cat": "공시",
@@ -109,6 +257,36 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800486"
   },
   {
+   "id": "372b7b47a207",
+   "cat": "IT",
+   "tags": [],
+   "title": "[써보고서] 공연장 vs 스튜디오용…젠하이저 490·480 PRO 착용해보니",
+   "desc": "[지디넷코리아]모니터링 헤드폰을 고를 때 가장 먼저 마주하는 선택지는 오픈형과 밀폐형이다. 같은 브랜드의 전문가용 제품이라도 하우징 구조에 따라 소리의 결이 달라지고, 작업환경에 따라 쓰임새가 뚜렷하게 갈린다. 기자…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:04",
+   "url": "https://zdnet.co.kr/view/?no=20261221152820"
+  },
+  {
+   "id": "d8812064be9d",
+   "cat": "IT",
+   "tags": [],
+   "title": "남동발전, 국내 최대 ‘해남 태양광 발전사업’ 5819억원 금융약정 체결",
+   "desc": "[지디넷코리아]해남군 문내면과 황산면 일원에 400MW급 태양광 발전소를 건설·운영하는 ‘해남 태양광 발전사업’ 금융약정 체결이 완료됐다.한국남동발전(사장 이현빈)은 공동 출자사인 모아미래도·한아건설과 추진하는 해남…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:04",
+   "url": "https://zdnet.co.kr/view/?no=20261221160405"
+  },
+  {
+   "id": "6f98cfd96f60",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"달라이라마에서 영감\" 한 마디에…'듄3' 中 시사회 줄취소",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-21 16:04",
+   "url": "https://www.hankyung.com/article/202612213229H"
+  },
+  {
    "id": "e90de4ac8fc6",
    "cat": "공시",
    "tags": [
@@ -167,6 +345,28 @@
    "src": "DART 공시",
    "date": "2026-12-21 16:02",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000192"
+  },
+  {
+   "id": "065aa4506345",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 中 수출통제법 상원 통과 … 삼성·SK, 中 반도체 생산·수출 막히나 - CEO스코어데일리",
+   "desc": "美, 中 수출통제법 상원 통과 … 삼성·SK, 中 반도체 생산·수출 막히나 CEO스코어데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 16:02",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0SDZFMlpueFNfZzFDQTB4MzRVMlk5NzRZYkhSYlEzd3I2RVp1WF9oY1E3OENtaTRxYUFjalh3Q2pENm00QmxGdGRYNHlaeWlJbkZEd1JmRklQUERlUE1yTWxzekpCeFR6?oc=5"
+  },
+  {
+   "id": "6249f1b86a1d",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"3200㎞ 거리서 찰칵\"…유로파 탐사선이 포착한 지구 [우주서 본 지구]",
+   "desc": "[지디넷코리아]얼음으로 뒤덮인 목성의 위성 ‘유로파’를 심층 탐사하기 위해 발사된 미국 항공우주국(NASA) 유로파 클리퍼 탐사선이 이달 초 지구를 근접 통과하면서 촬영한 지구 적외선 이미지가 공개됐다.과학매체 라이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:01",
+   "url": "https://zdnet.co.kr/view/?no=20261221132509"
   },
   {
    "id": "faa68fad38d8",
@@ -229,6 +429,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:00",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZTlaU215eU4xQ1ozeEsxWU1JRHFhVFNKSUh3Yi1WVDdyY0tpMzRkYWY3ME9YZTRFY1RlTUxxeV9OV3pGaXQ0Z2lOTW9YWjYtSk9tdkRIZ015dktFdXZrYVRGTklGbEJxVVBzTjZ4T0xFRy1jWF9va1l3bVQ5Q1NmaUQzMXN4NkNzZklSV3VwRUt6NnNoSGJfeS1MWWRnYzhvaHV1RlU4SnAwNW430gFfQVVfeXFMT0xNUHZuQmRoaHJ3T1dVbEU2ZTBhTXF2emM0ZHRzWjVySUJhZ19zVEdMSDMzV0JSY0lNbTlTUWxBOS1QUVNQeVhtUWFaRmxqZXU1QjhsSFBxd0dITDN5WW8?oc=5"
+  },
+  {
+   "id": "7a7dccd6ad0d",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국레드햇 \"AI 발전에 기존 암호체계 안전성 장담 어려워…PQC 전환 서둘러야\"",
+   "desc": "[지디넷코리아]인공지능(AI) 발전으로 기존 암호체계의 안전성을 장담하기 어려워지면서 양자컴퓨터 상용화에 앞서 양자내성암호(PQC) 전환을 서둘러야 한다는 주장이 나왔다.김상곤 한국레드햇 이사는 21일 서울 여의도…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:00",
+   "url": "https://zdnet.co.kr/view/?no=20261221154859"
+  },
+  {
+   "id": "24fba968cd37",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버, '버드' 친구 초대 행사…최대 2만원 지급",
+   "desc": "[지디넷코리아]네이버는 지난 16일 출시한 인공지능(AI) 에이전트 버드 공개를 기념해 친구를 초대하면 포인트를 지급하는 '크리스마스 친구 초대' 행사를 시행한다고 21일 밝혔다.행사에 따른 적립금은 성탄절인 오는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-21 16:00",
+   "url": "https://zdnet.co.kr/view/?no=20261221143217"
   },
   {
    "id": "608964c8e381",
@@ -1287,6 +1507,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 14:43",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nODlmTFROV3lfWERndlFsdlJxV1RBUGNXc2NnUmVPdGZUR185UGdScjRuY05lVVdKZlNrNEVnM3RGRWxQdFE3UFhpMGRzeHJ0MHFzNFM4cmVvLTRuZHZ3UE5Sbw?oc=5"
+  },
+  {
+   "id": "c491e3cd41dc",
+   "cat": "업무",
+   "tags": [],
+   "title": "中 반도체 옥죄는 美 의회…삼전닉스에 불똥 튀나 [이슈+] - 에너지경제신문",
+   "desc": "中 반도체 옥죄는 美 의회…삼전닉스에 불똥 튀나 [이슈+] 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 14:43",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zbGh1OWI1R2g1SkV4WDNZSllhUFlnY2o2TV9qUl8zb1p0b3RieFNTODVtRXhxc1BnVkRWMDJlQUQybkE0cm1DY2FVMWRzSkRaV1FGdjNBODhxenM?oc=5"
   },
   {
    "id": "d3a097569562",
@@ -2357,6 +2587,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-21 12:00",
    "url": "https://www.hankyung.com/article/202612212366g"
+  },
+  {
+   "id": "e621d8e11a16",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'방위비 청구서' 내민 트럼프, 다음은 관세?…흔들리는 한미동맹 - 논객닷컴",
+   "desc": "'방위비 청구서' 내민 트럼프, 다음은 관세?…흔들리는 한미동맹 논객닷컴",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 11:59",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Gb0tIbUtqOWVOZnhwVkNwSjJlcmdRNUNZQU1YOVdsa2o2WHZEcDU0RDFlS1B2RTJTT1NScjRTVEhsVmxiblRobGQ5V25mekJJWFlWeEpEYXA3YmIwYll3RllwNDFFQWFW0gFrQVVfeXFMT3ZzTXN1WlFFc2stTGxUNzBTOU41cUJVWkRUUk0yeXNkZVhEdU1vejZScVJTelNUTW5BY3pXcEJEc25Fem1fUDYyeWRiZW1ybDZSZEtvNlU2NHFqNkRZdm9QTFEwUS1XZWJPTnc?oc=5"
   },
   {
    "id": "3a9ffac64e68",
