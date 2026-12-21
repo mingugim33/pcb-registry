@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-21 22:00",
+ "updated": "2026-12-21 22:15",
  "count": 4000,
  "items": [
+  {
+   "id": "f0537f458dae",
+   "cat": "증권",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"현대차가 돌아왔다\"…이재용 GV90·아틀라스 쌍끌이 주가 폭발 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-21 22:00",
+   "url": "https://www.hankyung.com/article/2026122133256"
+  },
   {
    "id": "82c76bbe80db",
    "cat": "업무",
@@ -1418,7 +1430,7 @@
    "id": "931f868f4e51",
    "cat": "증권",
    "tags": [],
-   "title": "아틀라스가 들어올렸다…현대차그룹주 동반 질주",
+   "title": "금요일엔 27만원, 월요일엔 31만원…현대차에 무슨 일이",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-21 17:54",
@@ -4913,6 +4925,18 @@
    "src": "한국경제 연예",
    "date": "2026-12-21 14:50",
    "url": "https://www.hankyung.com/article/202612212886H"
+  },
+  {
+   "id": "b5baa8df4954",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 상원, AI 반도체 수출 통제 강화 법안 통과···“반도체 칩에 GPS 부착, 동맹국도 규제 적용” - 경향신문",
+   "desc": "미 상원, AI 반도체 수출 통제 강화 법안 통과···“반도체 칩에 GPS 부착, 동맹국도 규제 적용” 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-21 14:50",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GaXZuZk95eUp2WWQ4aEhvLVVmNkpXYXBlaUstQVNpUjEzemxkV0dVM2FPZDlFQWFya3FkQjJaenhMTDFURXJERG5INm9JYjFBVXNuWk96S0ZpczVPZjE00gFfQVVfeXFMTkZpdm5mT3l5SnZZZDhoSG8tVWY2SldhcGVpSy1BU2lSMTN6bGRXR1UzYU9kOUVBYXJrcWRCMlp6eExMMVRFckREbkg2b0liMUFVc25aT3pLRmlzNU9mMTQ?oc=5"
   },
   {
    "id": "b984918aa34b",
@@ -42692,28 +42716,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-15 18:17",
    "url": "https://www.hankyung.com/article/2026121520671"
-  },
-  {
-   "id": "643c2ff5e52a",
-   "cat": "사회",
-   "tags": [],
-   "title": "[인사] 행정안전부 ; 우리은행 ; ㈜한진 등",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-15 18:16",
-   "url": "https://www.hankyung.com/article/2026121520661"
-  },
-  {
-   "id": "50e70043b8b2",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)SCL사이언스 - [첨부정정]주요사항보고서(회사합병결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-15 18:13",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261215000503"
   }
  ]
 }
