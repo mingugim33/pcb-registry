@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23 05:45",
+ "updated": "2026-12-23 06:00",
  "count": 4000,
  "items": [
+  {
+   "id": "10f40327fe21",
+   "cat": "IT",
+   "tags": [],
+   "title": "블랙앵거스 반값…이마트, 24일부터 연말 할인전",
+   "desc": "[지디넷코리아]이마트가 크리스마스와 연말 모임 수요를 겨냥해 고기와 생선회, 델리 먹거리를 할인한다. 케이크와 선물용 완구에도 가격 할인과 구매금액별 혜택을 마련했다.이마트는 오는 24일부터 30일까지 창립 33주년…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 06:00",
+   "url": "https://zdnet.co.kr/view/?no=20261222170108"
+  },
   {
    "id": "f8cb6996e441",
    "cat": "업무",
@@ -49,6 +59,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 05:21",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLY0hjQ2lHRFFTOWhzOVdzSlllXzQ4LUpaZlhMbGtiekZhcDctcmJsb2thMllQa0RXd0FDYjVDTk02R0F2NWtQTF8tQ1pmVGxfenl3RmFFUF9rbk91WExR?oc=5"
+  },
+  {
+   "id": "ace0945284bf",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중 수출통제 강화에 美기술주 휘청…반도체지수 장중 6%대↓ - 매일경제 마켓",
+   "desc": "대중 수출통제 강화에 美기술주 휘청…반도체지수 장중 6%대↓ 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 05:19",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lZHd2eXJVX0VXUXBaQ25IS2tYYWZkMEFiWWZsQ1RjejRQMVYwejkxMVA0aFJZZkowWk9tTzBqeTB3WkRYOW9CTjhKblpXN3IzSnc?oc=5"
   },
   {
    "id": "e2329a6f0b86",
@@ -3734,8 +3756,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "중 상무부, 미 수출 통제 현대화법 통과에 “패권 남용…일방적 행동 고집하면 단호한 대응” - 경향신문",
-   "desc": "중 상무부, 미 수출 통제 현대화법 통과에 “패권 남용…일방적 행동 고집하면 단호한 대응” 경향신문",
+   "title": "중 상무부, 미 수출 통제 현대화법 통과에 “일방적 행동 고집하면 반격” - 경향신문",
+   "desc": "중 상무부, 미 수출 통제 현대화법 통과에 “일방적 행동 고집하면 반격” 경향신문",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 16:54",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMV1F0R3dIbDEwNkVneEpCQkVWQ2dzdkF4N090X2MxaE9WeXNyMnJrdUhqSFBlTnlJOFF6Sk9pX2lOOERYZl9rXzJHR3RIMG85dHRfU0luTC1LUdIBX0FVX3lxTFBmS0c3QnZnY28zejdDOE45a1hmak9OT2ZVczZoRTR4X1dEOEM2TGRaLTBUd0tOUDFkMjlKaTdPZUhvQWl0UjkzSXZPeTQwelIzWkVyY1NjejBScVhGTXFr?oc=5"
@@ -43241,26 +43263,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:43",
    "url": "https://zdnet.co.kr/view/?no=20261217104319"
-  },
-  {
-   "id": "d9a6a9d5fc55",
-   "cat": "IT",
-   "tags": [],
-   "title": "래블업, '토큰 팩토리' SW 출시…AI 토큰 생산·공급 지원",
-   "desc": "[지디넷코리아]래블업이 인공지능(AI) 토큰 생산·공급에 필요한 소프트웨어(SW)를 앞세워 AI 인프라 시장 공략에 나섰다.기존 그래픽처리장치(GPU) 자원 관리 기술에 모델 배포와 추론 최적화, 과금 기능 등을 결…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 10:42",
-   "url": "https://zdnet.co.kr/view/?no=20261217104005"
-  },
-  {
-   "id": "8fef8b01aadd",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"이마트 33주년\"…한국 전용 이탈리아 한정판 와인 떴다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-17 10:42",
-   "url": "https://www.hankyung.com/article/202612175834g"
   }
  ]
 }
