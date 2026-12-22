@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-22 23:30",
+ "updated": "2026-12-22 23:45",
  "count": 4000,
  "items": [
+  {
+   "id": "aba356aad135",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...美 대중 수출 규제 강화에 일제 급락 - 뉴스핌",
+   "desc": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...美 대중 수출 규제 강화에 일제 급락 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 23:38",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rLUFaWG43MllWRGFOd09QSTZhSmFrcnNLZmJHS0dOeUVMZkdxSkFubUZNUWRjNFJLTjg4UGhheUpRQ3RWMk10Q1RYYTVSSHNERUNJUHowVFE3UmFa?oc=5"
+  },
+  {
+   "id": "a96910f72a82",
+   "cat": "국제",
+   "tags": [],
+   "title": "해빙 타고 떠내려온 북극곰 2마리…아이슬란드서 발견돼 '사살'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 23:35",
+   "url": "https://www.hankyung.com/article/2026122264947"
+  },
   {
    "id": "2be7850438d4",
    "cat": "업무",
@@ -43163,26 +43186,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:11",
    "url": "https://zdnet.co.kr/view/?no=20261217082458"
-  },
-  {
-   "id": "05931e61fe9e",
-   "cat": "IT",
-   "tags": [],
-   "title": "Pudu Robotics, CES 2027서 북미 최초 휴머노이드•세미 휴머노이드 로봇 공개",
-   "desc": "[지디넷코리아] 6개 제품군 아우르는 로봇 포트폴리오 선보여… 구현형 AI 기반 로봇 기술 확장 중국 선전, 2026년 12월 17일 /PRNewswire/ -- 글로벌 상업용 로봇 기업 Pudu Robotics(푸…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 10:10",
-   "url": "https://zdnet.co.kr/view/?no=20261217101013"
-  },
-  {
-   "id": "40d028487cc2",
-   "cat": "업무",
-   "tags": [],
-   "title": "iMazing, 3.7, 호평받아 온 애플 기기 관리 지원 범위를 안드로이드로 확대",
-   "desc": "[지디넷코리아] iMazing, Mac과 Windows용 단일 앱에 애플과 안드로이드 기기관리 기능 통합… 컴퓨터에서 사진, 파일, 메시지, WhatsApp 대화, 연락처 등 다양한 데이터에 안전하게 접근하고 안드로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 10:10",
-   "url": "https://zdnet.co.kr/view/?no=20261217101002"
   }
  ]
 }
