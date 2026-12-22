@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23 08:23",
+ "updated": "2026-12-23 08:30",
  "count": 4000,
  "items": [
+  {
+   "id": "9b734f6e9f3c",
+   "cat": "IT",
+   "tags": [],
+   "title": "라온시큐어, 암호자산 진단 솔루션 'PQC 스캐너' 무상 공급",
+   "desc": "[지디넷코리아]라온시큐어가 기업과 공공기관의 양자내성암호(PQC) 전환 진입장벽을 낮추고 본격적인 양자보안 시장 선점에 나선다.AI 보안·인증 플랫폼 기업 라온시큐어(대표 이순형·이정아)는 암호 자산 진단 솔루션 ‘…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 08:29",
+   "url": "https://zdnet.co.kr/view/?no=20261223082949"
+  },
   {
    "id": "39e2d8424b3a",
    "cat": "증권",
@@ -35,6 +45,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 08:12",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HanRYSzBzb3dMV2d3eld3VHdwZnZ3SXQwVjBLNnRhQ0tCZmFYUGx4VXNUU3doa3FQTUJ2dlo2UVB4M3VxRjBHZ21fREFDc1ZGSmxFVGh1c3VqSWV3Mk5ELTFJdTA?oc=5"
+  },
+  {
+   "id": "903407652f5b",
+   "cat": "경제",
+   "tags": [],
+   "title": "양파 1000원어치 사면 농가는 220원…780원은 유통비용",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 08:11",
+   "url": "https://www.hankyung.com/article/202612236671g"
   },
   {
    "id": "a11b96916895",
@@ -143,6 +163,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 08:03",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WS1lSZm5yUUllVEI3dXVsT1BBZGJ2OEZSNHBKa1JlUGVMLXEtcEtJanJPWU1WOEQ5YUN3UktFSWJxdzZIMVd4Y2tSOVZVa3ptbWFVdDY0cV8ybFdabUo2NENFZ0tVMm5x0gFuQVVfeXFMTVF6UVlrdkRya2h5bkprS0NxZFg1UFFpeUdJWDB6WktwaXUxV3IxZDJHV2NxRlJjb0ZRRVlxc0Q1VkNRcWJXX2VNUVVJdTFjeDA0TXRpcFFvVnlCbVRGM2t2Q1dSeDhldnFhOEhhdWc?oc=5"
+  },
+  {
+   "id": "580a0cd53fb6",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"삼전닉스만 바라봤는데…\" 연말에 웃던 곳은 따로 있었다 [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 08:00",
+   "url": "https://www.hankyung.com/article/2026122258486"
+  },
+  {
+   "id": "8101f2b56e37",
+   "cat": "경제",
+   "tags": [],
+   "title": "밥상 위 맞수였는데…참치캔 밖으로 나오자 엇갈린 성적표 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 08:00",
+   "url": "https://www.hankyung.com/article/202612187982i"
   },
   {
    "id": "e01a8356f2cb",
@@ -401,7 +441,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "이재용, 39조원으로 주식 부호 1위…올해만 14조 늘었다",
+   "title": "하루 평균 400억씩 불었다…이재용의 주식 재산 얼마길래",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-23 07:18",
@@ -487,7 +527,7 @@
    "id": "e3c82512c8d4",
    "cat": "경제",
    "tags": [],
-   "title": "AI가 머슴이 아니라 상전…\"앞으로는 이렇게 해야 살아남는다\"",
+   "title": "상품 설명 60만개 뜯어고쳤다…까다로운 '손님' 등장에 술렁",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-23 07:00",
@@ -43278,48 +43318,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 12:00",
    "url": "https://zdnet.co.kr/view/?no=20261217111048"
-  },
-  {
-   "id": "795df717ceb9",
-   "cat": "일반",
-   "tags": [],
-   "title": "[2026 AI·데이터인의 밤] AI 시대, 데이터 산업도 도약한다",
-   "desc": "인공지능(AI) 개발에 필요한 데이터를 발굴·가공·공급해 온 기업인들이 처음 한자리에 모였다. 제조·금융 등 산업 현장의 데이터를 AI에 활용할 방안을 함께 찾고 협력 기회를 모색했다. 한국AI데이터산업협회와 전자신…",
-   "src": "전자신문",
-   "date": "2026-12-17 12:00",
-   "url": "https://www.etnews.com/20261217000200"
-  },
-  {
-   "id": "a0e542df11c3",
-   "cat": "경제",
-   "tags": [],
-   "title": "비자 코리아 사장 \"AI 에이전트 시대, 韓 카드사 주도적으로 나서야\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-17 12:00",
-   "url": "https://www.hankyung.com/article/202612163652i"
-  },
-  {
-   "id": "8b08e6f25392",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "방미 산업장관, 美상무장관에 “관세, 기존 합의 수준 존중돼야” - 헤럴드경제",
-   "desc": "방미 산업장관, 美상무장관에 “관세, 기존 합의 수준 존중돼야” 헤럴드경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 12:00",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wbjlpamszNHFkdmlMODNIZkZrVmQzTmVXNU1TbEkxc1haeHFPd0UycjhqZ09ocjEtbHNqckZFYWgxTGxVRlNKbkRBN0RNQUllYXo4SmZ3?oc=5"
-  },
-  {
-   "id": "11952d968fa9",
-   "cat": "IT",
-   "tags": [],
-   "title": "유아이패스, 기업 자체 인프라서 AI 에이전트 운영 지원",
-   "desc": "[지디넷코리아]유아이패스가 기업이 직접 관리하는 인프라에서도 인공지능(AI) 에이전트를 운영하고 업무를 자동화할 수 있도록 제품 지원 범위를 확대했다.유아이패스는 에이전틱 AI 기능을 모든 고객 관리형 배포 옵션에서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 11:58",
-   "url": "https://zdnet.co.kr/view/?no=20261217103226"
   }
  ]
 }
