@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 13737,
+ "count": 13747,
  "items": [
+  {
+   "id": "00969f20d41e",
+   "cat": "업무",
+   "tags": [],
+   "title": "중수청, 한화오션 거제사업장 압수수색…기술 유출 의혹",
+   "desc": "중대범죄수사청이 한화오션 전·현직 직원의 기술 유출 의혹과 관련해 강제수사에 착수했다.서울 중대범죄수사청 첨단수사국은 22일 오전 경남 거제시 한화오션 사업장에 수사관을 보내 압수수색을 진행 중이다. 혐의는 부정경쟁…",
+   "src": "디일렉",
+   "date": "2026-12-22 12:08",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67220"
+  },
+  {
+   "id": "58763887e208",
+   "cat": "업무",
+   "tags": [],
+   "title": "율촌화학, 1억달러 수출의 탑 수상",
+   "desc": "율촌화학이 배터리 소재 사업 성장에 힘입어 연간 수출액 1억달러를 돌파했다.율촌화학은 제63회 무역의 날을 맞아 '1억불 수출의 탑'을 수상했다고 22일 밝혔다. 수출 실적 집계 기간은 지난해 7월부터 올해 6월까지…",
+   "src": "디일렉",
+   "date": "2026-12-22 12:06",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67218"
+  },
+  {
+   "id": "f4f303207b46",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과 - BBC",
+   "desc": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과 BBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:01",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVDhGWmRxYV9nYWxJbVJaTG5WeHpYaVBlbEJtTTFQU1cwZmF2RWloX1pvVW5iMUhzZHZLbmRFYUp0d3JzbUxaOWRyX0RNUUtTN0dNeGRadFktdVg2YUHSAWNBVV95cUxPQ0tnTm5EemRFUjVsMTZpWVNXUk81WXM2R3pNVGtqQkEyQ0J1ZlFaaE5fRm1aMnpQeXczdzlXTktscVVYS1JDQ2xQZzl6RExRSTFGZVBSS1JoTDRJcnh0ZHJoY2c?oc=5"
+  },
   {
    "id": "f2c0ef4165d8",
    "cat": "IT",
@@ -165,6 +197,30 @@
    "url": "https://zdnet.co.kr/view/?no=20261222112101"
   },
   {
+   "id": "9a04703953ca",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대만 반도체 공급망도 美 수출통제 영향권…\"규제 준수 역량, 새 진입 장벽\" - 뉴시스",
+   "desc": "대만 반도체 공급망도 美 수출통제 영향권…\"규제 준수 역량, 새 진입 장벽\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:20",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qaHV0VHloSkxGSWgzcjFyVXhpSW5qc1lERC1KdmNpekVOQUNUQXNsZDdWNkhiVDFZSzJYOGxEOGthbm9RVGJFUVRpUzBuV25GbkF0SmZEX1BNQjI0UER4adIBeEFVX3lxTE5lR0twY1VyTXd3ZVcwVE9tQUNMajhlZkZudGx4b3BudnNsLTl0Y2lnTW1oUndpamppeWx4MHRxWFczRWNQTnhYekhZVzFqU2gxcGQ3ckdyN3EzTDBaMnFSWHRDbUFDbnVaQVBINXZkYTVzV3l6eWRmQg?oc=5"
+  },
+  {
+   "id": "fe00360c509f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 AI 반도체 수출 규제에 일본도 초긴장…도쿄일렉·니콘 '직격' 우려 - 이데일리",
+   "desc": "美 AI 반도체 수출 규제에 일본도 초긴장…도쿄일렉·니콘 '직격' 우려 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:20",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaHJKMzF3YmQtaTVFcl8yc0pBU29RdFhsa0h6WWR6VmZrVWFkS1hBdE5pQ1R6SjVvVmdXbmxNTWdoc3BudWREUk1MZUtjZ2ltakRHZ1h0VkZmRW5ZNG1WSHhjZVZYQjlOMzF6Qm9oTHRXbGNQODVCRFpKVHllWWRlQQ?oc=5"
+  },
+  {
    "id": "e1ee693385e5",
    "cat": "공시",
    "tags": [
@@ -217,6 +273,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 11:14",
    "url": "https://zdnet.co.kr/view/?no=20261222111440"
+  },
+  {
+   "id": "e8d1956391b0",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 하원, AI칩 수출 통제법 331대 0 통과…EU·중국 반발 - 뉴스웍스",
+   "desc": "美 하원, AI칩 수출 통제법 331대 0 통과…EU·중국 반발 뉴스웍스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:13",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50ck4xZGhmMFlIVUluT3hwekNXbWJ2ZmdNWXNNQXJHUV9UcDAtTFVPeHhsQWNLZlR6b3VWSThwTlNjT1hndG5jQWF0VXRCTHdfQ053dnNOdUxUSzl5Y2sydE5nbFE2eVlEVzZOUkJpQdIBc0FVX3lxTE85ekxYSE1IazRDTXVubFRNYUwtamVWTDVlWGpwRGNjV1QyLTVMRlZ5YWk0VWtxZnB1S2k3N0lwRFZkeGdaUlYyaEoyaDZXRUlyVGdLSDU0a1pHSTRaWmZzSkF6bnlscjZmelhMVVp0S3I2OFU?oc=5"
   },
   {
    "id": "f4f2cd558152",
@@ -361,6 +429,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 11:06",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aa1RWUXkxOFVkYnlVNnN6eUM1dXVrbEx0YWNvek9XQjJjcXpaWTZXN2FuQUxnQjdkcWJ4bHFfYmVRS09XLU9PLVRmbHNLTndrNndxd2tYQ1E4eHdkNmtpcld1d3I5X3ZjQ3BadQ?oc=5"
+  },
+  {
+   "id": "fde6045eac33",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 의회, 반도체 수출통제 강화법 가결…삼전닉스 영향 주목 - 투데이신문",
+   "desc": "美 의회, 반도체 수출통제 강화법 가결…삼전닉스 영향 주목 투데이신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:06",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tYm1FaW9oejZZTmxMSlBoRTIzazJEZG9KVzZ3YjFPVHlTZ013WmQxdWExZmpyanBWaEpScTAtQU5xRGphTWh1X0ViMl81RTI1SUYxUjIwb0VHTng3MHZjbl9jQ0xsN3VvVzBR0gFvQVVfeXFMTWlTOGxTd2tweXktajFScmVWRTJBLVdRMWUyOEhyWVhMdXlqa01Uc3lBU0h1czRDcmFTZ0F5LUstU2VSNVRGVFRvdDBvVi0wZWlwb1l5NHE3dndQRVhUSXhuRXNqbGdIOXY2LUswd0Jv?oc=5"
   },
   {
    "id": "7f31a71e6032",
@@ -775,6 +855,18 @@
    "url": "https://www.hankyung.com/article/202612224833i"
   },
   {
+   "id": "1f83d905db59",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합) - 연합뉴스",
+   "desc": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합) 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 10:44",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SNEx2V0RuRUVZeTNyM1FfcFktaWd0UkdvMEllVkZTQ0tTQlBlek1ObkM1ak1kUlEyNDZpWnQ3cVBuSGVHbVh4aFpoYTU4V0lnMlhrTlQ1TEVYV0VjWTh3SNIBYEFVX3lxTE5SNEx2V0RuRUVZeTNyM1FfcFktaWd0UkdvMEllVkZTQ0tTQlBlek1ObkM1ak1kUlEyNDZpWnQ3cVBuSGVHbVh4aFpoYTU4V0lnMlhrTlQ1TEVYV0VjWTh3SA?oc=5"
+  },
+  {
    "id": "01a96c4c3d9b",
    "cat": "업무",
    "tags": [],
@@ -1141,6 +1233,18 @@
    "src": "DART 공시",
    "date": "2026-12-22 10:09",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000092"
+  },
+  {
+   "id": "3fba2de0207d",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨황 후폭풍에 삼전닉스 불똥…미국 對중국 규제에 긴장 - 연합뉴스",
+   "desc": "젠슨황 후폭풍에 삼전닉스 불똥…미국 對중국 규제에 긴장 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 10:07",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43UWllaXpCX2FrQlV0Nk9fRWVkYnZyb25iT190MlJ4NXY5Vk1VUkdDdHZOcVo0Y0hnYlBMUFg0ZU5oaFQ5c0JKNm4yNnZGenVkbU4tcVg5b0R0dFFjZFFndNIBYEFVX3lxTE43UWllaXpCX2FrQlV0Nk9fRWVkYnZyb25iT190MlJ4NXY5Vk1VUkdDdHZOcVo0Y0hnYlBMUFg0ZU5oaFQ5c0JKNm4yNnZGenVkbU4tcVg5b0R0dFFjZFFndA?oc=5"
   },
   {
    "id": "253f87d6e942",
@@ -2929,6 +3033,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 08:33",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMmFMTjFQZ0RlS0xjQmpsU25LZjVsSjZmdkRibDZ1ekxPWjZBVVZwVWFWb1NQbXE2YlVJaXlGYU00Uk9fOHJEM1hOYXZwVHNuZDRjc3lR?oc=5"
+  },
+  {
+   "id": "f33e0f3ebe26",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중국 첨단 AI칩 수출통제법 미 의회 통과…트럼프 서명만 남아 - SBS 뉴스",
+   "desc": "대중국 첨단 AI칩 수출통제법 미 의회 통과…트럼프 서명만 남아 SBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:32",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSM3MwS0pydTJSQUozVTlhZm1LUGdBdmtNeXRnZGItQ3dVN01uUkh6TjlfVXZ5eU1hU0Z3RHN6ZEM1LXA5eWNma0I3Z3dnOU5Xbm5Kdm5sYXBMcVZRbm9aOUJxcXM2NkxtVlE?oc=5"
   },
   {
    "id": "aa85623c6555",
