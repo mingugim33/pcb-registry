@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 14393,
+ "count": 14397,
  "items": [
+  {
+   "id": "985503280bb6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미래에셋비전스팩4호 - 주권매매거래정지 (상장폐지 사유발생)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 20:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900979"
+  },
   {
    "id": "608871f421e8",
    "cat": "사회",
@@ -21,6 +33,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 19:46",
    "url": "https://www.hankyung.com/article/202612226355i"
+  },
+  {
+   "id": "a0e3a15d5d88",
+   "cat": "IT",
+   "tags": [],
+   "title": "말기암 환자도 '연명의료' 중단 선택…내년 법 개정 추진",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 19:45",
+   "url": "https://www.hankyung.com/article/2026122263801"
   },
   {
    "id": "4a68a985889c",
@@ -43,6 +65,16 @@
    "url": "https://www.hankyung.com/article/2026122263757"
   },
   {
+   "id": "a1fc4d8bdecc",
+   "cat": "IT",
+   "tags": [],
+   "title": "환자가 의식 있을때 스스로 연명의료 중단 결정",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 19:37",
+   "url": "https://www.hankyung.com/article/2026122263721"
+  },
+  {
    "id": "a657aa42e9ff",
    "cat": "업무",
    "tags": [],
@@ -61,6 +93,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 19:30",
    "url": "https://www.hankyung.com/article/202612226256H"
+  },
+  {
+   "id": "c78a49d349b3",
+   "cat": "IT",
+   "tags": [],
+   "title": "영어 가르치다 아이돌 만들더니…첫 영상부터 141만뷰 '대박' [박수빈의 요즘것들]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 19:30",
+   "url": "https://www.hankyung.com/article/202612225227H"
   },
   {
    "id": "1fd063d03684",
