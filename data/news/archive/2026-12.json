@@ -1,7 +1,67 @@
 {
  "month": "2026-12",
- "count": 14379,
+ "count": 14390,
  "items": [
+  {
+   "id": "608871f421e8",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"너 찾아간다\" 전 여친 스토킹 韓 남성…일본 공항서 체포",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 19:51",
+   "url": "https://www.hankyung.com/article/2026122263707"
+  },
+  {
+   "id": "b9e045fa9c51",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아 빈자리 노리는 인텔…中서 27조원 AI칩 주문 기대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 19:46",
+   "url": "https://www.hankyung.com/article/202612226355i"
+  },
+  {
+   "id": "4a68a985889c",
+   "cat": "경제",
+   "tags": [],
+   "title": "딸기값 좀 내렸다던데…크리스마스 앞두고 가격 따져보니",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 19:43",
+   "url": "https://www.hankyung.com/article/2026122263747"
+  },
+  {
+   "id": "a657aa42e9ff",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"이럴 때 꼭 꺼내요\"…日 여학생들 '10년 전 아이폰' 찾는 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 19:30",
+   "url": "https://www.hankyung.com/article/2026122263607"
+  },
+  {
+   "id": "7eed632b91da",
+   "cat": "경제",
+   "tags": [],
+   "title": "1분에 이자만 880만원 나가는데…한전의 '끝나지 않는 악몽'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 19:30",
+   "url": "https://www.hankyung.com/article/202612226256H"
+  },
+  {
+   "id": "1fd063d03684",
+   "cat": "경제",
+   "tags": [],
+   "title": "박민우 현대차그룹 사장 \"플레오스 커넥트 시작에 불과…혁신 속도 높일 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 19:27",
+   "url": "https://www.hankyung.com/article/202612226347g"
+  },
   {
    "id": "a83227c010e8",
    "cat": "공시",
@@ -35,6 +95,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261222093858"
   },
   {
+   "id": "ce898e41c8e2",
+   "cat": "경제",
+   "tags": [],
+   "title": "자동차기자협회, 올해의 혁신상에 박민우 현대차그룹 AVP본부 사장 선정",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 19:16",
+   "url": "https://www.hankyung.com/article/202612225484g"
+  },
+  {
    "id": "3fc468209c36",
    "cat": "IT",
    "tags": [],
@@ -55,6 +125,36 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 19:14",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FOEE4R08zLVlPaHVvWl9UU0FMVDV1SC1rQU5PMDAwUFdsZW5iZWNjOVQ4ZVZTREJ2aEYtblUxVW00VUtEUU1yVENUM2xEUlNtV19HSENyYWVtRWs?oc=5"
+  },
+  {
+   "id": "8303ac797ed9",
+   "cat": "경제",
+   "tags": [],
+   "title": "AI가 자신보다 똑똑한 AI 만든다?…\"이르면 내년 여름 현실로\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 19:12",
+   "url": "https://www.hankyung.com/article/202612226352i"
+  },
+  {
+   "id": "a1c92dda37bb",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울대 학생총회 876명 모여…유튜버-찬탄파 충돌도",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 19:11",
+   "url": "https://www.hankyung.com/article/202612226335i"
+  },
+  {
+   "id": "0238b44351a6",
+   "cat": "사회",
+   "tags": [],
+   "title": "국회 소추단, 조희대 탄핵심판 입증계획 제출",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 19:08",
+   "url": "https://www.hankyung.com/article/2026122263507"
   },
   {
    "id": "4f5d1e1b7955",
@@ -1135,6 +1235,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 17:44",
    "url": "https://www.hankyung.com/article/2026122262151"
+  },
+  {
+   "id": "c08ce01d051e",
+   "cat": "업무",
+   "tags": [],
+   "title": "미국, 대중 반도체 수출 ‘더 어렵게’…국내 ‘소부장’ 기업에 악영향 줄까 - 한겨레",
+   "desc": "미국, 대중 반도체 수출 ‘더 어렵게’…국내 ‘소부장’ 기업에 악영향 줄까 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:44",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41Q1I4VHR4REl3akVVTlBCY0paVWhHbHBKa3MtREJoUmV2ZUFOakdJU3Y0OGdhNGdQQldocXdHN09nZWctc2JqRkV4Q3NxTXB6M2s1UVZFNzQyN294QjZLWk9BZ0RzYTZNUHc?oc=5"
   },
   {
    "id": "66d8eaf7587e",
