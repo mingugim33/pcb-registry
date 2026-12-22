@@ -1,7 +1,107 @@
 {
  "month": "2026-12",
- "count": 13899,
+ "count": 13919,
  "items": [
+  {
+   "id": "4bfcea44cefc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국경제TV - 유동성공급계약의체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 15:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900444"
+  },
+  {
+   "id": "b6bc58594f46",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프럼파스트 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 15:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000283"
+  },
+  {
+   "id": "d750b9cc8703",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)플럼라인생명과학 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 15:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000346"
+  },
+  {
+   "id": "1d038d78b679",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)대아티아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 15:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900430"
+  },
+  {
+   "id": "e4d7aabc27b6",
+   "cat": "일반",
+   "tags": [],
+   "title": "온누리상품권 사업 또 조폐공사…민간 영역 침범 논란",
+   "desc": "한국조폐공사가 1746억원 규모 디지털 온누리상품권 운영 사업을 다시 맡게 됐다. 결제 인프라 전문기업인 웹케시그룹 비즈플레이와 코나아이가 고배를 마셨다. 결제 전문기관이 아닌 공공기관이 민간 결제 전문기업의 사업…",
+   "src": "전자신문",
+   "date": "2026-12-22 15:00",
+   "url": "https://www.etnews.com/20261222000261"
+  },
+  {
+   "id": "b6fd5f32f7c1",
+   "cat": "일반",
+   "tags": [],
+   "title": "[국립경국대 AX대학원 출범] '경북형 AI 전환(AX) 인재 양성' 닻 올렸다",
+   "desc": "국립경국대학교가 지역 산업과 공공 부문의 인공지능 전환(AX)을 선도할 전문 인력 양성의 거점으로 공식 닻을 올렸다. 특히 국내 유일 인공지능혁신대학원(AX대학원)으로서 국가 균형발전과 지역 산업 체질 개선의 분수령…",
+   "src": "전자신문",
+   "date": "2026-12-22 15:00",
+   "url": "https://www.etnews.com/20261221000348"
+  },
+  {
+   "id": "5cee385c20bf",
+   "cat": "일반",
+   "tags": [],
+   "title": "[국립경국대 AX대학원 출범]단순 이론 교육 넘어 '현장 문제 해결형'으로…기업 맞춤형 커리큘럼·R&D 로드맵",
+   "desc": "국립경국대 AX대학원의 가장 큰 차별점은 강의실 안의 이론 교육을 벗어나 지역 기업과 공공기관의 실제 현안을 교육·연구 주제로 직결하는 '현장 문제 해결형(PBL)' 학사 운영에 있다. 이를 실행할 핵심 엔진은 대학…",
+   "src": "전자신문",
+   "date": "2026-12-22 15:00",
+   "url": "https://www.etnews.com/20261221000347"
+  },
+  {
+   "id": "d1c436ed424e",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[국립경국대 AX대학원 출범]정태주 총장 “일지테크 등 현장과 손잡고 '경북형 제조AX' 확산”",
+   "desc": "“AI 인재 양성은 대학 강단 안에서의 교육만으로는 분명한 한계가 있습니다.” 정태주 국립경국대학교 총장은 새롭게 출범하는 AX대학원의 성공 열쇠로 '산업 현장과의 밀착'을 꼽았다. 자동차 부품 제조 중심의 제조AX…",
+   "src": "전자신문",
+   "date": "2026-12-22 15:00",
+   "url": "https://www.etnews.com/20261221000346"
+  },
+  {
+   "id": "7aaa81846594",
+   "cat": "증권",
+   "tags": [],
+   "title": "보고펀드운용, 비상장 투자 진입…개인 대상 일임형 랩도 출시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 15:00",
+   "url": "https://www.hankyung.com/article/202612225384i"
+  },
   {
    "id": "406339fbf685",
    "cat": "IT",
@@ -33,6 +133,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 14:57",
    "url": "https://zdnet.co.kr/view/?no=20261222145741"
+  },
+  {
+   "id": "b74df3965138",
+   "cat": "일반",
+   "tags": [],
+   "title": "'AI 비서' 대리 전화 응대 제한 전방위 확대…위임범위·책임규정 가이드라인 필요",
+   "desc": "기업은 물론 공공기관까지 인공지능(AI) 에이전트 대리 전화에 대한 응대 제한이 확산하고 있다. 모두의 AI 확산을 통한 전국민 AI 시대를 준비하는 상황에서 AI 에이전트에 대한 위임 범위나 책임 소재 등을 명확히…",
+   "src": "전자신문",
+   "date": "2026-12-22 14:57",
+   "url": "https://www.etnews.com/20261222000356"
+  },
+  {
+   "id": "c398ac275021",
+   "cat": "증권",
+   "tags": [],
+   "title": "외국인 관광객 소비 47% 급증…글로벌텍스프리, 목표주가 9000원 제시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 14:57",
+   "url": "https://www.hankyung.com/article/202612225393i"
+  },
+  {
+   "id": "8d00a076fb29",
+   "cat": "일반",
+   "tags": [],
+   "title": "“사유지는 어려워” 기대했던 정부마저 선긋기…아파트 배달 갈등 장기화 우려",
+   "desc": "아파트 단지 내 배달 오토바이 출입을 둘러싼 입주민과 라이더 간 갈등이 장기화할 전망이다. 업계는 최근 정부가 배달 플랫폼 기업과 만난 자리에서 해법을 모색할 것으로 기대했지만 구체적인 대책 논의는 없었던 것으로 확…",
+   "src": "전자신문",
+   "date": "2026-12-22 14:56",
+   "url": "https://www.etnews.com/20261222000355"
   },
   {
    "id": "a8b530a1786c",
@@ -101,6 +231,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800404"
   },
   {
+   "id": "ff350071b77f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한국, 美 추가 관세 압박에 “기존 15% 합의 유지해야” - www.sisaworld.kr",
+   "desc": "한국, 美 추가 관세 압박에 “기존 15% 합의 유지해야” www.sisaworld.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:51",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDRE1iWnA3ZGZtRmdtX0Qwckw0eThJdEdLQzRpQnMyYk1sSFgtclhWeXVpXzVDNVBZU0pZNF9xVjJ2TmNLdEx2UHVZQmkxeXdjMnBxTXByektyR3ZoUlJtVHlKYkpHWUFMTWc?oc=5"
+  },
+  {
    "id": "23198ee89dc3",
    "cat": "IT",
    "tags": [
@@ -135,6 +277,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000326"
   },
   {
+   "id": "aae721479b78",
+   "cat": "증권",
+   "tags": [],
+   "title": "올해 글로벌 재해보험 손실 7년 만 최소...날씨 좋으면 보험주도 오를까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 14:49",
+   "url": "https://www.hankyung.com/article/202612225416i"
+  },
+  {
    "id": "da82f0fb1ee0",
    "cat": "업무",
    "tags": [
@@ -157,6 +309,18 @@
    "src": "DART 공시",
    "date": "2026-12-22 14:44",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000335"
+  },
+  {
+   "id": "0268f90b8e75",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 3법 통과…산업부, 삼성·SK등 업계와 긴급 대응 논의 - 뉴스1",
+   "desc": "美 반도체 수출통제 3법 통과…산업부, 삼성·SK등 업계와 긴급 대응 논의 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzXzBaUEtYVDBlb3M0bGtHX3FtVzhIeFNnSWVvWUZXZDMyVVpnUzY2WTMxWXoyN1p4amdLMGhISThKVEdGLXBCRzlNRnVYdF94RzhOTg?oc=5"
   },
   {
    "id": "2e142ee6a361",
@@ -239,6 +403,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261222143838"
   },
   {
+   "id": "0fde5f8ebfc1",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오후시황] 삼성전자 -3%, SK하이닉스 -5%...반도체 급락에 코스피 2.5% 떨어져",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 14:37",
+   "url": "https://www.hankyung.com/article/202612225466i"
+  },
+  {
    "id": "e22d053e76d3",
    "cat": "공시",
    "tags": [
@@ -261,6 +437,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 14:33",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqbF9IcXZCVGtjM1ZMdE5sTVIzMUVrcDdqamxYUTJOMkNwanVJNkxDUTFIYTF4VlM4TTVwOHg0M3dkeURUMElldTdRVkRhZw?oc=5"
+  },
+  {
+   "id": "dec101c8154d",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"하나증권V 출시 경품 이벤트에 8만9000여명 참여\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 14:33",
+   "url": "https://www.hankyung.com/article/2026122254626"
   },
   {
    "id": "06ae7eb33c72",
@@ -293,6 +479,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 14:30",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XM0x0aVBaZGdGdTFfM2ZGLVptZU1CZGZLZGpXSHhGSWxBY1phZW9CQng3dzJnZkZCUGlXbjVOZGNPdE1KZlRsTDVTY1pyVjZuMlpVU3BvU0RpVGk5LUVZQdIBeEFVX3lxTE52d3VYNUZkd2x5TXJmWmhpdmxfa0REM3NhbWlMUTI1UTZ2NGFEUXMtRmVuemt5WFk0Yl9uc25SZ1ZRaG9mc0Jac1d2Um1jOWdXTnBBNVdKV2pCdU9KMHRHUlZlMG9OS2lWcTBwc1dfVFBfc3JtWVd1cQ?oc=5"
+  },
+  {
+   "id": "c8e10f5fc7ad",
+   "cat": "증권",
+   "tags": [],
+   "title": "앤트로픽은 과연 '타임지의 저주'를 피해갈 수 있을까?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 14:26",
+   "url": "https://www.hankyung.com/article/202612213246i"
   },
   {
    "id": "fb73acdbcf61",
@@ -453,6 +649,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 14:11",
    "url": "https://zdnet.co.kr/view/?no=20261222141144"
+  },
+  {
+   "id": "3d97aa2bcf2e",
+   "cat": "증권",
+   "tags": [],
+   "title": "서학 초고수들, 엔비디아 하루만에 '팔자'…나스닥100 상승 추종에 베팅",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 14:09",
+   "url": "https://www.hankyung.com/article/202612225239i"
   },
   {
    "id": "cd152548a6af",
@@ -821,6 +1027,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 13:44",
    "url": "https://www.hankyung.com/article/202612225290g"
+  },
+  {
+   "id": "6f5059efb091",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "단일종목 레버리지, 거래는 식었는데 '신규 투자자'는 늘었다",
+   "desc": "단일종목 레버리지 상품의 거래대금이 상장 초기 대비 크게 줄었지만, 신규 투자자는 오히려 늘어나고 있다. 국내 증시가 5000선을 횡보하고 있는 가운데 레버리지 상품에 대한 '단타' 수요는 여전한 것으로 나타났다.…",
+   "src": "전자신문",
+   "date": "2026-12-22 13:44",
+   "url": "https://www.etnews.com/20261222000255"
   },
   {
    "id": "ebc415322afd",
