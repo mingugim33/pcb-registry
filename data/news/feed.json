@@ -1,7 +1,46 @@
 {
- "updated": "2026-12-22 20:30",
+ "updated": "2026-12-22 20:45",
  "count": 4000,
  "items": [
+  {
+   "id": "05c335b5f2ee",
+   "cat": "공시",
+   "tags": [
+    "거래량·특징주",
+    "공시"
+   ],
+   "title": "(코스닥)YW - 기타시장안내(관리종목지정우려종목) (거래량 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 20:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900981"
+  },
+  {
+   "id": "316f9164077d",
+   "cat": "공시",
+   "tags": [
+    "거래량·특징주",
+    "공시"
+   ],
+   "title": "(코스닥)모아텍 - 기타시장안내(관리종목지정우려종목) (거래량 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 20:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900982"
+  },
+  {
+   "id": "f2cbd281fd2d",
+   "cat": "공시",
+   "tags": [
+    "거래량·특징주",
+    "공시"
+   ],
+   "title": "(코스닥)메쎄이상 - 기타시장안내(관리종목지정우려종목) (거래량 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 20:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900983"
+  },
   {
    "id": "985503280bb6",
    "cat": "공시",
@@ -13,6 +52,28 @@
    "src": "DART 공시",
    "date": "2026-12-22 20:18",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900979"
+  },
+  {
+   "id": "9d552731405b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락 - MBC 뉴스",
+   "desc": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락 MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 20:13",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OZk1BSTFTaXhiTFZ1a3IzWVdLZmZxaXJjajY4MEI3SnpJb3NRaHFaR3docHhKdWI5QTlYYk9kNURHQjFsaGVhX2hIenQxU3ZGMm8zaW05VTgxZHNKX2xtMUVRR2plVnhVd2g1WkgzaGI2ek1BcUJPR0pR0gF6QVVfeXFMTjlCckw5enNneEZ3YzF5aVNRdmZ5c2loVUlWR3BQc1RsT3FKOW0yMEJjRG93bXlyVkpfeUpTRjVNaWZlWXl2ZllzeWRYUG5ZU3d4emQtZVd4QkswU1hJQkNrdkZDdmZINHdLcWNJZGR3dGhzNmg0bVNKSWc?oc=5"
+  },
+  {
+   "id": "faef8c883338",
+   "cat": "업무",
+   "tags": [],
+   "title": "“8700만원, 연봉인줄 알았더니 보너스”…30세 연봉 1억4700만원 찍은 반도체 회사 정체",
+   "desc": "일본의 한 반도체 장비업체가 직원들에게 겨울 보너스로 1인당 3700만원이 넘는 금액을 지급했다. 연간 상여금은 8700만원에 달한다. 인공지능(AI) 반도체 시장의 급성장으로 실적이 크게 개선되면서 직원들에게 이익…",
+   "src": "전자신문",
+   "date": "2026-12-22 20:10",
+   "url": "https://www.etnews.com/20261222000415"
   },
   {
    "id": "608871f421e8",
@@ -43,6 +104,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-22 19:45",
    "url": "https://www.hankyung.com/article/2026122263801"
+  },
+  {
+   "id": "4f4072a49683",
+   "cat": "연예",
+   "tags": [],
+   "title": "뉴진스 민지, 배우 소속사 물색?…어도어 \"업무 위탁 예정\"",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-22 19:45",
+   "url": "https://www.hankyung.com/article/202612226376H"
   },
   {
    "id": "4a68a985889c",
@@ -5565,6 +5636,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 14:32",
    "url": "https://zdnet.co.kr/view/?no=20261222122551"
+  },
+  {
+   "id": "be7143df7e4f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한미반도체·한화세미텍, 美 본더 수출규제 영향권…실적 타격은 제한적 - 녹색경제신문",
+   "desc": "한미반도체·한화세미텍, 美 본더 수출규제 영향권…실적 타격은 제한적 녹색경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiREs4MWlxajVjWkJqU1V2ZmxaNzVLaVFvYmpBalNVTFVjWWU4VGwxVWtXbmZlaExlWmhtdkZVOWhRM2dXakEzQTdFa3pVZmp5X1lfXzVJV2JzbE1SSlJmM3V6MHpLODUy?oc=5"
   },
   {
    "id": "3b0bff6eda10",
@@ -43101,80 +43184,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 09:37",
    "url": "https://zdnet.co.kr/view/?no=20261217093232"
-  },
-  {
-   "id": "7f35e9d62e7b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "'비둘기파' 윌리엄스의 변심…美 연준, 관세발 2차 인플레 경계 - 조세일보",
-   "desc": "'비둘기파' 윌리엄스의 변심…美 연준, 관세발 2차 인플레 경계 조세일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:36",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvZU9COUt0VFAwaVVTU2drdnk0c3F6NW1PblZSbUYzejd5YkhJVDRoUkJIdm94ZHZ4ZE9jOFQ1cm1OLWFtVjRmcm5YVTBPR0g3WHRwNC10cHloSVpMTkFoaUlSRFRPOGNoa184Si1tTzBMdHhS?oc=5"
-  },
-  {
-   "id": "f23ebf133019",
-   "cat": "IT",
-   "tags": [],
-   "title": "[K-국방 AX] 전쟁 패러다임 한복판에 선 군사대국 러시아, 어디로 가고 있나",
-   "desc": "[지디넷코리아]\"전략적 주도권은 전적으로 우리 손에 있고, 공세의 속도는 빨라지고 있다.\"블라디미르 푸틴 러시아 대통령은 지난 10일 연말 기자회견에서 이렇게 단언했다. 일부 서방 전문가들은 전선이 사실상 교착 상태…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:36",
-   "url": "https://zdnet.co.kr/view/?no=20261217090421"
-  },
-  {
-   "id": "9435f4b7cb71",
-   "cat": "업무",
-   "tags": [],
-   "title": "[AI 고속도로] 앤트로픽, 엔비디아 AI 칩 구매에 170억 달러 조달 추진",
-   "desc": "[지디넷코리아]앤트로픽이 엔비디아 인공지능(AI) 반도체 구매를 위해 170억 달러 규모 자금 조달에 나섰다.16일(현지시간) 로이터에 따르면 앤트로픽은 엔비디아 AI 반도체 구매 자금을 확보하기 위해 골드만삭스와…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:36",
-   "url": "https://zdnet.co.kr/view/?no=20261217081742"
-  },
-  {
-   "id": "3cbdaa69aba7",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "'비둘기파' 윌리엄스의 변심…美 연준, 관세발 2차 인플레 경계 - 조세일보",
-   "desc": "'비둘기파' 윌리엄스의 변심…美 연준, 관세발 2차 인플레 경계 조세일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:36",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yT0hFYnFtRkh6aThrXzI3eTZZSGJySTBTRlg0WU1oS3RfQzRlc1VzTFRUVVZlYnF4V1ptVm9TUnJUY2hPUldtRDJFUXctYjhpZE4wUlg1RmxrRDliQ2trMzlDTU5LdFVIa2pVeHNOWQ?oc=5"
-  },
-  {
-   "id": "6c48d66bf9a6",
-   "cat": "IT",
-   "tags": [],
-   "title": "기존 AI가 놓친 보안 허점까지…구글, '제미나이 티타늄' 공개",
-   "desc": "[지디넷코리아]구글이 인공지능(AI)을 활용한 사이버 공격이 급증하는 데 대응해 취약점 탐지부터 보안 패치까지 수행하는 사이버 보안 특화 AI 모델을 선보였다.구글은 16일(현지시간) 공식 블로그를 통해 최첨단 사이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:35",
-   "url": "https://zdnet.co.kr/view/?no=20261217090620"
-  },
-  {
-   "id": "97bb738e294b",
-   "cat": "IT",
-   "tags": [],
-   "title": "비트코인, 한때 4만 3천달러 붕괴…美 현물 ETF 자금 이탈",
-   "desc": "[지디넷코리아]비트코인 가격이 한때 4만 3000달러 선을 밑도는 등 하락세를 이어가고 있다. 양자컴퓨팅 기술 발전에 따른 보안 우려가 해소되지 않은 상황에서 미국 연방준비제도(연준) 추가 금리 인상 가능성까지 제기…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:34",
-   "url": "https://zdnet.co.kr/view/?no=20261217084846"
-  },
-  {
-   "id": "6cfd5dcea1a7",
-   "cat": "IT",
-   "tags": [],
-   "title": "구글, 학교 AI 도입에 10억 달러 벌금…검색서 AI 기능 분리",
-   "desc": "[지디넷코리아]구글이 학교에 인공지능(AI) 서비스를 도입하는 과정에서 아동 개인정보 보호법을 위반한 혐의로 10억 달러 벌금을 납부한다. 지난해 AI 서비스 도입 당시 학교와 학부모에게 아동 개인정보 수집·처리 방…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:34",
-   "url": "https://zdnet.co.kr/view/?no=20261217090155"
   }
  ]
 }

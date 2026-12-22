@@ -1,7 +1,46 @@
 {
  "month": "2026-12",
- "count": 14398,
+ "count": 14405,
  "items": [
+  {
+   "id": "05c335b5f2ee",
+   "cat": "공시",
+   "tags": [
+    "거래량·특징주",
+    "공시"
+   ],
+   "title": "(코스닥)YW - 기타시장안내(관리종목지정우려종목) (거래량 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 20:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900981"
+  },
+  {
+   "id": "316f9164077d",
+   "cat": "공시",
+   "tags": [
+    "거래량·특징주",
+    "공시"
+   ],
+   "title": "(코스닥)모아텍 - 기타시장안내(관리종목지정우려종목) (거래량 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 20:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900982"
+  },
+  {
+   "id": "f2cbd281fd2d",
+   "cat": "공시",
+   "tags": [
+    "거래량·특징주",
+    "공시"
+   ],
+   "title": "(코스닥)메쎄이상 - 기타시장안내(관리종목지정우려종목) (거래량 미달)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 20:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900983"
+  },
   {
    "id": "985503280bb6",
    "cat": "공시",
@@ -13,6 +52,28 @@
    "src": "DART 공시",
    "date": "2026-12-22 20:18",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900979"
+  },
+  {
+   "id": "9d552731405b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락 - MBC 뉴스",
+   "desc": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락 MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 20:13",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OZk1BSTFTaXhiTFZ1a3IzWVdLZmZxaXJjajY4MEI3SnpJb3NRaHFaR3docHhKdWI5QTlYYk9kNURHQjFsaGVhX2hIenQxU3ZGMm8zaW05VTgxZHNKX2xtMUVRR2plVnhVd2g1WkgzaGI2ek1BcUJPR0pR0gF6QVVfeXFMTjlCckw5enNneEZ3YzF5aVNRdmZ5c2loVUlWR3BQc1RsT3FKOW0yMEJjRG93bXlyVkpfeUpTRjVNaWZlWXl2ZllzeWRYUG5ZU3d4emQtZVd4QkswU1hJQkNrdkZDdmZINHdLcWNJZGR3dGhzNmg0bVNKSWc?oc=5"
+  },
+  {
+   "id": "faef8c883338",
+   "cat": "업무",
+   "tags": [],
+   "title": "“8700만원, 연봉인줄 알았더니 보너스”…30세 연봉 1억4700만원 찍은 반도체 회사 정체",
+   "desc": "일본의 한 반도체 장비업체가 직원들에게 겨울 보너스로 1인당 3700만원이 넘는 금액을 지급했다. 연간 상여금은 8700만원에 달한다. 인공지능(AI) 반도체 시장의 급성장으로 실적이 크게 개선되면서 직원들에게 이익…",
+   "src": "전자신문",
+   "date": "2026-12-22 20:10",
+   "url": "https://www.etnews.com/20261222000415"
   },
   {
    "id": "608871f421e8",
@@ -43,6 +104,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-22 19:45",
    "url": "https://www.hankyung.com/article/2026122263801"
+  },
+  {
+   "id": "4f4072a49683",
+   "cat": "연예",
+   "tags": [],
+   "title": "뉴진스 민지, 배우 소속사 물색?…어도어 \"업무 위탁 예정\"",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-22 19:45",
+   "url": "https://www.hankyung.com/article/202612226376H"
   },
   {
    "id": "4a68a985889c",
@@ -5566,6 +5637,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 14:32",
    "url": "https://zdnet.co.kr/view/?no=20261222122551"
+  },
+  {
+   "id": "be7143df7e4f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한미반도체·한화세미텍, 美 본더 수출규제 영향권…실적 타격은 제한적 - 녹색경제신문",
+   "desc": "한미반도체·한화세미텍, 美 본더 수출규제 영향권…실적 타격은 제한적 녹색경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiREs4MWlxajVjWkJqU1V2ZmxaNzVLaVFvYmpBalNVTFVjWWU4VGwxVWtXbmZlaExlWmhtdkZVOWhRM2dXakEzQTdFa3pVZmp5X1lfXzVJV2JzbE1SSlJmM3V6MHpLODUy?oc=5"
   },
   {
    "id": "3b0bff6eda10",
