@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22 23:15",
+ "updated": "2026-12-22 23:30",
  "count": 4000,
  "items": [
+  {
+   "id": "2be7850438d4",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "뉴욕증시 개장 전 특징주...대중 반도체 수출 규제 강화에 엔비디아·AMD 급락…희토류株 강세 - 뉴스핌",
+   "desc": "뉴욕증시 개장 전 특징주...대중 반도체 수출 규제 강화에 엔비디아·AMD 급락…희토류株 강세 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 23:28",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KZDJCQnl2RE9obkoxRTJvRERnY1J3SGM2YWc5WHJMUlA3bmJGd3R3a0lRdTJzT3BERHZHMGN0NjZqWXNqRGRyMEgzbUR2anVhWU1JaGZHejgyQUZW?oc=5"
+  },
+  {
+   "id": "1006beb11851",
+   "cat": "사회",
+   "tags": [],
+   "title": "'투표록 위·변조' 선관위 직원 1명 구속…2명은 기각",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 23:12",
+   "url": "https://www.hankyung.com/article/202612226481i"
+  },
   {
    "id": "dffbc6bb1d48",
    "cat": "국제",
@@ -13,6 +37,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 23:01",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vVWthSVFyaUhhX3ZiSTctaVJqTm5jVXBtMkg0bGw1Qkctc1pmWDNDcDByVHVfSVhGZnl1TTRqYnlwcGVJaVN4S0xHMlljbmk2VVA3WnVLWmdYMEZLczBtQ2UzTHlxcmNl?oc=5"
+  },
+  {
+   "id": "72d323a2d151",
+   "cat": "사회",
+   "tags": [],
+   "title": "고려대 22대 총장에 유병현 교수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 22:59",
+   "url": "https://www.hankyung.com/article/2026122264621"
   },
   {
    "id": "f58d6a4dbfe0",
@@ -124,7 +158,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "올트먼 '400억 목장' 무슨 일이…태양광에 비상 발전기까지",
+   "title": "올트먼 '400억 목장' 사진 공개되자…종말 대비설까지 나왔다",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-22 21:56",
@@ -1421,7 +1455,7 @@
    "id": "e34e13685164",
    "cat": "사회",
    "tags": [],
-   "title": "서울대도 曺 탄핵규탄 가세…1만여명 참여",
+   "title": "서울대도 조희대 탄핵규탄…대학가 1만여명 동참",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-22 17:59",
@@ -43149,38 +43183,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:10",
    "url": "https://zdnet.co.kr/view/?no=20261217101002"
-  },
-  {
-   "id": "1aceb1290cd3",
-   "cat": "경제",
-   "tags": [],
-   "title": "결제할 때마다 달러가 차곡차곡…외화 캐시백 내놓은 토뱅",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-17 10:10",
-   "url": "https://www.hankyung.com/article/202612175671i"
-  },
-  {
-   "id": "a12ee39b5811",
-   "cat": "IT",
-   "tags": [],
-   "title": "[인사] 폴리뉴스",
-   "desc": "[지디넷코리아]▲경제산업부 금융부장 임자성 ▲경제산업부 팀장 김영명",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 10:09",
-   "url": "https://zdnet.co.kr/view/?no=20261217100918"
-  },
-  {
-   "id": "7ea1c142c20c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관, 美 러트닉 만나 관세 15% 유지 강조…\"기존 합의 존중돼야\" - 민주신문",
-   "desc": "김정관, 美 러트닉 만나 관세 15% 유지 강조…\"기존 합의 존중돼야\" 민주신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 10:09",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rQTF4RUlGbkR0SWxaVE8xSFp0NjNhQi1aVnAyUW91WkN2VkF0RS1mUVNKZndFZjByY0x0M2ZVZXhTN3VhbzZTSmxQUkVySTdDeFNqcWVjMlo2OWJVS1NqX3h0NEp0T2c?oc=5"
   }
  ]
 }
