@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 14579,
+ "count": 14589,
  "items": [
+  {
+   "id": "39e2d8424b3a",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마켓라이브]12월 23일 증시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 08:17",
+   "url": "https://www.hankyung.com/article/202612236747i"
+  },
+  {
+   "id": "d4dde60c707e",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "\"수급 풀리면 상승랠리 재개…주주환원이 외국인 매도 이겨낼 것\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 08:16",
+   "url": "https://www.hankyung.com/article/202612224817i"
+  },
+  {
+   "id": "c03701a4405d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 반도체 수출 규제 제동…\"미국에도 타격\" - 포쓰저널",
+   "desc": "트럼프, 대중 반도체 수출 규제 제동…\"미국에도 타격\" 포쓰저널",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:12",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HanRYSzBzb3dMV2d3eld3VHdwZnZ3SXQwVjBLNnRhQ0tCZmFYUGx4VXNUU3doa3FQTUJ2dlo2UVB4M3VxRjBHZ21fREFDc1ZGSmxFVGh1c3VqSWV3Mk5ELTFJdTA?oc=5"
+  },
   {
    "id": "a11b96916895",
    "cat": "업무",
@@ -37,6 +71,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 08:08",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PQk0yTzRUelFwQS1id191d094dV9vRnFkMl9KeGtYczlwZDk1M3JZWmgxU0dzM29TX01SOXdmSlJTM2lYaF80TWdKdzEtTXdFeUN1bHd2eW9ZTVdyZ2pFTGo0V0VEdTEwaGc?oc=5"
+  },
+  {
+   "id": "b707687a3bd2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 반도체 수출통제ㆍ엔비디아 신용등급 강등에 하락 [글로벌마켓 모닝 브리핑] - 이투데이",
+   "desc": "뉴욕증시, 반도체 수출통제ㆍ엔비디아 신용등급 강등에 하락 [글로벌마켓 모닝 브리핑] 이투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:08",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnaEFGdUx0VXFQOEpGUm00cUtTbUVNN1hHcElWRUJsVmQtSk95cXR5TE5kQTViTWRxRGNuTXBRUFJnaWpuSTFGS2g0cWt0ZU8ybmwzYQ?oc=5"
   },
   {
    "id": "61463e7947ed",
@@ -75,6 +121,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000009"
   },
   {
+   "id": "bbee3dbf4d59",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "미 칩통제법에 중국·EU·일본 반발…세계 반도체주 급락 - 아시아투데이",
+   "desc": "미 칩통제법에 중국·EU·일본 반발…세계 반도체주 급락 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:06",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SHdGQThqQ0RjSnRwLTVycVNvNE1OS09ybm53M3dNVmc0cXI4b1BZWE9JYV9rTjUybWxLbHRtYmp3VFRidGJtZmxTaFN0THBBUDVVUmdxVjJHSEFfQ0NxSkRBcEcxaThZRHlJcW5B?oc=5"
+  },
+  {
    "id": "dae201b6626f",
    "cat": "업무",
    "tags": [
@@ -111,6 +169,16 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ncEp5NEhMQmNaN1gweTZZOHV2cU5ZSWhDQmxhaUJpaXhzTk1mamFuZ0NlM2Y2V2VIRU1SRWVFclpWcDBiTldOX2lSa19sZ3J4TDRfTmlONk0?oc=5"
   },
   {
+   "id": "12de98a878ec",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼성에스디에스, DC 성장 병목을 보안이 보완…목표가↑\"-한국",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 07:57",
+   "url": "https://www.hankyung.com/article/2026122367046"
+  },
+  {
    "id": "1e210dd07e50",
    "cat": "국제",
    "tags": [
@@ -135,6 +203,18 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05MXpFYXZsb0owX21zeW9kN09wbXViZWJmTlNHdE9uZDFvOGpNbmtuLV9PdXRkaG1tYjRjNXhLcnhZYXRkazRib1hXSl93YjM4ZVFvdFlYY0txa2FoQ1k0WDNzQzVvRVdhTjVtdFFGM1cyZE91?oc=5"
   },
   {
+   "id": "df8a5c660e02",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 美 반도체 수출통제 확대에 반발…ASML \"공급망 교란\" - 알파경제",
+   "desc": "EU, 美 반도체 수출통제 확대에 반발…ASML \"공급망 교란\" 알파경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 07:49",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0MUdGeXFNS09xSzhNR19GeWdHMU9naHpYSGVlN3ZyaUhGRDJGaWlWQ3ZBd2FSY3FYZGxzMHZTZFRKQ0sza09DMkJCS29uMEI4cy16WXdmUHZVMGdGakp3RFpmYUdDdlZnSnItMUpR?oc=5"
+  },
+  {
    "id": "e18b11812fab",
    "cat": "국제",
    "tags": [
@@ -146,6 +226,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 07:46",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tcXZsY1E1Zmh6Yno0b1BtUVRXeGRLLTNhbHNvcFNEMDhoTmlvZjl4UUtwRk8tTG0walJZcVU3c3pxTklvSTdGSWRaQ2dfSGhFajgyMXlRU3JJdThnRjd3WUQtSG1EOHppSmY5b1B2MTTSAXRBVV95cUxNV0h4ekk1ZUUxdFJOaFpqNHljMV9VelJFYlg4MzloYjZKZnVZaTdaR05Jb0hVVl9uaFpTU1Y3OXFDbE16Sm9Mbk1sVWRORVBId1lLUE1Cbm5zQkdrZ3piQ0JKUFBpWmR1YjRkbmlua1lsQVVZbg?oc=5"
+  },
+  {
+   "id": "597920ac2318",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"대한항공, 합병·유가하락에 내년 호실적 기대…목표가↑\"-하나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 07:46",
+   "url": "https://www.hankyung.com/article/2026122366786"
   },
   {
    "id": "9679b921f38e",
@@ -198,6 +288,16 @@
    "src": "디일렉",
    "date": "2026-12-23 07:43",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67279"
+  },
+  {
+   "id": "6fed689410b0",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 반도체통제법에 엔비디아 신용등급 강등…나스닥 1.08%↓ [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 07:37",
+   "url": "https://www.hankyung.com/article/2026122366606"
   },
   {
    "id": "1b29db568805",
@@ -328,6 +428,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 07:17",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVMnVVNkpYZlI1NUIwMnNoQkN0RnVlcDhYbFkyMTlqS0psa1B0OGFoVGpONEtMRWhEaldjTkh3Z3RYc2kzS0lwWE1WdHpTY2l3ZXIxSUZKNNIBUkFVX3lxTFBhSHRVdF91YWUyOGQ1dkJ6SFF3QnhiOTF2SE81ZkRGMlBXWHNxM1d6WkhxMVp4MFllSFdoeElHWGFGVm5MTkJERnN3NThUZ0tJaGc?oc=5"
+  },
+  {
+   "id": "24ad839b1f5f",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"우주선도 비행기처럼 탈 수 있을까\"…머스크, 새 역사 썼다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-23 07:14",
+   "url": "https://www.hankyung.com/article/2026122366237"
   },
   {
    "id": "e13603d149e5",
