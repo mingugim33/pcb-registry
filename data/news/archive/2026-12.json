@@ -1,7 +1,107 @@
 {
  "month": "2026-12",
- "count": 13859,
+ "count": 13874,
  "items": [
+  {
+   "id": "da82f0fb1ee0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "박정성 통상교섭본부장, 美 USTR 대표에 \"한미 합의 관세 수준 유지해야\"…301조 협의 - 아이뉴스24",
+   "desc": "박정성 통상교섭본부장, 美 USTR 대표에 \"한미 합의 관세 수준 유지해야\"…301조 협의 아이뉴스24",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UcmtzWXdmMzV5a0pMaHk3UV9aTzk0XzBxTnp3NmFpNlhMaGUzUUVzaUxPbTVoaFhydWNPY0FPekhFRU03anAtQmNHRQ?oc=5"
+  },
+  {
+   "id": "964a356f53a6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)MH머트리얼즈 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000335"
+  },
+  {
+   "id": "2e142ee6a361",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)동신건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900370"
+  },
+  {
+   "id": "e22d053e76d3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)시너지이노베이션 - 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900391"
+  },
+  {
+   "id": "28e74beea086",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 3법·바세나르 확대…산업부, 메모리·후공정 업계 점검 - 전자신문",
+   "desc": "美 반도체 수출통제 3법·바세나르 확대…산업부, 메모리·후공정 업계 점검 전자신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:33",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqbF9IcXZCVGtjM1ZMdE5sTVIzMUVrcDdqamxYUTJOMkNwanVJNkxDUTFIYTF4VlM4TTVwOHg0M3dkeURUMElldTdRVkRhZw?oc=5"
+  },
+  {
+   "id": "3b0bff6eda10",
+   "cat": "국제",
+   "tags": [],
+   "title": "100만명 몰린 일본 스키장…기온 오르자 줄폐업 위기",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 14:30",
+   "url": "https://www.hankyung.com/article/2026122253877"
+  },
+  {
+   "id": "fb73acdbcf61",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 조희대측, 대법관 재제청 관련 대통령실·대법에 문서요청",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 14:25",
+   "url": "https://www.hankyung.com/article/2026122254307"
+  },
+  {
+   "id": "bd88c54b3b00",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 조희대측, 헌법재판소에 탄핵심판 입증계획 제출",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 14:23",
+   "url": "https://www.hankyung.com/article/2026122254197"
+  },
+  {
+   "id": "52330718c361",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 조희대측, 헌재에 \"대법관·연구관 증인 채택해선 안 돼\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 14:23",
+   "url": "https://www.hankyung.com/article/2026122254177"
+  },
   {
    "id": "147e4704e8a9",
    "cat": "IT",
@@ -21,6 +121,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 14:20",
    "url": "https://zdnet.co.kr/view/?no=20261222142033"
+  },
+  {
+   "id": "79e6966a55f5",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘中 AI 칩 수출 통제법’, 미 의회 문턱 넘어⋯日ㆍEU 장비업계 반발 - 이투데이",
+   "desc": "‘中 AI 칩 수출 통제법’, 미 의회 문턱 넘어⋯日ㆍEU 장비업계 반발 이투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:20",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zTkVUQzJWeE52d3lpSG5rZUV5MzBGd0ZNT1hfaEdNRzFLcFJybXctWGRWOVlLajFKNTc5Y2o1dm53NURfZW5tWjRadVNuaUs3WnRySA?oc=5"
   },
   {
    "id": "ec2aea2a54da",
@@ -213,6 +325,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900314"
   },
   {
+   "id": "a59905578a1f",
+   "cat": "사회",
+   "tags": [],
+   "title": "'혼인신고하세요, 돈 드립니다'…내년부터 100만원 쏜다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 14:04",
+   "url": "https://www.hankyung.com/article/2026122253237"
+  },
+  {
    "id": "fcfc158adda1",
    "cat": "공시",
    "tags": [
@@ -309,6 +431,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261222140012"
   },
   {
+   "id": "8fa56d94f738",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "\"구멍 뚫지 마라\"…AI 반도체 유리기판 '차세대 기술' 뭐길래",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 14:00",
+   "url": "https://www.hankyung.com/article/202612225332g"
+  },
+  {
    "id": "61ff164b67a7",
    "cat": "업무",
    "tags": [
@@ -319,6 +453,16 @@
    "src": "전자신문",
    "date": "2026-12-22 13:59",
    "url": "https://www.etnews.com/20261222000277"
+  },
+  {
+   "id": "a153b00c5513",
+   "cat": "경제",
+   "tags": [],
+   "title": "'지방 거점도시' 제안한 연구진…\"한은 이전은 취지에 역행\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 13:59",
+   "url": "https://www.hankyung.com/article/202612225112i"
   },
   {
    "id": "df6a1eff2f94",
@@ -361,6 +505,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 13:54",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53SVZDV19kOGRNRjZYM2ttc2hEbDhzdDl1WXJDUDY4RC11Z1FGWVltT2FFUDJxeHhJcDM0b1AyVGx1ZXZpUWdRTzBZQjhsY1lGaktxQVRxZTF4UTZMY0JXVE1nZm1XWFpzREdQdw?oc=5"
+  },
+  {
+   "id": "af8827b8fdd8",
+   "cat": "경제",
+   "tags": [],
+   "title": "'외국인이 이걸 먹겠어?'…비비고·올영 키운 '마녀'가 벌인 일 [씬메이커]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 13:54",
+   "url": "https://www.hankyung.com/article/202612213111g"
   },
   {
    "id": "075f300eb720",
@@ -413,6 +567,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-22 13:44",
    "url": "https://www.hankyung.com/article/202612225217g"
+  },
+  {
+   "id": "2da40c6f7a7b",
+   "cat": "경제",
+   "tags": [],
+   "title": "차봇 모빌리티, '2026 벤처창업진흥유공' 중기부 장관상 수상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 13:44",
+   "url": "https://www.hankyung.com/article/202612225290g"
   },
   {
    "id": "ebc415322afd",
