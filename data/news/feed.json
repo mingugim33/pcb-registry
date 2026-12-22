@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22 11:00",
+ "updated": "2026-12-22 11:15",
  "count": 4000,
  "items": [
+  {
+   "id": "f511b0b9ff50",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제이티 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 11:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900175"
+  },
+  {
+   "id": "55ca952c14c8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[위클리오늘] 미국 의회, 대중 반도체 수출통제 강화 법안 처리…한국 반도체 공급망에도 새로운 규제 압박 - 위클리오늘",
+   "desc": "[위클리오늘] 미국 의회, 대중 반도체 수출통제 강화 법안 처리…한국 반도체 공급망에도 새로운 규제 압박 위클리오늘",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:06",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CX3hvSFNiTmpQbEpFN25fdmN0azVZTzlqdXhHQ0REZmZzUWhPNmdLSzNReEdmdEJ3bWFpUmNYSkxCaldGMGI2ZFNkS1ZETFVZcFBkNTBERlBxOFd6QjBiVzVWVUR4OWF3YU5Xckp3?oc=5"
+  },
   {
    "id": "eee84408fb2b",
    "cat": "공시",
@@ -13,6 +37,28 @@
    "src": "DART 공시",
    "date": "2026-12-22 11:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000132"
+  },
+  {
+   "id": "eebea44c8762",
+   "cat": "업무",
+   "tags": [],
+   "title": "[핫이슈] 美 의회, 중국 반도체 봉쇄 전면전…한국 반도체도 사정권에 - CEONEWS",
+   "desc": "[핫이슈] 美 의회, 중국 반도체 봉쇄 전면전…한국 반도체도 사정권에 CEONEWS",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:01",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iNWtwVDVTY0prT3dMLUhXQ2RsRjdOZnFwaHZMay0xQ3o2MGlzU2NNRUkySlJoSmgxTGdvVXNNcWhLZ3VFRWVaRkFnMUFmSFoxYUY5ZE1mb3ZKeDhGaTdJ?oc=5"
+  },
+  {
+   "id": "50f99f9e91fd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 美 반도체 수출통제 강화 법안에 반발…\"수출통제 남용\" - 연합인포맥스",
+   "desc": "中, 美 반도체 수출통제 강화 법안에 반발…\"수출통제 남용\" 연합인포맥스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cam96djRRWWlhMERTSHJIVlJmdHBhTEJLX3hITWZiMDJKTGdJc01pZHRDRzRTaUJJdkprbkdRNWY3emdVMF84VmlRVmRyejczVVJfaUl6SFFja2JDRzR2czlZRk5tOWRqaDBjTjY4NHY?oc=5"
   },
   {
    "id": "da261e143555",
@@ -69,6 +115,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900164"
   },
   {
+   "id": "5c9b356633a9",
+   "cat": "국제",
+   "tags": [],
+   "title": "산타랠리에도 웃지 못하는 채권시장…AI 투자에 '경고등'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 10:55",
+   "url": "https://www.hankyung.com/article/202612224883i"
+  },
+  {
    "id": "f90d2495c87b",
    "cat": "IT",
    "tags": [],
@@ -103,6 +159,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900132"
   },
   {
+   "id": "7b4344e87ec6",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 대중 AI칩 수출통제법 가결…중국 반발 변수로 - 스페셜타임스",
+   "desc": "미 의회, 대중 AI칩 수출통제법 가결…중국 반발 변수로 스페셜타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 10:51",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qcjY3UldWTldqaTVBbzVWMmxTYUZmVUFzX3ozT0FRZWtCQUpqZTduR2xJR1VTYWMyX0FvY0E3Q1pySXBQeFRyaDAxSUlacF9RRHVoU2Z6V0JreElBb2ZES21XdUVBVFlFN21SUVIwSGlHa28?oc=5"
+  },
+  {
    "id": "e6a562ab910a",
    "cat": "업무",
    "tags": [
@@ -115,6 +183,30 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKUlFRWnpEZFhoYjRERDZTd21aSjY0bENTMnRtcFhYNGhFUnh4VEdhNmxtUGFPMTYxc3RzT0ludEVvSGxUcEM0R3JHRkYxUQ?oc=5"
   },
   {
+   "id": "79419d7ea6e5",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 대중국 AI 칩 수출 통제법 가결...한국 영향은? - YTN",
+   "desc": "미국, 대중국 AI 칩 수출 통제법 가결...한국 영향은? YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 10:50",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KZGxjTlVwd0ZxZlJZSVhyMkphM1o4QTloNWlERlZPRGl5V09jWmYxb09NQnBIYmU5a1NzZnY1N0UydWNSeVBpV3hBRm13SVNqdmpSM3l1cGY5aW9BSGc?oc=5"
+  },
+  {
+   "id": "cf4636af3819",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "금 58억불 수입한 이란…美 금융제재 우회하는 '황금 생명줄'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 10:49",
+   "url": "https://www.hankyung.com/article/202612224588i"
+  },
+  {
    "id": "9dada61c91e6",
    "cat": "IT",
    "tags": [],
@@ -125,6 +217,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261222104734"
   },
   {
+   "id": "815cb322c099",
+   "cat": "국제",
+   "tags": [],
+   "title": "한국인도 구찌 안 사더니…잘나가던 명품제국에 무슨 일이",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 10:47",
+   "url": "https://www.hankyung.com/article/202612224525i"
+  },
+  {
    "id": "9600d9fb12be",
    "cat": "IT",
    "tags": [],
@@ -133,6 +235,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 10:46",
    "url": "https://zdnet.co.kr/view/?no=20261222104630"
+  },
+  {
+   "id": "7ee3fdaea2ad",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출 규제법안, 의회 통과 - 아틀라스뉴스",
+   "desc": "美 반도체 수출 규제법안, 의회 통과 아틀라스뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 10:46",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qeHl6N0h3Wl9zUVptVVZfNHhrdFZOR3NXVV9PZ0NLSk5rUGtwX2d0cmNNVEw3eEJtMFRfemYzZVdPUWRhZXVNb2c5Vk9KZjNFQTVlRENaQ0dNUFNvNE5Sd2Y0akU4YWNTYXQzUQ?oc=5"
   },
   {
    "id": "aba402420af2",
@@ -157,6 +271,16 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBcVJkcE93a3JLMHVwVVJET1lEOTdOMVF5dlU5VFhsbXlRbklzZTd2VnY0b080c3J1elA0cGlDd3BhNjFJdEpVMFZQQXBDUTNSOEE?oc=5"
   },
   {
+   "id": "01a96c4c3d9b",
+   "cat": "업무",
+   "tags": [],
+   "title": "美 의회, 대중 반도체 규제 강화…韓 기업도 영향권 - IT조선",
+   "desc": "美 의회, 대중 반도체 규제 강화…韓 기업도 영향권 IT조선",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 10:43",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDRkc2aXczdHRSSjNPbjh0YlFtQlhpUlpCSnp6MjMxZGdlc3pqbF9zX21QX1JyTFA4UlNUdHQ3cWtVaS14OERFOGxUbzlnd0lMWWZMcTNjWVZwZ3FRQWVIS2dpSXU3WndQcXFBUVVWNW_SAXRBVV95cUxPQTBDSTExZ2dXTDFlZzdwWG13UGJWZ1J0c2RGYjZJeHdKdVlabFpLT3Jac2xubkxrV3V3U0pJMWtUcl9DQ083RFd0ODhjQkEzWi1lc1FLbDZLMl9BUkJPRWtUOHFtZmFmcmVHNnQ2UXQySUtNeQ?oc=5"
+  },
+  {
    "id": "048a551ac06e",
    "cat": "업무",
    "tags": [
@@ -167,6 +291,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 10:42",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aMnk4Y18wTU1UYXBCVHF0eS11NVdCNkY1RG5JYjFYSlREc0dEMFFvT002ZlFkdW1za1JZMExmTGo2bDdQeEJBRVRFUlRIRXRCbl82VDBKRlBNMjNCNm1Gdg?oc=5"
+  },
+  {
+   "id": "4cd995381129",
+   "cat": "일반",
+   "tags": [],
+   "title": "日 규모 8 이상 대지진 가능성 경고… “즉시 대피할 수 있도록 준비”",
+   "desc": "일본 홋카이도 동쪽 해상에서 규모 7.4의 강진이 발생한 가운데 일본 당국이 추가로 8 이상의 대규모 지진이 발생할 가능성이 평소보다 커졌다며 경계를 당부하고 있다. 특히 한겨울에 지진이 발생할 경우 폭설과 도로 결…",
+   "src": "전자신문",
+   "date": "2026-12-22 10:40",
+   "url": "https://www.etnews.com/20261222000150"
   },
   {
    "id": "1a652cea7564",
@@ -225,8 +359,10 @@
   {
    "id": "5c17161d998c",
    "cat": "국제",
-   "tags": [],
-   "title": "스페이스X, 1단 추진체 회수 성공…2단까지 잡으면 최초 기록",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "머스크 \"우리가 추진체 붙잡았다!\"…사상 첫 '더블 캐치' 눈앞",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-22 10:33",
@@ -285,6 +421,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-22 10:30",
    "url": "https://www.hankyung.com/article/202612224767i"
+  },
+  {
+   "id": "7543ccbbabdd",
+   "cat": "업무",
+   "tags": [],
+   "title": "[2027년 경제정책방향] 내년 경제성장률 3.9% 전망…반도체·AI 앞세워 성장동력 확충",
+   "desc": "정부가 반도체·피지컬 인공지능(AI)·AI 데이터센터 등 첨단산업 투자를 가속화하고 50조원 규모 민생 투자를 통해 성장의 성과를 국민에게 확산한다. 내년 경제성장률은 3.9%로 내다봤다. 반도체 중심의 수출·투자…",
+   "src": "전자신문",
+   "date": "2026-12-22 10:30",
+   "url": "https://www.etnews.com/20261222000129"
   },
   {
    "id": "35d3a799804e",
@@ -2611,6 +2757,18 @@
    "url": "https://www.hankyung.com/article/202612224255i"
   },
   {
+   "id": "0ca8077604db",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 무연탄 수입품에 100% 관세…한국산은 15% 상한 적용 - 조세일보",
+   "desc": "트럼프, 무연탄 수입품에 100% 관세…한국산은 15% 상한 적용 조세일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:12",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UX3NrVEQ5UWtRT3BwWF8zVmZXNU04R2NLY1JvdUxlT2oycHlzSzdaR1lwSnBFeHdXRWFvVmlQNjUtNU5YQUpwN0RaY3R5TF9oX0VaZDVzZmFLc3dCS1BN?oc=5"
+  },
+  {
    "id": "8b890199d378",
    "cat": "업무",
    "tags": [
@@ -2837,7 +2995,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "머스크, 성탄 선물로 '4조원' 쐈다…美 아이들에 주식 2주씩",
+   "title": "머스크, 성탄 선물로 주식 '4조원' 쐈는데…부모들 뜻밖의 반응",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-22 07:51",
@@ -42740,158 +42898,6 @@
    "src": "DART 공시",
    "date": "2026-12-16 11:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216800451"
-  },
-  {
-   "id": "8642bd7a0495",
-   "cat": "업무",
-   "tags": [],
-   "title": "카카오 반격...'버드' 출시에 '카톡' 사진·동영상 기능 강화",
-   "desc": "카카오가 네이버의 AI비서 '버드' 출시 직후 카카오톡 업데이트를 단행했다. 카카오는 카카오톡 사진과 동영상에 설명을 달고 채팅방에서 검색할 수 있도록 기능을 개선했다. 알림과 친구 관리, 프로필 꾸미기 기능도 손질…",
-   "src": "디일렉",
-   "date": "2026-12-16 11:19",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66906"
-  },
-  {
-   "id": "5330f91ca4ed",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "靑 \"한미 관세 협상, 15% 틀 안에서 협의 진행되고 있어\" - 뉴시스",
-   "desc": "靑 \"한미 관세 협상, 15% 틀 안에서 협의 진행되고 있어\" 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-16 11:19",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3bzJYNVkzTXRDc3FUemVscmdmLW1IV0dncnRDeTBTcDhJOUVqMHpmMWM5SHg3RUVrbElHYkh6Wk9LVDNwMEE0cjRJTW4wTE9Eb0tjT2I2bWUwcXprd2xldNIBeEFVX3lxTE5ZUWd2QlBDYzE4T29SN1UyOXkxWWg4dE1NSTlINzV3QWVjUDVQcVZXblNkMk0zV2RkWURGYXEwRWh2ajhOcEx1U2xUc2pXcjZuYTBvSW9VUXgwcE1aT3VxZVJ1VFZJdDdrTFNhTXI5ZXdTUnlBUVNUNw?oc=5"
-  },
-  {
-   "id": "0427a7518ed4",
-   "cat": "업무",
-   "tags": [],
-   "title": "네이버, '모두의AI'에 맞불…검색·쇼핑·예약 '버드' 출시",
-   "desc": "네이버 SK텔레콤·KT·카카오의 정부 지원 대국민 AI 서비스에 맞불을 놓았다. 이른바 '독파모' 예산에서 탈락했던 네이버까지 AI 비서 시장에 뛰어들었다. 네이버는 16일 개인형 AI 에이전트 '버드(Bird)'를…",
-   "src": "디일렉",
-   "date": "2026-12-16 11:18",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66898"
-  },
-  {
-   "id": "2a4e8392efb5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아칩 노리는 중국군…\"미 수출규제에도 300차례 구매 시도\" - news.sbs.co.kr",
-   "desc": "엔비디아칩 노리는 중국군…\"미 수출규제에도 300차례 구매 시도\" news.sbs.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-16 11:18",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcmpDWC1Tczl4aTRhLXZTUWY4M0lqenhVMjh1UEI0RGJudWE1bjFLUjVLem9fQUZPN3JQSEhackFONkJnMXZkZVY3SWVvZmVfN2REbTlrN0RIckpyaHFoSDFYY3lFbG5tbFk3Q1M5VDJJdFhsM2FvRWtWdWJyLV9SUkI3RDNaaWh5VlVuYllTZw?oc=5"
-  },
-  {
-   "id": "8c2a5fbb1b5f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아칩 노리는 중국군…\"미 수출규제에도 300차례 구매 시도\" - m.news.sbs.co.kr",
-   "desc": "엔비디아칩 노리는 중국군…\"미 수출규제에도 300차례 구매 시도\" m.news.sbs.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-16 11:18",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FcTZhZnJqRWZjUG54eXVUcDFITjh1YmtQMmhTUTBwRDlVbEZEMjl2ZE84czdNT2kxeDNiSFFEQlEwek5sbXlKQUFzcDlGSUVXeGRuVVRrYVJKbk84al9iRVhMSHVtU2JiV2lZ?oc=5"
-  },
-  {
-   "id": "cbc5c81e4956",
-   "cat": "IT",
-   "tags": [],
-   "title": "인디게임사는 왜 스팀으로 향하나…부담 커진 모바일 마케팅",
-   "desc": "[지디넷코리아]국내 인디게임 개발사들이 PC 게임 유통 플랫폼 스팀으로 눈을 돌리고 있다. 모바일 게임 시장 경쟁이 치열해지면서 신규 이용자를 확보하는 데 필요한 광고비가 늘어난 영향이다. 마케팅에 투입할 수 있는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-16 11:14",
-   "url": "https://zdnet.co.kr/view/?no=20261216110523"
-  },
-  {
-   "id": "b71bf00cd339",
-   "cat": "IT",
-   "tags": [],
-   "title": "포도테라퓨틱스, 셀트리온 항암 신약 효능평가 맡는다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-16 11:12",
-   "url": "https://www.hankyung.com/article/202612163329i"
-  },
-  {
-   "id": "3272ed2db6f5",
-   "cat": "일반",
-   "tags": [],
-   "title": "지팡이 짚고 치킨 배달 온 79세 노인…한인 여성 모금 열자 1억6000만원 모였다",
-   "desc": "미국에서 생활비를 마련하기 위해 일주일 내내 음식 배달에 나섰던 79세 노인이 한인 여성과의 우연한 만남으로 약 1억6000만원의 성금을 받게 됐다. 지팡이를 짚고 음식을 배달하는 노인의 모습에서 자신의 할아버지를…",
-   "src": "전자신문",
-   "date": "2026-12-16 11:11",
-   "url": "https://www.etnews.com/20261216000172"
-  },
-  {
-   "id": "1f885d5858c1",
-   "cat": "사회",
-   "tags": [],
-   "title": "박은지, 폭주한 이유…美 한인 커뮤니티 허위사실 유포 '경고'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-16 11:11",
-   "url": "https://www.hankyung.com/article/202612163344H"
-  },
-  {
-   "id": "5cd523f29aa3",
-   "cat": "일반",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "“젠슨 황 못살게 굴면 중국 가서 일할 수도”…트럼프 “단순 가정 아냐, 그래서 복귀시켰다”",
-   "desc": "도널드 트럼프 미국 대통령이 젠슨 황 엔비디아 최고경영자(CEO)의 중국행 가능성을 경고하며 그의 경영 복귀를 지지한 배경을 설명했다. 미국이 황 CEO를 압박할 경우 중국이 막대한 자금을 앞세워 그를 영입하고 첨단…",
-   "src": "전자신문",
-   "date": "2026-12-16 11:10",
-   "url": "https://www.etnews.com/20261216000171"
-  },
-  {
-   "id": "54fe3b48469d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "포스코·현대제철 美 열연강판 상계관세, 예비판정 1.10%·0.66%… 직전 재심 최종 3.68%·1.28%보다 낮아져 - https://www.newscenterkorea.com/",
-   "desc": "포스코·현대제철 美 열연강판 상계관세, 예비판정 1.10%·0.66%… 직전 재심 최종 3.68%·1.28%보다 낮아져 https://www.newscenterkorea.com/",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-16 11:10",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81dlBDeGR1ZWFtckhhZUNwanlqRXBjRl9kSWdEU0JQWHNBT0RreVByRW56Z3VuN3pXMnN3RXY2R1QtRVdCTi12RE9PeVRVT1pXSm92Y05MWXI5Z1JEOVdSVjZqUGc4TkJMWlR3TzAwY1J6UQ?oc=5"
-  },
-  {
-   "id": "4f8e869f784b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美·인도 5000억달러 무역협정…\"인도만 관세 내린 일방적 합의\" 지적 - 뉴스웍스",
-   "desc": "美·인도 5000억달러 무역협정…\"인도만 관세 내린 일방적 합의\" 지적 뉴스웍스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-16 11:10",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaRXlPejlCdWJzZ0dJYndhb3BPeVlGdDBfN0p5UHhUWWJxSlVLR1F1dDB4R2dHZVBFMGgtRWtmOUlpYWZOaWtza20wTlhsX2E1ZTNMZGxCTmdSNkFGT1lQWHVRb09VcURjWDN1c2RoQdIBc0FVX3lxTE9CVkZCYXZ3d1hOaG5ObTVqbnJpemdVREVlQWFVVnBrcTdFWWxsdEdrOWVGWVZHNjRfbzVEeHlSaUNQNTNPN0JtWXNPRjl1cjRpQzNIZExfNC05WVExWmR2N0RRZVdLTjdPTUlfQjY0WWw4ODQ?oc=5"
-  },
-  {
-   "id": "d48a19c1709c",
-   "cat": "일반",
-   "tags": [],
-   "title": "운전석 비운 채 비보호 좌회전도 척척…상암 레벨4 자율주행택시 타보니",
-   "desc": "“출발 버튼을 눌러주세요.” “곧 목적지에 도착합니다.” 지난 14일 서울 마포구 상암동에서 탑승한 자율주행택시에서는 출발부터 도착까지 기사의 목소리 대신 안내 음성이 흘러나왔다. 운전석을 비운 택시는 일반 차량과…",
-   "src": "전자신문",
-   "date": "2026-12-16 11:06",
-   "url": "https://www.etnews.com/20261216000168"
-  },
-  {
-   "id": "d59f5b234d9a",
-   "cat": "업무",
-   "tags": [],
-   "title": "퀄컴, 내년 'CES 파운드리' 기조연설 참여",
-   "desc": "[지디넷코리아]내년 1월 6일부터 9일까지 미국 네바다 주 라스베이거스에서 진행되는 'CES 2027' 행사 중 크리스티아노 아몬 퀄컴 CEO가 'CES 파운드리' 행사 기조연설을 맡는다. 미국 소비자기술협회(CTA…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-16 11:05",
-   "url": "https://zdnet.co.kr/view/?no=20261216110442"
   }
  ]
 }
