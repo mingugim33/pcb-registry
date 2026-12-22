@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:00",
+ "updated": "2026-12-22 20:15",
  "count": 4000,
  "items": [
   {
@@ -33,10 +33,20 @@
    "url": "https://www.hankyung.com/article/2026122263747"
   },
   {
+   "id": "6c1fa2cb8fe0",
+   "cat": "국제",
+   "tags": [],
+   "title": "75일 만에 탈출…태국 무인도서 240명 인신매매 피해자 발견",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 19:42",
+   "url": "https://www.hankyung.com/article/2026122263757"
+  },
+  {
    "id": "a657aa42e9ff",
    "cat": "업무",
    "tags": [],
-   "title": "\"이럴 때 꼭 꺼내요\"…日 여학생들 '10년 전 아이폰' 찾는 이유",
+   "title": "집안 서랍 뒤지는 여고생들…10년 전 아이폰이 뜨는 이유",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-22 19:30",
@@ -497,6 +507,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 18:11",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhaUtZbTBSS2VqMkNUaUJfcU9QYTN4aTYxTHItNkY0TDNRZmNKdGxWVGRadkNCUlR4dHZGOFd1SVkweDYxanEyVGpQNTdWdU5UN2QyVjR5elpidw?oc=5"
+  },
+  {
+   "id": "6979db076776",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "신생·주목"
+   ],
+   "title": "“젠슨 황 사과도 역부족”…삼전닉스 급락, AI株 다시 무너지나 - 기후에너지데이터뱅크",
+   "desc": "“젠슨 황 사과도 역부족”…삼전닉스 급락, AI株 다시 무너지나 기후에너지데이터뱅크",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 18:10",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rV1o5TldVQmpHVG9wa08zQW45QWlMbXlfeDNBa1htQnZPaUk2VWtHd1ZfdURpRkptMFhadWRLQmdodkw5cjc3NDA4b0kwUEo0aGZOeWFYX0RudVkyVlE?oc=5"
   },
   {
    "id": "093ae0ad3d61",
@@ -1563,8 +1586,10 @@
   {
    "id": "6a8590f4bdb9",
    "cat": "국제",
-   "tags": [],
-   "title": "中 상하이 당서기 숙청 뒤엔 AI 산업 둘러싼 주도권 다툼",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "중국 AI 키우던 실세의 몰락…상장 중단에 주가 급락까지",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-22 17:35",
@@ -1889,6 +1914,18 @@
    "src": "DART 공시",
    "date": "2026-12-22 17:24",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900855"
+  },
+  {
+   "id": "6269bb9f3468",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한미반도체, 美 수출통제 빗겨났다… TC본더 사업 ‘굳건’ - Daum",
+   "desc": "한미반도체, 美 수출통제 빗겨났다… TC본더 사업 ‘굳건’ Daum",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:24",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ieERZODdkTGJHMWNEVk9laFcybWx1bmVjOXFwWUQ2NFhrZHhfVlVXNzZIbnBNVXducDFhVGFCMlFWUzU5WEE?oc=5"
   },
   {
    "id": "ba359c142c4b",
@@ -43136,42 +43173,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-17 09:33",
    "url": "https://www.hankyung.com/article/202612175475i"
-  },
-  {
-   "id": "9eeed12a43e4",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"파월 안 잘라, 중국 관세 낮출 것\"…증시 또 요동 - JTBC",
-   "desc": "트럼프 \"파월 안 잘라, 중국 관세 낮출 것\"…증시 또 요동 JTBC",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:33",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43UGF6V3JjaEhmbHFXTkdlcTlRSUc5WWJoazBGLVBseHVMYTZRa280UG5nM1FVcllHWXkzQVIzb3czUnpJN25VT0d3VmpDTkNxV0hRY2ZvWFdoX1g1M3h1RGVJbTVRQ1VNemZSa205eVVnNHVRQWhxRzA0Zw?oc=5"
-  },
-  {
-   "id": "3ba1b188ab7f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관 산업부 장관, 美 러트닉 만나 \"기존 한미 관세합의 존중해야\" - 아이뉴스24",
-   "desc": "김정관 산업부 장관, 美 러트닉 만나 \"기존 한미 관세합의 존중해야\" 아이뉴스24",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:32",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rUmFHWEk0UnkzejUzVmJnVHY3ZUE4cTlfbkN0Ynd6cW9sdEpBVlN2UEs4YzRDSFdSWUd3V2s2d1BJUGJyQUZMRFVVQQ?oc=5"
-  },
-  {
-   "id": "e4ea7f42ce17",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "관세로도 中 못 꺾은 트럼프..日 \"미중 협상 주도권 시진핑에\" - 파이낸셜뉴스",
-   "desc": "관세로도 中 못 꺾은 트럼프..日 \"미중 협상 주도권 시진핑에\" 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:31",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wQ0t6VzBMUU5FMmh3Mm5RZUw4U2UzN1R2Qk9ydHYweWlOTzJNSTAxODdQMndRLUFsNXZoUmI2S3ZHLU1FaW9CN2k4emh0VEJFWFRsck05QVdTdw?oc=5"
   }
  ]
 }
