@@ -1,7 +1,260 @@
 {
  "month": "2026-12",
- "count": 14043,
+ "count": 14079,
  "items": [
+  {
+   "id": "47b0d2cf6572",
+   "cat": "IT",
+   "tags": [],
+   "title": "원체인, 디지털 자산 수탁사 '헥스트러스트' 밸리데이터 합류",
+   "desc": "[지디넷코리아]디지털 자산 수탁사 헥스트러스트가 원체인 메인넷의 블록 생성과 거래 검증에 참여한다.원은 헥스트러스트가 원체인 밸리데이터로 합류했다고 22일 밝혔다. 헥스트러스트는 메인넷 2.0 ‘브레이크포인트’에서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:30",
+   "url": "https://zdnet.co.kr/view/?no=20261222160801"
+  },
+  {
+   "id": "be48078fffe8",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨코리아, 강대현·이승면 공동대표 체제로…개발·재무 투톱 구축",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 16:27",
+   "url": "https://www.hankyung.com/article/202612225846i"
+  },
+  {
+   "id": "0060894b4d37",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화머시너리앤서비스홀딩스 - 주요사항보고서(자기주식처분결정) (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800641"
+  },
+  {
+   "id": "1492dd4ff3c8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)힘스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900652"
+  },
+  {
+   "id": "26cb99067434",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)GC메디아이 - 최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900667"
+  },
+  {
+   "id": "291978484066",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[중국증시 마감] 美 수출통제 우려에 AI·반도체株 급락…내수·정책주로 자금 이동 - 뉴스핌",
+   "desc": "[중국증시 마감] 美 수출통제 우려에 AI·반도체株 급락…내수·정책주로 자금 이동 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:26",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CeVRqUmM0dlVySDhIMjFvd0lEb0kyZWdYa3NNRlBlbk5EcG1KS0E0cU51aG0zcGFRek9xbnBBT0ozak95M1NKc094dlZFWVVPSjR4cWw2Z1BaSURo?oc=5"
+  },
+  {
+   "id": "92640969ab83",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)우성 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000503"
+  },
+  {
+   "id": "a3a461b87c15",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코오롱티슈진 - 증권발행결과(자율공시) (제3자배정 유상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900654"
+  },
+  {
+   "id": "a5a4dd1e482c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이씨에이치 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000495"
+  },
+  {
+   "id": "16102db725b9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800614"
+  },
+  {
+   "id": "47db7d200229",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "통상본부장, 美 USTR 대표에 “301조 조사에도 한미 관세합의 유지해야” - 이데일리",
+   "desc": "통상본부장, 美 USTR 대표에 “301조 조사에도 한미 관세합의 유지해야” 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:23",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWW01Y0VEOEh1Ym1VWTl1SWljdFF2bXlwOFlqY2NTeEhrUnBKX3pjMEM1WFhhbGpCa2c2QmdMbUE0aEk2d1VhNW1DYVFaelZCaE1QZFJJVlVSb1pmLTItc2l2UHZob1ppTDJHSkFyenIyeXAzajVtVUhLdmVxODJUUQ?oc=5"
+  },
+  {
+   "id": "0462106a7730",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 대중 반도체 수출규제 강화…삼성전자·SK하이닉스에도 불똥 - 매일신문",
+   "desc": "美, 대중 반도체 수출규제 강화…삼성전자·SK하이닉스에도 불똥 매일신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:22",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hRUdESDNzUGM1Q281aGMzRUpfUVQ3c295SVVlRTRpYkIxbVVrUUd2ZklmX0RBcFJKSmVqVzlvYkRIRUtKWnJ4aXpGRzZxTmU0cjlxLXBPMzZxczRVVWxQYUhR?oc=5"
+  },
+  {
+   "id": "644d7ede5809",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[기획-글로벌 자원전선] 태국, 고철 수출관세 50% 강행…아시아 금속 공급망 흔들리나 - 국제통상신문",
+   "desc": "[기획-글로벌 자원전선] 태국, 고철 수출관세 50% 강행…아시아 금속 공급망 흔들리나 국제통상신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:21",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxYmRwTlh6VjFLXzVKTURmZUZLTGpiamEweUhoVFlOQ1o4SXJHNkpIZllvNXlNaDR4aDBqZDFrUjhWeVVrcTAtTmQ3SGFVdkVKd2t3bHI0eUZfdW51TW9Ed2twaEJrRG9P?oc=5"
+  },
+  {
+   "id": "266b5706d58b",
+   "cat": "IT",
+   "tags": [],
+   "title": "역대급 실적에도 싸늘한 엔비디아의 연말",
+   "desc": "[지디넷코리아]1분기 535억 달러(약 71조 7211억원), 2분기 637억 달러(약 85조 3832억원), 3분기 775억 달러(약 103조 8252억원). 인공지능(AI) 수요 폭발에 올해 들어 매 분기 영업이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:20",
+   "url": "https://zdnet.co.kr/view/?no=20261222153118"
+  },
+  {
+   "id": "46b750e4f2e6",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨 ‘서든어택’, 최전방 장병 복합문화공간 ‘청춘어택’ 조성",
+   "desc": "[지디넷코리아]넥슨이 구세군과 함께 최전방 군부대의 유휴 공간을 장병들이 일과 후 독서와 휴식, 게임을 즐길 수 있는 복합문화공간으로 꾸민다.넥슨은 온라인 FPS ‘서든어택’이 구세군 한국군국, 최전방 소재 군부대와…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:20",
+   "url": "https://zdnet.co.kr/view/?no=20261222160652"
+  },
+  {
+   "id": "c7842079fd96",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "통상본부장, 美 USTR 대표 만나 \"15% 관세 합의 유지해야\" - 한국일보",
+   "desc": "통상본부장, 美 USTR 대표 만나 \"15% 관세 합의 유지해야\" 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:20",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYQVA5TG5za244X2Vyb2VfZlh2XzhMS1pGSXlvZXlCdTJveVRzVDJTelJIa0Nqc2FhUGxRb0FvSXRPV04xREtTRXZxamxsS19pWUpYWWp1Q0lpc0JrQmJoVG00aVQyQ2hYRXRMUURR0gFzQVVfeXFMTVRiMXY3R2llS0NYaEJSdDM4YUNGcW1pTU9LVWFjYkFMazMyMkJ3YmROYTZodF9WVkdfYXBkVE5NZG1lY1pxQ2c3Z3VVU0JWNDlRZF96WENjV3htSHJ2OWsycjRkVC1OYnVLVHNqTC1wMWUxbw?oc=5"
+  },
+  {
+   "id": "b65128ac9787",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에스케이브로드밴드 - 증권신고서(분할)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000533"
+  },
+  {
+   "id": "e7dbf2ac1053",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SIMPAC - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000525"
+  },
+  {
+   "id": "9431c672a01d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국 \"반드시 반격할 것\"…미국의 반도체 수출 통제에 반발 - news.sbs.co.kr",
+   "desc": "중국 \"반드시 반격할 것\"…미국의 반도체 수출 통제에 반발 news.sbs.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:18",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3BjV2ZDQ19kZ0dYbHNCemd3TlJzS3Q3Tm51VVI3SVdxQVlqMUx2N1g0Sl9tNGVKWjdsaGxkTHg2ZTVlNjR2WFJTaUJ0dFpfT1RIZFZGVFdKa1huQW1tXzIwWUwxbGNfT2JIemVZZ240OHpMVHJsamNHUGJ6LUJ0bHdxUVZ6MUczbmx5U0kycw?oc=5"
+  },
+  {
+   "id": "1610e388ea26",
+   "cat": "IT",
+   "tags": [],
+   "title": "넥슨코리아, 강대현 대표 연임…이승면 신임 공동대표 내정",
+   "desc": "[지디넷코리아]넥슨코리아가 강대현 공동대표의 연임을 결정하고 이승면 넥슨HQ 재무·전략 총괄 부사장을 새 공동대표로 내정했다. 강 대표는 넥슨 일본법인 대표를 겸임하고, 김정욱 공동대표는 그룹 대외관계를 총괄하는 자…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:16",
+   "url": "https://zdnet.co.kr/view/?no=20261222161646"
+  },
+  {
+   "id": "d38e54997462",
+   "cat": "IT",
+   "tags": [],
+   "title": "효성중공업, ISO 부패방지경영시스템 인증 획득",
+   "desc": "[지디넷코리아]효성중공업은 한국컴플라이언스인증원으로부터 부패방지경영시스템 국제표준인 ‘ISO 37001’ 인증을 획득했다고 22일 밝혔다.ISO 37001은 국제표준화기구(ISO)가 제정한 표준으로, 조직 내 부패…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:16",
+   "url": "https://zdnet.co.kr/view/?no=20261222161131"
+  },
+  {
+   "id": "66b760116e8b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "외인 매도 코스피, 2.2% 내린 5173 마감...美 반도체 수출 통제에 '삼전닉스' ↓ - 오피니언뉴스",
+   "desc": "외인 매도 코스피, 2.2% 내린 5173 마감...美 반도체 수출 통제에 '삼전닉스' ↓ 오피니언뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:16",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oUzhYYjFhQzRXcHp4YzFfZ3dzYm9fSzg1NWdfZzJRUnRyZGJScklRU2NuNmFxQ3ZaZTBOSGpBTzdBNGQ5WFYzdnZYMmJDTDJ3S0tWdzhtRFB6NmpwUi0yS0thZnBJa3Y4ck0xOTA2THQ3UQ?oc=5"
+  },
   {
    "id": "8f49d2cc8b1e",
    "cat": "공시",
@@ -27,6 +280,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000504"
   },
   {
+   "id": "d90a2d842792",
+   "cat": "IT",
+   "tags": [],
+   "title": "청담르엘 \"배달기사 처우 개선·집회, 배민·쿠팡이 해결해라\" 공문 보내",
+   "desc": "[지디넷코리아]배달 오토바이의 단지 내 출입 제한을 두고 배달기사들과 갈등을 빚고 있는 서울 강남구 청담르엘 입주자대표회의가 배달 플랫폼에 사태 해결을 촉구하고 나섰다. 배달기사의 운임과 처우 문제를 해결하고 장기화…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:14",
+   "url": "https://zdnet.co.kr/view/?no=20261222160357"
+  },
+  {
    "id": "c4bd3c7d72cf",
    "cat": "공시",
    "tags": [
@@ -37,6 +300,28 @@
    "src": "DART 공시",
    "date": "2026-12-22 16:13",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000478"
+  },
+  {
+   "id": "01b8cb17590e",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "너도나도 ‘美 ESS’…상용 전고체 베일 벗는다",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:12",
+   "url": "https://zdnet.co.kr/view/?no=20261221173246"
+  },
+  {
+   "id": "4c84b0341177",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"등본 떼줘\" 한마디면 발급…정부24 AI국민비서 서비스 확대",
+   "desc": "[지디넷코리아]앞으로 정부24에서 인공지능(AI)과 대화하는 것만으로 주민등록등본을 발급받거나 개인통관고유부호를 조회할 수 있게 된다. 본인뿐 아니라 가족이 받을 수 있는 정부 혜택도 AI를 통해 맞춤형으로 안내받는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:11",
+   "url": "https://zdnet.co.kr/view/?no=20261222161102"
   },
   {
    "id": "c5897d63b514",
@@ -63,6 +348,46 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000473"
   },
   {
+   "id": "d73034f10148",
+   "cat": "IT",
+   "tags": [],
+   "title": "中과 로봇 단품 경쟁 한계…韓 피지컬 AI 돌파구는 무인공장 수출",
+   "desc": "[지디넷코리아]한국이 피지컬 인공지능(AI) 시장을 선도하려면 로봇을 넘어 무인공장 자체를 수출 상품으로 육성해야 한다는 제안이 나왔다.장영재 한국과학기술원(KAIST) 교수는 22일 서울 성북구 한국과학기술연구원(…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:10",
+   "url": "https://zdnet.co.kr/view/?no=20261222154127"
+  },
+  {
+   "id": "71d71841f77b",
+   "cat": "IT",
+   "tags": [],
+   "title": "로보컵 아시아태평양 창사 초청대회 2026에서 12개 팀 전원, 줌라이언의 Z01 휴머노이드 로봇과 로봇옵스 사용",
+   "desc": "[지디넷코리아]창사, 2026년 12월 22일 /PRNewswire/ -- 줌라이언 중공업 과학기술(Zoomlion Heavy Industry Science & Technology Co., Ltd., 이하 '줌라이언…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:10",
+   "url": "https://zdnet.co.kr/view/?no=20261222161013"
+  },
+  {
+   "id": "1b90952ec294",
+   "cat": "IT",
+   "tags": [],
+   "title": "선전 전력공급국 OTN 네트워크 시너지",
+   "desc": "[지디넷코리아]선전, 중국, 2026년 12월 22일 /PRNewswire/ -- 중국 최대 규모이자 가장 권위 있는 종합 스포츠 행사 중 하나인 전국운동회(National Games)는 행사 운영에 극히 높은 기준…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:10",
+   "url": "https://zdnet.co.kr/view/?no=20261222161002"
+  },
+  {
+   "id": "61441ca85ec1",
+   "cat": "업무",
+   "tags": [],
+   "title": "브이파이브 게임즈, ‘드로이얀M’ 사전예약 실시…원작 4개 클래스 공개",
+   "desc": "[지디넷코리아]브이파이브 게임즈가 엠게임 ‘드로이얀 온라인’을 모바일로 옮긴 SF 판타지 MMORPG ‘드로이얀M’의 사전예약을 시작했다.브이파이브 게임즈는 ‘드로이얀M’ 공식 홈페이지와 구글 플레이, 애플 앱스토어…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:10",
+   "url": "https://zdnet.co.kr/view/?no=20261222160504"
+  },
+  {
    "id": "707ab47b01cb",
    "cat": "공시",
    "tags": [
@@ -87,6 +412,42 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JMHpIQ0NESENzUEtaemd3YU04OUtJM0RxdjJxRTQySHJ6ZVhaTEQ3SlZKQkRpNTE3V3l2OUNtX3pGY0c3M1BfSk5OT2JwY1VzbEdQeG0xaU4ydUJjTGxYMklGbkhlN3M?oc=5"
   },
   {
+   "id": "01c8aef67b8c",
+   "cat": "IT",
+   "tags": [],
+   "title": "강유정 체제 첫발 뗀 문체부, 게임업계 이목 쏠린 '핵심 과제'는",
+   "desc": "[지디넷코리아]강유정 문화체육관광부 장관의 취임 직후 행보에 게임업계 이목이 쏠리고 있다.강 장관은 더불어민주당 게임특별위원회 공동위원장을 지낸 만큼 산업 이해도가 높다는 평가를 받고 있다. 게임이 K콘텐츠 수출액의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:08",
+   "url": "https://zdnet.co.kr/view/?no=20261222160809"
+  },
+  {
+   "id": "ddcb59656180",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[마감시황] 반도체주 급락에 밀린 코스피...2.21% 하락 5173.41에 마감",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 16:08",
+   "url": "https://www.hankyung.com/article/202612225738i"
+  },
+  {
+   "id": "7ffdec5df719",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "젠슨 황 불똥 한국으로 튀나…대 중국 수출 규제에 삼전·하닉 주가 급락 - 부산일보",
+   "desc": "젠슨 황 불똥 한국으로 튀나…대 중국 수출 규제에 삼전·하닉 주가 급락 부산일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:08",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tQzhnSXAzczl0MS1jR1lPUVlwQ25ZUmJkUWFXSEs4UFZVZ2tTc2tkS0N2cVJOa0dnd2J6ckZyTGstbVdfOTA2aUFkUFZTdkFYbEI4T2lFcDdtUV9WRmNyTW1XZ0FrSmlYdXVnYzlURk5RLTZ6?oc=5"
+  },
+  {
    "id": "10372bac7345",
    "cat": "공시",
    "tags": [
@@ -98,6 +459,26 @@
    "src": "DART 공시",
    "date": "2026-12-22 16:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900562"
+  },
+  {
+   "id": "479d6426d7a9",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI 투자 늘었는데 SW기업은 '한숨'…새해 양극화 심화 우려",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:07",
+   "url": "https://zdnet.co.kr/view/?no=20261217174035"
+  },
+  {
+   "id": "0988fdfd9f95",
+   "cat": "증권",
+   "tags": [],
+   "title": "내수 부진 시달렸던 식음료株… \"내년 삼양식품, 롯데웰푸드 주목\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-22 16:07",
+   "url": "https://www.hankyung.com/article/202612225748i"
   },
   {
    "id": "befa83547c87",
@@ -183,6 +564,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 16:02",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZl93WVc1Mmp2U0hTTm9qR2NUZFY2eDJ4ODB1Q2pYOVVOakhGYjFkeDZPV01CamxuSE0tTVBDSkRNZlZTcm9KZm1RelhHV0V1b0l1bjhSRTVSRkFuZnlz?oc=5"
+  },
+  {
+   "id": "f53664f83302",
+   "cat": "업무",
+   "tags": [],
+   "title": "물류 알바생이 2년 만에 CEO 직속 리더로…'가히' 조직 실험 엿보니",
+   "desc": "[지디넷코리아]2024년 10월 뷰티 브랜드 '가히'의 북촌 매장에서 물류 아르바이트를 시작한 2002년생 노공진 씨는 약 2년 만에 최고경영자(CEO) 직속 신사업 조직을 이끄는 리더가 됐다. 그가 이끄는 팀원들…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 16:01",
+   "url": "https://zdnet.co.kr/view/?no=20261222111316"
   },
   {
    "id": "ab33f9dc8dbf",
@@ -374,6 +765,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 15:56",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sUHh4TEE5bXdRMHhoazJIYl9xbGhhZXdiQVE2SXNxWWI0aWF2T1RfNllFUWxrR2l6bmdhY0VIa2ZuSGNpNUZYdnFWd0VzdThkMWJfa1NJM0YyNTk0TXlj?oc=5"
+  },
+  {
+   "id": "8885087e8ced",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 반도체 수출규제에 코스피 2.21% 하락 마감 - 데일리바이트",
+   "desc": "미국 반도체 수출규제에 코스피 2.21% 하락 마감 데일리바이트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 15:56",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYm1HSTl6TkliMnRNRWxtWVNjTTRubUZsQzZjZ0EzSlpuOVNGczk5TzBpYmw4a1lfRVVPUXNLS2tIV2hnUnZsaUREeE1xNEo4eXU5bkdac0c5cDVob2d1YnNuUkFEbkNYRjM0SDV5TUFYaTdSZlp2cGZHbWJ1bWJfeFBkeXFPV1ZJek5CaUhBNDNmeXNVLUpXSg?oc=5"
   },
   {
    "id": "2fb491eac953",
