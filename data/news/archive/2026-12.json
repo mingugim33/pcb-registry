@@ -1,7 +1,87 @@
 {
  "month": "2026-12",
- "count": 13709,
+ "count": 13729,
  "items": [
+  {
+   "id": "b902e0165f64",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한신공영 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 11:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800207"
+  },
+  {
+   "id": "767223bc0e2f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코스피, 美 반도체 수출규제 충격에 1.49% 하락…5,210선 후퇴 - 산경투데이",
+   "desc": "코스피, 美 반도체 수출규제 충격에 1.49% 하락…5,210선 후퇴 산경투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:41",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMlVtVnZ0OFV6aW5vN3djanQ0Q2RTdDd0UFJQdnp0SXM5Vmx1N1hFLXdudUlyM3JMRGxKLXladTRLMUZROGp0UDRwcXZqVWNmdXJncldwUkRpOG9raVdxVFFqVm5feDJNa2tITlNOQXrSAXRBVV95cUxNNlhOR2poTjVEZTVkRTAtakR6WWdHWUNlSGhraEZOYXV1amJMNGhndVVCcUFlOE1Hc0huUGNqUk1nYlNSWUpEaU04N2lZdk5XUGRoNWlTRURnZXF5M2tYTFRtVUJsVDJjZzVHdGFnVGQ0M0dxSQ?oc=5"
+  },
+  {
+   "id": "f7097c5c713b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)대아티아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 11:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900201"
+  },
+  {
+   "id": "6697189772ce",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’ - 매일일보",
+   "desc": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’ 매일일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 11:36",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHamxrRF9jUGd1M3pPRy1rTzBlMXE2TENFd2x4T1NzZ3BiZVJsTkpNMkZONmdrbDlUVm1JWUFBTFBpTEhkUE9xNXh6SzBTS0MwY1hvQ1U5c3JVTmpvTkdmaElEM08?oc=5"
+  },
+  {
+   "id": "dfa1bc65b2a0",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 중수청, 한화오션 거제 본사 압수수색…직원 기술유출 혐의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 11:35",
+   "url": "https://www.hankyung.com/article/2026122250947"
+  },
+  {
+   "id": "2916816a9529",
+   "cat": "사회",
+   "tags": [],
+   "title": "시험관 시술로 아이까지 가졌는데…출산 두 달 전 '날벼락'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 11:35",
+   "url": "https://www.hankyung.com/article/202612225071i"
+  },
+  {
+   "id": "ae2dfed4d2d3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)동원개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 11:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900195"
+  },
   {
    "id": "a46f92824c05",
    "cat": "업무",
@@ -31,6 +111,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 11:21",
    "url": "https://zdnet.co.kr/view/?no=20261222112101"
+  },
+  {
+   "id": "e1ee693385e5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HJ중공업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 11:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800178"
+  },
+  {
+   "id": "feb2039dc219",
+   "cat": "IT",
+   "tags": [],
+   "title": "셀트리온 \"4중작용 비만 신약 후보 'CT-G32' 독성시험 완료 … 1월 美 IND 제출\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 11:18",
+   "url": "https://www.hankyung.com/article/202612225014i"
   },
   {
    "id": "ab9728d2f440",
@@ -163,6 +265,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 11:09",
    "url": "https://zdnet.co.kr/view/?no=20261222103829"
+  },
+  {
+   "id": "7b4b86a6277b",
+   "cat": "IT",
+   "tags": [],
+   "title": "와이바이오로직스, 7억8000만달러 기술수출 이끈 글로벌 BD 전문가 영입",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 11:08",
+   "url": "https://www.hankyung.com/article/202612224986i"
   },
   {
    "id": "55ca952c14c8",
@@ -317,6 +429,16 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cam96djRRWWlhMERTSHJIVlJmdHBhTEJLX3hITWZiMDJKTGdJc01pZHRDRzRTaUJJdkprbkdRNWY3emdVMF84VmlRVmRyejczVVJfaUl6SFFja2JDRzR2czlZRk5tOWRqaDBjTjY4NHY?oc=5"
   },
   {
+   "id": "7e8b0dd83a28",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"100㎞ 뛰면 끝?\"…수십만원짜리 초경량 러닝화에 꽂힌 이유 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 11:00",
+   "url": "https://www.hankyung.com/article/202612188268i"
+  },
+  {
    "id": "da261e143555",
    "cat": "IT",
    "tags": [],
@@ -391,6 +513,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261222105443"
   },
   {
+   "id": "3082fa3f73ee",
+   "cat": "IT",
+   "tags": [],
+   "title": "알지노믹스, 화이자 출신 항암제 연구 전문가 영입…美 신약개발 강화",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 10:54",
+   "url": "https://www.hankyung.com/article/202612224911i"
+  },
+  {
    "id": "94b5e50e2a7b",
    "cat": "공시",
    "tags": [
@@ -463,6 +595,16 @@
    "url": "https://www.hankyung.com/article/202612224588i"
   },
   {
+   "id": "efee1abbc438",
+   "cat": "IT",
+   "tags": [],
+   "title": "노태문 \"AI가 진정한 동반자 되려면…사람이 '선택의 주체' 돼야\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 10:49",
+   "url": "https://www.hankyung.com/article/202612224888g"
+  },
+  {
    "id": "9dada61c91e6",
    "cat": "IT",
    "tags": [],
@@ -481,6 +623,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-22 10:47",
    "url": "https://www.hankyung.com/article/202612224525i"
+  },
+  {
+   "id": "8361848933e5",
+   "cat": "경제",
+   "tags": [],
+   "title": "정부, 민생 회복에 50조 투입…일자리 50만개 늘린다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 10:47",
+   "url": "https://www.hankyung.com/article/2026122248417"
+  },
+  {
+   "id": "d6348da6257b",
+   "cat": "사회",
+   "tags": [],
+   "title": "세종, '토큰증권TF' 출범…시장 진입부터 해외 진출까지 돕는다 [로앤비즈 브리핑]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 10:47",
+   "url": "https://www.hankyung.com/article/202612224870i"
   },
   {
    "id": "9600d9fb12be",
@@ -527,6 +689,16 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBcVJkcE93a3JLMHVwVVJET1lEOTdOMVF5dlU5VFhsbXlRbklzZTd2VnY0b080c3J1elA0cGlDd3BhNjFJdEpVMFZQQXBDUTNSOEE?oc=5"
   },
   {
+   "id": "116821f6754b",
+   "cat": "경제",
+   "tags": [],
+   "title": "100층 고급 아파트까지 불티…美 부자들 몰리는 '핫한 동네'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 10:44",
+   "url": "https://www.hankyung.com/article/202612224833i"
+  },
+  {
    "id": "01a96c4c3d9b",
    "cat": "업무",
    "tags": [],
@@ -547,6 +719,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 10:42",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aMnk4Y18wTU1UYXBCVHF0eS11NVdCNkY1RG5JYjFYSlREc0dEMFFvT002ZlFkdW1za1JZMExmTGo2bDdQeEJBRVRFUlRIRXRCbl82VDBKRlBNMjNCNm1Gdg?oc=5"
+  },
+  {
+   "id": "4812c8eb41f9",
+   "cat": "경제",
+   "tags": [],
+   "title": "뷰티서 맞붙은 올리브영·무신사…앱 사용자 361만명 겹쳤다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 10:42",
+   "url": "https://www.hankyung.com/article/202612224779g"
   },
   {
    "id": "4cd995381129",
@@ -655,6 +837,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261222103102"
   },
   {
+   "id": "96911845552a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 무연탄 수입에 100% 관세···중국 겨냥? 한국은 15% 상한 유지 - 경향신문",
+   "desc": "트럼프, 무연탄 수입에 100% 관세···중국 겨냥? 한국은 15% 상한 유지 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 10:31",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lcExnNTZZN3E5REhOdFBZTGZEYjFHbzZxQUxFVmpYWV9KSDc2YjdrRVdjVFcxOUNVWGtRYmcyMS0yaUlTZWpwVWtac1dFQ2lOdTYwWG0wa2RfQdIBX0FVX3lxTE1ON0J4V29BRlhmOTJITnV6eGhIeko5ckNrYkFPdk9SMUhOR0tPWVRfOGFQNW96OTNHMXp4NWxJN2tNUXJGVEYyX2c3OHc0c3J0bThOMUtLMEVVd204S1E4?oc=5"
+  },
+  {
    "id": "b472df3051bb",
    "cat": "IT",
    "tags": [
@@ -685,6 +879,16 @@
    "src": "전자신문",
    "date": "2026-12-22 10:30",
    "url": "https://www.etnews.com/20261222000129"
+  },
+  {
+   "id": "9a98a7786f35",
+   "cat": "경제",
+   "tags": [],
+   "title": "대통령도 외투 입고 일한다…'가스 부국' 이란에 무슨 일이",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 10:30",
+   "url": "https://www.hankyung.com/article/202612224702i"
   },
   {
    "id": "35d3a799804e",
@@ -753,6 +957,16 @@
    "src": "DART 공시",
    "date": "2026-12-22 10:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000095"
+  },
+  {
+   "id": "a0cf10933ca3",
+   "cat": "업무",
+   "tags": [],
+   "title": "지씨셀, 검체검사 제도 개편 앞두고 바이오물류 사업 확대",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 10:19",
+   "url": "https://www.hankyung.com/article/202612224723i"
   },
   {
    "id": "d8f1c1855e92",
