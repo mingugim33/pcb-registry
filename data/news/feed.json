@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-23 07:15",
+ "updated": "2026-12-23 07:30",
  "count": 4000,
  "items": [
+  {
+   "id": "78550d6a5677",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)SKAI - 주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 07:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000672"
+  },
+  {
+   "id": "4bb6d0e5a2f4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에이케이아이에스 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 07:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000665"
+  },
+  {
+   "id": "ea4da2d1f49e",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "이재용, 39조원으로 주식 부호 1위…올해만 14조 늘었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 07:18",
+   "url": "https://www.hankyung.com/article/202612236622H"
+  },
+  {
+   "id": "55ad4397bb9a",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 수출통제 우려에 일제 하락…엔비디아 4.60%↓ - 더팩트",
+   "desc": "뉴욕증시, 수출통제 우려에 일제 하락…엔비디아 4.60%↓ 더팩트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 07:17",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVMnVVNkpYZlI1NUIwMnNoQkN0RnVlcDhYbFkyMTlqS0psa1B0OGFoVGpONEtMRWhEaldjTkh3Z3RYc2kzS0lwWE1WdHpTY2l3ZXIxSUZKNNIBUkFVX3lxTFBhSHRVdF91YWUyOGQ1dkJ6SFF3QnhiOTF2SE81ZkRGMlBXWHNxM1d6WkhxMVp4MFllSFdoeElHWGFGVm5MTkJERnN3NThUZ0tJaGc?oc=5"
+  },
+  {
+   "id": "e13603d149e5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 수출통제 우려 반도체주 매도에 하락 마감…나스닥 1.1%↓ - 증권일보",
+   "desc": "뉴욕증시, 수출통제 우려 반도체주 매도에 하락 마감…나스닥 1.1%↓ 증권일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 07:04",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmNjkteUdfcFdncU5NeEpIRU05dDRMbnNTQmRITzRnYTB6NmtzUzhjU0U0cXE3enFxd2VMY0hxbTdQR3Fxbkl0cEFnR25sZ2N4aGJSNEJYbGtHTmtSdkJYVw?oc=5"
+  },
   {
    "id": "b9d1fa8a443c",
    "cat": "국제",
@@ -21,6 +81,38 @@
    "src": "한국경제 증권",
    "date": "2026-12-23 07:00",
    "url": "https://www.hankyung.com/article/202612225692i"
+  },
+  {
+   "id": "02c080f74597",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성·SK하이닉스도 긴장…반도체 가스조절기가 뭐길래",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 07:00",
+   "url": "https://www.hankyung.com/article/202612225850i"
+  },
+  {
+   "id": "e3c82512c8d4",
+   "cat": "경제",
+   "tags": [],
+   "title": "AI가 머슴이 아니라 상전…\"앞으로는 이렇게 해야 살아남는다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 07:00",
+   "url": "https://www.hankyung.com/article/2026122261771"
+  },
+  {
+   "id": "99fa1e08e7c0",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 신용 등급 하락·AI 칩 수출 통제 강화에 뉴욕 증시 동반 하락 마감 - YTN",
+   "desc": "엔비디아 신용 등급 하락·AI 칩 수출 통제 강화에 뉴욕 증시 동반 하락 마감 YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 06:59",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51cEY0cFdLazFjYmdaTkpEOFp0Q01JWUpULV9pXzJvQmtIUHcyTjZrdUJsRnlkVFpDSkVZS0N0MlJYTkF1TERUX21oSXNIYWV5bUNGbWVGYUYwQTBqSUE?oc=5"
   },
   {
    "id": "111221911499",
@@ -289,7 +381,7 @@
    "id": "8271af7de4ed",
    "cat": "경제",
    "tags": [],
-   "title": "포장 종이로 바꾼다더니…\"친환경도 좋지만 배송이 먼저\" [트렌드+]",
+   "title": "종이 쓰더니…'친환경' 외치던 컬리, 다시 비닐 꺼낸 까닭 [트렌드+]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-23 06:00",
@@ -424,6 +516,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 04:08",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5obldDRnpzTHB2SVdVaEQ5TEhwT1EybmZ2ZXAyRkgwWG9mZE5HYUZ4ZDBOLVJsdXZaY3B4NUFidTJjODdPZy04Mk9oREhGM3U5TXQ1TlRsY3phUQ?oc=5"
+  },
+  {
+   "id": "57990bd153a1",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "칩 수출통제법 서명만 남긴 트럼프, 딜레마 속 침묵...'주머니 거부권' 쓰나 - 부산파이낸셜뉴스",
+   "desc": "칩 수출통제법 서명만 남긴 트럼프, 딜레마 속 침묵...'주머니 거부권' 쓰나 부산파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 04:08",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LeUVvamZmalVReDNwZ21zelpGYVcxeUIxUFRsS3RESjZid3d1X3FabUZoeUwtZThCazNQQU1zdUVnODVVNXU1RG10UEVWaDdsMEFKUWxXTEpYOWRf?oc=5"
   },
   {
    "id": "adb4eb23449b",
@@ -43180,106 +43284,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-17 11:06",
    "url": "https://www.hankyung.com/article/2026121759216"
-  },
-  {
-   "id": "6b755062403f",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"AI 거품 터져도 살아남는다\"…세계 큰손들 '이 주식' 찍었다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-17 11:05",
-   "url": "https://www.hankyung.com/article/202612175841i"
-  },
-  {
-   "id": "c910f55619c1",
-   "cat": "IT",
-   "tags": [],
-   "title": "삼성바이오 795억 추가 수주…누적 계약 30조원 넘었다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-17 11:04",
-   "url": "https://www.hankyung.com/article/202612175880i"
-  },
-  {
-   "id": "24a73207a09c",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"中견제 위해 韓·日과 조선 협력해야…AI 수출통제는 역효과\" - 아시아경제",
-   "desc": "\"中견제 위해 韓·日과 조선 협력해야…AI 수출통제는 역효과\" 아시아경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 11:03",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1U2lSNVpiZ3ExOWMwZ0Q2Zk1QSmFDdEIxajEyNEtDMGw1ZXFoMkNzUXUxWElVTEIzT1pMZlFUVTFQampsa2V5N3hoVGVRQURsSDZ2MU1iLWdERTJyUWRSeA?oc=5"
-  },
-  {
-   "id": "d67ad5761eee",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 한국 관세 25% 가능성 열어두자…산업장관 “기존 15% 합의 지켜야” - 중앙일보",
-   "desc": "美, 한국 관세 25% 가능성 열어두자…산업장관 “기존 15% 합의 지켜야” 중앙일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 11:01",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZEF0cjB3cHBvY2hMUWxBLVV3dXJIVE5zbTdkN0ZJRTgxTmhhZW9aclVwSDFndTV0Z0tnTFhNZEJWcjRycFplVGVLVGQ4TVR3UmtKenlR?oc=5"
-  },
-  {
-   "id": "dd32bc4a098b",
-   "cat": "증권",
-   "tags": [],
-   "title": "똑같은 S&P500 담았는데…수익률 12%P 차이",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-17 11:01",
-   "url": "https://www.hankyung.com/article/202612175879i"
-  },
-  {
-   "id": "fa1c2cacf19c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 한국 관세 25% 가능성 열어두자…산업장관 “기존 15% 합의 지켜야” - 미주중앙일보",
-   "desc": "美, 한국 관세 25% 가능성 열어두자…산업장관 “기존 15% 합의 지켜야” 미주중앙일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 11:01",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85MklNTGpCNkpRRkJ2cU1YY0RMaVE1U3NqZWt2N0tOSnhKVGdSWDJhSVFMSm1GaFgwdWxQNEExdDlXcDkxZjhCSGNIOU9GNVAxdGYzZU5jRk1abDZuWUZXVy1R?oc=5"
-  },
-  {
-   "id": "ea26f27b3dea",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "수출기업 \"내년 경영 올해와 비슷…中 경쟁 심화, 美 관세보다 우려\" - 매일일보",
-   "desc": "수출기업 \"내년 경영 올해와 비슷…中 경쟁 심화, 美 관세보다 우려\" 매일일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 11:00",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94S0JOYkNJZ0VuNl9qeWlSQlJJdW1qTFRmNGgzZXVrTVA2QmtvcGxTcXQtejdYUFduVU9qa3B1SldPczE1Ty1sbkxUVEREbzUzSEh0MTdCRUZKMVBubFNiWklEUkk?oc=5"
-  },
-  {
-   "id": "b84f928e88b9",
-   "cat": "국제",
-   "tags": [],
-   "title": "베트남, ‘무역장벽’ 뚫고 수산물 수출 125억 달러 전망 전년比 11%↑…역대 최대 - 인사이드비나",
-   "desc": "베트남, ‘무역장벽’ 뚫고 수산물 수출 125억 달러 전망 전년比 11%↑…역대 최대 인사이드비나",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 11:00",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nakcwUnA1OU5tbU53S0pNZUMyb01sS3d2SF9MTkxSanVTSnJJQTMwSUFtNDZfUGZEd1NXSjhzbGdNdzRGXzkzc1NIYW1vVjZHTDRhV1Fyd2FfNFJTNjRwdjYxb3JvM2gtSWlONQ?oc=5"
-  },
-  {
-   "id": "e0aa4649bb30",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "수출기업 내년 키워드 '호시우보'…\"美 관세보다 中 경쟁 더 걱정\" - 뉴시스",
-   "desc": "수출기업 내년 키워드 '호시우보'…\"美 관세보다 中 경쟁 더 걱정\" 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 11:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UVjVmN1lGazBDajN4dHU2ZmQ4WmhYeWMwbmFXUHo3bUVTOVhWQzdSNnBKWTV5WDhFcklLSTBBNmw5WHAxUkFWQmdSQWp6MFg2NUNzeFUzMHl1S0hvS2JnZ9IBeEFVX3lxTFAxVm9PeEd2QmdLNG44Um1UbTJHdGRrYWlGXzJ6aXJUWnpNRm9ScmgwSkxrSmV1M3dhU1JicDdOaWhMbmlBRkxkNVZobHhNb2JqM2xEY2k3b3pyREJFYnkyS1BVREV5T2xwZ09LQm9QUFRsV2g4a3ozTA?oc=5"
   }
  ]
 }
