@@ -1,7 +1,81 @@
 {
  "month": "2026-12",
- "count": 14546,
+ "count": 14556,
  "items": [
+  {
+   "id": "9679b921f38e",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "현대로템, K1E2 전차 1차 양산 계약 체결",
+   "desc": "현대로템은 방위사업청과 K1E2 전차의 1차 양산 계약을 체결했다고 22일 공시를 통해 밝혔다. 계약 금액은 2137억원이다. 지난해 매출의 3.7%다. 계약 기간은 2029년 12월 31일까지다. K1E2 전차는…",
+   "src": "디일렉",
+   "date": "2026-12-23 07:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67259"
+  },
+  {
+   "id": "dcd5b989c219",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼현, 46억 규모 방산 MRO 사업 수주",
+   "desc": "모션컨트롤 전문 기업 삼현이 방위사업청과 46억원 규모의 레이저 대공 무기용 전원 공급 조립체 공급 계약을 체결했다고 22일 밝혔다. 해당 계약은 현재 활용 중인 무기 체계의 안정적인 운용과 추가 도입을 위한 유지…",
+   "src": "디일렉",
+   "date": "2026-12-23 07:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67269"
+  },
+  {
+   "id": "371ca65434e1",
+   "cat": "업무",
+   "tags": [],
+   "title": "KAI, 보잉과 엔진 장착 구조물 공급 계약 6년 연장",
+   "desc": "한국항공우주산업(KAI)은 지난 18일 보잉과 B787 드림라이너의 엔진 장착 부품과 구조물에 대한 공급 연장 계약을 체결했다고 22일 밝혔다. KAI는 2023년부터 공급 계약을 수행 중이다. 연장 전 종료 시점은…",
+   "src": "디일렉",
+   "date": "2026-12-23 07:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67276"
+  },
+  {
+   "id": "73755bff6f03",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK이노베이션-SKIET 합병 승인",
+   "desc": "SK이노베이션과 SK아이이테크놀로지(SKIET)가 합병에 필요한 이사회와 주주총회 승인 절차를 마쳤다.SK이노베이션은 22일 이사회를 열고 SKIET 흡수합병 안건을 원안대로 승인했다고 밝혔다.SKIET도 이날 임시…",
+   "src": "디일렉",
+   "date": "2026-12-23 07:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67272"
+  },
+  {
+   "id": "1be83b8b2ac0",
+   "cat": "업무",
+   "tags": [],
+   "title": "KT&G, 차기 사장 선임 절차 착수",
+   "desc": "KT&G가 차기 사장 선임 절차에 착수했다.KT&G는 지난 21일 이사회를 열고 사장후보추천위원회(사추위) 구성안과 후보자 심사 기준을 의결했다고 밝혔다. 사추위는 선임 절차의 독립성과 공정성을 확보하기 위해 독립이…",
+   "src": "디일렉",
+   "date": "2026-12-23 07:43",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67279"
+  },
+  {
+   "id": "1b29db568805",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성바이오로직스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 07:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800003"
+  },
+  {
+   "id": "a97ee4206dfa",
+   "cat": "사회",
+   "tags": [],
+   "title": "충남 서천 규모 3.6 지진…한준호 장관 \"비상 대응 태세 유지\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 07:32",
+   "url": "https://www.hankyung.com/article/2026122366567"
+  },
   {
    "id": "78550d6a5677",
    "cat": "공시",
@@ -37,6 +111,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 07:18",
    "url": "https://www.hankyung.com/article/202612236622H"
+  },
+  {
+   "id": "1dd65ef855cf",
+   "cat": "일반",
+   "tags": [],
+   "title": "[포토] 스페이스X, 로켓 1·2단 동시 회수…재사용 우주 시대 열었다",
+   "desc": "미국 우주기업 스페이스X가 22일(현지시간) 미국 텍사스주 스타베이스에서 대형 우주발사체 스타십(Starship)의 2단 우주선을 발사탑의 로봇팔로 붙잡는 데 성공했다. 앞서 21일(현지시간) 1단 추진체인 슈퍼헤비…",
+   "src": "전자신문",
+   "date": "2026-12-23 07:18",
+   "url": "https://www.etnews.com/20261223000013"
   },
   {
    "id": "55ad4397bb9a",
@@ -101,6 +185,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 07:00",
    "url": "https://www.hankyung.com/article/2026122261771"
+  },
+  {
+   "id": "97d8ff2efca9",
+   "cat": "사회",
+   "tags": [],
+   "title": "세계로 향하는 K, 커져가는 지식재산 리스크 [지식재산의 광장]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 07:00",
+   "url": "https://www.hankyung.com/article/202612212114i"
   },
   {
    "id": "99fa1e08e7c0",
@@ -197,6 +291,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 06:35",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5"
+  },
+  {
+   "id": "2ab4b7db4269",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"조희대 탄핵 반대\" 밤새 들끓은 대학가…9개 대학 규탄 결의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 06:35",
+   "url": "https://www.hankyung.com/article/2026122365997"
   },
   {
    "id": "9b50d77d30f5",
