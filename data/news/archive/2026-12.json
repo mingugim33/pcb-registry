@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 14409,
+ "count": 14419,
  "items": [
+  {
+   "id": "40a3d03ffb3e",
+   "cat": "일반",
+   "tags": [],
+   "title": "“알바하다 정규직 전환”…하루 4시간만 일해도 된다는 日 기업",
+   "desc": "일본 외식업체 스카이락홀딩스가 파트타임과 아르바이트 직원을 정규직으로 전환하는 제도를 도입한다. 저출산·고령화로 서비스업의 인력난이 심화하자 기존 직원의 고용 형태와 근무 여건을 개선해 현장 인력을 확보하려는 움직임…",
+   "src": "전자신문",
+   "date": "2026-12-22 21:02",
+   "url": "https://www.etnews.com/20261222000538"
+  },
+  {
+   "id": "d96ebbbd3a0b",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"장관도 예외 없다\"…우크라 고려인 장관, 군 입대 선언",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 21:00",
+   "url": "https://www.hankyung.com/article/2026122264297"
+  },
   {
    "id": "ab23bc98bcb3",
    "cat": "IT",
@@ -50,6 +70,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900981"
   },
   {
+   "id": "124f6ad80fb4",
+   "cat": "국제",
+   "tags": [],
+   "title": "외부 작업 나간 '교도소 수감자' 3인…불난 집 뛰어들어 가족 구했다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 20:38",
+   "url": "https://www.hankyung.com/article/2026122264287"
+  },
+  {
    "id": "316f9164077d",
    "cat": "공시",
    "tags": [
@@ -86,6 +116,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261222203334"
   },
   {
+   "id": "55a7fd1686a0",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울대 학생총회 개의…조희대 탄핵소추 규탄 논의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 20:25",
+   "url": "https://www.hankyung.com/article/2026122264257"
+  },
+  {
+   "id": "d2e0d6057fbf",
+   "cat": "사회",
+   "tags": [],
+   "title": "잠옷 차림으로 사라진 10대…3년 10개월 만에 부산서 찾았다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 20:24",
+   "url": "https://www.hankyung.com/article/2026122264217"
+  },
+  {
+   "id": "9ac50f69a1da",
+   "cat": "사회",
+   "tags": [],
+   "title": "양육비 1억 넘게 밀린 김동성…8900만원 갚고 2심서 집행유예",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 20:20",
+   "url": "https://www.hankyung.com/article/2026122264187"
+  },
+  {
    "id": "985503280bb6",
    "cat": "공시",
    "tags": [
@@ -118,6 +178,26 @@
    "src": "전자신문",
    "date": "2026-12-22 20:10",
    "url": "https://www.etnews.com/20261222000415"
+  },
+  {
+   "id": "8f1c20e8fa33",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"포르쉐까지 제쳤다\"…중국이 만든 2억짜리 전기車 정체",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 20:03",
+   "url": "https://www.hankyung.com/article/2026122263897"
+  },
+  {
+   "id": "cdf16c9cd7c7",
+   "cat": "경제",
+   "tags": [],
+   "title": "아들도 딸도 사위도 싫다는데…회장이 꺼낸 '마지막 카드' [트러스트의 가족기업 컨설팅]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 20:00",
+   "url": "https://www.hankyung.com/article/202612212302i"
   },
   {
    "id": "608871f421e8",
@@ -6225,6 +6305,16 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91V1VETFNNMzUzMWFKNVBhN3ViVjZMWExLZmZseU1iVERGeXlKYUdreTUtN0twVTBacGt1WDZIV2xNbUZJWVgzTEJNWE8wS1VCMDhsN3RCcmRHaDJ2ZHRLRjZ0VTJBd3kxUnhhWEFR?oc=5"
   },
   {
+   "id": "35418d786d53",
+   "cat": "일반",
+   "tags": [],
+   "title": "KT SAT, '저궤도 위성망 파일링' K-LEO 활용 건의…우선권 살려야",
+   "desc": "KT SAT이 5년전 확보해 둔 저궤도 위성망 파일링(Filing)을 한국형 저궤도 위성통신망(K-LEO) 사업에 활용하도록 정부에 제안한 것으로 확인됐다. 2028년 9월까지 위성을 쏘아올리지 못하면 소멸하는 주파…",
+   "src": "전자신문",
+   "date": "2026-12-22 13:52",
+   "url": "https://www.etnews.com/20261222000270"
+  },
+  {
    "id": "2170653ced0b",
    "cat": "업무",
    "tags": [],
@@ -9183,6 +9273,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 09:34",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GMExvRVF0bi1JeG9CbFFPRUpLSFJReHVXWFRpTld0djZZNW5WekdFcXYzWWg4d1VoV2YyVGdyRWJOYVBhc3pVWWVWR1V0UVdPOGdPZVBWLXZmemRjVGxoYjVRajBGZw?oc=5"
+  },
+  {
+   "id": "571f361d4038",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향? - KBS 뉴스",
+   "desc": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향? KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:34",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YQzVNV0pLYklsbXNSdUtlMHRibExYdmVvY3NKZUkzZHJxVnJLaGtDMEczTlZNRHBmZXd4UHFTdkJyd0U5aGU0QzRFZU54WlFLZ1BPMGplNXNzdE8xenBidjVwOHl5d0JxMEpseTJR?oc=5"
   },
   {
    "id": "b686505ac113",

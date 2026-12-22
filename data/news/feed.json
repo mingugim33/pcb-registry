@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-22 21:00",
+ "updated": "2026-12-22 21:15",
  "count": 4000,
  "items": [
+  {
+   "id": "40a3d03ffb3e",
+   "cat": "일반",
+   "tags": [],
+   "title": "“알바하다 정규직 전환”…하루 4시간만 일해도 된다는 日 기업",
+   "desc": "일본 외식업체 스카이락홀딩스가 파트타임과 아르바이트 직원을 정규직으로 전환하는 제도를 도입한다. 저출산·고령화로 서비스업의 인력난이 심화하자 기존 직원의 고용 형태와 근무 여건을 개선해 현장 인력을 확보하려는 움직임…",
+   "src": "전자신문",
+   "date": "2026-12-22 21:02",
+   "url": "https://www.etnews.com/20261222000538"
+  },
+  {
+   "id": "d96ebbbd3a0b",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"장관도 예외 없다\"…우크라 고려인 장관, 군 입대 선언",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 21:00",
+   "url": "https://www.hankyung.com/article/2026122264297"
+  },
   {
    "id": "ab23bc98bcb3",
    "cat": "IT",
@@ -50,6 +70,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900981"
   },
   {
+   "id": "124f6ad80fb4",
+   "cat": "국제",
+   "tags": [],
+   "title": "외부 작업 나간 '교도소 수감자' 3인…불난 집 뛰어들어 가족 구했다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 20:38",
+   "url": "https://www.hankyung.com/article/2026122264287"
+  },
+  {
    "id": "316f9164077d",
    "cat": "공시",
    "tags": [
@@ -86,6 +116,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261222203334"
   },
   {
+   "id": "55a7fd1686a0",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울대 학생총회 개의…조희대 탄핵소추 규탄 논의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 20:25",
+   "url": "https://www.hankyung.com/article/2026122264257"
+  },
+  {
+   "id": "d2e0d6057fbf",
+   "cat": "사회",
+   "tags": [],
+   "title": "잠옷 차림으로 사라진 10대…3년 10개월 만에 부산서 찾았다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 20:24",
+   "url": "https://www.hankyung.com/article/2026122264217"
+  },
+  {
+   "id": "9ac50f69a1da",
+   "cat": "사회",
+   "tags": [],
+   "title": "양육비 1억 넘게 밀린 김동성…8900만원 갚고 2심서 집행유예",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 20:20",
+   "url": "https://www.hankyung.com/article/2026122264187"
+  },
+  {
    "id": "985503280bb6",
    "cat": "공시",
    "tags": [
@@ -118,6 +178,26 @@
    "src": "전자신문",
    "date": "2026-12-22 20:10",
    "url": "https://www.etnews.com/20261222000415"
+  },
+  {
+   "id": "8f1c20e8fa33",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"포르쉐까지 제쳤다\"…중국이 만든 2억짜리 전기車 정체",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 20:03",
+   "url": "https://www.hankyung.com/article/2026122263897"
+  },
+  {
+   "id": "cdf16c9cd7c7",
+   "cat": "경제",
+   "tags": [],
+   "title": "아들도 딸도 사위도 싫다는데…회장이 꺼낸 '마지막 카드' [트러스트의 가족기업 컨설팅]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 20:00",
+   "url": "https://www.hankyung.com/article/202612212302i"
   },
   {
    "id": "608871f421e8",
@@ -163,7 +243,7 @@
    "id": "4a68a985889c",
    "cat": "경제",
    "tags": [],
-   "title": "딸기값 좀 내렸다던데…크리스마스 앞두고 가격 따져보니",
+   "title": "딸기 한 팩 1만원이면 싸다고?…'크리스마스 장보기 무섭네'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-22 19:43",
@@ -203,7 +283,7 @@
    "id": "7eed632b91da",
    "cat": "경제",
    "tags": [],
-   "title": "1분에 이자만 880만원 나가는데…한전의 '끝나지 않는 악몽'",
+   "title": "하루 이자만 반포 아파트 두 채 값?…한전의 아찔한 현실",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-22 19:30",
@@ -988,7 +1068,7 @@
    "id": "e34e13685164",
    "cat": "사회",
    "tags": [],
-   "title": "서울대도 가세한 탄핵규탄…1만여명 참여",
+   "title": "서울대도 曺 탄핵규탄 가세…1만여명 참여",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-22 17:59",
@@ -1030,7 +1110,7 @@
    "id": "f48089633946",
    "cat": "경제",
    "tags": [],
-   "title": "스틱인베 대표파트너 곽동걸",
+   "title": "스틱인베 대표파트너에…곽동걸 최고경영자 임명",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-22 17:56",
@@ -1544,7 +1624,7 @@
    "id": "f063b5b4f2a5",
    "cat": "경제",
    "tags": [],
-   "title": "'100% vs 25%' 삼성전자 장려금 희비",
+   "title": "누군 기본급 한 달치 받는데…삼성전자 연말 보너스 '극과 극'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-22 17:39",
@@ -1682,7 +1762,7 @@
    "id": "3901ae0e2b05",
    "cat": "사회",
    "tags": [],
-   "title": "143년 닫혔던 빗장 푼다…인천 내항 1·8부두 재개발 첫삽",
+   "title": "인천 내항, 1·8부두 재개발 첫삽…143년 닫혔던 빗장 푼다",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-22 17:36",
@@ -6224,6 +6304,16 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91V1VETFNNMzUzMWFKNVBhN3ViVjZMWExLZmZseU1iVERGeXlKYUdreTUtN0twVTBacGt1WDZIV2xNbUZJWVgzTEJNWE8wS1VCMDhsN3RCcmRHaDJ2ZHRLRjZ0VTJBd3kxUnhhWEFR?oc=5"
   },
   {
+   "id": "35418d786d53",
+   "cat": "일반",
+   "tags": [],
+   "title": "KT SAT, '저궤도 위성망 파일링' K-LEO 활용 건의…우선권 살려야",
+   "desc": "KT SAT이 5년전 확보해 둔 저궤도 위성망 파일링(Filing)을 한국형 저궤도 위성통신망(K-LEO) 사업에 활용하도록 정부에 제안한 것으로 확인됐다. 2028년 9월까지 위성을 쏘아올리지 못하면 소멸하는 주파…",
+   "src": "전자신문",
+   "date": "2026-12-22 13:52",
+   "url": "https://www.etnews.com/20261222000270"
+  },
+  {
    "id": "2170653ced0b",
    "cat": "업무",
    "tags": [],
@@ -9184,6 +9274,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 09:34",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GMExvRVF0bi1JeG9CbFFPRUpLSFJReHVXWFRpTld0djZZNW5WekdFcXYzWWg4d1VoV2YyVGdyRWJOYVBhc3pVWWVWR1V0UVdPOGdPZVBWLXZmemRjVGxoYjVRajBGZw?oc=5"
+  },
+  {
+   "id": "571f361d4038",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향? - KBS 뉴스",
+   "desc": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향? KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:34",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YQzVNV0pLYklsbXNSdUtlMHRibExYdmVvY3NKZUkzZHJxVnJLaGtDMEczTlZNRHBmZXd4UHFTdkJyd0U5aGU0QzRFZU54WlFLZ1BPMGplNXNzdE8xenBidjVwOHl5d0JxMEpseTJR?oc=5"
   },
   {
    "id": "b686505ac113",
@@ -43078,114 +43180,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 09:46",
    "url": "https://zdnet.co.kr/view/?no=20261217093344"
-  },
-  {
-   "id": "005babae9ac0",
-   "cat": "경제",
-   "tags": [],
-   "title": "삼성전자, 텍사스 투자 181조원으로 확대…첨단 패키징 공장 3곳 추가 건설",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-17 09:46",
-   "url": "https://www.hankyung.com/article/202612175427i"
-  },
-  {
-   "id": "69ec2211abb2",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관 산업장관, 러트닉과 대미투자 이행 점검…\"관세합의 수준 존중돼야\" - 이데일리",
-   "desc": "김정관 산업장관, 러트닉과 대미투자 이행 점검…\"관세합의 수준 존중돼야\" 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:45",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVRDUF9yajIyejZhZDJCZmc3V1RQUTl4Q045M2IzYnVUWlhvZmNBTDY5ZmVZUnZVVkp1UGpTZmxvZE9xbnJzRFNXak80RGZ1ZXR1WWZQRlFrV0tWUDQwNnp4b0otRHpPZnhsTG1ucTd0RDZfdVhTZWduSVJ0V2lhVg?oc=5"
-  },
-  {
-   "id": "6405e4afa388",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "신세계사이먼, 알리페이플러스와 외국인 쇼핑객 유치 맞손",
-   "desc": "[지디넷코리아]신세계사이먼이 해외 간편결제망 알리페이플러스와 손잡고 외국인 관광객 유치 확대에 나선다. 외국인 관광객이 자국 결제 앱으로 쇼핑할 수 있도록 지원하는 데서 나아가 공동 마케팅으로 아울렛 방문을 유도한다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:44",
-   "url": "https://zdnet.co.kr/view/?no=20261217094045"
-  },
-  {
-   "id": "84675d8abd07",
-   "cat": "IT",
-   "tags": [],
-   "title": "삼성전자, CES 2027서 AI 비전·끓음 감지 냉장고·인덕션 선봬",
-   "desc": "[지디넷코리아]삼성전자가 다음 달 미국 라스베이거스에서 열리는 ‘CES 2027’에서 북미 시장 맞춤형 주방가전 라인업을 선보인다. 내부 카메라로 식재료를 관리하는 ‘비스포크 AI 3도어 프렌치도어’ 냉장고와 ‘끓음…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:44",
-   "url": "https://zdnet.co.kr/view/?no=20261217091715"
-  },
-  {
-   "id": "f066652c3892",
-   "cat": "경제",
-   "tags": [],
-   "title": "'이 정도면 사람 아니야?'…현대차 아틀라스의 놀라운 진화 [영상]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-17 09:43",
-   "url": "https://www.hankyung.com/article/202612175424g"
-  },
-  {
-   "id": "d0fccbd80f8c",
-   "cat": "사회",
-   "tags": [],
-   "title": "조희대 탄핵 반발 확산…서울중앙지법, 전체판사회의 연다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 09:41",
-   "url": "https://www.hankyung.com/article/2026121755387"
-  },
-  {
-   "id": "3a4a7e030817",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"현, 한 번만\"·\"나 좀 사기꾼 같은데\"…전청조 발언 재조명",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 09:41",
-   "url": "https://www.hankyung.com/article/202612175382H"
-  },
-  {
-   "id": "a15cb54fdc62",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "산업장관, 美 상무장관 만나 전략투자 이행 점검…관세합의 15% 준수 강조 - 아주경제",
-   "desc": "산업장관, 美 상무장관 만나 전략투자 이행 점검…관세합의 15% 준수 강조 아주경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:41",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oMVRzaElDRzRkRFQwYzM0Nkluel9QaUxUY3Fual9VTUVmQV9idEdVTnA0SmdZcEJCMG1UTnk4bmJ2Q2ZNZ1RyWDlBd2JGLXVHZEx3NDlkWTktUdIBWEFVX3lxTE44TVZtOXpKR18wNXdDaXgybVFqSVFoZmE3bU1iRXJUZE5QMmRXNlAyNXd2cHUyOVROV2g4SEJQY1R2TEU1WnlOSnlSSFFTR1hmNDE4cmhOcXc?oc=5"
-  },
-  {
-   "id": "b018aef23159",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "한·미 전략투자 이행 점검…관세합의 준수 재차 강조 - 에너지신문",
-   "desc": "한·미 전략투자 이행 점검…관세합의 준수 재차 강조 에너지신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:40",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RSlpBUVFGbVhneEZVNk16b0JiRC1SRkRJUzFBZlZjZndLT0JNOFhqLVhrUmNSdDJzT3Q3V0VkcjlkUENUUTd1UE82OHlhV05YZGxRc1ZWSkx5bHAwM3dGd1BSd2RxSVR6MFRsMkdSSVVwdw?oc=5"
-  },
-  {
-   "id": "11d7502033a0",
-   "cat": "IT",
-   "tags": [],
-   "title": "외국인이 산 ‘두쫀쿠’ 100만개…CU, 외국인 매출 50%↑",
-   "desc": "[지디넷코리아]올해 CU의 외국인 매출이 역대 최대치를 기록했다. 중국과 미국뿐 아니라 유럽·동남아·중동 고객의 소비가 늘고, 주요 관광지 밖에서도 매출이 증가했다.BGF리테일은 올해 1월 1일부터 12월 15일까지…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:40",
-   "url": "https://zdnet.co.kr/view/?no=20261217093450"
   }
  ]
 }
