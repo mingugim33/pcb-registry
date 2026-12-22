@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 14285,
+ "count": 14304,
  "items": [
+  {
+   "id": "ca8fc50a5456",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[사설] 美 AI칩 중국 수출 통제, 우리 기업 피해 최소화를 - 파이낸셜뉴스",
+   "desc": "[사설] 美 AI칩 중국 수출 통제, 우리 기업 피해 최소화를 파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 18:25",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZZDNPdHNUNmJnS0tVblBEQ2JUMFVNeEFNVk1zSk1wWnQ4ZGlaNmJ1SkI3V1d0RHZ4SWxEMndiOTVuZ2tGSzI1X3F1TC00LW1yOXB1UWhhUFhsdw?oc=5"
+  },
+  {
+   "id": "0e6a74ebaee7",
+   "cat": "업무",
+   "tags": [],
+   "title": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\" - 연합뉴스 한민족센터",
+   "desc": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\" 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 18:19",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URHVkZGlDLTJkeWtRelNKYUZ0dWZLV3dHNnlaNllyTE5HbkEwN2x1SWRyVnJDMFY4Y2lrU2o3Z1dld0dheDgyRElNdFNWRkdqUndMZUt6VGR5bi1aQXJMUkdseTRpNjFRSHpQX1YtU2R4V2I5?oc=5"
+  },
+  {
+   "id": "c18979dfba3f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼부토건 - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 18:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000655"
+  },
   {
    "id": "48a5023160db",
    "cat": "공시",
@@ -39,6 +73,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900943"
   },
   {
+   "id": "a101de8e8e08",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[중국증시-마감] 美 대중국 AI 반도체 수출 규제 강화에 하락 - 연합인포맥스",
+   "desc": "[중국증시-마감] 美 대중국 AI 반도체 수출 규제 강화에 하락 연합인포맥스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 18:12",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrZWlCS2FydFRfclZad1M0TlNwOW0tcFd3MUNBTFNqcmM2ZXpZRU16bjMyMjNzVXBzZVBMUTZPVnBXb1UxaFZFZ2p6eEctRUx1OTloRk80dEc2aVlPWUlMYWFCS3NGUXNGU19JNjI2cnU?oc=5"
+  },
+  {
    "id": "02cf548bef44",
    "cat": "국제",
    "tags": [
@@ -49,6 +95,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 18:11",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhaUtZbTBSS2VqMkNUaUJfcU9QYTN4aTYxTHItNkY0TDNRZmNKdGxWVGRadkNCUlR4dHZGOFd1SVkweDYxanEyVGpQNTdWdU5UN2QyVjR5elpidw?oc=5"
+  },
+  {
+   "id": "093ae0ad3d61",
+   "cat": "IT",
+   "tags": [],
+   "title": "다안바이오, 항암 신약 2종 국가신약개발사업 선정",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:08",
+   "url": "https://www.hankyung.com/article/202612226296i"
   },
   {
    "id": "c9ace6c5c204",
@@ -97,6 +153,26 @@
    "src": "DART 공시",
    "date": "2026-12-22 18:05",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000658"
+  },
+  {
+   "id": "282ed0c6ce9f",
+   "cat": "IT",
+   "tags": [],
+   "title": "노안도 안약으로 개선…대웅제약 '니어에이드' 식약처 허가",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:04",
+   "url": "https://www.hankyung.com/article/202612226280i"
+  },
+  {
+   "id": "c37638baac06",
+   "cat": "IT",
+   "tags": [],
+   "title": "점입가경 AI…시 쓰고 가상결혼식 열고 딸도 만들어",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:04",
+   "url": "https://www.hankyung.com/article/2026122261721"
   },
   {
    "id": "45dcc2368e13",
@@ -175,6 +251,16 @@
    "url": "https://www.hankyung.com/article/202612225298i"
   },
   {
+   "id": "53d151ff6cac",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "김영찬 골프존 회장, 연탄은행에 기부",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-22 18:00",
+   "url": "https://www.hankyung.com/article/2026122262081"
+  },
+  {
    "id": "0dd13328d9e5",
    "cat": "공시",
    "tags": [
@@ -185,6 +271,16 @@
    "src": "DART 공시",
    "date": "2026-12-22 17:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800910"
+  },
+  {
+   "id": "bb065f203bc3",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "임진희, 고향 제주에 성금 1000만원 기부…4년 연속 나눔 실천",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-22 17:58",
+   "url": "https://www.hankyung.com/article/202612226268i"
   },
   {
    "id": "1e034d8ce956",
@@ -217,6 +313,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 17:55",
    "url": "https://zdnet.co.kr/view/?no=20261222174356"
+  },
+  {
+   "id": "98300a0262a3",
+   "cat": "연예",
+   "tags": [],
+   "title": "성리, 팡스타엔터테인먼트와 전속계약 체결…활동 박차",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-22 17:55",
+   "url": "https://www.hankyung.com/article/202612226250H"
+  },
+  {
+   "id": "0e7842248afc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 강화... 산업부, 업계와 대응책 점검 - 브릿지경제",
+   "desc": "美 반도체 수출통제 강화... 산업부, 업계와 대응책 점검 브릿지경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:55",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8za2tQZ3hpNUIzTC15V0U5T2UzanR6SDNZLUJ0YzF3X0J5d21xTElwRDlDdzZPSjFjZXNpcHJBeDV3ZGFPTFVDU1F2enRQdmh3S01rXy1ON2JUdw?oc=5"
   },
   {
    "id": "34613a7befde",
@@ -335,6 +453,16 @@
    "src": "DART 공시",
    "date": "2026-12-22 17:44",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800862"
+  },
+  {
+   "id": "0ffec1f47b8f",
+   "cat": "업무",
+   "tags": [],
+   "title": "미·중 다시 고래 싸움 … 韓반도체 새우 신세 - 매일경제 마켓",
+   "desc": "미·중 다시 고래 싸움 … 韓반도체 새우 신세 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:44",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQk5mYkhsRThvZ2Rld3pxS3gtUXNtN0pMc19jQlpFZWFfV1paU2ZPWTZkRV8zZzJHU3dCd2dkSF9nYmgyMzhjVjlPcXVWYkw4UHc?oc=5"
   },
   {
    "id": "66d8eaf7587e",
@@ -817,6 +945,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261222173036"
   },
   {
+   "id": "774ab213cbd6",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"빨래 개던 로봇, 이젠 세탁기 공장서 제조 훈련 받아\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 17:30",
+   "url": "https://www.hankyung.com/article/2026122260771"
+  },
+  {
    "id": "629be74e2a1d",
    "cat": "IT",
    "tags": [],
@@ -825,6 +963,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 17:29",
    "url": "https://zdnet.co.kr/view/?no=20261222172543"
+  },
+  {
+   "id": "f5221acb3ecc",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT·LGU+, 피클 통한 'AI 상담' 허용한다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 17:29",
+   "url": "https://www.hankyung.com/article/2026122260761"
+  },
+  {
+   "id": "834007023924",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "팜스프링스 골프웨어, 홍정민·서지은과 의류 후원 협약",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-22 17:29",
+   "url": "https://www.hankyung.com/article/202612226105i"
   },
   {
    "id": "28ea48ca20f7",
@@ -837,6 +995,16 @@
    "url": "https://www.hankyung.com/article/2026122260801"
   },
   {
+   "id": "afb37e31837c",
+   "cat": "IT",
+   "tags": [],
+   "title": "'모두의 AI' 출시 1주일…SK·카카오 웃었다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 17:28",
+   "url": "https://www.hankyung.com/article/2026122260791"
+  },
+  {
    "id": "bd0428d86944",
    "cat": "공시",
    "tags": [
@@ -847,6 +1015,16 @@
    "src": "DART 공시",
    "date": "2026-12-22 17:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000620"
+  },
+  {
+   "id": "e3e86dd15edb",
+   "cat": "연예",
+   "tags": [],
+   "title": "\"잘 끝내는 게 뭘까\"…실연당한 수지·이진욱이 던진 질문 '실조찬' [종합]",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-22 17:26",
+   "url": "https://www.hankyung.com/article/202612225972H"
   },
   {
    "id": "7f9e64da59b3",
@@ -1442,6 +1620,16 @@
    "src": "DART 공시",
    "date": "2026-12-22 16:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000581"
+  },
+  {
+   "id": "3552db31ef27",
+   "cat": "업무",
+   "tags": [],
+   "title": "美양당 \"中 반도체 차단, 초당적 입법\"…트럼프는 서명 앞두고 침묵 - 뉴시스",
+   "desc": "美양당 \"中 반도체 차단, 초당적 입법\"…트럼프는 서명 앞두고 침묵 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:59",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40SEdRUGNMQzVmdnBsRW1FbzYtMG5jYU9IR3lSY2lSRDFxRF9Hci1yUFpGWndTR3hkRHpldWdiV0E0N1BCc21aTmRKXzllNFd0M1BtdU0wMWlOOTRaMnFsNUhJWUxNTDM1Ry02MTdPZjYwWGRycHhMWNIBeEFVX3lxTE40SEdRUGNMQzVmdnBsRW1FbzYtMG5jYU9IR3lSY2lSRDFxRF9Hci1yUFpGWndTR3hkRHpldWdiV0E0N1BCc21aTmRKXzllNFd0M1BtdU0wMWlOOTRaMnFsNUhJWUxNTDM1Ry02MTdPZjYwWGRycHhMWA?oc=5"
   },
   {
    "id": "fa3654978add",
@@ -2737,6 +2925,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-22 16:03",
    "url": "https://www.hankyung.com/article/2026122245451"
+  },
+  {
+   "id": "0dbe630372d0",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 - YTN 사이언스",
+   "desc": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:03",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hR0VjNWNKcTRkMXQ0emUtOS1yMkZXYm9DZkdsaS0yTEc3bGNzazBFZG5XQnNLTFhCNTF1N2tleUVuQ2N2V05mMG9jNkNiOGdiX1NCT0I3ejlVSURDUnJ4eGhOdEg2aDcwWFhPMXh4TVdMMV9NSm9BM3djTG5zc1U?oc=5"
   },
   {
    "id": "b86ce3bcdec7",
