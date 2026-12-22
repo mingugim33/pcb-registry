@@ -1,7 +1,127 @@
 {
  "month": "2026-12",
- "count": 14194,
+ "count": 14207,
  "items": [
+  {
+   "id": "bf47c04643c3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화시스템 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 17:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000622"
+  },
+  {
+   "id": "79b00aa723d4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)티와이홀딩스 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 17:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800862"
+  },
+  {
+   "id": "66d8eaf7587e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)세븐브로이맥주 - [기재정정]주요사항보고서(감자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000640"
+  },
+  {
+   "id": "e711a6dad198",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 또다시 대중 반도체 수출 통제…K반도체 영향은 - MTN 머니투데이방송",
+   "desc": "미국, 또다시 대중 반도체 수출 통제…K반도체 영향은 MTN 머니투데이방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:41",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uLU5KZHI1SkhldGJMTlRlc29iUl9QSFdlWkhhYkV1dk9IRVFDR3IxRHYtM1pYY1pyWGlpQXFsUHRyQkZNU25ZVGR1c3VDalE4ZzBxRUlxZ1pzemlaYTc4?oc=5"
+  },
+  {
+   "id": "4d0e602226b2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 '반도체 中수출 통제법' 통과에…中 강력 반발 - 한국경제",
+   "desc": "美 '반도체 中수출 통제법' 통과에…中 강력 반발 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:40",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSzBFVmpBWnpWb0hpTTFIVWVKNXZxZ2hxS0RCTlF1ckJ2eldISm9tWDRlUlpBbVI5Q1BDTW8xXzFuMWNwLV91NHdUQ0k1SkRjUVh0UFZxMUExZw?oc=5"
+  },
+  {
+   "id": "ede7ea4cab09",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아리바이오LAB - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 17:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000591"
+  },
+  {
+   "id": "5ea6f5e534e2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)티에스아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900882"
+  },
+  {
+   "id": "786ad51e57d4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제이에스링크 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000621"
+  },
+  {
+   "id": "86135da5c42f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)STX그린로지스 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 17:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000630"
+  },
+  {
+   "id": "a90d72521c64",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코스피, 美 반도체 수출규제 강화에 5200선 내줘 - MTN 머니투데이방송",
+   "desc": "코스피, 美 반도체 수출규제 강화에 5200선 내줘 MTN 머니투데이방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:35",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yTEtWM1NSWTByN3dlOEszVmtOYkVKRTFCdVdXTnV6cE8ydHB6RUd0OWRPejZfVl9IcFc4N242TzJtSTFBaHpILWs4eC14dGFIUnotUFgwWmlDZjdQUHpJ?oc=5"
+  },
   {
    "id": "3ffd905910d1",
    "cat": "공시",
@@ -13,6 +133,18 @@
    "src": "DART 공시",
    "date": "2026-12-22 17:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000616"
+  },
+  {
+   "id": "91d880b0717b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 \"美 수출통제법, 글로벌 반도체·AI 공급망 훼손…필요시 반격\" - 블루밍비트",
+   "desc": "中 \"美 수출통제법, 글로벌 반도체·AI 공급망 훼손…필요시 반격\" 블루밍비트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:30",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82Y3RQWHQteVQ4UFJOX05oOHhwSTBQYzJINVBJVnd6VmR5aHF4cXVQLXRLZ1VkVDNSNlFaUDIzdkFCR3UyZHdGcllQOFRSRFht?oc=5"
   },
   {
    "id": "629be74e2a1d",
@@ -127,6 +259,16 @@
    "src": "DART 공시",
    "date": "2026-12-22 17:21",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800827"
+  },
+  {
+   "id": "4abac25e4643",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자 하반기 성과급 희비…메모리 100%, 가전 12.5%",
+   "desc": "삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문 메모리사업부가 올해 하반기 월 기본급의 100%를 성과급으로 받는다. 반면 스마트폰과 TV, 생활가전 등 디바이스경험(DX) 부문은 실적 부진과 원가 부담…",
+   "src": "전자신문",
+   "date": "2026-12-22 17:20",
+   "url": "https://www.etnews.com/20261222000425"
   },
   {
    "id": "09d986a7109e",
@@ -1404,6 +1546,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 16:12",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xNGNIV29raTFmVGpBeVpJRzVaTjVyRHBLRWNDWElNUXV6NWtSNHJBSjNrOVhOeFZ2dlZteXF6aWhpam1obDkzeGxxdjVyWTB0WWgwNzRnQVBnb3gyNGJtX2cydFhtUEw2WTdaTjRZSDZ0Zw?oc=5"
+  },
+  {
+   "id": "c588f4c430d0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려(종합) - 연합뉴스",
+   "desc": "코스피, 2%대 하락 마감…美반도체 수출통제법 불똥 우려(종합) 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:12",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiRW5RLWZ4OG0zUkxSczBMdjh0Wko2c3cxNDNyYUFUdHQyaTExSDRvWllLenNnTWhfNEdfZmNlMnRJcWd5bHNfWmNtSFZHd0RtRkVFSERZYmRlak9aSWNpadIBYEFVX3lxTFBiRW5RLWZ4OG0zUkxSczBMdjh0Wko2c3cxNDNyYUFUdHQyaTExSDRvWllLenNnTWhfNEdfZmNlMnRJcWd5bHNfWmNtSFZHd0RtRkVFSERZYmRlak9aSWNpaQ?oc=5"
   },
   {
    "id": "4c84b0341177",
