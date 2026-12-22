@@ -1,7 +1,123 @@
 {
  "month": "2026-12",
- "count": 13480,
+ "count": 13494,
  "items": [
+  {
+   "id": "2d57cd446787",
+   "cat": "업무",
+   "tags": [],
+   "title": "인피니언, 100V급 5세대 GaN 출시",
+   "desc": "인피니언이 인공지능(AI) 데이터센터 전원공급장치 등에 쓰이는 100V급 5세대 질화갈륨(GaN) 전력반도체를 출시했다. 이전 세대보다 전력 손실을 줄였다. 내년 말까지 생산 공정도 300mm 웨이퍼 기반으로 전환할…",
+   "src": "디일렉",
+   "date": "2026-12-22 09:14",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67160"
+  },
+  {
+   "id": "bdd7bf94cba7",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "탑런토탈솔루션, 페로브스카이트 디스플레이 소재 개발",
+   "desc": "탑런토탈솔루션이 자회사를 통해 차세대 디스플레이용 페로브스카이트 소재를 개발한다.탑런토탈솔루션은 자회사 탑런머티리얼솔루션이 공동연구개발기관으로 참여하는 '페로브스카이트 하이브리드 디스플레이' 프로젝트가 중소벤처기업부…",
+   "src": "디일렉",
+   "date": "2026-12-22 09:13",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67193"
+  },
+  {
+   "id": "fb97d93dd3bc",
+   "cat": "업무",
+   "tags": [],
+   "title": "노태문 \"AI가 삶의 동반자 되려면 신뢰가 먼저\"",
+   "desc": "노태문 삼성전자 디바이스경험(DX)부문장 사장이 인공지능(AI)이 일상의 동반자로 자리 잡기 위해서는 '신뢰'가 전제돼야 한다고 강조했다. 삼성전자는 내년 TV와 가전, 모바일 전반으로 에이전틱 AI를 확대하면서도…",
+   "src": "디일렉",
+   "date": "2026-12-22 09:13",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67191"
+  },
+  {
+   "id": "c01726332f05",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 상한 - 경북매일",
+   "desc": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 상한 경북매일",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:09",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HQ1RoaVdUT2p1NDdnaUVKTm5DWTlxTTI5R1NGc1U3dmFSbG1DLThCMW9fTjJjTEZVWmZrZGZzNzhyZEFua1huei1oY29SaUg4emdaTjFEOVgzZw?oc=5"
+  },
+  {
+   "id": "0f9263a46605",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 상한 유지 - 청년일보",
+   "desc": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 상한 유지 청년일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:06",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEeUhINm1hUU9JSDlXLTlvZ21tSGdBTWlaZzRBSlRNVnBUUTRGYVpBcFQzWmFqalZtYVZYNE5SaGdzelBmUXdITjcxVXNEcWtPYUdBS2FLSDhEN2RZT0NHVjZxcm5kR0U?oc=5"
+  },
+  {
+   "id": "6cd6bd8699aa",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 대중 반도체 수출통제 3법 만장일치 통과 - 포쓰저널",
+   "desc": "미 의회, 대중 반도체 수출통제 3법 만장일치 통과 포쓰저널",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:06",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JYkZwaUtDT2Y3RWxGdkNSLVpfeVJLUGl2aGl3ZUdYWGJYVjlhLVpfakUtMncwbFRnbzB1VTlGNFFYck5EZUE3bUd6amlZNDJaN1ktcm0xSDJ3Mm1iRW9wLTlXb1Q?oc=5"
+  },
+  {
+   "id": "812611a1bf7f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美하원도 반도체 수출통제법 만장일치 가결…트럼프 서명만 남아 - 지디넷코리아",
+   "desc": "美하원도 반도체 수출통제법 만장일치 가결…트럼프 서명만 남아 지디넷코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:03",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53ZGp6TkoxSGl6bWxjS19hYm4xWU12M2F1MFk1ajVxZHlGT1hYQXBWZ1RBcHdNNVZsaDhJRXNHZm9ZTUpPVVR4NmFzOU9Eb0wyY0dDekJB?oc=5"
+  },
+  {
+   "id": "19024755b91d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 하원, 반도체 수출통제법 331대 0 가결…트럼프 서명만 남아 - 콕스뉴스",
+   "desc": "미 하원, 반도체 수출통제법 331대 0 가결…트럼프 서명만 남아 콕스뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:02",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbWVqczlNVkJFWXE2dTBlOENwRUI5RDh0eDFDLWNOczJZQlFFZDhTT3lmc1hCUGlseEVWRk1qbXRUVXBjbjhsQTh0eTdOcm1pRnZTTXlsZ3JmRTNEbU02QWJEbGFlYXVtUkE?oc=5"
+  },
+  {
+   "id": "14e053a49be9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 트럼프정부, 수입 무연탄에 100%관세 부과 발표(종합) - 뉴시스",
+   "desc": "미 트럼프정부, 수입 무연탄에 100%관세 부과 발표(종합) 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:02",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlNXVUZUVEQm81T1Bndm5iRFZBS1hVZ3FVQlRENFY2T1FDQXJLNm9kRnQzUklWeHdicFpoZy04VDlkNFcwWmlZeWlCclJDNUxmZzRmSkZGYmRpOU9tTEZjStIBeEFVX3lxTE11THFTNHdrWktvdW9xNEFLd19NbHlMWGIzNkFYRFBuR0lUNEN2ZGRSUEJuXzRzdUZibHBKMHpJWFAxZjhieDY3ZG54SjgyMTBCdUpGSXNOZU5BMFhpNkh0Y3BWbGNxZlVUaDVoUFR1UWRvX24zb1k3OQ?oc=5"
+  },
+  {
+   "id": "c789aa3e4825",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 美 반도체 수출통제 강화 법안에 반발…\"수출통제 남용\" - KB Think",
+   "desc": "中, 美 반도체 수출통제 강화 법안에 반발…\"수출통제 남용\" KB Think",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BRHMxSVE4X1ZJb0VRUUhQYkhsTkpZSGlnV3FqbDE3aDI2MHkzaXI3YlpWRFZKU3hnZzhSMEtvQWE4QTlEQ2xjMXV3SXF3WGE2cWdPeEFldVN1NWJmb0JvQnVYWHhwN3oxTlAyY1l4VE5QZw?oc=5"
+  },
   {
    "id": "98fbf99a1df8",
    "cat": "공시",
@@ -13,6 +129,18 @@
    "src": "DART 공시",
    "date": "2026-12-22 08:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800055"
+  },
+  {
+   "id": "5015ace47d93",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제법에 日도 긴장...도쿄일렉트론·니콘 타격 우려 - 뉴스핌",
+   "desc": "美 반도체 수출통제법에 日도 긴장...도쿄일렉트론·니콘 타격 우려 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:59",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vZWw2WmNsZGE4T1RUaV9zdFNmQlpPQlFxald6ZnNmLUE3MFFRX2c1c1dBajY0S0VUVDRDbXI4d0U4S0ltN1p4Rmc3YUczM0xUT2NuNmdQQzMwWGo4?oc=5"
   },
   {
    "id": "98208d52e676",
@@ -131,6 +259,30 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 08:49",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoSW0wVEFXMjU3X2xLa1h0OU1pR2JBWEd5SUZBT205aC04VmNOdTBPZTh2U0huX0Utd2lZZlRWdkt2VDFXX2VTVjBMOVU2M0VrVGZOR0d6dm5wMGZJNmVqWHlvckdNYUthcUlsY1lEOTRKUQ?oc=5"
+  },
+  {
+   "id": "eee0542b9a68",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 의회, 대중국 반도체 수출통제법 가결…트럼프 서명만 남아 - 더팩트",
+   "desc": "美 의회, 대중국 반도체 수출통제법 가결…트럼프 서명만 남아 더팩트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:49",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmbHNNSXdyWGRzX09LUXNMeFk5MV9iWmFCZ0ZoZ1FoZ2VZeU9Ja09VeVo2bURERVozQmdObFpqYkt0NmswTlROZG8zUHhSNGlheGpjeWxONNIBUkFVX3lxTE42cWhRaGp4OTZ3UGNXbEI2MzdlVjJfM2dRaFRWbGx0TExsUnpjeGJnU0FBelg5dERMSVpqQmNiX2IwTktkNXQ2YjlvMHZ1SkNmbkE?oc=5"
+  },
+  {
+   "id": "38ef7da11a4d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 수입 무연탄에 100% 관세 부과…한국은 15% 상한 유지 - 스페셜타임스",
+   "desc": "트럼프, 수입 무연탄에 100% 관세 부과…한국은 15% 상한 유지 스페셜타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:49",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43MjFxQzFhVnRYTTZpc2cxVklPNVZMLVh1NC1KVVVybFZLZWRwMXhtXzNuY0FGaDUzUnlNZk5ZeXZBU1NVNHB6OUdxN1pUUlVMZkFuT3F3eHFEQVpWUjhXVERpelFEWlE4Wld4NzlldjZhcW8?oc=5"
   },
   {
    "id": "0048d15f0341",
@@ -644,6 +796,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-22 08:05",
    "url": "https://www.hankyung.com/article/2026122242086"
+  },
+  {
+   "id": "c836e72d3cf2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 무연탄 수입에 100% 관세...한국 15% 상한 유지 - 오피니언뉴스",
+   "desc": "트럼프, 무연탄 수입에 100% 관세...한국 15% 상한 유지 오피니언뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 08:04",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vd0pZOWU3U2QxUWhJdW1DUGFnYV9PSnFlX2ZTRFdRZm5kUDZlTWpyVUJyMWdZMUI5bWp5akd3cnNlRnZhZHZfdUZGQUJIUld2RG1CZlNwWjhOdGxlaEVXMUtUOUhIMUlnTFh5SDQtYjQ?oc=5"
   },
   {
    "id": "7dbb1c604157",
