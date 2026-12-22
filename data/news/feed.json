@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-22 16:30",
+ "updated": "2026-12-22 16:45",
  "count": 4000,
  "items": [
+  {
+   "id": "82ab461506dd",
+   "cat": "업무",
+   "tags": [],
+   "title": "강대현, 넥슨 한·일 대표 겸임…넥슨코리아 새 공동대표에 이승면",
+   "desc": "강대현 넥슨코리아 공동대표가 내년 3월부터 넥슨 일본법인과 한국법인 대표를 겸임한다. 재무 전문가 이승면 넥슨HQ 부사장도 넥슨코리아 공동대표를 맡는다.넥슨은 강대현 넥슨코리아 공동대표의 연임과 함께 이승면 넥슨HQ…",
+   "src": "디일렉",
+   "date": "2026-12-22 16:42",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67246"
+  },
+  {
+   "id": "5b3e9ff7e9a4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)AK홀딩스 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800700"
+  },
+  {
+   "id": "4b9fa2c18602",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800701"
+  },
+  {
+   "id": "5f3a22c57013",
+   "cat": "업무",
+   "tags": [],
+   "title": "빚내서 코미코에 1500억원 무이자로 넣는 미코…세라믹스 합병 포석인가",
+   "desc": "미코가 외부에서 1500억원을 빌려 자회사 코미코에 무이자로 자금을 지원한다. 코미코가 발행하는 전환사채(CB)를 전량 인수하는 방식이다.미코가 연간 75억원에 달하는 이자 비용을 감수하면서까지 CB를 인수하는 것은…",
+   "src": "디일렉",
+   "date": "2026-12-22 16:33",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67223"
+  },
+  {
+   "id": "6caf28bdb183",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG U+, AI 비서 ‘피클’에 클라우드·GPU 공급",
+   "desc": "LG유플러스가 인공지능(AI) 비서 ‘피클(Pickle)’의 서비스 운영에 필요한 클라우드와 그래픽처리장치(GPU) 등을 공급한다. 또 자사 AI 통화 에이전트 ‘익시오’와 피클을 연계하는 방안도 검토한다.LG유플러…",
+   "src": "디일렉",
+   "date": "2026-12-22 16:31",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67245"
+  },
+  {
+   "id": "3c49dcbeac0f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이에이 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 16:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000536"
+  },
   {
    "id": "47b0d2cf6572",
    "cat": "IT",
@@ -11,6 +77,48 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 16:30",
    "url": "https://zdnet.co.kr/view/?no=20261222160801"
+  },
+  {
+   "id": "3cdcdc1b6bdf",
+   "cat": "일반",
+   "tags": [],
+   "title": "靑 “투자·정보·빅테크에 막힌 안보 협상…정상회담으로 물꼬 터”",
+   "desc": "청와대가 그동안 투자 지연·정보 공유·빅테크 문제 등의 사유로 인해 핵추진잠수함과 농축·재처리 문제, 전시작전통제권 전환 등 미국과의 안보 협상이 지연됐음을 인정하며 이번 한미 정상회담을 통해 안보 협의 재개라는 성…",
+   "src": "전자신문",
+   "date": "2026-12-22 16:30",
+   "url": "https://www.etnews.com/20261222000405"
+  },
+  {
+   "id": "12aab027b4ec",
+   "cat": "일반",
+   "tags": [],
+   "title": "“AI 해커는 휴가 없다”…연말연시 보안 공백 비상",
+   "desc": "연말연시 보안 인력 공백을 틈타 대규모 인공지능(AI) 기반 사이버공격이 발생할 수 있다는 우려가 나온다. 공격은 자동화·상시화하는 반면 방어 대응은 인력과 의사결정에 좌우되면서 대응 격차가 벌어지고 있다. 실제 최…",
+   "src": "전자신문",
+   "date": "2026-12-22 16:30",
+   "url": "https://www.etnews.com/20261222000365"
+  },
+  {
+   "id": "51942c8e936c",
+   "cat": "일반",
+   "tags": [],
+   "title": "청소기만큼 큰 '야옹'…기네스 세계 기록 세운 고양이",
+   "desc": "큰 울음소리로 기네스 세계기록에 오른 고양이가 화제입니다. 지난 18일(현지시간) 기네스 세계기록은 영국의 청각장애 고양이 '도넛'이 82.7데시벨로 '가장 큰 소리로 우는 집고양이' 기록을 세웠다고 밝혔습니다. 일…",
+   "src": "전자신문",
+   "date": "2026-12-22 16:30",
+   "url": "https://www.etnews.com/20261221000391"
+  },
+  {
+   "id": "58c0101fc740",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'對중국 반도체 수출통제' 우려···코스피, 2.21% 하락한 5170선 마감 - 서울파이낸스",
+   "desc": "'對중국 반도체 수출통제' 우려···코스피, 2.21% 하락한 5170선 마감 서울파이낸스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:29",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yU0J2OU5FeVo3MDMwT21PNHRUek9fOGxtRXd1cVJmN3FfbENkX2cxSExRZlFLblpxT3NrTVhwTHdUUTBUaVJHWWFRamxMeVQ4ejZObzhfQzM2MVF0c0VlcHdmalo4aV9qd1E?oc=5"
   },
   {
    "id": "be48078fffe8",
@@ -142,6 +250,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 16:22",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hRUdESDNzUGM1Q281aGMzRUpfUVQ3c295SVVlRTRpYkIxbVVrUUd2ZklmX0RBcFJKSmVqVzlvYkRIRUtKWnJ4aXpGRzZxTmU0cjlxLXBPMzZxczRVVWxQYUhR?oc=5"
+  },
+  {
+   "id": "2220eefd449d",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "미·중 무역갈등 재점화 조짐에…LS, 희토류 반사이익 기대감↑ - 마켓인",
+   "desc": "미·중 무역갈등 재점화 조짐에…LS, 희토류 반사이익 기대감↑ 마켓인",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:22",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ENy1LRWdSWHRBR1JTSmNJajRvc01nTzd4aW5sSlVKUzk5akdPWFMtUkROTUN0eHR0aTZuUEdZalEwTlB2UWVCWlpkV2tTZm01b09MMGN1Y3R3VDlaNm5zTWY4R3k4NVhXajNNVldWcFFhbUk?oc=5"
   },
   {
    "id": "644d7ede5809",
@@ -400,6 +520,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000465"
   },
   {
+   "id": "ceb5983ebec1",
+   "cat": "일반",
+   "tags": [],
+   "title": "'버드' 키우는 네이버…외부 서비스 API 연결 본격 추진",
+   "desc": "네이버가 내년 초 인공지능(AI) 에이전트 '버드'와 외부 서비스 간 공식 연동을 추진한다. 응용프로그래밍인터페이스(API)를 연동해 에이전트 실행 속도를 높이고 비용도 줄일 것으로 예상된다. 국내 AI 에이전트 시…",
+   "src": "전자신문",
+   "date": "2026-12-22 16:09",
+   "url": "https://www.etnews.com/20261222000295"
+  },
+  {
    "id": "3983260ee408",
    "cat": "업무",
    "tags": [
@@ -540,6 +670,18 @@
    "src": "DART 공시",
    "date": "2026-12-22 16:04",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000474"
+  },
+  {
+   "id": "ccd64cf638ee",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 - YTN 사이언스",
+   "desc": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 16:03",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWNidjU2bG5XajVlWktoUjdJN0laRzFZb2VUQXBhTS1HTlpfeGVTUUJudEw5VXdka1pOVC1Gd2Z3cTd0OEFzUWQtZFBqamxzMVF4STZtTGVyWUhMS1dldUx0ZERmem12ckpLRTh2czdReWt3WkFVSG9JdWViTEROS01fQkxVT0tDNk03Rw?oc=5"
   },
   {
    "id": "b86ce3bcdec7",
@@ -1081,9 +1223,11 @@
   {
    "id": "59f5f5f6bf5f",
    "cat": "업무",
-   "tags": [],
-   "title": "중국, 미국 반도체 장비 수출 제한에 CXMT·YMTC 소환…FT - Investing.com 한국어",
-   "desc": "중국, 미국 반도체 장비 수출 제한에 CXMT·YMTC 소환…FT Investing.com 한국어",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 美 반도체 장비 수출 규제 영향 점검 위해 CXMT·YMTC 소집 - FT - Investing.com 한국어",
+   "desc": "중국, 美 반도체 장비 수출 규제 영향 점검 위해 CXMT·YMTC 소집 - FT Investing.com 한국어",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 15:40",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XSThqb0paY1RrVm5nRXBwR0tneHR1QmZJWmlHY2JmNHYxZk54bG54d3lXendpcGZEc1hfLTJrcjdjWUd2bmZOOC1OU3Rxc0JidTJhSDRaN3FBel9hUUJ1UWVsajBrb3dGOGRRcm9VRFA?oc=5"
@@ -7010,7 +7154,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "[마켓라이브] 반도체주 급락에 밀린 코스피...2.21% 하락 5173.41에 마감",
+   "title": "[마켓라이브] 삼성전자 -3%, SK하이닉스 -5%...반도체 급락에 코스피 2.5% 떨어져",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-22 08:15",
@@ -42943,148 +43087,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-16 17:37",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yYTVPeFUwdW1iRlJaSlROdkdzQXVrZjc1ZkRtRGxQUkxOQ2JoUlIteHB0TnlNYzR5T1VuM2V0VFVvNzRmVTlzMkR1Y0JySEVXdVUydEx6SkwyaFZJX1dn?oc=5"
-  },
-  {
-   "id": "d3594a8414d9",
-   "cat": "증권",
-   "tags": [],
-   "title": "한국 증시 흔드는 MSCI ETF 분배금",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-16 17:37",
-   "url": "https://www.hankyung.com/article/2026121646111"
-  },
-  {
-   "id": "42b33a826189",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 관세 환급 시작됐지만…수출 중소기업엔 여전히 높은 '문턱' - MTN 머니투데이방송",
-   "desc": "美 관세 환급 시작됐지만…수출 중소기업엔 여전히 높은 '문턱' MTN 머니투데이방송",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-16 17:37",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LYkVzd0pZaGh6NkNhbURzQ2Q2OXpCLVBuVkI0RVlkcklVVF9LUUZsRC05LXBIQUh2X1g3OTFIckNHclFmUkZ1Zld2Tk9ySUR4dVRFaXJMOVJVYUpL?oc=5"
-  },
-  {
-   "id": "bb21f2584d47",
-   "cat": "증권",
-   "tags": [],
-   "title": "미래에셋증권 'MAPS'에 토큰화 자산 플랫폼 열어",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-16 17:36",
-   "url": "https://www.hankyung.com/article/2026121646181"
-  },
-  {
-   "id": "20e51a562e72",
-   "cat": "IT",
-   "tags": [],
-   "title": "알아서 단골 미용실 예약…네이버 AI비서 '버드' 출시",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-16 17:36",
-   "url": "https://www.hankyung.com/article/2026121645551"
-  },
-  {
-   "id": "681a21479ec2",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 무역법 301조 앞세워 상호관세 대응 - 산업일보",
-   "desc": "美, 무역법 301조 앞세워 상호관세 대응 산업일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-16 17:35",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xcnhlVURYR2Z4NFJ6eXlqdFcwNVZVTWlpU1lxcDhxaGtpRk82NUh3S1hjMmxXMXVtODhQVUdpY3lXQUhV?oc=5"
-  },
-  {
-   "id": "af27c97a2f1a",
-   "cat": "IT",
-   "tags": [],
-   "title": "액토즈소프트 '라테일', 마녀의 밤 겨울 1차 업데이트",
-   "desc": "[지디넷코리아]액토즈소프트가 '라테일'에 마녀 다프네와의 결전을 다룬 신규 시나리오와 던전을 선보인다. 이용자가 최신 콘텐츠를 즐길 수 있도록 캐릭터 성장 지원 범위도 확대했다.액토즈소프트는 액션 RPG 라테일에 '…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-16 17:35",
-   "url": "https://zdnet.co.kr/view/?no=20261216163700"
-  },
-  {
-   "id": "af4f1bf1d485",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"범용 D램 가격, 2028년 12% 하락할 것\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-16 17:35",
-   "url": "https://www.hankyung.com/article/2026121645531"
-  },
-  {
-   "id": "48a82abf2d6f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)티와이홀딩스 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-16 17:35",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216801885"
-  },
-  {
-   "id": "72a144a7eefa",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "약세장 버티는 고배당주…삼전, 올 배당금 11배 늘리나",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-16 17:35",
-   "url": "https://www.hankyung.com/article/2026121646141"
-  },
-  {
-   "id": "d99d8c45efca",
-   "cat": "증권",
-   "tags": [],
-   "title": "내년부터 모든 증권사 유동성 규제…종투사 3년·중소형 5년 걸쳐 상향",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-16 17:35",
-   "url": "https://www.hankyung.com/article/2026121645776"
-  },
-  {
-   "id": "1dc7e1b1858a",
-   "cat": "IT",
-   "tags": [],
-   "title": "배경훈 \"모두의 AI에 피클 연동 검토\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-16 17:35",
-   "url": "https://www.hankyung.com/article/2026121645521"
-  },
-  {
-   "id": "da7b42fe9bf9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국이 미중 관세휴전 ‘단기 연장’ 선호…새 협상 대신 중국 이행 점검에 무게 - 위키트리",
-   "desc": "미국이 미중 관세휴전 ‘단기 연장’ 선호…새 협상 대신 중국 이행 점검에 무게 위키트리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-16 17:34",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fNHBPYzFYczVqSTBKNTJFblJiNVRObGtPd2pEdjlXUFdRZFlTc2JLWVVQd0NFTmo5bUdhWkd2ZWVYdi1QNmN2Qm5UTUh1c1BRbkNfSkJR?oc=5"
-  },
-  {
-   "id": "696f101294b5",
-   "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "젠슨 황, 공식활동 재개…내년 1월 CES 오른다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-16 17:34",
-   "url": "https://www.hankyung.com/article/2026121645541"
   }
  ]
 }
