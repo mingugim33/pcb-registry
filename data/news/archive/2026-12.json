@@ -1,7 +1,83 @@
 {
  "month": "2026-12",
- "count": 13842,
+ "count": 13859,
  "items": [
+  {
+   "id": "147e4704e8a9",
+   "cat": "IT",
+   "tags": [],
+   "title": "과기정통부, SK브로드밴드 AIDC법인 분할 조건부 인가",
+   "desc": "[지디넷코리아]정부가 SK브로드밴드의 데이터센터와 해저케이블 사업 분할을 조건부로 인가했다. 성장사업 분리 이후에도 기존 통신사업 투자가 위축되지 않도록 5년간 4조1700억원 이상의 통신망 투자 의무를 부과했다.과…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 14:21",
+   "url": "https://zdnet.co.kr/view/?no=20261222142151"
+  },
+  {
+   "id": "5c0773dd6dac",
+   "cat": "IT",
+   "tags": [],
+   "title": "강진-광주 고속도로 24일 개통…30분대 생활권",
+   "desc": "[지디넷코리아]국토교통부는 광주 도심과 강진군을 30분대 생활권으로 묶는 강진-광주 고속도로가 24일 오전 10시 개통한다고 22일 밝혔다.강진-광주 고속도로는 완도-광주-아산-수원-파주 등을 연결하는 총연장 521…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 14:20",
+   "url": "https://zdnet.co.kr/view/?no=20261222142033"
+  },
+  {
+   "id": "ec2aea2a54da",
+   "cat": "IT",
+   "tags": [],
+   "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주…아프리카 공략 확대",
+   "desc": "[지디넷코리아]엘리스그룹이 세네갈 국가 인공지능(AI) 전환 사업에 참여하며 아프리카 시장 공략에 속도를 낸다.엘리스그룹은 한국국제협력단(KOICA·코이카)의 '세네갈 AI 전환센터 구축을 통한 디지털 역량 강화사업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 14:18",
+   "url": "https://zdnet.co.kr/view/?no=20261222141255"
+  },
+  {
+   "id": "fae0736bb81d",
+   "cat": "IT",
+   "tags": [],
+   "title": "HD현대重, '다산정약용함' 조기 인도…탄도미사일 요격 가능",
+   "desc": "[지디넷코리아]HD현대중공업이 탄도미사일 탐지부터 추적, 요격까지 가능한 차세대 이지스구축함 '다산정약용함'을 해군에 조기 인도했다.HD현대중공업은 22일 울산조선소에서 최상덕 방위사업청 함정사업부장, 황종서 해군…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 14:17",
+   "url": "https://zdnet.co.kr/view/?no=20261222141721"
+  },
+  {
+   "id": "964c763dc134",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘미 반도체 수출통제법’에 일본 기업들 ‘유탄 맞을라’ 긴장…대표주 줄하락 - 한겨레",
+   "desc": "‘미 반도체 수출통제법’에 일본 기업들 ‘유탄 맞을라’ 긴장…대표주 줄하락 한겨레",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:17",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdU9rMmhmTllHTmdzUnhtOGtSMVVPNXhjZGd0Szd3SVc3cm02WjN4Tkwtb3dHdGt2empHc2F2SmNGY2FlU2ZicVNsazhTeXJPcTRvOEc0d2NiSnZ4ZWstenJJQngtU0swRlNFMHI1cEdTMXhrY2FxVDdJc19ZU29kdFRB?oc=5"
+  },
+  {
+   "id": "4949cec4f17c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "日 시장 두드리는 中 반도체 업계… 자국 수출 규제에 발목 - Chosunbiz",
+   "desc": "日 시장 두드리는 中 반도체 업계… 자국 수출 규제에 발목 Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:15",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORXdha19NR1Q4OTkxaE5IcnZLMF9reDA5cDdQVlBjWHd4ejBQZXcwd3dxRDI1bEhmd2tBaHFoZ3F6bkMzMUhUd3J3cHl5QXFuRjBJY1paaXBBZlZ0QXBiZXMtbkdzSGdfcXVZVW1iUS1LNUFJNXp0T0ZYekRxTC05Yjhsa3MzMlZvRXp4MjNEbklmcGdRTnJzT3hPQUxDUdIBsgFBVV95cUxOWlJuTnljVXEwNDRxUFpJZFhYcm5fMFVfY2t3UzZqd0xQLUthRUZPNXdtckczbDItT3R1VkFlRlNJTjBNU3kxYTRsMVJZMFN2NkhCczdSRmdsV1JDRW1SbDVNMlhSZjR5REcxdm9aWEZtTUIzUnFSMEhZZDRjcXlLcmx5dEM2OVFjVkhWYVZDWHRpalItRmpMMDJFWXcxVlM3MmpGb3lhTW9xNjhyX2pTOE13?oc=5"
+  },
+  {
+   "id": "d293c157cc1c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 하원도 중국 수출통제법 만장일치 통과...진퇴양난 트럼프 법안 서명에 ‘침묵’ - 서울신문",
+   "desc": "美 하원도 중국 수출통제법 만장일치 통과...진퇴양난 트럼프 법안 서명에 ‘침묵’ 서울신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:13",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jdTRnc3R0QTVKdjAwVEU3OGJZWWpKNGJHNTJzb0huOGloTTJsSEZMYXVEVUZkUmx6NTROZE5pUjNTMXNTaVdfcEVxLXl3T3gxZkZvQjBQeW1ueXM2cGtiVzNPQ0kwRExUZ1VQaHlRTG1zVVJQSUpZ?oc=5"
+  },
   {
    "id": "bef200778e17",
    "cat": "업무",
@@ -11,6 +87,38 @@
    "src": "디일렉",
    "date": "2026-12-22 14:12",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67217"
+  },
+  {
+   "id": "94580e86a793",
+   "cat": "IT",
+   "tags": [],
+   "title": "한컴, AI 성장 결실 주주와 나눈다…주주환원 정책 강화",
+   "desc": "[지디넷코리아]한컴이 인공지능(AI) 사업 확대와 주주환원 강화를 동시에 추진한다. 오는 2030년까지 연결 매출 1조원을 달성하고 AI와 해외 매출 비중을 각각 50%로 높이는 한편 현금흐름에 연동한 중장기 주주환…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 14:12",
+   "url": "https://zdnet.co.kr/view/?no=20261222141145"
+  },
+  {
+   "id": "a10a2a136ebf",
+   "cat": "IT",
+   "tags": [],
+   "title": "특정 지역 주민에 ‘인종청소’…방미심위, 인터넷 혐오글 접속차단 요구",
+   "desc": "[지디넷코리아]방송미디어통신심의위원회가 특정 지역 주민을 상대로 ‘인종청소’를 선동하거나 특정 연령대를 ‘살처분’하자고 주장한 온라인 게시물 등에 대해 접속차단과 이용해지 등을 요구했다.방미심위는 올해 4월부터 11…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 14:11",
+   "url": "https://zdnet.co.kr/view/?no=20261222141144"
+  },
+  {
+   "id": "cd152548a6af",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중 반도체 수출통제법, 만장일치로 美하원도 통과…中 “불법 제재” - 동아일보",
+   "desc": "대중 반도체 수출통제법, 만장일치로 美하원도 통과…中 “불법 제재” 동아일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:08",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJVEdqZmxWVlRiOW1BbHJna09SNzVibTZzSnJyOHRMVEc5WXB1V2Jmbk9OUWdkV0xVLUh0RHBlbGlzYlotU09ESTBZUkIwVkE5YnVIYjNsUXM3bmRIWE9JaFQwR3F3Zm9rRGluY2pZanNxdWvSAWZBVV95cUxOV0YyOGpRRnVyQThzR2xKTjVEMlJ1WjRva3FjLUJ6QjhBQXAzd1BJRE5QZ1llZ2g0STNBSEFoaTV4V3RiTVdBYzl2WEZvMkxyS2UycjNEYjQ1Wmp3S2VZMkMyc05WdXc?oc=5"
   },
   {
    "id": "55716ac42b9e",
@@ -23,6 +131,16 @@
    "src": "디일렉",
    "date": "2026-12-22 14:07",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67225"
+  },
+  {
+   "id": "c371d0a99cff",
+   "cat": "IT",
+   "tags": [],
+   "title": "행안부, 새해 AI 기반 재난관리 시동…재난 예측 플랫폼 구축",
+   "desc": "[지디넷코리아]정부가 인공지능(AI)과 드론 등 첨단기술을 활용한 재난관리 체계 구축에 나선다.기후위기로 예측하기 어려워진 재난에 선제 대응하기 위해 재난 특화 AI를 개발하고 재난문자 발송 체계를 정밀화하는 등 국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 14:06",
+   "url": "https://zdnet.co.kr/view/?no=20261222140600"
   },
   {
    "id": "58ddb90c098b",
@@ -181,6 +299,16 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XaExPTFJSNEQxYXFqUVpHd0NEc09ybEs2anNkalFUMUxody1QV3FMdWFheUhXUGpUek8yOGEzdG5NcDVBZ21YQVR1a2hwblQ1a0VYTklPMmtXOUdLd1E5N2pmM2FWNTBMSDllZXU2Zw?oc=5"
   },
   {
+   "id": "49740c0792e8",
+   "cat": "업무",
+   "tags": [],
+   "title": "정부, 실효성 낮은 공공앱 정비…76개 폐기 권고",
+   "desc": "[지디넷코리아]정부가 이용률이 낮거나 관리가 미흡한 공공 애플리케이션(앱) 정비에 나섰다. 불필요한 공공앱 운영에 따른 예산 낭비를 줄이는 한편 국민 이용률과 서비스 품질이 높은 공공앱의 활용을 확대한다는 목표다.행…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 14:00",
+   "url": "https://zdnet.co.kr/view/?no=20261222140012"
+  },
+  {
    "id": "61ff164b67a7",
    "cat": "업무",
    "tags": [
@@ -211,6 +339,16 @@
    "src": "전자신문",
    "date": "2026-12-22 13:55",
    "url": "https://www.etnews.com/20261222000273"
+  },
+  {
+   "id": "68ceb29ff25b",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"AI 결혼식에 초대받을 줄은\"…오픈AI, 발칵 뒤집힌 이유",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 13:55",
+   "url": "https://www.hankyung.com/article/202612225319i"
   },
   {
    "id": "4399ae33394d",
@@ -353,6 +491,16 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qZngwM3hraTBldy1IYjdURzhaUGh5OG96NDZDZU5FUHMyRmZNYU91MVhMWTQ1T25RWUpDX2ZHblhkRzhCRkdBVGVVRkJKai1nUnA4QXYxMGJhUndDLVBleEE1a0JMSjQ?oc=5"
   },
   {
+   "id": "7301b1b8e303",
+   "cat": "국제",
+   "tags": [],
+   "title": "크리스마스가 대목인데 '이럴 줄은'…술 대신 불티난 '이것'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 13:33",
+   "url": "https://www.hankyung.com/article/202612225250i"
+  },
+  {
    "id": "520defdcfc16",
    "cat": "IT",
    "tags": [],
@@ -431,6 +579,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261222132428"
   },
   {
+   "id": "fc24da8db493",
+   "cat": "경제",
+   "tags": [],
+   "title": "범농협 준법감시위원회 출범식",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 13:24",
+   "url": "https://www.hankyung.com/article/202612225241i"
+  },
+  {
    "id": "d17b3201959b",
    "cat": "업무",
    "tags": [
@@ -453,6 +611,16 @@
    "src": "디일렉",
    "date": "2026-12-22 13:22",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67209"
+  },
+  {
+   "id": "e915898a5a1a",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"데이터센터 싫다\" 민심 들끓자…트럼프가 콕 찍은 美 3곳",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 13:22",
+   "url": "https://www.hankyung.com/article/202612225215i"
   },
   {
    "id": "5e2ebfb248ec",
@@ -612,6 +780,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 12:58",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnY1dnJ4Tl83VXp1VldSNnRPLWhQMm00TnhDQU53bGlrOEhreUxPRXVYS2tvY1BwYWFvTHJpX2FaRzRfNjBCTWtnTzNVa1ZaS09iZFlkU29ET0tudkl2ajRjbHRBWnU5SWQ1TWtIYWV6Z0hKd3RhVGt1V25kUG5nX3VVbFZwd9IBmgFBVV95cUxPQ3J0M3paY3lHa1F1Yzg0QTBwUmtQTlhEd2JFM25KX25YT1h4VXVaV2FUNGxtazlKaHk4OHJzUWJvMGRFNm53LVY1UllWMm9NNDZwNW1HMENoRnk3a3doNDFpMFpRT0dWUmFuZTJxUHFDY2d1cVNBWnBSVlg0blJIOUx5dk04cXdPNVVqbjFXcTAxVmpQQk1GdzdR?oc=5"
+  },
+  {
+   "id": "ef45e593b19f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” - Chosunbiz",
+   "desc": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:58",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3J0M3paY3lHa1F1Yzg0QTBwUmtQTlhEd2JFM25KX25YT1h4VXVaV2FUNGxtazlKaHk4OHJzUWJvMGRFNm53LVY1UllWMm9NNDZwNW1HMENoRnk3a3doNDFpMFpRT0dWUmFuZTJxUHFDY2d1cVNBWnBSVlg0blJIOUx5dk04cXdPNVVqbjFXcTAxVmpQQk1GdzdR0gGaAUFVX3lxTE9DcnQzelpjeUdrUXVjODRBMHBSa1BOWER3YkUzbkpfblhPWHhVdVpXYVQ0bG1rOUpoeTg4cnNRYm8wZEU2bnctVjVSWVYyb000NnA1bUcwQ2hGeTdrd2g0MWkwWlFPR1ZSYW5lMnFQcUNjZ3VxU0FacFJWWDRuUkg5THl2TThxd081VWpuMVdxMDFWalBCTUZ3N1E?oc=5"
   },
   {
    "id": "8f713bf42e46",
