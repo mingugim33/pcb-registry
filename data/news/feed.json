@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-22 12:45",
+ "updated": "2026-12-22 12:52",
  "count": 4000,
  "items": [
+  {
+   "id": "6ac857dff468",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)강원랜드 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 12:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000163"
+  },
+  {
+   "id": "6fb2023560dc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美의회, 대중 AI 반도체 수출통제법 만장일치 통과...韓 반도체 업계 긴장 - 위키리크스한국",
+   "desc": "美의회, 대중 AI 반도체 수출통제법 만장일치 통과...韓 반도체 업계 긴장 위키리크스한국",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:50",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXU1RuXzM3QW1nMTRwVHNKalBrSlJqRGFsS2pQSklEcmJzWElxZl9XelE4X3hhbXk5bEJjVkRVNVZEUy1aUll4bXowclpVbTdIS0hyQzdWUGRtdFM0d1gzY3lFaUV1bnhHZTRsRTU5c1U?oc=5"
+  },
   {
    "id": "55d1e2dc86f3",
    "cat": "IT",
@@ -42882,28 +42906,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-16 14:01",
    "url": "https://www.hankyung.com/article/2026121637157"
-  },
-  {
-   "id": "070cea378eb0",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-16 14:00",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000182"
-  },
-  {
-   "id": "ee64a53c74cc",
-   "cat": "일반",
-   "tags": [],
-   "title": "전통시장 314곳 집중 육성…백년시장엔 최대 50억 지원",
-   "desc": "정부가 전통시장 지원체계를 관광수요 유입형과 생활수요 기반형으로 이원화해 2030년까지 특성화시장 314곳을 집중 육성한다. 이 가운데 지역 대표 관광거점으로 키울 백년시장에는 최대 50억원을 투입하고 사업 성과에…",
-   "src": "전자신문",
-   "date": "2026-12-16 14:00",
-   "url": "https://www.etnews.com/20261216000277"
   }
  ]
 }
