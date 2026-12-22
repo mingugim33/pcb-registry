@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 13779,
+ "count": 13787,
  "items": [
+  {
+   "id": "4f56eaa6cd49",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK오션플랜트 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 13:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800233"
+  },
+  {
+   "id": "7a56c6da4aa7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)이랜드스포츠 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 13:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000166"
+  },
+  {
+   "id": "2be3963e0107",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 - 연합뉴스TV",
+   "desc": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 13:03",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZMkM1WF9DeS1RcG93WVh0dVZIUEpkb1FWa2NJTlE4aVgwYVVrVzQ1VXJCSTNsMFY5U1dBZ2RmNVhTZy1weXZZU1NjM1R5YjgyaDZOMDVKTnV0d0MyVG96WFdJek9PX1k?oc=5"
+  },
   {
    "id": "1d73ee960c95",
    "cat": "공시",
@@ -13,6 +49,42 @@
    "src": "DART 공시",
    "date": "2026-12-22 13:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000164"
+  },
+  {
+   "id": "e934dd368d7f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” - Chosunbiz",
+   "desc": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:58",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnY1dnJ4Tl83VXp1VldSNnRPLWhQMm00TnhDQU53bGlrOEhreUxPRXVYS2tvY1BwYWFvTHJpX2FaRzRfNjBCTWtnTzNVa1ZaS09iZFlkU29ET0tudkl2ajRjbHRBWnU5SWQ1TWtIYWV6Z0hKd3RhVGt1V25kUG5nX3VVbFZwd9IBmgFBVV95cUxPQ3J0M3paY3lHa1F1Yzg0QTBwUmtQTlhEd2JFM25KX25YT1h4VXVaV2FUNGxtazlKaHk4OHJzUWJvMGRFNm53LVY1UllWMm9NNDZwNW1HMENoRnk3a3doNDFpMFpRT0dWUmFuZTJxUHFDY2d1cVNBWnBSVlg0blJIOUx5dk04cXdPNVVqbjFXcTAxVmpQQk1GdzdR?oc=5"
+  },
+  {
+   "id": "8f713bf42e46",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中매체 \"美 수출통제법은 종이호랑이…韓 자율성 지켜야\" - 연합뉴스 한민족센터",
+   "desc": "中매체 \"美 수출통제법은 종이호랑이…韓 자율성 지켜야\" 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:57",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zb2N3UTd4UjRpcHVXTXlHMzlhYklnQVdPLVB6RFN2VVVOY3dCV3llcHVvaEE2X29wRC1uTG90cGF4dFlOWDJXYTU1NXV2bGRSZXJmc0VDNzBGSWZNZkpiMUhUbzd2ZW5ZNmsxSkNXSndXazBH?oc=5"
+  },
+  {
+   "id": "b0ccaf781706",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 - YTN",
+   "desc": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:56",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xSV9NUVVqZURJTXRwNWJIbzFLSjNQRVZ1VnVNUlBCX1hKZmY1SFl5WEFYMDNzTnlGaHpJSklTWDZyUnJDQnJXNkEtWmNhWW1QMDE1VU1hYmpNdExnd2c?oc=5"
   },
   {
    "id": "123503676b83",
@@ -37,6 +109,16 @@
    "src": "DART 공시",
    "date": "2026-12-22 12:52",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000163"
+  },
+  {
+   "id": "6380ae317bf9",
+   "cat": "국제",
+   "tags": [],
+   "title": "결혼식 올리고 '딸'까지 만든 오픈AI 에이전트",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 12:52",
+   "url": "https://www.hankyung.com/article/202612225111i"
   },
   {
    "id": "6fb2023560dc",
@@ -405,6 +487,16 @@
    "src": "디일렉",
    "date": "2026-12-22 11:28",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67210"
+  },
+  {
+   "id": "6574873ec11f",
+   "cat": "일반",
+   "tags": [],
+   "title": "셀트리온, 세계 첫 '4중 작용' 비만치료제 '출사표'…美 IND 1월 제출",
+   "desc": "셀트리온이 하나의 약물로 4개 호르몬 경로를 동시 공략하는 '4중 작용제'로 글로벌 비만치료제 경쟁에 뛰어든다. 미국 일라이릴리가 개발하고 있는 3중 작용제보다 체중 감량 효과를 높이고, 근육 손실은 줄이는 효과로…",
+   "src": "전자신문",
+   "date": "2026-12-22 11:27",
+   "url": "https://www.etnews.com/20261222000202"
   },
   {
    "id": "9f0a980fc16d",

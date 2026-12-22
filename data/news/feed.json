@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-22 13:00",
+ "updated": "2026-12-22 13:15",
  "count": 4000,
  "items": [
+  {
+   "id": "4f56eaa6cd49",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK오션플랜트 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 13:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800233"
+  },
+  {
+   "id": "7a56c6da4aa7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)이랜드스포츠 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 13:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000166"
+  },
+  {
+   "id": "2be3963e0107",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 - 연합뉴스TV",
+   "desc": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 13:03",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZMkM1WF9DeS1RcG93WVh0dVZIUEpkb1FWa2NJTlE4aVgwYVVrVzQ1VXJCSTNsMFY5U1dBZ2RmNVhTZy1weXZZU1NjM1R5YjgyaDZOMDVKTnV0d0MyVG96WFdJek9PX1k?oc=5"
+  },
   {
    "id": "1d73ee960c95",
    "cat": "공시",
@@ -13,6 +49,42 @@
    "src": "DART 공시",
    "date": "2026-12-22 13:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000164"
+  },
+  {
+   "id": "e934dd368d7f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” - Chosunbiz",
+   "desc": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:58",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnY1dnJ4Tl83VXp1VldSNnRPLWhQMm00TnhDQU53bGlrOEhreUxPRXVYS2tvY1BwYWFvTHJpX2FaRzRfNjBCTWtnTzNVa1ZaS09iZFlkU29ET0tudkl2ajRjbHRBWnU5SWQ1TWtIYWV6Z0hKd3RhVGt1V25kUG5nX3VVbFZwd9IBmgFBVV95cUxPQ3J0M3paY3lHa1F1Yzg0QTBwUmtQTlhEd2JFM25KX25YT1h4VXVaV2FUNGxtazlKaHk4OHJzUWJvMGRFNm53LVY1UllWMm9NNDZwNW1HMENoRnk3a3doNDFpMFpRT0dWUmFuZTJxUHFDY2d1cVNBWnBSVlg0blJIOUx5dk04cXdPNVVqbjFXcTAxVmpQQk1GdzdR?oc=5"
+  },
+  {
+   "id": "8f713bf42e46",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中매체 \"美 수출통제법은 종이호랑이…韓 자율성 지켜야\" - 연합뉴스 한민족센터",
+   "desc": "中매체 \"美 수출통제법은 종이호랑이…韓 자율성 지켜야\" 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:57",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zb2N3UTd4UjRpcHVXTXlHMzlhYklnQVdPLVB6RFN2VVVOY3dCV3llcHVvaEE2X29wRC1uTG90cGF4dFlOWDJXYTU1NXV2bGRSZXJmc0VDNzBGSWZNZkpiMUhUbzd2ZW5ZNmsxSkNXSndXazBH?oc=5"
+  },
+  {
+   "id": "b0ccaf781706",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 - YTN",
+   "desc": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:56",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xSV9NUVVqZURJTXRwNWJIbzFLSjNQRVZ1VnVNUlBCX1hKZmY1SFl5WEFYMDNzTnlGaHpJSklTWDZyUnJDQnJXNkEtWmNhWW1QMDE1VU1hYmpNdExnd2c?oc=5"
   },
   {
    "id": "123503676b83",
@@ -37,6 +109,16 @@
    "src": "DART 공시",
    "date": "2026-12-22 12:52",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000163"
+  },
+  {
+   "id": "6380ae317bf9",
+   "cat": "국제",
+   "tags": [],
+   "title": "결혼식 올리고 '딸'까지 만든 오픈AI 에이전트",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 12:52",
+   "url": "https://www.hankyung.com/article/202612225111i"
   },
   {
    "id": "6fb2023560dc",
@@ -405,6 +487,16 @@
    "src": "디일렉",
    "date": "2026-12-22 11:28",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67210"
+  },
+  {
+   "id": "6574873ec11f",
+   "cat": "일반",
+   "tags": [],
+   "title": "셀트리온, 세계 첫 '4중 작용' 비만치료제 '출사표'…美 IND 1월 제출",
+   "desc": "셀트리온이 하나의 약물로 4개 호르몬 경로를 동시 공략하는 '4중 작용제'로 글로벌 비만치료제 경쟁에 뛰어든다. 미국 일라이릴리가 개발하고 있는 3중 작용제보다 체중 감량 효과를 높이고, 근육 손실은 줄이는 효과로…",
+   "src": "전자신문",
+   "date": "2026-12-22 11:27",
+   "url": "https://www.etnews.com/20261222000202"
   },
   {
    "id": "9f0a980fc16d",
@@ -42830,88 +42922,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-16 14:19",
    "url": "https://www.hankyung.com/article/202612163758i"
-  },
-  {
-   "id": "bef94e57c10b",
-   "cat": "경제",
-   "tags": [],
-   "title": "'연봉 0%' 초강수…삼성전자 임원 600명 결국 결단 내렸다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-16 14:18",
-   "url": "https://www.hankyung.com/article/202612163608g"
-  },
-  {
-   "id": "fbfc1ffb60b3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)케이스퀘어부산장림데이터센터피에프브이 - 유상증자결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-16 14:17",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261216000211"
-  },
-  {
-   "id": "f52f0b8b8fd8",
-   "cat": "일반",
-   "tags": [],
-   "title": "네이버 AI 에이전트 '버드' 출격…친구와 약속 잡고 결제·예약까지",
-   "desc": "네이버가 개인형 인공지능(AI) 에이전트 '버드(Bird)'를 띄웠다. 국내 에이전트 시장에 먼저 출사표를 낸 피클과 오픈AI '닷츠', 메타 '뮤즈' 등에 도전장을 냈다. 검색·쇼핑·지도·예약 등 자사 서비스 생태…",
-   "src": "전자신문",
-   "date": "2026-12-16 14:17",
-   "url": "https://www.etnews.com/20261216000294"
-  },
-  {
-   "id": "67812650f642",
-   "cat": "일반",
-   "tags": [],
-   "title": "AI에 뚫린 은행권, AI로 막는다…보안점검 'AI 전환' 가속",
-   "desc": "인공지능(AI)에 뚫린 은행들이 AI로 방어선을 재구축한다. 사람이 1년에 한두 번 하던 보안 점검을 AI가 상시로 맡아 대응 역량을 극대화하려는 포석이다. 16일 금융권에 따르면 우리은행은 외부 클라우드 기반 AI…",
-   "src": "전자신문",
-   "date": "2026-12-16 14:16",
-   "url": "https://www.etnews.com/20261216000293"
-  },
-  {
-   "id": "69d42a5beb83",
-   "cat": "IT",
-   "tags": [],
-   "title": "시몬스 임직원, 이천 취약계층에 연탄 1000장 전달",
-   "desc": "[지디넷코리아]시몬스 임직원들이 본사가 있는 경기 이천의 난방 취약계층을 찾아 연탄과 먹거리를 전달했다.시몬스는 임직원 자원봉사단 ‘쉼표 프로젝트’가 지난 15일 이천시 백사면에서 연탄 나눔 활동을 진행했다고 16일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-16 14:13",
-   "url": "https://zdnet.co.kr/view/?no=20261216135946"
-  },
-  {
-   "id": "0b7c070a3e2f",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"주민들 심각한 불안과 공포\"…청담 아파트 배달 갈등 격화",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-16 14:11",
-   "url": "https://www.hankyung.com/article/2026121637297"
-  },
-  {
-   "id": "64a021835b23",
-   "cat": "IT",
-   "tags": [],
-   "title": "티오리 \"패치 공개 7일 전부터 공격 시작\"…AI 해킹 대비책 제안",
-   "desc": "[지디넷코리아]해킹에 인공지능(AI)을 활용하면서 공격 시점이 빨라지고 있다. 보안 패치가 공개되기 평균 7일 전부터 공격이 시작된다. 인증을 거치지 않고도 아무 숫자나 넣으면 개인정보가 출력괴는 웹페이지가 유출 통…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-16 14:10",
-   "url": "https://zdnet.co.kr/view/?no=20261216141047"
-  },
-  {
-   "id": "f99e050d4590",
-   "cat": "IT",
-   "tags": [],
-   "title": "허난성, 산업 혁신과 개방형 발전에 박차",
-   "desc": "[지디넷코리아]베이징2026년 12월 16일 /PRNewswire/ -- 차이나데일리(China Daily) 보도: At the north square of the Yingtianmen site at the Sui-…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-16 14:10",
-   "url": "https://zdnet.co.kr/view/?no=20261216141024"
   }
  ]
 }
