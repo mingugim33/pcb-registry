@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-22 21:30",
+ "updated": "2026-12-22 21:45",
  "count": 4000,
  "items": [
+  {
+   "id": "a0aa96050cd7",
+   "cat": "업무",
+   "tags": [],
+   "title": "힘스, 삼성D에 포토마스크 검사기 공급…100억원 수주",
+   "desc": "힘스가 삼성디스플레이로부터 대형 포토마스크 검사장비를 수주했다. 지난달 기술평가를 통과한 지 한 달여 만이다. 일본 레이저텍이 독점해온 대형 디스플레이용 포토마스크 검사장비 시장에 국내 업체가 진입하게 됐다.힘스는…",
+   "src": "디일렉",
+   "date": "2026-12-22 21:39",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67260"
+  },
+  {
+   "id": "9db4562ce2bd",
+   "cat": "업무",
+   "tags": [],
+   "title": "인텔, 中서 AI GPU 200만개 구매 약정 확보... 엔비디아 대체재로 부상",
+   "desc": "인텔이 중국에서 최대 220억달러 규모의 인공지능(AI) 반도체 구매 약정을 확보했다. 엔비디아가 중국 수출용 AI 반도체 공급을 중단한 가운데 인텔이 대체 공급사로 부상한 것으로 풀이된다.22일 로이터통신에 따르면…",
+   "src": "디일렉",
+   "date": "2026-12-22 21:37",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67262"
+  },
+  {
+   "id": "cc4e8e806522",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 하원 331대 0, 중국 AI칩 봉쇄…한국 HBM 장비까지 규제권 - OBC 뉴스",
+   "desc": "美 하원 331대 0, 중국 AI칩 봉쇄…한국 HBM 장비까지 규제권 OBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 21:35",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zTUItZnU5Q1dxem1lcmw1eFZwRVhvVXNyYjhSUDBqSTJxVWMtS2RObFdXV0wyeVlUb3Q3Qmg5QmtwYldsUS1FRm9NMkpidnZjcURaN0NxM1dlSEhoQW9ZSWRzZWwtTmZGVkE?oc=5"
+  },
+  {
+   "id": "a13ed07a844b",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "루켄테크놀러지스, 기준주가 대비 48.3% 할증해 50억원 투자 유치",
+   "desc": "루켄테크놀러지스가 SV인베스트먼트로부터 50억원 규모의 투자를 유치한다. 기준 주가 대비 48.3% 할증한 가격에 신주를 발행한다. 일부 원소재 공급 부족에 대응하기 위한 운영자금 확보 목적이다.루켄테크놀러지스는 2…",
+   "src": "디일렉",
+   "date": "2026-12-22 21:34",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67274"
+  },
+  {
+   "id": "7c8c937a1779",
+   "cat": "업무",
+   "tags": [],
+   "title": "인피니언, 日레조낙과 8인치 SiC 에피택셜 웨이퍼 LTA 체결",
+   "desc": "독일 전력반도체 업체 인피니언이 일본 레조낙과 8인치 실리콘카바이드(SiC) 에피택셜 웨이퍼 장기공급계약(LTA)을 체결했다. 인공지능(AI) 데이터센터용 전력반도체 수요가 확대되면서 8인치 SiC 생산공정 전환을…",
+   "src": "디일렉",
+   "date": "2026-12-22 21:33",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67267"
+  },
+  {
+   "id": "d779c9161b87",
+   "cat": "업무",
+   "tags": [],
+   "title": "日도레이, 대만에 반도체용 폴리이미드 생산거점 구축",
+   "desc": "일본 도레이가 현지 반도체 소재업체와 합작법인을 설립해 대만에 반도체용 폴리이미드(PI) 소재 생산거점을 구축한다.도레이는 21일 대만 어드밴스드이켐머티리얼즈(AEMC)와 합작법인 도레이 AEMC를 설립한다고 밝혔다…",
+   "src": "디일렉",
+   "date": "2026-12-22 21:32",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67277"
+  },
+  {
+   "id": "02ee41a29671",
+   "cat": "업무",
+   "tags": [],
+   "title": "류재철 \"제조 경험, 피지컬 AI 상용화 앞당길 것\"",
+   "desc": "류재철 LG전자 사장이 수십 년간 축적한 제조 현장 경험을 피지컬 인공지능(AI) 시대의 경쟁력으로 꼽았다. 빅테크의 AI 기술에 제조기업이 보유한 현장 데이터를 접목해 로봇 상용화를 앞당기겠다는 것이다.류 사장은…",
+   "src": "디일렉",
+   "date": "2026-12-22 21:32",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67282"
+  },
+  {
+   "id": "c2e0d0d9bf8a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "산업부, 美 반도체 수출통제 강화에 업계와 대응방안 점검 - 매일일보",
+   "desc": "산업부, 美 반도체 수출통제 강화에 업계와 대응방안 점검 매일일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 21:25",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mYnlDcDNnaG43cnFXcE02QjdHZUVHSnB3dUtHbmNubjdIRVI5QTczUGVUVExXeWcyNDc2QlU1LTUzQ0tReGlxcXZjY183aUpSR21wWVF4MVFkeVlCZmhLY3pRQzc?oc=5"
+  },
   {
    "id": "478ab7c4baf7",
    "cat": "업무",
@@ -43092,96 +43176,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 09:59",
    "url": "https://zdnet.co.kr/view/?no=20261217095740"
-  },
-  {
-   "id": "75f2ddb993c7",
-   "cat": "IT",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "롯데홈쇼핑, 올해 인기 상품 할인 판매",
-   "desc": "[지디넷코리아]롯데홈쇼핑에서 올해 가장 많은 주문액을 기록한 가전 브랜드는 로보락으로 나타났다. 패션에서는 조르쥬레쉬와 바이브리짓, LBL 등 단독 브랜드가 강세를 보였다. 롯데홈쇼핑은 올해 판매 실적이 우수했던 브…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:58",
-   "url": "https://zdnet.co.kr/view/?no=20261217095325"
-  },
-  {
-   "id": "76de3b125a1a",
-   "cat": "사회",
-   "tags": [],
-   "title": "태국인 트랜스젠더 41명 불법 고용…성매매업소 9곳 운영한 업주 구속 송치",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 09:58",
-   "url": "https://www.hankyung.com/article/202612175621i"
-  },
-  {
-   "id": "52a984edac3c",
-   "cat": "업무",
-   "tags": [],
-   "title": "'엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-17 09:58",
-   "url": "https://www.hankyung.com/article/202612175565i"
-  },
-  {
-   "id": "53c3f370c019",
-   "cat": "업무",
-   "tags": [],
-   "title": "테크타카, 챗GPT·클로드 연동…대화만으로 물류 업무 처리",
-   "desc": "[지디넷코리아]인공지능(AI) 기반 물류 플랫폼 아르고 운영사 테크타카가 생성형 AI를 활용해 판매자의 물류 업무를 간소화한다.테크타카는 오픈AI의 챗GPT와 앤트로픽의 클로드에 아르고 서비스 연동을 완료했다고 17…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:56",
-   "url": "https://zdnet.co.kr/view/?no=20261217095137"
-  },
-  {
-   "id": "b55f07473ab9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)티이엠씨 - 주요사항보고서(자기주식취득신탁계약해지결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-17 09:56",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000041"
-  },
-  {
-   "id": "459ac5226f0c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관, 美 러트닉과 대미투자 이행 점검…“기존 관세합의 존중해야” - 아시아투데이",
-   "desc": "김정관, 美 러트닉과 대미투자 이행 점검…“기존 관세합의 존중해야” 아시아투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:53",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WV2hmanFsTUxIU0ZvMl9LaWNZRnFPbjdTQkhwcmtOQ0xjRDdld3M0blRPWU53NHFGb20xNFVGTDA1T3BWQ25HWVZiSTU4VzJ3TFF2VDJwZHY5WFlCUm5weHV2WnZIcG9zNkJxdjV3?oc=5"
-  },
-  {
-   "id": "eab4e24de82e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관 산업부 장관, 美 러트닉에 “한미 관세 합의 수준 지켜야” - Chosunbiz",
-   "desc": "김정관 산업부 장관, 美 러트닉에 “한미 관세 합의 수준 지켜야” Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:52",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDgxaEZOMVJHcGhZYm9INUY2c21odDJ2QjVNNmJqaWhjcGlGSjRSeTk5SWZIZFRfN0Fjd3RlX3ltQ3U0aXFDaU05TFRMc3FrQzk0OHluLWhYZTkxaVJfcGx1NDVFSGl4NDBVZmk3MTMyS1ZNTUFGM09uQ0pTbTR3THBRVTAtQdIBmgFBVV95cUxQb0FVSWNiaFhodUtnUmZzaGpOcjlBcmhBQ0dJRHIwd2JXZXNDYlVPMHE3NDlCVWdrRlU4a0pMaTFJQ2NOanZaSU5kbklHNXZMRjluaTRKRkMzUWNtdkRtcERpSS00ZC1DTGlnUW1SMlEtSm9GZ2xQVnZXMTA3dm92M2ZnNE9ZeTRLZm11UWZxVkpmNzRydmg4Vkl3?oc=5"
-  },
-  {
-   "id": "03cd363e5e1c",
-   "cat": "증권",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "한국투자증권, ELW 236종목 신규 상장",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-17 09:52",
-   "url": "https://www.hankyung.com/article/2026121755896"
   }
  ]
 }
