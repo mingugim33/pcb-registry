@@ -1,7 +1,61 @@
 {
  "month": "2026-12",
- "count": 14367,
+ "count": 14377,
  "items": [
+  {
+   "id": "a83227c010e8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디티에스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 19:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900959"
+  },
+  {
+   "id": "04e59a667144",
+   "cat": "연예",
+   "tags": [],
+   "title": "'고독한 미식가' 그 목소리…日 성우 노다 게이이치 별세",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-22 19:23",
+   "url": "https://www.hankyung.com/article/2026122263617"
+  },
+  {
+   "id": "9cd187fcff15",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] 사라졌던 실시간 검색어, 왜 다시 올까요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 한동안 사라졌던 실시간 검색어가 다시 돌아오고 있다는 소식, 들으셨나요? 실검은 지금 화제인 것을 순서대로 보여주는 인기 순위표인데요. 2020년부터 2021년 사이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 19:18",
+   "url": "https://zdnet.co.kr/view/?no=20261222093858"
+  },
+  {
+   "id": "3fc468209c36",
+   "cat": "IT",
+   "tags": [],
+   "title": "류재철 LG전자 사장 \"피지컬 AI, 실제 현장서 작동해야\"",
+   "desc": "[지디넷코리아]류재철 LG전자 사장이 21일(현지시간) 미국 매체 포브스의 포브스 테크놀로지 카운슬 기고에서 \"피지컬 인공지능(AI) 성공은 실제 고객 문제를 얼마나 안정적으로 해결하느냐에 달려 있다\"고 밝혔다. L…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 19:15",
+   "url": "https://zdnet.co.kr/view/?no=20261222191323"
+  },
+  {
+   "id": "a86472f3ab5c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향? - KBS 뉴스",
+   "desc": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향? KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 19:14",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FOEE4R08zLVlPaHVvWl9UU0FMVDV1SC1rQU5PMDAwUFdsZW5iZWNjOVQ4ZVZTREJ2aEYtblUxVW00VUtEUU1yVENUM2xEUlNtV19HSENyYWVtRWs?oc=5"
+  },
   {
    "id": "4f5d1e1b7955",
    "cat": "공시",
@@ -23,6 +77,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 19:00",
    "url": "https://zdnet.co.kr/view/?no=20261222182548"
+  },
+  {
+   "id": "e8d5227c4829",
+   "cat": "IT",
+   "tags": [
+    "공시"
+   ],
+   "title": "에코프로비엠, 포항 양극재 공장 증설 2년 더 연기",
+   "desc": "[지디넷코리아]에코프로비엠이 경북 포항 양극재 공장 증설 계획을 2년 더 연기했다.에코프로비엠은 22일 포항 제4캠퍼스 양극재 9공장 신증설 투자 기간을 오는 31일에서 2028년 12월31일로 정정 공시했다.전방시…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 19:00",
+   "url": "https://zdnet.co.kr/view/?no=20261222182806"
   },
   {
    "id": "2588d9e9c336",
@@ -127,6 +193,36 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 18:22",
    "url": "https://www.hankyung.com/article/2026122261631"
+  },
+  {
+   "id": "4a8605389815",
+   "cat": "IT",
+   "tags": [],
+   "title": "SK바이오팜, 방사성 항암제 첫 임상 투약",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:21",
+   "url": "https://www.hankyung.com/article/2026122261641"
+  },
+  {
+   "id": "4845e5b41268",
+   "cat": "IT",
+   "tags": [],
+   "title": "메타바이오 소액주주 '경영권 캐스팅보트' 쥐나",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:21",
+   "url": "https://www.hankyung.com/article/2026122261621"
+  },
+  {
+   "id": "489742c14905",
+   "cat": "IT",
+   "tags": [],
+   "title": "셀트리온, 4중 작용 비만약 내달 美 FDA에 임상 신청",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:20",
+   "url": "https://www.hankyung.com/article/2026122261581"
   },
   {
    "id": "0e6a74ebaee7",
@@ -1073,6 +1169,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 17:41",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uLU5KZHI1SkhldGJMTlRlc29iUl9QSFdlWkhhYkV1dk9IRVFDR3IxRHYtM1pYY1pyWGlpQXFsUHRyQkZNU25ZVGR1c3VDalE4ZzBxRUlxZ1pzemlaYTc4?oc=5"
+  },
+  {
+   "id": "2cf2e608c514",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 또다시 대중 반도체 수출 통제…K반도체 영향은 - MTN 머니투데이방송",
+   "desc": "미국, 또다시 대중 반도체 수출 통제…K반도체 영향은 MTN 머니투데이방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:41",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tcTRCMmRyd3pMOFhUV0w0Y2FVdmRmSThSMWFiQU9fTkhqblFiY2lvZThOSjBzc3k4REwyd082bGlIZ0pHUnhUVC1TTXpRWnl4Z1BSVXk3dUNEbzMy?oc=5"
   },
   {
    "id": "4d0e602226b2",

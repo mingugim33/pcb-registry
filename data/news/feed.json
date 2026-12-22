@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-22 19:15",
+ "updated": "2026-12-22 19:30",
  "count": 4000,
  "items": [
+  {
+   "id": "a83227c010e8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디티에스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 19:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900959"
+  },
+  {
+   "id": "04e59a667144",
+   "cat": "연예",
+   "tags": [],
+   "title": "'고독한 미식가' 그 목소리…日 성우 노다 게이이치 별세",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-22 19:23",
+   "url": "https://www.hankyung.com/article/2026122263617"
+  },
+  {
+   "id": "9cd187fcff15",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] 사라졌던 실시간 검색어, 왜 다시 올까요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 한동안 사라졌던 실시간 검색어가 다시 돌아오고 있다는 소식, 들으셨나요? 실검은 지금 화제인 것을 순서대로 보여주는 인기 순위표인데요. 2020년부터 2021년 사이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 19:18",
+   "url": "https://zdnet.co.kr/view/?no=20261222093858"
+  },
+  {
+   "id": "3fc468209c36",
+   "cat": "IT",
+   "tags": [],
+   "title": "류재철 LG전자 사장 \"피지컬 AI, 실제 현장서 작동해야\"",
+   "desc": "[지디넷코리아]류재철 LG전자 사장이 21일(현지시간) 미국 매체 포브스의 포브스 테크놀로지 카운슬 기고에서 \"피지컬 인공지능(AI) 성공은 실제 고객 문제를 얼마나 안정적으로 해결하느냐에 달려 있다\"고 밝혔다. L…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 19:15",
+   "url": "https://zdnet.co.kr/view/?no=20261222191323"
+  },
+  {
+   "id": "a86472f3ab5c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향? - KBS 뉴스",
+   "desc": "미 의회, 대중국 ‘수출 통제 강화법’ 통과…한국 기업 수출 영향? KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 19:14",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FOEE4R08zLVlPaHVvWl9UU0FMVDV1SC1rQU5PMDAwUFdsZW5iZWNjOVQ4ZVZTREJ2aEYtblUxVW00VUtEUU1yVENUM2xEUlNtV19HSENyYWVtRWs?oc=5"
+  },
   {
    "id": "4f5d1e1b7955",
    "cat": "공시",
@@ -23,6 +77,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 19:00",
    "url": "https://zdnet.co.kr/view/?no=20261222182548"
+  },
+  {
+   "id": "e8d5227c4829",
+   "cat": "IT",
+   "tags": [
+    "공시"
+   ],
+   "title": "에코프로비엠, 포항 양극재 공장 증설 2년 더 연기",
+   "desc": "[지디넷코리아]에코프로비엠이 경북 포항 양극재 공장 증설 계획을 2년 더 연기했다.에코프로비엠은 22일 포항 제4캠퍼스 양극재 9공장 신증설 투자 기간을 오는 31일에서 2028년 12월31일로 정정 공시했다.전방시…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-22 19:00",
+   "url": "https://zdnet.co.kr/view/?no=20261222182806"
   },
   {
    "id": "2588d9e9c336",
@@ -127,6 +193,36 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 18:22",
    "url": "https://www.hankyung.com/article/2026122261631"
+  },
+  {
+   "id": "4a8605389815",
+   "cat": "IT",
+   "tags": [],
+   "title": "SK바이오팜, 방사성 항암제 첫 임상 투약",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:21",
+   "url": "https://www.hankyung.com/article/2026122261641"
+  },
+  {
+   "id": "4845e5b41268",
+   "cat": "IT",
+   "tags": [],
+   "title": "메타바이오 소액주주 '경영권 캐스팅보트' 쥐나",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:21",
+   "url": "https://www.hankyung.com/article/2026122261621"
+  },
+  {
+   "id": "489742c14905",
+   "cat": "IT",
+   "tags": [],
+   "title": "셀트리온, 4중 작용 비만약 내달 美 FDA에 임상 신청",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 18:20",
+   "url": "https://www.hankyung.com/article/2026122261581"
   },
   {
    "id": "0e6a74ebaee7",
@@ -820,7 +916,7 @@
    "id": "e9a259d26d9e",
    "cat": "경제",
    "tags": [],
-   "title": "[단독] BYD에 밀린 기아의 '대반격'…브라질 첫 공장 승부수",
+   "title": "[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-22 17:49",
@@ -1073,6 +1169,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 17:41",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uLU5KZHI1SkhldGJMTlRlc29iUl9QSFdlWkhhYkV1dk9IRVFDR3IxRHYtM1pYY1pyWGlpQXFsUHRyQkZNU25ZVGR1c3VDalE4ZzBxRUlxZ1pzemlaYTc4?oc=5"
+  },
+  {
+   "id": "2cf2e608c514",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 또다시 대중 반도체 수출 통제…K반도체 영향은 - MTN 머니투데이방송",
+   "desc": "미국, 또다시 대중 반도체 수출 통제…K반도체 영향은 MTN 머니투데이방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:41",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tcTRCMmRyd3pMOFhUV0w0Y2FVdmRmSThSMWFiQU9fTkhqblFiY2lvZThOSjBzc3k4REwyd082bGlIZ0pHUnhUVC1TTXpRWnl4Z1BSVXk3dUNEbzMy?oc=5"
   },
   {
    "id": "4d0e602226b2",
@@ -1524,7 +1632,7 @@
    "id": "774ab213cbd6",
    "cat": "IT",
    "tags": [],
-   "title": "\"빨래 개던 로봇, 이젠 세탁기 공장서 제조 훈련 받아\"",
+   "title": "빨래 개던 LG로봇의 '깜짝' 근황…미국 공장에 '출근'한다",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-22 17:30",
@@ -43076,112 +43184,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-17 09:24",
    "url": "https://www.hankyung.com/article/202612175379i"
-  },
-  {
-   "id": "21c79bc0d622",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "러트닉 만난 김정관, 15% 관세 유지 강조…대미투자 후속 협의 - 서울경제",
-   "desc": "러트닉 만난 김정관, 15% 관세 유지 강조…대미투자 후속 협의 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:24",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80emk4bUtoV3ZpWUwyY1hteW9pZ1FkWEhNYW44R2tscThfMUxSS3VHd2k2eXZUSENyTktGWnpBZWZHMVlFejN5WGhqWXJnb3U5Ymdz0gFTQVVfeXFMTzR6aThtS2hXdmlZTDJjWG15b2lnUWRYSE1hbjhHa2xxOF8xTFJLdUd3aTZ5dlRIQ3JOS0ZaekFlZkcxWUV6M3lYaGpZcmdvdTliZ3M?oc=5"
-  },
-  {
-   "id": "938a63d02e2f",
-   "cat": "경제",
-   "tags": [],
-   "title": "[단독] 테스, '대당 30억원대' 신형 건식 세정장비 공급",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-17 09:22",
-   "url": "https://www.hankyung.com/article/202612175442i"
-  },
-  {
-   "id": "95fbe2963103",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "삼성·하이닉스만 있는 게 아니다…7% 급등한 '이 종목'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-17 09:22",
-   "url": "https://www.hankyung.com/article/2026121754416"
-  },
-  {
-   "id": "26b42c060072",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼전닉스 주가 동시에 뛰었다…미국서 터진 '뜻밖의 호재'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-17 09:22",
-   "url": "https://www.hankyung.com/article/2026121754366"
-  },
-  {
-   "id": "3ab77bb4a53b",
-   "cat": "IT",
-   "tags": [],
-   "title": "한화에어로 \"스페이스X 키운 건 NASA…정부가 고객 돼줘야\"",
-   "desc": "[지디넷코리아]해외 위성기업들이 한국형 발사체 누리호를 활용한 위성 발사에 관심을 보인 것으로 나타났다. 국내 우주기업 글로벌 시장 진출을 위해 정부가 장기 구매계약을 통해 안정적인 초기 수요를 확보해줘야 한다는 제…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:20",
-   "url": "https://zdnet.co.kr/view/?no=20261217092030"
-  },
-  {
-   "id": "965d39648ed7",
-   "cat": "국제",
-   "tags": [],
-   "title": "[밤사이 해외뉴스 영상] '트럼프 쇼'로 전락한 G20 정상회의…美 우회하는 세계 정상들",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-17 09:20",
-   "url": "https://www.hankyung.com/article/202612175351i"
-  },
-  {
-   "id": "a910b418a750",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "내년 글로벌 스마트폰 출하량 10억대 붕괴 전망…“매출 기준 시장 규모는 ↑”",
-   "desc": "내년 글로벌 스마트폰 출하량이 2013년 이후 처음으로 10억대 밑으로 떨어질 것이라는 전망이 나왔다. 메모리 등 주요 부품 원가 상승으로 기기 가격이 급등하면서 보급형 시장이 위축되는 반면, 평균 판매 가격(ASP…",
-   "src": "전자신문",
-   "date": "2026-12-17 09:18",
-   "url": "https://www.etnews.com/20261217000053"
-  },
-  {
-   "id": "be61c48b49cf",
-   "cat": "업무",
-   "tags": [],
-   "title": "美 재무장관 “수출 금지한 AI 반도체, 언젠가 中에 판매” - Chosunbiz",
-   "desc": "美 재무장관 “수출 금지한 AI 반도체, 언젠가 中에 판매” Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 09:11",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRm9NLUdqeURNQlZTMlBRT1dDMkdnOGc5SG1XUWdFWkdCUTllT0Y1cmE4bS15eGtkY2ZsTFVEaDhJZW5PVF9xejVxZGlYdUMwRmhQbllDLWM1RzN1aTB6VEpvYXRzcXNwMzdVNjZaZzNtOWdkalZLTXVQSURFby1nQkJBVVk1dV9KeTFhSUx4LXFZdDlpRHZIXzE0a0lNd9IBsgFBVV95cUxPMmFWeDRNbEctZlhjYXBBbVVpWHNYYlRlS1BSMjhJTDFGRmhwdmVKbVE1TUJTeXVZQzk0eENBN3ozSUxFalV4SmJOTjd3VHhJa2tGM2hqclYzSEpqbzVLYXpZODBmUi15SnlBTHBqZklleWI1RFdRQlY5YTlSeUx6YTAyTHRIRk5ZMFJxQ25fVG9QdTc1VU9lT09KMkVCU0Y2cExHNWF1QnFXUUMxdE1vSlRB?oc=5"
-  },
-  {
-   "id": "e1370677ef0f",
-   "cat": "증권",
-   "tags": [],
-   "title": "코스피, 2%대 상승해 5100선…SK하이닉스 4%↑",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-17 09:11",
-   "url": "https://www.hankyung.com/article/2026121754046"
-  },
-  {
-   "id": "fb5ed704a7e8",
-   "cat": "IT",
-   "tags": [],
-   "title": "한국후지필름BI, 신입사원과 함께 만든 어린이 점자책 전달",
-   "desc": "[지디넷코리아] 신입사원 약 30명 참여… 서울특별시 시각장애인연합회 동작지회에 어린이 점자책 기부 점자 동화책 제작 봉사활동 통해 시각장애 아동의 독서 접근성 향상 및 점자 학습 지원 연탄 나눔부터 청계천 환경 정…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:10",
-   "url": "https://zdnet.co.kr/view/?no=20261217091004"
   }
  ]
 }
