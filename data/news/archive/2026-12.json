@@ -1,7 +1,217 @@
 {
  "month": "2026-12",
- "count": 13817,
+ "count": 13842,
  "items": [
+  {
+   "id": "bef200778e17",
+   "cat": "업무",
+   "tags": [],
+   "title": "블루캡캔, 각형 배터리 부품 양산 로드맵 공개",
+   "desc": "국내 배터리 부품 전문기업 블루캡캔이 각형 배터리 외장부품 양산을 추진한다. 전기차와 에너지저장장치(ESS)용 각형 배터리 수요 증가와 글로벌 배터리 공급망의 탈중국화에 대응하기 위해 생산시설을 확대한다.블루캡캔은…",
+   "src": "디일렉",
+   "date": "2026-12-22 14:12",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67217"
+  },
+  {
+   "id": "55716ac42b9e",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "인포시즈 \"2028년 상장 목표\"…주관사로 미래에셋증권 선정",
+   "desc": "온톨로지 기반 엔터프라이즈 인공지능(AI) 기업 인포시즈가 상장 주관사로 미래에셋증권을 선정하고, 기업공개(IPO) 준비에 착수했다. 상장 목표 시점은 2028년이다.인포시즈는 올해 4월 IMM인베스트먼트, 한국투자…",
+   "src": "디일렉",
+   "date": "2026-12-22 14:07",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67225"
+  },
+  {
+   "id": "58ddb90c098b",
+   "cat": "업무",
+   "tags": [],
+   "title": "'모두의 AI', '모두의 외면' 되나…KT, 일주일 새 90위권 밖",
+   "desc": "'모두의 AI'가 출시 일주일 만에 이용자가 크게 줄었다. SK텔레콤과 KT가 출시한 서비스는 앱마켓 인기 순위에서 하루 늦게 출시한 네이버의 '버드'에도 밀렸다. 22일 앱 분석사이트 모바일인덱스에 따르면 지난 1…",
+   "src": "디일렉",
+   "date": "2026-12-22 14:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67211"
+  },
+  {
+   "id": "a023aa551d19",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)태성 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900300"
+  },
+  {
+   "id": "2847c63064ba",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하나기술 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900261"
+  },
+  {
+   "id": "af63e5769e15",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)씽크풀 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000257"
+  },
+  {
+   "id": "fa9cda243947",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하나기술 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900259"
+  },
+  {
+   "id": "4d6ad4b48154",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제이엘케이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900314"
+  },
+  {
+   "id": "fcfc158adda1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)CS - [첨부정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-22 14:03",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000204"
+  },
+  {
+   "id": "45613d975b5e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 의회, AI 칩 수출통제 패키지 331대 0 통과…네덜란드·EU·중국은 반발 - 위키트리",
+   "desc": "미국 의회, AI 칩 수출통제 패키지 331대 0 통과…네덜란드·EU·중국은 반발 위키트리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:01",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CYjZZR0dhYUtMXy1LSVR4UmdsdzJnWmVzS1hucWR0RDFZR2N1b1c2am1UTVpKOFhwbG5NNUd6dm1mSG1kZlFQMjFNcmxXWkNGb1d4Z09B?oc=5"
+  },
+  {
+   "id": "046d8a1d5de6",
+   "cat": "일반",
+   "tags": [],
+   "title": "[경남 이노베이션 아카데미] 제조산업 현장이 요구하는 피지컬 AI 인재 양성 거점으로",
+   "desc": "과학기술정보통신부와 정보통신기획평가원(IITP)의 지원으로 경상남도와 경남테크노파크가 12월 10일 경남 창원시 경남대학교 제5공학관에 정식으로 문을 연 '경남이노베이션아카데미'는 제조 강국 대한민국의 피지컬 AI…",
+   "src": "전자신문",
+   "date": "2026-12-22 14:00",
+   "url": "https://www.etnews.com/20261222000153"
+  },
+  {
+   "id": "1b18ebf72e04",
+   "cat": "일반",
+   "tags": [],
+   "title": "[경남 이노베이션 아카데미] 미래산업 특화 AI 융합인재 양성 모델, 수도권 넘어 전국 확산",
+   "desc": "대한민국 대표 실전형 인공지능(AI)·소프트웨어(SW) 인재 양성 플랫폼인 이노베이션아카데미의 '코디세이'가 올해 수도권을 넘어 전국으로 본격 확산하고 있다. 과학기술정보통신부와 정보통신기획평가원(IITP)은 이노베…",
+   "src": "전자신문",
+   "date": "2026-12-22 14:00",
+   "url": "https://www.etnews.com/20261222000149"
+  },
+  {
+   "id": "78f6bf722428",
+   "cat": "일반",
+   "tags": [],
+   "title": "현대해상, 이석현·정경선 사장 승진 배경은…본업·건전성 '두 마리 토끼'",
+   "desc": "현대해상이 보험 본업 수익성과 자본건전성을 동시에 개선한 것으로 나타났다. 최근 나란히 사장 승진이 결정된 이석현 대표 보험 현장 전문성과 정경선 최고지속가능책임자(CSO) 리스크관리 시너지가 체질개선에 주효했다는…",
+   "src": "전자신문",
+   "date": "2026-12-22 14:00",
+   "url": "https://www.etnews.com/20261222000131"
+  },
+  {
+   "id": "c47f857b600f",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI공간정보로 생태 탐방로 찾고 전시 해설 듣는다",
+   "desc": "'을숙도 생태공원은 탐방객에게 다음 지점으로 갈 방향을 증강현실(AR) 콘텐츠로 안내한다. 낙동강하구에코센터 휴머노이드는 관람객의 위치와 현재 시간에 맞춰 생태 환경을 해설한다.' 두 서비스는 내용은 다르지만 적용…",
+   "src": "전자신문",
+   "date": "2026-12-22 14:00",
+   "url": "https://www.etnews.com/20261222000120"
+  },
+  {
+   "id": "2b578e421451",
+   "cat": "일반",
+   "tags": [],
+   "title": "[인터뷰]오영국 핵융합연 원장, “핵융합·AI 접목 중요...나라 전체 '판'도 키워야”",
+   "desc": "“핵융합 기술 분야에 많은 관심과 요구가 쏠리고, 연구개발(R&D)과 사업 수행도 활발해지고 있습니다. 감사한 일입니다. 다만 이럴 때일수록, 현재에 머무르기보다 미래를 바라보며 전체 판을 키울 방안을 모색해야 합니…",
+   "src": "전자신문",
+   "date": "2026-12-22 14:00",
+   "url": "https://www.etnews.com/20261222000118"
+  },
+  {
+   "id": "8496eb4055e3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 의회, 중국의 첨단 AI 반도체 접근 차단…수출통제 강화 법안 통과 - 프리진뉴스",
+   "desc": "美 의회, 중국의 첨단 AI 반도체 접근 차단…수출통제 강화 법안 통과 프리진뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 14:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XaExPTFJSNEQxYXFqUVpHd0NEc09ybEs2anNkalFUMUxody1QV3FMdWFheUhXUGpUek8yOGEzdG5NcDVBZ21YQVR1a2hwblQ1a0VYTklPMmtXOUdLd1E5N2pmM2FWNTBMSDllZXU2Zw?oc=5"
+  },
+  {
+   "id": "61ff164b67a7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 '150일 동조'·中 '자율성 촉구'…韓 반도체, 미·중 동시 압박 직면",
+   "desc": "미국 의회가 대중(對中) 반도체 수출통제 패키지를 상·하원 만장일치로 통과시키자 중국이 한국을 겨냥해 공급망 유지를 촉구하고 나섰다. 미·중의 동시 압박이 본격화하면서 국내 반도체 장비와 클라우드·데이터센터 업계의…",
+   "src": "전자신문",
+   "date": "2026-12-22 13:59",
+   "url": "https://www.etnews.com/20261222000277"
+  },
+  {
+   "id": "df6a1eff2f94",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG Display to unveil a brighter, lower-cost 97-inch OLED TV panel at CES 2027",
+   "desc": "LG Display announced that it will unveil the 2027 edition of its 97-inch OLED TV panel at CES 2027, at a customer-only b…",
+   "src": "OLED-Info",
+   "date": "2026-12-22 13:55",
+   "url": "https://www.oled-info.com/lg-display-unveil-brighter-lower-cost-97-inch-oled-tv-panel-ces-2027"
+  },
+  {
+   "id": "d5f2734f6fd8",
+   "cat": "일반",
+   "tags": [],
+   "title": "韓 역직구 수출, 사상 첫 20억불 돌파…K뷰티가 끌고 플랫폼이 밀었다",
+   "desc": "올해 우리나라 전자상거래 수출(역직구) 금액이 사상 처음으로 20억달러를 돌파했다. K뷰티·K패션 등 고부가가치 소비재 중심으로 해외 수요가 급증한 데 따른 결과다. 글로벌 플랫폼을 통한 중소 브랜드의 해외 진출과…",
+   "src": "전자신문",
+   "date": "2026-12-22 13:55",
+   "url": "https://www.etnews.com/20261222000273"
+  },
   {
    "id": "4399ae33394d",
    "cat": "업무",
@@ -13,6 +223,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 13:54",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53SVZDV19kOGRNRjZYM2ttc2hEbDhzdDl1WXJDUDY4RC11Z1FGWVltT2FFUDJxeHhJcDM0b1AyVGx1ZXZpUWdRTzBZQjhsY1lGaktxQVRxZTF4UTZMY0JXVE1nZm1XWFpzREdQdw?oc=5"
+  },
+  {
+   "id": "075f300eb720",
+   "cat": "일반",
+   "tags": [],
+   "title": "소상공인도 AI로 매출 늘린다…기술 활용 사례 공유·제품 전시",
+   "desc": "소상공인의 인공지능(AI) 활용 사례를 공유하고 소공인의 기술과 제품을 선보이는 행사가 열린다. AI로 반려견 의류 제작 공정을 자동화한 뒤 매출이 늘어난 사례를 소개하고, 금박 보석함과 도자기 등 소공인 30개사의…",
+   "src": "전자신문",
+   "date": "2026-12-22 13:50",
+   "url": "https://www.etnews.com/20261222000263"
   },
   {
    "id": "1801ac35bd50",
@@ -37,6 +257,26 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zbW00ZklHenVzdEstQkVyX0RuSTVJX3RoMFhheXpMOHNtMkxtYzhIazFNb0RKTzBMU0k5bFhxSVdZeFROdUUzWC1QZ084WmNIOUMtTWQyNS1KN1lpUTVSLU5UNVpYa21JNlE?oc=5"
   },
   {
+   "id": "99d60c254164",
+   "cat": "일반",
+   "tags": [],
+   "title": "“지역이 설계하고 과학기술이 성장 이끈다”…지역과학기술혁신법 내년 시행",
+   "desc": "내년부터 지역이 직접 과학기술 혁신 목표를 설정하고, 지역 특성에 맞는 연구개발(R&D)을 기획한다. 정부는 중앙과 지방 간 협력체계를 가동해 지역 중심의 과학기술 혁신 정책 안착을 지원하기로 했다. 과학기술정보통신…",
+   "src": "전자신문",
+   "date": "2026-12-22 13:46",
+   "url": "https://www.etnews.com/20261222000258"
+  },
+  {
+   "id": "e9317d3b6855",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"다른 AI가 잘못된 요구하면 거부하고, 사람에 보고해야\"…'클로드 헌법' 개정 [이슈+]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 13:44",
+   "url": "https://www.hankyung.com/article/202612225217g"
+  },
+  {
    "id": "ebc415322afd",
    "cat": "IT",
    "tags": [],
@@ -45,6 +285,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 13:43",
    "url": "https://zdnet.co.kr/view/?no=20261222134322"
+  },
+  {
+   "id": "7406a7dabe9d",
+   "cat": "IT",
+   "tags": [],
+   "title": "파미셀, 만성콩팥병 줄기세포치료제 환자 30명에 투여 추진",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 13:40",
+   "url": "https://www.hankyung.com/article/202612225264i"
   },
   {
    "id": "4cef2338bda3",
@@ -308,6 +558,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000166"
   },
   {
+   "id": "e3f4f8b6fa60",
+   "cat": "IT",
+   "tags": [],
+   "title": "여행사 최대 실적 쓴 '이 사람'…잡코리아 '인재 매칭' 이끈다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-22 13:06",
+   "url": "https://www.hankyung.com/article/202612225207g"
+  },
+  {
    "id": "2be3963e0107",
    "cat": "업무",
    "tags": [
@@ -376,6 +636,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 12:56",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xSV9NUVVqZURJTXRwNWJIbzFLSjNQRVZ1VnVNUlBCX1hKZmY1SFl5WEFYMDNzTnlGaHpJSklTWDZyUnJDQnJXNkEtWmNhWW1QMDE1VU1hYmpNdExnd2c?oc=5"
+  },
+  {
+   "id": "f9791eced746",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 - YTN",
+   "desc": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:56",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNZjJjQnVEOGhHVHhKU3BUazFnU0hSa1BlRTVCNWpVZ2FnQjdUVEZZblFrVXFWX1d5VEV4TGc4ZEtHXzZSd25mSTNKTExueEo1dW1wbFlzc19ONHM5X0g2U29XRVlWMFcwcjZVV05yWQ?oc=5"
   },
   {
    "id": "123503676b83",
