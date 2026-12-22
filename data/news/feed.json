@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-22 21:45",
+ "updated": "2026-12-22 22:15",
  "count": 4000,
  "items": [
+  {
+   "id": "71e29e639eed",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"가장 뛰어난 예술품\"…2400년 전 초대형 모자이크 나왔다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 21:57",
+   "url": "https://www.hankyung.com/article/2026122263917"
+  },
+  {
+   "id": "f37476319299",
+   "cat": "사회",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "올트먼 '400억 목장' 무슨 일이…태양광에 비상 발전기까지",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 21:56",
+   "url": "https://www.hankyung.com/article/2026122264517"
+  },
+  {
+   "id": "5d1a716b4b49",
+   "cat": "일반",
+   "tags": [],
+   "title": "李 대통령 “중소기업인 단결해야”…중기중앙회장 선거전은 과열",
+   "desc": "“중소기업인들이 많이 단결하셔야 돼요. 힘을 모아야 하고, 한 방향으로 목소리와 행동을 모을 필요가 있습니다.” 이재명 대통령이 중소기업계의 결집을 주문했다. 중소기업이 국내 고용의 상당 부분을 책임지고 있음에도 낮…",
+   "src": "전자신문",
+   "date": "2026-12-22 21:52",
+   "url": "https://www.etnews.com/20261222000543"
+  },
+  {
+   "id": "da3899daf641",
+   "cat": "업무",
+   "tags": [],
+   "title": "美반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-22 21:47",
+   "url": "https://www.hankyung.com/article/202612226420i"
+  },
+  {
+   "id": "a23731c4dc34",
+   "cat": "사회",
+   "tags": [],
+   "title": "공사장에 두고 간 이동식 화장실…10년째 성탄 명물 된 사연",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 21:41",
+   "url": "https://www.hankyung.com/article/2026122264447"
+  },
   {
    "id": "a0aa96050cd7",
    "cat": "업무",
@@ -31,6 +83,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 21:35",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zTUItZnU5Q1dxem1lcmw1eFZwRVhvVXNyYjhSUDBqSTJxVWMtS2RObFdXV0wyeVlUb3Q3Qmg5QmtwYldsUS1FRm9NMkpidnZjcURaN0NxM1dlSEhoQW9ZSWRzZWwtTmZGVkE?oc=5"
+  },
+  {
+   "id": "f706dd20167b",
+   "cat": "국제",
+   "tags": [],
+   "title": "아내 약물 먹인 뒤 '초대남' 불러 성폭행…英 남편 종신형",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-22 21:35",
+   "url": "https://www.hankyung.com/article/2026122264377"
   },
   {
    "id": "a13ed07a844b",
@@ -73,6 +135,16 @@
    "src": "디일렉",
    "date": "2026-12-22 21:32",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67282"
+  },
+  {
+   "id": "fe0e344214be",
+   "cat": "사회",
+   "tags": [],
+   "title": "병원에 세운 크리스마스트리…가까이 보니 '담석 3000개'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 21:31",
+   "url": "https://www.hankyung.com/article/2026122264397"
   },
   {
    "id": "c2e0d0d9bf8a",
@@ -121,10 +193,20 @@
    "url": "https://zdnet.co.kr/view/?no=20261222211003"
   },
   {
+   "id": "7eacc6b45dec",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울대도 2년 만 학생총회…'조희대 탄핵소추' 대학가 잇단 논의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-22 21:10",
+   "url": "https://www.hankyung.com/article/2026122264337"
+  },
+  {
    "id": "af492adfda85",
    "cat": "경제",
    "tags": [],
-   "title": "\"이삭토스트만 있는 게 아니네\"…광고도 없이 '역주행'한 추억의 브랜드 [트렌드+]",
+   "title": "제2의 이삭토스트?…\"사라지지 마\" SNS 난리나더니 '반전' [트렌드+]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-22 21:03",
@@ -166,7 +248,7 @@
    "id": "0e1438fb5199",
    "cat": "업무",
    "tags": [],
-   "title": "캐나다 기업, LG이노텍에 美특허소송...\"애플 공급 LED, 특허 침해\"",
+   "title": "LG이노텍, 美특허침해 피소...\"애플 공급 LED, 특허침해\"",
    "desc": "[지디넷코리아]캐나다 모건일루미놉틱스(Morgan Illuminoptics)가 LG이노텍을 상대로 미국에서 특허침해소송을 제기했다. 모건일루미놉틱스는 21일(현지시간) 미국 텍사스동부연방법원에 제출한 소장에서 LG이…",
    "src": "ZDNet Korea",
    "date": "2026-12-22 20:51",
@@ -183,6 +265,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 20:44",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pQkxxSU9ONmItWFJWejU0dXVoRjhtVmdpbDJ2amtHcDhXMzR6cGx6Uy1YMHpYeUwwczZQYXU5Y3FuV2Z1ZEE?oc=5"
+  },
+  {
+   "id": "ae61034354ba",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“한국·일본은 15%, 중국은 100%”…트럼프, 무연탄 관세 차등 적용 - 매일경제",
+   "desc": "“한국·일본은 15%, 중국은 100%”…트럼프, 무연탄 관세 차등 적용 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 20:44",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yUUZNY2FuM3RSWDJ3ejNNX011OTRuLUtiVjA3cnpsYkhhcUwzTjBnMXpKc0R1QXFiS2dHQU1SaGhqZFg4ME4wbmRNRm1ZSS1IVFE?oc=5"
   },
   {
    "id": "695c7aa9810c",
@@ -279,7 +373,7 @@
    "id": "9ac50f69a1da",
    "cat": "사회",
    "tags": [],
-   "title": "양육비 1억 넘게 밀린 김동성…8900만원 갚고 2심서 집행유예",
+   "title": "김동성, 밀린 양육비 8900만원 갚더니…2심서 실형 면했다",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-22 20:20",
@@ -423,7 +517,7 @@
    "id": "7eed632b91da",
    "cat": "경제",
    "tags": [],
-   "title": "하루 이자만 반포 아파트 두 채 값?…한전의 아찔한 현실",
+   "title": "숨만 쉬어도 하루 126억씩 사라진다…한전의 '아찔한 현실'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-22 19:30",
@@ -2603,6 +2697,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 17:09",
    "url": "https://www.hankyung.com/article/202612225816g"
+  },
+  {
+   "id": "f12beae4c9d0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코스피, 미 반도체 수출통제 강화에 2.2% 하락 - 코리아리포트",
+   "desc": "코스피, 미 반도체 수출통제 강화에 2.2% 하락 코리아리포트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 17:09",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hYTJGTllUb3dPVV9iV3c5c29wTUJ4UVFnNllaRW5nWWdzc1cwY1pUSWppRV9qOVB2TFYtQ05MazI2cm56dE4xaGFaQW53RUVTYjVxZWdUMHVrYUxXS0kwUWVfbUVxMy1IYmxpVklYR0s?oc=5"
   },
   {
    "id": "d17b1eca5934",
@@ -7075,6 +7181,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 12:30",
    "url": "https://zdnet.co.kr/view/?no=20261222121308"
+  },
+  {
+   "id": "d6aaea6176b2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 반도체 제조장비 중국 수출 통제 강화…유지보수도 규제 - 아이티데일리",
+   "desc": "美, 반도체 제조장비 중국 수출 통제 강화…유지보수도 규제 아이티데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-22 12:30",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIekRCWi1UdFllQVp4TEJxR29Bd3NZZ1NCRS03WEt4Q2NobHFqNTVlRVBacFVkYU5GaWNZWWF3WFZaSlNReC1NTllBbS1ScF8tNVZrdUNJZHhOZ3RhWHdqSU53Qzluc0Rf?oc=5"
   },
   {
    "id": "55d1e2dc86f3",
@@ -43060,122 +43178,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 10:02",
    "url": "https://zdnet.co.kr/view/?no=20261217095410"
-  },
-  {
-   "id": "9688477286e1",
-   "cat": "사회",
-   "tags": [],
-   "title": "현대차그룹 출연해 공익재단 만들더니…대통령상 받은 '산업안전 청년인재 양성사업'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 10:02",
-   "url": "https://www.hankyung.com/article/202612175625g"
-  },
-  {
-   "id": "4e3a143df37d",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 헌재, 전원재판부 평의 개최…'조희대 탄핵심판' 논의",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 10:01",
-   "url": "https://www.hankyung.com/article/2026121756557"
-  },
-  {
-   "id": "0a23b03e691a",
-   "cat": "사회",
-   "tags": [],
-   "title": "알 품은 암컷까지 나왔다…제주 앞바다서 처음 잡힌 '이것'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 10:01",
-   "url": "https://www.hankyung.com/article/2026121755467"
-  },
-  {
-   "id": "3d0ce1f101f1",
-   "cat": "업무",
-   "tags": [],
-   "title": "LG전자, 게임 공략 알려주는 AI 모니터 공개",
-   "desc": "LG전자가 인공지능(AI)이 게임 화면을 인식해 공략 정보를 제공하는 프리미엄 게이밍 모니터를 내놓는다.LG전자는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 45인치 5K2K(5120×2160) 유기…",
-   "src": "디일렉",
-   "date": "2026-12-17 10:00",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66963"
-  },
-  {
-   "id": "05dd39fd5e21",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "산업장관, 美상무장관에 \"관세, 기존 합의 수준 존중돼야\" - 연합뉴스",
-   "desc": "산업장관, 美상무장관에 \"관세, 기존 합의 수준 존중돼야\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 10:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HMjdEVDZ0aWlZRndMaUo5SXlvUWRvU08wT0hsRWxKVmZ3SGF4am5ublMwZi1xdVc4WDlfTFhMTmNvY2hlZVVGTnAxOTZsN2JUU3liVndheUwza1XSAWBBVV95cUxQenpnT0I4ZTNlUWtmZGhqZGZaMTVrczRWWDFRM3RHMkRXVVBXSGlrRjFIQklTX00wMlFRM0RuYlRmSExJTU41bkZSZkNER0dnM21qRlVCcktWNTVWSlZ1VF8?oc=5"
-  },
-  {
-   "id": "5dc84e651be2",
-   "cat": "IT",
-   "tags": [
-    "신소재"
-   ],
-   "title": "에코프로, 5대 중점 기술 내년 사업화…양극재·전고체 등",
-   "desc": "[지디넷코리아]에코프로가 차세대 양극재, 전고체 배터리 소재 등 내년 사업화에 본격 나설 5대 중점기술을 선정했다. 그간 쌓아온 기술력을 토대로 신규 수주를 확보하겠다는 목표다.에코프로는 올해 신설한 'R&D 보고…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 10:00",
-   "url": "https://zdnet.co.kr/view/?no=20261217093818"
-  },
-  {
-   "id": "01ae862263a1",
-   "cat": "업무",
-   "tags": [],
-   "title": "LG전자, 'AI 지원' 게이밍 OLED 모니터 CES서 공개",
-   "desc": "[지디넷코리아]LG전자가 내년 1월 미국에서 열리는 CES에서 45인치 5K2K(5120×2160) 유기발광다이오드(OLED)를 탑재한 3세대 게이밍 모니터 'LG 울트라기어 에보(모델명: 45GX950C)'를 공개…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 10:00",
-   "url": "https://zdnet.co.kr/view/?no=20261217091613"
-  },
-  {
-   "id": "39b687e7eabd",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "골프 황제 우즈 돌아오자 '선데이 레드' 온라인 매출 30% 급증",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-12-17 10:00",
-   "url": "https://www.hankyung.com/article/202612175558i"
-  },
-  {
-   "id": "9cf6de0f38b5",
-   "cat": "IT",
-   "tags": [],
-   "title": "“디앤디파마텍, 경구제 개발 주도권 회수…지연 위험 줄일 것”",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-17 10:00",
-   "url": "https://www.hankyung.com/article/202612163864i"
-  },
-  {
-   "id": "de1dd4b1db80",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "산업장관, 美상무장관에 \"관세, 기존 합의 수준 존중돼야\" - 연합뉴스",
-   "desc": "산업장관, 美상무장관에 \"관세, 기존 합의 수준 존중돼야\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 10:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6emdPQjhlM2VRa2ZkaGpkZloxNWtzNFZYMVEzdEcyRFdVUFdIaWtGMUhCSVNfTTAyUVEzRG5iVGZITElNTjVuRlJmQ0RHR2czbWpGVUJyS1Y1NVZKVnVUX9IBYEFVX3lxTFB6emdPQjhlM2VRa2ZkaGpkZloxNWtzNFZYMVEzdEcyRFdVUFdIaWtGMUhCSVNfTTAyUVEzRG5iVGZITElNTjVuRlJmQ0RHR2czbWpGVUJyS1Y1NVZKVnVUXw?oc=5"
-  },
-  {
-   "id": "ed98e205beee",
-   "cat": "IT",
-   "tags": [],
-   "title": "롯데리아, 300만개 팔린 ‘리아 불고기 레드·두툼새우’ 재출시",
-   "desc": "[지디넷코리아]롯데리아가 올해 한정 판매했던 인기 버거 2종을 다시 선보인다.롯데GRS는 소비자들의 재출시 요청에 따라 ‘리아 불고기 레드’와 ‘리아 두툼새우’를 한정 판매한다고 17일 밝혔다.두 제품은 올해 판매…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 09:59",
-   "url": "https://zdnet.co.kr/view/?no=20261217095740"
   }
  ]
 }
