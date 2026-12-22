@@ -1,92 +1,86 @@
 {
- "date": "2026-12-22",
- "updated": "2026-12-22 06:38",
+ "date": "2026-12-23",
+ "updated": "2026-12-23 06:38",
  "weather": [
   {
    "place": "기흥",
-   "today": "가끔 구름, 0~6°C(수원 기준), 비·눈 소식 없음, 오전 내륙 안개",
-   "tomorrow": "가끔 구름, 2~9°C(수원 기준), 비·눈 소식 없음",
-   "dust": "초미세먼지 나쁨(경기남부)"
+   "today": "가끔 구름, 2~9°C(수원 기준), 비·눈 소식 없음, 오전 안개·빙판 주의",
+   "tomorrow": "가끔 구름, 밤부터 흐려짐, 전국 -3~3/4~12°C, 비·눈 소식 없음",
+   "dust": "초미세먼지 나쁨 가능(수도권, 민간 예보)"
   },
   {
    "place": "아산",
-   "today": "가끔 구름, -3~7°C(대전 기준), 비·눈 소식 없음, 오전 안개",
-   "tomorrow": "가끔 구름, 전국 -4~3/6~11°C",
-   "dust": "초미세먼지 나쁨(충남)"
+   "today": "가끔 구름, -1~9°C(천안 기준), 비·눈 소식 없음, 오전 안개",
+   "tomorrow": "가끔 구름, 밤부터 흐려짐, 전국 -3~3/4~12°C, 비·눈 소식 없음(25일 오후 충남 눈·비)",
+   "dust": "정보 없음"
   },
   {
    "place": "천안",
-   "today": "가끔 구름, -3~7°C(대전 기준), 비·눈 소식 없음, 오전 안개",
-   "tomorrow": "가끔 구름, 전국 -4~3/6~11°C",
-   "dust": "초미세먼지 나쁨(충남)"
+   "today": "가끔 구름, -1~9°C, 비·눈 소식 없음, 오전 안개",
+   "tomorrow": "가끔 구름, 밤부터 흐려짐, 전국 -3~3/4~12°C, 비·눈 소식 없음(25일 오후 충남 눈·비)",
+   "dust": "정보 없음"
   }
  ],
  "markets": [
   {
    "name": "원/달러",
-   "value": "1,332.4원",
-   "change": "-0.43%",
-   "asof": "12/21 15:30"
+   "value": "1,339.3원",
+   "change": "+0.52%",
+   "asof": "12/22 15:30"
   },
   {
    "name": "원/100엔",
-   "value": "823원",
-   "change": "-1.05%",
-   "asof": "12/21"
+   "value": "828원",
+   "change": "+0.61%",
+   "asof": "12/22 15:30"
   },
   {
    "name": "원/위안",
-   "value": "198.65원",
-   "change": "-0.46%",
-   "asof": "12/21"
+   "value": "199.61원",
+   "change": "+0.48%",
+   "asof": "12/22 15:30"
+  },
+  {
+   "name": "원/대만달러",
+   "value": "40.44원",
+   "change": "+0.25%",
+   "asof": "12/22 (달러 교차환산, 대만달러 33.12/달러)"
   },
   {
    "name": "코스피",
-   "value": "5,290.34",
-   "change": "+2.72%",
-   "asof": "12/21 종가"
+   "value": "5,173.41",
+   "change": "-2.21%",
+   "asof": "12/22 종가"
   },
   {
    "name": "코스닥",
-   "value": "759.19",
-   "change": "+1.64%",
-   "asof": "12/21 종가"
+   "value": "744.27",
+   "change": "-1.97%",
+   "asof": "12/22 종가"
   },
   {
    "name": "나스닥",
-   "value": "25,017.28",
-   "change": "+0.52%",
-   "asof": "12/21 종가(미국)"
+   "value": "24,745.98",
+   "change": "-1.08%",
+   "asof": "12/22 종가(미국)"
   },
   {
    "name": "구리(LME)",
-   "value": "11,866달러/톤",
-   "change": "-0.22%",
-   "asof": "12/18 LME 공식 현물"
+   "value": "11,961달러/톤",
+   "change": "+0.80%",
+   "asof": "12/21 LME 공식 현물"
   },
   {
    "name": "주석(LME)",
-   "value": "41,150달러/톤",
-   "change": "-0.34%",
-   "asof": "12/18 LME 공식 현물"
-  },
-  {
-   "name": "금",
-   "value": "3,635.90달러/온스",
-   "change": "-1.14%",
-   "asof": "12/21 마감"
-  },
-  {
-   "name": "은",
-   "value": "42.68달러/온스",
-   "change": "-1.41%",
-   "asof": "12/21 마감 국제 현물"
+   "value": "42,100달러/톤",
+   "change": "+2.31%",
+   "asof": "12/21 LME 공식 현물"
   },
   {
    "name": "WTI",
-   "value": "81.67달러/배럴",
-   "change": "+1.21%",
-   "asof": "12/21 마감"
+   "value": "84.34달러/배럴",
+   "change": "+3.3%",
+   "asof": "12/22 마감"
   },
   {
    "name": "SCFI",
@@ -115,31 +109,31 @@
  ],
  "indexHistory": {
   "note": "코스피·코스닥 장기 추이(단위 pt). latest=최근 종가, changes=최근 종가의 기간별 등락률, yearEnd=연도별 마지막 거래일 종가(올해는 최근 종가), monthly=최근 12개월 월평균, highLow=2016년 이후 최고·최저 종가. 그날 시세는 markets를 보세요.",
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "latest": {
-   "kospi": 5290.34,
-   "kosdaq": 759.19
+   "kospi": 5173.41,
+   "kosdaq": 744.27
   },
   "changes": {
    "1년": {
-    "base": "2025-12-19",
-    "kospi": "+31.6%",
-    "kosdaq": "-17.1%"
+    "base": "2025-12-22",
+    "kospi": "+26.0%",
+    "kosdaq": "-19.9%"
    },
    "3년": {
-    "base": "2023-12-21",
-    "kospi": "+103.5%",
-    "kosdaq": "-11.7%"
+    "base": "2023-12-22",
+    "kospi": "+99.0%",
+    "kosdaq": "-12.9%"
    },
    "5년": {
-    "base": "2021-12-21",
-    "kospi": "+77.8%",
-    "kosdaq": "-23.8%"
+    "base": "2021-12-22",
+    "kospi": "+73.3%",
+    "kosdaq": "-25.6%"
    },
    "10년": {
-    "base": "2016-12-21",
-    "kospi": "+159.6%",
-    "kosdaq": "+22.7%"
+    "base": "2016-12-22",
+    "kospi": "+154.1%",
+    "kosdaq": "+20.8%"
    }
   },
   "yearEnd": [
@@ -205,9 +199,9 @@
    },
    {
     "year": "2026",
-    "date": "2026-12-21",
-    "kospi": 5290.34,
-    "kosdaq": 759.19
+    "date": "2026-12-22",
+    "kospi": 5173.41,
+    "kosdaq": 744.27
    }
   ],
   "monthly": [
@@ -268,8 +262,8 @@
    },
    {
     "month": "2026-12 (진행 중)",
-    "kospi": 5226.49,
-    "kosdaq": 732.75
+    "kospi": 5223.17,
+    "kosdaq": 733.47
    }
   ],
   "highLow": {
@@ -561,100 +555,124 @@
  "alerts": [],
  "news": [
   {
+   "cat": "통상·규제",
+   "title": "美 의회, 대중 AI칩 수출통제법 통과",
+   "summary": "미 하원이 21일 '수출통제현대화법'을 만장일치로 통과시켜 대통령 서명만 남았다. 최고 성능 AI칩의 중국 수출 금지, 칩 추적, 장비 판매 제한 등을 담았다.",
+   "src": "SCMP",
+   "date": "12/22",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "수출통제 여파에 SK하이닉스 5%·삼성 3%대 하락",
+   "summary": "미 의회의 대중 칩 수출통제법 통과 뒤 22일 SK하이닉스는 5.2%, 삼성전자는 3.6% 떨어졌다. 중국 현지 사업 불확실성이 부각됐다.",
+   "src": "AP(BNN Bloomberg)",
+   "date": "12/22",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/global-shares-are-mixed-after-us-approves-chip-exports-controls-on-china/"
+  },
+  {
    "cat": "경제",
-   "title": "12월 1~20일 수출 789억달러, 역대 최대",
-   "summary": "관세청 집계로 이달 20일까지 수출이 작년보다 83.5% 늘었다. 반도체가 393억달러로 237% 급증해 전체의 절반가량을 차지했다.",
-   "src": "세계일보",
-   "date": "12/21",
-   "url": "https://www.segye.com/newsView/20261221515153"
+   "title": "코스피 2.2% 내린 5,173 마감",
+   "summary": "코스피가 116.93포인트 하락했고 코스닥도 1.97% 내린 744.27에 마감했다. 외국인은 코스피에서 약 1조1천억원을 순매도했다.",
+   "src": "아시아경제",
+   "date": "12/22",
+   "url": "https://view.asiae.co.kr/article/2026122215322274607"
+  },
+  {
+   "cat": "경제",
+   "title": "뉴욕증시 반도체주 급락, 나스닥 1.08%↓",
+   "summary": "나스닥은 24,745.98, S&P500은 0.42% 내렸다. 필라델피아 반도체지수가 4.57%, 엔비디아가 4.6% 떨어졌다.",
+   "src": "서울신문",
+   "date": "12/23",
+   "url": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500005"
+  },
+  {
+   "cat": "국제",
+   "title": "중동 유조선 공격에 유가 3%대 급등",
+   "summary": "WTI가 배럴당 84.34달러로 3.3% 올랐다. 호르무즈 해협 유조선 피격과 후티의 사우디 에너지 시설 공격이 영향을 줬다.",
+   "src": "Rigzone(Bloomberg)",
+   "date": "12/22",
+   "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article"
+  },
+  {
+   "cat": "경제",
+   "title": "정부, 내년 성장률 3.9%·민생 50조 투입",
+   "summary": "정부가 2027년 경제정책방향에서 성장률 3.9%, 물가 2.4%를 전망했다. 일자리·금융·주거 3대 민생 프로젝트에 약 50조원을 쓴다.",
+   "src": "뉴시스",
+   "date": "12/22",
+   "url": "https://www.newsis.com/view/NISX20261222_0003918421"
   },
   {
    "cat": "통상·규제",
-   "title": "美 상원, 대중 반도체 수출통제 패키지 통과",
-   "summary": "동맹국에 대중 장비 수출을 미국 수준으로 맞추도록 요구하는 MATCH법 등 5개 법안이 상원을 통과해 하원 표결을 앞뒀다. 삼성·SK하이닉스 중국 공장의 장비 반입 허가가 12월 31일 만료돼 내년 범위가 관심이다.",
-   "src": "서울신문",
-   "date": "12/21",
-   "url": "https://seoul.co.kr/news/economy/2026/12/22/20261222029002"
+   "title": "中 \"조치 취할 것\"…희토류 휴전 1/10 만료",
+   "summary": "중국 외교부가 미국의 칩 수출통제에 반대하며 대응 조치를 예고했다. 미중 관세 휴전과 중국 희토류 수출통제 유예는 1월 10일 끝난다.",
+   "src": "Asia Times",
+   "date": "12/22",
+   "url": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "삼성전자 DS 글로벌 전략회의 23일 개최",
+   "summary": "전영현 부회장 주재로 HBM4·HBM4E 경쟁력과 메모리 공급 전략, 파운드리 개선책을 점검한다. 업계는 2027년 HBM 점유율 40%로 1위 회복을 전망한다.",
+   "src": "글로벌이코노믹",
+   "date": "12/22",
+   "url": "https://www.g-enews.com/article/Economy/2026/12/20261222140743762139bf6e4b2_1"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "LGD, CES서 더 밝은 97형 OLED 패널 공개",
+   "summary": "LG디스플레이가 밝기를 기존보다 140% 높인 97형 OLED TV 패널을 내년 1월 CES 2027에서 선보인다. 색 재현력도 높였다고 밝혔다.",
+   "src": "한국경제",
+   "date": "12/22",
+   "url": "https://www.hankyung.com/article/2026122261561"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "\"메모리값 상승에 LGD OLED 성장 둔화\"",
+   "summary": "현대차증권이 LG디스플레이 목표주가를 1만6500원에서 1만2000원으로 낮췄다. 원가 부담으로 내년 스마트폰·PC 출하가 11~12% 줄 것으로 봤다.",
+   "src": "파이낸셜뉴스",
+   "date": "12/22",
+   "url": "https://www.fnnews.com/news/202612220839391413"
   },
   {
    "cat": "경제",
-   "title": "코스피 2.7% 오른 5,290 마감",
-   "summary": "외국인 매도에도 기관이 약 1.3조원을 순매수해 지수가 크게 올랐다. 현대차가 15% 넘게 급등했고 코스닥은 759.19로 마감했다.",
-   "src": "뉴데일리",
-   "date": "12/21",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150336.html"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "\"삼성, 내년 HBM 출하 점유율 40% 1위\"",
-   "summary": "카운터포인트리서치는 2027년 HBM 출하 점유율을 삼성 40%, SK하이닉스 37%, 마이크론 23%로 전망했다. 올해는 SK하이닉스가 46%로 1위로 추정된다.",
-   "src": "디일렉",
-   "date": "12/21",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67157"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "삼성디스플레이 QD-OLED, UL 색 성능 검증 통과",
-   "summary": "UL솔루션즈의 '퀀텀 크로마' 검증 4개 항목을 모두 통과했다. TV용 패널 색 볼륨은 DCI-P3 대비 120%로 나타났다.",
-   "src": "디일렉",
-   "date": "12/21",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67103"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "TSMC, 3D D램 파운드리 역할 검토 보도",
-   "summary": "엔비디아 등 고객사가 TSMC에 3D D램 생산 가능성 검토를 요청한 것으로 전해졌다. 기존 메모리 업체 의존을 줄이려는 움직임으로 풀이된다.",
-   "src": "TrendForce",
-   "date": "12/21",
-   "url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking"
+   "title": "원·달러 1339.3원, 나흘 만에 반등",
+   "summary": "원·달러 환율이 6.9원 오른 1339.3원에 마감했다. 국내 증시 급락과 외국인 매도가 영향을 줬다.",
+   "src": "이투데이",
+   "date": "12/22",
+   "url": "https://www.etoday.co.kr/news/view/2664129"
   },
   {
    "cat": "경제",
-   "title": "원·달러 환율 1332.4원, 사흘째 하락",
-   "summary": "환율이 전 거래일보다 5.7원 내린 1332.4원에 주간 거래를 마쳤다. 반도체 수출 호조로 달러 매도 기대가 커졌다.",
-   "src": "아시아경제",
-   "date": "12/21",
-   "url": "https://view.asiae.co.kr/article/2026122115595377539"
+   "title": "외국인 올해 코스피 230조 순매도 역대 최대",
+   "summary": "올해 외국인 순매도는 230조원을 넘어 역대 최대이고 개인은 90조원을 순매수했다. 외국인은 12월 4일 이후 연일 팔고 있다.",
+   "src": "머니투데이",
+   "date": "12/22",
+   "url": "https://www.mt.co.kr/stock/2026/12/22/2026122211170197897"
+  },
+  {
+   "cat": "경제",
+   "title": "금값 3주 만에 최저, 美 10년물 5% 넘어",
+   "summary": "금 현물이 장중 온스당 3,590달러대로 밀려 12월 2일 이후 최저를 기록했다. 미 국채 10년물 금리가 5%를 넘고 1월 금리 인상 기대가 커졌다.",
+   "src": "FinScans(FXStreet)",
+   "date": "12/22",
+   "url": "https://finscans.com/news/2026/12/22/gold-slips-below-3600-as-10-year-yields-top-5-and-oil"
   },
   {
    "cat": "국제",
-   "title": "뉴욕증시 상승, 나스닥 0.5%↑",
-   "summary": "AI 관련주 강세로 S&P500이 0.7% 올라 4거래일 연속 상승했다. 나스닥은 25,017.28로 마감했다.",
-   "src": "AP/야후파이낸스",
-   "date": "12/21",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
-  },
-  {
-   "cat": "물류",
-   "title": "부산발 컨테이너 운임 KCCI 5.9% 반등",
-   "summary": "해양진흥공사 KCCI가 4,508로 한 주 만에 5.92% 올랐고 원거리 4개 항로가 모두 상승했다. 연말 운임 인상과 설 이전 물량, 항만 혼잡이 원인으로 꼽혔다.",
-   "src": "쿠키뉴스",
-   "date": "12/21",
-   "url": "https://www.kukinews.com/article/view/kuk202612210253"
-  },
-  {
-   "cat": "산업·IT",
-   "title": "내년 공공 서버 구매 9432억원, 3배 증가",
-   "summary": "과기정통부 수요예보에서 내년 공공부문 서버 구매 예정액이 올해보다 189% 늘었다. 전체 공공 SW·ICT장비 예산은 7조2931억원으로 22% 증가했다.",
-   "src": "디일렉",
-   "date": "12/21",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67162"
-  },
-  {
-   "cat": "국제",
-   "title": "우크라, 크림대교 재공격…철도 운행 중단",
-   "summary": "우크라이나가 크림대교 철도 구간을 20차례 넘게 타격해 열차 운행이 멈췄다. 러시아 공습으로 자포리자 일대 약 4만 가구가 정전됐다.",
-   "src": "SBS",
-   "date": "12/21",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902668"
+   "title": "대만달러 약세, 달러당 33.12대만달러",
+   "summary": "대만 증시 급락 여파로 대만달러가 8.8전 내린 33.12에 마감했다. 거래액은 14억5700만달러였다.",
+   "src": "중앙통신사(CNA)",
+   "date": "12/22",
+   "url": "https://www.cna.com.tw/news/afe/202612220179.aspx"
   },
   {
    "cat": "사회",
-   "title": "동지 아침 영하권, 수도권·충청 초미세먼지 나쁨",
-   "summary": "22일 아침 기온이 영하로 떨어지고 수도권·충청권 초미세먼지가 나쁨 수준을 보인다. 경기·충청 내륙엔 오전까지 짙은 안개가 낀다.",
-   "src": "아주경제",
-   "date": "12/21",
-   "url": "https://ajunews.com/view/20261221175733276"
+   "title": "성탄절 뒤 북극 한파, 26일 아침 -15도",
+   "summary": "25일 오후부터 찬 공기가 내려와 26일 아침 기온이 -15~-4도로 떨어진다. 충남 서해안 등에는 25~26일 눈 예보가 있다.",
+   "src": "톱스타뉴스",
+   "date": "12/22",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307174"
   }
  ]
 }
