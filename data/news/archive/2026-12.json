@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "count": 14835,
+ "count": 14849,
  "items": [
   {
    "id": "66ddf018caca",
@@ -23,6 +23,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 11:26",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xc3BlVVl4c3YzTkNyYmlfSTJ5ZUx0VDBPY3V4XzhOXzBTN2tRbGl4MDJxamFLaGd6WW1QRGpxNjZ1Ukg4WEZpYldGenFnOTRwQlY4cTFMNzAydw?oc=5"
+  },
+  {
+   "id": "9028265962e4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 11:26",
+   "url": "https://www.hankyung.com/article/202612237418i"
+  },
+  {
+   "id": "d46faa2a8ef4",
+   "cat": "경제",
+   "tags": [],
+   "title": "산타랠리 너무 기대말고 \"다우의 개(Dog) 주목\"[박신영의 월가 아나토미]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 11:25",
+   "url": "https://www.hankyung.com/article/202612237466i"
   },
   {
    "id": "857b404b57d4",
@@ -55,6 +77,26 @@
    "src": "DART 공시",
    "date": "2026-12-23 11:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800193"
+  },
+  {
+   "id": "1024bf81ac0d",
+   "cat": "경제",
+   "tags": [],
+   "title": "6년간 유출 사고 '0건'…의료용 대마 규제 풀린다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 11:22",
+   "url": "https://www.hankyung.com/article/202612237494i"
+  },
+  {
+   "id": "9eff3d1e6191",
+   "cat": "일반",
+   "tags": [],
+   "title": "'축구의 신' 마라도나 사망 6년 만에… 의료진 6명 유죄, 주치의 징역 10년",
+   "desc": "아르헨티나의 '축구 전설' 디에고 마라도나가 사망한 지 6년 만에 그의 치료를 담당했던 의료진 6명이 유죄 판결을 받았다. 재판부는 의료진이 마라도나의 건강이 급격히 악화하는 상황에서도 적절한 의료 조치를 취하지 않…",
+   "src": "전자신문",
+   "date": "2026-12-23 11:20",
+   "url": "https://www.etnews.com/20261223000223"
   },
   {
    "id": "5aea5b4aaed0",
@@ -227,6 +269,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000126"
   },
   {
+   "id": "518d0737f4bf",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 특검, '외유성 출장 의혹' 노태악 전 중앙선관위원장 내일 첫 소환",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 11:05",
+   "url": "https://www.hankyung.com/article/2026122375117"
+  },
+  {
+   "id": "bc1afddb5dee",
+   "cat": "경제",
+   "tags": [],
+   "title": "한은, 정부 세종 이전 발표에 \"법 개정 과정서 입장 설명\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 11:04",
+   "url": "https://www.hankyung.com/article/2026122374647"
+  },
+  {
    "id": "fd1ea7e4829c",
    "cat": "공시",
    "tags": [
@@ -289,6 +351,16 @@
    "src": "전자신문",
    "date": "2026-12-23 10:58",
    "url": "https://www.etnews.com/20261223000208"
+  },
+  {
+   "id": "3d42fc38c504",
+   "cat": "일반",
+   "tags": [],
+   "title": "네 번째 밀리언셀러→14관왕…라이즈의 꽉 찬 2026년",
+   "desc": "그룹 라이즈(RIIZE)가 앨범과 공연, 시상식에서 고른 성과를 내며 2026년을 빼곡히 채웠다. 라이즈는 지난 6월 발매한 미니앨범 'II'로 통산 네 번째 밀리언셀러를 기록했다. 앨범은 일본 오리콘 위클리 차트…",
+   "src": "전자신문",
+   "date": "2026-12-23 10:57",
+   "url": "https://www.etnews.com/20261223000207"
   },
   {
    "id": "4802d15c84c4",
@@ -435,6 +507,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223104512"
   },
   {
+   "id": "88f6540ad830",
+   "cat": "경제",
+   "tags": [],
+   "title": "AI 검색의 역설…검색량 늘어도 광고 성장세 꺾인 구글",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 10:45",
+   "url": "https://www.hankyung.com/article/202612237155i"
+  },
+  {
    "id": "8d689ff58db6",
    "cat": "IT",
    "tags": [],
@@ -483,6 +565,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-23 10:43",
    "url": "https://www.hankyung.com/article/2026122260396"
+  },
+  {
+   "id": "4bd0ace3d66f",
+   "cat": "사회",
+   "tags": [],
+   "title": "한국인 가족 둔 외국인도 가족관계증명서 온라인으로 뗀다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 10:43",
+   "url": "https://www.hankyung.com/article/202612237381i"
   },
   {
    "id": "f43610fd2fb6",
@@ -579,6 +671,26 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67291"
   },
   {
+   "id": "4bae8bd10147",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 정부 \"공공기관 지방이전 주택특별공급 검토 안 해\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 10:37",
+   "url": "https://www.hankyung.com/article/2026122373797"
+  },
+  {
+   "id": "08b06e514d38",
+   "cat": "사회",
+   "tags": [],
+   "title": "한은 노조, 세종 이전 계획에 \"정부와의 전면전 선포한다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 10:36",
+   "url": "https://www.hankyung.com/article/202612237323H"
+  },
+  {
    "id": "11c4d187620f",
    "cat": "공시",
    "tags": [
@@ -645,6 +757,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 10:33",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000117"
+  },
+  {
+   "id": "d1c67d8faada",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 정부 \"한은, 작년 전수조사시 의견제출…'인지 못해' 사실 아냐\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 10:33",
+   "url": "https://www.hankyung.com/article/2026122373647"
   },
   {
    "id": "3b6a6249d0a3",
@@ -1415,6 +1537,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 09:36",
    "url": "https://www.hankyung.com/article/202612237059i"
+  },
+  {
+   "id": "cb5f22bc501d",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "대전 오픈이노베이션 협업 본격화…기업 현장 과제·스타트업 기술 만났다",
+   "desc": "지역 창업기업이 보유한 혁신기술과 기업·공공기관의 현장 수요를 연결하는 오픈이노베이션의 장이 대전에서 열렸다. 대전창조경제혁신센터(대표 박대희)는 최근 대전스타트업파크 본부에서 '2026 드림벤처스타 대전특화형 오픈…",
+   "src": "전자신문",
+   "date": "2026-12-23 09:36",
+   "url": "https://www.etnews.com/20261223000097"
   },
   {
    "id": "7443014b0ccc",
@@ -2405,6 +2539,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 08:17",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XNU1oeHBaSUZaSnBvSExlTllLT2FPNzBhQ0dNNjVvWUR2Y2Y0MXE5Qnd6S0xTVldMckFEYkg1Slp4UVU5ckkxYWc1ZGxyeVhPVThQUXh6alRMRVlJUkdfQdIBYEFVX3lxTE1XNU1oeHBaSUZaSnBvSExlTllLT2FPNzBhQ0dNNjVvWUR2Y2Y0MXE5Qnd6S0xTVldMckFEYkg1Slp4UVU5ckkxYWc1ZGxyeVhPVThQUXh6alRMRVlJUkdfQQ?oc=5"
+  },
+  {
+   "id": "f1153d683f01",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합) - 매일경제 마켓",
+   "desc": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합) 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:17",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wRHdpM3F5bW1HQXpMYUl0dDZIZjctSE5HRzBQcnI2SDBBNEpHZ1VLNWtxZjV3SmhmUGZBRmlidFMteGVKUExLYXAzdGRpY3RxNUE?oc=5"
   },
   {
    "id": "d4dde60c707e",
