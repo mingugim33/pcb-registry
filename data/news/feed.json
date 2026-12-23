@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 23:15",
+ "updated": "2026-12-23 23:30",
  "count": 4000,
  "items": [
   {
@@ -34,6 +34,26 @@
    "src": "전자신문",
    "date": "2026-12-23 22:50",
    "url": "https://www.etnews.com/20261223000495"
+  },
+  {
+   "id": "fd5951d641b2",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 美 11월 PCE 물가 전년 대비 3.8%↑…예상치 상회",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 22:46",
+   "url": "https://www.hankyung.com/article/2026122391967"
+  },
+  {
+   "id": "f494c0fb2148",
+   "cat": "국제",
+   "tags": [],
+   "title": "13년 전 쓴 소설로 '살인선동' 기소된 작가…흡혈귀 연쇄살인범 소재",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 22:35",
+   "url": "https://www.hankyung.com/article/2026122391707"
   },
   {
    "id": "28d708408a46",
@@ -43535,30 +43555,6 @@
    "src": "DART 공시",
    "date": "2026-12-18 14:02",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800405"
-  },
-  {
-   "id": "e048ec4432be",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "녹음 진료 분석해 기록 초안 자동 생성…액티메디·명지병원, AI 의료 협력",
-   "desc": "[지디넷코리아]액티메디가 한양대학교 교육협력 명지병원과 인공지능(AI) 기반 진료 자동화·임상데이터 활용·환자 기능 회복 지원을 위한 업무협약(MOU)을 체결했다. 의료 현장에 디지털 기술을 접목해 진료 효율을 높이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 14:02",
-   "url": "https://zdnet.co.kr/view/?no=20261218140225"
-  },
-  {
-   "id": "59e52add5ac2",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[과학스냅] 원안위, 원자력 수출통제 간담회 개최 - 연합뉴스",
-   "desc": "[과학스냅] 원안위, 원자력 수출통제 간담회 개최 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 14:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxcWVHS2VvTU5JekxmdE5kRDBZOVd1cGNnMUpqR2RpVHdVQVdidmUxU1dxVGFOS2ZCX3pFMVR1cmUzc0VYclFjc3piN1lGVnVrczE4TEVNVTJnQTjSAWBBVV95cUxQOTZ3b2lfcEFjN3ZIc3dOSlNQQVNhTGwtaGdiT2dXOFZYTEVjZTVCX0pvdEw5cFNFZTVWbWtWc0JZNzZIYlpEa2trRkF5NHA2dVk2aHdhb0JKQWJuY0FsWkI?oc=5"
   }
  ]
 }
