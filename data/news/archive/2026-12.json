@@ -1,7 +1,117 @@
 {
  "month": "2026-12",
- "count": 14753,
+ "count": 14775,
  "items": [
+  {
+   "id": "90d23a38cfa3",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"AI 투자 집중했더니…\" 유니콘 5곳 일군 KT, 반도체 투자 확대",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-23 10:41",
+   "url": "https://www.hankyung.com/article/202612237212g"
+  },
+  {
+   "id": "4683ca246f03",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG U+, 차량용 AI 비서 '익시 드라이빙' 출시…렉스턴 첫 탑재",
+   "desc": "LG유플러스는 23일 차량용 인공지능(AI) 에이전트 '익시 드라이빙(ixi Driving)'을 출시했다. 내년 1월 KG모빌리티(KGM)가 출시하는 플러그인 하이브리드 스포츠유틸리티차량(SUV) '렉스턴 PHEV'…",
+   "src": "디일렉",
+   "date": "2026-12-23 10:37",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67291"
+  },
+  {
+   "id": "11c4d187620f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)지에이이노더스 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 10:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000120"
+  },
+  {
+   "id": "33ccc0fa8369",
+   "cat": "업무",
+   "tags": [],
+   "title": "라온시큐어, 양자보안 솔루션 2종 출시...PQC 스캐너 무료 배포",
+   "desc": "라온시큐어가 웹 서비스의 양자내성암호(PQC) 전환 솔루션 'PQC 게이트웨이(PQC Gateway)'와 암호 자산 진단 솔루션 'PQC 스캐너(PQC Scanner)'를 출시했다. 두 솔루션 모두 기존 IT 인프라…",
+   "src": "디일렉",
+   "date": "2026-12-23 10:34",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67288"
+  },
+  {
+   "id": "f0220ff8938c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 美 반도체 수출 규제 강화에 강력 반발…\"경제주권 침해\" - 뉴시스",
+   "desc": "EU, 美 반도체 수출 규제 강화에 강력 반발…\"경제주권 침해\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 10:34",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoOGFhWDRJeHhhRzdCQjNsb2pTd3JSNWdxdnNhT1N0Q24ycGNBNDhWZjdLMWhhR1daUE8wZ1Z1WGdTYVdWcW1WZDRXcGFCdUJXeUJvTVhSd2t3VXZRS0lzdtIBeEFVX3lxTE5kN0xxYjRzVXpNWWtLUkdmUVBpd2tIQWtZMTBLRFczM0FtYUctdTZxVHJDRmRxZ2Jvc1hmZjhSd2dmQXhNdElEcUVNLWhZbC12cWY0T3ZZTlhkTVUtaU1PWTJHNXlDZGJXRnBZemtRUDNRSHRhTkcycA?oc=5"
+  },
+  {
+   "id": "83e7ac5fbc49",
+   "cat": "업무",
+   "tags": [],
+   "title": "포스코DX, AI 사업조직 2곳 신설...조선·비철금속 분야 확대",
+   "desc": "포스코DX가 피지컬 인공지능(AI) 기술을 내년부터 조선·비철금속 산업으로 확대한다. 그룹 내부에서 활용해 온 사무용 AI 에이전트도 외부 기업에 공급한다.포스코DX는 이를 위해 23일 사장 직속으로 '인공지능전환(…",
+   "src": "디일렉",
+   "date": "2026-12-23 10:33",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67290"
+  },
+  {
+   "id": "ce83a05a33b4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)휴니드테크놀러지스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 10:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800162"
+  },
+  {
+   "id": "cc65110c9de1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DH오토넥스 - 합병등종료보고서 (합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 10:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000117"
+  },
+  {
+   "id": "616a80063946",
+   "cat": "일반",
+   "tags": [],
+   "title": "“업무는 시장님 '힐링' 시켜주기”…日 시청에 등장한 '고양이 비서'",
+   "desc": "일본의 한 지방자치단체장이 구조된 고양이의 입양처를 찾다가 직접 고양이를 키우기로 해 화제다. 고양이에게는 시장의 마음을 치유하는 '비서'라는 특별한 직책도 주어질 예정이다. 20일 일본 지지통신에 따르면 가타오카…",
+   "src": "전자신문",
+   "date": "2026-12-23 10:30",
+   "url": "https://www.etnews.com/20261222000314"
+  },
+  {
+   "id": "371d06a52719",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, AI 칩 수출통제법 서명에 \"두고 보자\"…\"미국 칩 산업에 해 될 수도\" - 라디오코리아",
+   "desc": "트럼프, AI 칩 수출통제법 서명에 \"두고 보자\"…\"미국 칩 산업에 해 될 수도\" 라디오코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 10:30",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4waVEyTkpoV0lEbWN0b05kM09lQVRRUzMtNG5aZG9hX1lraWViNnpkaTZMd25JRDNwLUNrMFFkREFWVE5SRU5nMmtjSUY3TXlFRi1TUGF6TzVvTURLVFUyeGhBV0o?oc=5"
+  },
   {
    "id": "cf8fabdb1ced",
    "cat": "IT",
@@ -31,6 +141,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 10:29",
    "url": "https://zdnet.co.kr/view/?no=20261223102650"
+  },
+  {
+   "id": "6db988b87d45",
+   "cat": "경제",
+   "tags": [],
+   "title": "정부, 한은 발권력으로 서민금융 지원 검토…한은 난색",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 10:28",
+   "url": "https://www.hankyung.com/article/202612237186H"
   },
   {
    "id": "6920a924fc20",
@@ -125,6 +245,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223102221"
   },
   {
+   "id": "56ac91dafa5a",
+   "cat": "일반",
+   "tags": [],
+   "title": "현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 '피지컬 AI' 바통 터치",
+   "desc": "현대차그룹이 보스턴다이나믹스의 휴머노이드 로봇 '아틀라스'와 모셔널의 아이오닉5 기반 로보택시가 함께 등장하는 마케팅 티저 영상을 23일 공개했다. 새해 1월 'CES 2027'을 앞두고 로보틱스에서 자율주행으로 이…",
+   "src": "전자신문",
+   "date": "2026-12-23 10:22",
+   "url": "https://www.etnews.com/20261223000172"
+  },
+  {
    "id": "6cd00118dc38",
    "cat": "IT",
    "tags": [],
@@ -185,6 +315,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261223100714"
   },
   {
+   "id": "c415c107e09a",
+   "cat": "일반",
+   "tags": [],
+   "title": "“로또 1등도 은행 안 가고 받는다”… 내년부터 고액 당첨금도 온라인 수령",
+   "desc": "내년부터 인터넷으로 구매한 로또복권이 1등에 당첨되더라도 은행을 방문하지 않고 온라인으로 당첨금을 받을 수 있게 된다. 파워볼과 스피드키노 등 기존 전자복권 7종은 내년까지 모두 폐지되며, 새로운 추첨식 전자복권이…",
+   "src": "전자신문",
+   "date": "2026-12-23 10:15",
+   "url": "https://www.etnews.com/20261223000162"
+  },
+  {
+   "id": "3b079cb33ea0",
+   "cat": "경제",
+   "tags": [],
+   "title": "이마트, 권고사직 노조 반발에…\"강제 아냐, 개인 선택\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 10:14",
+   "url": "https://www.hankyung.com/article/202612236882g"
+  },
+  {
    "id": "4d1d316a14a9",
    "cat": "업무",
    "tags": [
@@ -239,6 +389,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223095933"
   },
   {
+   "id": "352826774ac0",
+   "cat": "일반",
+   "tags": [],
+   "title": "한국벤처투자 대전·중기연 세종행…통합 앞둔 한유원·공영홈쇼핑은 경남 집결",
+   "desc": "한국벤처투자가 대전으로, 중소벤처기업연구원이 세종으로 이전한다. 한국중소벤처기업유통원(한유원)과 공영홈쇼핑, 대·중소기업·농어업협력재단은 중소벤처기업진흥공단이 위치한 경남으로 이전한다. 지역별 특화 기능을 중심으로…",
+   "src": "전자신문",
+   "date": "2026-12-23 10:07",
+   "url": "https://www.etnews.com/20261223000146"
+  },
+  {
    "id": "d0590c4e5aa3",
    "cat": "IT",
    "tags": [
@@ -249,6 +409,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 10:06",
    "url": "https://zdnet.co.kr/view/?no=20261223093926"
+  },
+  {
+   "id": "87b753f41995",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "앤트로픽 급등에…미래에셋 글로벌LLM ETF, 상장 한 달 수익률 32.74%",
+   "desc": "미래에셋자산운용의 'TIGER 글로벌LLM액티브 ETF'가 글로벌 인공지능(AI) 기업 앤트로픽의 주가 상승에 힘입어 상장 한 달 만에 30%가 넘는 수익률을 기록했다. 23일 미래에셋자산운용에 따르면 지난달 24일…",
+   "src": "전자신문",
+   "date": "2026-12-23 10:04",
+   "url": "https://www.etnews.com/20261223000141"
   },
   {
    "id": "b0bccad025a5",
@@ -293,6 +465,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261223083053"
   },
   {
+   "id": "7e39435d24e1",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성D, 美 항소심서 'OLED 특허 유효' 연승…中 CSOT 압박",
+   "desc": "삼성디스플레이가 중국 디스플레이 3사를 상대로 미국에서 진행된 유기발광다이오드(OLED) 특허 무효 공방에서 이달에만 두 번째 승전고를 울렸다. 특히 중국 CSOT와 진행 중인 특허침해 소송 대상 특허 3건 가운데…",
+   "src": "전자신문",
+   "date": "2026-12-23 10:00",
+   "url": "https://www.etnews.com/20261223000135"
+  },
+  {
+   "id": "418166e6db01",
+   "cat": "일반",
+   "tags": [],
+   "title": "한은 세종·농협 전북행…174개 기관 지방이전, 3대 국책은행 잔류",
+   "desc": "한국은행이 세종으로, 농협중앙회가 전북으로 이전한다. 산업은행·수출입은행·기업은행 등 3대 국책은행은 수도권에 남는다. 정부는 174개 기관의 지방이전을 확정하고 내년 하반기부터 이전에 착수한다. 정부는 23일 국무…",
+   "src": "전자신문",
+   "date": "2026-12-23 10:00",
+   "url": "https://www.etnews.com/20261223000130"
+  },
+  {
    "id": "bf727601eb98",
    "cat": "IT",
    "tags": [],
@@ -301,6 +493,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 09:58",
    "url": "https://zdnet.co.kr/view/?no=20261223095832"
+  },
+  {
+   "id": "41ef687468ee",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"롤렉스 찬 부자들 작정하고 노린다\"…그야말로 초비상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 09:58",
+   "url": "https://www.hankyung.com/article/202612236746g"
   },
   {
    "id": "9a6c0a25880e",
@@ -389,6 +591,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-23 09:51",
    "url": "https://www.hankyung.com/article/2026122371516"
+  },
+  {
+   "id": "0f85c0bed83b",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI 기업 회사채 위험 프리미엄 두 배…반도체 실적도 경고등",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 09:50",
+   "url": "https://www.hankyung.com/article/202612237012i"
   },
   {
    "id": "f8e72659471d",
@@ -565,6 +777,18 @@
    "url": "https://www.hankyung.com/article/202612236969i"
   },
   {
+   "id": "2d94ef85527a",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[밤 사이 해외뉴스 영상] 내년 상장한다던 오픈AI, 실적이 발목 잡나…IPO 앞두고 '이중고'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 09:36",
+   "url": "https://www.hankyung.com/article/202612237059i"
+  },
+  {
    "id": "7443014b0ccc",
    "cat": "업무",
    "tags": [
@@ -667,6 +891,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-23 09:32",
    "url": "https://www.hankyung.com/article/2026122370097"
+  },
+  {
+   "id": "2b28028ec482",
+   "cat": "경제",
+   "tags": [],
+   "title": "도미노피자, 26~28일 모든 피자 포장 주문 50% 할인",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 09:32",
+   "url": "https://www.hankyung.com/article/202612237037i"
   },
   {
    "id": "5ce8005f054b",
