@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-24 05:00",
+ "updated": "2026-12-24 05:15",
  "count": 4000,
  "items": [
+  {
+   "id": "bf72287354c9",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+   "desc": "미국과 대만이 공공부문을 중심으로 보안 취약점 위험도별 조치 기한을 명문화했다. 일본·영국은 민간기업의 보안 수준을 평가하는 과정에서 패치 기한 준수 여부를 확인하기로 했다. 인공지능(AI) 발달로 취약점 발견부터…",
+   "src": "전자신문",
+   "date": "2026-12-24 05:01",
+   "url": "https://www.etnews.com/20261223000326"
+  },
   {
    "id": "86c94a2aff80",
    "cat": "업무",
@@ -4926,6 +4936,19 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 15:49",
    "url": "https://www.hankyung.com/article/202612237590i"
+  },
+  {
+   "id": "a4807ed1b5d2",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "美 대중국 반도체 수출 규제 강화…엔비디아 신용등급 하락에 주가 4.6% 급락 - 뉴스워커",
+   "desc": "美 대중국 반도체 수출 규제 강화…엔비디아 신용등급 하락에 주가 4.6% 급락 뉴스워커",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 15:49",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90Wkdqbjg3VmxHZUhxMGtuSkRuRTdSYTZEYllsN3dfSTlQZ3p2M3RfNi1ObHczcVVQWTg3MXl2bmpSbHpTdy1Ea2lVVlBWYlJSbXhoRnJHSnZ4NDM3QmtBOHE4aE1mbjhjQUo0UF9ocXfSAXRBVV95cUxQSmNDejJnTHFhNGNISVlPSm0zVENtQm9nX0FTTGJCRUd2V3VucEJObXl6NE5uLU1UZ0ZlQTljVC04RTNNUmF1MVRlb2s5YU02VV9abXJzcUZYa211Q0ZLZVdPYVRZQVQ3NGdCTkdjQ0xmZHBwQQ?oc=5"
   },
   {
    "id": "fb195a19ea33",
@@ -43559,30 +43582,6 @@
    "src": "DART 공시",
    "date": "2026-12-18 14:53",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800456"
-  },
-  {
-   "id": "68a800f884fe",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)남화토건 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 14:52",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900437"
-  },
-  {
-   "id": "d8d2945c8e17",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "관료 퇴출 압박까지…’대중국 수출통제 허물기’ 엔비디아 로비전 - 연합뉴스TV",
-   "desc": "관료 퇴출 압박까지…’대중국 수출통제 허물기’ 엔비디아 로비전 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 14:46",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GYjZwTGlyNEhERElxVldlMC1nSnNNX3piOGVqTnJ6c2xzaWhFbkprRVc4RFllQkF3Snk0c1BmQjdkSmp6dml5RWViRnI5WUpfVjBNa29RMElZb1VDSElUQVB5azQ2N2M?oc=5"
   }
  ]
 }
