@@ -1,7 +1,197 @@
 {
- "updated": "2026-12-23 16:45",
+ "updated": "2026-12-23 17:00",
  "count": 4000,
  "items": [
+  {
+   "id": "2e87dd3dab14",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)태영건설 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000698"
+  },
+  {
+   "id": "6ba2d20b5087",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)화천기공 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800738"
+  },
+  {
+   "id": "efa807d4360f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)사람인 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900725"
+  },
+  {
+   "id": "1f01ebc1d383",
+   "cat": "IT",
+   "tags": [],
+   "title": "루드다이나믹스, 약국용 휴머노이드 '약매니저봇' 시연…2028년 판매",
+   "desc": "[지디넷코리아]루드다이나믹스가 내년 이족보행 휴머노이드 로봇의 완전자율보행 기술을 완성하고 2028년부터 약국에 제품을 판매한다.루드다이나믹스는 23일 인천 옵티마대학약국에서 '약매니저봇' 시연회를 열었다. 현장에서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:55",
+   "url": "https://zdnet.co.kr/view/?no=20261223165033"
+  },
+  {
+   "id": "b256cce577a9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화솔루션 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000695"
+  },
+  {
+   "id": "404bf0d860d1",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG엔솔 해킹 불똥 튄 전력망…정부·ESS 업계 보안체계 점검",
+   "desc": "사이버 공격으로 전력망 등 핵심 사회기반시설 가동이 멈출 수 있다는 우려가 커지자 정부와 에너지저장장치(ESS) 업계가 모여 대책을 논의했다.기후에너지환경부는 23일 서울 여의도 한국전력공사 전력기반센터에서 ESS…",
+   "src": "디일렉",
+   "date": "2026-12-23 16:54",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67324"
+  },
+  {
+   "id": "9844ce69ce8b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨씨에스 - 투자판단관련주요경영사항 (최대주주 보유주식 압류명령)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900720"
+  },
+  {
+   "id": "e77bddb653d9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이디테크놀로지 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900681"
+  },
+  {
+   "id": "b50daf25f5d4",
+   "cat": "업무",
+   "tags": [],
+   "title": "코웨이 환경분석센터 웹사이트, 웹어워드코리아 대상 수상",
+   "desc": "코웨이는 환경분석센터 웹사이트로 한국인터넷전문가 협회(KIPFA)가 주관하는 웹어워드 코리아 2026에서 정보서비스부문 통합 대상을 수상했다고 23일 밝혔다. 웹어워드 코리아는 국내 웹 전문가로 구성된 평가 위원단이…",
+   "src": "디일렉",
+   "date": "2026-12-23 16:51",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67337"
+  },
+  {
+   "id": "1524e95e1e8b",
+   "cat": "IT",
+   "tags": [],
+   "title": "대학생 1인 개발 게임 '포지택스', 스팀 판매량 70만장 돌파",
+   "desc": "[지디넷코리아]국내 대학생이 혼자 개발한 인디게임 '포지택스'가 글로벌 PC 게임 유통 플랫폼 스팀에서 누적 판매량 70만장을 돌파했다. 개발자는 이용자 의견을 반영해 후반부 콘텐츠를 확대할 계획이다.그레이브야드 데…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:50",
+   "url": "https://zdnet.co.kr/view/?no=20261223164617"
+  },
+  {
+   "id": "c0c52d1b29a3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SIMPAC - [기재정정]주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000687"
+  },
+  {
+   "id": "ffeee491b1fb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아인스팩씨엔에스 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000665"
+  },
+  {
+   "id": "edbcc14762ee",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK증권 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000667"
+  },
+  {
+   "id": "d74a68eab757",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제에 아시아 증시 희비…日·대만 하락, 코스피 반등 - 뉴스톱",
+   "desc": "美 반도체 수출통제에 아시아 증시 희비…日·대만 하락, 코스피 반등 뉴스톱",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:46",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPdVBGVTM2N0p1cVEtN0tiZ01uZ2MyaEs1c29RXzhQM3kwbUlRWmxJcEFaWTY3VVJ2UWZESUc2NGpWaFN1ZkdFSnpJcjU5aWF2QnpYVi1rMHZRMGhXWFE?oc=5"
+  },
+  {
+   "id": "07623a35def9",
+   "cat": "IT",
+   "tags": [],
+   "title": "블로믹스, '에오스레드' 신규 외형 시스템 글로리 도입",
+   "desc": "[지디넷코리아]블로믹스가 블루포션게임즈와 공동 서비스하는 에오스 레드에 캐릭터 외형을 꾸미고 능력치를 강화할 수 있는 신규 콘텐츠를 선보인다. 새해를 맞아 캐릭터 성장과 직업 변경을 지원하는 이벤트도 마련했다.블로믹…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:45",
+   "url": "https://zdnet.co.kr/view/?no=20261223164236"
+  },
+  {
+   "id": "cff8713c910b",
+   "cat": "IT",
+   "tags": [],
+   "title": "카페24 \"올해 거래액 10억원 이상 쇼핑몰 수 전년보다 11% 늘어\"",
+   "desc": "[지디넷코리아]카페24는 올해 1월부터 지난 16일까지 자사 커머스 플랫폼 기반 쇼핑몰의 거래 데이터를 분석한 결과 올해 거래액 10억원 이상을 기록한 쇼핑몰 수가 전년 동기 대비 10.6% 늘어났다고 23일 밝혔다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:44",
+   "url": "https://zdnet.co.kr/view/?no=20261223162251"
+  },
+  {
+   "id": "f2943958941a",
+   "cat": "IT",
+   "tags": [],
+   "title": "포스코 직원들이 원하는 차기 회장상은…'신뢰·소통·안전 경영'",
+   "desc": "[지디넷코리아]포스코 직원들이 차기 그룹 회장에게 가장 기대하는 리더십은 현장과 소통하며 경영진에 대한 신뢰를 회복하는 것으로 나타났다.포스코노동조합은 23일 경북 포항 포스코 본사 앞에서 기자회견을 열고 지난 14…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:44",
+   "url": "https://zdnet.co.kr/view/?no=20261223164423"
+  },
   {
    "id": "25e5720647ca",
    "cat": "공시",
@@ -13,6 +203,26 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:43",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800711"
+  },
+  {
+   "id": "4db83e66aeb5",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼양식품, 중국 자싱공장 준공...연간 11억 개 생산 체제 구축",
+   "desc": "[지디넷코리아]중국 사업 성장세를 이어가고 있는 삼양식품이 현지 생산거점을 확보하고 시장 공략을 본격화한다. 내년 1월 가동 예정인 자싱공장을 통해 공급 안정성을 높이고 현지 소비자 수요에 신속하게 대응한다는 전략이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:43",
+   "url": "https://zdnet.co.kr/view/?no=20261223162140"
+  },
+  {
+   "id": "70fb4f7496e9",
+   "cat": "IT",
+   "tags": [],
+   "title": "'딴짓' 뜬다...와디즈, 새해 5대 트렌드 키워드 선정",
+   "desc": "[지디넷코리아]와디즈가 올해 펀딩 데이터를 결산해 내년 주목할 5대 트렌드 키워드를 선정했다. 올해 1월 1일~12월 18일 와디즈에서 열린 펀딩 프로젝트 1만4273개의 카테고리별 펀딩액·참여 서포터 수·프로젝트명…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:43",
+   "url": "https://zdnet.co.kr/view/?no=20261223164329"
   },
   {
    "id": "ce502e47bdce",
@@ -27,6 +237,29 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800669"
   },
   {
+   "id": "fae255831105",
+   "cat": "사회",
+   "tags": [],
+   "title": "한진家 조승연 전 부사장 '정석기업' 지분 또 유찰....최저가 503억→257억",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 16:41",
+   "url": "https://www.hankyung.com/article/202612238509i"
+  },
+  {
+   "id": "44c35faf7e69",
+   "cat": "국제",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "美 의회 AI칩 수출통제에 中 반격 본격화...희토류 관리·단속 강화 조치 발표 - 생생비즈플러스",
+   "desc": "美 의회 AI칩 수출통제에 中 반격 본격화...희토류 관리·단속 강화 조치 발표 생생비즈플러스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:41",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZXo4cVZwcjJ6YUNab1oxVlgzSk9uRnppQk1GTVRXajZ6RkNWMzBWcEtDbVlqcDBvXy1tWmJ6SUcySlNYaVY0MVJBaHdUWEVQRW9VcFhPOXdHSTljTm9SQ1oxVnI5UjJLRlBVWQ?oc=5"
+  },
+  {
    "id": "eb17bd34ef21",
    "cat": "공시",
    "tags": [
@@ -37,6 +270,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000558"
+  },
+  {
+   "id": "8e1099516a11",
+   "cat": "IT",
+   "tags": [],
+   "title": "과학기술 혁신으로 미래전장 대응위한 국방 정책 협의회 출범",
+   "desc": "[지디넷코리아]혁신 과학기술로 미래 전장에 대응하기 위한 정책 협의회가 출범했다.과학기술정보통신부는 국방부 및 방위사업청과 공동으로 23일 서울청사 영상회의실에서 제1회 미래국방R&D 정책협의회를 개최했다.행사는 국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:36",
+   "url": "https://zdnet.co.kr/view/?no=20261223163626"
   },
   {
    "id": "cb1c3847f9e3",
@@ -437,6 +680,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-23 16:10",
    "url": "https://www.hankyung.com/article/202612238389i"
+  },
+  {
+   "id": "3da203ee98aa",
+   "cat": "사회",
+   "tags": [],
+   "title": "헌재, 이진숙 '방통위원장 자동 면직' 헌법소원 각하",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 16:10",
+   "url": "https://www.hankyung.com/article/202612238442i"
   },
   {
    "id": "7035e8f8f386",
@@ -1421,7 +1674,7 @@
    "id": "daf22c783a74",
    "cat": "사회",
    "tags": [],
-   "title": "'2인 체제' 방통위의 KBS 이사 임명...2심도 \"무효\"",
+   "title": "'2인 체제' 방통위의 KBS 이사 임명…2심도 \"무효\"",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-23 15:26",
@@ -43262,251 +43515,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-18 07:20",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15c2VvR1lhUnJMdUg2anYyRS1TNDFnb3gwR0E1dlVNbmY4Zzh1SHhIbGVjd2dFT1cyUjQwUklHRHMwQzdDdlI3SFA3LTdya1UzUFdTVFZ4MU9PX1JwMUdObVhqLWFZeU9IcUE?oc=5"
-  },
-  {
-   "id": "914e6e30f852",
-   "cat": "국제",
-   "tags": [],
-   "title": "러트닉 청문회서 여야 질타…엔비디아 AI칩 중국 유입 시 작동 차단 추진 - 톱스타뉴스",
-   "desc": "러트닉 청문회서 여야 질타…엔비디아 AI칩 중국 유입 시 작동 차단 추진 톱스타뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 07:11",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OTTJzLUtXbUVaT0ZVTmZNam41WTExb2ZUWnZmemhiVXZ4SEtjRUVZN3loalZBNEpRUXdCS3ViU3dxdzNTOGFBSG5GR193Wi1SLXJUZDRhM2s4NlA5d2V3SmxRU1FQYU0tWGl6dTFnVW11QQ?oc=5"
-  },
-  {
-   "id": "e99cf935fb39",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"삼성E&A, 2029년까지 계열사 일감만 29조원…목표가↑\"-하나",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 07:10",
-   "url": "https://www.hankyung.com/article/2026121876696"
-  },
-  {
-   "id": "0103349d51d3",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"만든 사람도 예약 실패\"…1500만개 팔린 '대박 케이크' 정체 [씬메이커]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 07:05",
-   "url": "https://www.hankyung.com/article/202612176209g"
-  },
-  {
-   "id": "96a2328cebb6",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 상무 \"수출통제 부실은 베선트 책임\"...공화·민주 초당적 '질타' - YTN",
-   "desc": "미 상무 \"수출통제 부실은 베선트 책임\"...공화·민주 초당적 '질타' YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 07:05",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIU0VKbUkyWDJDQWhyZmh0UEk5TG5ONjdaQU1jcnVaSUVaYnRIS1RDdENBMlhVZjlPajg2MVdxNldVNllVdE0ya3hOTVlfZjQ2S3ZnOWV3cV9FUzBVdkE?oc=5"
-  },
-  {
-   "id": "56346a6ee681",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "與野 집중 추궁당한 러트닉 “베선트 탓”…수출통제 실패책임 회피 일관 - 데일리안",
-   "desc": "與野 집중 추궁당한 러트닉 “베선트 탓”…수출통제 실패책임 회피 일관 데일리안",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 07:04",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNOG11blpmRExEbkhPTXp2MjhuemQydFREd1p3aGhZVDh3TE1MSnB3X05TRXJEQ25qenBiamZjakVfMzVQVEtlVUZmY2cyOVlqYXZoOTdUVUQ4bjh6US02Vm9VZ3pJOVNXRWh1eXY5ZUJzNlJjc2ZiRGR0QjhqLW9XYndQUU1ob3BIcUxqMzVHYldMdE0wLVFQeWozaHdrb1R6V0hab0tMVWFHYVMwTkpIR3dwRDVGZU5zeGVacS1UZVdlNmUyUm15TDJkZ0REd0l4U0N0ZkRTS0xDYloxZjFOS29kZUlJN1NUTGhGLXRrNU5UYTlmSlpLMndLcktSb1FpdDVfY2doZmxzbVZOQ3pwWXllQzM3N1k?oc=5"
-  },
-  {
-   "id": "810e77fdbcb1",
-   "cat": "사회",
-   "tags": [],
-   "title": "고려대 학생총회 2년 만에 개최…조희대 탄핵 규탄 안건 논의",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-18 07:04",
-   "url": "https://www.hankyung.com/article/2026121876497"
-  },
-  {
-   "id": "85b6a4f52f91",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"월 4만원 내고 분리수거 안 해요\"…MZ들 지갑 여는 이유",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-18 07:00",
-   "url": "https://www.hankyung.com/article/2026121771891"
-  },
-  {
-   "id": "9b3edf11d723",
-   "cat": "증권",
-   "tags": [],
-   "title": "AI 반도체 이틀째 질주…상무장관 옹호에 엔비디아 12%↑ [뉴욕증시 브리핑]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 06:58",
-   "url": "https://www.hankyung.com/article/2026121876376"
-  },
-  {
-   "id": "144bb915299b",
-   "cat": "증권",
-   "tags": [],
-   "title": "러트닉 \"앨리스 황 곧 기소…'상무부 책임' 베선트 주장 틀려\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 06:49",
-   "url": "https://www.hankyung.com/article/2026121876367"
-  },
-  {
-   "id": "3b8c2fdca9cf",
-   "cat": "IT",
-   "tags": [],
-   "title": "노벨상 수상팀도 해체…구글 관료주의 깨는 '비선실세' 세르게이 브린",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-18 06:43",
-   "url": "https://www.hankyung.com/article/202612187631i"
-  },
-  {
-   "id": "cb665ab1a997",
-   "cat": "증권",
-   "tags": [],
-   "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 06:41",
-   "url": "https://www.hankyung.com/article/202612187634i"
-  },
-  {
-   "id": "134c3d1ce081",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "뉴욕 증시 급등했지만…'기대 이하' 마이크론 실적 전망이 발목 잡나 [월가 업&다운]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 06:30",
-   "url": "https://www.hankyung.com/article/202612187622i"
-  },
-  {
-   "id": "ea4aca260bcd",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "\"배당 못한 53조 풀린다\"…'하루새 15% 급등' 개미 환호 [종목+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 06:30",
-   "url": "https://www.hankyung.com/article/2026121768016"
-  },
-  {
-   "id": "9f5e8c8b59cc",
-   "cat": "증권",
-   "tags": [],
-   "title": "CES 활약 기대로 질주한 '로봇주'…과거 성적표 보니 [이수의 ETF줌인]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 06:30",
-   "url": "https://www.hankyung.com/article/2026121768366"
-  },
-  {
-   "id": "a2da34c6f09f",
-   "cat": "업무",
-   "tags": [
-    "신생·주목",
-    "통상·관세"
-   ],
-   "title": "[아듀2026] 반도체 흔든 美 관세·中 추격…젠슨 황 파동까지 - IT조선",
-   "desc": "[아듀2026] 반도체 흔든 美 관세·中 추격…젠슨 황 파동까지 IT조선",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 06:30",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tQm5VeEJNdzBVbk1ySGVEdXdpV3ZoRWVYdUVfSk5qR1dwQ3czNDZ3SXo1MElCNzQxb1FOT0VBVE1RLXRIQ3plVkRrTzc0OXlRdkJTX1k3c01LeWNsTEhWTUYzTXdXak9ZaUF5T01NTkrSAXRBVV95cUxOTl9WOGk0UzVSZTRVd3IwOXE0TWJra3phM3UxYl8xYW5vQ3QyVWRRVGE3bUpwV01lVWF4Y2Q4WV95emtva2ppdmZ6U2ZTNkx1THp5VzVRanRkeDJhNl9QZzhSSlpiX201M1ZDdjFvREpLeHdqRg?oc=5"
-  },
-  {
-   "id": "4fa25328e08f",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "러트닉 “中 수출 통제는 베선트 책임…앨리스 황 기소될 것” - 헤럴드경제",
-   "desc": "러트닉 “中 수출 통제는 베선트 책임…앨리스 황 기소될 것” 헤럴드경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 06:21",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zejIzdHRvcTljX1BIeG9DNHJIdWNpYTA3WTItVGJ3dFVLcEU5M0hnWjJzMmNHZFBnZ3c4dWRrbU9WazlLOVF3WVdMMmc1WG1OeU9iMWhB?oc=5"
-  },
-  {
-   "id": "2837adfba4bb",
-   "cat": "일반",
-   "tags": [],
-   "title": "“10대 소녀들 포섭해 군인 독살 사주”…러시아에 제기된 의혹",
-   "desc": "러시아 정보기관이 심리적·경제적으로 취약한 우크라이나 10대 소녀들을 포섭해 우크라이나 군인들을 살해하도록 사주하고 있다는 의혹이 제기됐다. 러시아 요원들은 소녀들에게 선물을 주거나 연인 행세를 하며 환심을 산 뒤…",
-   "src": "전자신문",
-   "date": "2026-12-18 06:00",
-   "url": "https://www.etnews.com/20261217000419"
-  },
-  {
-   "id": "dccef454bf18",
-   "cat": "경제",
-   "tags": [],
-   "title": "임원 600명 연봉 인상 포기했는데…삼성에 또 날아든 악재 [테크로그]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 06:00",
-   "url": "https://www.hankyung.com/article/202612176579g"
-  },
-  {
-   "id": "1515775125c5",
-   "cat": "경제",
-   "tags": [],
-   "title": "가족 4명이 집에서 한우 먹어도 21만원? '진짜 무서운 건…' [프라이스&]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 06:00",
-   "url": "https://www.hankyung.com/article/202612164837i"
-  },
-  {
-   "id": "9a0a1b64948b",
-   "cat": "사회",
-   "tags": [],
-   "title": "7표 받고 회장 됐는데…상인 38명의 서명이 불러온 반전 [판결문 속의 세상]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-18 06:00",
-   "url": "https://www.hankyung.com/article/202612152031i"
-  },
-  {
-   "id": "8dbaf48acedb",
-   "cat": "증권",
-   "tags": [],
-   "title": "외국인, 11월 K주식 20조 던졌다…석 달째 '팔자'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 06:00",
-   "url": "https://www.hankyung.com/article/2026121766486"
-  },
-  {
-   "id": "aeef2253c3e5",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"1억 굴리려다 1600만원 증발\"…석 달 새 비명 터졌다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 06:00",
-   "url": "https://www.hankyung.com/article/2026121771621"
-  },
-  {
-   "id": "211e90c1a3d4",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "김정관 “기존 한미 관세합의 존중해야” - 세계일보",
-   "desc": "김정관 “기존 한미 관세합의 존중해야” 세계일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zWDFIR1VqSEFfa2x0YUd1a0c2RV9LYTQxTVhfcGM4RUFUOHB0OUd4Rll0MUNRS0FzbVdpa1JYTmwwNjlhSUgzQmo0SEhxTGVTR3ljVWNTcXU?oc=5"
   }
  ]
 }
