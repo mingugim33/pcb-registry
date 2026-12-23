@@ -1,7 +1,173 @@
 {
  "month": "2026-12",
- "count": 14939,
+ "count": 14959,
  "items": [
+  {
+   "id": "f902eb5e47c0",
+   "cat": "IT",
+   "tags": [],
+   "title": "넷마블 ‘솔: 인챈트’, 크리스마스 던전 ‘눈꽃 들판’ 추가",
+   "desc": "[지디넷코리아]넷마블이 ‘솔: 인챈트’에 크리스마스 이벤트 던전과 시즌 보상을 추가했다.넷마블은 PC·모바일 MMORPG ‘솔: 인챈트’에 이벤트 던전 ‘눈꽃 들판’을 포함한 크리스마스 업데이트를 적용했다고 23일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 14:30",
+   "url": "https://zdnet.co.kr/view/?no=20261223142759"
+  },
+  {
+   "id": "9765b8f2ab3d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엘오티베큠 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 14:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900342"
+  },
+  {
+   "id": "6758a8195722",
+   "cat": "IT",
+   "tags": [],
+   "title": "오픈베이스, 생성형 AI 데이터 유출·침해 확산 막는 보안 전략 제시",
+   "desc": "[지디넷코리아]오픈베이스가 기업 내 생성형 인공지능(AI) 활용 과정에서 데이터 유출을 막고 보안 사고 발생 시 피해 확산을 줄이기 위한 제로 트러스트 전략을 제시했다.오픈베이스는 지난 22일 서울 용산 아이파크몰…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 14:29",
+   "url": "https://zdnet.co.kr/view/?no=20261223142913"
+  },
+  {
+   "id": "196ea5dc6aea",
+   "cat": "업무",
+   "tags": [],
+   "title": "ST, AWS와 수십억달러 장기계약",
+   "desc": "ST마이크로일렉트로닉스가 아마존웹서비스(AWS)와 수십억달러 규모의 장기 공급 계약을 맺었다. 인공지능(AI) 데이터센터의 광 인터커넥트에 쓰이는 인화인듐(InP) 기반 연속파 레이저를 대규모로 공급한다.ST는 AW…",
+   "src": "디일렉",
+   "date": "2026-12-23 14:28",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67294"
+  },
+  {
+   "id": "ff4975a70095",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "SAP, 자율 AI 경영계획 스타트업 '피그먼트' 인수 논의",
+   "desc": "글로벌 기업용 소프트웨어 업체 SAP가 경영계획(Business Planning) 소프트웨어 스타트업 '피그먼트 SAS(Pigment SAS)' 인수를 논의 중이다. 자율 인공지능(AI) 사업을 강화하기 위한 포석으…",
+   "src": "디일렉",
+   "date": "2026-12-23 14:28",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67311"
+  },
+  {
+   "id": "378f393320d8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 14:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000335"
+  },
+  {
+   "id": "36201cc62c10",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱 - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 14:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800366"
+  },
+  {
+   "id": "71d839e66fb2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "S&P, 엔비디아 신용등급 'AA-'로 하향",
+   "desc": "국제신용평가사 스탠더드앤드푸어스(S&P)가 엔비디아의 신용등급을 한 단계 낮췄다. 인공지능(AI) 반도체 시장에서의 경쟁력과 재무 건전성은 여전히 높지만 수출통제 위반 의혹과 내부통제 부실이 향후 사업에 악영향을 미…",
+   "src": "디일렉",
+   "date": "2026-12-23 14:23",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67307"
+  },
+  {
+   "id": "41d0e783d238",
+   "cat": "IT",
+   "tags": [],
+   "title": "오리온, '찍먹' K스낵 앞세워 세계 시장 공략",
+   "desc": "[지디넷코리아]음식에 소스를 찍어 먹는 '찍먹' 문화가 해외에서도 주목받으면서 오리온이 다양한 소스를 접목한 K스낵을 세계 시장에 내놨다.오리온은 한국을 비롯해 중국과 베트남 등에서 오!감자, 예감, 나쵸, 꼬북칩…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 14:23",
+   "url": "https://zdnet.co.kr/view/?no=20261223134931"
+  },
+  {
+   "id": "5e731cd42ed4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱글로벌 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 14:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800357"
+  },
+  {
+   "id": "9b374dd45544",
+   "cat": "업무",
+   "tags": [],
+   "title": "파네시아, AMD와 CXL 메모리 확장 협력",
+   "desc": "파네시아가 AMD와 여러 서버 랙이 하나의 대용량 메모리를 공유할 수 있는 인공지능(AI) 데이터센터 기술을 개발한다.파네시아는 자체 개발한 'PCIe 6.4-CXL 3.2 퓨전 스위치'와 AMD의 EPYC 서버 프…",
+   "src": "디일렉",
+   "date": "2026-12-23 14:22",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67286"
+  },
+  {
+   "id": "57676ab6e7d0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)LIG디펜스앤에어로스페이스 - [기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 14:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000337"
+  },
+  {
+   "id": "5128a9557b6c",
+   "cat": "업무",
+   "tags": [],
+   "title": "에스팀, 패션 넘어 AI·로봇으로 무대 확장",
+   "desc": "[지디넷코리아]글로벌 패션 콘텐츠 크리에이션 기업 에스팀이 패션 분야에서 쌓은 기획·연출 역량을 인공지능(AI)과 로봇 등 미래 기술 영역으로 확장하고 있다. 에스팀은 갤럭시코퍼레이션이 올해 국내와 미국 뉴욕, 홍콩…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261223141029"
+  },
+  {
+   "id": "177c3afe9658",
+   "cat": "IT",
+   "tags": [],
+   "title": "HCL테크, AMD AI 팩토리 허브 개소",
+   "desc": "[지디넷코리아] 첸나이, 인도, 2026년 12월 23일 /PRNewswire/ -- 글로벌 선도 기술 기업 HCL테크(HCLTech) (NSE: HCLTECH) (BSE: HCLTECH)가 오늘 첸나이에 AMD A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261223141004"
+  },
+  {
+   "id": "b32f5e3f16b4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)쎄트렉아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 14:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900319"
+  },
   {
    "id": "5250957950b2",
    "cat": "업무",
@@ -14,6 +180,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 14:09",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tREJqZzNoZTg2Q2NpSnpwWU94UFpWdlpDT0FnTjIxXzFQcHk5MmFCT2Y0dno4aGp5R0RHczR1WUF4azVqdGhkVkhBZGl4VjVfamIzYU54YU5HQ2ZGalFoYW1OaURPYjg?oc=5"
+  },
+  {
+   "id": "fa5760a2dba1",
+   "cat": "일반",
+   "tags": [],
+   "title": "[AI·SW마에스트로 창업 우수팀] ④Q.E.D., 수학 풀이 막힌 지점 AI가 진단…앱 '푸리' 유료화 성과",
+   "desc": "과학기술정보통신부가 주최하고 정보통신기획평가원(IITP)과 한국정보산업연합회(FKII)가 주관하는 인공지능(AI)·소프트웨어(SW)마에스트로 사업이 교육생의 창업·사업화까지 지원 영역을 넓혔다. 올해 처음 도입한 창…",
+   "src": "전자신문",
+   "date": "2026-12-23 14:00",
+   "url": "https://www.etnews.com/20261223000315"
   },
   {
    "id": "b05afb9129ec",
@@ -188,6 +364,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223133619"
   },
   {
+   "id": "17dc76d867a2",
+   "cat": "일반",
+   "tags": [],
+   "title": "[공공기관 2차 지방이전] 한은 세종·농협 전북·코트라 부산행",
+   "desc": "정부가 공공기관 174곳의 지방이전을 확정했다. 2005년 1차 지방이전 계획 발표 이후 21년 만의 대규모 공공기관 재배치다. 전체 이전 대상의 42.5%인 74개 기관이 충청권에 집중됐다. 한국은행과 농협중앙회는…",
+   "src": "전자신문",
+   "date": "2026-12-23 13:29",
+   "url": "https://www.etnews.com/20261223000279"
+  },
+  {
    "id": "ff14e2a5099e",
    "cat": "사회",
    "tags": [],
@@ -228,6 +414,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 13:25",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZ3g3SWd2Q05pQVFQblNveGlIMlFjX0daS2VDZ2tSTWQ1QXBwOE9XcTY1aEtJWUhVOW5fRlRhcnVkWE5lTjRZSXFvR21NZw?oc=5"
+  },
+  {
+   "id": "31ec106b17d5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, '대만향 통제 품목 선적' 자체 조사…국내 HBM·AI 서버 공급망 불똥 튀나",
+   "desc": "국제신용평가사 스탠더드앤드푸어스(S&P)가 엔비디아의 대만향 수출통제 품목 선적 자체 조사에 주목하며 컴플라이언스 리스크를 경고했다. 미국 의회가 대중 수출통제 패키지 법안을 통과시키는 등 미 정치권의 규제 압박이…",
+   "src": "전자신문",
+   "date": "2026-12-23 13:25",
+   "url": "https://www.etnews.com/20261223000274"
   },
   {
    "id": "5e2d89c63c5b",
@@ -1222,6 +1420,18 @@
    "src": "전자신문",
    "date": "2026-12-23 10:58",
    "url": "https://www.etnews.com/20261223000208"
+  },
+  {
+   "id": "628ccd927a05",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 무연탄 관세 1월 11일 시행…한국산 합산 15% - 팸타임스 FAM Times",
+   "desc": "미국 무연탄 관세 1월 11일 시행…한국산 합산 15% 팸타임스 FAM Times",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 10:58",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YTFZKX0Y5eENlR0R1eDFlMUxTdG80MTItRWl0cVliSFVoc0t5WHJPRmIyT0JJLWxQODNZel8zUGhhQ2liRWtxSFdaU1pQLUJGd19OZmVYZ3kwUzRuaEVTVGVqa3lkSlhFQUVGd2hB?oc=5"
   },
   {
    "id": "3d42fc38c504",
@@ -2694,6 +2904,20 @@
    "src": "한국경제 증권",
    "date": "2026-12-23 09:26",
    "url": "https://www.hankyung.com/article/2026122370296"
+  },
+  {
+   "id": "0f6a1468353c",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "美 대중 반도체 수출통제 강화에 희토류주 급등…유니온머티리얼 上 - TradingView",
+   "desc": "美 대중 반도체 수출통제 강화에 희토류주 급등…유니온머티리얼 上 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 09:26",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pQVhJZDlCOWxvVHo5SC1GY3dGZklEVmo1d1dfdDJVTFZrYzlxYnhwMXNmM0ZSSjNaLU1FZHFYQWJ6eHJwd1hpOHZfWHFLLUl1UzVtNmMweXlXeUJWUlVhSHVvUGl2Vk14?oc=5"
   },
   {
    "id": "41e2964d6bd3",
