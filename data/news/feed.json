@@ -1,7 +1,57 @@
 {
- "updated": "2026-12-23 12:45",
+ "updated": "2026-12-23 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "253f1c82e0fe",
+   "cat": "업무",
+   "tags": [],
+   "title": "OLED Emitter Systems, Part 5: Polymer and Solution-Processed OLEDs, the Printing Dream, Delivered Late",
+   "desc": "The OLED emitter is the material at the heart of every pixel, the part of the OLED stack that actually emits the light.…",
+   "src": "OLED-Info",
+   "date": "2026-12-23 13:00",
+   "url": "https://www.oled-info.com/oled-emitter-systems-part-5-polymer-and-solution-processed-oleds-printing-dream"
+  },
+  {
+   "id": "5974e4bfdcc1",
+   "cat": "IT",
+   "tags": [],
+   "title": "[기고] 연금저축 넣고도 세액공제 '0원'이었다면…올해 납입액으로 돌려받는다",
+   "desc": "[지디넷코리아]연말을 앞두고 연금저축과 개인형퇴직연금(IRP)에 막판 납입을 서두르는 직장인이 많다. 연금계좌에 넣은 돈은 연 900만원(연금저축은 600만원)까지 납입액의 12~15%를 세금에서 깎아준다. 총급여…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:58",
+   "url": "https://zdnet.co.kr/view/?no=20261223121843"
+  },
+  {
+   "id": "4804a8223573",
+   "cat": "IT",
+   "tags": [],
+   "title": "배경훈 부총리 \"모두의 AI 이용자 주말보다 20% 늘었다\"",
+   "desc": "[지디넷코리아]배경훈 부총리 겸 과학기술정보통신부 장관이 전 국민 인공지능(AI) 서비스 ‘모두의 AI’ 이용자가 주말 대비 20%가량 늘었다며 출시 초기 흥행 부진 우려를 일축했다. 향후 3개월간 서비스 기반을 다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:57",
+   "url": "https://zdnet.co.kr/view/?no=20261223114028"
+  },
+  {
+   "id": "08f1edb46e26",
+   "cat": "IT",
+   "tags": [],
+   "title": "공공 AI 전환 가속…올해만 AI 서비스 580건 신규 도입",
+   "desc": "[지디넷코리아]국내 공공부문에서 운영 중인 인공지능(AI) 활용 서비스가 1100건을 넘어선 것으로 나타났다.전체 서비스의 약 80%가 최근 2년 사이 도입된 가운데 내부 행정 효율화를 중심으로 AI 전환(AX)이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:54",
+   "url": "https://zdnet.co.kr/view/?no=20261223125411"
+  },
+  {
+   "id": "2e52a992f3cd",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"섬에 계신 할머니 생각나”...LG헬로비전 나눔에 1만3424명 동참",
+   "desc": "[지디넷코리아]LG헬로비전 임직원이 월급을 조금씩 떼어 마련한 기금에 누리꾼 1만 3424명이 힘을 보탰다. 네이버 해피빈과 함께하는 ‘마음나눔 더블기부’ 캠페인을 시작한 이래 가장 많은 인원이 참여했다.LG헬로비전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:53",
+   "url": "https://zdnet.co.kr/view/?no=20261223125331"
+  },
   {
    "id": "efe05cdc0186",
    "cat": "업무",
@@ -121,6 +171,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800211"
   },
   {
+   "id": "0f53bc4c38cb",
+   "cat": "경제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "공정위, 대우학원 제재 착수…아주대병원에 의약품 고가 납품 혐의",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 12:08",
+   "url": "https://www.hankyung.com/article/202612237650i"
+  },
+  {
    "id": "a8b25155f037",
    "cat": "사회",
    "tags": [],
@@ -201,6 +263,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223105222"
   },
   {
+   "id": "9b9131f2f774",
+   "cat": "경제",
+   "tags": [],
+   "title": "55만원짜리 패딩의 굴욕…영하 1도서 입혔더니 '대반전'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 12:00",
+   "url": "https://www.hankyung.com/article/202612237579g"
+  },
+  {
    "id": "ba20b3db018f",
    "cat": "IT",
    "tags": [],
@@ -255,6 +327,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223112756"
   },
   {
+   "id": "bea8db8f8256",
+   "cat": "경제",
+   "tags": [],
+   "title": "목욕탕 갈 때도 '장비빨'…5만원짜리 모자까지 등장했다 [트렌드+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 11:45",
+   "url": "https://www.hankyung.com/article/202612237399g"
+  },
+  {
    "id": "74056258a6fe",
    "cat": "일반",
    "tags": [],
@@ -268,7 +350,7 @@
    "id": "1d2e4217b5d5",
    "cat": "경제",
    "tags": [],
-   "title": "이마트, 기본급 40개월·위로금 2500만원…장기근속자 대상 권고사직",
+   "title": "기본급 40개월치 준다는데…이마트 '퇴직 카드'에 노조 부글",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-23 11:41",
@@ -342,7 +424,7 @@
    "id": "d46faa2a8ef4",
    "cat": "경제",
    "tags": [],
-   "title": "산타랠리 너무 기대말고 \"다우의 개(Dog) 주목\"[박신영의 월가 아나토미]",
+   "title": "'산타랠리' 너무 기대 말라…월가 \"다우의 개(Dog) 주목\" [박신영의 월가 아나토미]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-23 11:25",
@@ -43292,98 +43374,6 @@
    "src": "DART 공시",
    "date": "2026-12-17 16:57",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800679"
-  },
-  {
-   "id": "89a2450b941a",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)에어부산 - 최대주주변경",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-17 16:57",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800668"
-  },
-  {
-   "id": "b495d78182be",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)한화모멘텀 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-17 16:57",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217000537"
-  },
-  {
-   "id": "a22e88094be9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)아시아나IDT - 최대주주등소유주식변동신고서(최대주주변경시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-17 16:56",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800709"
-  },
-  {
-   "id": "a71d6c1280ba",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)효성 - 타법인주식및출자증권취득결정 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-17 16:55",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800692"
-  },
-  {
-   "id": "97e4ddddf933",
-   "cat": "업무",
-   "tags": [],
-   "title": "자연어로 물으면 배송 조회·패킹 영상 연결…품고, 물류 AI ‘바코’ 검증",
-   "desc": "[지디넷코리아]두핸즈가 운영하는 풀필먼트 서비스 품고가 자체 개발한 고객향 AI 에이전트 '바코'의 비공개 베타 테스트(CBT)를 진행하고 있다. 자체 물류 시스템과 품고 물류 현장에서 쌓은 운영 지능(OI, Ope…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 16:54",
-   "url": "https://zdnet.co.kr/view/?no=20261217165411"
-  },
-  {
-   "id": "4b7686c2fbca",
-   "cat": "IT",
-   "tags": [],
-   "title": "2174억 K-에듀파인 사업 협상 재개…경찰 수사 계속",
-   "desc": "[지디넷코리아]입찰 참가자격 논란으로 두 달 넘게 중단됐던 2174억원 규모 K-에듀파인 고도화 사업 기술협상이 재개됐다. 다만 입찰자격에 대한 조달청의 최종 판단 근거가 공개되지 않은 데다 평가위원 명단 사전 유출…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 16:52",
-   "url": "https://zdnet.co.kr/view/?no=20261217164348"
-  },
-  {
-   "id": "b57edcc61058",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "코트라, 美 상호관세 환급 지원…중소기업 75곳 8200만달러 수령 - 전자신문",
-   "desc": "코트라, 美 상호관세 환급 지원…중소기업 75곳 8200만달러 수령 전자신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 16:52",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XZC1rN1U0QnpXZ01BNC1manpDOXhMTmpwckxUR2o2OXgzSlRhaWRTcFF6ekFjNExRQ3BfaEFTQktsSzNvblFEYkFQRFlsZw?oc=5"
-  },
-  {
-   "id": "e91efcc00275",
-   "cat": "업무",
-   "tags": [
-    "공시"
-   ],
-   "title": "에스넷시스템, 주당 200원 현금배당 결정…전년 대비 100% 증액",
-   "desc": "에스넷시스템이 2026년 결산 현금배당으로 보통주 1주당 200원을 지급하기로 이사회에서 결정하고, 제28기 정기주주총회 안건으로 상정한다고 공시했다.전년도 주당 배당금 100원 대비 100% 증가했으며 배당금 총액…",
-   "src": "디일렉",
-   "date": "2026-12-17 16:51",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66991"
   }
  ]
 }

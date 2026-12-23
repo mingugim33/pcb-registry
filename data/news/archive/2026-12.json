@@ -1,7 +1,57 @@
 {
  "month": "2026-12",
- "count": 14891,
+ "count": 14899,
  "items": [
+  {
+   "id": "253f1c82e0fe",
+   "cat": "업무",
+   "tags": [],
+   "title": "OLED Emitter Systems, Part 5: Polymer and Solution-Processed OLEDs, the Printing Dream, Delivered Late",
+   "desc": "The OLED emitter is the material at the heart of every pixel, the part of the OLED stack that actually emits the light.…",
+   "src": "OLED-Info",
+   "date": "2026-12-23 13:00",
+   "url": "https://www.oled-info.com/oled-emitter-systems-part-5-polymer-and-solution-processed-oleds-printing-dream"
+  },
+  {
+   "id": "5974e4bfdcc1",
+   "cat": "IT",
+   "tags": [],
+   "title": "[기고] 연금저축 넣고도 세액공제 '0원'이었다면…올해 납입액으로 돌려받는다",
+   "desc": "[지디넷코리아]연말을 앞두고 연금저축과 개인형퇴직연금(IRP)에 막판 납입을 서두르는 직장인이 많다. 연금계좌에 넣은 돈은 연 900만원(연금저축은 600만원)까지 납입액의 12~15%를 세금에서 깎아준다. 총급여…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:58",
+   "url": "https://zdnet.co.kr/view/?no=20261223121843"
+  },
+  {
+   "id": "4804a8223573",
+   "cat": "IT",
+   "tags": [],
+   "title": "배경훈 부총리 \"모두의 AI 이용자 주말보다 20% 늘었다\"",
+   "desc": "[지디넷코리아]배경훈 부총리 겸 과학기술정보통신부 장관이 전 국민 인공지능(AI) 서비스 ‘모두의 AI’ 이용자가 주말 대비 20%가량 늘었다며 출시 초기 흥행 부진 우려를 일축했다. 향후 3개월간 서비스 기반을 다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:57",
+   "url": "https://zdnet.co.kr/view/?no=20261223114028"
+  },
+  {
+   "id": "08f1edb46e26",
+   "cat": "IT",
+   "tags": [],
+   "title": "공공 AI 전환 가속…올해만 AI 서비스 580건 신규 도입",
+   "desc": "[지디넷코리아]국내 공공부문에서 운영 중인 인공지능(AI) 활용 서비스가 1100건을 넘어선 것으로 나타났다.전체 서비스의 약 80%가 최근 2년 사이 도입된 가운데 내부 행정 효율화를 중심으로 AI 전환(AX)이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:54",
+   "url": "https://zdnet.co.kr/view/?no=20261223125411"
+  },
+  {
+   "id": "2e52a992f3cd",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"섬에 계신 할머니 생각나”...LG헬로비전 나눔에 1만3424명 동참",
+   "desc": "[지디넷코리아]LG헬로비전 임직원이 월급을 조금씩 떼어 마련한 기금에 누리꾼 1만 3424명이 힘을 보탰다. 네이버 해피빈과 함께하는 ‘마음나눔 더블기부’ 캠페인을 시작한 이래 가장 많은 인원이 참여했다.LG헬로비전…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:53",
+   "url": "https://zdnet.co.kr/view/?no=20261223125331"
+  },
   {
    "id": "efe05cdc0186",
    "cat": "업무",
@@ -121,6 +171,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800211"
   },
   {
+   "id": "0f53bc4c38cb",
+   "cat": "경제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "공정위, 대우학원 제재 착수…아주대병원에 의약품 고가 납품 혐의",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 12:08",
+   "url": "https://www.hankyung.com/article/202612237650i"
+  },
+  {
    "id": "a8b25155f037",
    "cat": "사회",
    "tags": [],
@@ -201,6 +263,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223105222"
   },
   {
+   "id": "9b9131f2f774",
+   "cat": "경제",
+   "tags": [],
+   "title": "55만원짜리 패딩의 굴욕…영하 1도서 입혔더니 '대반전'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 12:00",
+   "url": "https://www.hankyung.com/article/202612237579g"
+  },
+  {
    "id": "ba20b3db018f",
    "cat": "IT",
    "tags": [],
@@ -253,6 +325,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 11:45",
    "url": "https://zdnet.co.kr/view/?no=20261223112756"
+  },
+  {
+   "id": "bea8db8f8256",
+   "cat": "경제",
+   "tags": [],
+   "title": "목욕탕 갈 때도 '장비빨'…5만원짜리 모자까지 등장했다 [트렌드+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 11:45",
+   "url": "https://www.hankyung.com/article/202612237399g"
   },
   {
    "id": "74056258a6fe",
