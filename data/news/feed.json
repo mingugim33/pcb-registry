@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-23 08:45",
+ "updated": "2026-12-23 09:00",
  "count": 4000,
  "items": [
+  {
+   "id": "eae3466af38c",
+   "cat": "IT",
+   "tags": [],
+   "title": "농심이 자본잠식된 냉동김밥 '올곧'에 투자한 이유",
+   "desc": "[지디넷코리아]라면을 앞세워 해외시장을 공략해 온 농심이 '냉동김밥' 성장 가능성에 주목하고 있다. 2030년까지 해외 매출 비중을 60% 이상으로 끌어올리겠다는 목표를 세운 회사가 미국 현지 생산기지 구축을 추진…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 08:55",
+   "url": "https://zdnet.co.kr/view/?no=20261222225103"
+  },
+  {
+   "id": "603ed2118a34",
+   "cat": "IT",
+   "tags": [],
+   "title": "인디제이, 로보택시용 ‘눈치VX’ 고도화…탑승자 개인별 반응 기억",
+   "desc": "[지디넷코리아]감성 인공지능(AI) 전문기업 인디제이(inDJ·대표 정우주)는 자동차 탑승자의 감정 변화를 읽는 로보택시용 AI 플랫폼 ‘눈치VX(Noonchee-VX)’에 개인별 경험을 기억하는 기능을 차량용 기기…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 08:53",
+   "url": "https://zdnet.co.kr/view/?no=20261223085325"
+  },
+  {
+   "id": "8c7e641b4460",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 반도체 수출통제법 서명에 \"두고 보자\" - 파이낸셜뉴스",
+   "desc": "트럼프, 반도체 수출통제법 서명에 \"두고 보자\" 파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:52",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1UWlHVVNNd2RUVTZndXN2V2hTOWNROHhTLUsydmMyVEhIdE9SWS04ekw4WFREeTlFY21MZ2dkX0NLcS1xbHJRWjJ4c24zYTJXWGprcTlkbXZpQQ?oc=5"
+  },
+  {
+   "id": "14c0dee82151",
+   "cat": "IT",
+   "tags": [
+    "신소재"
+   ],
+   "title": "매출 35배 키운 LS에코에너지 베트남 법인…AI·희토류로 승부수",
+   "desc": "[지디넷코리아]LS에코에너지가 베트남 생산법인 LSCV를 중심으로 인공지능(AI) 데이터센터용 전력설비와 희토류 금속 사업을 본격화한다.LS에코에너지는 LSCV가 지난 22일 창립 20주년 기념식을 열고 향후 사업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 08:44",
+   "url": "https://zdnet.co.kr/view/?no=20261223084456"
+  },
+  {
+   "id": "591cd0ac6847",
+   "cat": "IT",
+   "tags": [],
+   "title": "고려대 권헌영 교수 연구진, 보건복지 개인정보보호센터 발전 방안 논의",
+   "desc": "[지디넷코리아]고려대학교 정보보호대학원 권헌영 교수와 연구진은 7일 고려대에서 ‘보건복지 개인정보보호센터 중장기 발전 방안 연구’의 제3차 전문가 협의체 회의를 개최했다. 이날 회의에서는 보건복지 분야 특성을 반영한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 08:44",
+   "url": "https://zdnet.co.kr/view/?no=20261223084409"
+  },
+  {
+   "id": "7603215b8905",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 하락 - 산업일보",
+   "desc": "[구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 하락 산업일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:44",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPdEQ5NGFxSmNQTTQweUlMNE11QU1wTXBGNkZJVGFVeFA3QjVuWkprcGhEX3BhbUVld2JrNExtYk1Qc2VY?oc=5"
+  },
+  {
+   "id": "b108acda0ed8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 신용등급 강등에 4%대 하락…반도체 수출 규제도 부담 - 블루밍비트",
+   "desc": "엔비디아, 신용등급 강등에 4%대 하락…반도체 수출 규제도 부담 블루밍비트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:44",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5VXM3cEZ5bVFwbWRBaTFLbjE0WE85ZXlSNnJpVWpMU2ZLdWNtVW5oVkg3bVVIY1hESFhZOEZISkNQMXJkV0ZUaEhXUVRGSUx1?oc=5"
+  },
+  {
+   "id": "6dd8f93271fe",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속 - 이투데이",
+   "desc": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속 이투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:43",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KNkxJZC1XVTFSU1hKODM1cXAzTE1iSXBGRWd4QWZ2RzRoR19VS0ZuY0R0UGxHWEZjdHp2Z3YyZ2FzTEdseUlVdWNMS3ctejY3RUgxQQ?oc=5"
+  },
   {
    "id": "c3704ddee041",
    "cat": "업무",
@@ -15,6 +106,16 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EUXZXM0pFU0FFX2FQQ01selBtMGxZMFVCMXl3SDNMXzlzTGJOWmJna1RYNUFvMFhsazdmU3Vzck5IWDByc2lqemV6MFZmUnkxaHpUUnpkcjQwZHZNV2xoSQ?oc=5"
   },
   {
+   "id": "74f91458fc6a",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버, 공정거래 자율준수 프로그램 3년 연속 AA 등급 획득",
+   "desc": "[지디넷코리아]네이버가 공정거래 자율준수 프로그램(Compliance Program, 이하 CP)에서 IT플랫폼 기업 최초로 3년 연속 AA(더블 에이) 등급을 획득했다. 회사는 23일 경기도 성남시 1784 사옥에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 08:37",
+   "url": "https://zdnet.co.kr/view/?no=20261223082933"
+  },
+  {
    "id": "6873a4614cc1",
    "cat": "사회",
    "tags": [],
@@ -25,6 +126,26 @@
    "url": "https://www.hankyung.com/article/202612236816i"
   },
   {
+   "id": "e97efdcffed0",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성디스플레이, CES서 최대밝기 5200니트 QD-OLED 공개",
+   "desc": "[지디넷코리아]삼성디스플레이가 다음달 미국에서 열리는 CES에서 최대 휘도(밝기) 5200니트 퀀텀닷(QD)-유기발광다이오드(OLED) 신제품을 공개한다고 23일 밝혔다. 2027년형 신제품 최대 밝기 5200니트는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 08:34",
+   "url": "https://zdnet.co.kr/view/?no=20261223081941"
+  },
+  {
+   "id": "63b169751260",
+   "cat": "IT",
+   "tags": [],
+   "title": "지식의 희소성이 사라진 시대, 학습의 가치는 어디에 있는가",
+   "desc": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관련 최신 트렌드와 인사이트를 전달합니다.[편집자 주]나…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20261222231001"
+  },
+  {
    "id": "9b734f6e9f3c",
    "cat": "IT",
    "tags": [],
@@ -33,6 +154,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 08:29",
    "url": "https://zdnet.co.kr/view/?no=20261223082949"
+  },
+  {
+   "id": "0b45cf70fe6f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[김병호 칼럼] 미국의 대중국 반도체 수출통제법안 예의 주시해야 - 데일리e뉴스",
+   "desc": "[김병호 칼럼] 미국의 대중국 반도체 수출통제법안 예의 주시해야 데일리e뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:28",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zZU50OGVIU05Kbk56QWNRbFl0U3FfMUFHYU5sbFUzZ2hwQ09NYTlRbkQwbnVnbVVRckVkcEhuaXMzMllETXdUYlZiVWhBMzE2YmVUc2ROa29nVUtBWURmRnlNdi03cHdnZnVyMmk4VQ?oc=5"
   },
   {
    "id": "39e2d8424b3a",
@@ -43192,140 +43325,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-17 12:51",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PTXYtZDZqUEVPR1dQOGprUko1NW9TdktFaTZEQWNQMUlYME0zLXAyUGZLbFhPdU1SQUF2MjRGaTN2aWM3bFlzeGlHbnJKYWV6blA4eENLcnFhRTNGRjJwWVdlMWdMeXRKS0xiVk9GWdIBc0FVX3lxTE5UZG5tS09rM3ZxYzBWSEFGMmt6cDBSSVpNM1lYaGdMRDF6LVVaZDR3bUg3VnRTSnBqdXp5MjV2SFZXT1gyU1NqVXo2Vks3OE9MazFPVFl5VWcyaTVGN043Q2kwVEVjenRuLWFDM2VpNHRuNUU?oc=5"
-  },
-  {
-   "id": "196049adde4f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)HJ중공업 - 투자판단관련주요경영사항",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-17 12:47",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261217800232"
-  },
-  {
-   "id": "937eaf6530c0",
-   "cat": "IT",
-   "tags": [],
-   "title": "엔씨, 임직원 물품·IT기기 1867점 기부…지역사회 지원",
-   "desc": "[지디넷코리아]엔씨가 임직원들의 자발적인 참여로 모은 개인 물품과 회사 보유 IT기기를 기부했다. 기부 물품 판매 수익금 일부는 지역사회 문제 해결을 지원하는 데 사용한다.엔씨(공동대표 김택진·박병무)는 아름다운가게…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 12:46",
-   "url": "https://zdnet.co.kr/view/?no=20261217115438"
-  },
-  {
-   "id": "583a092df23b",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "DDR5까지 현물가 하락…내년 고정거래가격 하락 전망",
-   "desc": "D램 현물가격 하락세가 DDR4에 이어 DDR5로 확산하고 있다. 메모리 가격 급등으로 PC와 스마트폰 등 소비자용 D램 수요가 줄어든 데다 중국 클라우드서비스사업자(CSP)의 서버용 D램 구매 수요도 둔화하고 있는…",
-   "src": "디일렉",
-   "date": "2026-12-17 12:43",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66972"
-  },
-  {
-   "id": "e934093e857c",
-   "cat": "IT",
-   "tags": [],
-   "title": "워게이밍 '월드 오브 탱크', 연말 맞아 이용자 전원에 전차 무료 제공",
-   "desc": "[지디넷코리아]워게이밍이 연말을 맞아 게임 이용자에게 신규 전차를 무료로 제공한다. 전투 참여에 따른 경험치 보너스와 게임 내 재화 등 성장 지원 혜택도 마련했다.워게이밍(대표 빅터 키슬리)은 MMO 액션게임 '월드…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 12:34",
-   "url": "https://zdnet.co.kr/view/?no=20261217115314"
-  },
-  {
-   "id": "f9cf9bc9ca73",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 수출 통제에도 엔비디아칩 찾는 중국군 - 조선일보",
-   "desc": "美 수출 통제에도 엔비디아칩 찾는 중국군 조선일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 12:32",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDhNQWVYZ0tMRTdaWk1FbzVhTkVjbzZNcFlLOVZXdzNRek1oTEZMN1k0UkZVTF9CU2p2Qkc5S3ZnaGVUUnQtbEd6UlcxSWFBVlpINmFpZ0hYemw5V3NMZm14c21YVDFCVTcxVVVXeUpUdEMtN3Fqbm1FSkVlMTBDR2F1aw?oc=5"
-  },
-  {
-   "id": "99132b6c745b",
-   "cat": "IT",
-   "tags": [],
-   "title": "네오위즈 '디제이맥스 리스펙트 V', 신규 DLC 'V 스테이지' 출시",
-   "desc": "[지디넷코리아]네오위즈가 아이돌 경연을 소재로 한 신규 다운로드 콘텐츠(DLC)를 선보인다. 신규 음원과 캐릭터별 이야기를 연계해 기존 리듬게임 콘텐츠를 확장했다.네오위즈(공동대표 박성준·배태근)는 리듬게임 '디제이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 12:25",
-   "url": "https://zdnet.co.kr/view/?no=20261217115154"
-  },
-  {
-   "id": "1723bb4ec711",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "멕시코·미국, G20서 잠정 무역합의 불발… 자동차·금속 관세 협상 이어간다 - 뉴스N연합",
-   "desc": "멕시코·미국, G20서 잠정 무역합의 불발… 자동차·금속 관세 협상 이어간다 뉴스N연합",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 12:25",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyWjJ2MHplbm9MWEVsUnZ6RUFaZnJsbV9XM09HbFdzQ1pKMFozQ1p5WDdLVF84UXlJejFjQUtBMmZWdENRSGJFRWt3?oc=5"
-  },
-  {
-   "id": "50d772caf5f3",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국-콜롬비아 무역협정 세부안 공개… 주요 수출품 관세 철폐 - CEO Economy",
-   "desc": "미국-콜롬비아 무역협정 세부안 공개… 주요 수출품 관세 철폐 CEO Economy",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 12:19",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLW0tSnc2SXVGMUNQdm91ZXV4NjNiRldOOVZKWE1SMEp6OVAtVFdWVENOTHRIcXIwUnVuVGx3dnU4UE9hUldfU3FJREZWQmxOaTNEeUV2SE4wc0Z0TmMzMDI5empsanlCRi1wZUpWanh5NFJEMV9sZF9DZjBGSklnZWF2R1l5UGRtc25DMTNIN2F6aVZlbDZfSDFuMnVPMncyQnlkOXpZNmE2U0ZoQTBiWnRxQQ?oc=5"
-  },
-  {
-   "id": "1419e6293254",
-   "cat": "IT",
-   "tags": [],
-   "title": "후지필름코리아, 미러리스 신제품 'X-T6' 국내 출시",
-   "desc": "[지디넷코리아]후지필름일렉트로닉이미징코리아(이하 후지필름코리아)가 17일 6세대 X시리즈 미러리스 카메라 'X-T6'을 국내 정식 출시했다.X-T6는 4020만 화소, APS-C(23.5×15.7mm) 이면조사형 '…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 12:17",
-   "url": "https://zdnet.co.kr/view/?no=20261217121743"
-  },
-  {
-   "id": "c5a8b8b109a4",
-   "cat": "IT",
-   "tags": [],
-   "title": "드래곤플라이 '스페셜포스리마스터', 내년 4월 동남아 진출",
-   "desc": "[지디넷코리아]드래곤플라이가 '스페셜포스 리마스터' 서비스 지역을 동남아시아로 확대한다. 태국 레이저와 계약을 체결하고 현지 서비스 개발에 착수했으며 내년 4월 태국을 시작으로 동남아시아 주요 국가에 순차 출시할 계…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 12:15",
-   "url": "https://zdnet.co.kr/view/?no=20261217115033"
-  },
-  {
-   "id": "bb53036afde6",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "멕시코·미국, G20서 잠정 무역합의 불발… 자동차·금속 관세 협상 이어간다 - 한국공공정책신문",
-   "desc": "멕시코·미국, G20서 잠정 무역합의 불발… 자동차·금속 관세 협상 이어간다 한국공공정책신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 12:13",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5JZmNuLUN6b0xxaE1sZ3BFRmtSTnI2NXpmWVRmMjdjQlNMcV9LajVWMUpMendyZmhPOGp0R2RpLXNqLUk?oc=5"
-  },
-  {
-   "id": "41db0395511c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "멕시코·미국, G20서 잠정 무역합의 불발… 자동차·금속 관세 협상 이어간다 - 얼리어답터뉴스",
-   "desc": "멕시코·미국, G20서 잠정 무역합의 불발… 자동차·금속 관세 협상 이어간다 얼리어답터뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 12:12",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE91Y2QwZ1pBREYtWmZ0YmJkOVozMnFsNTdSTDhMaGxGZmlyYVdFSDkzbEhNSDIyS2F6U1VaTFdwUVJwSTMxVzRjZnRn?oc=5"
   }
  ]
 }
