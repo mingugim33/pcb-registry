@@ -1,7 +1,149 @@
 {
  "month": "2026-12",
- "count": 15127,
+ "count": 15148,
  "items": [
+  {
+   "id": "c4b7f146fa98",
+   "cat": "IT",
+   "tags": [
+    "공시"
+   ],
+   "title": "공단기, 노량진 모의고사·설명회 마무리…총 4844명 신청",
+   "desc": "[지디넷코리아]에스티유니타스의 '공단기'가 지난 19일 노량진 공단기 학원에서 연 'Complete, 미리보는 공시 전국 모의고사X설명회'를 마쳤다. 지난 21일까지 노량진·부산 설명회에 총 4844명이 신청했으며,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:28",
+   "url": "https://zdnet.co.kr/view/?no=20261223162800"
+  },
+  {
+   "id": "11322c3cbcb9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)성창기업지주 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800612"
+  },
+  {
+   "id": "3e6d0c37dd53",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SIMPAC - [기재정정]주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000592"
+  },
+  {
+   "id": "8b6b585083ad",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)티이엠씨 - 타법인주식및출자증권취득결정(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900622"
+  },
+  {
+   "id": "e1eb931878f1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "심상찮은 美 반도체 수출통제⋯ 삼성·SK 中 공장부터 소부장까지 ‘초비상’ - 브릿지경제",
+   "desc": "심상찮은 美 반도체 수출통제⋯ 삼성·SK 中 공장부터 소부장까지 ‘초비상’ 브릿지경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:25",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZ1RJczc2Vm1rUFh5bm5uUlNCTndEdGNGbDBIRVhMNDFPbURibFR5YXJRNFk2VW1yUnFQd3FzQnlCeTBZNVpYUzJsR3hOc04xTktKMzdqRzJGZw?oc=5"
+  },
+  {
+   "id": "9ff5b79a9bfe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)제이디솔루션 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000610"
+  },
+  {
+   "id": "560eab109ee5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)두산에너빌리티 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800588"
+  },
+  {
+   "id": "7a63ac2b61f8",
+   "cat": "업무",
+   "tags": [],
+   "title": "포스코, 중소기업 공장에 AI 입힌다…1조원 금융지원도 마련",
+   "desc": "[지디넷코리아]포스코가 중소기업의 인공지능(AI) 도입 문턱을 낮추고 자금 조달을 도와 철강 공급망의 경쟁력 강화에 나선다.포스코는 올해 중소 제조기업의 생산 현장에 AI 기술을 접목하는 'AI 트랙'을 스마트공장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:23",
+   "url": "https://zdnet.co.kr/view/?no=20261223162332"
+  },
+  {
+   "id": "dbbd865ef4ca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)메타랩스 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000562"
+  },
+  {
+   "id": "db4c222cc8b6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화에어로스페이스 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000583"
+  },
+  {
+   "id": "09c87afc2b74",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)두산에너빌리티 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800550"
+  },
+  {
+   "id": "bcbb52f34cc9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800564"
+  },
   {
    "id": "ef6da22af6f0",
    "cat": "공시",
@@ -13,6 +155,18 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:16",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000528"
+  },
+  {
+   "id": "8e47c595acc1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)버킷스튜디오 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 16:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000489"
   },
   {
    "id": "a2384231a9f9",
@@ -99,6 +253,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000566"
   },
   {
+   "id": "89be01264e12",
+   "cat": "IT",
+   "tags": [],
+   "title": "제논, AI 에이전트 개발서 유통까지…새해 마켓플레이스 키운다",
+   "desc": "[지디넷코리아]제논이 새해 생성형 인공지능(AI) 플랫폼 '제노스'를 기반으로 AI 에이전트 유통을 본격화한다. 기업이 업무에 필요한 에이전트를 골라 쓸 수 있도록 제노스 역할을 개발 도구에서 마켓플레이스로 넓힌다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:09",
+   "url": "https://zdnet.co.kr/view/?no=20261223152015"
+  },
+  {
+   "id": "dc68df519e66",
+   "cat": "업무",
+   "tags": [],
+   "title": "물류 직원이 직접 AI 개발…한진, 사내 해커톤 열어 업무 혁신",
+   "desc": "[지디넷코리아]한진이 개발자가 아닌 물류 현장 실무진을 중심으로 인공지능(AI) 전환에 속도를 낸다. 임직원이 직접 업무 과정에서 발생하는 문제를 찾아 AI 솔루션을 개발하고 이를 실제 사업 현장에 적용한다는 전략이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:09",
+   "url": "https://zdnet.co.kr/view/?no=20261223155133"
+  },
+  {
    "id": "5cfea31dfec2",
    "cat": "공시",
    "tags": [
@@ -121,6 +295,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000560"
+  },
+  {
+   "id": "8f18df506c34",
+   "cat": "IT",
+   "tags": [],
+   "title": "ST마이크로, AWS와 수십억달러 AIDC 레이저 공급계약",
+   "desc": "[지디넷코리아]ST마이크로일렉트로닉스(ST마이크로)가 아마존웹서비스(AWS)와 수십억 달러 규모 인공지능(AI) 데이터센터용 레이저 공급계약을 체결했다고 23일 밝혔다. ST마이크로는 \"AWS 광 인터커넥트 기술 플…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:07",
+   "url": "https://zdnet.co.kr/view/?no=20261223091154"
   },
   {
    "id": "12f1b6817dfd",
@@ -215,6 +399,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900557"
   },
   {
+   "id": "10b5010a1c5b",
+   "cat": "IT",
+   "tags": [],
+   "title": "카카오 점자달력이 깨운 호기심…초등학생이 만든 '손끝의 발명'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-23 16:04",
+   "url": "https://www.hankyung.com/article/202612238393i"
+  },
+  {
    "id": "f61cb8e012a3",
    "cat": "공시",
    "tags": [
@@ -249,6 +443,18 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:03",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000475"
+  },
+  {
+   "id": "f6d85c00dc25",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 '반도체 수출 통제' 우려 확산…日 증시 하락 마감 - 뉴스웍스",
+   "desc": "美 '반도체 수출 통제' 우려 확산…日 증시 하락 마감 뉴스웍스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:03",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45Q3FuZ2pac2NSbGVhUzR2NXF0T0VxZnFKaHY0cTZld3pFUHZiZFAzbVhZQnFtMi1sdHhoRDlKSXhFZTM0dHBjeDlpemNyU1NlZ0VrMlkta1hpWWpMSnJxQ2EzRjZjLUhMRzU2T1kxY9IBc0FVX3lxTE9acVo2YkpxczJld3ZCbzc0VGRPZUl0aEd1cVJWZnlfV21EcHlQSVJ3Ri1DSmdiSldJeGFfOG9sVVRfeGNFcTljSUNYcDFmalEyZXNraDRnYmU3SjlhWjF4UDIwa0EyOEZ3NE5ueWlyd0xPSkk?oc=5"
   },
   {
    "id": "8a388986836d",
@@ -295,6 +501,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900538"
+  },
+  {
+   "id": "4869aac51dc0",
+   "cat": "업무",
+   "tags": [],
+   "title": "포스코인터, 인니 해상 가스전 품는다…1600억원 투자",
+   "desc": "[지디넷코리아]포스코인터내셔널이 미얀마에 이어 인도네시아 해상 가스전 직접 운영에 나서며 글로벌 천연가스 공급망을 넓힌다.포스코인터내셔널은 23일 영국 에너지기업 하버에너지와 인도네시아 안다만 해상 광구 3곳의 지분…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:01",
+   "url": "https://zdnet.co.kr/view/?no=20261223160136"
   },
   {
    "id": "975f3333f822",
@@ -377,6 +593,26 @@
    "src": "전자신문",
    "date": "2026-12-23 16:00",
    "url": "https://www.etnews.com/20261223000214"
+  },
+  {
+   "id": "29276a167771",
+   "cat": "IT",
+   "tags": [],
+   "title": "웍스피어 '잡코리아' 수장 교체...배경과 과제",
+   "desc": "[지디넷코리아]HR테크 플랫폼 웍스피어가 송미선 전 하나투어 대표를 새 수장으로 낙점하고 대대적인 체질 개선에 돌입한다. 올해 사명을 바꾸고 AI 채용 플랫폼 전환에 속도를 냈지만, 잇따른 신사업 축소와 구조조정,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:00",
+   "url": "https://zdnet.co.kr/view/?no=20261223152659"
+  },
+  {
+   "id": "ccc65e9ffefb",
+   "cat": "IT",
+   "tags": [],
+   "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+   "desc": "[지디넷코리아]KG모빌리티(KGM)가 25년 만에 전동화 모델로 거듭난 렉스턴 플러그인하이브리드(PHEV)를 앞세워 글로벌 시장에서 8만대 판매에 도전한다. 일반 하이브리드 스포츠유틸리티차(SUV)에 준하는 가격에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 16:00",
+   "url": "https://zdnet.co.kr/view/?no=20261223124756"
   },
   {
    "id": "c64238701fb8",
