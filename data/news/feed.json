@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24 00:15",
+ "updated": "2026-12-24 00:30",
  "count": 4000,
  "items": [
+  {
+   "id": "f511ce519d7f",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "\"中, 美 반도체 수출통제 강화에 희토류 전면 금수·역외 통제 보복 검토\" - 파이낸셜뉴스",
+   "desc": "\"中, 美 반도체 수출통제 강화에 희토류 전면 금수·역외 통제 보복 검토\" 파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 00:19",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nSWNBTTR4X2xzTWFTalA0cjRzOXEtUDYxSjlSN2tMbjFyNVBDV3VQR2djajNqb2FiUkU1UnlvUXg1N3RJOWtQOEhHYnhNdlJRaUJFSnFWMWpHUQ?oc=5"
+  },
   {
    "id": "214218baeeab",
    "cat": "업무",
@@ -13,6 +26,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 00:08",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WUE95c3NOM2pJeGgtR0VuWWVGRHp0cjA1d0hNWUw1eDMyWXV4aVZBRFN5M0JkMFJpUWUwOEZ1NnF6WjN1MWlxT3F5bHNPRGtrOWUtanlKdUVRZw?oc=5"
+  },
+  {
+   "id": "03a1c3d26f5c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "PIIE 최다 조회 분석은 인도 성장률 추정 오류…트럼프 관세·중국 무역도 관심 - 토큰포스트",
+   "desc": "PIIE 최다 조회 분석은 인도 성장률 추정 오류…트럼프 관세·중국 무역도 관심 토큰포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 00:07",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1faDduZWNwRk1iakRzQ2M2SVNaREdWTEtUMEFBdG1NY18zV0FnWlFiQkpjSl9ZaHNmWXpPMXhPUEdQNWVkeTUtSmFIYWV0eFJGcmNpVEV5RdIBXEFVX3lxTFAxcWZ2VUpMWWhNU0NfamE5MldvTDQ4V01kUFRydWdrUnluSlltTWFVWVozM3dyRksxdFR1T1N3NGEwdTdaMjlWTkkzQkNiR3dMVUJTY3d2eFdpMEdq?oc=5"
   },
   {
    "id": "fa8b5523bc84",
@@ -43535,28 +43560,6 @@
    "src": "DART 공시",
    "date": "2026-12-18 14:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900387"
-  },
-  {
-   "id": "d7a6e1fe47f2",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"알투스, 캔톤 재단 회원사 합류…기관용 블록체인 논의 참여\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 14:14",
-   "url": "https://www.hankyung.com/article/2026121888436"
-  },
-  {
-   "id": "7cc2157a8f9f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)MH머트리얼즈 - 자기주식취득결과보고서",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 14:13",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000167"
   }
  ]
 }
