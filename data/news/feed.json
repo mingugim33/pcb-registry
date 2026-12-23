@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 07:01",
+ "updated": "2026-12-24 07:15",
  "count": 4000,
  "items": [
   {
@@ -15,6 +15,18 @@
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QalBIblJaM0pWZDhoT3BsaGEyMWZldmlDNktPeTRxTE1RZXBETnlscG5vYlNPazhEbTVxR0Z0N2FxaXFTYnpRQm9CeUk?oc=5"
   },
   {
+   "id": "0782bcedd335",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의 - 아이뉴스24",
+   "desc": "美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의 아이뉴스24",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 07:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5seHlHcXc3bEtqeWpMeE5sZEljR1lzYnk3cERhaWJ5RXRmSU9TUzB4cjJRcHhQaHhBdzZVZWhia0pOSENGRVRWbnFqVQ?oc=5"
+  },
+  {
    "id": "6e56a82b0fe4",
    "cat": "업무",
    "tags": [
@@ -28,6 +40,16 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvUTZjSlU5WjMyZ1U4NlZYWkxpLTNyUXNRSkx2U3pqcDlmallLeHo5cWNFa3gtVmlCcEJ4UlZhOW9WbmVhQm5RRHFtVFMtaTMx?oc=5"
   },
   {
+   "id": "0d7bd50248bb",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 06:43",
+   "url": "https://www.hankyung.com/article/2026122493757"
+  },
+  {
    "id": "c9495da3ddb0",
    "cat": "증권",
    "tags": [],
@@ -36,6 +58,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 06:37",
    "url": "https://www.hankyung.com/article/202612249367i"
+  },
+  {
+   "id": "c673e10a44f9",
+   "cat": "국제",
+   "tags": [],
+   "title": "NYT \"스페이스X, 내년 엔비디아칩 334조원 구매 전망\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 06:33",
+   "url": "https://www.hankyung.com/article/2026122493647"
   },
   {
    "id": "998c65e9c019",
@@ -277,6 +309,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 06:00",
    "url": "https://www.hankyung.com/article/202612239180i"
+  },
+  {
+   "id": "4494bc99b1be",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 재무장관 \"중국과 무역휴전 6개월 연장…내년 7월10일까지\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 06:00",
+   "url": "https://www.hankyung.com/article/2026122493427"
   },
   {
    "id": "c0e750707cdc",
@@ -43554,50 +43596,6 @@
    "src": "DART 공시",
    "date": "2026-12-18 15:25",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800520"
-  },
-  {
-   "id": "b2b9b313c427",
-   "cat": "경제",
-   "tags": [],
-   "title": "이억원 \"금융위, 올 한 해 '오디세이' 항해…내년 AI 자금조달 지원 숙제\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 15:25",
-   "url": "https://www.hankyung.com/article/2026121890886"
-  },
-  {
-   "id": "34f540b933dc",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)SCL사이언스 - [기재정정]주요사항보고서(회사합병결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 15:24",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000238"
-  },
-  {
-   "id": "b6e75abb4e95",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한국철강 - [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 15:24",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000246"
-  },
-  {
-   "id": "26b6db8b5b24",
-   "cat": "일반",
-   "tags": [],
-   "title": "김민석, 전남광주 찾아 “예산 확보 총력”…당내 갈등엔 “어려울수록 절제해야”",
-   "desc": "더불어민주당이 전남광주통합특별시 출범 이후 첫 예산 성과를 강조하며 지역 균형발전과 첨단산업 육성에 속도를 내겠다고 밝혔다. 김민석 민주당 대표는 당내 갈등과 조희대 대법원장 탄핵 정국을 둘러싼 논란과 관련해 “어려…",
-   "src": "전자신문",
-   "date": "2026-12-18 15:23",
-   "url": "https://www.etnews.com/20261218000369"
   }
  ]
 }

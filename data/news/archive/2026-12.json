@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "count": 15571,
+ "count": 15575,
  "items": [
   {
    "id": "ea07f618478c",
@@ -13,6 +13,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 07:00",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QalBIblJaM0pWZDhoT3BsaGEyMWZldmlDNktPeTRxTE1RZXBETnlscG5vYlNPazhEbTVxR0Z0N2FxaXFTYnpRQm9CeUk?oc=5"
+  },
+  {
+   "id": "0782bcedd335",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의 - 아이뉴스24",
+   "desc": "美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의 아이뉴스24",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 07:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5seHlHcXc3bEtqeWpMeE5sZEljR1lzYnk3cERhaWJ5RXRmSU9TUzB4cjJRcHhQaHhBdzZVZWhia0pOSENGRVRWbnFqVQ?oc=5"
   },
   {
    "id": "6e56a82b0fe4",
@@ -28,6 +40,16 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvUTZjSlU5WjMyZ1U4NlZYWkxpLTNyUXNRSkx2U3pqcDlmallLeHo5cWNFa3gtVmlCcEJ4UlZhOW9WbmVhQm5RRHFtVFMtaTMx?oc=5"
   },
   {
+   "id": "0d7bd50248bb",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 06:43",
+   "url": "https://www.hankyung.com/article/2026122493757"
+  },
+  {
    "id": "c9495da3ddb0",
    "cat": "증권",
    "tags": [],
@@ -36,6 +58,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 06:37",
    "url": "https://www.hankyung.com/article/202612249367i"
+  },
+  {
+   "id": "c673e10a44f9",
+   "cat": "국제",
+   "tags": [],
+   "title": "NYT \"스페이스X, 내년 엔비디아칩 334조원 구매 전망\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 06:33",
+   "url": "https://www.hankyung.com/article/2026122493647"
   },
   {
    "id": "998c65e9c019",
@@ -277,6 +309,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 06:00",
    "url": "https://www.hankyung.com/article/202612239180i"
+  },
+  {
+   "id": "4494bc99b1be",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 재무장관 \"중국과 무역휴전 6개월 연장…내년 7월10일까지\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 06:00",
+   "url": "https://www.hankyung.com/article/2026122493427"
   },
   {
    "id": "c0e750707cdc",
