@@ -1,7 +1,47 @@
 {
  "month": "2026-12",
- "count": 15480,
+ "count": 15485,
  "items": [
+  {
+   "id": "f8d3935c3aef",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 아주대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 21:49",
+   "url": "https://www.hankyung.com/article/2026122391517"
+  },
+  {
+   "id": "755dac7f0e6e",
+   "cat": "사회",
+   "tags": [],
+   "title": "'조희대 탄핵 철회 검토' 주장 이언주 \"대학생 집단행동 일회성 아냐\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 21:45",
+   "url": "https://www.hankyung.com/article/2026122391457"
+  },
+  {
+   "id": "401f2cc2ed33",
+   "cat": "IT",
+   "tags": [],
+   "title": "한수원, 체코 두코바니 신규원전 보조기기 입찰 개시",
+   "desc": "[지디넷코리아]체코 두코바니 신규원전 기자재 조달이 본격 단계에 접어들었다.한국수력원자력(사장 김회천)이 최근 체코 두코바니 신규원전 건설 계약 체결에 이어 23일 보조기기 최초 입찰 사전공고를 했다고 밝혔다.사전공…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 21:30",
+   "url": "https://zdnet.co.kr/view/?no=20261223213054"
+  },
+  {
+   "id": "69e6b0610a4d",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '탄핵규탄 행진' 대학생들, 서강대교 건너 여의도 도착",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 21:27",
+   "url": "https://www.hankyung.com/article/2026122391397"
+  },
   {
    "id": "13925a2a1fea",
    "cat": "IT",
@@ -163,6 +203,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 20:26",
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZW9vQy1HTGlvd3kwUjRuTi13UkNXZG5OblBIX0lYRVpabnN6U3dqSVBNNmY4dHRPZ0hIMk9laGFpLVZmX0JlMG1rWVJmcDE5MGczRDZDWGhrUnRzelVNbDdjNURIREhqZ0FyV2lyWlhKS1haNFZ0dkR0M0RFQTNkQTR2UHRRZnJNUEdYTi03VzdxU3pqb280U0hPVjlxcUl2akFiUXh2OEdWRVNkNzF2X3JzNTRuQ2JYeDNYZEtjQVNOVndaUkhWeWFhcGczZ2ZwS3BMdno2VjBXbno0aEtpVzk1Y1RmQS1KR21hcG5WNUxVUV9ibFoyd3FjTkJnZnZZOTBzNkVIT2l6NUdVT1NVM2hKbWsxYUpTUXAxZ2hST19PV2c?oc=5"
+  },
+  {
+   "id": "82f200ab88e9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “對中 반도체 수출통제법, 대규모 무역전쟁 촉발” - 데일리안",
+   "desc": "트럼프 “對中 반도체 수출통제법, 대규모 무역전쟁 촉발” 데일리안",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 20:26",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85M3g5R1k0M2RZZFpzRjZiZmEyX1NnQk1lbnpxTXIwSG1iTnVXM3JnLThmVmtvSDJ1YmRQZUpoQVpJbTh6Nkg1M2pCdGtnMDA0LWJ0RQ?oc=5"
   },
   {
    "id": "42c0071918a7",
