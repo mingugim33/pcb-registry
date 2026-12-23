@@ -1,7 +1,177 @@
 {
  "month": "2026-12",
- "count": 15216,
+ "count": 15252,
  "items": [
+  {
+   "id": "d2928c87c21f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)우양에이치씨 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900808"
+  },
+  {
+   "id": "d79f5e572762",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)싸이버원 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900813"
+  },
+  {
+   "id": "d9873158aa2f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)진에어 - [기재정정]증권신고서(합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000759"
+  },
+  {
+   "id": "d37483dd11e2",
+   "cat": "IT",
+   "tags": [],
+   "title": "'홈플러스 사태' 김병주 기소 촉구 잇따라…공소청 판단 주목",
+   "desc": "[지디넷코리아]이정현 검찰총장 직무대행이 홈플러스 사태와 관련해 김병주 MBK파트너스 회장의 기소를 권고한 사건심의위원회 의견을 존중하라고 공개 지휘한 가운데 정치권에서도 기소를 촉구하는 목소리가 나왔다.김현정 더불…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 17:26",
+   "url": "https://zdnet.co.kr/view/?no=20261223172649"
+  },
+  {
+   "id": "70a7eaf62b49",
+   "cat": "IT",
+   "tags": [],
+   "title": "브릴스, 3년 연속 '대한민국 로봇기업' 선정",
+   "desc": "[지디넷코리아]로봇 솔루션 전문기업 브릴스가 3년 연속 올해의 대한민국 로봇기업으로 선정됐다.브릴스는 서울 양재 엘타워에서 열린 '2026 올해의 대한민국 로봇기업' 시상식에서 로봇 시스템통합(SI) 부문을 수상했다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 17:26",
+   "url": "https://zdnet.co.kr/view/?no=20261223172554"
+  },
+  {
+   "id": "9bbc43607945",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨메스로보틱스 - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000745"
+  },
+  {
+   "id": "f30e04091fff",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨메스로보틱스 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000739"
+  },
+  {
+   "id": "8458ba91455b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)그린플러스 - 주요사항보고서(자기주식취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000709"
+  },
+  {
+   "id": "99dbbe61f4fe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)케이쓰리아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900780"
+  },
+  {
+   "id": "65d3af10acca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)탑머티리얼 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900744"
+  },
+  {
+   "id": "360be1bfa969",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에코심플렉스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900737"
+  },
+  {
+   "id": "d3c66d40ff00",
+   "cat": "경제",
+   "tags": [],
+   "title": "격동의 2026년 자산시장 최종 왕좌는 원유…내년 승자 후보는?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 17:19",
+   "url": "https://www.hankyung.com/article/202612238652i"
+  },
+  {
+   "id": "a8ab95b3b18f",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"음료 라벨 찍으니 운세가 쫙\"…결제만 해도 '팬심 저격'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 17:17",
+   "url": "https://www.hankyung.com/article/202612237814g"
+  },
+  {
+   "id": "01421d0f336d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HJ중공업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800778"
+  },
+  {
+   "id": "91c5f7ec5e02",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 국토교통부",
+   "desc": "[지디넷코리아]◇국장급 전보 ▲주택정비정책관 이정희◇과장급 전보 ▲지방시대위원회 지역공간정책과장 홍철 ▲국토교통인재개발원장 안병룡",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 17:15",
+   "url": "https://zdnet.co.kr/view/?no=20261223171536"
+  },
   {
    "id": "68115328dbc0",
    "cat": "공시",
@@ -63,6 +233,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800772"
   },
   {
+   "id": "48adcab60dcd",
+   "cat": "IT",
+   "tags": [],
+   "title": "ADFW 2026 신기록 달성…글로벌 주요 기업 26곳, ADGM 진출 확정",
+   "desc": "[지디넷코리아] 아부다비, 아랍에미리트, 2026년 12월 23일 /PRNewswire/ -- 아부다비의 국제금융센터(IFC)인 ADGM이 제5회 아부다비 금융 주간(Abu Dhabi Finance Week, ADF…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 17:10",
+   "url": "https://zdnet.co.kr/view/?no=20261223171003"
+  },
+  {
+   "id": "8a35db85fe62",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "서버용 DDR5 메모리 현물가격, 고점 대비 40% 하락",
+   "desc": "[지디넷코리아]글로벌 빅테크의 AI 인프라 투자 확대로 급등했던 D램 가격이 조정 국면에 들어섰다. 작년 3분기 이후 가파르게 올랐던 서버용 DDR5 메모리 현물가격이 최근 고점 대비 40% 이상 하락한 것이다.미국…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 17:09",
+   "url": "https://zdnet.co.kr/view/?no=20261223155005"
+  },
+  {
    "id": "91ed2a3af7c7",
    "cat": "공시",
    "tags": [
@@ -109,6 +301,26 @@
    "src": "DART 공시",
    "date": "2026-12-23 17:05",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800731"
+  },
+  {
+   "id": "fe01004755dd",
+   "cat": "IT",
+   "tags": [],
+   "title": "아이티센그룹, 2027년 임원인사…AI·디지털금융 사업 강화",
+   "desc": "[지디넷코리아]아이티센그룹이 2027년 임원인사를 단행하며 인공지능(AI)과 디지털금융 등 미래 성장사업 경쟁력 강화에 나섰다.아이티센그룹은 AI·기술 전문성을 갖춘 핵심 인재 중용과 차세대 리더 발탁, 성과주의 문…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 17:04",
+   "url": "https://zdnet.co.kr/view/?no=20261223170406"
+  },
+  {
+   "id": "cc7047df6f53",
+   "cat": "경제",
+   "tags": [],
+   "title": "'한국판 타임스퀘어'에서 카운트다운…명동 밝히는 롯데 초대형 미디어쇼",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 17:04",
+   "url": "https://www.hankyung.com/article/202612238618i"
   },
   {
    "id": "b18a7c46378f",
@@ -159,6 +371,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800738"
   },
   {
+   "id": "344aa8ac4f3c",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"크리스마스 애인 생긴다면…\" 솔로들이 그리는 데이트는?",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-23 16:58",
+   "url": "https://www.hankyung.com/article/202612238597g"
+  },
+  {
+   "id": "be4d8cbac7a8",
+   "cat": "경제",
+   "tags": [],
+   "title": "전력이 곧 국력…中, 30년 만에 전력시장 판 바꾼다 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:58",
+   "url": "https://www.hankyung.com/article/202612237783i"
+  },
+  {
    "id": "efa807d4360f",
    "cat": "공시",
    "tags": [
@@ -169,6 +401,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:56",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900725"
+  },
+  {
+   "id": "56240c8c5217",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"표를 얻을지는 모르지만\"…이창용, 공공기관 이전에 쓴소리",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:56",
+   "url": "https://www.hankyung.com/article/202612238569H"
   },
   {
    "id": "1f01ebc1d383",
@@ -225,6 +467,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67324"
   },
   {
+   "id": "af5d70c06542",
+   "cat": "경제",
+   "tags": [],
+   "title": "이소영 中企장관 \"가맹점주도 소상공인\"…가맹사업 제도 개선 추진",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:54",
+   "url": "https://www.hankyung.com/article/202612238453i"
+  },
+  {
    "id": "9844ce69ce8b",
    "cat": "공시",
    "tags": [
@@ -279,6 +531,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223164617"
   },
   {
+   "id": "2dc7008d6c72",
+   "cat": "경제",
+   "tags": [],
+   "title": "한화시스템, 레이저 대공무기 '천광' 추가 양산 계약…1653억원 규모",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:50",
+   "url": "https://www.hankyung.com/article/202612238536i"
+  },
+  {
    "id": "c0c52d1b29a3",
    "cat": "공시",
    "tags": [
@@ -313,6 +575,36 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:48",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000667"
+  },
+  {
+   "id": "e09312625962",
+   "cat": "경제",
+   "tags": [],
+   "title": "오래 쓸수록 더 믿음이 가는 'LG 인덕션'…10명중 7명 \"또 산다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:48",
+   "url": "https://www.hankyung.com/article/2026122370971"
+  },
+  {
+   "id": "9e752c84c239",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-23 16:47",
+   "url": "https://www.hankyung.com/article/202612238557i"
+  },
+  {
+   "id": "48462ca45beb",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"고객 있는 곳으로\"…LG전자, 유럽 '히트펌프' 생산라인 구축",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:47",
+   "url": "https://www.hankyung.com/article/202612238551g"
   },
   {
    "id": "d74a68eab757",
@@ -399,6 +691,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223164329"
   },
   {
+   "id": "075738430979",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"잘 키운 곤충산업, 수익성 증명할 때…기능성 식품으로 유망\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:43",
+   "url": "https://www.hankyung.com/article/2026122371031"
+  },
+  {
    "id": "ce502e47bdce",
    "cat": "공시",
    "tags": [
@@ -409,6 +711,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800669"
+  },
+  {
+   "id": "39a3aa5d25dd",
+   "cat": "경제",
+   "tags": [],
+   "title": "최영만 \"곤충산업, 고부가가치 소재산업으로 도약해야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:42",
+   "url": "https://www.hankyung.com/article/2026122371061"
   },
   {
    "id": "fae255831105",
@@ -434,6 +746,26 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZXo4cVZwcjJ6YUNab1oxVlgzSk9uRnppQk1GTVRXajZ6RkNWMzBWcEtDbVlqcDBvXy1tWmJ6SUcySlNYaVY0MVJBaHdUWEVQRW9VcFhPOXdHSTljTm9SQ1oxVnI5UjJLRlBVWQ?oc=5"
   },
   {
+   "id": "5134fde83e6d",
+   "cat": "경제",
+   "tags": [],
+   "title": "송인문 \"식용곤충 판로개척, 단일 브랜드로 공동 판매해야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:41",
+   "url": "https://www.hankyung.com/article/2026122371051"
+  },
+  {
+   "id": "b3e1c9b46abb",
+   "cat": "경제",
+   "tags": [],
+   "title": "제주창조경제혁신센터, \"제주를 AX 거점으로 키우자\"…산학연 'AI 원팀' 기업과 뛴다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:39",
+   "url": "https://www.hankyung.com/article/2026122371091"
+  },
+  {
    "id": "eb17bd34ef21",
    "cat": "공시",
    "tags": [
@@ -456,6 +788,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223163626"
   },
   {
+   "id": "62a535847738",
+   "cat": "업무",
+   "tags": [],
+   "title": "KT인베스트먼트, 800억 펀드 결성…AI 반도체·피지컬 AI 투자 확대",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-23 16:36",
+   "url": "https://www.hankyung.com/article/202612238530i"
+  },
+  {
    "id": "cb1c3847f9e3",
    "cat": "업무",
    "tags": [
@@ -466,6 +808,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 16:35",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oaHlmWmZ2Ukx3RS0zSnQ3ajl5ZVFNdDBtUGlnMk5sMW4zUThvOWJSUURvZmx5OHlMS2VVOEkyRkdvTFh0R1c4Z0ZveUZrajk1VnFLdHhucGY1Z1VHZmNrS9IBeEFVX3lxTE1Uc2N5dkg4b1hDRUF0ZDRhMXNYd3VBNm8yQ0FGMmZkQWt4M05rSTJ0T0Z5M3BHWDljbXlMOWttUmpGWWRlT2V3ZTN0RW9jTjBFdmlyakgtVDM5ZThtTlpnektULXdFZGVaVFZvcEt4TWo0TVpGbzFfTQ?oc=5"
+  },
+  {
+   "id": "1e6bcb357791",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 반도체 업계, 美 수출통제법 규탄…\"강력한 보복 조치 촉구\" - 뉴시스",
+   "desc": "中 반도체 업계, 美 수출통제법 규탄…\"강력한 보복 조치 촉구\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:35",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Uc2N5dkg4b1hDRUF0ZDRhMXNYd3VBNm8yQ0FGMmZkQWt4M05rSTJ0T0Z5M3BHWDljbXlMOWttUmpGWWRlT2V3ZTN0RW9jTjBFdmlyakgtVDM5ZThtTlpnektULXdFZGVaVFZvcEt4TWo0TVpGbzFfTdIBeEFVX3lxTE1Uc2N5dkg4b1hDRUF0ZDRhMXNYd3VBNm8yQ0FGMmZkQWt4M05rSTJ0T0Z5M3BHWDljbXlMOWttUmpGWWRlT2V3ZTN0RW9jTjBFdmlyakgtVDM5ZThtTlpnektULXdFZGVaVFZvcEt4TWo0TVpGbzFfTQ?oc=5"
+  },
+  {
+   "id": "7180f5c09df1",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"불편해도 참고 타라?\"…민원 잣대 대니 외항사 성적 '와르르'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 16:33",
+   "url": "https://www.hankyung.com/article/202612238247i"
   },
   {
    "id": "77e431733852",
@@ -4087,6 +4451,18 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ER0hfcHB1Q0JWTFh6V1hpMGVvc3M1Wm9jaEZad0RoU3pSV3hWN1VRYTFvamhlU1FFNk9DZXUtN3JlZHVNbkNuMHNVR0dFNVA2OUQ3T3J2OHVUQ1lzOWUw?oc=5"
   },
   {
+   "id": "06ef4def682b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아, 中 수출규제에 신용등급 강등까지…삼전닉스 영향은 - 딜사이트",
+   "desc": "엔비디아, 中 수출규제에 신용등급 강등까지…삼전닉스 영향은 딜사이트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 11:10",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0a3FlVi1qNC1CbFRoLW1vbEIydHJqN1VBcTctWklnQnpwVU1KMTJBMldKMmJqcnl4UV9qbzRTa2o1U0xLeVhwdzhqQjhaa00?oc=5"
+  },
+  {
    "id": "6411a95eb894",
    "cat": "업무",
    "tags": [
@@ -5304,6 +5680,18 @@
    "src": "DART 공시",
    "date": "2026-12-23 09:47",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000090"
+  },
+  {
+   "id": "7f4a81e0ec45",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 대중국 수출 규제에…대만·미국으로 눈 돌리는 韓장비업계 - 아시아경제",
+   "desc": "美 대중국 수출 규제에…대만·미국으로 눈 돌리는 韓장비업계 아시아경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 09:47",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tY3Bhci11Uk9pYTY5VXR4dUFJdGV2Y2VlWGZQT1BvNUFzV3hNVkJSV3E2dHhCWXFKWnFYYkI2ZENsLUlabUlhTGxSX05VcXVqZ3lubXJCNnhid2Q3VHJXNg?oc=5"
   },
   {
    "id": "dda1014701bc",
