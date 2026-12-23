@@ -1,7 +1,83 @@
 {
  "month": "2026-12",
- "count": 14904,
+ "count": 14911,
  "items": [
+  {
+   "id": "f0d290867419",
+   "cat": "업무",
+   "tags": [],
+   "title": "엔비디아, '대만향 통제 품목 선적' 자체 조사…국내 HBM·AI 서버 공급망 불똥 튀나 - 전자신문",
+   "desc": "엔비디아, '대만향 통제 품목 선적' 자체 조사…국내 HBM·AI 서버 공급망 불똥 튀나 전자신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:25",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZ3g3SWd2Q05pQVFQblNveGlIMlFjX0daS2VDZ2tSTWQ1QXBwOE9XcTY1aEtJWUhVOW5fRlRhcnVkWE5lTjRZSXFvR21NZw?oc=5"
+  },
+  {
+   "id": "5e2d89c63c5b",
+   "cat": "IT",
+   "tags": [],
+   "title": "일본 스타벅스 \"회원 웹서비스 부정접속 발생\"…개인정보 유출 우려",
+   "desc": "[지디넷코리아]일본 스타벅스 회원용 웹서비스가 관리자 계정 도용에 뚫렸다. 중복을 포함해 약 93만건의 데이터가 조회됐지만, 어느 고객의 정보인지 특정하지 못했다.스타벅스 커피 재팬은 '디스커버 유어 페이버릿(DYF…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:22",
+   "url": "https://zdnet.co.kr/view/?no=20261223132201"
+  },
+  {
+   "id": "8c490b4065c2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)동원개발 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900236"
+  },
+  {
+   "id": "2e69611c081b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)엑시큐어하이트론 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800231"
+  },
+  {
+   "id": "d228ffb7030e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국·일본·EU, 미국 반도체 수출통제법에 잇단 반발 - AI타임스",
+   "desc": "중국·일본·EU, 미국 반도체 수출통제법에 잇단 반발 AI타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:07",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWEJPRkdSeHotZnF4eFV0RnNNRVk1NFlUSHcxN0diMTVYNkNfMFpVT3VZeE9IOGhtOGlsZVh3SlZWM2ctTFZfT01WOWFxT1o3bGhESmhnZERhMGZ2TXBubTNRdHhHSGNZWWc?oc=5"
+  },
+  {
+   "id": "58356c2c5618",
+   "cat": "업무",
+   "tags": [],
+   "title": "휴머노이드, 무대 떠나 공장으로…양산 경쟁 본격화",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:04",
+   "url": "https://zdnet.co.kr/view/?no=20261222132231"
+  },
+  {
+   "id": "235493997e76",
+   "cat": "IT",
+   "tags": [],
+   "title": "14년 만에 멈춘 PP 제작역량평가...PP업계, 법제화 촉구",
+   "desc": "[지디넷코리아]방송채널사용사업자(PP)들이 올해 예산 미편성으로 14년 만에 중단된 방송콘텐츠 제작역량평가의 법적 근거 마련을 촉구하고 나섰다.한국방송채널진흥협회와 회원사들은 23일 성명을 내고 전날 발의된 방송법…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:03",
+   "url": "https://zdnet.co.kr/view/?no=20261223130314"
+  },
   {
    "id": "253f1c82e0fe",
    "cat": "업무",

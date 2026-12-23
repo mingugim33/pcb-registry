@@ -1,7 +1,83 @@
 {
- "updated": "2026-12-23 13:15",
+ "updated": "2026-12-23 13:30",
  "count": 4000,
  "items": [
+  {
+   "id": "f0d290867419",
+   "cat": "업무",
+   "tags": [],
+   "title": "엔비디아, '대만향 통제 품목 선적' 자체 조사…국내 HBM·AI 서버 공급망 불똥 튀나 - 전자신문",
+   "desc": "엔비디아, '대만향 통제 품목 선적' 자체 조사…국내 HBM·AI 서버 공급망 불똥 튀나 전자신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:25",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzZ3g3SWd2Q05pQVFQblNveGlIMlFjX0daS2VDZ2tSTWQ1QXBwOE9XcTY1aEtJWUhVOW5fRlRhcnVkWE5lTjRZSXFvR21NZw?oc=5"
+  },
+  {
+   "id": "5e2d89c63c5b",
+   "cat": "IT",
+   "tags": [],
+   "title": "일본 스타벅스 \"회원 웹서비스 부정접속 발생\"…개인정보 유출 우려",
+   "desc": "[지디넷코리아]일본 스타벅스 회원용 웹서비스가 관리자 계정 도용에 뚫렸다. 중복을 포함해 약 93만건의 데이터가 조회됐지만, 어느 고객의 정보인지 특정하지 못했다.스타벅스 커피 재팬은 '디스커버 유어 페이버릿(DYF…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:22",
+   "url": "https://zdnet.co.kr/view/?no=20261223132201"
+  },
+  {
+   "id": "8c490b4065c2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)동원개발 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900236"
+  },
+  {
+   "id": "2e69611c081b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)엑시큐어하이트론 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800231"
+  },
+  {
+   "id": "d228ffb7030e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국·일본·EU, 미국 반도체 수출통제법에 잇단 반발 - AI타임스",
+   "desc": "중국·일본·EU, 미국 반도체 수출통제법에 잇단 반발 AI타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:07",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWEJPRkdSeHotZnF4eFV0RnNNRVk1NFlUSHcxN0diMTVYNkNfMFpVT3VZeE9IOGhtOGlsZVh3SlZWM2ctTFZfT01WOWFxT1o3bGhESmhnZERhMGZ2TXBubTNRdHhHSGNZWWc?oc=5"
+  },
+  {
+   "id": "58356c2c5618",
+   "cat": "업무",
+   "tags": [],
+   "title": "휴머노이드, 무대 떠나 공장으로…양산 경쟁 본격화",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:04",
+   "url": "https://zdnet.co.kr/view/?no=20261222132231"
+  },
+  {
+   "id": "235493997e76",
+   "cat": "IT",
+   "tags": [],
+   "title": "14년 만에 멈춘 PP 제작역량평가...PP업계, 법제화 촉구",
+   "desc": "[지디넷코리아]방송채널사용사업자(PP)들이 올해 예산 미편성으로 14년 만에 중단된 방송콘텐츠 제작역량평가의 법적 근거 마련을 촉구하고 나섰다.한국방송채널진흥협회와 회원사들은 23일 성명을 내고 전날 발의된 방송법…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:03",
+   "url": "https://zdnet.co.kr/view/?no=20261223130314"
+  },
   {
    "id": "253f1c82e0fe",
    "cat": "업무",
@@ -640,7 +716,7 @@
    "id": "a198d58d1f51",
    "cat": "IT",
    "tags": [],
-   "title": "유럽서 현대차 추월한 BYD…기아와 격차 불과 183대",
+   "title": "BYD, 유럽서 현대차 추월…기아차도 턱밑 추격",
    "desc": "[지디넷코리아]중국 전기차 업체 BYD가 유럽 자동차 시장에서 현대자동차를 제치고 기아의 턱밑까지 추격했다. 지난해 11월 1만 7000대 이상 벌어졌던 기아와 BYD의 월간 판매량 격차는 1년 만에 183대로 좁혀…",
    "src": "ZDNet Korea",
    "date": "2026-12-23 11:12",
@@ -1103,7 +1179,7 @@
    "id": "f0b0f65d876c",
    "cat": "증권",
    "tags": [],
-   "title": "'반도체 팔고 갈아타도 될까요'…석 달 만에 400% 뛰었다 [IT 테마주 희비교차]",
+   "title": "해킹 공포에 개미들은 '돈벼락'?…석 달 만에 400% 뛴 주식 [IT 테마주 희비교차]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-23 10:42",
@@ -43309,76 +43385,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-17 17:02",
    "url": "https://zdnet.co.kr/view/?no=20261217170225"
-  },
-  {
-   "id": "4fff003cde0e",
-   "cat": "IT",
-   "tags": [],
-   "title": "쓰던 샤넬백·롤렉스도 사고판다…크림, 중고 명품 시장 진출",
-   "desc": "[지디넷코리아]미사용 중고품을 중심으로 개인 간 거래 서비스를 제공해 온 크림이 사용 이력이 있는 명품으로 거래 영역을 넓힌다. 기존 검수 인프라를 활용해 정품 여부뿐 아니라 상품 상태까지 확인하는 방식으로 일반 중…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 17:02",
-   "url": "https://zdnet.co.kr/view/?no=20261217170136"
-  },
-  {
-   "id": "0177b95dccb4",
-   "cat": "업무",
-   "tags": [],
-   "title": "Visionox develops a new OLED encapsulation structure that cuts display power consumption by almost 7%",
-   "desc": "Researchers from Visionox developed a new thin-film encapsulation (TFE) structure that lets more light exit the OLED dis…",
-   "src": "OLED-Info",
-   "date": "2026-12-17 17:00",
-   "url": "https://www.oled-info.com/visionox-develops-new-oled-encapsulation-structure-cuts-display-power"
-  },
-  {
-   "id": "353b75ea4d90",
-   "cat": "일반",
-   "tags": [],
-   "title": "이소영 장관, 전북 창업자 만나…실증·사업화·후속투자 지원 강화 약속",
-   "desc": "중소벤처기업부가 지역 창업기업의 기술 실증부터 사업화, 후속 투자에 이르는 성장 단계별 지원을 강화한다. 초기 창업기업의 시제품 제작과 성능 검증 과정에서 발생하는 정책 지원 사각지대를 해소하고, 지역 투자사의 지역…",
-   "src": "전자신문",
-   "date": "2026-12-17 17:00",
-   "url": "https://www.etnews.com/20261217000307"
-  },
-  {
-   "id": "270e85ffb37b",
-   "cat": "일반",
-   "tags": [],
-   "title": "[국산 NPU 기반 AI CCTV 전환]단순 객체 인식서 '상황 이해'로… 국산 NPU AI CCTV 대 전환점",
-   "desc": "국산 신경망처리장치(NPU) 기반 인공지능(AI) 폐쇄회로(CC)TV가 기존 관제와 갈라지는 핵심은 '일하는 방식'과 '설비 운영 효율'이다. 기존 육안 관제는 사건·사고가 터진 뒤 녹화 영상을 되돌려 보는 사후 역…",
-   "src": "전자신문",
-   "date": "2026-12-17 17:00",
-   "url": "https://www.etnews.com/20261217000249"
-  },
-  {
-   "id": "b9095b288726",
-   "cat": "일반",
-   "tags": [],
-   "title": "[국산 NPU 기반 AI CCTV 전환]공공 실전 뚫은 국산 NPU, 2030년 4만8000대 확산 시동",
-   "desc": "정부 적극 지원에 힘입어 국산 신경망처리장치(NPU)가 대규모 공공 인공지능(AI) 관제 현장에 안착하며 자립 생태계 구축의 본궤도에 올랐다. 과학기술정보통신부는 공인 성능 인증과 공공 선도 레퍼런스 구축이라는 '투…",
-   "src": "전자신문",
-   "date": "2026-12-17 17:00",
-   "url": "https://www.etnews.com/20261217000247"
-  },
-  {
-   "id": "9b8b09a030c8",
-   "cat": "일반",
-   "tags": [],
-   "title": "[국산 NPU 기반 AI CCTV 전환]국산 NPU, 공공 CCTV 관제서 경쟁력 입증…2030년까지 4만8000대 전환",
-   "desc": "국산 신경망처리장치(NPU)가 1만여대가 넘는 공공 폐쇄회로텔레비전(CCTV) 관제에 도입된 이후 첫 성과가 나왔다. 이상징후를 잡아내는 정확도와 전력 효율 모두 개선된 것으로 나타났다. 외산 그래픽처리장치(GPU)…",
-   "src": "전자신문",
-   "date": "2026-12-17 17:00",
-   "url": "https://www.etnews.com/20261217000148"
-  },
-  {
-   "id": "cbb9e890cc20",
-   "cat": "일반",
-   "tags": [],
-   "title": "[국산 NPU 기반 AI CCTV 전환]〈경상남도×리벨리온〉8개 시·군 CCTV 한눈에",
-   "desc": "리벨리온 NPU를 도입한 경상남도는 18개 시·군에 흩어진 재난 감시망을 하나로 묶었다. 도청에 AI 서버를 모아 두고 도내 CCTV 4500여대를 같은 기준으로 분석한다. 11월부터 재난상황실과 산불상황실, 경남소…",
-   "src": "전자신문",
-   "date": "2026-12-17 17:00",
-   "url": "https://www.etnews.com/20261217000128"
   }
  ]
 }
