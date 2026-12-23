@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-23 23:30",
+ "updated": "2026-12-23 23:45",
  "count": 4000,
  "items": [
+  {
+   "id": "b7ced0ff74d8",
+   "cat": "경제",
+   "tags": [],
+   "title": "기름값 떨어져도 안잡히는 美물가…AI발 인플레 경고 늘어",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 23:20",
+   "url": "https://www.hankyung.com/article/202612239203i"
+  },
   {
    "id": "b564de7fff29",
    "cat": "국제",
@@ -26,6 +36,16 @@
    "url": "https://www.hankyung.com/article/2026122392087"
   },
   {
+   "id": "98afe33c0d03",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 11월 근원 PCE 3.4% 상승…추가 금리 인상 가능성 여전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 22:55",
+   "url": "https://www.hankyung.com/article/202612239198i"
+  },
+  {
    "id": "5a4d98316b61",
    "cat": "일반",
    "tags": [],
@@ -44,6 +64,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-23 22:46",
    "url": "https://www.hankyung.com/article/2026122391967"
+  },
+  {
+   "id": "938c87b30841",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 11월 美 PCE 월간 0.1%, 연율로 3.8%↑…예상 웃돌아",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 22:38",
+   "url": "https://www.hankyung.com/article/202612239181i"
   },
   {
    "id": "f494c0fb2148",
@@ -293,6 +323,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-23 20:50",
    "url": "https://www.hankyung.com/article/202612238897i"
+  },
+  {
+   "id": "c54367b0c3d8",
+   "cat": "경제",
+   "tags": [],
+   "title": "한은 직원 1000명 모였다…세종 이전 반발에 삭발까지",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 20:46",
+   "url": "https://www.hankyung.com/article/2026122391117"
   },
   {
    "id": "27ece8a215ad",
@@ -43513,48 +43553,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-18 14:05",
    "url": "https://www.hankyung.com/article/2026121887977"
-  },
-  {
-   "id": "6c80cf7ddd75",
-   "cat": "국제",
-   "tags": [],
-   "title": "美, 이민자 내쫓더니 올 게 왔다…\"1930년 이후 처음 있는 일\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-18 14:04",
-   "url": "https://www.hankyung.com/article/202612187965i"
-  },
-  {
-   "id": "93e25ff0fcc8",
-   "cat": "국제",
-   "tags": [],
-   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼 - 다나와 자동차",
-   "desc": "자동차 전문 견적, 가격비교 NO.1 플랫폼 다나와 자동차",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 14:04",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vTkMxaE1TOHlLU3JFQUgxVmJ0VUpYMU1jQnV6S2FkN2Z3UUx6b3lvV3dHREVVbmZTYWVjNTdLMFp3U3BVS1pBd21BTDJiY2lyZVNfdzJlT2hZc1pB?oc=5"
-  },
-  {
-   "id": "3e5e4e264ee7",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 한국조폐공사, 따뜻한 겨울나기 연탄 나눔 봉사활동 펼쳐",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-18 14:03",
-   "url": "https://www.hankyung.com/article/202612188796i"
-  },
-  {
-   "id": "23fc5e93fc77",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)F&F 홀딩스 - 투자판단관련주요경영사항 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 14:02",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800405"
   }
  ]
 }
