@@ -1,7 +1,73 @@
 {
  "month": "2026-12",
- "count": 14996,
+ "count": 15019,
  "items": [
+  {
+   "id": "d81644fec54f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)헥토이노베이션 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 15:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000398"
+  },
+  {
+   "id": "b9329e85eb57",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 반도체 봉쇄에 韓·日 돈 버나…美, 동맹국 반사이익까지 조사",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 15:12",
+   "url": "https://www.hankyung.com/article/202612238074i"
+  },
+  {
+   "id": "29a80a93735f",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 반도체 봉쇄에 韓·日 돈 버나…美, 동맹국 반사이익까지 조사 - 한국경제",
+   "desc": "[단독] 반도체 봉쇄에 韓·日 돈 버나…美, 동맹국 반사이익까지 조사 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 15:12",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WMTdLcC16RzZsZVAxeGkyemZTazhsQmFMS251WXd6eDF3TkdnTXpIUlUzTU1WWXoxaUdXOWFKSzBhZUxvNEM5WGt1bW5mSFZLNVQ0N0p2SUNOUQ?oc=5"
+  },
+  {
+   "id": "54c3a8e0dc53",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)태성 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 15:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900389"
+  },
+  {
+   "id": "51355df0eae7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)인스웨이브 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 15:03",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900393"
+  },
+  {
+   "id": "70037b0b331e",
+   "cat": "업무",
+   "tags": [],
+   "title": "“배당금 보더니 아내도 마음을 바꾸더라”…삼전닉스에 물린 개미들이 버티는 이유",
+   "desc": "삼성전자와 SK하이닉스가 대규모 현금배당과 자사주 매입·소각에 나서면서 반도체주 투자자들의 관심이 배당 수익으로 옮겨가고 있다. 주가 하락으로 평가손실을 입은 개인투자자들 사이에서도 배당을 받으며 보유를 이어가겠다는…",
+   "src": "전자신문",
+   "date": "2026-12-23 15:01",
+   "url": "https://www.etnews.com/20261223000365"
+  },
   {
    "id": "31158c832f16",
    "cat": "IT",
@@ -11,6 +77,46 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 15:00",
    "url": "https://zdnet.co.kr/view/?no=20261223144730"
+  },
+  {
+   "id": "f8409a0c2913",
+   "cat": "일반",
+   "tags": [],
+   "title": "인기협 “韓 플랫폼 규제 20개국 중 3위…혁신 역량 저하 우려”",
+   "desc": "한국의 디지털 플랫폼 규제 수준이 주요 20개국 가운데 세 번째로 높다는 연구 결과가 나왔다. 현재 국회에 계류된 관련 법안이 모두 시행되면 규제가 가장 많은 국가가 된다. 규제가 많은 국가일수록 유니콘 기업과 벤처…",
+   "src": "전자신문",
+   "date": "2026-12-23 15:00",
+   "url": "https://www.etnews.com/20261223000309"
+  },
+  {
+   "id": "ea8a789332a3",
+   "cat": "일반",
+   "tags": [],
+   "title": "올해 투자처 10개 중 7개 마이너스…하반기엔 10개 모두 손실",
+   "desc": "올해 국내외 주식과 금, 달러, 디지털자산 등 주요 투자자산 10개(삼성전자·SK하이닉스·코스피·코스닥·나스닥·S&P500·금·미국 달러·비트코인·이더리움) 중 7개가 연초 대비 마이너스(-) 수익률을 기록했다. 하…",
+   "src": "전자신문",
+   "date": "2026-12-23 15:00",
+   "url": "https://www.etnews.com/20261223000194"
+  },
+  {
+   "id": "4eea3f981460",
+   "cat": "일반",
+   "tags": [],
+   "title": "[딥테크 스케일업, KST가 뛴다] 아크로멧, 차세대 연자성 소재로 AI·전기차 시장 공략",
+   "desc": "공공연구기관의 원천기술이 딥테크 창업을 거쳐 글로벌 산업의 핵심 소재로 진화하고 있다. 기술 발굴부터 초기 투자, 후속 투자유치까지 한국과학기술지주(KST)의 지원을 기반으로 연구성과의 산업적 가치를 실현하고 있는…",
+   "src": "전자신문",
+   "date": "2026-12-23 15:00",
+   "url": "https://www.etnews.com/20261223000093"
+  },
+  {
+   "id": "e4201783dbba",
+   "cat": "일반",
+   "tags": [],
+   "title": "보험사, 기본자본 규제 코앞…신종자본증권 1조1100억원 차환 '빨간불'",
+   "desc": "보험업계에 기본자본비율 규제가 도입이 코앞으로 다가왔다. 자본건전성이 취약한 보험사는 기존에 보유하고 있던 채권(신종자본증권)의 상환과 신규 발행을 통한 차환이 모두 어려워질 전망이다. 전자신문이 보험사 기본자본비율…",
+   "src": "전자신문",
+   "date": "2026-12-23 15:00",
+   "url": "https://www.etnews.com/20261222000105"
   },
   {
    "id": "54be838894d9",
@@ -47,6 +153,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223145128"
   },
   {
+   "id": "c7107902c7dd",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "테일러메이드, 소속 교습가·임직원과 연탄나눔 봉사",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-23 14:51",
+   "url": "https://www.hankyung.com/article/202612238110i"
+  },
+  {
    "id": "74be57c3b76d",
    "cat": "IT",
    "tags": [],
@@ -79,6 +195,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 14:49",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4T05CT2pCSTd5ZXNEemZoUGkwX3MwZzQwdklKRFB5NWJWZkcwdE9uSF9La01Kb1dRTHZJNUdNMzhOU0RPQUtDdnlzLV9hZUE3bVg2UTJNcFZidkhQRFN1ZtIBZkFVX3lxTFBORmRiN09HTFhOaG5TMnkzdklHN1FJWFBKQmNjUEp1Tk1aYXNySG1Ja3JSTFBqbDJXRVd4bWE2YUlIdWFTRC1ITXdVTzF4TDNpT0pGZDlmeEhkd1lkeXpmalFneUVyQQ?oc=5"
+  },
+  {
+   "id": "c91ff440bdd8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화시스템 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 14:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800388"
   },
   {
    "id": "205f6fa4fcd5",
@@ -116,6 +244,26 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiMjRsVFhOVVdMd3JkbmQzdmhBdlNrMFNlaFRsMW8yMGNMZHk1WW9qWWJBUE5OcG1OR1RUZ191bjI1bFJFY3VocDAtbDMyYVlrQ2JkNw?oc=5"
   },
   {
+   "id": "be918134a9d8",
+   "cat": "업무",
+   "tags": [],
+   "title": "Samsung Display to unveil 5,200-nit QD-OLED TV panels at CES 2027, including its first 83-inch QD-OLED",
+   "desc": "Samsung Display announced that it will unveil a new QD-OLED TV panel at CES 2027, which reaches a peak brightness of 5,2…",
+   "src": "OLED-Info",
+   "date": "2026-12-23 14:46",
+   "url": "https://www.oled-info.com/samsung-display-unveil-5200-nit-qd-oled-tv-panels-ces-2027-including-its-first"
+  },
+  {
+   "id": "52ce5fac8903",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "AI 중계부터 파크골프 용품까지…체육공단, 창업 우수 기업 14곳 발굴",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-23 14:46",
+   "url": "https://www.hankyung.com/article/202612238088i"
+  },
+  {
    "id": "59f887216b68",
    "cat": "공시",
    "tags": [
@@ -126,6 +274,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 14:45",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000339"
+  },
+  {
+   "id": "436d5e062858",
+   "cat": "사회",
+   "tags": [],
+   "title": "헌재, '李대통령 대법관 재제청 요구 무효' 국힘 권한쟁의 각하",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 14:43",
+   "url": "https://www.hankyung.com/article/202612238082i"
   },
   {
    "id": "b793b346ea29",
@@ -200,6 +358,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 14:37",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzT0I4ZnpQdVZpQjktNXdzcW1qQ0VnczRhX252T3E5V0hwNDczNkw5WkN3aEhFYkZ4ZUo2X0JobWtZODd4WEdlS1ZMY19iR29FMVE1b3pFQTMxY0tGNGlaTGhNaWxGRVkzM2c?oc=5"
+  },
+  {
+   "id": "3e4d5ecbb2fd",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 한국은행 세종 이전 발표에 반발하는 한은 노조",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 14:35",
+   "url": "https://www.hankyung.com/article/202612238042i"
   },
   {
    "id": "ccf645b6b29f",
@@ -299,6 +467,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 14:30",
    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNQTZMUzN0a01IdEZmN1NoRzltOW5Ob2xramdHeVp1NUNqRnhBZ3FVN3gzU3pzNUl0Z3lfT21NZVdaRThEOG5MSzE5a2I2UjlGazJSNlk1OUVZZHZwMFVyYUZSektzR2hwTGZWZFk2b2FON0NiRVY0eW54a0djUDNibER5Zk55Z0NSc3RGTGRzaE5VOC1KaEJobXVFN3MwdFhDYk1fYTJTQWlPa3JkckRJSDh4b0J6cTEtTWk5aXRSNkN0SUJld1dqQm9pMlJGLXNNeEtLMHpKWVotRE9XLWk2WnNNSC1jbXRCZF9aWlZVbmxyaXA1RklZVEktcnVvbVRLWEpHSmVBUzNfSkdVRE42OENPaU9DSDBnN004LUQwcTRFX2N0VzAwaGxhaHBtYTRUX2ZsU3lkMGxDdHdRSzBFOWlPekVoeHlNT3c5SW4wZDdPZ1dxU0F4OE5uV2N6UW8?oc=5"
+  },
+  {
+   "id": "3bbd21d2f680",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "갈라진 도로 스스로 찾아 메운다…'도로 보수 로봇'",
+   "desc": "도로의 갈라진 틈을 스스로 찾아 메우는 로봇이 실제 고속도로 보수 현장에 투입됐습니다. 미국 스타트업 페이브 로보틱스가 공개한 '트레이서 125'는 트럭이 견인하는 장비에 카메라와 라이다를 결합해 아스팔트 균열을 감…",
+   "src": "전자신문",
+   "date": "2026-12-23 14:30",
+   "url": "https://www.etnews.com/20261222000486"
   },
   {
    "id": "6758a8195722",
@@ -478,6 +658,16 @@
    "url": "https://www.etnews.com/20261223000335"
   },
   {
+   "id": "6a01c243c779",
+   "cat": "경제",
+   "tags": [],
+   "title": "더 꾸미고 더 운동한다…비만치료제가 바꾼 소비산업 판도",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 14:16",
+   "url": "https://www.hankyung.com/article/202612237965i"
+  },
+  {
    "id": "e1c8fe344e01",
    "cat": "증권",
    "tags": [
@@ -545,6 +735,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 14:09",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tREJqZzNoZTg2Q2NpSnpwWU94UFpWdlpDT0FnTjIxXzFQcHk5MmFCT2Y0dno4aGp5R0RHczR1WUF4azVqdGhkVkhBZGl4VjVfamIzYU54YU5HQ2ZGalFoYW1OaURPYjg?oc=5"
+  },
+  {
+   "id": "35744faf358a",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 실손보험료 또 인상…60대 1세대 보험료 내년에 18만원 오른다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 14:09",
+   "url": "https://www.hankyung.com/article/202612237767i"
   },
   {
    "id": "f2c31d4e9985",
@@ -651,6 +851,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800298"
   },
   {
+   "id": "9b0029f5d0f6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 中 수출규제에 동맹국도 반발… 日·네덜란드 “주권 침해” - Chosunbiz",
+   "desc": "美 반도체 中 수출규제에 동맹국도 반발… 日·네덜란드 “주권 침해” Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:51",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ3RSTjZOYXREWjFEMjVmZGJCMnI5eU5GVW1xZDNDaWZ0UzdmNVJMYzNtRDVQRlpOb0RfZUliQlRUelpNVzRTZjVBazZKcGtUQmthMklSU1ZScDY2dTlxNmtLTy1YUXBzQUJQUmRvMjZ5cDVJbl92ZXY5ZGlyRmhTZThDZ3BGMm5TamhTMkJXMU9Vc0tHSFhKcThLREcyUdIBsgFBVV95cUxPYk5yQ0kzazkzcUNWTFIxdy1MM2V5ZVV6VzdRWXNScS1tdFFLV0kwVnVKamtJU3E0QXZxZFpWWWtjUjQ2dHBXRkFjZnd3dDE0b0ZGdWZ6RlFpekE3dXZXcGRVU3pncmZ3QktCZDZpdUNKTmxpMzJlcHh0WldWRnlranhEdDJ4ajg0LXd4WWFFNjJEUC1fWmMtRjhyU1FoNllMVmlvZzQxcFRaX1ljWTdCUDFR?oc=5"
+  },
+  {
    "id": "c8dba76a180a",
    "cat": "업무",
    "tags": [
@@ -663,6 +875,18 @@
    "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPNkZmeTNsNnJpQ3FCamVITW8xRFMxTDNhRzZYQmZuNHBWQ3pFU0tBc3J1OC12bVAyZlRHQ3NGd0lzUWxHb290SUdkVVpFNkQwNW9QalpZZlREVjJUQVl6SDBCZnJDR3E4UkxQZkp2T2hqZ0NZaDdMMGIyb3U2bzFyYlFCSzNETW5mWWFHU0hnbFdkRjUtamwyU0tPVmJYNFBVaUVBYzlrdWlfMHhIZ2pZV19JR3J1Q1ItZXpGdGVUZzNrV0hiOEstT1FwNjZxZHJibmEtQWFZOHNTSkNtQXU3N21hZHp4M0l1SWlyUjBtbE5lSl9GdlMxZUs2akVnc0RfZmw1bXdEZzB3VGZuS09aeVJfRDRwcHoxSVNzYmR2VHk1S01STHB1bllPTnZTcUFiUVRCeFhMbnBnZnVxOWNfUXV2SEU3T3BKUHRMMlhfQzh6Q25YNV9EaUVQekNWamdxMUFuSXhpaDJFdEdsTEs5N2VzYjlUNUJ0cTlQX1hBeUxrY2JXTHZjcGFpSlpkNWYtZ0lGVlE2M1NrZm9Qa0lWdVFEMXdFMHRoYlk2ZWtfZXRzMURmMzAw?oc=5"
   },
   {
+   "id": "73fcf646a56d",
+   "cat": "경제",
+   "tags": [
+    "공시"
+   ],
+   "title": "대기업 공시위반 45% 급증…최다 위반은 태영",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 13:50",
+   "url": "https://www.hankyung.com/article/202612237813i"
+  },
+  {
    "id": "879c8273c030",
    "cat": "국제",
    "tags": [],
@@ -671,6 +895,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 13:49",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1la3JRSmQzYmN5OE51amtSeWFxNXQwYXJXZERVWEtpNXhqVzFXaFlRZHpWQzI5UDVKS01Ldld6Y1ZOTWkzU01fRWIwMTdndmhDRTRUX0w1WjdPZVJneXhNX9IBeEFVX3lxTE9YM0JhV1RsSFk4LTYxS2FfY2Yzd3VseGNDd01vSW1rUDNZcElnRXBUM3RxT2YzeGpkUkd2QmpCcWlTQWJMMlRwTEI4SWN3eTF1WnZiLWZRZEI1RC1NaDc0VFhJSklSY3g3ZktRM1hiWkhZSzdXdEhSeA?oc=5"
+  },
+  {
+   "id": "d7c708ea25e1",
+   "cat": "경제",
+   "tags": [],
+   "title": "시세 틀려 손해 봐도 \"책임 없다\"…공정위, 증권사 '불공정 약관' 시정 요청",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 13:49",
+   "url": "https://www.hankyung.com/article/202612237823i"
   },
   {
    "id": "5b89a6c54b83",
@@ -991,6 +1225,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 12:40",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xLVR6dzlyNGNTamFRWUhFWi14Ti1KakdSRDJ4QjZMMV8xcllON050YWk5cHF2V1U0ODFKWlJKMDZnN3gyemszRm1aNVJRb3hsaEpJeEs5SUUzYUtKd0FrcNIBeEFVX3lxTE5rQV9ET0VjZzdEaFdSaVF5S3dTTDJTVGhiYm9maVg0aUJaRW9TZkJMQ3I3WTA5dXRIbFI2M08tZUswS0U1YzlQbXF2cEZibjFsY1hEQUdpXzFxWUtlYXlYcGUwWGttTDVaV09mUEJQQUVaQUV2TzVfSw?oc=5"
+  },
+  {
+   "id": "7a264596824b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, EU 유제품 관세 WTO 제소에 반발…\"규정에 부합\" - 뉴시스",
+   "desc": "中, EU 유제품 관세 WTO 제소에 반발…\"규정에 부합\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 12:40",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rQV9ET0VjZzdEaFdSaVF5S3dTTDJTVGhiYm9maVg0aUJaRW9TZkJMQ3I3WTA5dXRIbFI2M08tZUswS0U1YzlQbXF2cEZibjFsY1hEQUdpXzFxWUtlYXlYcGUwWGttTDVaV09mUEJQQUVaQUV2TzVfS9IBeEFVX3lxTE5rQV9ET0VjZzdEaFdSaVF5S3dTTDJTVGhiYm9maVg0aUJaRW9TZkJMQ3I3WTA5dXRIbFI2M08tZUswS0U1YzlQbXF2cEZibjFsY1hEQUdpXzFxWUtlYXlYcGUwWGttTDVaV09mUEJQQUVaQUV2TzVfSw?oc=5"
   },
   {
    "id": "efe05cdc0186",
