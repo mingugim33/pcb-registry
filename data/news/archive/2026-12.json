@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 14865,
+ "count": 14874,
  "items": [
+  {
+   "id": "fb9958867fc5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)플리토 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 12:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900215"
+  },
+  {
+   "id": "ad055f8f379e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "아시아 증시 혼조…미국 반도체 수출 규제 주시, PCE 물가지표 대기 - Investing.com 한국어",
+   "desc": "아시아 증시 혼조…미국 반도체 수출 규제 주시, PCE 물가지표 대기 Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 12:08",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxX3NYU1JiUkNidVY0LVJwd0JneFQwMHpoT3dkNnF6alh0T3JZTUFUYlJyQmdfZ2NlNk1LZzdyeW9SRVJ3TlBBQjlLZU1MVHJ1eUtPay02Mkp5ZEpTSzk1Q2wzQnhQODVWZlFDM2NRVUM?oc=5"
+  },
+  {
+   "id": "d3495a7a3037",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)쏘카 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 12:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800211"
+  },
   {
    "id": "104edece64bf",
    "cat": "IT",
@@ -11,6 +47,56 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 12:00",
    "url": "https://zdnet.co.kr/view/?no=20261223100801"
+  },
+  {
+   "id": "60361e07f62b",
+   "cat": "일반",
+   "tags": [],
+   "title": "“세포라·얼타 넘어 피부과로”…K더마, 미국 의료 유통망 노린다",
+   "desc": "국내 화장품 기업들이 미국 더마 시장 공략을 위해 피부과·메디컬 스파 등 의료 전문 채널 유통망 진출을 노리고 있다. 미국에서 더마 전문 채널 성장이 커짐에 따라 현지 의료진 협력과 제품 경쟁력을 앞세워 시장 진입을…",
+   "src": "전자신문",
+   "date": "2026-12-23 12:00",
+   "url": "https://www.etnews.com/20261223000224"
+  },
+  {
+   "id": "33fd08094590",
+   "cat": "일반",
+   "tags": [],
+   "title": "[AI·클라우드 네이티브 서밋] 이노그리드, AI 에이전트 시대 AIDC 통합 운영 플랫폼 제시",
+   "desc": "이노그리드는 인공지능(AI) 에이전트 시대에 대응해 기존 클라우드 플랫폼을 AI 에이전트 실행·운영 중심으로 고도화하고, 데이터센터 설비부터 그래픽처리장치(GPU)와 AI 서비스까지 통합 관리하는 인공지능 데이터센터…",
+   "src": "전자신문",
+   "date": "2026-12-23 12:00",
+   "url": "https://www.etnews.com/20261223000024"
+  },
+  {
+   "id": "82195d307a10",
+   "cat": "일반",
+   "tags": [],
+   "title": "[AI·클라우드 네이티브 서밋] 베스핀글로벌, 에이전틱 AI로 사이버 복원력 강화",
+   "desc": "베스핀글로벌이 인공지능(AI) 기반 사이버 공격이 고도화하는 가운데 에이전틱 AI 기술을 활용해 보안 위협 탐지·차단부터 복구까지 자동화하는 사이버 복원력 강화 전략을 제시했다. 강진하 베스핀글로벌 SecOps실 실…",
+   "src": "전자신문",
+   "date": "2026-12-23 12:00",
+   "url": "https://www.etnews.com/20261223000022"
+  },
+  {
+   "id": "23852af132e4",
+   "cat": "일반",
+   "tags": [],
+   "title": "[AI·클라우드 네이티브 서밋] 메가존클라우드 “AI 에이전트 시대, 인프라 핵심은 통제·컨텍스트·기반”",
+   "desc": "인공지능(AI)이 기업 핵심 업무를 수행하는 에이전트로 진화하면서 권한과 실행 과정을 통제하고, 조직 내부의 업무 맥락을 이해할 수 있는 데이터 체계를 갖추는 것이 기업의 핵심 과제로 부상했다. 김봉구 메가존클라우드…",
+   "src": "전자신문",
+   "date": "2026-12-23 12:00",
+   "url": "https://www.etnews.com/20261223000021"
+  },
+  {
+   "id": "c35f2136dad6",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자·SK하이닉스, 반도체 호황이 부른 미국의 이중 압박 - 파이낸셜포스트",
+   "desc": "삼성전자·SK하이닉스, 반도체 호황이 부른 미국의 이중 압박 파이낸셜포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 12:00",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02M3ZwbkRYX0U3c2E1eUZnTFNrSEQ2em8yWFpueWNoQkZueUhzUDkzVERKMFE3ZEYzYUY4bkY1ZTd5QV9SX2Zhbkk4YWpSWUM3RldUSEFVbDlXeWRROGlhdnlxZ0VEVU90S0ppNTFzZGwzUGRy?oc=5"
   },
   {
    "id": "ba20b3db018f",
@@ -65,6 +151,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 11:45",
    "url": "https://zdnet.co.kr/view/?no=20261223112756"
+  },
+  {
+   "id": "74056258a6fe",
+   "cat": "일반",
+   "tags": [],
+   "title": "'로봇 기술력 UP' 시스윈로보틱스, 자율주행 특허 잇단 획득",
+   "desc": "산업용 로봇 전문 업체인 시스윈로보틱스가 자율주행 분야에서 중요 특허를 확보하며 기술 경쟁력을 강화하고 나섰다. 인공지능(AI)으로 제조 현장에 투입되는 로봇이 늘어나고 있는 가운데 로봇을 효율적으로 운용할 수 있는…",
+   "src": "전자신문",
+   "date": "2026-12-23 11:43",
+   "url": "https://www.etnews.com/20261223000232"
   },
   {
    "id": "98e25f6b051d",
