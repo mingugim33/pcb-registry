@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 15485,
+ "count": 15493,
  "items": [
+  {
+   "id": "90aaf97df38d",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "뉴욕증시 개장 전 특징주...中 희토류 수출 규제 검토에 관련주 급등·반도체주 혼조 - 뉴스핌",
+   "desc": "뉴욕증시 개장 전 특징주...中 희토류 수출 규제 검토에 관련주 급등·반도체주 혼조 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 22:25",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EV2FCcUpDeU5yRG9tZjhiTTB2T3IxZ1ZLdW5nLUlxSnBCVi1sbXRZT3pGSW9YQnBTbGJZcW9BWXdXOGRVcWhPUnJHMHBsX1MxZFAwcXB2MUE3ZWZv?oc=5"
+  },
+  {
+   "id": "e4f85f0c3c5e",
+   "cat": "경제",
+   "tags": [],
+   "title": "금리 세 번 올려도 추락한 엔화…내년 전망 \"145엔VS170엔\" 극과극",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 22:14",
+   "url": "https://www.hankyung.com/article/202612239162i"
+  },
+  {
+   "id": "08325f6fe2b7",
+   "cat": "IT",
+   "tags": [],
+   "title": "AhP-테크의 양자 컴퓨팅 클라우드 플랫폼, 중대한 돌파구 달성",
+   "desc": "[지디넷코리아]대만에서 개발되어 새로운 이정표 달성 샌프란시스코, 2026년 12월 23일 /PRNewswire/ -- 선도적인 양자 컴퓨팅 클라우드 플랫폼 제공업체 AhP-테크(AhP-Tech)가 상당한 성과를 발…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 22:10",
+   "url": "https://zdnet.co.kr/view/?no=20261223221003"
+  },
   {
    "id": "f8d3935c3aef",
    "cat": "사회",
@@ -21,6 +55,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-23 21:45",
    "url": "https://www.hankyung.com/article/2026122391457"
+  },
+  {
+   "id": "d2f081999327",
+   "cat": "국제",
+   "tags": [],
+   "title": "강의 중 휴대전화 게임해서…서로 뺨 때린 교수 vs 학생 결국",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 21:43",
+   "url": "https://www.hankyung.com/article/2026122391447"
   },
   {
    "id": "401f2cc2ed33",
@@ -51,6 +95,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 21:20",
    "url": "https://zdnet.co.kr/view/?no=20261223212042"
+  },
+  {
+   "id": "7aca58565c55",
+   "cat": "국제",
+   "tags": [],
+   "title": "이번 표적은 기자…프랑스서 기자 3만5000명 신상 털렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 21:20",
+   "url": "https://www.hankyung.com/article/2026122391317"
   },
   {
    "id": "88dcaaff0859",
@@ -501,6 +555,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 19:14",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNXNFMHpUaUlzdzhyQXl5UXQwdG5IWEpheE9GZkFvMV8zVWx6LW11ZUxwbUczUUswTUNNRXEzNkk2a2lTc3FHVlgtc3puM2h5WHdrUzVfUGstdEk?oc=5"
+  },
+  {
+   "id": "a2fb181198c6",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" - 연합뉴스",
+   "desc": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 19:14",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNXNFMHpUaUlzdzhyQXl5UXQwdG5IWEpheE9GZkFvMV8zVWx6LW11ZUxwbUczUUswTUNNRXEzNkk2a2lTc3FHVlgtc3puM2h5WHdrUzVfUGstdEnSAWBBVV95cUxPX0lnVEREOGNIVFJ4ejVVUnBwWDVpMlFmelNEX3UxRVdaa1htYUUzQ0tBME84ZXZLX0J2bm1FZEpXUkhpd21RTG1WREVaVmg1MDNEdkQzY01McURna1k2UlE?oc=5"
   },
   {
    "id": "a50b9cd14207",
@@ -961,6 +1028,19 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 18:25",
    "url": "https://zdnet.co.kr/view/?no=20261223182503"
+  },
+  {
+   "id": "184e89931698",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "美반도체 수출통제 후폭풍에 亞증시 ‘혼조’…대만 3.6% 급락·코스피 5,220선 반등 - 글로벌금융신문",
+   "desc": "美반도체 수출통제 후폭풍에 亞증시 ‘혼조’…대만 3.6% 급락·코스피 5,220선 반등 글로벌금융신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 18:25",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LMGRzSHFJclB0YTVQSW1FeFBMNk9qLWZYT1o2bVlUSkw3ZWFJdS0zeFF2QWJGV1MxQUZuT05na3YzeHM1Q3padnNkbHJrQ2o2V21xc1JrTUxqX0phTW11dkZsS2U?oc=5"
   },
   {
    "id": "e1ca9fbf9861",
@@ -3428,6 +3508,18 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000583"
+  },
+  {
+   "id": "949a25626185",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "韓美 통상 수장, 관세합의 이행 점검…美 301조 조사 대응 공조 - 페로타임즈",
+   "desc": "韓美 통상 수장, 관세합의 이행 점검…美 301조 조사 대응 공조 페로타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:22",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWDBvbzZaSlRuck1MaGF4a0l3ODJnRmphRUU5bDc5eDFFbE1aN3lZZ21LQnR5aXdxTHVtMGxjM3JCNTQtWXNwSU5xVERBZjNrNXFmSzBlN2liWkV0QThmV3VodjdlOUdsdzM4Sw?oc=5"
   },
   {
    "id": "012caad476d3",

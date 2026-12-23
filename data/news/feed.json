@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-23 22:00",
+ "updated": "2026-12-23 22:30",
  "count": 4000,
  "items": [
+  {
+   "id": "90aaf97df38d",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "뉴욕증시 개장 전 특징주...中 희토류 수출 규제 검토에 관련주 급등·반도체주 혼조 - 뉴스핌",
+   "desc": "뉴욕증시 개장 전 특징주...中 희토류 수출 규제 검토에 관련주 급등·반도체주 혼조 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 22:25",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EV2FCcUpDeU5yRG9tZjhiTTB2T3IxZ1ZLdW5nLUlxSnBCVi1sbXRZT3pGSW9YQnBTbGJZcW9BWXdXOGRVcWhPUnJHMHBsX1MxZFAwcXB2MUE3ZWZv?oc=5"
+  },
+  {
+   "id": "e4f85f0c3c5e",
+   "cat": "경제",
+   "tags": [],
+   "title": "금리 세 번 올려도 추락한 엔화…내년 전망 \"145엔VS170엔\" 극과극",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 22:14",
+   "url": "https://www.hankyung.com/article/202612239162i"
+  },
+  {
+   "id": "08325f6fe2b7",
+   "cat": "IT",
+   "tags": [],
+   "title": "AhP-테크의 양자 컴퓨팅 클라우드 플랫폼, 중대한 돌파구 달성",
+   "desc": "[지디넷코리아]대만에서 개발되어 새로운 이정표 달성 샌프란시스코, 2026년 12월 23일 /PRNewswire/ -- 선도적인 양자 컴퓨팅 클라우드 플랫폼 제공업체 AhP-테크(AhP-Tech)가 상당한 성과를 발…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 22:10",
+   "url": "https://zdnet.co.kr/view/?no=20261223221003"
+  },
   {
    "id": "f8d3935c3aef",
    "cat": "사회",
@@ -21,6 +55,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-23 21:45",
    "url": "https://www.hankyung.com/article/2026122391457"
+  },
+  {
+   "id": "d2f081999327",
+   "cat": "국제",
+   "tags": [],
+   "title": "강의 중 휴대전화 게임해서…서로 뺨 때린 교수 vs 학생 결국",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 21:43",
+   "url": "https://www.hankyung.com/article/2026122391447"
   },
   {
    "id": "401f2cc2ed33",
@@ -53,6 +97,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223212042"
   },
   {
+   "id": "7aca58565c55",
+   "cat": "국제",
+   "tags": [],
+   "title": "이번 표적은 기자…프랑스서 기자 3만5000명 신상 털렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 21:20",
+   "url": "https://www.hankyung.com/article/2026122391317"
+  },
+  {
    "id": "88dcaaff0859",
    "cat": "업무",
    "tags": [
@@ -76,12 +130,13 @@
   },
   {
    "id": "9518293508d9",
-   "cat": "국제",
+   "cat": "업무",
    "tags": [
+    "거래량·특징주",
     "통상·관세"
    ],
-   "title": "트럼프, “대중국 수출통제법, 무역전쟁 초래” - 한겨레",
-   "desc": "트럼프, “대중국 수출통제법, 무역전쟁 초래” 한겨레",
+   "title": "트럼프 “대중국 수출통제법, 대규모 무역전쟁 초래…반도체 시장도 폭락” - 한겨레",
+   "desc": "트럼프 “대중국 수출통제법, 대규모 무역전쟁 초래…반도체 시장도 폭락” 한겨레",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 20:59",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQUFhb0ZPdF9FQVVaQzlKZHZPWWh3bjNKTjdpZ0tUSHRwY3BoczBMN3ZkS1VQYnZvSldHdU9BckpYVjdnZTRORi0zb1hXR1NCT1V6U0hNakdDVGlSVDg3YVlxbVprY2lKOVByMGdLZlRra29UZDVVcmlzVUg2bnkwTmNR?oc=5"
@@ -501,6 +556,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 19:14",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNXNFMHpUaUlzdzhyQXl5UXQwdG5IWEpheE9GZkFvMV8zVWx6LW11ZUxwbUczUUswTUNNRXEzNkk2a2lTc3FHVlgtc3puM2h5WHdrUzVfUGstdEk?oc=5"
+  },
+  {
+   "id": "a2fb181198c6",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" - 연합뉴스",
+   "desc": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 19:14",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNXNFMHpUaUlzdzhyQXl5UXQwdG5IWEpheE9GZkFvMV8zVWx6LW11ZUxwbUczUUswTUNNRXEzNkk2a2lTc3FHVlgtc3puM2h5WHdrUzVfUGstdEnSAWBBVV95cUxPX0lnVEREOGNIVFJ4ejVVUnBwWDVpMlFmelNEX3UxRVdaa1htYUUzQ0tBME84ZXZLX0J2bm1FZEpXUkhpd21RTG1WREVaVmg1MDNEdkQzY01McURna1k2UlE?oc=5"
   },
   {
    "id": "a50b9cd14207",
@@ -961,6 +1029,19 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 18:25",
    "url": "https://zdnet.co.kr/view/?no=20261223182503"
+  },
+  {
+   "id": "184e89931698",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "美반도체 수출통제 후폭풍에 亞증시 ‘혼조’…대만 3.6% 급락·코스피 5,220선 반등 - 글로벌금융신문",
+   "desc": "美반도체 수출통제 후폭풍에 亞증시 ‘혼조’…대만 3.6% 급락·코스피 5,220선 반등 글로벌금융신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 18:25",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LMGRzSHFJclB0YTVQSW1FeFBMNk9qLWZYT1o2bVlUSkw3ZWFJdS0zeFF2QWJGV1MxQUZuT05na3YzeHM1Q3padnNkbHJrQ2o2V21xc1JrTUxqX0phTW11dkZsS2U?oc=5"
   },
   {
    "id": "e1ca9fbf9861",
@@ -3440,6 +3521,18 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000583"
+  },
+  {
+   "id": "949a25626185",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "韓美 통상 수장, 관세합의 이행 점검…美 301조 조사 대응 공조 - 페로타임즈",
+   "desc": "韓美 통상 수장, 관세합의 이행 점검…美 301조 조사 대응 공조 페로타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:22",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWDBvbzZaSlRuck1MaGF4a0l3ODJnRmphRUU5bDc5eDFFbE1aN3lZZ21LQnR5aXdxTHVtMGxjM3JCNTQtWXNwSU5xVERBZjNrNXFmSzBlN2liWkV0QThmV3VodjdlOUdsdzM4Sw?oc=5"
   },
   {
    "id": "012caad476d3",
@@ -43469,96 +43562,6 @@
    "src": "DART 공시",
    "date": "2026-12-18 13:47",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800383"
-  },
-  {
-   "id": "763bd5474af5",
-   "cat": "IT",
-   "tags": [
-    "공시"
-   ],
-   "title": "폴라리스AI핸디, 기관 그룹웨어에 양자보안 적용…공공시장 공략",
-   "desc": "[지디넷코리아]폴라리스AI핸디가 국내 양자보안 전문기업들의 기술을 공공기관 그룹웨어에 접목하며 차세대 공공 보안시장 공략에 나선다.폴라리스AI핸디는 국내 양자보안 전문기업 기술·솔루션을 결합한 차세대 공공기관 그룹웨…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 13:42",
-   "url": "https://zdnet.co.kr/view/?no=20261218134201"
-  },
-  {
-   "id": "9d48133ea97d",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)HD현대중공업 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 13:42",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800375"
-  },
-  {
-   "id": "a94ba2002257",
-   "cat": "사회",
-   "tags": [],
-   "title": "평택 위험물 창고 붕괴…고립 작업자 2명 모두 숨진 채 발견",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-18 13:42",
-   "url": "https://www.hankyung.com/article/202612188761i"
-  },
-  {
-   "id": "9517a875d0a5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)현대홈쇼핑지주 - 회사합병결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 13:40",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000148"
-  },
-  {
-   "id": "378bca899e33",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)산일전기 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 13:39",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800369"
-  },
-  {
-   "id": "25ed4f44981f",
-   "cat": "경제",
-   "tags": [],
-   "title": "'농기계 1위' 대동 \"서울회생법원에 회생절차 개시 신청\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 13:39",
-   "url": "https://www.hankyung.com/article/2026121887567"
-  },
-  {
-   "id": "6bf4ce3dfc36",
-   "cat": "IT",
-   "tags": [],
-   "title": "굿어스데이터, 오라클 AI DB 기반 의료기관 업무 혁신 지원",
-   "desc": "[지디넷코리아]굿어스데이터가 오라클 인공지능(AI) 데이터베이스(DB) 기술을 활용해 의료기관의 업무 혁신 지원에 나섰다.자연어 기반 병원 운영 지표 조회부터 내부 규정 검색, 업무 시스템 연계까지 지원해 의료기관의…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 13:37",
-   "url": "https://zdnet.co.kr/view/?no=20261218133613"
-  },
-  {
-   "id": "93850754f2a8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "반도체 수출통제에 관한 미 의회의 상식적인 판단[이번주 WSJ]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-18 13:36",
-   "url": "https://www.hankyung.com/article/202612188699i"
   }
  ]
 }
