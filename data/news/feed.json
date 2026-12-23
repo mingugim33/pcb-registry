@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-23 18:30",
+ "updated": "2026-12-23 18:45",
  "count": 4000,
  "items": [
+  {
+   "id": "327cbaa7e58f",
+   "cat": "업무",
+   "tags": [],
+   "title": "공장 로봇도 챗GPT가 더 잘 움직였다…로봇 특화 AI의 8배 성능",
+   "desc": "공장 로봇을 움직이는 데 특화된 인공지능(AI)보다 챗GPT와 제미나이 같은 범용 AI가 오히려 높은 작업 성공률을 기록했다는 실험 결과가 나왔다. 다만 두 모델 모두 작업 성공률이 낮아 실제 제조 현장에 적용하려면…",
+   "src": "디일렉",
+   "date": "2026-12-23 18:37",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67349"
+  },
+  {
+   "id": "f3cb8fe10a79",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티엠반도체 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 18:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900904"
+  },
+  {
+   "id": "d917974ad60b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 반도체, 이란 무인기서 발견…미국 수출통제 허점 드러나 - 제민일보",
+   "desc": "엔비디아 반도체, 이란 무인기서 발견…미국 수출통제 허점 드러나 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 18:29",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iWmJMU3FkZkp1ME03cHM3cjNxOWlUR0JlQ0tyWWpFRkc0bTA2OGthLS1Wc3M1QVU4aHY5cVZZeGMtNmFIbHZWZ3IxRzFwRER4bm5MS2RrbVRaUDJFcHc5RjRXOU9aQ2c?oc=5"
+  },
   {
    "id": "554be4484501",
    "cat": "IT",
@@ -33,6 +67,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 18:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000794"
+  },
+  {
+   "id": "5eaff405e869",
+   "cat": "일반",
+   "tags": [],
+   "title": "IPTV 직접채널 허용·약관 신고 개선…방미통위 유료방송 발전방안 공개",
+   "desc": "방송미디어통신위원회가 IPTV의 직접사용채널 허용과 종합유선방송사업자(SO) 지역채널의 IPTV 재송신 허용을 검토한다. 시청데이터 활용과 방송 분야 AI 전환을 위한 지원책을 마련하고, 이용약관 신고도 간소화할 예…",
+   "src": "전자신문",
+   "date": "2026-12-23 18:20",
+   "url": "https://www.etnews.com/20261223000456"
   },
   {
    "id": "37741747f805",
@@ -163,6 +207,26 @@
    "url": "https://www.hankyung.com/article/2026122387881"
   },
   {
+   "id": "ac336597a01f",
+   "cat": "국제",
+   "tags": [],
+   "title": "대출 부실·해킹 이중고…美 지역은행 줄파산",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 18:04",
+   "url": "https://www.hankyung.com/article/2026122388281"
+  },
+  {
+   "id": "b762b993e807",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 트럼프·아이젠코트 첫 회담",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 18:03",
+   "url": "https://www.hankyung.com/article/2026122388311"
+  },
+  {
    "id": "2ee054e69122",
    "cat": "공시",
    "tags": [
@@ -185,6 +249,16 @@
    "url": "https://www.hankyung.com/article/2026122388261"
   },
   {
+   "id": "200dc61ced60",
+   "cat": "국제",
+   "tags": [],
+   "title": "스페이스X 새역사, 로켓 2개 동시 캐치",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 18:02",
+   "url": "https://www.hankyung.com/article/2026122388291"
+  },
+  {
    "id": "cfb8b5896766",
    "cat": "IT",
    "tags": [],
@@ -203,6 +277,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 18:01",
    "url": "https://www.hankyung.com/article/2026122388271"
+  },
+  {
+   "id": "d656ae5773e5",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프, 백악관 옆 국유지 '헐값 매입' 논란",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 18:01",
+   "url": "https://www.hankyung.com/article/2026122388301"
   },
   {
    "id": "0b6c587ad737",
@@ -295,6 +379,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 17:58",
    "url": "https://www.hankyung.com/article/2026122388071"
+  },
+  {
+   "id": "83f752436ac1",
+   "cat": "국제",
+   "tags": [],
+   "title": "[단독] 동맹국 반사이익 따진다는 美…한국에 불똥 튀나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 17:58",
+   "url": "https://www.hankyung.com/article/2026122388111"
   },
   {
    "id": "81ff86e40a3e",
@@ -421,6 +515,16 @@
    "url": "https://www.hankyung.com/article/2026122388561"
   },
   {
+   "id": "03a79e5bbde2",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"히잡은 쓰고 타야\" 이란, 최초로 여성들에 오토바이 면허 발급",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 17:53",
+   "url": "https://www.hankyung.com/article/2026122388817"
+  },
+  {
    "id": "47a0c24f3db4",
    "cat": "공시",
    "tags": [
@@ -531,6 +635,19 @@
    "url": "https://www.hankyung.com/article/2026122387691"
   },
   {
+   "id": "fcd0d22b95a9",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "中, 희토류 단속·처벌 강화‥美 반도체 수출통제법에 반격 - MBC 뉴스",
+   "desc": "中, 희토류 단속·처벌 강화‥美 반도체 수출통제법에 반격 MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 17:46",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOVpwdXF2d0hCbVdfcmNHUDFUOEROdmY2dDE5aGJmbEZmb2c4Szd3VXZUYTRNUURJTjB1WHl2MnRUalFheDlRTmp2N3J3VzVSMWhFcWVFaHdjc1lwTGdVUTYtbVN4YU5hVENmb1N3ekxYc1hpUGfSAXZBVV95cUxOc2p5OVBzWmdZMG1DUU05Y0lJXzlXc21rWm5oX253NFlQQjQ5TEJfbFhUQXV2d3dxZVM5ekcyR0NYb2RhQVhFYU13YzRuTC1rTFpJYUxhdjh0YWt3aUN6Q1pxRm16dUY1U1FXdTByWDRhQzNTNlhn?oc=5"
+  },
+  {
    "id": "e0d1a0146aaa",
    "cat": "경제",
    "tags": [],
@@ -579,6 +696,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 17:42",
    "url": "https://www.hankyung.com/article/2026122388041"
+  },
+  {
+   "id": "953dd4abdac7",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"5만원인데 수수료 15만원\"…'성심당' 열풍에 대만도 놀랐다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 17:42",
+   "url": "https://www.hankyung.com/article/2026122387407"
   },
   {
    "id": "09df2ec3b42b",
@@ -1446,6 +1573,19 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 16:58",
    "url": "https://www.hankyung.com/article/202612237783i"
+  },
+  {
+   "id": "288248699691",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "중국, 미 반도체 수출통제법에 반발…희토류 반격 거론 - 매일경제 마켓",
+   "desc": "중국, 미 반도체 수출통제법에 반발…희토류 반격 거론 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:58",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0akp0THdLNFAtM2RyeGd1bVhzVkJIWFlKeFlaUjFoRE81endZd0xINjZNaXMxV05LTEJKa29HXzJMYUZzT2oxdmwyZWkwWFE5bVE?oc=5"
   },
   {
    "id": "0015aaabe9f6",
@@ -43421,144 +43561,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-18 10:43",
    "url": "https://www.hankyung.com/article/2026121883657"
-  },
-  {
-   "id": "16463501d257",
-   "cat": "경제",
-   "tags": [],
-   "title": "“산타도 쉬어 가세요”…까사미아, AI로 만든 크리스마스 영상 공개",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 10:42",
-   "url": "https://www.hankyung.com/article/202612188349i"
-  },
-  {
-   "id": "6dc5891bad42",
-   "cat": "IT",
-   "tags": [],
-   "title": "SGA브이이, iOS·안드로이드 모바일 앱 접근성 동시 인증",
-   "desc": "[지디넷코리아]SGA솔루션즈 자회사 SGA브이이의 음성변환 바코드 리더 앱 'SGA VE Code'가 한국정보접근성인증평가원(KATE)이 실시한 모바일 앱 접근성(MA) 품질인증에서 iOS와 안드로이드 두 버전 모두…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 10:40",
-   "url": "https://zdnet.co.kr/view/?no=20261218103817"
-  },
-  {
-   "id": "398457e0091e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)HJ중공업 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 10:39",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800212"
-  },
-  {
-   "id": "43b3d0329a49",
-   "cat": "경제",
-   "tags": [],
-   "title": "에이스침대 \"럭셔리 가구 '박스터'로 연말 인테리어를\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 10:39",
-   "url": "https://www.hankyung.com/article/202612188327i"
-  },
-  {
-   "id": "82a5f0647e26",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)코닉오토메이션 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 10:38",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900211"
-  },
-  {
-   "id": "fd495b754975",
-   "cat": "IT",
-   "tags": [],
-   "title": "“카나프테라퓨틱스, 황반변성 신약 임상 준비 속도…기술수출 협의 중”",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-18 10:38",
-   "url": "https://www.hankyung.com/article/202612188328i"
-  },
-  {
-   "id": "7b52fb169131",
-   "cat": "IT",
-   "tags": [],
-   "title": "지금 AI 안 쓰면 정말 나중에 따라잡을 수 있을까",
-   "desc": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 요즘 자고 일어나면 새로운 인공지능(AI) 기술이 쏟아져 나온다는 말이 실감 나는 시대입니다. 상황이 이렇다 보니 일각에서는 “어차피 내일 더 좋은 게 나올 텐데, 지…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 10:37",
-   "url": "https://zdnet.co.kr/view/?no=20261218101759"
-  },
-  {
-   "id": "c537bed49595",
-   "cat": "IT",
-   "tags": [],
-   "title": "현대차그룹, 새만금 AI 데이터센터에 10조원 투입…내년 3월 착공",
-   "desc": "[지디넷코리아]현대자동차그룹이 새만금 인공지능(AI) 데이터센터 투자 규모를 당초 5조 8000억원에서 10조원으로 늘린다. 자율주행과 로봇 등 피지컬 AI 기술을 내재화하기 위한 핵심 거점으로 내년 3월 착공해 2…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 10:35",
-   "url": "https://zdnet.co.kr/view/?no=20261218094027"
-  },
-  {
-   "id": "b6cc7badce6e",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "러트닉, 청문회 내내 '남 탓'...\"수출통제 부실, 베선트 책임\" - YTN",
-   "desc": "러트닉, 청문회 내내 '남 탓'...\"수출통제 부실, 베선트 책임\" YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 10:34",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZdzNzNkdzZGVYVHFFb0tzcUxWQkVkMmtWbGNhNzN5Y2NRSHhXT19kQUdIVGZ2M09lVm1tMDgxa3FOZm1MYXI2ZjBoR01kQm11TzFFUEVRSkl6RmU0TXc?oc=5"
-  },
-  {
-   "id": "c44b7578f07d",
-   "cat": "경제",
-   "tags": [],
-   "title": "퍼시스 목훈재단, 강남세브란스에 3년간 3억원 더 후원한다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 10:33",
-   "url": "https://www.hankyung.com/article/202612188304i"
-  },
-  {
-   "id": "8b2e83bdaa8a",
-   "cat": "업무",
-   "tags": [],
-   "title": "트럼프 “반도체 산업 미국으로 돌아와”…한국·대만에 빼앗겼다 주장 - 주간시사매거진",
-   "desc": "트럼프 “반도체 산업 미국으로 돌아와”…한국·대만에 빼앗겼다 주장 주간시사매거진",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-18 10:31",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRUDRVelZIMTBVLXl3OExFOTlmN1JsQ2YxaVFHTTllVzBYTEJQdnhJSVlta2Q3YTllQ0JHUmZUT3RLUzBaVUR4MEZRZTlYZThQUGVyUkVGNFg2djZqUEljQ2RwV2xDUU1FSGJtM2FR?oc=5"
-  },
-  {
-   "id": "0c52798abedb",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)원 - 합병등종료보고서 (주식의포괄적교환ㆍ이전)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 10:31",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218000073"
-  },
-  {
-   "id": "b93163380126",
-   "cat": "IT",
-   "tags": [],
-   "title": "바운스, 판교센터 새단장…온 가족 즐기는 실내 테마파크로",
-   "desc": "[지디넷코리아]실내 놀이시설 운영 기업 바운스가 영유아부터 초등학생까지 다양한 연령대의 자녀를 둔 가족 고객 잡기에 나섰다. 어린이 체육시설에 유아 놀이 콘텐츠를 더하고 식사와 휴식이 가능한 공간도 확대했다.바운스는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 10:30",
-   "url": "https://zdnet.co.kr/view/?no=20261218102356"
   }
  ]
 }

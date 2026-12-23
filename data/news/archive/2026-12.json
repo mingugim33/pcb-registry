@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 15361,
+ "count": 15374,
  "items": [
+  {
+   "id": "327cbaa7e58f",
+   "cat": "업무",
+   "tags": [],
+   "title": "공장 로봇도 챗GPT가 더 잘 움직였다…로봇 특화 AI의 8배 성능",
+   "desc": "공장 로봇을 움직이는 데 특화된 인공지능(AI)보다 챗GPT와 제미나이 같은 범용 AI가 오히려 높은 작업 성공률을 기록했다는 실험 결과가 나왔다. 다만 두 모델 모두 작업 성공률이 낮아 실제 제조 현장에 적용하려면…",
+   "src": "디일렉",
+   "date": "2026-12-23 18:37",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67349"
+  },
+  {
+   "id": "f3cb8fe10a79",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티엠반도체 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 18:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900904"
+  },
+  {
+   "id": "d917974ad60b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 반도체, 이란 무인기서 발견…미국 수출통제 허점 드러나 - 제민일보",
+   "desc": "엔비디아 반도체, 이란 무인기서 발견…미국 수출통제 허점 드러나 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 18:29",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iWmJMU3FkZkp1ME03cHM3cjNxOWlUR0JlQ0tyWWpFRkc0bTA2OGthLS1Wc3M1QVU4aHY5cVZZeGMtNmFIbHZWZ3IxRzFwRER4bm5MS2RrbVRaUDJFcHc5RjRXOU9aQ2c?oc=5"
+  },
   {
    "id": "554be4484501",
    "cat": "IT",
@@ -33,6 +67,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 18:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000794"
+  },
+  {
+   "id": "5eaff405e869",
+   "cat": "일반",
+   "tags": [],
+   "title": "IPTV 직접채널 허용·약관 신고 개선…방미통위 유료방송 발전방안 공개",
+   "desc": "방송미디어통신위원회가 IPTV의 직접사용채널 허용과 종합유선방송사업자(SO) 지역채널의 IPTV 재송신 허용을 검토한다. 시청데이터 활용과 방송 분야 AI 전환을 위한 지원책을 마련하고, 이용약관 신고도 간소화할 예…",
+   "src": "전자신문",
+   "date": "2026-12-23 18:20",
+   "url": "https://www.etnews.com/20261223000456"
   },
   {
    "id": "37741747f805",
@@ -163,6 +207,26 @@
    "url": "https://www.hankyung.com/article/2026122387881"
   },
   {
+   "id": "ac336597a01f",
+   "cat": "국제",
+   "tags": [],
+   "title": "대출 부실·해킹 이중고…美 지역은행 줄파산",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 18:04",
+   "url": "https://www.hankyung.com/article/2026122388281"
+  },
+  {
+   "id": "b762b993e807",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 트럼프·아이젠코트 첫 회담",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 18:03",
+   "url": "https://www.hankyung.com/article/2026122388311"
+  },
+  {
    "id": "2ee054e69122",
    "cat": "공시",
    "tags": [
@@ -185,6 +249,16 @@
    "url": "https://www.hankyung.com/article/2026122388261"
   },
   {
+   "id": "200dc61ced60",
+   "cat": "국제",
+   "tags": [],
+   "title": "스페이스X 새역사, 로켓 2개 동시 캐치",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 18:02",
+   "url": "https://www.hankyung.com/article/2026122388291"
+  },
+  {
    "id": "cfb8b5896766",
    "cat": "IT",
    "tags": [],
@@ -203,6 +277,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 18:01",
    "url": "https://www.hankyung.com/article/2026122388271"
+  },
+  {
+   "id": "d656ae5773e5",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프, 백악관 옆 국유지 '헐값 매입' 논란",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 18:01",
+   "url": "https://www.hankyung.com/article/2026122388301"
   },
   {
    "id": "0b6c587ad737",
@@ -295,6 +379,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 17:58",
    "url": "https://www.hankyung.com/article/2026122388071"
+  },
+  {
+   "id": "83f752436ac1",
+   "cat": "국제",
+   "tags": [],
+   "title": "[단독] 동맹국 반사이익 따진다는 美…한국에 불똥 튀나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 17:58",
+   "url": "https://www.hankyung.com/article/2026122388111"
   },
   {
    "id": "81ff86e40a3e",
@@ -421,6 +515,16 @@
    "url": "https://www.hankyung.com/article/2026122388561"
   },
   {
+   "id": "03a79e5bbde2",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"히잡은 쓰고 타야\" 이란, 최초로 여성들에 오토바이 면허 발급",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 17:53",
+   "url": "https://www.hankyung.com/article/2026122388817"
+  },
+  {
    "id": "47a0c24f3db4",
    "cat": "공시",
    "tags": [
@@ -531,6 +635,19 @@
    "url": "https://www.hankyung.com/article/2026122387691"
   },
   {
+   "id": "fcd0d22b95a9",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "中, 희토류 단속·처벌 강화‥美 반도체 수출통제법에 반격 - MBC 뉴스",
+   "desc": "中, 희토류 단속·처벌 강화‥美 반도체 수출통제법에 반격 MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 17:46",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOVpwdXF2d0hCbVdfcmNHUDFUOEROdmY2dDE5aGJmbEZmb2c4Szd3VXZUYTRNUURJTjB1WHl2MnRUalFheDlRTmp2N3J3VzVSMWhFcWVFaHdjc1lwTGdVUTYtbVN4YU5hVENmb1N3ekxYc1hpUGfSAXZBVV95cUxOc2p5OVBzWmdZMG1DUU05Y0lJXzlXc21rWm5oX253NFlQQjQ5TEJfbFhUQXV2d3dxZVM5ekcyR0NYb2RhQVhFYU13YzRuTC1rTFpJYUxhdjh0YWt3aUN6Q1pxRm16dUY1U1FXdTByWDRhQzNTNlhn?oc=5"
+  },
+  {
    "id": "e0d1a0146aaa",
    "cat": "경제",
    "tags": [],
@@ -579,6 +696,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 17:42",
    "url": "https://www.hankyung.com/article/2026122388041"
+  },
+  {
+   "id": "953dd4abdac7",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"5만원인데 수수료 15만원\"…'성심당' 열풍에 대만도 놀랐다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 17:42",
+   "url": "https://www.hankyung.com/article/2026122387407"
   },
   {
    "id": "09df2ec3b42b",
@@ -1434,6 +1561,19 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 16:58",
    "url": "https://www.hankyung.com/article/202612237783i"
+  },
+  {
+   "id": "288248699691",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "중국, 미 반도체 수출통제법에 반발…희토류 반격 거론 - 매일경제 마켓",
+   "desc": "중국, 미 반도체 수출통제법에 반발…희토류 반격 거론 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:58",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0akp0THdLNFAtM2RyeGd1bVhzVkJIWFlKeFlaUjFoRE81endZd0xINjZNaXMxV05LTEJKa29HXzJMYUZzT2oxdmwyZWkwWFE5bVE?oc=5"
   },
   {
    "id": "0015aaabe9f6",
