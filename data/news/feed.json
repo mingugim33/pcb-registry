@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-24 02:00",
+ "updated": "2026-12-24 02:30",
  "count": 4000,
  "items": [
+  {
+   "id": "2aa3f4257207",
+   "cat": "사회",
+   "tags": [],
+   "title": "5·18 발원지 전남대도 '曺 탄핵 규탄'…학생 2103명 중 91% 찬성",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 02:01",
+   "url": "https://www.hankyung.com/article/2026122492717"
+  },
   {
    "id": "1829bca9df23",
    "cat": "경제",
@@ -248,6 +258,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-23 23:05",
    "url": "https://www.hankyung.com/article/2026122392087"
+  },
+  {
+   "id": "86270b1c7cfb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발 우려\" - 라디오코리아",
+   "desc": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발 우려\" 라디오코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 22:59",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3aG1nd0c4bXM3ZEtTb2g5Tm9XOGQ5ZXIyYy1PdFBOcUdpci1EWWRxTDluVWRQdGV1WHBqVGx4bjVmdmEtTjVoX0NIV1pVT3pJdk83bUxwcjZyNS1lMXB5RVJxelk?oc=5"
   },
   {
    "id": "98afe33c0d03",
@@ -1564,7 +1586,7 @@
    "id": "9973af693d08",
    "cat": "IT",
    "tags": [],
-   "title": "AI 에이전트 '클릭', 출시 1주일 만에 중단",
+   "title": "AI 에이전트 '클릭'…출시 1주일 만에 중단",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-23 18:07",
@@ -43547,26 +43569,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-18 14:39",
    "url": "https://www.hankyung.com/article/202612188537i"
-  },
-  {
-   "id": "ebc67d3e24d3",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"하정우 결혼식 답례품 나도 살래\"…성수동 팝업 떴다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 14:38",
-   "url": "https://www.hankyung.com/article/202612188938g"
-  },
-  {
-   "id": "3d43a0cb771c",
-   "cat": "업무",
-   "tags": [],
-   "title": "\"삼성 갤럭시S27 프로, 6.5인치 화면에 울트라급 베젤\"",
-   "desc": "[지디넷코리아]삼성전자가 내년 초 출시할 차세대 스마트폰 갤럭시S27 프로 화면이 전작보다 더 커질 것이란 전망이 제기됐다. 안드로이드헤드라인, GSM아레나 등 외신은 17일(현지시간) 프랑스·독일 기반 디스플레이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 14:37",
-   "url": "https://zdnet.co.kr/view/?no=20261218112355"
   }
  ]
 }
