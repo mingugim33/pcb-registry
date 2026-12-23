@@ -1,7 +1,201 @@
 {
  "month": "2026-12",
- "count": 14914,
+ "count": 14938,
  "items": [
+  {
+   "id": "b05afb9129ec",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)멜콘 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900311"
+  },
+  {
+   "id": "cb6138722032",
+   "cat": "업무",
+   "tags": [],
+   "title": "두코시, 무선 BMS 기술 전기차 넘어 ESS로 확대",
+   "desc": "영국 팹리스 반도체 기업 두코시가 무선 배터리관리시스템(BMS) 기술의 적용처를 전기차에서 에너지저장장치(ESS)로 확대한다.두코시는 미국 배터리 업체 A123시스템즈, BMS 전문기업 누베이션에너지와 북미 ESS…",
+   "src": "디일렉",
+   "date": "2026-12-23 13:58",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67308"
+  },
+  {
+   "id": "be97a42e3c54",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"나 오늘 좀 우울해\"...TV에 속마음 털어놓는 사람들",
+   "desc": "[지디넷코리아]“나 오늘 좀 우울해.”“근데 너 말고 다른 AI들도 있어?”“나 대신 수능 봐줘.”스마트폰 앱으로 설치된 챗GPT와 나눈 대화가 아니다. IPTV 이용자들이 거실 TV에 실제로 건넨 말들이다. 채널을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:57",
+   "url": "https://zdnet.co.kr/view/?no=20261223131647"
+  },
+  {
+   "id": "3d2057c7832c",
+   "cat": "업무",
+   "tags": [],
+   "title": "센시리온, 액체 유량 센서 고객사 설계 지원 강화",
+   "desc": "스위스 센서 전문기업 센시리온이 액체 유량 센서의 고객사 장비 적용을 지원한다. 초기 성능 평가부터 시스템 설계, 측정 오차 보정까지 제품 개발 단계별 기술 지침을 마련했다.센시리온은 23일 액체 유량 센서 'SLF…",
+   "src": "디일렉",
+   "date": "2026-12-23 13:56",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67309"
+  },
+  {
+   "id": "0ce22a51751e",
+   "cat": "국제",
+   "tags": [],
+   "title": "월가가 꼽은 내년 최대 위험은 'AI 사이버 공격'…금융시장 덮친 해킹 공포",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 13:55",
+   "url": "https://www.hankyung.com/article/202612237019i"
+  },
+  {
+   "id": "a8c47d602620",
+   "cat": "IT",
+   "tags": [],
+   "title": "위고페어, 위조상품 신고 비중 브라질·멕시코 11.2%…중국과 비슷",
+   "desc": "[지디넷코리아]위고페어가 이달 기준 자사 해외 온라인 플랫폼 신고 데이터를 분석한 결과, 브라질·멕시코의 합산 비중이 11.2%로 중국(11.3%)과 비슷한 수준으로 나타났다. 온라인 신고 비중에서 중남미가 중국에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:54",
+   "url": "https://zdnet.co.kr/view/?no=20261223135410"
+  },
+  {
+   "id": "a9f00755d4a4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK오션플랜트 - [기재정정]투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800298"
+  },
+  {
+   "id": "c8dba76a180a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 대통령이 AI 칩 수출 규제 우려를 누그러뜨리자 아시아 증시 상승 - IDNFinancials",
+   "desc": "트럼프 대통령이 AI 칩 수출 규제 우려를 누그러뜨리자 아시아 증시 상승 IDNFinancials",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:50",
+   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPNkZmeTNsNnJpQ3FCamVITW8xRFMxTDNhRzZYQmZuNHBWQ3pFU0tBc3J1OC12bVAyZlRHQ3NGd0lzUWxHb290SUdkVVpFNkQwNW9QalpZZlREVjJUQVl6SDBCZnJDR3E4UkxQZkp2T2hqZ0NZaDdMMGIyb3U2bzFyYlFCSzNETW5mWWFHU0hnbFdkRjUtamwyU0tPVmJYNFBVaUVBYzlrdWlfMHhIZ2pZV19JR3J1Q1ItZXpGdGVUZzNrV0hiOEstT1FwNjZxZHJibmEtQWFZOHNTSkNtQXU3N21hZHp4M0l1SWlyUjBtbE5lSl9GdlMxZUs2akVnc0RfZmw1bXdEZzB3VGZuS09aeVJfRDRwcHoxSVNzYmR2VHk1S01STHB1bllPTnZTcUFiUVRCeFhMbnBnZnVxOWNfUXV2SEU3T3BKUHRMMlhfQzh6Q25YNV9EaUVQekNWamdxMUFuSXhpaDJFdEdsTEs5N2VzYjlUNUJ0cTlQX1hBeUxrY2JXTHZjcGFpSlpkNWYtZ0lGVlE2M1NrZm9Qa0lWdVFEMXdFMHRoYlk2ZWtfZXRzMURmMzAw?oc=5"
+  },
+  {
+   "id": "879c8273c030",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 이어 英도 '중국차 봉쇄' 추진…현대차그룹에 호재 될까? - 뉴시스",
+   "desc": "美 이어 英도 '중국차 봉쇄' 추진…현대차그룹에 호재 될까? 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:49",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1la3JRSmQzYmN5OE51amtSeWFxNXQwYXJXZERVWEtpNXhqVzFXaFlRZHpWQzI5UDVKS01Ldld6Y1ZOTWkzU01fRWIwMTdndmhDRTRUX0w1WjdPZVJneXhNX9IBeEFVX3lxTE9YM0JhV1RsSFk4LTYxS2FfY2Yzd3VseGNDd01vSW1rUDNZcElnRXBUM3RxT2YzeGpkUkd2QmpCcWlTQWJMMlRwTEI4SWN3eTF1WnZiLWZRZEI1RC1NaDc0VFhJSklSY3g3ZktRM1hiWkhZSzdXdEhSeA?oc=5"
+  },
+  {
+   "id": "5b89a6c54b83",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"할리우드 영화의 다른 이름\"…거장 클린트 이스트우드 별세",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 13:48",
+   "url": "https://www.hankyung.com/article/202612237820i"
+  },
+  {
+   "id": "83ffb7c6788e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)바이오플러스 - 합병등종료보고서 (자산양수도)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000237"
+  },
+  {
+   "id": "5a0126ce97e4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화엔진 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800276"
+  },
+  {
+   "id": "62a480af4716",
+   "cat": "경제",
+   "tags": [],
+   "title": "올리브영 할인에 김장체험도…'코리아그랜드세일' 열렸다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 13:42",
+   "url": "https://www.hankyung.com/article/202612237386i"
+  },
+  {
+   "id": "24c80dee7b6a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)럭스코 - 증권발행실적보고서(합병등)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 13:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000234"
+  },
+  {
+   "id": "f831eec02e07",
+   "cat": "IT",
+   "tags": [],
+   "title": "韓 플랫폼 규제 얼마나 세길래…\"20개국 중 3위\"",
+   "desc": "[지디넷코리아]글로벌 기준으로 측정해 본 결과 20개국 중 한국의 디지털 플랫폼 규제 지수가 3위로 나타났다. 인프라, 콘텐츠·이용자 보호 등의 영역에서 한국의 점수가 가장 높은 것으로 집계됐으며, 그중에서도 진입…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:41",
+   "url": "https://zdnet.co.kr/view/?no=20261223132903"
+  },
+  {
+   "id": "626683135682",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"순환경제·환경, 일상의 선택으로”…한일 청년들이 생각하는 순환경제",
+   "desc": "[지디넷코리아]“순환경제는 물려줄 가치가 있는 고리입니다.”“사람들이 자연스럽고 즐겁게 참여할 수 있어야 합니다.”지난 19일 일본 요코하마에서 ‘제27차 한중일 환경장관회의(TEMM27)’와 함께 부대행사로 열린…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 13:36",
+   "url": "https://zdnet.co.kr/view/?no=20261223133619"
+  },
+  {
+   "id": "ff14e2a5099e",
+   "cat": "사회",
+   "tags": [],
+   "title": "구스다운 점퍼 9종 비교해보니…가격 20만원 차이, 보온성은 제각각",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 13:27",
+   "url": "https://www.hankyung.com/article/202612237413i"
+  },
+  {
+   "id": "0f47240b2806",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "美 반도체 규제에 중국 반발…희토류 보복 카드 만지작 - 경북매일",
+   "desc": "美 반도체 규제에 중국 반발…희토류 보복 카드 만지작 경북매일",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:27",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBITUEzYk1zaGF3cktycFdlZy1QWVpLTFN6WUJJVG92Uy13MjVhQTlEUVVBd2hCRnRGenJvem9kVkpMNEZtS0NOWUdRdXNWZzBIa1pUdXZwLTd4QQ?oc=5"
+  },
   {
    "id": "11ab6bc02aab",
    "cat": "일반",
@@ -57,6 +251,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800231"
   },
   {
+   "id": "2adcad2ef5da",
+   "cat": "국제",
+   "tags": [],
+   "title": "'황야의 무법자' 클린트 이스트우드 별세…향년 96세",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 13:13",
+   "url": "https://www.hankyung.com/article/2026122377547"
+  },
+  {
    "id": "d228ffb7030e",
    "cat": "업무",
    "tags": [
@@ -67,6 +271,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 13:07",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWEJPRkdSeHotZnF4eFV0RnNNRVk1NFlUSHcxN0diMTVYNkNfMFpVT3VZeE9IOGhtOGlsZVh3SlZWM2ctTFZfT01WOWFxT1o3bGhESmhnZERhMGZ2TXBubTNRdHhHSGNZWWc?oc=5"
+  },
+  {
+   "id": "0abb01f6f459",
+   "cat": "국제",
+   "tags": [],
+   "title": "엔비디아 주춤한 틈에…인텔, 中서 220억달러 AI칩 공급 기회 잡았다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 13:07",
+   "url": "https://www.hankyung.com/article/202612237780i"
   },
   {
    "id": "58356c2c5618",
@@ -97,6 +311,16 @@
    "src": "OLED-Info",
    "date": "2026-12-23 13:00",
    "url": "https://www.oled-info.com/oled-emitter-systems-part-5-polymer-and-solution-processed-oleds-printing-dream"
+  },
+  {
+   "id": "cb7e69b64509",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"의사 없어도 AI 의사 분신이 진료 상담\"…中 500만 의사 쟁탈전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 13:00",
+   "url": "https://www.hankyung.com/article/202610242485i"
   },
   {
    "id": "5974e4bfdcc1",
@@ -184,6 +408,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 12:38",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jN1lKZ3l3ZWUyNE5ENGkwOG1temJ1NWpQTHcyU180QUV3dnN0UzZvejNJVlNpY0dfOG90M3piVFo1aW1oQUs0bXMzQWNJd1dCRU5v0gFYQVVfeXFMTU9xSXhqRHhKS3BYZ0szUVkybjBaVEpFOWdhQ1AwRXFCQVRTNDloN24tdlRibUhkWXRnTUFPT2w5clg2dFltYjB5OS1aaHJpRE1kYXRaN0JHUA?oc=5"
+  },
+  {
+   "id": "8682643692fe",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "中, 희토류 반격 카드 나올까…美반도체 수출통제법에 반발 - SBS Biz",
+   "desc": "中, 희토류 반격 카드 나올까…美반도체 수출통제법에 반발 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 12:38",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PcUl4akR4SktwWGdLM1FZMm4wWlRKRTlnYUNQMEVxQkFUUzQ5aDduLXZUYm1IZFl0Z01BT09sOXJYNnRZbWIweTktWmhyaURNZGF0WjdCR1DSAVhBVV95cUxNT3FJeGpEeEpLcFhnSzNRWTJuMFpUSkU5Z2FDUDBFcUJBVFM0OWg3bi12VGJtSGRZdGdNQU9PbDlyWDZ0WW1iMHk5LVpocmlETWRhdFo3QkdQ?oc=5"
   },
   {
    "id": "0b74dcfeeb98",
@@ -1480,6 +1717,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 10:28",
    "url": "https://www.hankyung.com/article/202612237186H"
+  },
+  {
+   "id": "de9d84824919",
+   "cat": "국제",
+   "tags": [],
+   "title": "인텔, 엔비디아 부진 속 중국서 AI칩 구매약정 확보 - 연합뉴스",
+   "desc": "인텔, 엔비디아 부진 속 중국서 AI칩 구매약정 확보 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 10:28",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WbGdyNU5DZk9INlFHQlB5TkFrT0VHN3k0TUhRZGVRU29fRHVrOWVvZllYWEozeWZsNEN0MHlJNG8temZrRnI3eTdJX1ZSOG0zOElwVEg1Vk9icUZVczVyatIBYEFVX3lxTE1WbGdyNU5DZk9INlFHQlB5TkFrT0VHN3k0TUhRZGVRU29fRHVrOWVvZllYWEozeWZsNEN0MHlJNG8temZrRnI3eTdJX1ZSOG0zOElwVEg1Vk9icUZVczVyag?oc=5"
   },
   {
    "id": "6920a924fc20",
@@ -3012,6 +3259,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 08:39",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EUXZXM0pFU0FFX2FQQ01selBtMGxZMFVCMXl3SDNMXzlzTGJOWmJna1RYNUFvMFhsazdmU3Vzck5IWDByc2lqemV6MFZmUnkxaHpUUnpkcjQwZHZNV2xoSQ?oc=5"
+  },
+  {
+   "id": "4f497f6dd616",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스닥 1.08%↓ - 프라임경제",
+   "desc": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스닥 1.08%↓ 프라임경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:39",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qcEM0M3dTTmVnRTFqRXBudE1ZM1FnRmUtX1BvRzVNNkZvX1o1aGlNWGNrLWJudGV5bEh1NWN4Q2JpdmJYcnNFNXFLa3FjNGF2STRYbE9WdUF5cWZOQzA3UUR4dGt4ZDdEa2NGRA?oc=5"
   },
   {
    "id": "74f91458fc6a",
