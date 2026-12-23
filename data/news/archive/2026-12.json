@@ -1,7 +1,33 @@
 {
  "month": "2026-12",
- "count": 14624,
+ "count": 14629,
  "items": [
+  {
+   "id": "1271000801a5",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "美 대중 반도체 수출통제 강화에 희토류 강세…유니온머티리얼 상한가 - 머니투데이",
+   "desc": "美 대중 반도체 수출통제 강화에 희토류 강세…유니온머티리얼 상한가 머니투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 09:20",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wOWstc09LbVNEemp2X3p3Umc5SUwtRXRScW94MV9tMTBaMUJpeTZVU2E1ZTc0RlhXN1RvQ2R3WV91VzBIUVVIQ1lRUVc5b2IzWVBFVEd4V3NfWGpDUGNXZmkxRUNiQnQy0gFuQVVfeXFMTy1rU1dPdTVHb2h4SkRDOE5VMlY0SHVxemkzdzFfWDlFV0RRNWFQU2ZzRzBNb3FUYzZadlVKU2hva2xjSXRkTG5SdWxENDNXVktvQ2JBZXBGU0g0QjdYYVdHamlkU083c1haQTBBX2c?oc=5"
+  },
+  {
+   "id": "bab64fe658cd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 美 반도체 수출 규제 강화에 반발...\"단호한 대응 조치 취할 것\" - 더구루",
+   "desc": "中, 美 반도체 수출 규제 강화에 반발...\"단호한 대응 조치 취할 것\" 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 09:18",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Qb2xRbDdTR1YxY0FZZm1YZDl1REVBR1lTMy1Sbi11OW1YQmhIa28wSWU1UUVyUkE4LVczLVBrb2t2X2owa09MNHBDaHNqUjZRZG5jMmJmVmlkTGVsUjRONlZzQQ?oc=5"
+  },
   {
    "id": "fc2022bc2e2c",
    "cat": "공시",
@@ -13,6 +39,30 @@
    "src": "DART 공시",
    "date": "2026-12-23 09:12",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000042"
+  },
+  {
+   "id": "33ab8c20e7f2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 대중 반도체 수출 규제에 日장비업계 촉각…실적 악화 우려 - SBS Biz",
+   "desc": "美 대중 반도체 수출 규제에 日장비업계 촉각…실적 악화 우려 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 09:12",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93TEo3U2s3NzBLYm5VTmxVR2Y2d3dCcUxtV1ljZmY2ZjZod1hwNWdrcmhCdXc0ZHlDTmxjR0ZNT244V3JyMC14YlQtdTJOY1g1TXc40gFYQVVfeXFMT3VyNC1zUjdHM29LQlkzRW1ac0NFQXNmZTMxbXA5VFppSmdfZDlQRkJPVk16bHI2Nl8tLTl0TW0yMWpNSlNoUGU3WHhnaXlialZhLS1TOUFnbg?oc=5"
+  },
+  {
+   "id": "e548d01223e0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 지수 장중 6% 밀려, 中 수출 통제·엔비디아 악재 겹쳐 - 파이낸셜뉴스",
+   "desc": "美 반도체 지수 장중 6% 밀려, 中 수출 통제·엔비디아 악재 겹쳐 파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 09:12",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1NlZsSHNPRjVZdmpMd25HcDF3dVplb19PS2VRd1FsWG5ZUU1iZmwzMG0yNmtURDBEVlBCcXFBM3A0T3dqU1YwaUpya2QwOUVaRy04VzlLMURFZw?oc=5"
   },
   {
    "id": "48d8d2c0a258",
@@ -292,6 +342,18 @@
    "src": "전자신문",
    "date": "2026-12-23 08:15",
    "url": "https://www.etnews.com/20261223000023"
+  },
+  {
+   "id": "daf42f1dfce3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[US STOCK BRIEF] 반도체 수출규제 우려에 나스닥 1% 하락 - 초이스스탁US",
+   "desc": "[US STOCK BRIEF] 반도체 수출규제 우려에 나스닥 1% 하락 초이스스탁US",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:15",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WM2owdV9wT3BZcXo5a3ZJeVY0TEJTQTRucUFQdnFGeGYyVERKaTRzRkE5NnMwXzhjMHlYOEJvRjhnWWxNVEtPUzViN3M4WVFJTTYtWENJM3lEZllnM1NjaHlIZ1k1SkRWNGc?oc=5"
   },
   {
    "id": "c03701a4405d",
