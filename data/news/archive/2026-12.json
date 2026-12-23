@@ -1,7 +1,67 @@
 {
  "month": "2026-12",
- "count": 14617,
+ "count": 14624,
  "items": [
+  {
+   "id": "fc2022bc2e2c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)푸드웰 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 09:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000042"
+  },
+  {
+   "id": "48d8d2c0a258",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 의회·中 사이에 낀 트럼프…반도체 수출통제법 서명 고심 - 신아일보",
+   "desc": "美 의회·中 사이에 낀 트럼프…반도체 수출통제법 서명 고심 신아일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 09:01",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCcFczRG9pSHBQN1RYNTZuM0pRWGc1N21MckVCdVFtR0ZmaXJab3o3RTNzN2RONlJxTmpxbThKWjBhb2NhQ21PR0JndVh1UTVVVlZSU3ZlREhsNkNCYnVkTkZTcm9OX3JHbHFQNF9nZXg?oc=5"
+  },
+  {
+   "id": "92e22b0fb989",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[초점] 美 수출통제에 동맹 반발…트럼프 \"두고 보자\" - 자본시장뉴스",
+   "desc": "[초점] 美 수출통제에 동맹 반발…트럼프 \"두고 보자\" 자본시장뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBubEQ1dHdCS0ZzZTlZUDZNcmc3MkJOaHo0d21jamFPY19LRi1YZm5CZ0QzckNBblQ4eWMyOUdGaVd6TVdYVWVScUNfalIxcy1nQWlnOGxFRDRYdWgtODhLRlR5NThHQVdU?oc=5"
+  },
+  {
+   "id": "837a7b2c20ef",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 반도체 수출통제법에 \"문제있다. 두고 보겠다\"…거부권 행사 주목 - 뉴시스",
+   "desc": "트럼프, 반도체 수출통제법에 \"문제있다. 두고 보겠다\"…거부권 행사 주목 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:58",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aUFkxY1M2dTJobFBNdEFud3JyWFZtem8zTlBTRXZ0UlByeWVpNm9LYWNYbENSZUtvMElFLVZPcUpHbGRTa0xGdXFQaHJqWk1YVXpXMkNDdUJ2b1ZmM054WdIBeEFVX3lxTE81cWpPd3NjaWhldGl0Rm9mRWUyN3FnQ2ItQ2hKa2NObFVZX2VYSF9ucm9FUHhUcV9iVmowbWZMZG9kbTUzaUlqTDFPeWdDX3FwVG1vVExWUHJmWmlEb0NYa0gwV1A1UGNLT0RSaHItNzZLUVlVaWhVYw?oc=5"
+  },
+  {
+   "id": "4e3d1ee09388",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 대중 반도체 수출규제에 日장비업계 촉각…실적 악화 우려 - 연합뉴스",
+   "desc": "美 대중 반도체 수출규제에 日장비업계 촉각…실적 악화 우려 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 08:56",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FN2o0QlhoajFhVTlXc3Rnb0NDX2xzWGJFal9RN25qMWxhcWNQQlJvR0NicjY4dmRqQ1liQmJMVkpKS215OHJnbFJFb0ctMFJ2RlZINFN6Sk1NeHfSAWBBVV95cUxPWTlmM3VEU0NDQUc3SWZ1bFh4bFQwN19yS0F0Y0U3R1IxM1E5aEwtVUVUUVpHQmt2N1dqWFA4SEhZaEc1ZGZRSkEyaDJLelhja1d6TXdObEdSU2NNN2V1aWw?oc=5"
+  },
   {
    "id": "eae3466af38c",
    "cat": "IT",
@@ -33,6 +93,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 08:52",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1UWlHVVNNd2RUVTZndXN2V2hTOWNROHhTLUsydmMyVEhIdE9SWS04ekw4WFREeTlFY21MZ2dkX0NLcS1xbHJRWjJ4c24zYTJXWGprcTlkbXZpQQ?oc=5"
+  },
+  {
+   "id": "2a6c6422239f",
+   "cat": "일반",
+   "tags": [],
+   "title": "독일, 테슬라 주행보조 'TAD' 독자 승인...소프트웨어 즉시 배포",
+   "desc": "독일이 유럽연합(EU) 집행위원회 최종 공표를 기다리지 않고 테슬라의 감독형 운전자 보조 시스템 '테슬라 어시스티드 드라이빙(TAD)'을 독자 승인했다. 테슬라는 당일 베를린 시내 주행 영상을 공개하며 소프트웨어 배…",
+   "src": "전자신문",
+   "date": "2026-12-23 08:49",
+   "url": "https://www.etnews.com/20261223000038"
   },
   {
    "id": "14c0dee82151",
@@ -691,6 +761,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 07:30",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9veGlVbHc2R2VraExRMXM4cW53ekZPeW9fY2g0bmJ6MENPbjdkR2JfZmdnb0gwdWo1M0RVZnRnSEVEbFdDaVAxSkZKVWJWVU1RbHpCaWctV1pzYTBfZjIydVNjRVFJZ1U?oc=5"
+  },
+  {
+   "id": "51b2c2243b26",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[개장] 뉴욕증시, 반도체 수출통제 우려에 하락..엔비디아 4%↓ - 알파경제",
+   "desc": "[개장] 뉴욕증시, 반도체 수출통제 우려에 하락..엔비디아 4%↓ 알파경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 07:26",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rN1lQek4yd3NWSTlCR1paVUNJd2RNWHFVVm1jNmVpWkZPa0k4NHV0RHRhNHltYUxqZDZPVUltSXlMejRxMmZ0YkdvUTNRcV9OeS16TkZTYlJpVFozY1FGZVpHZHZMRndLWWJYdzNR?oc=5"
   },
   {
    "id": "ea4da2d1f49e",
