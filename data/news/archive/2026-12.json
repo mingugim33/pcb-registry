@@ -1,7 +1,123 @@
 {
  "month": "2026-12",
- "count": 15269,
+ "count": 15303,
  "items": [
+  {
+   "id": "588b3cd818c3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)퓨런티어 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 18:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900894"
+  },
+  {
+   "id": "0882c4857c7a",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "중국, 美 반도체 규제에 희토류 전면 수출금지 검토 - 포쓰저널",
+   "desc": "중국, 美 반도체 규제에 희토류 전면 수출금지 검토 포쓰저널",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 18:06",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96WF9NNGNBLXRzSk94NmhSR0FPalFPbDJBU1BhRUV4OHlDM0otVGtOYU9jdFhERmFDUmxZVUxVV0ppT2s1Vk5vUkoxV2wydlFjeUtWN2Z5NUFWUUNRQlNfQVlsOVk?oc=5"
+  },
+  {
+   "id": "dbb22c32eeca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 18:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800897"
+  },
+  {
+   "id": "2ee054e69122",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)육일씨엔에쓰 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 18:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000774"
+  },
+  {
+   "id": "0b6c587ad737",
+   "cat": "업무",
+   "tags": [],
+   "title": "Iron Device develops a driver chip for OLED displays that double as speakers",
+   "desc": "Korea-based Iron Device has developed a high-voltage driver chip for sound-on-display technology, in which the display p…",
+   "src": "OLED-Info",
+   "date": "2026-12-23 18:00",
+   "url": "https://www.oled-info.com/iron-device-develops-driver-chip-oled-displays-double-speakers"
+  },
+  {
+   "id": "8bd085bc4cae",
+   "cat": "국제",
+   "tags": [],
+   "title": "[단독] 동맹국 반사이익 따진다는 美…한국에 불똥 튀나 - 한국경제",
+   "desc": "[단독] 동맹국 반사이익 따진다는 美…한국에 불똥 튀나 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 17:58",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RLWhzRG01WE8zQWNWRGFnemRWMzFZdTN2T0FIZGpnM2lLZkNVMVdLbG44UWhqMUhhdGREYzJickxnUDJhRnRIR3FHaWxocXhySHM4ZkoxTE9IQQ?oc=5"
+  },
+  {
+   "id": "be0fdb4b3556",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800890"
+  },
+  {
+   "id": "81ff86e40a3e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티엠반도체 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000782"
+  },
+  {
+   "id": "079f9e913755",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티엠반도체 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000780"
+  },
+  {
+   "id": "34de27bf9f69",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)타임X AI - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000766"
+  },
   {
    "id": "322d2aec5e75",
    "cat": "업무",
@@ -15,6 +131,18 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS2szZTFjUV9IeE1HYWlJamlFUEdzdTRpX1dyQ0FGbDhKOWNtMU9YRmRCdVBIUDBrNmttdDJIQmlubFA1d2lnQnpDWEVSRmhMV182TEh1TXRUTFl0ZU9xZXkzR0ZBMVUzMWFQZ0tmMTZaRG0xbEQ1UEFzZWlINnNrag?oc=5"
   },
   {
+   "id": "b3ab3208ee5c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유진스팩10호 - 기타시장안내 (주권 상장폐지 우려 예고)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900849"
+  },
+  {
    "id": "4bdb22ac3ddf",
    "cat": "IT",
    "tags": [],
@@ -25,6 +153,54 @@
    "url": "https://zdnet.co.kr/view/?no=20261223175453"
   },
   {
+   "id": "2bfefefbaad2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에스케이브로드밴드 - [기재정정]증권신고서(분할)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000790"
+  },
+  {
+   "id": "47a0c24f3db4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL이앤씨 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800872"
+  },
+  {
+   "id": "8e772d3bffde",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티엠반도체 - [기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000786"
+  },
+  {
+   "id": "4a7ead2507a6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티엠반도체 - [기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000785"
+  },
+  {
    "id": "40027ace6de0",
    "cat": "업무",
    "tags": [],
@@ -33,6 +209,60 @@
    "src": "디일렉",
    "date": "2026-12-23 17:49",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67348"
+  },
+  {
+   "id": "c2536f792526",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)중앙일보 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000777"
+  },
+  {
+   "id": "8bffd339a896",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동부건설 - 단일판매ㆍ공급계약해지",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 17:46",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800844"
+  },
+  {
+   "id": "09df2ec3b42b",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피 22% 오를 때, 코피 터진 코스닥",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 17:40",
+   "url": "https://www.hankyung.com/article/2026122388331"
+  },
+  {
+   "id": "8cdc4405ed2e",
+   "cat": "증권",
+   "tags": [],
+   "title": "서울 아파트값 상승률 10% 육박",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 17:40",
+   "url": "https://www.hankyung.com/article/2026122388341"
+  },
+  {
+   "id": "ae5750120d14",
+   "cat": "연예",
+   "tags": [],
+   "title": "어반자카파, 연말 콘서트 '매진'…조현아 \"마음 다해 노래할 것\"",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-23 17:39",
+   "url": "https://www.hankyung.com/article/202612238771H"
   },
   {
    "id": "384d5f024033",
@@ -143,6 +373,28 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LWURtRlZMc1BhN3dWSGVjbU44bXl0dGJudmJYdTJVVkZkUWU5Q1hQUTk1cVBDR3l4SnB1eXBnemp5dkpQWjAxMU9Ea3ZYNXZqbk84ZmloMlcxMGI3NWZzZtIBeEFVX3lxTE94eGUyTHJUU0laT2w2akQ4bWdBU21CYkRORjRhQnUtams1TnA3V1ZkUGJPNGI0cHpPN3pTeVNBd3VaQmlhd012WUJUTlJYNkJjcndXNkhQNjV2MENDQkF1eHFPakI1aFJ6VFVKNFlGQjlLSE1uNnRwQw?oc=5"
   },
   {
+   "id": "cdffddaf5a0d",
+   "cat": "일반",
+   "tags": [],
+   "title": "[제조 AX, 무엇을 믿고 도입할 것인가]재계약·사후관리까지 봐야",
+   "desc": "제조 인공지능 전환(AX) 공급기업을 검증할 제도가 필요하다는 데 수요기업과 공급기업, 시험인증기관, 지원기관이 의견을 같이한다. 기업 규모나 구축 건수보다 업종·공정 이해도와 도입 뒤 성과를 봐야 한다는 점에서도…",
+   "src": "전자신문",
+   "date": "2026-12-23 17:35",
+   "url": "https://www.etnews.com/20261223000251"
+  },
+  {
+   "id": "476b0f246b69",
+   "cat": "증권",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"베리에이셔널, 서클로부터 3억불 추가 투자 유치\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 17:34",
+   "url": "https://www.hankyung.com/article/2026122387346"
+  },
+  {
    "id": "87fe3a34afe2",
    "cat": "공시",
    "tags": [
@@ -153,6 +405,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 17:31",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800827"
+  },
+  {
+   "id": "f4534b4f5158",
+   "cat": "연예",
+   "tags": [],
+   "title": "이즈나, 대세 발돋움…英 NME '올해 최고의 K팝 25곡' 4위",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-23 17:31",
+   "url": "https://www.hankyung.com/article/202612238676H"
   },
   {
    "id": "d2928c87c21f",
@@ -260,6 +522,16 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCSjdFbW9Qbkp5R05BbjhZQy1sdGZqWVBvZjN1R1BRZ19HWWllUHI0dHZ3Z2t0REJwX0FsZlY5SlhTSjNlUUhTSlg4Y2lVUlo0bkJ4cm8tVTdnSW4xOVpHc3RpYVhjaTViNkxnY3N3?oc=5"
   },
   {
+   "id": "07adbae86bbc",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"헌법 지키는 게 극우라면 하겠다\"…전남대생 소신 발언",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 17:25",
+   "url": "https://www.hankyung.com/article/2026122386707"
+  },
+  {
    "id": "99dbbe61f4fe",
    "cat": "공시",
    "tags": [
@@ -270,6 +542,16 @@
    "src": "DART 공시",
    "date": "2026-12-23 17:23",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900780"
+  },
+  {
+   "id": "b6c68e332d76",
+   "cat": "연예",
+   "tags": [],
+   "title": "'미국의 꿈과 그늘' 스크린에 새긴 거장, 잠들다",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-23 17:23",
+   "url": "https://www.hankyung.com/article/2026122386601"
   },
   {
    "id": "65d3af10acca",
@@ -456,6 +738,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800760"
   },
   {
+   "id": "40a6bf2d0e87",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 증시 하락에도 코스피 5200 회복…'선반영' 효과에 미래기금 더해졌다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 17:06",
+   "url": "https://www.hankyung.com/article/202612238113i"
+  },
+  {
    "id": "4701c1187990",
    "cat": "공시",
    "tags": [
@@ -554,6 +846,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 16:58",
    "url": "https://www.hankyung.com/article/202612237783i"
+  },
+  {
+   "id": "0015aaabe9f6",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 중앙지법 판사들 \"초유의 대법원장 탄핵·직무정지 깊은 유감\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 16:57",
+   "url": "https://www.hankyung.com/article/2026122386127"
   },
   {
    "id": "efa807d4360f",
@@ -752,6 +1054,16 @@
    "url": "https://www.hankyung.com/article/2026122370971"
   },
   {
+   "id": "26f6eed0fb74",
+   "cat": "사회",
+   "tags": [],
+   "title": "한국교육시설안전원, 보수 시급한 학교, 데이터로 찾아 지원…위험 미리 읽어 안전 지킨다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 16:48",
+   "url": "https://www.hankyung.com/article/2026122371001"
+  },
+  {
    "id": "9e752c84c239",
    "cat": "IT",
    "tags": [],
@@ -784,6 +1096,19 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPdVBGVTM2N0p1cVEtN0tiZ01uZ2MyaEs1c29RXzhQM3kwbUlRWmxJcEFaWTY3VVJ2UWZESUc2NGpWaFN1ZkdFSnpJcjU5aWF2QnpYVi1rMHZRMGhXWFE?oc=5"
   },
   {
+   "id": "a6f2f158984a",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "대만 가권지수, 美 반도체 수출 규제 우려에 3%대 급락 - 연합인포맥스",
+   "desc": "대만 가권지수, 美 반도체 수출 규제 우려에 3%대 급락 연합인포맥스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 16:46",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83eG0tUVVnbWdWT2dUQ3laUzNRRlJCNjVFdUFkblJNYm1hY2s3SzhZN3VfQm43aGJ4ai1vdXdNMzNWczBpcVYyNS0ybDRUSlN0ZmRsUklwZTM5bXJLYndHeF9rVmZGZXphc01lNW5YMVk?oc=5"
+  },
+  {
    "id": "07623a35def9",
    "cat": "IT",
    "tags": [],
@@ -804,6 +1129,26 @@
    "url": "https://www.etnews.com/20261223000368"
   },
   {
+   "id": "1be12f34a26d",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"어릴 적 기다리던 산타가 될 기회\"…아이들 소원 이뤄줄 기부자 모집합니다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-23 16:45",
+   "url": "https://www.hankyung.com/article/2026122371011"
+  },
+  {
+   "id": "c6c20ab12f4b",
+   "cat": "증권",
+   "tags": [],
+   "title": "로켓 통째로 되찾았는데 스페이스X 주가 덤덤했던 이유는?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 16:45",
+   "url": "https://www.hankyung.com/article/202612238515i"
+  },
+  {
    "id": "cff8713c910b",
    "cat": "IT",
    "tags": [],
@@ -822,6 +1167,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 16:44",
    "url": "https://zdnet.co.kr/view/?no=20261223164423"
+  },
+  {
+   "id": "56e7563d4b3c",
+   "cat": "증권",
+   "tags": [],
+   "title": "에너지 사업 확대에 배당 매력까지… 10% 넘게 오른 '이 종목'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 16:44",
+   "url": "https://www.hankyung.com/article/202612238546i"
   },
   {
    "id": "25e5720647ca",
@@ -3711,6 +4066,18 @@
    "url": "https://www.etnews.com/20261223000279"
   },
   {
+   "id": "01e4c59d9fae",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "미국, 중국 반도체·AI 산업 전방위 봉쇄…중국은 희토류 반격 카드 검토 - https://www.sisaworld.kr/",
+   "desc": "미국, 중국 반도체·AI 산업 전방위 봉쇄…중국은 희토류 반격 카드 검토 https://www.sisaworld.kr/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 13:28",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43MHp0M05FcmpMdGR3d1BWN3BkSHhpNjVpeUlta2lxQVNyLWpPN0kwQnluU3l0YmJWenJ2dld5cXFzYzFfN1k5c2Y5RmdxUUVhZTMwbDI2eXBBNXZYREg0bkt2UFlBU2xaTGc?oc=5"
+  },
+  {
    "id": "ff14e2a5099e",
    "cat": "사회",
    "tags": [],
@@ -4108,6 +4475,19 @@
    "src": "한국경제 사회",
    "date": "2026-12-23 12:04",
    "url": "https://www.hankyung.com/article/202612237654i"
+  },
+  {
+   "id": "f30ceb74d74d",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "美 의회, 對中 반도체 수출 규제 강화법 통과…글로벌 반도체주 급락 - 헬로티",
+   "desc": "美 의회, 對中 반도체 수출 규제 강화법 통과…글로벌 반도체주 급락 헬로티",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 12:03",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rX0ZaamFxLTVNTkRBN1paUS1zTjV4XzBMVUc3MFJnTnBPS3RPNmYtdldLWWJ2QktZNlFEOTN1dXdsaWRXNFBIaTRBcGd3dU4ydUd1X1BSOU9JV2VNZVRr?oc=5"
   },
   {
    "id": "104edece64bf",
