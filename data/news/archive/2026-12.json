@@ -1,7 +1,92 @@
 {
  "month": "2026-12",
- "count": 15422,
+ "count": 15436,
  "items": [
+  {
+   "id": "3eca7329f204",
+   "cat": "IT",
+   "tags": [],
+   "title": "불법 웹툰 배후 도박 조직까지 검거…웹툰업계, 경찰에 감사패",
+   "desc": "[지디넷코리아]웹툰업계가 불법 웹툰 사이트뿐 아니라 이들의 수익원인 도박사이트 운영 조직까지 적발한 경찰에 감사패를 전달했다. 불법 콘텐츠 유통을 근절하기 위해 사이트 차단을 넘어 배후 조직에 대한 수사와 처벌이 중…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 19:29",
+   "url": "https://zdnet.co.kr/view/?no=20261223192816"
+  },
+  {
+   "id": "5589bb7c5703",
+   "cat": "IT",
+   "tags": [],
+   "title": "메디홀로· 팀로보틱스· 바이어스· 네스트…\"DGIST 딥테크 창업 산실\"",
+   "desc": "[지디넷코리아]DGIST의 딥테크 창업기업 4개가 관심을 끌었다.기술력과 사업화 가능성도 확인됐다.이들 4개 기업은 팁스에 선정된 연구원 창업기업 메디홀로와 팀로보틱스, 학생창업기업 바이어스와 프리팁스에 선정된 학생…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 19:29",
+   "url": "https://zdnet.co.kr/view/?no=20261223192917"
+  },
+  {
+   "id": "56e3b6a3ee1e",
+   "cat": "IT",
+   "tags": [],
+   "title": "사람인 코메이트, 연세대 외국인 유학생에 취업 노하우 전수",
+   "desc": "[지디넷코리아]사람인이 운영하는 외국인 채용 플랫폼 코메이트(KoMate)가 외국인 유학생 국내 취업 역량 강화를 위한 현장 지원에 나섰다.코메이트는 외국인 유학생을 대상으로 원데이 취업 클래스를 진행했다고 23일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 19:17",
+   "url": "https://zdnet.co.kr/view/?no=20261223173527"
+  },
+  {
+   "id": "00b6f0f3a807",
+   "cat": "IT",
+   "tags": [],
+   "title": "한 해 동안 사랑받은 제품 다 모였다…에이블리, 연말 어워즈 개최",
+   "desc": "[지디넷코리아]에이블리는 연말을 맞아 오는 31일까지 결산 기획전 '2026 에이블리 어워즈'를 시행한다고 23일 밝혔다.이번 기획전은 거래 규모와 판매 실적, 구매 후기 등 이용자 데이터 및 트렌드 관련 지표를 토…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 19:16",
+   "url": "https://zdnet.co.kr/view/?no=20261223164056"
+  },
+  {
+   "id": "533ec1838b56",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" - 연합뉴스",
+   "desc": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 19:14",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNXNFMHpUaUlzdzhyQXl5UXQwdG5IWEpheE9GZkFvMV8zVWx6LW11ZUxwbUczUUswTUNNRXEzNkk2a2lTc3FHVlgtc3puM2h5WHdrUzVfUGstdEk?oc=5"
+  },
+  {
+   "id": "a50b9cd14207",
+   "cat": "IT",
+   "tags": [],
+   "title": "방미심위, 세종 이전 반발…\"법적으로 공공기관 아니다”",
+   "desc": "[지디넷코리아]방송미디어통신심의위원회가 정부의 세종시 이전 결정에 반발하며 지방 이전 대상에서 제외해 달라고 요청했다.방미심위는 23일 정부가 발표한 ‘제2차 공공기관 지방이전 계획’과 관련해 “현행 법률상 지방 이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 19:13",
+   "url": "https://zdnet.co.kr/view/?no=20261223191339"
+  },
+  {
+   "id": "b032a5c1e638",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "ASML, 중국 사업 수출통제 위기…장비 유지보수까지 규제 우려 - 제민일보",
+   "desc": "ASML, 중국 사업 수출통제 위기…장비 유지보수까지 규제 우려 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 19:09",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtdHpEdC12a0hSbWtHRjdrTllZcUxhcFZadlMxclNBWEJpWXAzb0hhYmhSZ1ZXN3NfeVVMM2F3TW1wZWFFZVFfaHhmakJ0SHh4NjJEbWdET1hvUWZjS1F5VkdXYW14SlE?oc=5"
+  },
+  {
+   "id": "679f69b0f27a",
+   "cat": "IT",
+   "tags": [],
+   "title": "노인 울린 ‘전광훈 알뜰폰’…월 100만원 연금 영업 제동",
+   "desc": "[지디넷코리아]방송미디어통신위원회가 이른바 ‘전광훈 알뜰폰’으로 불리는 퍼스트모바일 운영사 더피엔엘에 과징금 7920만원을 부과했다. 광화문 집회에서 홍보한 월 100만원의 연금 지급 조건에서 알뜰폰 가입을 제외하도…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 19:07",
+   "url": "https://zdnet.co.kr/view/?no=20261223190739"
+  },
   {
    "id": "fce08c069267",
    "cat": "국제",
@@ -38,6 +123,36 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 19:01",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43OGM0WXlSVTc1VGtCS0I0RmREaVVaOE42dmJpdktyLURlTkZ0dXhQMElfV05McnVvRmNSeW9RdDFGTEp1RE53MGRvRlJ5d04xbFpqSW9SV1d3Q2xudUhWcURHaTlQbV9leDdsWkNIblVvZ2_SAXdBVV95cUxOdWFpT1lfZXIwODVMWkFXRnE4Vm8tQkRnRTllQTdGeWtLcTViU1hXLXR6bFNlN3lWaDc1el9nd0QwOWV5azVIM0xPem9RNGJHb2NGV0lpSG11eXlIXzdab2tHQTB0Ul9GUlhObkYybkdhdDg1dmREOA?oc=5"
+  },
+  {
+   "id": "5e41fa379d23",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 농협금융 차기 회장에 이세훈 금감원 수석부원장 내정",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 19:01",
+   "url": "https://www.hankyung.com/article/2026122390097"
+  },
+  {
+   "id": "e513467589b9",
+   "cat": "경제",
+   "tags": [],
+   "title": "앵콜 대신 \"피자스쿨\" 외쳤다…프랜차이즈 '덕질'에 초대박 [덕질경제학]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 19:00",
+   "url": "https://www.hankyung.com/article/202612237385H"
+  },
+  {
+   "id": "e44518a9820b",
+   "cat": "경제",
+   "tags": [],
+   "title": "“생산적금융 쏠림현상 여전…지방 中企에 공급 늘려야”",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 18:55",
+   "url": "https://www.hankyung.com/article/202612238058i"
   },
   {
    "id": "624905ec5a0b",
@@ -279,6 +394,16 @@
    "url": "https://www.hankyung.com/article/2026122387381"
   },
   {
+   "id": "7c5319f42f88",
+   "cat": "경제",
+   "tags": [],
+   "title": "점자 달력이 깨운 호기심…초등학생의 '손끝 발명'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 18:32",
+   "url": "https://www.hankyung.com/article/2026122387081"
+  },
+  {
    "id": "fa5accbd48d4",
    "cat": "IT",
    "tags": [],
@@ -287,6 +412,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 18:31",
    "url": "https://zdnet.co.kr/view/?no=20261223183120"
+  },
+  {
+   "id": "1b75ebcbde87",
+   "cat": "경제",
+   "tags": [],
+   "title": "상미당, 서울시 환경공무관에 호빵 전달",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 18:30",
+   "url": "https://www.hankyung.com/article/2026122387131"
   },
   {
    "id": "d917974ad60b",
@@ -309,6 +444,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-23 18:28",
    "url": "https://www.hankyung.com/article/2026122387091"
+  },
+  {
+   "id": "3422ca28476c",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대차그룹, 연말 이웃사랑 성금 250억원 전달",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-23 18:27",
+   "url": "https://www.hankyung.com/article/2026122387141"
   },
   {
    "id": "2f250e125e71",
