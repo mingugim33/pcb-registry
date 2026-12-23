@@ -1,7 +1,87 @@
 {
- "updated": "2026-12-23 15:30",
+ "updated": "2026-12-23 15:45",
  "count": 4000,
  "items": [
+  {
+   "id": "0a2c315e7460",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)엘에스일렉트릭 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 15:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800475"
+  },
+  {
+   "id": "cd943bbfe1ea",
+   "cat": "업무",
+   "tags": [],
+   "title": "Visionox lights up its 8.6-Gen ViP OLED line, gaming laptop brand MECHREVO to be its first customer",
+   "desc": "Visionox lit up its 8.6-Gen V5 AMOLED line in Hefei, China, on December 20, as it announced earlier this month . At the…",
+   "src": "OLED-Info",
+   "date": "2026-12-23 15:37",
+   "url": "https://www.oled-info.com/visionox-lights-its-86-gen-vip-oled-line-gaming-laptop-brand-mechrevo-be-its"
+  },
+  {
+   "id": "5dd4c8c50e25",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티아이즈 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 15:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900491"
+  },
+  {
+   "id": "12259d95894d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제이케이시냅스 - 기타경영사항(자율공시) (자기사채(제33회차 전환사채) 소각 결정의 건)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 15:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900455"
+  },
+  {
+   "id": "d0f68dc179eb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)지슨 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 15:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000444"
+  },
+  {
+   "id": "39238b8e824d",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프, 美 적십자 본부 매입해 백악관 확장 추진...헐값 매각·이해충돌 논란",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 15:33",
+   "url": "https://www.hankyung.com/article/202612238045i"
+  },
+  {
+   "id": "3ce31f71fc9f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)더코디 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 15:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000426"
+  },
   {
    "id": "f10ef730a33a",
    "cat": "IT",
@@ -185,6 +265,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 15:10",
    "url": "https://zdnet.co.kr/view/?no=20261223144523"
+  },
+  {
+   "id": "5118c1b740e9",
+   "cat": "일반",
+   "tags": [],
+   "title": "中 징둥, '자금난' 드리미 구원투수로…4000억원대 자금 수혈",
+   "desc": "중국 최대 이커머스기업 징둥닷컴이 자금난에 직면한 로봇청소기 업체 드리미에 투자를 결정했다. 투자 규모는 약 20억위안(4000억원대)으로 알려졌다. 공격적인 신사업 진출 과정에서 자금 조달에 어려움을 겪어 온 드리…",
+   "src": "전자신문",
+   "date": "2026-12-23 15:10",
+   "url": "https://www.etnews.com/20261223000372"
   },
   {
    "id": "7fc7061606c9",
@@ -373,6 +463,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261223143104"
   },
   {
+   "id": "838a780a1536",
+   "cat": "증권",
+   "tags": [],
+   "title": "주가 부진에 M&A 꿈틀…증시 소외株에 꽂힌 기업·PEF",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 14:50",
+   "url": "https://www.hankyung.com/article/202612238063i"
+  },
+  {
    "id": "d0531c577efb",
    "cat": "업무",
    "tags": [
@@ -395,6 +495,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 14:49",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4T05CT2pCSTd5ZXNEemZoUGkwX3MwZzQwdklKRFB5NWJWZkcwdE9uSF9La01Kb1dRTHZJNUdNMzhOU0RPQUtDdnlzLV9hZUE3bVg2UTJNcFZidkhQRFN1ZtIBZkFVX3lxTFBORmRiN09HTFhOaG5TMnkzdklHN1FJWFBKQmNjUEp1Tk1aYXNySG1Ja3JSTFBqbDJXRVd4bWE2YUlIdWFTRC1ITXdVTzF4TDNpT0pGZDlmeEhkd1lkeXpmalFneUVyQQ?oc=5"
+  },
+  {
+   "id": "262f01862bcc",
+   "cat": "증권",
+   "tags": [],
+   "title": "계열사 덕에 곳간 채우는 LG…자사주 더 사들일 여력 커진다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 14:49",
+   "url": "https://www.hankyung.com/article/202612238075i"
   },
   {
    "id": "c91ff440bdd8",
@@ -920,6 +1030,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-23 14:14",
    "url": "https://www.hankyung.com/article/202612237953i"
+  },
+  {
+   "id": "5ce49f7b94f5",
+   "cat": "일반",
+   "tags": [],
+   "title": "NIGT, 캄보디아 배터리 전주기 관리 본사업 단계 돌입",
+   "desc": "국가녹색기술연구소와 모빌리티 배터리 기업 베리워즈가 함께 추진한 캄보디아 배터리 전주기 관리체계 구축 사업이 본격 속도를 낼 수 있게 됐다. 해당 사업은 과기정통부의 국제기구 연계 기후대응 사업을 통해 시작, 국내…",
+   "src": "전자신문",
+   "date": "2026-12-23 14:12",
+   "url": "https://www.etnews.com/20261223000323"
   },
   {
    "id": "5128a9557b6c",
@@ -3728,10 +3848,11 @@
    "id": "d5cbceed8ed5",
    "cat": "업무",
    "tags": [
+    "거래량·특징주",
     "통상·관세"
    ],
-   "title": "AI 칩 수출 규제에 美 증시 하락…미국 주식 선물 보합 - Investing.com 한국어",
-   "desc": "AI 칩 수출 규제에 美 증시 하락…미국 주식 선물 보합 Investing.com 한국어",
+   "title": "미국 주가지수 선물 하락…AI 칩 수출 규제 강화에 월가 약세, PCE 발표 주목 - Investing.com 한국어",
+   "desc": "미국 주가지수 선물 하락…AI 칩 수출 규제 강화에 월가 약세, PCE 발표 주목 Investing.com 한국어",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 09:28",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EcExkT1RkYi0yUlhkMGFxTldKal82T2JaSkJ0RFY0OUtocWpPS3AtdFgya2s3RmJNZV9jaHVoSWtNdEpSalFZREVxcWVNOU05U0NReVNuSFZfOEYyUlpkRDBlRHdicGFYLVZyTWlrV1o?oc=5"
@@ -43304,116 +43425,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-17 18:20",
    "url": "https://www.hankyung.com/article/2026121771201"
-  },
-  {
-   "id": "b239c6d0d0f3",
-   "cat": "경제",
-   "tags": [],
-   "title": "신복위·서금원, 소상공인 재기 지원",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-17 18:19",
-   "url": "https://www.hankyung.com/article/2026121771211"
-  },
-  {
-   "id": "b43028e17ff9",
-   "cat": "사회",
-   "tags": [],
-   "title": "아모레퍼시픽, 제1회 반기문글로벌환경상 대상",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 18:17",
-   "url": "https://www.hankyung.com/article/2026121771231"
-  },
-  {
-   "id": "fcfcbf731ad2",
-   "cat": "사회",
-   "tags": [],
-   "title": "[부고] 위창복 씨 별세 外",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 18:17",
-   "url": "https://www.hankyung.com/article/2026121773451"
-  },
-  {
-   "id": "1541e752584b",
-   "cat": "업무",
-   "tags": [],
-   "title": "엔씨, 1683억원에 유럽 리워드 플랫폼 ‘스크램블리’ 인수",
-   "desc": "엔씨가 1683억원(1억2600만달러)을 투자해 이탈리아 리워드 플랫폼 기업 ‘스크램블리(Scrambly)’를 인수한다. 지난 3월 독일 저스트플레이 인수에 이어 두 번째다. 엔씨는 17일 이사회를 열고 스크램블리…",
-   "src": "디일렉",
-   "date": "2026-12-17 18:16",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67005"
-  },
-  {
-   "id": "daa4047cfe4f",
-   "cat": "사회",
-   "tags": [],
-   "title": "[인사] 현대차 ; 현대건설 ; 언론중재위원회 등",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 18:16",
-   "url": "https://www.hankyung.com/article/2026121773431"
-  },
-  {
-   "id": "7bd8962b8c84",
-   "cat": "사회",
-   "tags": [],
-   "title": "주행 중인 차량에 '손목을 툭'…60대 男, 출소 후 50여일 만에 또",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-17 18:14",
-   "url": "https://www.hankyung.com/article/2026121773287"
-  },
-  {
-   "id": "8eff87004a48",
-   "cat": "업무",
-   "tags": [],
-   "title": "카카오, AI 비서 '하츠' 출시 임박...기존 '카나나 스페이스'에서 명칭 변경",
-   "desc": "카카오의 AI 비서 '하츠' 출시가 임박했다. 기존 공개됐던 '카나나 스페이스'의 명칭을 변경한 것이다. 오는 29일 시범 서비스가 예정된 것으로 알려졌다.카카오는 지난 10월 개발자 컨퍼런스 '이프 카카오 2026…",
-   "src": "디일렉",
-   "date": "2026-12-17 18:13",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67003"
-  },
-  {
-   "id": "b6d901465692",
-   "cat": "IT",
-   "tags": [],
-   "title": "NST, 대표연구성과 39건 82명에 총 33억 5000만원 포상",
-   "desc": "[지디넷코리아]올해 처음 정부출연연구기관 15곳의 대표연구성과 39건, 82명에 성과 포상금(STARs)으로 총 33억 5000만원이 수여됐다.국가과학기술연구회(NST)는 17일 서울 양재 엘타워에서 우수연구자 성과…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 18:13",
-   "url": "https://zdnet.co.kr/view/?no=20261217181315"
-  },
-  {
-   "id": "18bd60325433",
-   "cat": "국제",
-   "tags": [],
-   "title": "中 \"미·중 무역 휴전 합의 추가 연장\"…시기 발표는 없어(종합) - 뉴시스",
-   "desc": "中 \"미·중 무역 휴전 합의 추가 연장\"…시기 발표는 없어(종합) 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-17 18:11",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wZm1mOVJmVkhKQm1YWFRwSUljOUdXOHE0N1ZXVEs4VGdxN0FvTEdQZWlkVmYyeU44UVBTeWROMDJuQmZGZWhQZzZDWVB2bkxQMVNkQ1FteV9nOTRyOUVnYdIBeEFVX3lxTFAwUEROaXh0aUxJVzI0R2k0c3B2M25uSGxuT2o3QzZHODhRY1JWVEtqaDFUT2stSkFpQWVlYkp5RmozX29fWlhVb25KZWJyRmptQVN4eE9wVWlhXy1NbkFQYU5KWU9xUEdzMHo5VUd0RDQtQXVFaHYwWQ?oc=5"
-  },
-  {
-   "id": "4c2e36167c25",
-   "cat": "경제",
-   "tags": [],
-   "title": "조원태 \"글로벌 항공 '퍼스트 무버' 되겠다\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-17 18:10",
-   "url": "https://www.hankyung.com/article/2026121772641"
-  },
-  {
-   "id": "962fbed40aa5",
-   "cat": "IT",
-   "tags": [],
-   "title": "KT스튜디오지니, 구글 AI로 영화·드라마 제작 고도화",
-   "desc": "[지디넷코리아]KT스튜디오지니가 구글 AI 기반 콘텐츠 제작 체계를 영화와 드라마 전반으로 확대한다.KT스튜디오지니는 구글과 협력해 영상 생성과 보강, 후반작업 등 창작, 제작 과정 전반에 구글 차세대 AI 도구를…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-17 18:09",
-   "url": "https://zdnet.co.kr/view/?no=20261217172447"
   }
  ]
 }
