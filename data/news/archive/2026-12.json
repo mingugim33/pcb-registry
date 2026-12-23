@@ -1,7 +1,31 @@
 {
  "month": "2026-12",
- "count": 14874,
+ "count": 14883,
  "items": [
+  {
+   "id": "f7b2e79db8f6",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황 불륜 인정 직후…앨리스 황이 세운 日 법인 해산",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 12:25",
+   "url": "https://www.hankyung.com/article/2026122377437"
+  },
+  {
+   "id": "60395c80f77e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)쏘카 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-23 12:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800216"
+  },
   {
    "id": "fb9958867fc5",
    "cat": "공시",
@@ -13,6 +37,28 @@
    "src": "DART 공시",
    "date": "2026-12-23 12:12",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900215"
+  },
+  {
+   "id": "5a74140ca6b8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세·중국 규제 뚫어라…삼성전자 DS, 글로벌 공급망 방정식 By FinancialPost - Investing.com 한국어",
+   "desc": "관세·중국 규제 뚫어라…삼성전자 DS, 글로벌 공급망 방정식 By FinancialPost Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 12:11",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MdGgxTWRRQTJvOEhjN3lnck9RUWY2MWlmdTVncGNJbmJIVzEwdWk1UnVNM1RnenlvUUs5Z1cwN0JIN080NDRBaDZ1UTF1Vk9sNzBGX1NvTTFXbjlwUVpXRTlqNVg1UExsV250TF9jWW0?oc=5"
+  },
+  {
+   "id": "287b23c1e9a4",
+   "cat": "IT",
+   "tags": [],
+   "title": "국가유산진흥원 한국의집, 인삼문화 담은 겨울 한식 선보여",
+   "desc": "[지디넷코리아]한국의집이 2028년 유네스코 인류무형문화유산 등재를 추진 중인 우리 인삼문화를 식탁에서 경험할 수 있도록 인삼과 겨울 제철 식재료를 활용한 계절 메뉴를 내놓는다.국가유산진흥원은 산하 한국의집이 한국인…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:10",
+   "url": "https://zdnet.co.kr/view/?no=20261223113054"
   },
   {
    "id": "ad055f8f379e",
@@ -97,6 +143,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 12:00",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02M3ZwbkRYX0U3c2E1eUZnTFNrSEQ2em8yWFpueWNoQkZueUhzUDkzVERKMFE3ZEYzYUY4bkY1ZTd5QV9SX2Zhbkk4YWpSWUM3RldUSEFVbDlXeWRROGlhdnlxZ0VEVU90S0ppNTFzZGwzUGRy?oc=5"
+  },
+  {
+   "id": "4e36ebe51bc3",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부, 고준위 방사성 폐기물 처리에 60년간 73조원 투입",
+   "desc": "[지디넷코리아]정부가 고준위방사성폐기물 처리에 향후 60년간 72조 8500억원을 투입한다. 향후 5년 내엔 2조 5149억원을 투자할 계획이다.과학기술정보통신부와 기후에너지환경부(고준위방사성폐기물관리위원회)는 제1…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-23 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261223105222"
   },
   {
    "id": "ba20b3db018f",
@@ -191,6 +247,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 11:29",
    "url": "https://zdnet.co.kr/view/?no=20261223105457"
+  },
+  {
+   "id": "7d0a97a1cc70",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"CJ대한통운 주식 두배 된다\" 택배업계 수익성 회복 기대 이유는?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-23 11:28",
+   "url": "https://www.hankyung.com/article/202612237553i"
   },
   {
    "id": "352c02bc1093",
@@ -340,6 +406,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000158"
   },
   {
+   "id": "e7c339bd5bfa",
+   "cat": "국제",
+   "tags": [],
+   "title": "중국서 고전하는 루이비통…아르노 회장 재산 96조원 증발",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-23 11:16",
+   "url": "https://www.hankyung.com/article/202612237011i"
+  },
+  {
    "id": "0e6fce9bcfab",
    "cat": "증권",
    "tags": [
@@ -406,6 +482,18 @@
    "src": "DART 공시",
    "date": "2026-12-23 11:11",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800180"
+  },
+  {
+   "id": "d4f7ff413d2e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "네덜란드 ASML, 美 반도체 수출 규제에 경고…\"공급망 혼란 우려\" - 뉴시스",
+   "desc": "네덜란드 ASML, 美 반도체 수출 규제에 경고…\"공급망 혼란 우려\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 11:11",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XTTRxVGVzWDkyWExhLTRpaUowaFI0UmUxUjliVS1XbkVHVlhuMVVETG5GdDR2bmZ6aV9peG5ENkhHakFocU5jMHRjejRQSThmbEl2ZmVfNjVUQjRwSjROLUdXUUp5QU9DU3FlM0FGZFZrQ3FDZ2dKa9IBeEFVX3lxTE1XTTRxVGVzWDkyWExhLTRpaUowaFI0UmUxUjliVS1XbkVHVlhuMVVETG5GdDR2bmZ6aV9peG5ENkhHakFocU5jMHRjejRQSThmbEl2ZmVfNjVUQjRwSjROLUdXUUp5QU9DU3FlM0FGZFZrQ3FDZ2dKaw?oc=5"
   },
   {
    "id": "e28a741db7be",
@@ -3796,6 +3884,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 06:15",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Fb0xGMUtIdi1STVB2dEJaTWRORmZ5V0pOUE9mN0FXaGtqUDhaOHVlclM4SG4zY1hGdHZZc0pCcDZaNmlrV1lQTUJySnNZNE9Sb1dkejRQb3VwX3JZMDdtX2RERVEweDRHbW1iZlZzNA?oc=5"
+  },
+  {
+   "id": "4f0634b79bf1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, ‘유제품 보복 관세’ 中 WTO에 제소… “11.7% 부과는 규칙 위반” - 글로벌이코노믹",
+   "desc": "EU, ‘유제품 보복 관세’ 中 WTO에 제소… “11.7% 부과는 규칙 위반” 글로벌이코노믹",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-23 06:15",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbE9nRkNUV1RGQTlCb2g0dW5FUjA3eFMxbENNaTBrc3JGWWpNVktGRHdQQTRzenJORmJRcjR5ZTVDdmdUWm5EVkx6bzlILXl0RlItQlgtb0RLZXBmQTVxU0w5ckZKLUNTMlNZN3R1VGxRNC1qMk1BQTItQnBFNV9fXzNR?oc=5"
   },
   {
    "id": "a883c602bcf4",
