@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-24 14:30",
+ "updated": "2026-12-24 14:45",
  "count": 4000,
  "items": [
+  {
+   "id": "2fbae144c163",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피스피스스튜디오 - [기재정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000264"
+  },
+  {
+   "id": "15a157ff0cf2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)썬테크 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000286"
+  },
+  {
+   "id": "391748e12aa2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)금호건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800328"
+  },
+  {
+   "id": "5d7f3f31a23e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800310"
+  },
   {
    "id": "86d9ad479a34",
    "cat": "공시",
@@ -13,6 +61,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 14:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800323"
+  },
+  {
+   "id": "792620306bdd",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '양평고속도로 노선변경' 서기관 1심서 무죄 선고",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 14:29",
+   "url": "https://www.hankyung.com/article/2026122408047"
   },
   {
    "id": "7286494b50b3",
@@ -169,6 +227,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000240"
   },
   {
+   "id": "16634d09e941",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세 총성 멎었지만 기술전쟁은 격화…美·中의 불안한 공존 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 14:16",
+   "url": "https://www.hankyung.com/article/202612240742i"
+  },
+  {
    "id": "ebd37d272d40",
    "cat": "IT",
    "tags": [],
@@ -182,7 +252,7 @@
    "id": "ca1838e7c140",
    "cat": "IT",
    "tags": [],
-   "title": "전화 한 통이면 AI 쓸 수 있다…한국 '역발상'에 외신도 깜짝",
+   "title": "\"전화로 AI 쓴다고?\" 한국 실험에 '깜짝'…외신도 주목했다",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-24 14:13",
@@ -199,6 +269,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 14:11",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900296"
+  },
+  {
+   "id": "4ee3fad1e016",
+   "cat": "사회",
+   "tags": [],
+   "title": "174곳 중 나 홀로 제주行…문화관광연구원 \"관광만 연구하나\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 14:11",
+   "url": "https://www.hankyung.com/article/202612240666i"
   },
   {
    "id": "f9b94920bbec",
@@ -237,6 +317,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800267"
   },
   {
+   "id": "c306ba995b29",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 대법 \"재판소원 취소사건 배당 예정…기존 대법관 주심 배제\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 14:05",
+   "url": "https://www.hankyung.com/article/2026122407227"
+  },
+  {
+   "id": "c0963bdbbf6c",
+   "cat": "국제",
+   "tags": [],
+   "title": "'삼전닉스'에 돈 몰리더니…27조 '잭팟' 터진 월가 은행들",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 14:04",
+   "url": "https://www.hankyung.com/article/202612240636i"
+  },
+  {
    "id": "59e727e16c08",
    "cat": "IT",
    "tags": [],
@@ -245,6 +345,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-24 14:03",
    "url": "https://www.hankyung.com/article/202612249270i"
+  },
+  {
+   "id": "454fc0bb221b",
+   "cat": "사회",
+   "tags": [],
+   "title": "아이유에 쏟아진 집회 지원 요구…진중권 \"적당히들 해라\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 14:01",
+   "url": "https://www.hankyung.com/article/202612240650H"
   },
   {
    "id": "bf3fc6d931ce",
@@ -317,6 +427,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 13:40",
    "url": "https://zdnet.co.kr/view/?no=20261224134052"
+  },
+  {
+   "id": "6df6a1733cec",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 中 \"美와 무역휴전 내년 7월까지 6개월 연장 합의\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 13:40",
+   "url": "https://www.hankyung.com/article/2026122406307"
   },
   {
    "id": "221f0df02fd1",
@@ -43532,130 +43652,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 11:12",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqTUZzdW1TMmJ0bGFhRUNkSTFDZ0N1ZDFDRnMyaERrbGd1Q2sxLTFtZTg2NEdCSTJBNUtieFcyNkw1THNtdldoQkFnbXVzcXNIeFFWT0RqSkpEY1luQkNkel90Ynk?oc=5"
-  },
-  {
-   "id": "10f2563077be",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"러트닉·베선트, 엔비디아 칩 대중 수출 규제 이견 해소\" - 머니투데이",
-   "desc": "트럼프 \"러트닉·베선트, 엔비디아 칩 대중 수출 규제 이견 해소\" 머니투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 11:08",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OX1EtUWREcHEzLUJBRUNxNEtuZ1EzYjR5VWtfUUtpVVFraU1ubVZXYS1QREpVOEVzWXhCeE1samI4VzFMOVBoekxSY0ZrS1o2bDBhQU52MmVqTDllRTFqNDh3VWRENXp60gFuQVVfeXFMTnpqOHFYZWFPSE9nd0t6Ui12Y01KZUFaUFFOektpVFZQTEx6QnBhcTVvOG12eGRRckFHXzFrS3hEbTlsbTRkVXJRaHJWNnFQNDVWVG0zNjhJbk1zT1Q5VmZMZ3pSU0pVV3hTd1lKM2c?oc=5"
-  },
-  {
-   "id": "c8f8d09af46d",
-   "cat": "국제",
-   "tags": [],
-   "title": "홋카이도 규모 7.4 지진…日기상청 \"향후 일주일 주의\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-19 11:01",
-   "url": "https://www.hankyung.com/article/2026121900507"
-  },
-  {
-   "id": "451d5cc23692",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국은 중소기업을 위한 수입 관세 환급 혜택을 확대하고 있습니다. - Vietnam.vn",
-   "desc": "미국은 중소기업을 위한 수입 관세 환급 혜택을 확대하고 있습니다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 11:01",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWkwtb0dTUDNtLURlMXo3S1ZjeGNlZWgtTFNtam9lZGlTWE9LV2JSWmlueWVNRjhEeDc0Y3Y2WGo4QW05WV9pOGs0U19XeFp5dGRTeEVXYTNPUlgtX3JMUjJDMkpVVzlmTjFsc0NwWTdQclRSN05JWUQtWGY5NnNSR0pTRQ?oc=5"
-  },
-  {
-   "id": "08d8de96e9ce",
-   "cat": "일반",
-   "tags": [],
-   "title": "'아역 출신' 유명배우 성폭행 혐의로 체포…“집단 음란행위에 영상 촬영·유포” 中 온라인 발칵",
-   "desc": "중국 아역배우 출신으로 드라마 '은비적각락'에 출연해 인기를 얻은 배우 룽쯔산(榮梓杉)이 성폭행 혐의로 경찰에 체포된 것으로 알려졌다. 현지 주요 언론이 피의자의 신원을 배우 룽쯔산으로 지목하면서 파장이 일고 있다.…",
-   "src": "전자신문",
-   "date": "2026-12-19 10:59",
-   "url": "https://www.etnews.com/20261219000020"
-  },
-  {
-   "id": "28a83982e883",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국, 한국 업체 1곳 수출통제 명단 추가 - 연합뉴스TV",
-   "desc": "미국, 한국 업체 1곳 수출통제 명단 추가 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 10:50",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aQmt1LWpTa1A3WUhBTXVxbWZrWkJFOExRUkl0QUFHdGl3QkI3ZjNKbmZQelhvQzRNeXZrSjc0Q1htVFgxT0dIYmRuMlltSVlMTHFnd04wREdxNTBfbWZaYlA2SW9fLU0?oc=5"
-  },
-  {
-   "id": "e3fede030db6",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국, 한국 업체 1곳 수출통제 명단 추가 - 연합뉴스 한민족센터",
-   "desc": "미국, 한국 업체 1곳 수출통제 명단 추가 연합뉴스 한민족센터",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 10:50",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xOTBXdUtrSUhpTnRmUVh4cGx3LVhkd0gzTE1IMGp6b2tFS3ZYSTl2c2pXV0VuMkdlYXZuZjVTQUIxeG56eHMtc29SZGZXU0lpUmZ1T0hwRk03Q2lwaFIzTWhiUFpVZjF3Wi1hYUhVZ2V2TFZ5?oc=5"
-  },
-  {
-   "id": "49d060f30743",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "캐나다, 미국과 관세 인하 합의 임박…카니 총리 - Investing.com 한국어",
-   "desc": "캐나다, 미국과 관세 인하 합의 임박…카니 총리 Investing.com 한국어",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 10:47",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDSjd4b1QtN3o3b2NBWl90VmpKSFh6Z3NmZlBjNk55Vzd6dHFqdHZSZmhjT2JTU1hMRGgtMmpHX29ZOGhKNTd6c3Z2a29lZU5JMTYxeHBUeVJ2TnAtdVJDXzJZbi11RldaU3c?oc=5"
-  },
-  {
-   "id": "a380c15c4d47",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "캐나다, 미국과 관세 인하 합의 임박 - 데일리바이트",
-   "desc": "캐나다, 미국과 관세 인하 합의 임박 데일리바이트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 10:47",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTk9nelNNR2xGNGZzM21FUzhGNFNRQ0xXelRhMWd4cjlaNjlyUjNiTHV2bDhkUmFYVVhtbDJTTHYtMUhUVnRiYzVrX2FsaTN3WlFQRlNjM3NjeTRFU3FGa1hkRjhZNnlnbUUtZGh6TGd2dVVsOERTTDNSU0pKMUVBN3dHckhSQnFBN3M2NzRqcDhBUlRDdGM2Sw?oc=5"
-  },
-  {
-   "id": "b42e9f2be26c",
-   "cat": "국제",
-   "tags": [],
-   "title": "미중 무역전쟁 재발 우려 속 美최대 LA항 '밀어내기 선적' - 연합뉴스",
-   "desc": "미중 무역전쟁 재발 우려 속 美최대 LA항 '밀어내기 선적' 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 10:46",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aUWZsaEVud1A4dkRhYkhKVjQzSFdmUU1JQ0pWalVoX2wyLTlsLUpzVUVOMzl1NmJQUGVSc2JOYWNHUVhyQlR2Y0VJUWRYWW9ZMXZFbzFNdHMyd03SAWBBVV95cUxObXhHOFk2WndBdnFBTEg0enJHZmhaOTc3RVJvT2kwMnh5RkgxNFJoTTFwUnhLQVVpSjExbjJvV1h2NU9pSDQxYldiRlIxZi0zU2s5dDZma2c0RzFHRVNOMkQ?oc=5"
-  },
-  {
-   "id": "08e197908bae",
-   "cat": "국제",
-   "tags": [],
-   "title": "미중 무역전쟁 재발 우려 속 美최대 LA항 '밀어내기 선적' - 연합뉴스",
-   "desc": "미중 무역전쟁 재발 우려 속 美최대 LA항 '밀어내기 선적' 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 10:46",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5teEc4WTZad0F2cUFMSDR6ckdmaFo5NzdFUm9PaTAyeHlGSDE0UmhNMXBSeEtBVWlKMTFuMm9XWHY1T2lINDFiV2JGUjFmLTNTazl0NmZrZzRHMUdFU04yRNIBYEFVX3lxTE5teEc4WTZad0F2cUFMSDR6ckdmaFo5NzdFUm9PaTAyeHlGSDE0UmhNMXBSeEtBVWlKMTFuMm9XWHY1T2lINDFiV2JGUjFmLTNTazl0NmZrZzRHMUdFU04yRA?oc=5"
-  },
-  {
-   "id": "1e3e2cf3ba6f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대미 무역흑자 정조준…관세 인상·투자 압박 커지나 - 위키리크스한국",
-   "desc": "트럼프, 대미 무역흑자 정조준…관세 인상·투자 압박 커지나 위키리크스한국",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 10:39",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIN3hNT3owQVlwckdqaVZibGxXVG5kc2J5aGN4VW1yajl2cDU4MVZ0LXJaVjZjNTFyX0l1V1VnUmcxbERBbUl3bTkxVXBGMl84eFhFaVZNUnp3OHFxc3pQYThZVHp6TDJqZGlKSlZxQ2g?oc=5"
   }
  ]
 }

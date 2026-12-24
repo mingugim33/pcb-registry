@@ -1,7 +1,55 @@
 {
  "month": "2026-12",
- "count": 15971,
+ "count": 15982,
  "items": [
+  {
+   "id": "2fbae144c163",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피스피스스튜디오 - [기재정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000264"
+  },
+  {
+   "id": "15a157ff0cf2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)썬테크 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000286"
+  },
+  {
+   "id": "391748e12aa2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)금호건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800328"
+  },
+  {
+   "id": "5d7f3f31a23e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800310"
+  },
   {
    "id": "86d9ad479a34",
    "cat": "공시",
@@ -13,6 +61,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 14:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800323"
+  },
+  {
+   "id": "792620306bdd",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '양평고속도로 노선변경' 서기관 1심서 무죄 선고",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 14:29",
+   "url": "https://www.hankyung.com/article/2026122408047"
   },
   {
    "id": "7286494b50b3",
@@ -169,6 +227,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000240"
   },
   {
+   "id": "16634d09e941",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세 총성 멎었지만 기술전쟁은 격화…美·中의 불안한 공존 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 14:16",
+   "url": "https://www.hankyung.com/article/202612240742i"
+  },
+  {
    "id": "ebd37d272d40",
    "cat": "IT",
    "tags": [],
@@ -199,6 +269,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 14:11",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900296"
+  },
+  {
+   "id": "4ee3fad1e016",
+   "cat": "사회",
+   "tags": [],
+   "title": "174곳 중 나 홀로 제주行…문화관광연구원 \"관광만 연구하나\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 14:11",
+   "url": "https://www.hankyung.com/article/202612240666i"
   },
   {
    "id": "f9b94920bbec",
@@ -237,6 +317,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800267"
   },
   {
+   "id": "c306ba995b29",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 대법 \"재판소원 취소사건 배당 예정…기존 대법관 주심 배제\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 14:05",
+   "url": "https://www.hankyung.com/article/2026122407227"
+  },
+  {
+   "id": "c0963bdbbf6c",
+   "cat": "국제",
+   "tags": [],
+   "title": "'삼전닉스'에 돈 몰리더니…27조 '잭팟' 터진 월가 은행들",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 14:04",
+   "url": "https://www.hankyung.com/article/202612240636i"
+  },
+  {
    "id": "59e727e16c08",
    "cat": "IT",
    "tags": [],
@@ -245,6 +345,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-24 14:03",
    "url": "https://www.hankyung.com/article/202612249270i"
+  },
+  {
+   "id": "454fc0bb221b",
+   "cat": "사회",
+   "tags": [],
+   "title": "아이유에 쏟아진 집회 지원 요구…진중권 \"적당히들 해라\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 14:01",
+   "url": "https://www.hankyung.com/article/202612240650H"
   },
   {
    "id": "bf3fc6d931ce",
@@ -317,6 +427,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 13:40",
    "url": "https://zdnet.co.kr/view/?no=20261224134052"
+  },
+  {
+   "id": "6df6a1733cec",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 中 \"美와 무역휴전 내년 7월까지 6개월 연장 합의\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 13:40",
+   "url": "https://www.hankyung.com/article/2026122406307"
   },
   {
    "id": "221f0df02fd1",
