@@ -1,7 +1,147 @@
 {
  "month": "2026-12",
- "count": 15664,
+ "count": 15690,
  "items": [
+  {
+   "id": "88dbdf0785b5",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG이노텍, 우주용 카메라로 지구 담았다",
+   "desc": "LG이노텍이 자체 개발한 우주용 카메라 모듈로 지구 촬영에 성공했다. LG이노텍 카메라 모듈의 성능이 실제 우주 환경에서 검증된 것은 이번이 처음이다.LG이노텍은 누리호 5차 발사체에 실린 초소형 위성 '율리시스(U…",
+   "src": "디일렉",
+   "date": "2026-12-24 09:28",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67315"
+  },
+  {
+   "id": "8beafb1af052",
+   "cat": "IT",
+   "tags": [],
+   "title": "[AI 고속도로] 美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
+   "desc": "[지디넷코리아]미국 최대 전력망 독립 감시기관이 신규 데이터센터의 전력망 연결을 중단할 것을 요구했다. 인공지능(AI) 데이터센터 확충에 따른 전력 수요 증가 속도를 발전·송전 인프라 구축이 따라가지 못하면서 전력…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:28",
+   "url": "https://zdnet.co.kr/view/?no=20261224091535"
+  },
+  {
+   "id": "23510d69ccbf",
+   "cat": "IT",
+   "tags": [],
+   "title": "노키아 품 떠난 래피드API…'AI 에이전트' 고객 공략",
+   "desc": "[지디넷코리아]글로벌 응용 프로그램 인터페이스(API) 거래 플랫폼 래피드API가 노키아에서 독립해 인공지능(AI) 에이전트 시장을 공략한다. AI 에이전트가 필요한 API를 직접 찾아 이용하고 비용까지 결제할 수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:28",
+   "url": "https://zdnet.co.kr/view/?no=20261224091223"
+  },
+  {
+   "id": "f163e41a7914",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+   "desc": "[지디넷코리아]앤트로픽, 오픈AI, 구글 딥마인드 등 선도 연구소가 만든 인공지능(AI)을 인간이 통제할 수 있는지에 대한 의문이 커지고 있다. 월스트리트저널(WSJ)은 비영리 단체 모델 평가 및 위협 연구소(MET…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:27",
+   "url": "https://zdnet.co.kr/view/?no=20261224092116"
+  },
+  {
+   "id": "e37e3399bc38",
+   "cat": "업무",
+   "tags": [],
+   "title": "구미에 5000억 반도체 파운드리 짓는다",
+   "desc": "전력반도체 기업 KEC가 경상북도, 구미시와 최대 5000억원 규모의 비메모리반도체 파운드리(위탁생산시설)를 구축한다. 기존 생산라인을 8인치로 전환하고 신규 라인 2개를 구축한다.구미시는 23일 경상북도, KEC,…",
+   "src": "디일렉",
+   "date": "2026-12-24 09:26",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67346"
+  },
+  {
+   "id": "eea0a5bae6a3",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국앤컴퍼니그룹, 19년째 차량 나눔…누적 682대 지원",
+   "desc": "[지디넷코리아]한국앤컴퍼니그룹이 이동 취약계층을 위해 사회복지시설 15곳에 차량 15대를 기증했다. 2008년 차량 나눔 사업을 시작한 이후 19년간 지원한 차량은 총 682대에 달한다.한국앤컴퍼니그룹은 지난 23일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:23",
+   "url": "https://zdnet.co.kr/view/?no=20261224092353"
+  },
+  {
+   "id": "5900b07a3646",
+   "cat": "IT",
+   "tags": [],
+   "title": "타임 투 아리랑!",
+   "desc": "[지디넷코리아]‘문화엔진’은 문화정책과 콘텐츠산업, 도시공간과 예술 현장의 흐름을 깊고 넓게 통찰하기 위해 마련된 시리즈입니다. 이 연재를 통해 우리 문화가 나아가는 방향과 그 속에 담긴 다층적인 의미를 입체적으로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:22",
+   "url": "https://zdnet.co.kr/view/?no=20261224092231"
+  },
+  {
+   "id": "66d82d046eac",
+   "cat": "IT",
+   "tags": [],
+   "title": "맨파워써치앤컨설팅, 연세대 글로벌 MBA 정규 교과목 2년 연속 운영 마무리",
+   "desc": "[지디넷코리아]맨파워써치앤컨설팅이 연세대학교 경영전문대학원 글로벌 MBA(GMBA) 과정의 정규 교과목 'Career Development' 운영을 마쳤다. 전문 서치펌의 채용 현장 노하우를 교육과정에 접목한 산학협…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:21",
+   "url": "https://zdnet.co.kr/view/?no=20261224092157"
+  },
+  {
+   "id": "068fb43ee5ae",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국타이어, 타이거 우즈가 만든 골프 리그 'TGL' 후원 강화",
+   "desc": "[지디넷코리아]한국타이어앤테크놀로지(한국타이어)가 미국 시뮬레이션 골프 리그 '투모로우 골프 리그(TGL)' 후원을 통해 미국 시장 스포츠 마케팅을 강화한다.한국타이어는 오는 27일(현지시간) 미국 플로리다주 소피…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:20",
+   "url": "https://zdnet.co.kr/view/?no=20261224092002"
+  },
+  {
+   "id": "825f922a82cf",
+   "cat": "IT",
+   "tags": [],
+   "title": "코아시아, 신사업·신기술 공모전 수상자에 6000만원 지급",
+   "desc": "[지디넷코리아]코아시아그룹이 '2026 신사업·신기술 공모전' 수상자에게 총 6000만원 상금을 지급했다고 24일 밝혔다. 공모전은 임직원이 새로운 사업기회와 기술을 발굴해 사업화하는 도전적인 조직 문화를 만들기 위…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:19",
+   "url": "https://zdnet.co.kr/view/?no=20261224085710"
+  },
+  {
+   "id": "712090749823",
+   "cat": "국제",
+   "tags": [],
+   "title": "성능 논란에도…NYT가 한국 '모두의 AI'에 주목한 까닭",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 09:19",
+   "url": "https://www.hankyung.com/article/202612249810i"
+  },
+  {
+   "id": "3293066496a2",
+   "cat": "국제",
+   "tags": [],
+   "title": "“시진핑과 관계 굳건하다”…美中, 무역휴전 6개월 연장에 합의 - 에너지경제신문",
+   "desc": "“시진핑과 관계 굳건하다”…美中, 무역휴전 6개월 연장에 합의 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:19",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqQjROX1hFMG14WXY3SmVmMXl6RGk5dzlIQ0d2OEYtRUo0TXlnZXN1UVhMY2NSWkE2enRfM1dLWHdzYmZkYUF3TzQ0N0txdEt2QzhIeGJIMlppNkVzbVpJTnp5OA?oc=5"
+  },
+  {
+   "id": "120e020ea218",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"중국 맞서 뭉치자\"...토요타-닛산, 하이브리드 시스템 협력 협상",
+   "desc": "[지디넷코리아]일본 최대 완성차 업체 토요타가 오랜 경쟁사인 닛산에 하이브리드 기술 공급을 제안했다. 중국 전기차 업체의 공세가 거세지면서 일본 자동차 산업의 경쟁 구도에도 변화가 예상된다. 미국 하이브리드 시장 공…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:17",
+   "url": "https://zdnet.co.kr/view/?no=20261224090603"
+  },
+  {
+   "id": "950e8ecbb760",
+   "cat": "IT",
+   "tags": [],
+   "title": "정년연장, 청년 일자리와 한 묶음으로 가야 한다",
+   "desc": "[지디넷코리아]정년연장 논의가 본궤도에 올랐다. 여당 정년연장특별위원회는 2029년 61세를 시작으로 2037년까지 2년마다 한 살씩 정년을 올려 65세로 맞추는 법안을 냈다. 정부는 경제부총리를 단장으로 '정년연장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:15",
+   "url": "https://zdnet.co.kr/view/?no=20261224091233"
+  },
   {
    "id": "5667e08252ca",
    "cat": "업무",
@@ -13,6 +153,58 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 09:12",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tUHR6N2pkRjhKMEF0OF9QYVdLN2EwTzFDZjY2bUNkSnpOTE90OXc5S1ozQzZmTVVnSWQydXphdlVIRm5jX05FM2ZoeU5vZnJPeURYc1o1Z3hpMkU1ZmxlMTZJUWJhX2dROTVkSQ?oc=5"
+  },
+  {
+   "id": "a548f5f17481",
+   "cat": "국제",
+   "tags": [],
+   "title": "美·中 무역휴전 6개월 연장…내년 7월까지 - 뉴스프리존",
+   "desc": "美·中 무역휴전 6개월 연장…내년 7월까지 뉴스프리존",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:12",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50cmpkNGxIUDR5dVhIUXdfTml2MVZibk1MT3Y1c21RRGFUdVZrMmRJRkEzX0dJSVM3c2xNNFJCaEExRlNIRkZfN1hJdFdmVkRNbDhIMXNaMGxwbUtOQUJtVVBwOWhoMllvcDVYZVJwUmRtZ0XSAXdBVV95cUxOYkR4RmFseFpQNlJLbWp4aTk3WGRITzA4a19sbkVpbVJKUlRnMkU0UWVLTnhTQ2tfbXRLVEJkOGE2UnJmemZPZFBXRF9PU3hnUkhGUjgzc3liX3Rqel9MU0YwZjF2dXZwdXk4ekdORG9acnVHdXpmSQ?oc=5"
+  },
+  {
+   "id": "b9b7390b25f1",
+   "cat": "IT",
+   "tags": [],
+   "title": "美 소비자 5명 중 1명, 크리스마스 선물로 스타벅스 상품권 받는다",
+   "desc": "[지디넷코리아]스타벅스가 크리스마스 선물 특수를 톡톡히 누릴 전망이다. 선물을 미처 준비하지 못한 소비자들이 상품권으로 눈을 돌리면서 크리스마스이브 하루에만 수천만 달러의 충전액이 발생할 것으로 예상된다.23일(현지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:07",
+   "url": "https://zdnet.co.kr/view/?no=20261224085934"
+  },
+  {
+   "id": "56a24d5c8e48",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 트럼프, 반도체 칩 수출통제 법안 거부하나 - 초이스경제",
+   "desc": "美 트럼프, 반도체 칩 수출통제 법안 거부하나 초이스경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:07",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RbUIwRzJERlA4TWZoWl9wLWRtMVhyX3EwV1h6M05EcGh6R0RDaXNpLVRfNW5STUNfWlJxbXEtYXNla1pYZW1iSUp4Yl9jLTU0bHltWk1QRGFOY2lkODV6b3J0aTBjdUphLWY2MDNGRk7SAXNBVV95cUxONGQtMHBLQnZac29kNDFOWXEyZW42ZExReDEzRjdZc0pYYmtrSURIVjY2dFZpeWZva3pWcFI3X2ZVY0RUZkUtZlJ1Q3R6VjNPdnowaUExRWs0TkxNZ2otMXR3eUdicHFaZ2hzcjBBWFBzV0U4?oc=5"
+  },
+  {
+   "id": "82b0bb694e50",
+   "cat": "IT",
+   "tags": [],
+   "title": "영국 연구진 \"감자, 냉장 보관해도 안전\"...오랜 보관 상식 뒤집나",
+   "desc": "[지디넷코리아]감자는 실온에 보관해야 한다는 기존 상식과 달리 냉장 보관도 안전하며, 오히려 싹 발생을 억제해 신선도를 높일 수 있다는 연구 결과가 나왔다.최근 영국 제임스 허튼 연구소가 시중에서 판매되는 킹 에드워…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:06",
+   "url": "https://zdnet.co.kr/view/?no=20261224090542"
+  },
+  {
+   "id": "ca30a08d3ad6",
+   "cat": "IT",
+   "tags": [],
+   "title": "내년 역직구 시장 핵심 키워드는 ‘N.E.O.N.’",
+   "desc": "[지디넷코리아]딜리버드코리아가 국내외 거래 데이터·글로벌 이커머스 시장 동향을 분석해 내년 역직구 시장을 이끌 핵심 키워드 'N.E.O.N.'을 선정했다. 밝은 네온사인처럼 글로벌 역직구 시장에서 K-브랜드가 주목해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 09:04",
+   "url": "https://zdnet.co.kr/view/?no=20261224084614"
   },
   {
    "id": "5b294a6f35e6",
@@ -47,6 +239,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 08:58",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPVy1lQUY0MVhxczF3R1kyb2ZPLUI3V2tGazRJcmhqOFlleEZQbkh6LTdOalp1ZFRCWFpNMDNvZTFWTnpDWmVzOXJ0UHE1TzAzQ0hmYzJfUlpwdw?oc=5"
+  },
+  {
+   "id": "fd970f295ebb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 눈치보는 트럼프…\"반도체 수출통제법이 美농업 위협\" 주장 [이상은의 워싱턴나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 08:58",
+   "url": "https://www.hankyung.com/article/202612249680i"
+  },
+  {
+   "id": "edd9fd1fd3bf",
+   "cat": "국제",
+   "tags": [],
+   "title": "수십만 AI가 대화하는 앤트로픽…인간은 무슨 말인지도 모른다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 08:57",
+   "url": "https://www.hankyung.com/article/202612249678i"
   },
   {
    "id": "975307e54e0a",
@@ -93,6 +307,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 08:51",
    "url": "https://zdnet.co.kr/view/?no=20261221222012"
+  },
+  {
+   "id": "12b84e9fc5f8",
+   "cat": "국제",
+   "tags": [],
+   "title": "中 눈치보는 트럼프 \"블랙웰 빼고 나머진 中에 팔아야\" 주장 [워싱턴나우+]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 08:51",
+   "url": "https://www.hankyung.com/article/202612249327i"
   },
   {
    "id": "9a1ede82634a",
@@ -161,6 +385,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 08:47",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96UWE2YVNQMTJoaFpQS0gtem16MDQ1cnNybVFyVGFiLVNJeDl6RlkyTG9BZkFlMjh2VVRkdzdWV2NiSm9wdUJyZ3dQZm5SVHVSNFg40gFYQVVfeXFMTVdRT1JJa1VPMnM4QXpnblV2ekxEanpCTWdGY01EZ2dHVE9UVElJaS1JSldFWHVSZlcwSkJ5VnNpRHhiRDVnNkxCZGVjSGFvcm41UVV1dWIzUw?oc=5"
+  },
+  {
+   "id": "bf05976f22f5",
+   "cat": "국제",
+   "tags": [],
+   "title": "“중동 전쟁 끝나면 원유 쏟아진다”…월가, 내년 국제유가 75달러 전망",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 08:46",
+   "url": "https://www.hankyung.com/article/202612249639i"
   },
   {
    "id": "93e089f2ab6c",
@@ -321,6 +555,16 @@
    "src": "디일렉",
    "date": "2026-12-24 08:27",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67342"
+  },
+  {
+   "id": "b37a3e4674e9",
+   "cat": "국제",
+   "tags": [],
+   "title": "8분의 1 가격 \"가성비 최강\"…'몸값 72조원' 中 AI 나왔다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 08:27",
+   "url": "https://www.hankyung.com/article/202612249581i"
   },
   {
    "id": "4fee7acf89a5",
@@ -539,6 +783,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 07:52",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uS1czWF9YdFhoaWtXV1U0aVJ0cTh0UTNDZE5vWm9xaHJXRHJ5VjVVb1Y2Uk5ZTzlUUU55WmpsRndJZEFnd2laUXRTRy0yWWxqdzlfZW05bDI3MDVsYW5pR3RaaVRFYzhYRTVNekdnRWNFY0Vq?oc=5"
+  },
+  {
+   "id": "32b8d276b537",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법, 대규모 무역전쟁 촉발할 것\" - 연합뉴스TV",
+   "desc": "트럼프 \"대중 반도체 수출통제법, 대규모 무역전쟁 촉발할 것\" 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 07:52",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02YzFCQWZyTUFJRk40N1k1cHFxS29XaGRoUmFESVY3OHRDamlxTzVTUEg5V1NIb1FxMW1ZNnZjZ0FPdmhReGlkT0lmOW9wdDFxcXNEZnhadnlNZmFYSjhtNnl1V3ZBbnM?oc=5"
   },
   {
    "id": "e47cbc433cd9",
@@ -823,6 +1079,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-24 07:11",
    "url": "https://www.hankyung.com/article/2026122493887"
+  },
+  {
+   "id": "97e0a94dff80",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 반도체 수출 통제법에 \"대규모 무역전쟁 우려\" - 이코노믹포스트",
+   "desc": "트럼프, 반도체 수출 통제법에 \"대규모 무역전쟁 우려\" 이코노믹포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 07:07",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhS0FpMTFXdEV5ZzQyeTBTQnVuaC05LXoxdGk2THhiRjZnWjNJOU1CNFhrRzltNWVUZTdVUVZXQi1mQjZZbnFpRy16V2Y?oc=5"
   },
   {
    "id": "ea07f618478c",
