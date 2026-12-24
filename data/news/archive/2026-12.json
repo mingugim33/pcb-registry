@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 15935,
+ "count": 15940,
  "items": [
+  {
+   "id": "72d978010681",
+   "cat": "IT",
+   "tags": [],
+   "title": "'K팝'은 카카오엔터, '웹툰'은 픽코마...카카오 콘텐츠 새판 짜는 이유",
+   "desc": "[지디넷코리아]팬데믹 기간 빠르게 성장했던 웹툰 시장 성장세가 둔화되고 숏폼 영상 등으로 콘텐츠 소비가 다양해지는 가운데 카카오가 6년 만에 콘텐츠 사업 구조를 다시 짠다. 북미와 유럽, 동남아시아 등에서 잇따라 플…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 13:53",
+   "url": "https://zdnet.co.kr/view/?no=20261224112128"
+  },
+  {
+   "id": "4e752bcdb30c",
+   "cat": "IT",
+   "tags": [],
+   "title": "SOOP, 계열사 광고 역량 한데 모은다…통합 마케팅 브랜드 '수피어' 출범",
+   "desc": "[지디넷코리아]SOOP이 계열사별로 운영해 온 광고 사업을 하나의 브랜드로 묶는다. 디지털 광고부터 스트리머 콘텐츠, e스포츠, 온라인 쇼핑몰 구축까지 기업의 마케팅 업무 전반을 지원하고 성장 가능성이 높은 브랜드에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 13:50",
+   "url": "https://zdnet.co.kr/view/?no=20261224134140"
+  },
   {
    "id": "53fcafefeeca",
    "cat": "업무",
@@ -11,6 +31,28 @@
    "src": "디일렉",
    "date": "2026-12-24 13:42",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67380"
+  },
+  {
+   "id": "8b0fb1f82342",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 무역 휴전 6개월 연장…반도체 수출 규제 갈등은 여전 - 뉴스21 통신",
+   "desc": "미중 무역 휴전 6개월 연장…반도체 수출 규제 갈등은 여전 뉴스21 통신",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 13:42",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NdG55bGxuTU1aYXh5TGpxOFZUVkhBWi1xMWd2dVY3SUppS2xWckRGVEtVNzhWRE9iSk1ZSW1heExlRVNudVdZLXFXSkZoWGw2NzFoYnV3?oc=5"
+  },
+  {
+   "id": "aa2d8d8d3709",
+   "cat": "IT",
+   "tags": [],
+   "title": "뉴스 AI 상담원, 3개국 4,062명은 영상보다 글 챗봇 골랐다",
+   "desc": "[지디넷코리아]기사 내용을 묻고 답하는 뉴스 AI를 화상 통화처럼 얼굴과 목소리를 갖춘 형태로 만들자, 응답자들은 글로 답하는 챗봇보다 덜 선택했다. 스위스 프리부르대학교와 베른대학교 연구진은 12월 18일 논문 '…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 13:40",
+   "url": "https://zdnet.co.kr/view/?no=20261224134052"
   },
   {
    "id": "65096a4860e2",
@@ -3396,6 +3438,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 07:59",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10dElhR2hxdkNhUWZ6OHpXVjVqM2ctdmwyWXVJUzhITnF4bWgwUF9SMl9zRUJhalFtekk5cU5mcTlMXzNQUWI2dDE3TnNRazRPbXd5MdIBWEFVX3lxTFBZTGU1QmdKd2tKUU1YN3BWM3h6alo4WXhMc2VvamJ3WXFoSlBVSmY0NWpBVXNJdHlYTnFfZEVFbHNXTFhMVTdSTDJkNVRmb2tjZzNscFJVMWY?oc=5"
+  },
+  {
+   "id": "8108301b477f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI 반도체 주식 반등…무역휴전 연장, 트럼프 \"수출통제 나쁜 상황\" - 코리아리포트",
+   "desc": "AI 반도체 주식 반등…무역휴전 연장, 트럼프 \"수출통제 나쁜 상황\" 코리아리포트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 07:53",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52WWtvQTA5aGx3Ui1OMFFpVGU4YzRLNGRKaWMtS3Q5d2pqdFpXOFhZUkJTdFg4Q05ZbnV1STBkcUVHUEIta0FuRzVCTDY3TUNHblJzN2ppbnlwVUtJLWR3VFhHckpMbWJ5bXVhQkp5LVM?oc=5"
   },
   {
    "id": "4c7bbcef8e56",
