@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 16342,
+ "count": 16350,
  "items": [
+  {
+   "id": "3eb73a4692f7",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] AI는 사람의 일을 뺏었을까요, 키웠을까요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. AI는 사람의 일을 뺏었을까요, 아니면 키웠을까요? AI의 힘은 정말 부쩍 커졌는데요. AI가 글을 읽고 쓰는 작은 조각을 '토큰'이라고 해요. 2024년에는 묻는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 20:52",
+   "url": "https://zdnet.co.kr/view/?no=20261224094646"
+  },
   {
    "id": "9f0afce7f35f",
    "cat": "국제",
@@ -28,6 +38,46 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oOHJIMFh4VjNsVzBiOWVIOF9qa0RZbF9qeGNNcGdpNGliWTRvU05HeVg1WThPaFNRWW1nOUdkeW5kVWNUcXFTVElxZVZ6Z0dpYUNlYzdKa2Q0SnFBRHpBZkluNGpiTzE0?oc=5"
   },
   {
+   "id": "f653c0332104",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 앤팀, '설렘 유발하는 멋진 남자들' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 20:23",
+   "url": "https://www.hankyung.com/article/202612241566H"
+  },
+  {
+   "id": "2c6f9ccb640d",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 아이브, '청바지를 입어도 빛이나~' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 20:20",
+   "url": "https://www.hankyung.com/article/202612241565H"
+  },
+  {
+   "id": "c164afe8a329",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 아이들 미연-민니, '사랑스러워~' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 20:17",
+   "url": "https://www.hankyung.com/article/202612241564H"
+  },
+  {
+   "id": "d7a480134a50",
+   "cat": "국제",
+   "tags": [],
+   "title": "3개월 쌍둥이 창밖으로 던진 남성…주민들이 집단폭행 '중상'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 20:15",
+   "url": "https://www.hankyung.com/article/2026122415577"
+  },
+  {
    "id": "2d1e183061e3",
    "cat": "업무",
    "tags": [
@@ -49,6 +99,16 @@
    "src": "디일렉",
    "date": "2026-12-24 19:58",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67398"
+  },
+  {
+   "id": "0078b59b5d77",
+   "cat": "경제",
+   "tags": [],
+   "title": "몇 달 걸리던 해킹이 단 3시간에…AI가 키운 사이버범죄 공포",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 19:51",
+   "url": "https://www.hankyung.com/article/202612241528i"
   },
   {
    "id": "e5a07828fd44",
@@ -73,6 +133,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 19:43",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1QXlIb0w3dmxkNW0wcGM4WnNfMUozUU9zUzdFM0NzQXBKQm9XNDgtUjVrbHpISmZSck5xa0hjaDBPcXdZdGxLUG1ackhGNHh4My1r?oc=5"
+  },
+  {
+   "id": "a00c38e7aec2",
+   "cat": "사회",
+   "tags": [],
+   "title": "중앙일보 새 대표에 이석준·허흥범",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 19:40",
+   "url": "https://www.hankyung.com/article/2026122415301"
+  },
+  {
+   "id": "70251d51bc2d",
+   "cat": "연예",
+   "tags": [],
+   "title": "채권자 직접 만나 확인…이상민, 이혜영 '40억 대납' 주장 재차 반박",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 19:33",
+   "url": "https://www.hankyung.com/article/2026122415107"
   },
   {
    "id": "8e518ff6b3d0",
