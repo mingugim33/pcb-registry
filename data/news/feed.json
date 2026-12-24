@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-24 13:15",
+ "updated": "2026-12-24 13:30",
  "count": 4000,
  "items": [
+  {
+   "id": "65096a4860e2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)헥토이노베이션 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 13:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000164"
+  },
+  {
+   "id": "a5786b7b63e2",
+   "cat": "IT",
+   "tags": [],
+   "title": "무신사, '오프라인 스토어 2.0' 전략 가동…전문 매장 중심 개편",
+   "desc": "[지디넷코리아]무신사가 오프라인 매장을 핵심 상권과 카테고리 전문 매장 중심으로 개편하는 '오프라인 스토어 2.0' 전략에 시동을 건다. 패션 편집숍은 젊은층이 모이는 성수·홍대에 집중하고, 자체 브랜드(PB)를 취…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 13:14",
+   "url": "https://zdnet.co.kr/view/?no=20261224130114"
+  },
+  {
+   "id": "4b920107127c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"중국, 美 수출 규제 예상했다…장비 확보는 한발 앞서\" - 연합인포맥스",
+   "desc": "\"중국, 美 수출 규제 예상했다…장비 확보는 한발 앞서\" 연합인포맥스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 13:13",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BcThyUm55R0VrMHlMTElZQ1hxdkZ5NjByd2NvVl9CSU9GZ3NDRkNMeUVwSDQxMndxSktORkNqZnBhaTR5c3JZSTJZTFBCbGEyN1A0THJ2cW9lbFhNTFNaRFBnbWNucHNsN2NWa1BwRUY?oc=5"
+  },
+  {
+   "id": "23a4a852f29f",
+   "cat": "업무",
+   "tags": [],
+   "title": "제도화 넘어 산업화로…韓 디지털자산 시장 '골든타임'",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 13:09",
+   "url": "https://zdnet.co.kr/view/?no=20261216163649"
+  },
+  {
+   "id": "52474452391e",
+   "cat": "IT",
+   "tags": [],
+   "title": "[신간] AI 시대에 다시 묻는 일의 역할...'천직탐험대'",
+   "desc": "[지디넷코리아]“무슨 일을 해야 할지 모르겠습니다.” 청년 구직자부터 직장인, 퇴직을 앞둔 중장년까지 커리어 현장에서 자주 나오는 질문이다. '천직탐험대'(북코리아, 2만 2000원)는 서로 다른 현장을 거쳐 온 커…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 13:06",
+   "url": "https://zdnet.co.kr/view/?no=20261224130650"
+  },
   {
    "id": "714b89887029",
    "cat": "업무",
@@ -104,6 +158,16 @@
    "url": "https://www.etnews.com/20261224000100"
   },
   {
+   "id": "26c547c5d223",
+   "cat": "사회",
+   "tags": [],
+   "title": "수도권 청년 1인 가구 현실은…10명 중 1명 최저주거기준 미달",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 12:29",
+   "url": "https://www.hankyung.com/article/2026122405267"
+  },
+  {
    "id": "da43b435f84b",
    "cat": "공시",
    "tags": [
@@ -197,7 +261,7 @@
    "id": "7d8a97664f62",
    "cat": "스포츠",
    "tags": [],
-   "title": "체육공단, '2026 우수 스포츠 용품 시상식'… 10개 제품 선정",
+   "title": "체육공단, '2026 우수 스포츠 용품 시상식'…10개 제품 선정",
    "desc": "",
    "src": "한국경제 스포츠",
    "date": "2026-12-24 12:05",
@@ -702,7 +766,7 @@
    "id": "3f6e0c53c183",
    "cat": "사회",
    "tags": [],
-   "title": "[속보] 김건희 이어 윤석열도 '명태균 여론조사 수수' 무죄 확정",
+   "title": "김건희 이어 윤석열도 '명태균 여론조사 수수' 무죄 확정",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-24 11:09",
@@ -3017,8 +3081,8 @@
     "신소재",
     "통상·관세"
    ],
-   "title": "미국의 반도체 수출 통제 강화에 중국 희토류 전면 수출 금지 등 검토 - www.thecommoditiesnews.com",
-   "desc": "미국의 반도체 수출 통제 강화에 중국 희토류 전면 수출 금지 등 검토 www.thecommoditiesnews.com",
+   "title": "미국의 반도체 수출 통제 강화에 중국 희토류 전면 수출 금지 등 검토 - CNews",
+   "desc": "미국의 반도체 수출 통제 강화에 중국 희토류 전면 수출 금지 등 검토 CNews",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 08:30",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PT2pYOEFFbXhxWmFWLWcyNmNTbHhKUlpQT0ZvNHZ1dVg2OVNxNXJScUtRMUpjeXVESjdRR1dKOEpMMVQ5Q1IxUF9ZRVdqQVRzT1FPYjdTUmVsNEYtLXJySVdDanJCUFp0RzZDN3RwSTRWU2tXY3U4?oc=5"
@@ -43581,72 +43645,6 @@
    "src": "전자신문",
    "date": "2026-12-19 08:30",
    "url": "https://www.etnews.com/20261219000003"
-  },
-  {
-   "id": "bcf4b8e84855",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 메가스피드 등 47곳 수출통제…제재 명단 오른 韓 기업 어디? - 조세일보",
-   "desc": "美, 메가스피드 등 47곳 수출통제…제재 명단 오른 韓 기업 어디? 조세일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 08:28",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wT2ttZDllMUgwRjZOaVBUS2JVMG5wNnhkemZNNi1ET3ZLRWFUVnZLV0k5TXJnQ3p5UVkwZTJMYmVkVXFLQ0dGaW1oSXhFWnlxMFM1bkx5RWhCanVTUURKTWdjV0pPLXVhcUFhbVF2SQ?oc=5"
-  },
-  {
-   "id": "d620c1202a4e",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 메가스피드 등 47곳 수출통제…제재 명단 오른 韓 기업 어디? - 조세일보",
-   "desc": "美, 메가스피드 등 47곳 수출통제…제재 명단 오른 韓 기업 어디? 조세일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 08:28",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LSlFZMkJVNTBrT2VvMVEzRHVOaWx4dWtJTDJpTE9jenlRU3RCaW50eFJGQzhqVXkwaEx5U0RFT0tjdHJwaUxiVTFwT29oSzRTYXBTZW9rWU9PdllucDFTZEVyQndoeVBHRXJRRFhhWVhxS0pN?oc=5"
-  },
-  {
-   "id": "031f4819ce3d",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 메가스피드 등 47곳 수출통제…제재 명단 오른 韓 기업 어디? - 조세일보",
-   "desc": "美, 메가스피드 등 47곳 수출통제…제재 명단 오른 韓 기업 어디? 조세일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 08:28",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1dTF0MTVlc0JIVmNabWRxU0xoS1FfTVplVXBHZVVRVVVfT3BLTkg1aERJazNvVzEwOWNONFJKOTBtUHRBWW9ZX01hV0FReml3a0NZcFA3UDA3VHY2RWdR?oc=5"
-  },
-  {
-   "id": "a955e05830f4",
-   "cat": "일반",
-   "tags": [],
-   "title": "트럼프, 李 만나자마자 '미군 철수' 압박…주한미군 숫자 또 틀려",
-   "desc": "도널드 트럼프 미국 대통령이 이재명 대통령을 만나자마자 '미군 철수'를 꺼내며 한국에 대한 무역 적자 해소 의지를 피력했다. 이는 트럼프 대통령 특유의 상대를 압박하기 위한 발언으로 보인다. 트럼프 대통령은 18일(…",
-   "src": "전자신문",
-   "date": "2026-12-19 08:27",
-   "url": "https://www.etnews.com/20261219000002"
-  },
-  {
-   "id": "39ed1d765ba1",
-   "cat": "업무",
-   "tags": [],
-   "title": "아이폰18e, 아이폰18과 비슷하게 나오나",
-   "desc": "[지디넷코리아]애플이 내년 초 아이폰18 일반 모델과 함께 선보일 예정인 보급형 아이폰18e와 슬림형폰 아이폰 에어2 모형 이미지가 공개됐다.IT매체 맥루머스는 최근 IT 유튜브 채널 맥스테크를 운영하는 바딤 유리예…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-19 08:21",
-   "url": "https://zdnet.co.kr/view/?no=20261218153909"
-  },
-  {
-   "id": "7e2fbf51ff41",
-   "cat": "IT",
-   "tags": [],
-   "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
-   "desc": "[지디넷코리아]인텔이 새해 1분기부터 시장에 공급할 데스크톱 PC·노트북용 차세대 프로세서 '코어 울트라 시리즈4(노바레이크)'의 AI 처리 성능을 가늠할 수 있는 일부 수치가 공개됐다.HP가 지난 주 미국에서 진행…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-19 08:21",
-   "url": "https://zdnet.co.kr/view/?no=20261218170458"
   }
  ]
 }
