@@ -1,7 +1,107 @@
 {
  "month": "2026-12",
- "count": 16190,
+ "count": 16209,
  "items": [
+  {
+   "id": "40730b67648b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)워트 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900876"
+  },
+  {
+   "id": "ea5800443fc4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)워트 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900867"
+  },
+  {
+   "id": "cd0c90da2b1c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)리가켐바이오 - [기재정정]투자판단관련주요경영사항(임상시험계획승인신청) (BCMA 항체약물 접합체(ADC) LCB43의 제 1a/1b상 임상시험 계획 승인 신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900860"
+  },
+  {
+   "id": "e33cbef4902e",
+   "cat": "국제",
+   "tags": [],
+   "title": "美, 동맹국 기술이전 규제 완화…K방산 수출 빗장 풀렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 17:38",
+   "url": "https://www.hankyung.com/article/2026122413261"
+  },
+  {
+   "id": "c1b62ea80844",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서한 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900880"
+  },
+  {
+   "id": "bd9e374f056a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동부건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800881"
+  },
+  {
+   "id": "53894cd7263d",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"외계인 만나러 간다\"…싱가포르 버스 45대 들이받아",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 17:36",
+   "url": "https://www.hankyung.com/article/202612240938H"
+  },
+  {
+   "id": "2b2d8184bb64",
+   "cat": "국제",
+   "tags": [],
+   "title": "'엔비디아 칩 큰손' 스페이스X, 주가 들썩",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 17:35",
+   "url": "https://www.hankyung.com/article/2026122413171"
+  },
+  {
+   "id": "faf341739f0d",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"쿠바에는 석유가 없다\"던 트럼프…공습·암살 카드 꺼내나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 17:32",
+   "url": "https://www.hankyung.com/article/2026122412767"
+  },
   {
    "id": "9a3fa6bc4332",
    "cat": "공시",
@@ -13,6 +113,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 17:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900858"
+  },
+  {
+   "id": "2245bb7c85a3",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"성탄절엔 AI 개발 경쟁 휴전하자\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 17:29",
+   "url": "https://www.hankyung.com/article/2026122412881"
   },
   {
    "id": "6a5cacf88893",
@@ -59,6 +169,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900889"
   },
   {
+   "id": "8ea68cba8fb0",
+   "cat": "연예",
+   "tags": [],
+   "title": "모디세이, 팬사랑 담아 2026년 마무리…'겨울이라는 이름으로' 30일 발매",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 17:23",
+   "url": "https://www.hankyung.com/article/202612241273H"
+  },
+  {
+   "id": "7e6fb4eeff6d",
+   "cat": "국제",
+   "tags": [],
+   "title": "SNS로 공지한 무역휴전 6개월 연장…'지렛대' 포기 못한 美中 [이상은의 워싱턴나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 17:22",
+   "url": "https://www.hankyung.com/article/202612241254i"
+  },
+  {
    "id": "82cc2924e10a",
    "cat": "업무",
    "tags": [
@@ -91,6 +221,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 17:13",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800851"
+  },
+  {
+   "id": "10295d16de35",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"미군 보호받으려면 미제 사라\"…트럼프 노골적 '안보 장사'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 17:12",
+   "url": "https://www.hankyung.com/article/2026122412527"
   },
   {
    "id": "d0688720057f",
@@ -343,6 +483,16 @@
    "url": "https://www.hankyung.com/article/202612241207i"
   },
   {
+   "id": "da2f7a219266",
+   "cat": "국제",
+   "tags": [],
+   "title": "물가 부담 美, 수출 절실한 中…무역휴전 또 연장한 까닭",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 16:59",
+   "url": "https://www.hankyung.com/article/202612241192i"
+  },
+  {
    "id": "a029e567a525",
    "cat": "공시",
    "tags": [
@@ -365,6 +515,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 16:58",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000563"
+  },
+  {
+   "id": "545213d950e1",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] LS증권",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 16:58",
+   "url": "https://www.hankyung.com/article/2026122412126"
   },
   {
    "id": "49aa75859192",
@@ -445,6 +605,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000583"
   },
   {
+   "id": "2fb12785d5b4",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "미중 무역휴전 연장에도 중국 희토류 규제 불씨 : 삼성전자·SK하이닉스 대규모 증설 변수 맞나 - 허프포스트코리아",
+   "desc": "미중 무역휴전 연장에도 중국 희토류 규제 불씨 : 삼성전자·SK하이닉스 대규모 증설 변수 맞나 허프포스트코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 16:53",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XZ2xDdEc1U0tLRVNrbWhxNzloUUxHeEdZLWxBWWxhc0ZOSmstRGk0ajRROFN4MTMxUnVzNHl1VjNrb1RqZURScUVTdDEyX09CM2tHZ0lJTQ?oc=5"
+  },
+  {
    "id": "33177af8fe64",
    "cat": "공시",
    "tags": [
@@ -455,6 +627,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 16:50",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800751"
+  },
+  {
+   "id": "f3169ad0595f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 키움증권",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 16:49",
+   "url": "https://www.hankyung.com/article/2026122411766"
   },
   {
    "id": "54a6d4f7bd10",
@@ -643,6 +825,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 16:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900725"
+  },
+  {
+   "id": "fa306d68d129",
+   "cat": "국제",
+   "tags": [],
+   "title": "전력난에 美 떠나는 AI 데이터센터…메타·MS, 캐나다行",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-24 16:36",
+   "url": "https://www.hankyung.com/article/202612241145i"
   },
   {
    "id": "854cf6cdbafb",
@@ -857,6 +1049,19 @@
    "src": "전자신문",
    "date": "2026-12-24 16:27",
    "url": "https://www.etnews.com/20261224000191"
+  },
+  {
+   "id": "5b796eb32a4b",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "미·중 무역 휴전에 반도체·희토류주 희비···美 수출규제 '변수' - 현대경제신문",
+   "desc": "미·중 무역 휴전에 반도체·희토류주 희비···美 수출규제 '변수' 현대경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 16:27",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fb1hfbk9GU2pYazYtcGhJTm9mN0VPSjF2SjloWWtxQ2xUbnNTSzJMdzRUX3VZb3RCbXRWYlRTdk4yaXItNXV3bVl4RXc3bUFwMkFTUnVYUUZ1d3F5YTV3TmZGb1RZZlHSAWtBVV95cUxPblRqMlFWaUVVNG9VMEs0MjdFTXRDRzJ0VC1XbTYtRk9nVXJuQzNHRUhIeGJCcWctOFR5X1U5enlFcl9xcG9sWHpVVVBYc182N2JDM0Ezd3BEbk1PMEd4amNJU2xjektmTmlKNA?oc=5"
   },
   {
    "id": "79f5141414d6",
