@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-25 04:45",
+ "updated": "2026-12-25 05:00",
  "count": 4000,
  "items": [
+  {
+   "id": "279563ce5e30",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "트럼프, 대중국 AI칩 규제 서명 예고…희토류 보복 우려 - 블록미디어",
+   "desc": "트럼프, 대중국 AI칩 규제 서명 예고…희토류 보복 우려 블록미디어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 04:47",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kcG5ia3p1bVdEX3o3ZnNFTk94bTB6N3JwSkNPUG1NWnRWbGFBalBOdTV4WWpFM0xOVzZsRGhzRUxkbW1vLVF4R1BqcjNhWVV4TVFjeE9LdGk?oc=5"
+  },
+  {
+   "id": "7e68eec08967",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 공정거래위원회",
+   "desc": "[지디넷코리아]◇과장급 전보 ▲시장분석팀장 이현준",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 04:44",
+   "url": "https://zdnet.co.kr/view/?no=20261225044415"
+  },
+  {
+   "id": "ffd997b9f8e7",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 기후에너지환경부",
+   "desc": "[지디넷코리아]◇과장급 전보 ▲기후에너지신산업과장 윤재웅",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 04:40",
+   "url": "https://zdnet.co.kr/view/?no=20261225044022"
+  },
   {
    "id": "59a23eb0f614",
    "cat": "업무",
@@ -192,6 +224,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-25 00:48",
    "url": "https://www.hankyung.com/article/2026122416351"
+  },
+  {
+   "id": "786edb675efb",
+   "cat": "IT",
+   "tags": [],
+   "title": "차량 접합유리 중간막 특허분쟁...세키스이, 쿠라레코리아에 우위",
+   "desc": "[지디넷코리아]일본 화학기업 세키스이화학공업(Sekisui Chemical·아래 세키스이)이 자국 경쟁사 쿠라레(Kuraray)의 한국법인인 쿠라레코리아와 한국에서 벌이고 있는 특허분쟁에서 우위를 점했다. 두 업체는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 00:29",
+   "url": "https://zdnet.co.kr/view/?no=20261224215546"
   },
   {
    "id": "984e9f124b91",
@@ -43714,52 +43756,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-21 06:30",
    "url": "https://www.hankyung.com/article/2026121140016"
-  },
-  {
-   "id": "31038b26115d",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"삼성전자 40만원 간다는데\"…증권가 분위기 달라진 이유 [한경우의 돈 되는 데이터]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 06:30",
-   "url": "https://www.hankyung.com/article/2026122007416"
-  },
-  {
-   "id": "af6fbc9fa095",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[글로벌 핫이슈] 美상원, '中반도체 수출통제법' 만장일치 통과⋯삼성·SK에 악영향 우려 - 포커스온경제",
-   "desc": "[글로벌 핫이슈] 美상원, '中반도체 수출통제법' 만장일치 통과⋯삼성·SK에 악영향 우려 포커스온경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 06:27",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rd0p5Qnd1WENOVkNLc3Y4VnN4WE5CWFVzaS1GNGdUY0hwS2ZmVU9OeE54Q2lrMkN3NjRYdEhiSnNPYllXNDB4QURGS0Rmb1lHcktDUjA0Mm43UXpxaDNjYQ?oc=5"
-  },
-  {
-   "id": "d7e96ba43770",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美상원, ‘中 첨단 AI칩 수출통제법’ 만장일치 통과 - Chosunbiz",
-   "desc": "美상원, ‘中 첨단 AI칩 수출통제법’ 만장일치 통과 Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 06:22",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFBRQVFjbVYzMmhNRVdnVmxiZk14SGpBN1pZbmx3bTVYYXBCMnhGYkpDekVERGd0ZExtbXNfUGxwRGN3ZUpnNzZHdFlfYXhPR2hSaVdHc1RpZldMNzVMUlFNZnVQSlowNHEzMXprTGpyYVFkejA1M0ZtSlB4M0xieUVvS1c4V2ZwRFROVkJ0MDB0dDcwWExZVmphNUgwUdIBsgFBVV95cUxNXzllT09TQmowWnFDVWNUSkdnTUYzc0UwQmIwMDFYVDVDSzFtdUVxT1JGUmZRc0YxVzlBc3ZaWFBnQ1NGN3czUTdIXzc2dkdLZW1ZTXFleGZ1Z1VoLW5FXzQ0bHNNYTlETGhwRHhoNEdnUWVCYWhzOF9QSUU5WEgwNE9RTHVUeUM0ck0xMnRqSm83LWpMTXgtQXVfVVEta0MxQjA0cWQzVTNudGswMk1FX0xB?oc=5"
-  },
-  {
-   "id": "b1e7b16e5f99",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美상원, 中 첨단 AI칩 접근 막는 ‘수출통제법’ 만장일치 통과 - 쿠키뉴스",
-   "desc": "美상원, 中 첨단 AI칩 접근 막는 ‘수출통제법’ 만장일치 통과 쿠키뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 06:17",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyWEZ2UlFZRkFhX25yM0tJajg5V1FSakVSZHo2N2lDeHh1V2x5TWFFeHpzNWd1dUY4MkhxaE9DMkFwUVNZdDFCcTZ5S1dIQzNNME5PNjJQVl9GRU9wRjNDNktGSQ?oc=5"
   }
  ]
 }
