@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 15933,
+ "count": 15935,
  "items": [
+  {
+   "id": "53fcafefeeca",
+   "cat": "업무",
+   "tags": [],
+   "title": "해치텍, 국내 메모리 업체에 eSSD용 온도센서 공급",
+   "desc": "해치텍이 국내 메모리 반도체 기업에 기업용 솔리드스테이트드라이브(eSSD)용 온도센서를 공급했다. 해치텍은 24일 국내 메모리 반도체 기업에 디지털 온도센서 IC 'MXH1321'을 납품했다고 밝혔다. SSD 내부…",
+   "src": "디일렉",
+   "date": "2026-12-24 13:42",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67380"
+  },
   {
    "id": "65096a4860e2",
    "cat": "공시",
@@ -3339,6 +3349,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 08:00",
    "url": "https://www.hankyung.com/article/202612249267i"
+  },
+  {
+   "id": "de1d0e378ae4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 전략에 한국의 주력산업은 어떻게 대응해야 하는가? - 한국세정신문",
+   "desc": "미국 관세 전략에 한국의 주력산업은 어떻게 대응해야 하는가? 한국세정신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 08:00",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nSnNRZFFWLTNaLW9tRlUzWFVQZEMwV1dOYndsRlRCZFp5Q1dySmVqVGRMRFZSOWZHaTRDamVJWVZXdUJSWVBBWmhmS01xNng4N1pwb1Z3NjJMZzdGcW1R?oc=5"
   },
   {
    "id": "94bf6c2129ba",
