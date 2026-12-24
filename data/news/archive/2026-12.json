@@ -1,7 +1,156 @@
 {
  "month": "2026-12",
- "count": 16209,
+ "count": 16228,
  "items": [
+  {
+   "id": "797413614e4e",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "정부, 14차 석유최고가격 동결…1리터당 휘발유 1724원, 경유 1713원",
+   "desc": "[지디넷코리아]산업통상부는 25일 0시부터 적용될 14차 석유 최고가격을 기존 13차 최고가격으로 동결한다고 밝혔다. 14차 최고가격은 1리터당 휘발유 1724원, 경유 1713원, 등유 1320원이다.산업부 관계자…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 18:00",
+   "url": "https://zdnet.co.kr/view/?no=20261224160819"
+  },
+  {
+   "id": "20cb374161be",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI가 설계한 반도체 배치도 94.5%, 내구성 시험서 사람에 뒤처져",
+   "desc": "[지디넷코리아]AI 에이전트가 설계한 반도체 회로 배치도가 기본 검사를 통과했지만, 숨겨 둔 내구성 시험에서는 대부분 사람 전문가의 설계보다 약한 항목이 드러났다. 중국 칭화대학교와 스위스 취리히연방공과대학교 연구진…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 17:59",
+   "url": "https://zdnet.co.kr/view/?no=20261224175942"
+  },
+  {
+   "id": "63eff0930b6a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)IPARK현대산업개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800922"
+  },
+  {
+   "id": "e50054cbcc5c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)대동모빌리티 - 주요사항보고서(회생절차개시신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000664"
+  },
+  {
+   "id": "0b7fbdb611fe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800912"
+  },
+  {
+   "id": "1d5514a49f34",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)바이오비쥬 - 합병등종료보고서 (자산양수도)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000663"
+  },
+  {
+   "id": "003ab821d2a7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000646"
+  },
+  {
+   "id": "d98d997fb2bc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)센트럴팜 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000660"
+  },
+  {
+   "id": "f7a894ffaa40",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"최첨단 칩 빼곤 팔자\" 中 달래는 트럼프 - 한국경제",
+   "desc": "\"최첨단 칩 빼곤 팔자\" 中 달래는 트럼프 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 17:52",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qN09rSC1pY0N5RHd4dHhMTF9sei10M0c1c0plQzF4YThRWUx1TmdESzRBZnBKYVhWM3FWMVBMUXVCV21KckFEY1VQbHN6cjlISjFJQzdGcXoyUQ?oc=5"
+  },
+  {
+   "id": "bf55bf3f8d3b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)금양그린파워 - 주요사항보고서 (풋백옵션등계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000659"
+  },
+  {
+   "id": "8adfc838a4f5",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)CNT85 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 17:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900918"
+  },
+  {
+   "id": "4d90c6bb7d13",
+   "cat": "IT",
+   "tags": [],
+   "title": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화",
+   "desc": "[지디넷코리아]금융보안원이 AI 시대에 맞춰 자체 개발한 ‘금융보안 수준진단 프레임워크’를 고도화한다. 은행 등 금융회사가 위험평가에 기반한 자율적 보안체계를 갖출 수 있게 돕기 위해서다.최근 AI 활용 확대와 보안…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 17:47",
+   "url": "https://zdnet.co.kr/view/?no=20261224174754"
+  },
+  {
+   "id": "bd949495e7f4",
+   "cat": "업무",
+   "tags": [],
+   "title": "[경제심층분석] 미·중 무역휴전 6개월 연장…한국 반도체와 자동차에 기회인가 - 강릉뉴스",
+   "desc": "[경제심층분석] 미·중 무역휴전 6개월 연장…한국 반도체와 자동차에 기회인가 강릉뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 17:46",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6TUtoRFlKVlJ2OTN3RzZfdzJib2pUampxUkJ4aFZoTlhrV251ZHBqOG5lckhDejJqejJXZ2RUb0pSYVRmRnpOV1kyODBfNUdKcjRneGJqUHlhNms3QWJfakZ3MWVSaWlyemdySGJpTQ?oc=5"
+  },
   {
    "id": "40730b67648b",
    "cat": "공시",
@@ -73,6 +222,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800881"
   },
   {
+   "id": "2b5edee5bd31",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 외국인 수급 동조화 '역대 최고'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 17:37",
+   "url": "https://www.hankyung.com/article/2026122413121"
+  },
+  {
    "id": "53894cd7263d",
    "cat": "국제",
    "tags": [],
@@ -81,6 +242,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-24 17:36",
    "url": "https://www.hankyung.com/article/202612240938H"
+  },
+  {
+   "id": "5ff421a57068",
+   "cat": "증권",
+   "tags": [],
+   "title": "미래대응기금 증시 유입 효과?…기관, 삼전닉스 1.5조 쓸어담아",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 17:36",
+   "url": "https://www.hankyung.com/article/2026122413131"
   },
   {
    "id": "2b2d8184bb64",
@@ -101,6 +272,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-24 17:32",
    "url": "https://www.hankyung.com/article/2026122412767"
+  },
+  {
+   "id": "fbe7586da2cd",
+   "cat": "증권",
+   "tags": [],
+   "title": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 17:30",
+   "url": "https://www.hankyung.com/article/2026122412981"
   },
   {
    "id": "9a3fa6bc4332",
@@ -199,6 +380,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 17:21",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLSTQ3QWoxNzcwREZTQUpkSlZDMThCYmlkc1cwR3RCU1FDMjdCX1VETFdUd01OUG1wdURYcXdxaGlIWVpwZlpXa2d1OF90OVgza09kZVk1dzFna3lxMUlLMHJMd0hnanA4?oc=5"
+  },
+  {
+   "id": "c1517f1e4e6d",
+   "cat": "경제",
+   "tags": [],
+   "title": "'패딩 명가' 몽클레르도 안 팔린다…겨울 장사 꼬인 패션업계",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 17:15",
+   "url": "https://www.hankyung.com/article/2026122411207"
   },
   {
    "id": "09ea1490fd79",
@@ -313,6 +504,18 @@
    "src": "DART 공시",
    "date": "2026-12-24 17:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000617"
+  },
+  {
+   "id": "fe4943311772",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국 전문가 “반도체 수출통제 시행하면 휴전 깨고 반격” - 경향신문",
+   "desc": "중국 전문가 “반도체 수출통제 시행하면 휴전 깨고 반격” 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 17:07",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQnNWSXlVS1prXzVvSTVNUjMtWG95RG9jNzBQNE43TEVRSzlGamhrRDEzd1NYc1lnU0dkcjVHRkNJaDJScThsZ05hQ1R4dGFQd2tZZmJncUxoNlAzVHB2ZkFINmFEUjg2d3VYd2VsWnZxeVQ1cGhkYjZqU3EzZy1qOFM4TWZBNnUyU2R1S2V5MXp0b1R0YXBOUnNWTXVDeWtsUFJlWjRmWdIBX0FVX3lxTE1uMDJNaklVbEdlejZESTZDeHVSSzF4LVE1VGRVWHNncHpXY0szeDlfa1AzRW5lX1BIUXJKZkdGcWdlRHNLQTNsS2RXQXRSUnE2SmdvMGtzaXF1eHg2VG9R?oc=5"
   },
   {
    "id": "10528c42be39",
@@ -461,6 +664,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 17:00",
    "url": "https://www.hankyung.com/article/202612240535i"
+  },
+  {
+   "id": "802094d7e8a8",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 17:00",
+   "url": "https://www.hankyung.com/article/202612241062i"
   },
   {
    "id": "cfb8b566b15e",
