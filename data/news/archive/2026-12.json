@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 16153,
+ "count": 16155,
  "items": [
+  {
+   "id": "e8827bace3ae",
+   "cat": "업무",
+   "tags": [],
+   "title": "디지서트, 이번엔 결제카드 정보 탈취 당해",
+   "desc": "글로벌 인증기관 디지서트가 해킹으로 고객 신용카드 정보를 탈취당했다. 지난 10월 내부 업무 시스템이 해킹돼 고객사 담당자 정보가 유출된 데 이어 두 달 만에 또 침해사고를 입은 것이다. 이번에는 외부 서비스 업체의…",
+   "src": "디일렉",
+   "date": "2026-12-24 17:04",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67401"
+  },
   {
    "id": "be28e624e059",
    "cat": "공시",
@@ -13,6 +23,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 17:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800762"
+  },
+  {
+   "id": "cfb8b566b15e",
+   "cat": "국제",
+   "tags": [],
+   "title": "물가 부담 美, 수출 절실한 中…무역휴전 또 연장한 까닭 - 한국경제",
+   "desc": "물가 부담 美, 수출 절실한 中…무역휴전 또 연장한 까닭 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 16:59",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5U1JWeWFlNlQtVldISC1HdnRkMmhjM05mMDJWZUtHeXRMdVdNMW9LcjZ5QUFzS29JOUZiQjhuQ2t5QXhVRkx5dTFENTVFZDE5Vl9zUUtxNndSUQ?oc=5"
   },
   {
    "id": "a029e567a525",
