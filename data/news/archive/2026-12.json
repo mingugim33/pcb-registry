@@ -1,7 +1,92 @@
 {
  "month": "2026-12",
- "count": 15690,
+ "count": 15701,
  "items": [
+  {
+   "id": "185ff0429057",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이티엠반도체 - [기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 09:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000061"
+  },
+  {
+   "id": "ed35096cdc48",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대원제약 - 투자판단관련주요경영사항 (파도원정(DW4421) 식품의약품안전처 국내 품목허가 신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 09:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800067"
+  },
+  {
+   "id": "11af046ca397",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)일동제약 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 09:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800065"
+  },
+  {
+   "id": "63094fdd6199",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)LIG디펜스앤에어로스페이스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 09:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800055"
+  },
+  {
+   "id": "c0606bcb8f59",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코스피, 美 반도체 수출 규제 우려 완화에 1%대 상승 출발 - 비욘드포스트",
+   "desc": "코스피, 美 반도체 수출 규제 우려 완화에 1%대 상승 출발 비욘드포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:31",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aV0pHNVRCclZnblFxT2pIbnowcjQ1akN2U0xHMVRaNG1peFFwb3FSMzI1YnhIRnZkaFN2WDJRNzhKWk1wYjQwNXhIZ2QwUW80WUs0TEhpTld1aFlZWTZBdjM3WURIRDE3MmFkRmx0Qi1CTXBabEFzbUtBUWc?oc=5"
+  },
+  {
+   "id": "b879dbdd10a6",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "美中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
+   "desc": "미국과 중국이 내년 1월 10일 만료 예정이던 무역 휴전을 6개월 연장하기로 합의했다. 반도체 수출통제와 희토류 공급 문제 등을 둘러싼 양국 간 갈등이 이어지는 가운데 추가적인 관세 전쟁을 피하고 통상 관계의 안정을…",
+   "src": "전자신문",
+   "date": "2026-12-24 09:30",
+   "url": "https://www.etnews.com/20261224000019"
+  },
+  {
+   "id": "d54a7a690ada",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장 - 전자신문",
+   "desc": "美中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장 전자신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:30",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pZ1ItV2RhSTBrZHIyZTlLemVDQlZjTzN5VFVtbEU4T2tCLWhGdlh4NHBsRjA5WFJ5cmo1YTNQM3M1ZURLZlRwa09NamZtZw?oc=5"
+  },
   {
    "id": "88dbdf0785b5",
    "cat": "업무",
@@ -299,6 +384,18 @@
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9hUDNzVFVzcTd2V1NoVThDVUpaS252SEZjVkJXVGRCUTdCVFY5S1lrWlJSejYwYzNJeFM0?oc=5"
   },
   {
+   "id": "1e65969eee3c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국과 중국, 무역 휴전 내년 7월까지 6개월 연장 : 미국 의회의 반도체 수출 규제 강화는 변수 - 허프포스트코리아",
+   "desc": "미국과 중국, 무역 휴전 내년 7월까지 6개월 연장 : 미국 의회의 반도체 수출 규제 강화는 변수 허프포스트코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 08:52",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9iMDFjRzBBQm1kOC1BcnRldEI3M21LMlNYSVlkQ0JKTC10R1g2MDZBUEhYMnVrSHFyRDBVeXBtY0M0ZnlGNlRyMC02ZzJJT1ctUGIzREhiYw?oc=5"
+  },
+  {
    "id": "39d8fa83a937",
    "cat": "업무",
    "tags": [],
@@ -395,6 +492,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-24 08:46",
    "url": "https://www.hankyung.com/article/202612249639i"
+  },
+  {
+   "id": "5daeee4f9230",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"전쟁 때도 하루는 쉬었다\"…실리콘밸리서 나온 '성탄절 휴전론'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-24 08:46",
+   "url": "https://www.hankyung.com/article/202612249617i"
   },
   {
    "id": "93e089f2ab6c",
@@ -1093,6 +1200,16 @@
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhS0FpMTFXdEV5ZzQyeTBTQnVuaC05LXoxdGk2THhiRjZnWjNJOU1CNFhrRzltNWVUZTdVUVZXQi1mQjZZbnFpRy16V2Y?oc=5"
   },
   {
+   "id": "184b7a45607a",
+   "cat": "국제",
+   "tags": [],
+   "title": "미중 무역휴전 6개월 연장…내년 7월 10일까지 - MTN 머니투데이방송",
+   "desc": "미중 무역휴전 6개월 연장…내년 7월 10일까지 MTN 머니투데이방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 07:07",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HTWpzUzVvcHNlOUFZUjlBalVtSjRTZUszNWVDMjJ1Z0xucVBuSkxFS0ZabEgwcXN6ZVZxUk5rZFV3T3NQOF9yenluaXp4UXFRdWVXNHlpdzZyY2VkSVRV?oc=5"
+  },
+  {
    "id": "ea07f618478c",
    "cat": "업무",
    "tags": [
@@ -1358,6 +1475,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 06:21",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZnpmcV9aQld4bzVjV18ycldYZmJTNnZBendkaHpydUwyUzZRNlRldUFVR3RYYnpZYmxrSHpaOTg1UllMWnRBem1Ya0hGeEFMZnFaNzZQSWZSZFU?oc=5"
+  },
+  {
+   "id": "5d9e96486b92",
+   "cat": "국제",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "트럼프 \"수출 통제법 시행시 대규모 무역전쟁\"…中, 희토류 카드 '만지작' · 달라지는 점은? - 서플 뉴스",
+   "desc": "트럼프 \"수출 통제법 시행시 대규모 무역전쟁\"…中, 희토류 카드 '만지작' · 달라지는 점은? 서플 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 06:20",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NV2FrdFVjWFlxME5VYjZjb3VvNzNSTTI5akxmQl9lTGR0dUhjMGJVbmhkUjJRakdNYThJNkVhdXNBUzdsRkVUV2Q5RWthcFdBTUxTMGc5Z1ZFMFps?oc=5"
   },
   {
    "id": "ee8fa697187c",
