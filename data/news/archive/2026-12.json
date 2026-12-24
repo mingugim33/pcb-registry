@@ -1,7 +1,133 @@
 {
  "month": "2026-12",
- "count": 16045,
+ "count": 16062,
  "items": [
+  {
+   "id": "b2e22ce1a77f",
+   "cat": "업무",
+   "tags": [],
+   "title": "'OLED 기술 중국 유출' LG디스플레이 전 직원 징역 8년",
+   "desc": "[지디넷코리아]LG디스플레이의 대형 유기발광다이오드(OLED) 기술을 중국 경쟁사에 유출한 혐의로 기소된 LG디스플레이 전직 직원 3명 형량이 2심에서 늘었다. 뉴스1 등에 따르면 서울고등법원 형사9-1부(고법판사…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 15:54",
+   "url": "https://zdnet.co.kr/view/?no=20261224154957"
+  },
+  {
+   "id": "9a4b47cf1615",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK디스커버리 - [기재정정]타법인주식및출자증권취득결정 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800527"
+  },
+  {
+   "id": "db5ee2454558",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)SBI인베스트먼트 - 주권매매거래정지 (주식의 병합, 분할 등 전자등록 변경, 말소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900576"
+  },
+  {
+   "id": "f0a3eebc5f23",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)모바일어플라이언스 - 주권매매거래정지기간변경 (주식의 병합, 분할 등 전자등록 변경, 말소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900546"
+  },
+  {
+   "id": "7ddfab163ddf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KCC건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900566"
+  },
+  {
+   "id": "05651bb4e7b7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KS인더스트리 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000394"
+  },
+  {
+   "id": "2ad653d71414",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "엔비디아 수출 통제 칩, 중국 기업들이 6,847억 원어치 구매 계약 - AI 매터스",
+   "desc": "엔비디아 수출 통제 칩, 중국 기업들이 6,847억 원어치 구매 계약 AI 매터스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 15:51",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pSXRMSExpaXRBWGdHREE0dVFZRE9XZ3hHcy1BT0xwTF8wOHBWc3dSTWlvbHp4QzdkSVpRcnlyb2hCNlNjdUtyVkhaSFdRSkxIQXlWVA?oc=5"
+  },
+  {
+   "id": "a01b35db70bc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)MSDI - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000374"
+  },
+  {
+   "id": "24dc837ed252",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에스케이플라즈마 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000441"
+  },
+  {
+   "id": "f2bc802cf25b",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '정교유착' 한학자 통일교 총재 2심서 징역 2년→2년4개월",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 15:47",
+   "url": "https://www.hankyung.com/article/2026122410547"
+  },
+  {
+   "id": "3f125d4b7894",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 15:42",
+   "url": "https://www.hankyung.com/article/2026122410406"
+  },
   {
    "id": "5efbbfeef19d",
    "cat": "사회",
@@ -59,6 +185,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 15:37",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900492"
+  },
+  {
+   "id": "4f7a089fc1eb",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 최고책임자 '기관장' 격상 가스안전공사, 가스안전 AI 성과 가시화",
+   "desc": "[지디넷코리아]지난 9월 AI 최고책임자(CAIO)를 디지털혁신처장에서 기관장으로 격상한 가스안전공사의 가스안전 AI 성과가 가시화하고 있다.한국가스안전공사(사장 박경국)는 최고 의사결정권자 중심의 AI 책임체계를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 15:37",
+   "url": "https://zdnet.co.kr/view/?no=20261224153758"
   },
   {
    "id": "bd94bc2fb90c",
@@ -199,6 +335,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261224152229"
   },
   {
+   "id": "6f2de5a109c3",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"알투스, 캔톤네트워크 공식 '서비스형 노드' 사업자 등재\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 15:21",
+   "url": "https://www.hankyung.com/article/2026122410076"
+  },
+  {
    "id": "518d90cac833",
    "cat": "사회",
    "tags": [],
@@ -207,6 +353,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-24 15:20",
    "url": "https://www.hankyung.com/article/202612240999i"
+  },
+  {
+   "id": "43c8cf0c711f",
+   "cat": "증권",
+   "tags": [],
+   "title": "타임폴리오, RFM 모의투자대회 시상식 개최…1위 수익률 18.92%",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 15:20",
+   "url": "https://www.hankyung.com/article/2026122409736"
   },
   {
    "id": "dc45a816d495",
@@ -794,6 +950,18 @@
    "src": "DART 공시",
    "date": "2026-12-24 14:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000172"
+  },
+  {
+   "id": "7589cc2a770d",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "'바보야, 문제는 희토류야'…트럼프, 시진핑 바라보며 전전긍긍 [지금이뉴스] - YTN",
+   "desc": "'바보야, 문제는 희토류야'…트럼프, 시진핑 바라보며 전전긍긍 [지금이뉴스] YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 14:20",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sY2VXVjBzaFdxM21ONHY5Vnl6OENDaEhqcGQtY01oWW5pa2hEa09IUWdhX1pIWEV6M1ZPWWt3QjB4djNieUhlNlhZazY1TGZrbktJaDVuV1pnZmd4dkVVRnFSV3JjS3g0Y2NNQ2FUOWM3ZWI2VEE?oc=5"
   },
   {
    "id": "01af3749e7c6",
@@ -2539,6 +2707,16 @@
    "url": "https://www.hankyung.com/article/202612240201i"
   },
   {
+   "id": "d139238fb377",
+   "cat": "국제",
+   "tags": [],
+   "title": "칩법안 시한 9일 앞 美中 휴전 연장…트럼프, 中에 '확전 없다' 신호 - 시애틀N",
+   "desc": "칩법안 시한 9일 앞 美中 휴전 연장…트럼프, 中에 '확전 없다' 신호 시애틀N",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:29",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WSldVS2FvWU5HTmkxVmdYM3N1UTNYREdDQlVxdEhOaldrNVN4aU10bVdDZkJZYVp5TjJzVXZzeHNyWnpQVXFxNTNSbw?oc=5"
+  },
+  {
    "id": "0982bc1211ad",
    "cat": "경제",
    "tags": [],
@@ -3292,6 +3470,19 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 09:38",
    "url": "https://zdnet.co.kr/view/?no=20261224093625"
+  },
+  {
+   "id": "b517b700aa4d",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "中, 희토류 수출통제 확대 검토…외국산 반도체 장비까지 거론 - 머니앤로",
+   "desc": "中, 희토류 수출통제 확대 검토…외국산 반도체 장비까지 거론 머니앤로",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:38",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UkJ3NXRWcTV3N0Rib0pUNWRUbmVMcTFsb1ZjU08xN1Z4RENtNFd1UkI5T3ZuWk1SU1RLbXNDZHQ0bUdsbkhfc0RQUkp5ekxicVpEWVI3eDMxUkR6ZmZWb0VPM3Y5cnQ2ai1RcQ?oc=5"
   },
   {
    "id": "63094fdd6199",
