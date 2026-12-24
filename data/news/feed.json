@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-24 14:00",
+ "updated": "2026-12-24 14:15",
  "count": 4000,
  "items": [
+  {
+   "id": "3b12023ba6bf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)YW - 유동성공급계약의체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900296"
+  },
+  {
+   "id": "f9b94920bbec",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)세보엠이씨 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900263"
+  },
+  {
+   "id": "eaf0a1ee9827",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)세보엠이씨 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900264"
+  },
+  {
+   "id": "fce2bf30efe9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)GS건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 14:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800267"
+  },
+  {
+   "id": "bf3fc6d931ce",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] \"지역균형발전 아닌 정치적 나눠 먹기\"…중앙회 이전 반대하는 노조원들",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 13:58",
+   "url": "https://www.hankyung.com/article/202612240651i"
+  },
   {
    "id": "72d978010681",
    "cat": "IT",
@@ -11,6 +69,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 13:53",
    "url": "https://zdnet.co.kr/view/?no=20261224112128"
+  },
+  {
+   "id": "e51e27d944ce",
+   "cat": "일반",
+   "tags": [],
+   "title": "트럼프 코인 사업서 발 뺀 UAE 왕족…美 민주당 조사 앞두고 지분 기부",
+   "desc": "아랍에미리트(UAE) 왕족이 도널드 트럼프 미국 대통령 일가의 가상자산 사업에서 손을 뗐다. 내년 미국 의회 주도권을 쥐게 될 민주당이 투자 경위를 조사하겠다고 예고한 가운데 나온 결정이다. 23일(현지시간) 월스트…",
+   "src": "전자신문",
+   "date": "2026-12-24 13:52",
+   "url": "https://www.etnews.com/20261224000151"
   },
   {
    "id": "4e752bcdb30c",
@@ -53,6 +121,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 13:40",
    "url": "https://zdnet.co.kr/view/?no=20261224134052"
+  },
+  {
+   "id": "221f0df02fd1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)메쎄이상 - 유동성공급계약의체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 13:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900241"
+  },
+  {
+   "id": "7a02aec9c967",
+   "cat": "일반",
+   "tags": [],
+   "title": "정점식 “대학생들 요구 수용 첫걸음은 대법원장 탄핵 철회…여야 합의로 철회하자”",
+   "desc": "정점식 국민의힘 원내대표는 24일 조희대 대법원장 탄핵소추에 반대하는 대학생들의 대규모 집회와 관련해 더불어민주당에 “여야 합의로 탄핵소추안을 철회하자”고 촉구했다. 정 원내대표는 이날 오전 국회에서 기자간담회를 열…",
+   "src": "전자신문",
+   "date": "2026-12-24 13:25",
+   "url": "https://www.etnews.com/20261224000143"
   },
   {
    "id": "65096a4860e2",
@@ -99,6 +189,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261216163649"
   },
   {
+   "id": "6f89a42bf9e6",
+   "cat": "경제",
+   "tags": [],
+   "title": "진료는 1분, 약국에 처방전 전달까지 1시간…비대면진료 첫날",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 13:08",
+   "url": "https://www.hankyung.com/article/202612240421i"
+  },
+  {
+   "id": "a81346f7df8f",
+   "cat": "업무",
+   "tags": [],
+   "title": "'비싸도 아이폰은 산다?'…블프에도 폰 안 팔리더니 '반전'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 13:08",
+   "url": "https://www.hankyung.com/article/202612240564g"
+  },
+  {
    "id": "52474452391e",
    "cat": "IT",
    "tags": [],
@@ -107,6 +217,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 13:06",
    "url": "https://zdnet.co.kr/view/?no=20261224130650"
+  },
+  {
+   "id": "26625d3d448e",
+   "cat": "경제",
+   "tags": [],
+   "title": "두 달 만에 30만명 몰렸다…10대까지 사로잡은 교통카드",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 13:05",
+   "url": "https://www.hankyung.com/article/202612240229i"
   },
   {
    "id": "714b89887029",
@@ -193,7 +313,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "“내가 고프로 살리겠다”…유튜버의 경영 참여 선언에 주가 56% 폭등",
+   "title": "\"내가 고프로 살리겠다\"…유튜버의 선언에 주가 56% 폭등",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-24 12:32",
@@ -390,7 +510,7 @@
    "id": "dde52732366f",
    "cat": "경제",
    "tags": [],
-   "title": "3조7000억으로 주식 무상지급…하루 만에 '100만' 몰렸다",
+   "title": "스페이스X 주식 공짜로 준다…'트럼프 계좌' 가입 열풍",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-24 11:49",
@@ -813,6 +933,16 @@
    "src": "전자신문",
    "date": "2026-12-24 11:10",
    "url": "https://www.etnews.com/20261224000072"
+  },
+  {
+   "id": "93178e5abfad",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국-중국, 무역 휴전 내년 7월 10일까지 6개월 연장 - 베이비타임즈",
+   "desc": "미국-중국, 무역 휴전 내년 7월 10일까지 6개월 연장 베이비타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 11:10",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SMXg1Q0lpSXVZRkp5em1qLTE0eW1lS2xVYm9YczZ4WlRYaWFJcElmVURPSHUtV3hqSjZjQWVDaDZMTGI4Sy0yV01seEpTUHliWjBCTGlDYW43WVp4alA3VGx4bkp1VE5wV3B5cDVn?oc=5"
   },
   {
    "id": "3f6e0c53c183",
@@ -1526,6 +1656,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 10:22",
    "url": "https://zdnet.co.kr/view/?no=20261223184614"
+  },
+  {
+   "id": "7296828c5612",
+   "cat": "업무",
+   "tags": [],
+   "title": "Samsung Electronics reportedly slashes its OLED orders from TCL CSOT, Samsung Display to supply most Galaxy A5 panels in 2027",
+   "desc": "In March 2026 we reported that Samsung Electronics ordered 15 million OLED panels from TCL CSOT , for its Galaxy A57 and…",
+   "src": "OLED-Info",
+   "date": "2026-12-24 10:21",
+   "url": "https://www.oled-info.com/samsung-electronics-reportedly-slashes-its-oled-orders-tcl-csot-samsung-display"
   },
   {
    "id": "8b04825fb359",
@@ -43509,144 +43649,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 09:49",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QMVBnSTJIQ1dQOGxHU3lXSFdKOENVandGcERRcWxBbGIxSkFScjZ0MTNxUllMYk5xZjdzWEcyM3RRbGp0ZXlneUNENkFlenpURHZoRTRn?oc=5"
-  },
-  {
-   "id": "31a0ed2a15e8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[한미정상회담] 트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나 - 연합뉴스",
-   "desc": "[한미정상회담] 트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 09:43",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qSUlZOWpBRElVLXNqM3hiZUxDbWF3dUtnWlBMNktETWFwMXBURWlnVy1YZGZsVjNZMUhoM21UN2dLRlROVEU5b1RqODZzajFfU05OODJXUldmaGfSAWBBVV95cUxQSExOek0tZlFZaHM4NXJIVWt6MTdBclcwc18yTmlmd2JjcWY0N1JSV0UzaTJuTnFoZGg0NkFzeHVXMGYxUmNyTFhOUWV3Q3IzQVhSWUp5TjFFVGpqdnhNWkU?oc=5"
-  },
-  {
-   "id": "57a3ebf1b4d9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나 - 매일경제 마켓",
-   "desc": "트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나 매일경제 마켓",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 09:43",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByYnE5MTFJSGFFWHhzM3FoSE5tZE5tZFo1UHlEa1hwc3RGbVhRNS10MmxPRFR4MkN1ZGVQT2lqdkhFQi1HZkR4X0tBY0IwNmU0dnc?oc=5"
-  },
-  {
-   "id": "3f46165e3b62",
-   "cat": "IT",
-   "tags": [],
-   "title": "KT나스미디어, 크리테오 올해의 퍼포먼스 파트너 수상",
-   "desc": "[지디넷코리아]KT그룹 디지털 마케팅 플랫폼 기업 KT나스미디어가 광고주 맞춤 상품 제안과 적극적인 영업 활동을 바탕으로 크리테오 우수 파트너로 이름을 올렸다.KT나스미디어는 크리테오 에이전시 어워즈 2026에서 올…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-19 09:34",
-   "url": "https://zdnet.co.kr/view/?no=20261218200441"
-  },
-  {
-   "id": "1f1070333c56",
-   "cat": "IT",
-   "tags": [],
-   "title": "애니플러스, K웹툰·웹소설 IP로 AI 애니메이션 제작",
-   "desc": "[지디넷코리아]애니플러스가 한국 주요 콘텐츠 기업, 애니메이션 제작사 15곳과 협력해 K콘텐츠 AI 애니메이션화와 글로벌 유통 확대에 나선다.애니플러스는 한국 주요 웹툰, 웹소설 지식재산권(IP) 기업, 애니메이션…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-19 09:34",
-   "url": "https://zdnet.co.kr/view/?no=20261218202250"
-  },
-  {
-   "id": "846bfdb2a9f7",
-   "cat": "IT",
-   "tags": [],
-   "title": "올해 OTT 웨이브 최다 시청 콘텐츠 '나혼자산다'",
-   "desc": "[지디넷코리아]예능 '나 혼자 산다'가 올해 OTT 웨이브 전체 콘텐츠 가운데 가장 많은 시청 시간을 기록한 것으로 나타났다.웨이브는 올해 1월1일부터 11월30일까지 이용자 시청 데이터를 바탕으로 장르별 인기 콘텐…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-19 09:33",
-   "url": "https://zdnet.co.kr/view/?no=20261218205348"
-  },
-  {
-   "id": "dc9920e97325",
-   "cat": "업무",
-   "tags": [],
-   "title": "'반도체특별시' 전남광주 공간전략 짠다…산단·주거·교통·교육 잇는다",
-   "desc": "전남광주통합특별시는 오는 23일 오후 1시30분 광주청사 2층 무등홀에서 '반도체 도시, 전남광주통합특별시의 재편'을 주제로 '전남광주통합특별시 도시·건축 학회 공동포럼&시의회 정책토론회'를 개최한다. 이번 포럼은…",
-   "src": "전자신문",
-   "date": "2026-12-19 09:30",
-   "url": "https://www.etnews.com/20261218000125"
-  },
-  {
-   "id": "9915131d23b3",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"저력 믿는다\" 53만전자 기다리는 개미들…내년 역대급 전망 [강경주의 테크X]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-19 09:30",
-   "url": "https://www.hankyung.com/article/2026121885806"
-  },
-  {
-   "id": "3097d0f362c7",
-   "cat": "IT",
-   "tags": [],
-   "title": "네안데르탈인의 미스터리…그들은 왜 동족의 살점을 발라냈을까",
-   "desc": "[지디넷코리아]고고학자들이 약 5만 7000년 전 네안데르탈인 사회에서 벌어진 미스터리한 행위의 단서를 발견했다. 죽은 동족의 뼈에서 살점을 발라낸 흔적이 단순한 식인 행위가 아닌 특별한 의식과 관련됐을 가능성이 제…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-19 09:28",
-   "url": "https://zdnet.co.kr/view/?no=20261219071537"
-  },
-  {
-   "id": "0adcad8634d0",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 IEEPA 관세 환급, 중소 수입업체까지 길 열렸다 - 재경일보",
-   "desc": "미국 IEEPA 관세 환급, 중소 수입업체까지 길 열렸다 재경일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 09:16",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CYVZNbm5FTERKXzF3R3JvMWpJVGRpVFI1R09DZkFFQV8xdzhDZDBtTmw0R2hCYU1DaHNOOGhtSWh1QnBhMUJKU2pzSQ?oc=5"
-  },
-  {
-   "id": "f3e92818887b",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"우리도 목소리 내자\"…연세대도 '대법원장 탄핵규탄' 학생총회",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-19 09:03",
-   "url": "https://www.hankyung.com/article/2026121900137"
-  },
-  {
-   "id": "706561349bf6",
-   "cat": "IT",
-   "tags": [],
-   "title": "하늘에서 나무 베고 나른다…‘벌목 전기 드론’ 등장",
-   "desc": "[지디넷코리아]나무 솎아내기는 숲을 건강하게 유지하기 위한 중요한 산림 관리 작업이다. 일부 나무를 제거하면 남은 나무들이 더 많은 햇빛과 물을 확보해 건강하게 자랄 수 있기 때문이다.전통적으로 나무 솎아내기 작업에…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-19 09:03",
-   "url": "https://zdnet.co.kr/view/?no=20261218171901"
-  },
-  {
-   "id": "3a14a780904d",
-   "cat": "일반",
-   "tags": [],
-   "title": "카드사가 먼저 뛰어든 생체결제, 핀테크가 꽃피웠다",
-   "desc": "카드업계가 상용화에 어려움을 겪었던 생체인식 결제가 핀테크 기업을 중심으로 빠르게 확산하고 있다. 토스의 얼굴결제 가입자가 1000만명을 넘어선 가운데 네이버페이도 얼굴과 손바닥을 활용한 결제 서비스를 확대하고 있다…",
-   "src": "전자신문",
-   "date": "2026-12-19 09:00",
-   "url": "https://www.etnews.com/20261218000341"
-  },
-  {
-   "id": "27bd6476ce54",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美정부, 중소 수입업체에도 '트럼프 불법관세' 환급 합의 - 연합뉴스",
-   "desc": "美정부, 중소 수입업체에도 '트럼프 불법관세' 환급 합의 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5meXU2ODZlcnM2OWlVa0ZXaXdhbkNJODVJSHBtSnpBR3IyT0Y4RDQzRElzNXE4WkpPVGtyMmYxUXE4Q0tJX25xYWRTMzNvNXpmYXFzMXlRMTdUMmfSAWBBVV95cUxQSWtDTEc0VXp6WXdtX2RZQVdBSFBQaXdoVHZqSEJDR0pEczFGUXMzR3JGNGxSMmtJM240R1p0ekQySTVYUlV5RXBRenRWekRJWi1hTGljVWlwUk5lOHNmWk4?oc=5"
   }
  ]
 }
