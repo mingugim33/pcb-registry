@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-24 19:00",
+ "updated": "2026-12-24 19:10",
  "count": 4000,
  "items": [
+  {
+   "id": "eb3b47ea0e26",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG Display details how it halves the number of driver ICs in its 4K 165Hz OLED TV panels",
+   "desc": "Last year we reported that LG Display planned to halve the number of display driver ICs in its OLED TV panels from 2026,…",
+   "src": "OLED-Info",
+   "date": "2026-12-24 19:02",
+   "url": "https://www.oled-info.com/lg-display-details-how-it-halves-number-driver-ics-its-4k-165hz-oled-tv-panels"
+  },
+  {
+   "id": "ccc7cdeeea8b",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"불공정해서 퇴정한다\"…김세의 측 변호인, 법정 박차고 나가",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 19:02",
+   "url": "https://www.hankyung.com/article/2026122415057"
+  },
+  {
+   "id": "d78d93998751",
+   "cat": "연예",
+   "tags": [],
+   "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 19:00",
+   "url": "https://www.hankyung.com/article/2026122414967"
+  },
   {
    "id": "6d5e4186b393",
    "cat": "IT",
@@ -23,6 +53,46 @@
    "url": "https://zdnet.co.kr/view/?no=20261224185419"
   },
   {
+   "id": "8b62fed26b28",
+   "cat": "업무",
+   "tags": [],
+   "title": "미국, 중국과 무역 휴전 6개월 연장 합의…반도체주 상승 - 매일신문",
+   "desc": "미국, 중국과 무역 휴전 6개월 연장 합의…반도체주 상승 매일신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 18:54",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PN3pqR2x2VkhtaHJkYlltTGJyQk9nWXd0b2VvU0hfbTIwMExLU1V1N1BzNVRXaTk4U1M1QVRHeGJBckNFNXBuU0ZqRmFONjVWeFFaTmVxcmE2THd3azJPMEpn?oc=5"
+  },
+  {
+   "id": "b7d954ef945e",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"노무현 따라가길\"…도 넘은 발언 성대 학생, 신상 털리자 \"법적 대응\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 18:52",
+   "url": "https://www.hankyung.com/article/2026122412687"
+  },
+  {
+   "id": "99fd9ee2a644",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 투모로우바이투게더, '블랙 슈트 입고 멋짐 과시' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 18:46",
+   "url": "https://www.hankyung.com/article/202612241498H"
+  },
+  {
+   "id": "079449d8b24b",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] NCT127, '시즈니 미소짓게 만드는 멋짐' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 18:44",
+   "url": "https://www.hankyung.com/article/202612241497H"
+  },
+  {
    "id": "3f9b6c72381b",
    "cat": "IT",
    "tags": [],
@@ -31,6 +101,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 18:43",
    "url": "https://zdnet.co.kr/view/?no=20261224184337"
+  },
+  {
+   "id": "eaac5a8e1f60",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 트와이스 나연, '러블리한 매력에 심쿵' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 18:42",
+   "url": "https://www.hankyung.com/article/202612241460H"
+  },
+  {
+   "id": "7a2d7f90524c",
+   "cat": "사회",
+   "tags": [],
+   "title": "故 조석래 효성 명예회장 살해 의혹…경찰, 서울대병원 압수수색",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 18:38",
+   "url": "https://www.hankyung.com/article/2026122414667"
+  },
+  {
+   "id": "6299013137e3",
+   "cat": "사회",
+   "tags": [],
+   "title": "'남원 기부천사' 아흔에도 폐지 팔아 150만원 기부…12년째 선행",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 18:30",
+   "url": "https://www.hankyung.com/article/2026122414717"
   },
   {
    "id": "8509c9eed406",
@@ -63,6 +163,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 18:17",
    "url": "https://zdnet.co.kr/view/?no=20261224181232"
+  },
+  {
+   "id": "87e67bbf83bb",
+   "cat": "IT",
+   "tags": [],
+   "title": "[단독] 카카오 손뗄때…네이버, 헬스케어 공격 앞으로",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-24 18:15",
+   "url": "https://www.hankyung.com/article/2026122414271"
   },
   {
    "id": "80557d6056d3",
@@ -105,6 +215,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 18:13",
    "url": "https://www.hankyung.com/article/2026122414261"
+  },
+  {
+   "id": "7e58d0baf47a",
+   "cat": "사회",
+   "tags": [],
+   "title": "'SKY' 붙고도 안 간다…수시 합격자 2540명 등록 포기, 6년 만에 최다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 18:13",
+   "url": "https://www.hankyung.com/article/2026122414407"
   },
   {
    "id": "f7653e87bcef",
@@ -161,6 +281,16 @@
    "url": "https://www.hankyung.com/article/2026122414251"
   },
   {
+   "id": "8aaae79c587a",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 연준-안유진-성찬, '완벽한 조합의 3MC' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 18:10",
+   "url": "https://www.hankyung.com/article/202612241458H"
+  },
+  {
    "id": "eee78dc8635e",
    "cat": "공시",
    "tags": [
@@ -171,6 +301,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 18:09",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800942"
+  },
+  {
+   "id": "b96c1037304b",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 동방신기 유노윤호, '팬들 설레게 만드는 멋짐' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-24 18:08",
+   "url": "https://www.hankyung.com/article/202612241453H"
   },
   {
    "id": "69750a7952b2",
@@ -613,7 +753,7 @@
    "id": "3de3f303ee29",
    "cat": "사회",
    "tags": [],
-   "title": "\"SKY 대신 지방의대 갈래요\"…수시 등록 포기 2500명 넘어",
+   "title": "SKY 합격하고도 \"안 갈래요\"…2500명 어디 갔나 봤더니",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-24 17:46",
@@ -706,6 +846,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 17:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900860"
+  },
+  {
+   "id": "932528d7ed5c",
+   "cat": "국제",
+   "tags": [],
+   "title": "中, 연례보고서 통해 美 WTO 규정 위반 지적…\"다자무역 파괴자\" - 뉴시스",
+   "desc": "中, 연례보고서 통해 美 WTO 규정 위반 지적…\"다자무역 파괴자\" 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 17:41",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBONlJnWmNBT1NjOU1rRVNWdnZvMjNfVDFTNEdlT01tandYODJvS2toajhBZDR3SUI5bko1NTcybThMUGdNUjF0dG5PVHN2RUVPQUxyVjd5MkhlWW9Xdi02R1RFM1V2ejNqSll2cDE1alUxN2FOY1lIR9IBeEFVX3lxTFBONlJnWmNBT1NjOU1rRVNWdnZvMjNfVDFTNEdlT01tandYODJvS2toajhBZDR3SUI5bko1NTcybThMUGdNUjF0dG5PVHN2RUVPQUxyVjd5MkhlWW9Xdi02R1RFM1V2ejNqSll2cDE1alUxN2FOY1lIRw?oc=5"
   },
   {
    "id": "fb508f21811c",
@@ -1330,6 +1480,18 @@
    "src": "DART 공시",
    "date": "2026-12-24 17:04",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900715"
+  },
+  {
+   "id": "df730098b93d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "무역휴전 연장에도 반도체 갈등 격화…中 “美 수출통제 시행 땐 단호히 반격” - 중앙이코노미뉴스",
+   "desc": "무역휴전 연장에도 반도체 갈등 격화…中 “美 수출통제 시행 땐 단호히 반격” 중앙이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 17:02",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tQl9RQzJKbTNsS0tMOEpTM1pVMmc0dDBDaV9rUmh2SmI4eDdFOVRXUHZ0YkxnVzBvWUVwMlJZd0prZ21UQ0haaGZyNHE2UVJPLWREUGJLMUJndUtORXB3ZTVLb1QzYVJhbFU1TEM3WjVhUQ?oc=5"
   },
   {
    "id": "be28e624e059",
@@ -2007,6 +2169,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 16:25",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000524"
+  },
+  {
+   "id": "2e55adcbf6f0",
+   "cat": "일반",
+   "tags": [],
+   "title": "딜리버드코리아, 내년 역직구 시장 'AI 쇼핑·판매처 다변화' 주목",
+   "desc": "내년 역직구 시장에서 인공지능(AI)을 활용한 쇼핑이 확산하고 한국 상품의 해외 판매 시장이 다변화할 것이라는 전망이 나왔다. 딜리버드코리아는 국내외 통계와 자사 거래 데이터를 분석해 2027년 역직구 시장 핵심 키…",
+   "src": "전자신문",
+   "date": "2026-12-24 16:23",
+   "url": "https://www.etnews.com/20261224000187"
   },
   {
    "id": "052777924b6a",
@@ -43564,184 +43736,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-20 18:10",
    "url": "https://www.hankyung.com/article/2026122012151"
-  },
-  {
-   "id": "6ec04c9e99cd",
-   "cat": "증권",
-   "tags": [],
-   "title": "지분 60% 있어도 의결권 3%…'합산 3%룰'에 대주주 비상",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-20 18:08",
-   "url": "https://www.hankyung.com/article/2026122012851"
-  },
-  {
-   "id": "8cd7e939f5b2",
-   "cat": "증권",
-   "tags": [],
-   "title": "대주주 지분 많아도 의결권 3%…행동주의 펀드, 감사위원 정조준",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-20 18:07",
-   "url": "https://www.hankyung.com/article/2026122013021"
-  },
-  {
-   "id": "c42263fd1807",
-   "cat": "국제",
-   "tags": [],
-   "title": "[속보] \"美상원, 국방수권법안 처리 제동\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-20 18:06",
-   "url": "https://www.hankyung.com/article/2026122013317"
-  },
-  {
-   "id": "11d60e296c51",
-   "cat": "증권",
-   "tags": [],
-   "title": "환율·채권, 원·달러 환율 1350원 찍고 숨고르기",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-20 18:03",
-   "url": "https://www.hankyung.com/article/2026122012121"
-  },
-  {
-   "id": "c2788175bc29",
-   "cat": "증권",
-   "tags": [],
-   "title": "뉴욕·상하이 증시, 산타랠리 기대하는 뉴욕증시",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-20 18:02",
-   "url": "https://www.hankyung.com/article/2026122012131"
-  },
-  {
-   "id": "5c1ce9cef1b8",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "AI 광통신 ETF 강세…반도체·CPU도 '들썩'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-20 18:01",
-   "url": "https://www.hankyung.com/article/2026122012171"
-  },
-  {
-   "id": "01b33b6c923f",
-   "cat": "사회",
-   "tags": [],
-   "title": "전국 대학가 '부글부글'…부산까지 번진 '조희대 탄핵' 규탄",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-20 18:00",
-   "url": "https://www.hankyung.com/article/2026122012447"
-  },
-  {
-   "id": "a85d969f60c7",
-   "cat": "IT",
-   "tags": [],
-   "title": "'약값 10억' 부담 확 낮춘다…'생체 내 CAR-T' 개발 열풍",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-20 17:59",
-   "url": "https://www.hankyung.com/article/2026122012581"
-  },
-  {
-   "id": "aec619ef5b0e",
-   "cat": "경제",
-   "tags": [],
-   "title": "HBM 미세결함 잡는 '테라헤르츠'가 뜬다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-20 17:59",
-   "url": "https://www.hankyung.com/article/2026122012561"
-  },
-  {
-   "id": "a16b1edb2a51",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"AI로 신약 개발 기간 단축…글로벌사도 임상 대행 의뢰\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-20 17:58",
-   "url": "https://www.hankyung.com/article/2026122012571"
-  },
-  {
-   "id": "dcc3b187e633",
-   "cat": "경제",
-   "tags": [],
-   "title": "K뷰티 열풍에…ODM社 몸값도 '껑충'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-20 17:58",
-   "url": "https://www.hankyung.com/article/2026122012591"
-  },
-  {
-   "id": "7bb156fc85c7",
-   "cat": "업무",
-   "tags": [],
-   "title": "[단독] 메타도 인정한 가전 칩 경쟁력…LG, '맞춤형 반도체' 새 먹거리로",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-20 17:51",
-   "url": "https://www.hankyung.com/article/2026122013211"
-  },
-  {
-   "id": "90a7014ba0ff",
-   "cat": "경제",
-   "tags": [],
-   "title": "[단독] LG, 인스타그램 전용칩 개발",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-20 17:50",
-   "url": "https://www.hankyung.com/article/2026122012861"
-  },
-  {
-   "id": "a4c009f1ab9d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "캐나다 자동차 산업은 미국이 부과하는 50% 관세의 위험에 직면해 있습니다. - Vietnam.vn",
-   "desc": "캐나다 자동차 산업은 미국이 부과하는 50% 관세의 위험에 직면해 있습니다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-20 17:49",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hUWxBTVBxZFVCTGdjUzhsUVNDTUpobVlfbWlHczNORUxLcWlLRThENWlsYUhtd2g3V3NlTXdrNUI4SVdqOGx4QTVuLUM5WkZxdDg0VjBRUTh3NDlSTXRiTWZ5d3NHRnprUU50djFibU1IVkpPeXBabWpaeVdDdw?oc=5"
-  },
-  {
-   "id": "af480da09460",
-   "cat": "국제",
-   "tags": [],
-   "title": "트럼프 \"무역적자 해결하라\" 으름장…삼전닉스 투자 압박 세질 듯",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-20 17:48",
-   "url": "https://www.hankyung.com/article/2026122013081"
-  },
-  {
-   "id": "00ab13ac60f8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 한·미·EU산 합성 고무 관세 5년 더…韓 세율 12.5~24.5% - 서울경제",
-   "desc": "中, 한·미·EU산 합성 고무 관세 5년 더…韓 세율 12.5~24.5% 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-20 17:46",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0teEZmR1BiUTY0bjV6b2otZlZPQlZNcWx5ZmRNNm5rbHVFZ0RKcF81MldmaTYxUkhOQS1vaGFValdTWnc0QjBDaFNmejVQYUVKblHSAVNBVV95cUxQb2RGYkJYVUtIMjM4ZUx2eVdKLXFsWnJvVzdrOHVQTVNYek9nMG1PSkRRLXd5VzZuazBmTTh2aFRYVlV4R05rbUhLWms4TjVRTEdrSQ?oc=5"
-  },
-  {
-   "id": "6ea00022182e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 한·미·EU산 합성 고무 관세 5년 더…韓 세율 12.5~24.5% - 서울경제",
-   "desc": "中, 한·미·EU산 합성 고무 관세 5년 더…韓 세율 12.5~24.5% 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-20 17:46",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvZEZiQlhVS0gyMzhlTHZ5V0otcWxacm9XN2s4dVBNU1h6T2cwbU9KRFEtd3lXNm5rMGZNOHZoVFhWVXhHTmttSEtaazhONVFMR2tJ0gFTQVVfeXFMUG9kRmJCWFVLSDIzOGVMdnlXSi1xbFpyb1c3azh1UE1TWHpPZzBtT0pEUS13eVc2bmswZk04dmhUWFZVeEdOa21IS1prOE41UUxHa0k?oc=5"
   }
  ]
 }
