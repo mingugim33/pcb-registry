@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-24 12:45",
+ "updated": "2026-12-24 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "10d28150c889",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "KTR, 전기산업진흥회와 전기산업 품질 경쟁력 강화 협약",
+   "desc": "[지디넷코리아]KTR(한국화학융합시험연구원·원장 이승렬)은 한국전기산업진흥회와 손잡고 전기산업 관련 기업 시험인증과 해외진출 지원에 나선다.KTR은 협약에 따라 ▲관련 제품 시험·검사·인증·기술상담 ▲국내외 인증 획…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 12:58",
+   "url": "https://zdnet.co.kr/view/?no=20261224125852"
+  },
+  {
+   "id": "5e93701f779a",
+   "cat": "업무",
+   "tags": [],
+   "title": "K콘텐츠 다음은 K플랫폼…미디어 규제도 새판 짠다",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 12:58",
+   "url": "https://zdnet.co.kr/view/?no=20261218210310"
+  },
+  {
+   "id": "dc39468b7c07",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
+   "desc": "삼성전기가 개발한 반도체용 유리기판이 미국 브로드컴의 초기 신뢰성 평가를 통과한 것으로 24일 확인됐다.실제 인공지능(AI) 반도체 칩과 수동부품을 실장한 패키지 완제품 상태에서 성능과 전기적 특성, 내구성 등을 검…",
+   "src": "디일렉",
+   "date": "2026-12-24 12:50",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67378"
+  },
   {
    "id": "211206172d2d",
    "cat": "업무",
@@ -14,6 +48,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 12:35",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aTm01YXNrRjliSXpFMFA5dkh0bUhSSkpsRXpFM3YwampPQ1FoRlc3ZTRFRlBHNm5Md1ZKR001Zzh1enVJakdDWEZQM0JoQzI1M3RSa1F1c3RmWlF1MUw3Tw?oc=5"
+  },
+  {
+   "id": "dead2d995f54",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "“내가 고프로 살리겠다”…유튜버의 경영 참여 선언에 주가 56% 폭등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 12:32",
+   "url": "https://www.hankyung.com/article/202612240523i"
   },
   {
    "id": "da43b435f84b",
@@ -1134,6 +1180,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 10:32",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41aXQ4bjVGaEJZZ3NTeFpaeUMzUzY0Z283WkZrLU9hbkNKQzNnYlpXS2lUU1VORVpMSG9tN29kanFpMFVxMHZrajdWT2F5YUppQzM1S1dVOGtfNkhBQ0FB?oc=5"
+  },
+  {
+   "id": "3ba569db4437",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "미·중, 관세전쟁 6개월 더 미뤘다⋯반도체·희토류는 여전히 뇌관 - 포커스온경제",
+   "desc": "미·중, 관세전쟁 6개월 더 미뤘다⋯반도체·희토류는 여전히 뇌관 포커스온경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:32",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aM21scjFaazNYTEtBTGo3MnJ6aXBVLUZiMi03WmdkS3E1NVc4bWZiamtmQ1pEZF8xTlBndlkxX0hCc1hwX2hwelc2bjU0OTZBZktrZGNITWpJSTdnYjlyeA?oc=5"
   },
   {
    "id": "916a40d33a2e",
@@ -3216,6 +3275,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 07:52",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02YzFCQWZyTUFJRk40N1k1cHFxS29XaGRoUmFESVY3OHRDamlxTzVTUEg5V1NIb1FxMW1ZNnZjZ0FPdmhReGlkT0lmOW9wdDFxcXNEZnhadnlNZmFYSjhtNnl1V3ZBbnM?oc=5"
+  },
+  {
+   "id": "f5afaa10c12f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법, 대규모 무역전쟁 촉발할 것\" - 연합뉴스",
+   "desc": "트럼프 \"대중 반도체 수출통제법, 대규모 무역전쟁 촉발할 것\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 07:52",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HUnEzVzdKYlFZWFNvTUdOS0oyNGVsX1ZSTVhEUGtuSzdYckJ3Q1RPWlIwWENrQ1FRSHZnM2MyNDRoVndGODVEdzI5RFhJbE5TN3c0cExFRnRwdTd1WThJTtIBYEFVX3lxTE1HUnEzVzdKYlFZWFNvTUdOS0oyNGVsX1ZSTVhEUGtuSzdYckJ3Q1RPWlIwWENrQ1FRSHZnM2MyNDRoVndGODVEdzI5RFhJbE5TN3c0cExFRnRwdTd1WThJTg?oc=5"
   },
   {
    "id": "e47cbc433cd9",
@@ -43572,71 +43643,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-19 08:05",
    "url": "https://www.hankyung.com/article/2026121999507"
-  },
-  {
-   "id": "ab058befaa4f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국차, 해외 공장 인수전 확산…관세 피해 현지생산 가속 - 글로벌이코노믹",
-   "desc": "중국차, 해외 공장 인수전 확산…관세 피해 현지생산 가속 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 08:03",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDR5MHhjQTE1MEZuamRSYWNWbnRsWXY4djF4ZGlBTjIzOXNvc09KTFpBSFJlMU9BZzhzOW56aUctN3YyNlVpdHUxT0xNeFA2dFI3MHQxQTJNRkFMaXotS21qRkprNGwwMzNXQ2RLUUNNX0RjRF9OeXpETVRPVE9YT0ln?oc=5"
-  },
-  {
-   "id": "57e37e9d06e1",
-   "cat": "경제",
-   "tags": [],
-   "title": "자동 거래는 규제 제외... 디파이 어디까지 허용되나[디지털자산법 대해부·끝]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-19 08:00",
-   "url": "https://www.hankyung.com/article/202612164232i"
-  },
-  {
-   "id": "6fd671238def",
-   "cat": "증권",
-   "tags": [],
-   "title": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-19 08:00",
-   "url": "https://www.hankyung.com/article/202612189145i"
-  },
-  {
-   "id": "21777ccd3913",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-19 07:45",
-   "url": "https://www.hankyung.com/article/202612176918i"
-  },
-  {
-   "id": "6c54e34beb08",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "마이크론, 호실적에도 주가 6.2% 급락…중국 반도체 수요·수출 규제 우려 부각 - 제민일보",
-   "desc": "마이크론, 호실적에도 주가 6.2% 급락…중국 반도체 수요·수출 규제 우려 부각 제민일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 07:23",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWSXl5cjd3Z3dMZW10bXJuOS14d0w5NFpsSjJKeDFDZ0J4TVRQUDl3MktzcllJTEtjUkFPTWJmVzkxNTk5SHJFS1lHbUQ3cDFjbzVnME05YmJ0dDkxeE9EeGprSXctdw?oc=5"
-  },
-  {
-   "id": "1c90b7402107",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"이 동네 곧 뜹니다\"…남들보다 먼저 움직인 '핫플 감별사'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-19 07:00",
-   "url": "https://www.hankyung.com/article/2026121894491"
   }
  ]
 }
