@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-24 14:45",
+ "updated": "2026-12-24 15:01",
  "count": 4000,
  "items": [
+  {
+   "id": "77306f33a3f2",
+   "cat": "업무",
+   "tags": [],
+   "title": "공장 PC·OT에 비밀번호 없앤다…애경 계열사 지문 인증 실증",
+   "desc": "애경그룹 IT 계열사 AK아이에스와 제조 계열사 애경스페셜티가 비밀번호 대신 지문 보안키로 정보시스템에 접속하는 실증사업을 마치고 일부 시스템에 도입했다. 비밀번호 탈취에 따른 계정 도용을 방지하는 보안 방식이다.…",
+   "src": "디일렉",
+   "date": "2026-12-24 14:58",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67381"
+  },
   {
    "id": "2fbae144c163",
    "cat": "공시",
@@ -39,6 +49,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800328"
   },
   {
+   "id": "727f851da497",
+   "cat": "IT",
+   "tags": [],
+   "title": "[이기자의 게임픽] 네오위즈, 공연·전시·축제로 팬덤 접점 넓혀...화면 밖으로 나온 게임",
+   "desc": "[지디넷코리아]좋아하는 게임 음악을 들으러 공연장을 찾고, 화면 속 캐릭터를 보러 전시장으로 향하는 이들이 늘고 있다. 혼자 즐기던 곡을 다른 팬들과 현장에서 함께 듣고, 익숙한 캐릭터를 현실에서 마주하는 경험은 게…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 14:44",
+   "url": "https://zdnet.co.kr/view/?no=20261224144451"
+  },
+  {
    "id": "5d7f3f31a23e",
    "cat": "공시",
    "tags": [
@@ -49,6 +69,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 14:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800310"
+  },
+  {
+   "id": "99dd9db9ea74",
+   "cat": "IT",
+   "tags": [],
+   "title": "산단공, 새해 R&D 지원 ‘제조 AX, 5극 3특’에 방점",
+   "desc": "[지디넷코리아]한국산업단지공단(이사장 김대자)은 새해 연구개발(R&D) 지원 방향을 ‘제조 AI 전환(M.AX)’과 ‘5극 3특 국가균형성장’에 맞춰 집행한다고 밝혔다.산업단지 입주기업의 96.2%가 근로자 50인…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 14:33",
+   "url": "https://zdnet.co.kr/view/?no=20261224143303"
   },
   {
    "id": "86d9ad479a34",
@@ -43618,40 +43648,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-19 11:19",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0Vnc5NG0wdURIekpVTU5fVW5CWkdhVXhrZ0dFbFNBSGRJQXZzWnk2REZFT2hjZUwtOWMta2tHQW9qMkZNcDZWMmFlWGwxaUFkcjU4QWZqRThhQ1BYVm5tTTFhMGMwams?oc=5"
-  },
-  {
-   "id": "27799ea40df4",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "박정성 통상본부장 방미…디지털 규제·자동차 비관세 장벽 논의",
-   "desc": "박정성 산업통상부 통상교섭본부장이 미국을 방문해 온라인 플랫폼 규제 등 한미 간 비관세 장벽 관련 합의 이행 방안을 논의한다. 미국이 한국의 디지털 규제와 자동차 부품 원산지 문제를 잇달아 제기하면서 추가 관세 부과…",
-   "src": "전자신문",
-   "date": "2026-12-19 11:14",
-   "url": "https://www.etnews.com/20261219000021"
-  },
-  {
-   "id": "5d36b2076a69",
-   "cat": "증권",
-   "tags": [],
-   "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-19 11:13",
-   "url": "https://www.hankyung.com/article/202612190129i"
-  },
-  {
-   "id": "3a4f4af04fc3",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 韓 무역흑자에 '불공정'…관세·대미투자 압박 커지나 - 서울경제TV",
-   "desc": "트럼프, 韓 무역흑자에 '불공정'…관세·대미투자 압박 커지나 서울경제TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-19 11:12",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqTUZzdW1TMmJ0bGFhRUNkSTFDZ0N1ZDFDRnMyaERrbGd1Q2sxLTFtZTg2NEdCSTJBNUtieFcyNkw1THNtdldoQkFnbXVzcXNIeFFWT0RqSkpEY1luQkNkel90Ynk?oc=5"
   }
  ]
 }
