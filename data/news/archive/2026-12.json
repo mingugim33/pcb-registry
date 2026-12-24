@@ -1,7 +1,123 @@
 {
  "month": "2026-12",
- "count": 16009,
+ "count": 16022,
  "items": [
+  {
+   "id": "ce38a4f5ab30",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)크래프톤 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800488"
+  },
+  {
+   "id": "a0b46d2511c0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)종근당홀딩스 - [기재정정]신규시설투자등 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800470"
+  },
+  {
+   "id": "8730fe778201",
+   "cat": "IT",
+   "tags": [],
+   "title": "국가과학기술자에 대학교수 13명+삼성맨 3명+생명연 1명",
+   "desc": "[지디넷코리아]대한민국 과학기술을 끌어갈 국가 핵심자산으로 산·학·연에서 17명이 처음 선정됐다. 민간 분야에서는 유일하게 삼성맨이 3명 포함됐다.과학기술정보통신부는 대한민국 과학기술을 대표하고 세계적 연구·기술혁신…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 15:22",
+   "url": "https://zdnet.co.kr/view/?no=20261224152229"
+  },
+  {
+   "id": "dc45a816d495",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)경보제약 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800457"
+  },
+  {
+   "id": "840fb8bab1ac",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SGC에너지 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800456"
+  },
+  {
+   "id": "8c612b9a9b3e",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "美中, 무역 휴전 6개월 연장… 반도체·희토류 갈등은 '아슬아슬' - 한국일보",
+   "desc": "美中, 무역 휴전 6개월 연장… 반도체·희토류 갈등은 '아슬아슬' 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 15:16",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZHZ3NzczRjNxbzdmUHR5cnpFc2t2S2hyT3p6Z25kdk9hNGxmdEdicEhyMjBrbUZpRHZ3S2F0bFEtTXlHQzF3VHJjODNhaUwzd0pGRzRlM19WdHJ4RDhCVDZPdHdRblZZXzd1T0dB0gFzQVVfeXFMTnd5RllCZjAtZlB1RGZIZDU3STRGWExYNW9WRlJYWWpod0h4eEFRLURiU0pCRkJVbzJJOXhweUEyQ241NmM4TjFmMVJKYVZGcjRkSFN5QXJCVVRMZUJmY3p4a3paZnYtS2lVNFVaeEYtNG96cw?oc=5"
+  },
+  {
+   "id": "6a2590dd5d24",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SGC에너지 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800453"
+  },
+  {
+   "id": "16dca439db1f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DKME - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800412"
+  },
+  {
+   "id": "83de3964b0ee",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)넥사다이내믹스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 15:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900407"
+  },
+  {
+   "id": "b52775008bdb",
+   "cat": "국제",
+   "tags": [],
+   "title": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길” - 이데일리",
+   "desc": "미·중 긴장 속 중국도 무역휴전 연장 발표 “공감대 잘 유지하길” 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 15:14",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3BXTXc3VTBrWWtWUXNTSmFpT3ZoOXJSWXpudmt0LTFzSFliM1oyS3hoZjNUZ2h0Y2pBX2dLbTlPa2Y2UG1ueXNCakpIX0Y4Y041LWZ3S096M2xUX2FmbXVOLUQ3X0ZrYjVRdEhSUGx4UEMwb0pKVTN5RWRMcHRsVg?oc=5"
+  },
   {
    "id": "07d73f1ce7a4",
    "cat": "공시",
@@ -15,6 +131,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900397"
   },
   {
+   "id": "db5c3f795db0",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"삼성디스플레이, 4년 연속 차량 OLED 1위\"",
+   "desc": "[지디넷코리아]삼성디스플레이가 4년 연속 차량 유기발광다이오드(OLED) 매출 1위를 지킬 것이란 전망이 나왔다. 삼성디스플레이는 2023년부터 차량 OLED 매출 1위를 기록 중이다.시장조사업체 옴디아가 이달 중순…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 15:10",
+   "url": "https://zdnet.co.kr/view/?no=20261224144054"
+  },
+  {
    "id": "1b9c7d362b4a",
    "cat": "업무",
    "tags": [
@@ -25,6 +151,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 15:09",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQSEYwV2d0OEgtOFE1bUJyT1FQSms3aDdWdk5vd3VySWZ0Mi0zWkFzTVMzSjZCNGlhWG8zR2ZqZUx6OXZWZWdIMmJHMUdjVjNSQ193MW1WTWVJNmJMTm1F?oc=5"
+  },
+  {
+   "id": "18d6546ffbd0",
+   "cat": "IT",
+   "tags": [],
+   "title": "터틀날리지, 안현희 전 SC은행 리스크 관리 총괄 영입…중기 AX 공략",
+   "desc": "[지디넷코리아]터틀날리지가 글로벌 금융권에서 17년간 기업 수익모델과 사업 건전성을 평가해 온 전문가를 영입해 중견·중소기업 대상 인공지능 전환(AX) 컨설팅 사업을 강화한다.터틀날리지는 경영 전략·브랜딩·인공지능(…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 15:03",
+   "url": "https://zdnet.co.kr/view/?no=20261224150236"
   },
   {
    "id": "70a272ee0ac5",
@@ -101,6 +237,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 14:55",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900411"
+  },
+  {
+   "id": "96a117d29811",
+   "cat": "업무",
+   "tags": [],
+   "title": "美 규제에 中 견제까지…엔비디아, 중국 AI 반도체 시장 잃을 위기 - 뉴시스",
+   "desc": "美 규제에 中 견제까지…엔비디아, 중국 AI 반도체 시장 잃을 위기 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 14:55",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yT3pQdXQtZTNLV3I5WEhCUnJnTDJvalVRTXhtQVRDbmV5REZVNnFfTTVnTkdMc0JJUnhTaEk4eU1lWVlQd2NDZm9BLTJhdl9oTUFHYWVDYTFLRXdFWDN6bA?oc=5"
   },
   {
    "id": "611dfd1b64a2",
