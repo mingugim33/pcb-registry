@@ -1,7 +1,32 @@
 {
  "month": "2026-12",
- "count": 15880,
+ "count": 15891,
  "items": [
+  {
+   "id": "f066bdb10d4b",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전 - 문화일보",
+   "desc": "관세휴전 했지만… 美·中 ‘반도체·희토류’ 기술전쟁 확전 문화일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 11:55",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VQlo4X2x5VVJRMnMwUE1UQ0Etc19udU1XVHBrT01CR1NKRmZEX29XdEc0azdRSG5mMXlKQUJwZkVRU2UwZngxRUNvSjBTRGNS?oc=5"
+  },
+  {
+   "id": "4b8a330c7232",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "EU, 중국·대만산 등 스테인리스 반덤핑 관세 유지..철강 무역장벽 지속 - 한국정경신문",
+   "desc": "EU, 중국·대만산 등 스테인리스 반덤핑 관세 유지..철강 무역장벽 지속 한국정경신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 11:54",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3dlhtUEhweHBUNEk4YVozcURFdEZlanZraWFZT0xPT1k3dnZIS0U0WWl5eGhvNk9ZNzlpbU1DM1pzVHFXdFhvdVJzWl9UVjRGRXc?oc=5"
+  },
   {
    "id": "6b366130a2d1",
    "cat": "공시",
@@ -51,6 +76,30 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800193"
   },
   {
+   "id": "ca4a52089f70",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국 \"미국 반도체 수출통제 강화 단호히 대응\", 무역휴전 연장 뒤 보복 경고 - 비즈니스포스트",
+   "desc": "중국 \"미국 반도체 수출통제 강화 단호히 대응\", 무역휴전 연장 뒤 보복 경고 비즈니스포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 11:44",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMTXc3TEhKSjgyS3BRV1hiR0JhS1ZCWng0bzEyZkxuaFdFWHA3QXFONU9fNXZ3bzQ0Y3UzZFpzQV9iYml1XzFTQmxiX0Z0YzNHSkdCYUNzMUJZZ1N5VnpEVjVwSVluWUFITkJUS3FVRVhTQ3M?oc=5"
+  },
+  {
+   "id": "21dde4ff281a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 반도체 수출통제 ‘거부권’ 촉각 - 헤럴드경제",
+   "desc": "트럼프, 반도체 수출통제 ‘거부권’ 촉각 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 11:38",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16WUhlYmVBcUdtanNTRklpZkRacW9LNGVndlJFYmRYZXZvdG83TnY1bmYwclpWODA2MGlOdHlwQ21MY19RVG5qNnpINXVsUHdJcGY3cEV3?oc=5"
+  },
+  {
    "id": "3a59fa0cdb5e",
    "cat": "공시",
    "tags": [
@@ -63,6 +112,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800174"
   },
   {
+   "id": "86528ba013a7",
+   "cat": "IT",
+   "tags": [],
+   "title": "'집을 바꾸는' 세라젬 vs '관절을 펴는' 바디프랜드…CES서 격돌",
+   "desc": "[지디넷코리아]국내 헬스케어 기업 세라젬과 바디프랜드가 새해 1월 6~9일(현지시간) 미국 라스베이거스에서 열리는 CES 2027을 앞두고 서로 다른 기술 해법을 내놨다. 세라젬은 헬스케어 무대를 개별 기기에서 주거…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 11:35",
+   "url": "https://zdnet.co.kr/view/?no=20261224100651"
+  },
+  {
    "id": "e6b57497916f",
    "cat": "업무",
    "tags": [],
@@ -71,6 +130,18 @@
    "src": "디일렉",
    "date": "2026-12-24 11:34",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67371"
+  },
+  {
+   "id": "594b2b5f6083",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "최태원, 노소영에 재산분할금 9440억 확정…법정 갈등 마무리",
+   "desc": "[지디넷코리아]대법원이 최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 판결을 확정지으면서 양측의 이혼 후 법정 갈등이 9년 만에 마무리됐다.대법원 2부(주심 김성수 대법관)는 24일 최태원 SK그룹 회…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 11:34",
+   "url": "https://zdnet.co.kr/view/?no=20261224105607"
   },
   {
    "id": "888d8140af6d",
@@ -97,6 +168,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900187"
   },
   {
+   "id": "f793f0f1a0b7",
+   "cat": "IT",
+   "tags": [],
+   "title": "DN솔루션즈, 경남 취약계층 300가구에 김장 김치 전달",
+   "desc": "[지디넷코리아]DN솔루션즈가 연말을 맞아 경남 지역 취약계층 300가구에 김장 김치를 전달했다.공작기계 국내 1위 기업 DN솔루션즈는 '2026년 사랑의 김장 나눔' 활동을 진행했다고 24일 밝혔다. 지원 대상은 경…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 11:31",
+   "url": "https://zdnet.co.kr/view/?no=20261224113049"
+  },
+  {
    "id": "a25792361af1",
    "cat": "IT",
    "tags": [],
@@ -105,6 +186,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 11:30",
    "url": "https://zdnet.co.kr/view/?no=20261224105919"
+  },
+  {
+   "id": "acb9381361e7",
+   "cat": "IT",
+   "tags": [],
+   "title": "이소영 중기장관 \"소상공인 간편결제 수수료 부담 해법 찾을 것\"",
+   "desc": "[지디넷코리아]정부가 소상공인의 정책 제안을 정부 대책으로 이어지도록 하는 상시 협의체를 출범시켰다. 이소영 중소벤처기업부 장관은 간편결제 수수료 부담을 덜 해법을 찾겠다고 약속했다. 중기부에 권한이 없는 가맹사업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-24 11:30",
+   "url": "https://zdnet.co.kr/view/?no=20261224113008"
   },
   {
    "id": "55deff6e9868",
@@ -153,6 +244,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 11:23",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900165"
+  },
+  {
+   "id": "e2ca9bc12cf1",
+   "cat": "증권",
+   "tags": [],
+   "title": "[오전시황] 기관이 떠받친 코스피…크리스마스 앞두고 이틀 연속 반등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 11:23",
+   "url": "https://www.hankyung.com/article/202612240390i"
   },
   {
    "id": "43ccb14418ad",
@@ -207,6 +308,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 11:14",
    "url": "https://zdnet.co.kr/view/?no=20261224111408"
+  },
+  {
+   "id": "705e58271a2d",
+   "cat": "증권",
+   "tags": [],
+   "title": "올해 증시 폐장까지 나흘…주식 투자자가 놓치면 안 될 절세 막차",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-24 11:14",
+   "url": "https://www.hankyung.com/article/202612240226i"
   },
   {
    "id": "8dd197d79fee",
@@ -1256,6 +1367,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 09:58",
    "url": "https://www.hankyung.com/article/202612240022i"
+  },
+  {
+   "id": "e8d356f94d0b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미·중 무역휴전 6개월 연장…트럼프, 대중 반도체 수출규제 강화에 우려 - 민중의소리",
+   "desc": "미·중 무역휴전 6개월 연장…트럼프, 대중 반도체 수출규제 강화에 우려 민중의소리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:58",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RampSa1VUWWdDTHloWE9hUkx6b2V2MTdDb0MzeFJzOURZa2pkY19XVElVRmRrTjZWNm5sNXJ1UlFOdThsbFAxN1NvYw?oc=5"
   },
   {
    "id": "1dbdef1f6fb2",
