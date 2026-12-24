@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-24 10:00",
+ "updated": "2026-12-24 10:15",
  "count": 4000,
  "items": [
+  {
+   "id": "e96e0c8f0fd2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비트플래닛 - 단일판매ㆍ공급계약체결 (자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 10:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900088"
+  },
+  {
+   "id": "2bbc50ab8151",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[심층분석] ‘반도체 수출통제법’으로 반도체 주가 폭락할까 - 수도시민경제",
+   "desc": "[심층분석] ‘반도체 수출통제법’으로 반도체 주가 폭락할까 수도시민경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:02",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kaExyV0loWTBsd29oQ3JYZlE1dGlFM0tVeXpzR3MwUGotbTVzeHhDelp0dHhBZXo5aUdkYURpajFPOUQ0dWloQ0hyVGRrR0pFTF93?oc=5"
+  },
+  {
+   "id": "306cbdd60f8e",
+   "cat": "업무",
+   "tags": [],
+   "title": "리벨리온, 외부 비인가 접근에 고객 정보 유출",
+   "desc": "국내 팹리스 기업 리벨리온에서 외부 비인가 접근에 의한 고객 정보 유출 사고가 발생했다.24일 리벨리온이 홈페이지에 게재한 공지에 따르면 최초 공격은 지난 16~17일 발생했다. 공격자는 탈취한 인증정보로 사내 일부…",
+   "src": "디일렉",
+   "date": "2026-12-24 10:01",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67362"
+  },
   {
    "id": "b2c728cb08f0",
    "cat": "IT",
@@ -13,6 +48,40 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261223125539"
+  },
+  {
+   "id": "6fa1bac6c51e",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "중국, 미국 대응으로 희토류 수출 제한 검토 - IDNFinancials",
+   "desc": "중국, 미국 대응으로 희토류 수출 제한 검토 IDNFinancials",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:00",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMTZFQXRkUHJzS05iVjRqam1FYzFoNXZGd21lcjZvQWFvX2JfWEJWTFA2eF9jTUhEQ2MxNVhvczBOZG5FNjhjUHBkQ2RubGxrYUI5ODUzVlE1dFFZS0FjZXR5cHZLTGhDZXhVa0hldDVxQ0JqMDJDSThvMi1KdjA5R0l6S2hmY3hJdmRkY3dhS1BoZFpOcDloYjdtWS0tTmNtSktyNVA0c0s5N1NsNTN3NTR5bHB3cmdERU4zNHJJNFk2MVVheVlsSVQ3TG02TEZDM21sZlgyY2JOdUdxTGpCWkxtYzVwa3EtV0g5eGlsbjZpTmxsYklGc1JpWjE5dUR2Mmw2UWFkb05nVF9kaExiSWZfRXJXMmxBUjg0X1pFN0FfTlhZbm9VWDFadw?oc=5"
+  },
+  {
+   "id": "7098f7981123",
+   "cat": "경제",
+   "tags": [],
+   "title": "골든블루, 대만 싱글몰트 위스키 '카발란 란' 출시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 09:58",
+   "url": "https://www.hankyung.com/article/202612240022i"
+  },
+  {
+   "id": "1dbdef1f6fb2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미·중 무역휴전 6개월 연장…AI 반도체 수출통제 변수 - 포쓰저널",
+   "desc": "미·중 무역휴전 6개월 연장…AI 반도체 수출통제 변수 포쓰저널",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:57",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44T3NwTGpIZnd5M2tOMm82OTA5UzBCMUl1UUV3RmNNZ2F5anpxcDlkZjBqZVV5bGhVNjZIeFdxejdwa3pyWUtJSU1YYU5BN2FES3JyZUJ6bHR5NXExN25OUGxrZw?oc=5"
   },
   {
    "id": "d6c6aa599bc3",
@@ -59,6 +128,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900070"
   },
   {
+   "id": "b77f8bc401b7",
+   "cat": "업무",
+   "tags": [],
+   "title": "서울대 첫 학부 계약학과 추진…반도체 인재 40명 뽑는다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 09:51",
+   "url": "https://www.hankyung.com/article/202612249883i"
+  },
+  {
    "id": "bbce03a07396",
    "cat": "IT",
    "tags": [],
@@ -72,11 +151,23 @@
    "id": "93e6e6aa9a0d",
    "cat": "경제",
    "tags": [],
-   "title": "강태영 농협은행장 1년 연임...기업금융·AX 전환 성과",
+   "title": "강태영 농협은행장 1년 연임…기업금융·AX 전환 성과",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-24 09:50",
    "url": "https://www.hankyung.com/article/202612249921i"
+  },
+  {
+   "id": "e1235706e5d6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 트럼프 반도체 수출통제법 반대에 기술주 매수세 유입 - 세이프머니",
+   "desc": "뉴욕증시, 트럼프 반도체 수출통제법 반대에 기술주 매수세 유입 세이프머니",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:50",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IVVZOMHRyYXk0RlJaNGxraHRydEhNMHRrcnRrcUdvUVlUMTRlS1YtektBV0t6TXhMY1hSQ3N1VTZhbjNDRk00c2ExU1pqdm9UamdMUEhIX2U4a3NDYmoxX0d1bHFLNU5jazFIa3ln?oc=5"
   },
   {
    "id": "100d0285a019",
@@ -119,6 +210,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 09:46",
    "url": "https://zdnet.co.kr/view/?no=20261224094010"
+  },
+  {
+   "id": "167bacd1d5f1",
+   "cat": "업무",
+   "tags": [],
+   "title": "코스피, 美 반도체주 반등에 1% 상승 출발",
+   "desc": "코스피가 장 초반 1% 넘게 오르며 5270선을 넘어섰다. 미국과 중국이 무역휴전을 6개월 연장하기로 하고 뉴욕증시에서 엔비디아가 반등한 가운데 삼성전자와 SK하이닉스도 나란히 1%대 올랐다. 한국거래소에 따르면 2…",
+   "src": "전자신문",
+   "date": "2026-12-24 09:46",
+   "url": "https://www.etnews.com/20261224000023"
+  },
+  {
+   "id": "187ed10ccec9",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "중국, 美 반도체 규제법 맞불…희토류 전면 수출금지 검토 - 테크42",
+   "desc": "중국, 美 반도체 규제법 맞불…희토류 전면 수출금지 검토 테크42",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:45",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcURZMDFQSVdrODUxbDVXYTdHWTBtLUZzTUg1QVNHcjlMSE1fOFNMVmRwMG1TMGtWSFpJdlBIN2d2ZkxPd0RsZmRxQXBJdzkzSnpBQkNuTDVEMWliSzhDc09sMWRiUmd2MnFpcEtNcXhaZ2FoU3YtZTQ1MjFMWFRKSmdKOEdLNHhZdDVoUVAzVnFGZw?oc=5"
   },
   {
    "id": "d17b0e7a92f9",
@@ -329,7 +442,7 @@
     "신소재",
     "통상·관세"
    ],
-   "title": "美中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
+   "title": "美·中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
    "desc": "미국과 중국이 내년 1월 10일 만료 예정이던 무역 휴전을 6개월 연장하기로 합의했다. 반도체 수출통제와 희토류 공급 문제 등을 둘러싼 양국 간 갈등이 이어지는 가운데 추가적인 관세 전쟁을 피하고 통상 관계의 안정을…",
    "src": "전자신문",
    "date": "2026-12-24 09:30",
@@ -458,6 +571,16 @@
    "url": "https://www.hankyung.com/article/2026122498386"
   },
   {
+   "id": "272d682e3982",
+   "cat": "사회",
+   "tags": [],
+   "title": "새벽 심정지로 쓰러진 배달기사…119 영상통화가 살렸다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 09:23",
+   "url": "https://www.hankyung.com/article/2026122498137"
+  },
+  {
    "id": "5900b07a3646",
    "cat": "IT",
    "tags": [],
@@ -486,6 +609,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 09:20",
    "url": "https://zdnet.co.kr/view/?no=20261224092002"
+  },
+  {
+   "id": "ce08ac6bbe7f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '외유성 출장 의혹' 노태악 前선관위원장, 피의자조사 출석",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 09:20",
+   "url": "https://www.hankyung.com/article/2026122498407"
+  },
+  {
+   "id": "523d55ab3b5d",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 \"중국과 무역 휴전 6개월 연장\"…내년 7월 10일까지 - 뉴스웍스",
+   "desc": "美 \"중국과 무역 휴전 6개월 연장\"…내년 7월 10일까지 뉴스웍스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:20",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KczYydmtBZ0NnRkpZcjRRdEZWT0kxb2JadEdtTml4WFZkWFdGZG51ekJGbGRnd3ZDb2xfYzlTdWVMQUxibUdIWm9SR2ZIUFQtT2dmampUTjloamVNYWV2X215Y2V2Vk9GUmVubWc4c9IBc0FVX3lxTFBYeXZuYWRjUmVocXhMbjhQVnFBVDNxaHVwdy02R2M0Zm5fUGlYclNULWFsUldybUFfQ1pjM1ByMXRfMUl0UGd0dDJnMlNyckV3c0kyTTBkcWJYR01HNXhVTFR4WHhVaXBOWS0xZ2dkd0NERFk?oc=5"
   },
   {
    "id": "825f922a82cf",
@@ -591,6 +734,19 @@
    "url": "https://www.hankyung.com/article/2026122497936"
   },
   {
+   "id": "e15bacd9b4c8",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "앤트로픽 11% 급등...트럼프 칩 수출통제법 ‘거부권’ 기대 [뉴욕증시] - 매일경제",
+   "desc": "앤트로픽 11% 급등...트럼프 칩 수출통제법 ‘거부권’ 기대 [뉴욕증시] 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:13",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4tbnJOdGhrMlJhLXJueW4zVVM2Y2ZfVFp6OFdRcDVPQnV4ZXhyVThVOHA0SkVjVHdITnVTdXdMNWdMUGFZa0E?oc=5"
+  },
+  {
    "id": "5667e08252ca",
    "cat": "업무",
    "tags": [
@@ -653,6 +809,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 09:06",
    "url": "https://zdnet.co.kr/view/?no=20261224090542"
+  },
+  {
+   "id": "fa098607d934",
+   "cat": "사회",
+   "tags": [],
+   "title": "새벽까지 이어진 학생총회…'탄핵 규탄' 결의 대학 20곳으로 늘어",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 09:05",
+   "url": "https://www.hankyung.com/article/2026122496777"
   },
   {
    "id": "ca30a08d3ad6",
@@ -783,6 +949,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 08:54",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45aXZMUmxVdVBmRmxHd3NaX0tjTFNMR3hKVGs0RmI3SGx0M1B2ZTN2Ylh6MVlOWnM0Vkd4ZnhmYkdQdDExZmhfODlqWjNuWEQyOE8yaUk5TWpqbW9YUUxfM21od2pzcTlLdS1OOXZpMA?oc=5"
+  },
+  {
+   "id": "7e202c503e61",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美·中, 무역 휴전 6개월 연장…관세 총성 멈췄지만 ‘반도체 전쟁’ 계속 - 조세일보",
+   "desc": "美·中, 무역 휴전 6개월 연장…관세 총성 멈췄지만 ‘반도체 전쟁’ 계속 조세일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 08:54",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EZ3ZLR2dtTDFqdUhGNzBWOWFHaG1jNFBfSDg4d0FFWGJoZm9MV3hFdmZnZVZSLWNqYUw2dEN6WnVDSGxkb1c4WG5hbnJIcG9FY3ZxdlBfN1gzQnRIMHJz?oc=5"
   },
   {
    "id": "39e598c9bac1",
@@ -1000,6 +1178,19 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 08:37",
    "url": "https://www.hankyung.com/article/202612249557g"
+  },
+  {
+   "id": "fcc85008d2e9",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "로이터 \"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" - 글로벌경제신문",
+   "desc": "로이터 \"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" 글로벌경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 08:37",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UTUdzM0VWdy1sT1RtMlpsUWhLV0R4Z19xYy16Z0d0MWR3dzNuLXhmcGduQTgxYmZrd2hzV2JXTUNZMUNjbHVPdWRqNTdHN293Z2ZST0xFTV9VNW5RLTZXTi1ON05yd2VYc08xT9IBcEFVX3lxTFB3RS1zY3RSZlhvWGFHQ2tQN0hTTnVUNFNrYmNDWlBuN3U4X0NtTnNLTmR6eGhVbnNnUXBwczhfNG85bEpqTTJobFhscVZEWU85dk5LNDZXWWNrUnBvS1QyZkgtUUtSZ1Y4OHlHSFdFbzY?oc=5"
   },
   {
    "id": "509a79c37fae",
@@ -1607,7 +1798,7 @@
    "id": "6195817d11fd",
    "cat": "사회",
    "tags": [],
-   "title": "에일리, 이혼 후 밝힌 심경…\"시작도, 마지막도 루머\"",
+   "title": "에일리가 이혼 후 밝힌 심경…\"시작도, 마지막도 루머\"",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-24 07:11",
@@ -2199,6 +2390,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 02:49",
    "url": "https://www.hankyung.com/article/2026122391931"
+  },
+  {
+   "id": "4bac7fe4bc22",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "휴스틸, 美 일반강관 반덤핑 재심서 8.05% 예비판정 - 세이프타임즈",
+   "desc": "휴스틸, 美 일반강관 반덤핑 재심서 8.05% 예비판정 세이프타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 02:21",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42LVk4ci04NnBQQkNiNk1jOFd6R1FyZWZVZFZuWm1GREZ3RGJtdkY0eDJXSm90RlZpMGczTXo4cXFUbEs3bDVFbnlJTWk2Rm9HclZ1UjVMeUZvcGpjaDdpM1VSSjNONW53S1ByRGhmSdIBc0FVX3lxTFBaUndPLVYxSDdVM2duWXhzMEFTb0wwb1c1S2VWM2pSckQ4ay1nY05mRVFFZlhMeVJ0ZWpjSUFLQ3R0a1ZfYy1oNnZhdDd0SWpfQ0c4LVBqUFhObzA4NTNkVDdqV0lpWGtraHdrYk9XNzZSRUU?oc=5"
   },
   {
    "id": "67288a66253a",
@@ -43382,192 +43585,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-18 17:35",
    "url": "https://www.hankyung.com/article/2026121895031"
-  },
-  {
-   "id": "4a80486894dc",
-   "cat": "IT",
-   "tags": [],
-   "title": "넥슨, '서든어택' 챔피언십 시즌2 결승·쇼케이스 19일 개최",
-   "desc": "[지디넷코리아]넥슨이 서든어택 공식 이스포츠 대회 결승전과 연말 쇼케이스를 한자리에서 개최한다. 나이트와 블랙이 첫 팀 우승에 도전하는 가운데 새해 게임 서비스 방향도 공개한다.넥슨코리아(공동대표 강대현·김정욱)는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 17:34",
-   "url": "https://zdnet.co.kr/view/?no=20261218171641"
-  },
-  {
-   "id": "6062c2ac8398",
-   "cat": "사회",
-   "tags": [],
-   "title": "고대 '曺 탄핵 규탄' 대학가 번지나…\"與, 기각 땐 책임져야\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-18 17:34",
-   "url": "https://www.hankyung.com/article/2026121894821"
-  },
-  {
-   "id": "484c50c7f005",
-   "cat": "국제",
-   "tags": [],
-   "title": "美의회 '트럼프 거부권' 제동…공화당도 등 돌렸다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-18 17:34",
-   "url": "https://www.hankyung.com/article/2026121895011"
-  },
-  {
-   "id": "100bde2b336c",
-   "cat": "IT",
-   "tags": [],
-   "title": "류컬렉티브, ‘메이메이제이’ 온·오프라인 접점 늘린다",
-   "desc": "[지디넷코리아]류컬렉티브가 이탈리아 컨템포러리 여성복 브랜드 '메이메이제이'의 국내 유통·마케팅을 확대하고 있다. 해외 디자이너 브랜드를 발굴해 한국 시장에 소개하는 류컬렉티브는 올해 8월 이탈리아 카나 이탈리안 쇼…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 17:32",
-   "url": "https://zdnet.co.kr/view/?no=20261218173212"
-  },
-  {
-   "id": "f1acc3f51e1a",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"당일에 취소해드릴 것\"…크리스마스 앞두고 윤남노 '폭발'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-18 17:30",
-   "url": "https://www.hankyung.com/article/202612189430H"
-  },
-  {
-   "id": "2677b55e3a40",
-   "cat": "증권",
-   "tags": [],
-   "title": "'반토막 난 삼전닉스 살까?' 개미들 노리는데…'뜻밖의 조언'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 17:30",
-   "url": "https://www.hankyung.com/article/2026121894681"
-  },
-  {
-   "id": "498a25a891c6",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)밸로프 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 17:29",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218900937"
-  },
-  {
-   "id": "5a08bd5a885e",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"한은, 결정된 것 없는데 파업 거론 과해\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 17:29",
-   "url": "https://www.hankyung.com/article/2026121894661"
-  },
-  {
-   "id": "cdaefc58c551",
-   "cat": "경제",
-   "tags": [],
-   "title": "현대차 10조 쏟아붓는 '미래 승부처' 어디길래…'파격 전망'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 17:29",
-   "url": "https://www.hankyung.com/article/2026121894591"
-  },
-  {
-   "id": "de53d9a48312",
-   "cat": "경제",
-   "tags": [],
-   "title": "마이크론 70조 벌고도 주가 '뚝'…삼성전자도 발목 잡혔다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 17:29",
-   "url": "https://www.hankyung.com/article/2026121894751"
-  },
-  {
-   "id": "09384541c942",
-   "cat": "경제",
-   "tags": [],
-   "title": "경영진 300명 모았다…LG전자, 내년 전략점검",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 17:28",
-   "url": "https://www.hankyung.com/article/2026121894551"
-  },
-  {
-   "id": "3d665e1dae32",
-   "cat": "IT",
-   "tags": [],
-   "title": "모더나·머크 들썩…\"mRNA 백신 방광암 재발 방지\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-18 17:28",
-   "url": "https://www.hankyung.com/article/2026121894721"
-  },
-  {
-   "id": "6b89acab92d1",
-   "cat": "증권",
-   "tags": [],
-   "title": "로봇주 된 현대모비스, 기아 시총 턱밑 추격",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-18 17:28",
-   "url": "https://www.hankyung.com/article/2026121894701"
-  },
-  {
-   "id": "231ad9f6995d",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "넷이즈게임즈, '레이싱마스터' 차량 튜닝 브랜드 톱 시크릿과 협업",
-   "desc": "[지디넷코리아]넷이즈게임즈가 일본 자동차 튜닝 문화를 소재로 신규 레이싱 콘텐츠를 선보인다. 일본 자동차 튜닝 전문가 스모키 나가타도 제작 과정에 참여했다.넷이즈게임즈는 모바일 레이싱 게임 '레이싱 마스터'에서 일본…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-18 17:27",
-   "url": "https://zdnet.co.kr/view/?no=20261218171142"
-  },
-  {
-   "id": "075c42c0b3ef",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)KC그린홀딩스 - 타법인주식및출자증권처분결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-18 17:27",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261218800933"
-  },
-  {
-   "id": "608ec79400c2",
-   "cat": "경제",
-   "tags": [],
-   "title": "전기 만드는 기술 넘어 파는 기술로…日 재생에너지 산업의 새 경쟁력",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-18 17:27",
-   "url": "https://www.hankyung.com/article/202612189412i"
-  },
-  {
-   "id": "c12e68f98fbe",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"나한테 이 정도는 써도 되잖아\"…카톡서 4100만개나 팔렸다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-18 17:27",
-   "url": "https://www.hankyung.com/article/2026121894541"
-  },
-  {
-   "id": "bfebc90dd962",
-   "cat": "IT",
-   "tags": [],
-   "title": "정부 인증 'K마크' 1호 제품 나온다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-18 17:27",
-   "url": "https://www.hankyung.com/article/2026121894571"
   }
  ]
 }
