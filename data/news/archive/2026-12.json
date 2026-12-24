@@ -1,7 +1,90 @@
 {
  "month": "2026-12",
- "count": 15776,
+ "count": 15792,
  "items": [
+  {
+   "id": "d88bea4f81c7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비엘팜텍 - 증권발행결과(자율공시) (제3자배정 유상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 10:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900103"
+  },
+  {
+   "id": "ea533d883f2a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)현대지에프홀딩스 - [첨부정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 10:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000100"
+  },
+  {
+   "id": "c4a4373fb37a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)계룡건설산업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 10:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800111"
+  },
+  {
+   "id": "4f144b36a7db",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL - 투자판단관련주요경영사항 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 10:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800107"
+  },
+  {
+   "id": "2efb0f4c30ae",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)진원생명과학 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 10:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800104"
+  },
+  {
+   "id": "ffb9c2631d1d",
+   "cat": "일반",
+   "tags": [],
+   "title": "'삼전' 똑같이 담았는데 뭐가 문제?…'사팔사팔' 개미들 수익률 참패",
+   "desc": "최근 3년간 꾸준히 높은 투자 수익률을 올린 개인투자자들은 엔비디아와 테슬라 등 미국 빅테크 주식을 선호한 것으로 나타났다. 반면 수익률이 부진한 투자자들은 삼성전자와 SK하이닉스 등 국내 대형주와 레버리지 상장지수…",
+   "src": "전자신문",
+   "date": "2026-12-24 10:32",
+   "url": "https://www.etnews.com/20261224000050"
+  },
+  {
+   "id": "6953e46318d4",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "미·중, 관세전쟁 6개월 더 미뤘다⋯반도체·희토류는 여전히 뇌관 - 포커스온경제",
+   "desc": "미·중, 관세전쟁 6개월 더 미뤘다⋯반도체·희토류는 여전히 뇌관 포커스온경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:32",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41aXQ4bjVGaEJZZ3NTeFpaeUMzUzY0Z283WkZrLU9hbkNKQzNnYlpXS2lUU1VORVpMSG9tN29kanFpMFVxMHZrajdWT2F5YUppQzM1S1dVOGtfNkhBQ0FB?oc=5"
+  },
   {
    "id": "5b59751028a0",
    "cat": "IT",
@@ -35,6 +118,19 @@
    "url": "https://zdnet.co.kr/view/?no=20261224101745"
   },
   {
+   "id": "fa45e27f15e6",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "중국, 미국 반도체 압박에 희토류 수출통제 확대 검토…첨단산업 공급망 재위기 - 아시아투데이",
+   "desc": "중국, 미국 반도체 압박에 희토류 수출통제 확대 검토…첨단산업 공급망 재위기 아시아투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:24",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xYW1FQXVWbXFwaTd0SHo3dEJsaWM3ZEoxVVJ6VzYyZGFfSnk4aHFvbTlrMGVTakJ1aEw2ZVhVZWR1TnVCTGtwMFVRRDl1MUxqOWdET0MzYzllS3BDUUV1T2RySGRHc2dvTmhidGJB?oc=5"
+  },
+  {
    "id": "1160383485de",
    "cat": "IT",
    "tags": [],
@@ -63,6 +159,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 10:19",
    "url": "https://zdnet.co.kr/view/?no=20261224100836"
+  },
+  {
+   "id": "436acfc6758c",
+   "cat": "일반",
+   "tags": [],
+   "title": "김민석 “曺측 대법관 증인채택 반대는 오만”…대학생들 지적엔 “경청할 것”",
+   "desc": "더불어민주당 김민석 대표가 조희대 대법원장 탄핵 심판에서 대법관 등을 증인으로 채택하는 데 반대 입장을 낸 조 대법원장 측을 향해 “굉장히 오만하다”고 비판했다. 다만 조 대법원장 탄핵에 반대하는 대학생들의 국회 숙…",
+   "src": "전자신문",
+   "date": "2026-12-24 10:19",
+   "url": "https://www.etnews.com/20261224000045"
+  },
+  {
+   "id": "7e422379b1d3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL이앤씨 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 10:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800094"
   },
   {
    "id": "f365fa17e504",
@@ -95,6 +213,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 10:17",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5naVlWUXFWZEdXUldCbi1KUzF3UGw4NFV0TTVtcFcwMTBORGpjdU1samRNVWdRai1YaFFVQVY3SC1TbURMaThqOWtZT29kNmdIMS1Bc3NNVVdwdw?oc=5"
+  },
+  {
+   "id": "fa6f4922d7bc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 반도체 수출통제법·엔비디아 강등에 하락…나스닥 1.08%↓ - 씬짜오베트남",
+   "desc": "뉴욕증시, 반도체 수출통제법·엔비디아 강등에 하락…나스닥 1.08%↓ 씬짜오베트남",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:17",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ud1JIRGotYVBnMy1PNlYtaFh6WE5FazBQaGRNTjRHU3VJM18xaGFIYnIteEtHck92UHR6RDUwbzFzWUNJOE9KNw?oc=5"
   },
   {
    "id": "abdc7ddca88a",
@@ -149,6 +279,19 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1za01WaUE4VmdmWU9ROGpqNTJVRlVCR2RrS28wRnNITWRZMGVRTk1nX1RZaG1GMnpKMVV4SXAzRHJLLU1OSG1jdE1fY0Fhdw?oc=5"
   },
   {
+   "id": "987881d854cf",
+   "cat": "업무",
+   "tags": [
+    "신생·주목",
+    "통상·관세"
+   ],
+   "title": "美 청년의 우연한 발견… 中 알리바바, 수출 금지된 '엔비디아 칩' 이름 바꿔 쓰고 있었다",
+   "desc": "미국의 한 인공지능(AI) 스타트업 창업자가 AI 모델의 안전성을 연구하던 중 중국 빅테크 기업 알리바바가 미국의 수출 규제를 위반해 반입된 것으로 추정되는 엔비디아의 첨단 반도체를 사용하고 있다는 정황을 발견했다.…",
+   "src": "전자신문",
+   "date": "2026-12-24 10:10",
+   "url": "https://www.etnews.com/20261224000038"
+  },
+  {
    "id": "2bbc50ab8151",
    "cat": "업무",
    "tags": [
@@ -170,6 +313,26 @@
    "src": "디일렉",
    "date": "2026-12-24 10:01",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67362"
+  },
+  {
+   "id": "dad9db107a51",
+   "cat": "일반",
+   "tags": [],
+   "title": "서울 버스 위치 초 단위로 본다…카카오맵, 연말 시범 운영",
+   "desc": "카카오가 내년 상반기 서울 '초정밀 버스' 서비스 정식 도입을 앞두고 연말연시 시범 운영에 나선다. 인파가 밀집할 것으로 예상되는 성탄절, 제야의 종 타종 행사에서 시민들이 무정차 정보, 버스 우회정보를 함께 활용할…",
+   "src": "전자신문",
+   "date": "2026-12-24 10:01",
+   "url": "https://www.etnews.com/20261224000034"
+  },
+  {
+   "id": "07e07674dfb2",
+   "cat": "일반",
+   "tags": [],
+   "title": "테슬라, 獨 공작기계사 EMAG 자산 인수 승인…로봇 부품 내재화 속도",
+   "desc": "독일 경쟁당국이 테슬라의 독일 정밀 공작기계 제조사 EMAG 그룹 일부 자산 인수를 최종 승인했다. 독일 당국이 해당 설비의 용도를 휴머노이드 로봇 부품 생산으로 공식 확인하면서 테슬라의 로봇 핵심 부품 내재화에 속…",
+   "src": "전자신문",
+   "date": "2026-12-24 10:01",
+   "url": "https://www.etnews.com/20261224000033"
   },
   {
    "id": "b2c728cb08f0",
@@ -246,6 +409,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 09:54",
    "url": "https://zdnet.co.kr/view/?no=20261224095400"
+  },
+  {
+   "id": "f98dcb3382a0",
+   "cat": "일반",
+   "tags": [],
+   "title": "성시경, 크리스마스이브에 건네는 특별한 '새 발라드'",
+   "desc": "가수 성시경이 일상에 스며든 사랑을 주제로 한 신곡으로 돌아온다. 성시경은 24일 오후 6시 '사랑이 눈에 보이는 것보다 가까이 있음(Love is closer than it appears)'을 발매한다. 싱어송라이…",
+   "src": "전자신문",
+   "date": "2026-12-24 09:54",
+   "url": "https://www.etnews.com/20261224000027"
   },
   {
    "id": "6b742687f3e8",
@@ -398,6 +571,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 09:44",
    "url": "https://www.hankyung.com/article/2026122498976"
+  },
+  {
+   "id": "5c3b2c4ad122",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코스피, 미국 반도체 수출 규제 우려 완화되자 1%대 상승 출발 - MBC 뉴스",
+   "desc": "코스피, 미국 반도체 수출 규제 우려 완화되자 1%대 상승 출발 MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:43",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81ak56MDM1d1lfdk4xaWh3QVZjNzEwRTk4dDRmT3lNX0JIOXdiTlRXYnJueUl4T2JIU0h5dW5kZmsxTTJkTXlQdDdGLVVaSlo3WXZLQkR2Ujhpd0NrWHpTTnk0c0FpbDAzWmVUWURxV0VFWk9rY2fSAXZBVV95cUxPRVNYVEFycExrUnl6NTNtVkl5Smxhb2RJbTU5ZWJEaVlOZHZfOXRRUE5JdUV0X0JsYkpkdk9pVTVNZW5KZDBEMVNud0I4TkcyZ3dGcmpiWDlGelJLNVcyZi1jSEtKVFJVZmNnd0VwNmw1UzE0RlJ3?oc=5"
   },
   {
    "id": "c8c488c5858c",
