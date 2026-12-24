@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 15824,
+ "count": 15849,
  "items": [
+  {
+   "id": "610ae2415f92",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동아제약 - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 11:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800151"
+  },
+  {
+   "id": "34da8fd83380",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)LIG디펜스앤에어로스페이스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 11:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800132"
+  },
+  {
+   "id": "b363b74133d9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)일성건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 11:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800137"
+  },
   {
    "id": "03517196d65b",
    "cat": "공시",
@@ -13,6 +49,18 @@
    "src": "DART 공시",
    "date": "2026-12-24 10:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000112"
+  },
+  {
+   "id": "1fe4b894ceed",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[이슈] ‘반도체 수출통제법’에 대한 시진핑의 보복 카드 - 수도시민경제",
+   "desc": "[이슈] ‘반도체 수출통제법’에 대한 시진핑의 보복 카드 수도시민경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:59",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01X0w0ZGM4dHp1UWxKVTBERlpVQ0FNbi1VZWpkQlByS0RlMnRrUUZ4R3hSRE1tUjdvOXZZWU1FVXpDVDNVdWZsODhJWTZMdUlGdkhB?oc=5"
   },
   {
    "id": "09e78c672570",
@@ -71,6 +119,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261224102735"
   },
   {
+   "id": "2f0336829ecb",
+   "cat": "사회",
+   "tags": [],
+   "title": "빅뱅 대성 \"받은 사랑 돌려드리고자\"…2억 기부",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:52",
+   "url": "https://www.hankyung.com/article/202612240304H"
+  },
+  {
    "id": "82655a9ee983",
    "cat": "IT",
    "tags": [],
@@ -81,6 +139,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261224095906"
   },
   {
+   "id": "77596e807ce3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "백악관 무역고문 \"관세, 한중일 보호주의 맞설 방어수단\" - 연합뉴스 한민족센터",
+   "desc": "백악관 무역고문 \"관세, 한중일 보호주의 맞설 방어수단\" 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 10:51",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42RVZnQVhmUWNPdU9ZLTNvc0xiVG01eHBrdDBETTZ5OEVENFoyYUphUGkxMDRRTlp1Q3JqWFJKMFA4eXl2bVE3NW9rcjVFblgxSzBDYmNiQ1pPcTJlYldXUlhnajBkZ1otVHFhNXhBLXdlWjE4?oc=5"
+  },
+  {
    "id": "3258861c1c96",
    "cat": "IT",
    "tags": [],
@@ -89,6 +159,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 10:50",
    "url": "https://zdnet.co.kr/view/?no=20261224105010"
+  },
+  {
+   "id": "93378583d70f",
+   "cat": "IT",
+   "tags": [],
+   "title": "메드팩토, JP모건 헬스케어 참가…골질환·항암 신약 사업화 논의",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-24 10:50",
+   "url": "https://www.hankyung.com/article/202612240317i"
   },
   {
    "id": "ad3f7645891a",
@@ -133,6 +213,28 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NeDVJRDRISjUtLUJJbTZWX1QxaWY5Mmk4UVJocldMOFBPbkpZQkZqbEZpa2tNLXNmaGQ2aTl3Tnh4M1l1SDEzSGx0N2FGQkVERWJLYWt5Z2NuVGvSAWBBVV95cUxOS3RXLTJjc0kyWUFuMTZyMlJSODhxT2dGM0REUGtDamFFQ3FUTW5DYzV0SGIyVGVULXBwakVnWWU0cHpMV0dzSFpKRzJyRTF0OHBJZjJ4cGxiNktHYm9hc2s?oc=5"
   },
   {
+   "id": "12bffbf7c667",
+   "cat": "IT",
+   "tags": [],
+   "title": "샤페론, 아토피·안구건조증 신약 후보물질 일본 특허 등록 결정",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-24 10:48",
+   "url": "https://www.hankyung.com/article/202612240307i"
+  },
+  {
+   "id": "9576642261ed",
+   "cat": "사회",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "최태원, 노소영에 재산분할금 9440억원 지급 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:47",
+   "url": "https://www.hankyung.com/article/202612240297i"
+  },
+  {
    "id": "481eccd06b23",
    "cat": "경제",
    "tags": [],
@@ -153,6 +255,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 10:45",
    "url": "https://zdnet.co.kr/view/?no=20261224102722"
+  },
+  {
+   "id": "46fba8cd15a1",
+   "cat": "IT",
+   "tags": [],
+   "title": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-24 10:45",
+   "url": "https://www.hankyung.com/article/202612240257i"
   },
   {
    "id": "ee7d71f245e5",
@@ -233,6 +345,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800111"
   },
   {
+   "id": "5ebf625a015c",
+   "cat": "IT",
+   "tags": [],
+   "title": "집에 있다가 저체온증까지…성탄절 강추위 앞두고 한랭질환 비상",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-24 10:36",
+   "url": "https://www.hankyung.com/article/202612240237i"
+  },
+  {
    "id": "4f144b36a7db",
    "cat": "공시",
    "tags": [
@@ -289,6 +411,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261224103237"
   },
   {
+   "id": "1f1f56367056",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "대법, “최태원, 노소영에 9440억원 현급 지급” 확정",
+   "desc": "최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 소송이 마무리됐다. 대법원 2부(주심 김성수 대법관)는 24일 최 회장과 노 관장의 재산분할 소송 재상고심에서 최 회장의 재상고를 기각했다. 이에 최 회장…",
+   "src": "전자신문",
+   "date": "2026-12-24 10:33",
+   "url": "https://www.etnews.com/20261224000051"
+  },
+  {
+   "id": "286da222abc5",
+   "cat": "IT",
+   "tags": [],
+   "title": "연말에 베트남 여행 가려는데…뎅기열 확산에 질병청 경고",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-24 10:33",
+   "url": "https://www.hankyung.com/article/202612240225i"
+  },
+  {
    "id": "ffb9c2631d1d",
    "cat": "일반",
    "tags": [],
@@ -312,6 +456,16 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41aXQ4bjVGaEJZZ3NTeFpaeUMzUzY0Z283WkZrLU9hbkNKQzNnYlpXS2lUU1VORVpMSG9tN29kanFpMFVxMHZrajdWT2F5YUppQzM1S1dVOGtfNkhBQ0FB?oc=5"
   },
   {
+   "id": "916a40d33a2e",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '가짜 수산업자 금품수수' 박영수 前특검, 벌금 1000만원 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:31",
+   "url": "https://www.hankyung.com/article/2026122402247"
+  },
+  {
    "id": "7e8e5ade6647",
    "cat": "경제",
    "tags": [
@@ -323,6 +477,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 10:30",
    "url": "https://www.hankyung.com/article/202612240026i"
+  },
+  {
+   "id": "850888e2bfb4",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "의사도 간호사도 배치했는데…신생아환자 없어 상급종합병원 탈락",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-24 10:29",
+   "url": "https://www.hankyung.com/article/202612240201i"
   },
   {
    "id": "0982bc1211ad",
@@ -345,6 +511,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 10:28",
    "url": "https://www.hankyung.com/article/202612240157i"
+  },
+  {
+   "id": "daab765e4eb7",
+   "cat": "사회",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[속보] 대법 \"최태원, 노소영에 9440억원 현금 지급\" 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:27",
+   "url": "https://www.hankyung.com/article/202612240204i"
   },
   {
    "id": "5b59751028a0",
@@ -402,6 +580,18 @@
    "url": "https://www.hankyung.com/article/202612240189g"
   },
   {
+   "id": "26638b759981",
+   "cat": "사회",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[속보] 대법 \"최태원, 노소영에 9440억원 현금 지급\" 확정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:24",
+   "url": "https://www.hankyung.com/article/2026122401927"
+  },
+  {
    "id": "1160383485de",
    "cat": "IT",
    "tags": [],
@@ -410,6 +600,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 10:23",
    "url": "https://zdnet.co.kr/view/?no=20261224102327"
+  },
+  {
+   "id": "9531232011c6",
+   "cat": "사회",
+   "tags": [],
+   "title": "최강창민 \"환아들에 크리스마스 기쁨 전해지길\"…5000만원 기부",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:23",
+   "url": "https://www.hankyung.com/article/202612240137H"
   },
   {
    "id": "7804cefe3311",
@@ -498,6 +698,16 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ud1JIRGotYVBnMy1PNlYtaFh6WE5FazBQaGRNTjRHU3VJM18xaGFIYnIteEtHck92UHR6RDUwbzFzWUNJOE9KNw?oc=5"
   },
   {
+   "id": "b5840473d6ad",
+   "cat": "일반",
+   "tags": [],
+   "title": "스트레이 키즈, 美 CNN 새해 전야 특집서 스페셜 퍼포먼스",
+   "desc": "그룹 스트레이 키즈(Stray Kids)가 세계를 잇는 새해 전야 방송에서 특별한 퍼포먼스를 펼친다. 23일(현지시간) 미국 CNN 공식 홈페이지에 실린 기사에 따르면 스트레이 키즈는 31일 오전 7시(현지시간) 방…",
+   "src": "전자신문",
+   "date": "2026-12-24 10:15",
+   "url": "https://www.etnews.com/20261224000042"
+  },
+  {
    "id": "abdc7ddca88a",
    "cat": "IT",
    "tags": [],
@@ -573,6 +783,16 @@
    "url": "https://www.hankyung.com/article/202612240030i"
   },
   {
+   "id": "e37dc5c6ffa6",
+   "cat": "사회",
+   "tags": [],
+   "title": "김재중이 만든 보이그룹인데…멤버 사생활 폭로에 '발칵'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:09",
+   "url": "https://www.hankyung.com/article/202612240011H"
+  },
+  {
    "id": "5b53c1821070",
    "cat": "증권",
    "tags": [],
@@ -581,6 +801,26 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 10:07",
    "url": "https://www.hankyung.com/article/202612238121i"
+  },
+  {
+   "id": "10fb62c03056",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 조희대 측 \"대법원장 직무정지 가처분은 추후 결론\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:06",
+   "url": "https://www.hankyung.com/article/2026122400907"
+  },
+  {
+   "id": "0664e107f7e0",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 조희대 측 \"탄핵심판 재판관 기피 신청 잠정 보류\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-24 10:05",
+   "url": "https://www.hankyung.com/article/2026122400887"
   },
   {
    "id": "f5ca37e1f24a",
@@ -982,6 +1222,18 @@
    "src": "DART 공시",
    "date": "2026-12-24 09:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800055"
+  },
+  {
+   "id": "b9f2f783884a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[美 의존 보고서③] 관세 합의에도 끝나지 않은 통상 압박…대미투자·현지생산 부담↑ - 투데이신문",
+   "desc": "[美 의존 보고서③] 관세 합의에도 끝나지 않은 통상 압박…대미투자·현지생산 부담↑ 투데이신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:36",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wX0h1M21KUENRYVM4YTBtVkRXMUtRTGZGa1NpMUE1RmEyRTFwRzgtVURWelNhb1ZVTjVEOTFXX3pFV0duRXlvOVlURk00TFNaWmt3ajU1X0FZa1kwbkdRci11ZmRYejlnY3pj0gFvQVVfeXFMTmszS1p1YXE2NElZTFRrUjNRVkc5dEZlNkMwQWJUeWYxNmRzU1Y1blJMb2dGQUcxNHpKR1QzYXR3Y01BQ3VMUnJHNWg0NHBKemtEZGlOdG1pXzJIRjR5ZDBEU2poNUJUS2E5T3ZwbHR3?oc=5"
   },
   {
    "id": "d3e984308a3e",
@@ -1394,6 +1646,18 @@
    "url": "https://www.hankyung.com/article/202612249690i"
   },
   {
+   "id": "57fbb405add9",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "미중, 무역휴전 6개월 연장 합의…반도체·희토류 갈등은 물음표 - 직썰",
+   "desc": "미중, 무역휴전 6개월 연장 합의…반도체·희토류 갈등은 물음표 직썰",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:14",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWk4yRlh1WnVEczRrQllpUzdLbGlvRGFtWDY4a1VtNUpBSWdqN1hMRXpDMm5JQTBDWHFjb1I1QkFNWVI0d2FtUk10NF96bzA1R0JjS1ZGb0FIc3ZtbzA0YTFERlg5VTVD0gFsQVVfeXFMTkxYT0gxQ3RTNWdfSHgxX0hTcXVjVGo4NDFKbWx1M2VQQUlmZ1ZSbldxVWJMdUM0Qmcxb2hwQVh4SnpnY3Z2OFl3d1JHenpUcXVNMlp2djkySldnX1pnM3NRaGRGd2c2dmZOZkVq?oc=5"
+  },
+  {
    "id": "3ea9a35d3c15",
    "cat": "증권",
    "tags": [],
@@ -1415,6 +1679,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 09:13",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4tbnJOdGhrMlJhLXJueW4zVVM2Y2ZfVFp6OFdRcDVPQnV4ZXhyVThVOHA0SkVjVHdITnVTdXdMNWdMUGFZa0E?oc=5"
+  },
+  {
+   "id": "1c7411e374a7",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "앤트로픽 11% 급등...트럼프 칩 수출통제법 ‘거부권’ 기대 [뉴욕증시] - 매일경제",
+   "desc": "앤트로픽 11% 급등...트럼프 칩 수출통제법 ‘거부권’ 기대 [뉴욕증시] 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 09:13",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03QjV2V2w1QXhzRm1JVVJRbXBRVW1JSXJNX3ozNFhtTHJ0QzdNNkliSHRMR3A1d2FlbU91ZHRxSFNydEFoR25QQm1NWjhlMzRUUUE?oc=5"
   },
   {
    "id": "5667e08252ca",
