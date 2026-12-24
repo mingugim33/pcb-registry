@@ -1,7 +1,161 @@
 {
  "month": "2026-12",
- "count": 16062,
+ "count": 16080,
  "items": [
+  {
+   "id": "5d3127b726d9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)신한카드 - 주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000493"
+  },
+  {
+   "id": "d5f73a6905d0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)SK시그넷 - 주권매매거래정지 (주식의 병합, 분할 등 전자등록 변경, 말소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224600640"
+  },
+  {
+   "id": "70e2ffd1eedb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美·中, 무역 휴전 6개월 더…반도체 ‘수출통제법’이 새 불씨 - 한국경제",
+   "desc": "美·中, 무역 휴전 6개월 더…반도체 ‘수출통제법’이 새 불씨 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 16:13",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVEZNRzNQbWtnZDJwanRWa0l0SUlhYW1qS1pocndwNmtJSFd3ZURxNGJpMnZIandzcDBVQ1ZsRjlrbUc4WW1PcTNGM2VhWmJzM1VEd2NHXzBvQQ?oc=5"
+  },
+  {
+   "id": "a949061c1f83",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이직랜드 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900614"
+  },
+  {
+   "id": "8cb2f7cdf754",
+   "cat": "국제",
+   "tags": [],
+   "title": "[중국증시-마감] 美·中 무역 휴전 연장에 반등 - KB Think",
+   "desc": "[중국증시-마감] 美·中 무역 휴전 연장에 반등 KB Think",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 16:09",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLLUgyNHptb0duTS1SdWxadHAyckQyTzFnaEFfejd6VjN0VHMzSjZjMHpGM3FkV0h0azlaczhEeWNfbUREVEo1VWZsdkIzclhfT3pYRm5MV1o2SVhodnJIUE0wUFJmX3hjR2Z3NThNRWhwdw?oc=5"
+  },
+  {
+   "id": "6d458dce100c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이비온 - 투자판단관련주요경영사항 (ABN501 공동개발 및 라이선스 계약 해지)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900471"
+  },
+  {
+   "id": "970b7960305d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)캐스텍코리아 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900559"
+  },
+  {
+   "id": "5e22c2bbbb68",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유캐스트 - 단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900541"
+  },
+  {
+   "id": "4b69196edee8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유캐스트 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900540"
+  },
+  {
+   "id": "38238790d8b7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)일신석재 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800578"
+  },
+  {
+   "id": "351090b24731",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)LS - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:03",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800608"
+  },
+  {
+   "id": "5b4e104a594e",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "삼성, 엑시노스 2700 칩 배치 바꿔 열 잡았다",
+   "desc": "삼성전자가 2세대 2나노(nm) 공정을 적용한 차세대 모바일 애플리케이션프로세서(AP) '엑시노스 2700'의 세부 사양을 공개했다. AP와 D램의 배치 구조를 변경해 방열 성능을 개선하고 인공지능(AI) 연산 성능…",
+   "src": "디일렉",
+   "date": "2026-12-24 16:02",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67394"
+  },
+  {
+   "id": "25eeb9852418",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)녹십자홀딩스 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-24 16:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000475"
+  },
   {
    "id": "b2e22ce1a77f",
    "cat": "업무",
@@ -269,6 +423,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000388"
   },
   {
+   "id": "e79d8d746f07",
+   "cat": "경제",
+   "tags": [],
+   "title": "해외선 가속페달, 안방선 브레이크…중국차의 씁쓸한 현실 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 15:33",
+   "url": "https://www.hankyung.com/article/202612240853i"
+  },
+  {
    "id": "308e8585c6bd",
    "cat": "국제",
    "tags": [],
@@ -299,6 +463,16 @@
    "src": "DART 공시",
    "date": "2026-12-24 15:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800426"
+  },
+  {
+   "id": "23452f801173",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"손질할 시간 없어요\"…연말 식당가 간편식재료 불티",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 15:31",
+   "url": "https://www.hankyung.com/article/202612241004g"
   },
   {
    "id": "ce38a4f5ab30",
@@ -363,6 +537,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 15:20",
    "url": "https://www.hankyung.com/article/2026122409736"
+  },
+  {
+   "id": "0ae347f11e01",
+   "cat": "경제",
+   "tags": [],
+   "title": "타일러, 요즘 뭐 하나 했더니…한글로 日 돈키호테 뚫었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 15:18",
+   "url": "https://www.hankyung.com/article/202612240961g"
   },
   {
    "id": "dc45a816d495",
@@ -445,6 +629,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 15:14",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3BXTXc3VTBrWWtWUXNTSmFpT3ZoOXJSWXpudmt0LTFzSFliM1oyS3hoZjNUZ2h0Y2pBX2dLbTlPa2Y2UG1ueXNCakpIX0Y4Y041LWZ3S096M2xUX2FmbXVOLUQ3X0ZrYjVRdEhSUGx4UEMwb0pKVTN5RWRMcHRsVg?oc=5"
+  },
+  {
+   "id": "02654e9ab98b",
+   "cat": "경제",
+   "tags": [],
+   "title": "매장 늘리던 무신사가 달라졌다…강남·명동 편집숍 접는 이유 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-24 15:11",
+   "url": "https://www.hankyung.com/article/202612240950i"
   },
   {
    "id": "07d73f1ce7a4",
@@ -4547,6 +4741,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-24 08:27",
    "url": "https://www.hankyung.com/article/202612249581i"
+  },
+  {
+   "id": "57eb78e291bb",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\" - 글로벌경제신문",
+   "desc": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\" 글로벌경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-24 08:27",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CQmJoS1FlWlNyUjFOUHBfVE1RdGJ5bHlMcTV0UzAwNFdZaW5GbTVFZzViYnJpWUUtbkk4T1hHVkpBQmlnYy16dTVBYzNMMDgtYWVRTHp2YlBIMl9Hd2t4YzZtZU5yMFo5LVJaOFdVR2PSAXBBVV95cUxNQkJiaEtRZVpTclIxTlBwX1RNUXRieWx5THE1dFMwMDRXWWluRm01RWc1YmJyaVlFLW5JOE9YR1ZKQUJpZ2MtenU1QWMzTDA4LWFlUUx6dmJQSDJfR3dreGM2bWVOcjBaOS1SWjhXVUdj?oc=5"
   },
   {
    "id": "4fee7acf89a5",
