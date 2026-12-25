@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-25 14:15",
+ "updated": "2026-12-25 14:30",
  "count": 4000,
  "items": [
+  {
+   "id": "867aa923745e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[경제브리핑] 미국 트럼프 대통령, 對中 반도체 수출통제 강화 법안에 서명할 방침 - THE NEWS",
+   "desc": "[경제브리핑] 미국 트럼프 대통령, 對中 반도체 수출통제 강화 법안에 서명할 방침 THE NEWS",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 14:14",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81U1ZWWHZUMGk3LUo0WlFGVW1LOWRxTDZ3NnZpcUtGVzNid24wUFNORlZsbG5fTWpLWXgwWnptSFlLWVZGcUdkLTcwM1lFcFN6UUV2VDNpUmw3UUx5S3JoOTVNbk10V0tvM0NJ0gFvQVVfeXFMT29MSlhUcXEtTmVHVXVvcExQNFBDOE8xZHVSM2dvZHRDSHlGZXV1U3JjVG5udmo3THdENjBmamhONE1yc2c2aGZiRzFieFFnUWNydWQ2enVMbmxBWmtqaXFSeTlpeDJWcDdrOTVHNW1r?oc=5"
+  },
   {
    "id": "adec89b8a48d",
    "cat": "IT",
@@ -11,6 +23,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-25 14:00",
    "url": "https://zdnet.co.kr/view/?no=20261225120836"
+  },
+  {
+   "id": "4d33dfcb120c",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "로봇 손가락에 하루 새 20% 급등…울던 부품주의 반전",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 14:00",
+   "url": "https://www.hankyung.com/article/202612240815i"
   },
   {
    "id": "fb7fac686db9",
@@ -31,6 +55,26 @@
    "src": "전자신문",
    "date": "2026-12-25 13:40",
    "url": "https://www.etnews.com/20261225000046"
+  },
+  {
+   "id": "af5c4eaf717c",
+   "cat": "경제",
+   "tags": [],
+   "title": "中, 기업 해외송금 문턱 낮춘다…한국 기업 자금 운용 숨통 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 13:39",
+   "url": "https://www.hankyung.com/article/202612252094i"
+  },
+  {
+   "id": "38689cb8fe6c",
+   "cat": "증권",
+   "tags": [],
+   "title": "'개미들, 이번에도 실수하면 안 됩니다'…뼈 때리는 조언 [2027 증시를 묻다]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 13:37",
+   "url": "https://www.hankyung.com/article/2026121133756"
   },
   {
    "id": "980bd6318709",
@@ -112,7 +156,7 @@
    "id": "c7f562a383ad",
    "cat": "경제",
    "tags": [],
-   "title": "\"이건 백화점 가도 못 사요\"…1000만원 샤넬백 300만원에 득템 [박수림의 요즘 여기]",
+   "title": "\"이건 백화점 가도 못 사요\"…1000만원→300만원 '득템' [박수림의 요즘 여기]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-25 13:00",
@@ -137,6 +181,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 12:57",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wUzl1ektzSE96WWRrQ2hqT1pNZ1ctN3RacFg2MHlEZEhYQWpQNGlhZmU3cU11QmlhZjRoTU9CQzlkM19BOElTVGMyNDdSa3VtME1QLVJkZHdzX0HSAWBBVV95cUxQQWZvWjdXRmp6TWtWM0YwaVlFLXQ5RDczdUVVTWJYbWNVRkd6Ty0xVW05dXZGejIyS3lKcS1uQkpWVWxlTEFKd0tSbi1vc0tBaVcxU01mNF9lRVQwclZPaUQ?oc=5"
+  },
+  {
+   "id": "f15902168c46",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" - 연합뉴스",
+   "desc": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 12:57",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBZm9aN1dGanpNa1YzRjBpWUUtdDlENzN1RVVNYlhtY1VGR3pPLTFVbTl1dkZ6MjJLeUpxLW5CSlZVbGVMQUp3S1JuLW9zS0FpVzFTTWY0X2VFVDByVk9pRNIBYEFVX3lxTFBBZm9aN1dGanpNa1YzRjBpWUUtdDlENzN1RVVNYlhtY1VGR3pPLTFVbTl1dkZ6MjJLeUpxLW5CSlZVbGVMQUp3S1JuLW9zS0FpVzFTTWY0X2VFVDByVk9pRA?oc=5"
   },
   {
    "id": "aa7b0c62219a",
@@ -43755,62 +43809,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 10:31",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10ZmVKQU5pdUU2ZnNybGppQk5lQ3R0Y1E2U1ZfZ2VYX2ZYXzZ3NGQ2WmZqMF9SaHNlMTNnT1YwT0s3RXM5V052MFZ6cnNXZUJiWF9tdGZ2UzEyRVZvRlVvVlplTTgxaEhOV0pSb1UwTljSAXRBVV95cUxPbFhGa25wZ1g0eVNvQ0dSVlBETzJmSjRNY191cmpIbFhibnZFNG5rMUVBbTJseV94MHpJR3dnTGxQSmQ4VlNsNk1udVRkVlF3ZTkweUsxNjB5Z1pKSFhmN0hLSlFlekdJYVl2d2Fyc0l4TFZ5MA?oc=5"
-  },
-  {
-   "id": "4603c7f380c7",
-   "cat": "연예",
-   "tags": [],
-   "title": "오선, 뮤직비디오 무려 5개…'숨, 을' 파격 프로모션",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-21 10:31",
-   "url": "https://www.hankyung.com/article/202612212292H"
-  },
-  {
-   "id": "d0a1f1d73be3",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美상원, 중국 AI 반도체 봉쇄법 통과…첨단칩 수출통제 강화 - 데일리안",
-   "desc": "美상원, 중국 AI 반도체 봉쇄법 통과…첨단칩 수출통제 강화 데일리안",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 10:29",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcnExeXdlWXJ1cUlZaUxhQXllMFNtaGJtVkFzdEJxQ1BSMmlhdFpIRkN1djdnWGhRUkctblBidEJOWUhYOThfeXR4eTRoWjZuUEtCTmdydUgtQ09TQVNyOWxLSDlpdU43RExQRGxVU082UWdablJaaVlsaUdGYXZqWTNCT2tqNUdMekJiYTRSVGxJRVJXcWRQc1UyNjRUR0V1MjJoOU51dVE0el9reG5uVWRZdWljMjRDbFZlM1F0bThmbmZNeXBROXFqZGpPUmNna2NYWE9kNWFMMEJqTU5SNFRCYlJHdERWXzJMaFlNaHVTZ29hSVVTQWJqaC0zcUhqT2Vz?oc=5"
-  },
-  {
-   "id": "f14beeda90af",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美상원, 중국 AI 반도체 봉쇄법 통과…첨단칩 수출 통제 강화 - 데일리안",
-   "desc": "美상원, 중국 AI 반도체 봉쇄법 통과…첨단칩 수출 통제 강화 데일리안",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 10:29",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lMkdEY2phcUF4NTk3ZGZhbzdaSUF5ZmltM2NVQ2EyMFllNHZVbGtZN0FwNnYwbmtialVMaUFMM2NLZGdxbG5HQzdwYWZIbFZpTGN6RV9uSQ?oc=5"
-  },
-  {
-   "id": "aac238731863",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "롯데케미칼, 4200억 쏟아부은 합성고무 사업 '비상'⋯中 반덤핑 관세 5년 연장 - 엠투데이",
-   "desc": "롯데케미칼, 4200억 쏟아부은 합성고무 사업 '비상'⋯中 반덤핑 관세 5년 연장 엠투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 10:29",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLbmlFSkd5b3FHeUt0enZuMHphUDBjNkR1VEdpd2lGVDVET05fVUZzYkVZYTFjVFZ6RGx2VGlXX0labmVGS0FMb3VrOVlHTnFWYTlsNFZyV2NsOVh1NDNNTFZMQWpJeUQ4MjltMVplMA?oc=5"
-  },
-  {
-   "id": "2f828f528089",
-   "cat": "업무",
-   "tags": [],
-   "title": "대한전선, 해저케이블 포설선 '대한커넥터' 공개",
-   "desc": "대한전선이 주요 고객사를 대상으로 해저케이블 생산과 시공 역량을 소개했다.대한전선은 지난 18일 부산 감천항에서 해저케이블 포설선(CLV) '대한커넥터' 승선 행사를 개최했다고 21일 밝혔다.국내외 발전사와 해상풍력…",
-   "src": "디일렉",
-   "date": "2026-12-21 10:28",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67120"
   }
  ]
 }
