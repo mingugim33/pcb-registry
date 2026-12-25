@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-25 17:15",
+ "updated": "2026-12-25 17:30",
  "count": 4000,
  "items": [
+  {
+   "id": "fbc8be5f890f",
+   "cat": "IT",
+   "tags": [],
+   "title": "[2회 직스캐드 AX 경진대회] 박이정 학생 \"기계설계 이해 넓히고 큰 성취감\"",
+   "desc": "[지디넷코리아]AI 설계 소프트웨어 전문기업 직스테크놀로지가 전국 고등학생과 대학생을 대상으로 실시한 ‘제2회 ZYXCAD AX 경진대회-Design Your Dreams with ZYX’ 행사에서 영예의 특별 대상…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 17:27",
+   "url": "https://zdnet.co.kr/view/?no=20261225172700"
+  },
+  {
+   "id": "27462e89265c",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "미국 반도체 수출 규제에 무역전쟁 우려 재점화…위안화 약세 - Investing.com 한국어",
+   "desc": "미국 반도체 수출 규제에 무역전쟁 우려 재점화…위안화 약세 Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 17:07",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnRVpxX3BYbzNaOVJlYUNxMGhLd3ZCMmN6YmM4dWxyUENuZGpOTFU5NXhKT1ZNVmR3YTk2Z2JvemRsazQxak1YRVJjSFE0Qmd5UmNISjQtQnVjUWxiVllnVEJXSzRoZlk?oc=5"
+  },
+  {
+   "id": "ea3f0ccd94fb",
+   "cat": "경제",
+   "tags": [],
+   "title": "모르면 줄줄 새는 보험료…실손보험료 연 186만원 아끼는 방법",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 17:00",
+   "url": "https://www.hankyung.com/article/202612240557i"
+  },
+  {
+   "id": "c1246d649189",
+   "cat": "증권",
+   "tags": [],
+   "title": "실적 부진에도 주가 뛴 현대차그룹주, 현 시점 투자전략은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 17:00",
+   "url": "https://www.hankyung.com/article/202612241063i"
+  },
+  {
+   "id": "a942c3f573b0",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 25일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 16:59",
+   "url": "https://www.hankyung.com/article/202612252248i"
+  },
+  {
+   "id": "a01f26a0eb50",
+   "cat": "증권",
+   "tags": [],
+   "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 16:58",
+   "url": "https://www.hankyung.com/article/202612102543i"
+  },
   {
    "id": "417395927206",
    "cat": "사회",
@@ -25,10 +88,20 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmRFJtN3VXUGJsOXpxWWdmc19vdXpIUjNkbFRKUVF5R3lrRm1ZMVNNeDFodGszM1pUVVktQnRBd3R2aG90OXpySGNlWFRsNkgyNVVhTzFNdTBBUEgxRUE?oc=5"
   },
   {
+   "id": "956e66ead953",
+   "cat": "증권",
+   "tags": [],
+   "title": "개미들 '삼성전자' 살 때, 외국인은 '이 종목' 샀다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 16:30",
+   "url": "https://www.hankyung.com/article/202612241222i"
+  },
+  {
    "id": "4ffbbef1d74c",
    "cat": "증권",
    "tags": [],
-   "title": "월가가 경고한 2027년 투자자가 주의해야 할 '7가지 역설'[빈난새의 빈틈없이 마켓]",
+   "title": "'2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이 마켓]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-25 16:22",
@@ -38,7 +111,7 @@
    "id": "7fd45cbd1096",
    "cat": "경제",
    "tags": [],
-   "title": "크리스마스에도 새벽 2시부터 줄 섰다…추위 뚫고 터진 '이곳' 대박",
+   "title": "\"추워도 이건 꼭 사야죠\"…크리스마스 새벽 2시부터 '북새통'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-25 16:20",
@@ -78,7 +151,7 @@
    "id": "d61aa79099e3",
    "cat": "경제",
    "tags": [],
-   "title": "\"중국車는 다 똑같네\"…전기차 잘나간다지만 '닮은꼴 딜레마' [최수진의 모빌리티톡]",
+   "title": "'잘나가면 뭐하나, 다 거기서 거긴데'… 중국車에 무슨 일이 [최수진의 모빌리티톡]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-25 16:00",
@@ -283,6 +356,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-25 14:40",
    "url": "https://www.hankyung.com/article/2026122521457"
+  },
+  {
+   "id": "257a773d9518",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"트럼프 임기 말까지 아니면 연장 없다\"…결렬 직전까지 간 미중 무역협상 - 시애틀N",
+   "desc": "\"트럼프 임기 말까지 아니면 연장 없다\"…결렬 직전까지 간 미중 무역협상 시애틀N",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 14:35",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53SVA3NFhHX1BqNlpaSVpmNW9BeDlJQkxxU29wbWVuVFZ6LTJuSXdyQUtEcThrSE9mQnZSb09vNWh1WF85bWZ4YkVGbw?oc=5"
   },
   {
    "id": "af97aee8fa45",
@@ -43729,88 +43814,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 11:11",
    "url": "https://zdnet.co.kr/view/?no=20261221111136"
-  },
-  {
-   "id": "a63193029dfd",
-   "cat": "IT",
-   "tags": [],
-   "title": "밸브, 외부 주최 체험판 행사 제한…'스팀 넥스트 페스트' 취소 영향",
-   "desc": "[지디넷코리아]밸브가 PC 게임 유통 플랫폼 스팀에서 외부 개발사와 퍼블리셔 등이 주최하는 체험판 중심 행사를 제한한다. 새해 2월 개최 예정이던 '스팀 넥스트 페스트'를 취소한 이후 대체 행사 신청이 급증했으나 게…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 11:10",
-   "url": "https://zdnet.co.kr/view/?no=20261221094853"
-  },
-  {
-   "id": "ce04282f4bd7",
-   "cat": "일반",
-   "tags": [],
-   "title": "카카오, KAIST와 AI 가치 측정 지표 'STEPS' 개발…올해 사회경제적 가치 5506억원 추산",
-   "desc": "카카오의 인공지능(AI) 기술과 서비스가 올해 창출한 사회경제적 가치가 5506억원에 달하는 것으로 추산됐다. 2030년에는 연간 최대 1조8225억원에 이를 전망이다. 카카오는 지난 18일 서울 서대문구 이화여대에…",
-   "src": "전자신문",
-   "date": "2026-12-21 11:10",
-   "url": "https://www.etnews.com/20261221000184"
-  },
-  {
-   "id": "004d534895ba",
-   "cat": "IT",
-   "tags": [],
-   "title": "헥토월렛원, 'K-의료' 외국인 결제에 스테이블코인 활용 추진",
-   "desc": "[지디넷코리아]헥토이노베이션 자회사 헥토월렛원이 개정 외국환거래법에 따른 가상자산이전업 등록을 마쳤으며, 이를 토대로 한국을 방문한 외국인을 대상으로 한 국내 의료 결제 시장에서 스테이블코인 활용 사업을 추진한다고…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 11:09",
-   "url": "https://zdnet.co.kr/view/?no=20261221110246"
-  },
-  {
-   "id": "35d2dedea6a1",
-   "cat": "IT",
-   "tags": [],
-   "title": "배경훈 부총리 \"2030년 피지컬 AI 1강…승부처는 데이터\"",
-   "desc": "[지디넷코리아]\"우리는 2030년 피지컬 인공지능(AI) 세계 1강을 꿈꾸고 있습니다. 피지컬 AI의 첫 번째 승부처는 데이터라고 생각합니다. 이를 위해 대한민국을 전 세계에서 피지컬 AI 데이터 실증랩을 가장 잘…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 11:06",
-   "url": "https://zdnet.co.kr/view/?no=20261221110421"
-  },
-  {
-   "id": "4ef65f515d34",
-   "cat": "IT",
-   "tags": [],
-   "title": "민테크, 고체산화물 연료전지 스택 모듈 평가 시스템 구축 계약",
-   "desc": "[지디넷코리아]배터리 진단 전문 기업 민테크(대표 홍영진)는 푸른기술에너지와 고체산화물 연료전지(SOFC) 스택 모듈 평가시스템 공급계약을 체결했다고 21일 밝혔다. 계약금액은 전년도 매출액의 16.18%에 해당하는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 11:05",
-   "url": "https://zdnet.co.kr/view/?no=20261221110522"
-  },
-  {
-   "id": "ab35e673b616",
-   "cat": "IT",
-   "tags": [],
-   "title": "[AI 리더스] 송호철 \"직원 뽑듯 AI도 채용…조직도가 달라진다\"",
-   "desc": "[지디넷코리아]회사에 인사 담당자가 필요하다. 채용 메뉴를 열고 업무에 적합한 인재를 골랐다. 이름을 짓고 사내 이메일 주소를 발급한 뒤 인사팀에 배치했다. 새로 입사한 직원은 다름 아닌 인공지능(AI)이다.최근 지…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 11:05",
-   "url": "https://zdnet.co.kr/view/?no=20261221103003"
-  },
-  {
-   "id": "d8123e3048fb",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美상원, AI칩 수출통제 패키지 만장일치 통과…하원 21일 표결에 반도체주 촉각 - ISSUE ON (이슈온)",
-   "desc": "美상원, AI칩 수출통제 패키지 만장일치 통과…하원 21일 표결에 반도체주 촉각 ISSUE ON (이슈온)",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 11:04",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZVnRlVmRrZjA1NGNwNTFiSVI5WXEwVHBHWHI4SlVPb3RUanZwejQwalc0VEstTzIwdHZ4U2VieEhpVkJuSklZbmFZczVEcFBHYl8wRmoxRVhOU1dTYmRPMUpXeWpEOEo2WWlv?oc=5"
-  },
-  {
-   "id": "d0758838e4d2",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼성운용, 내년 'KODEX ETF' 분배금 지급 하루 당긴다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 11:04",
-   "url": "https://www.hankyung.com/article/2026122123896"
   }
  ]
 }

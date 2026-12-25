@@ -1,7 +1,70 @@
 {
  "month": "2026-12",
- "count": 16666,
+ "count": 16674,
  "items": [
+  {
+   "id": "fbc8be5f890f",
+   "cat": "IT",
+   "tags": [],
+   "title": "[2회 직스캐드 AX 경진대회] 박이정 학생 \"기계설계 이해 넓히고 큰 성취감\"",
+   "desc": "[지디넷코리아]AI 설계 소프트웨어 전문기업 직스테크놀로지가 전국 고등학생과 대학생을 대상으로 실시한 ‘제2회 ZYXCAD AX 경진대회-Design Your Dreams with ZYX’ 행사에서 영예의 특별 대상…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 17:27",
+   "url": "https://zdnet.co.kr/view/?no=20261225172700"
+  },
+  {
+   "id": "27462e89265c",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "미국 반도체 수출 규제에 무역전쟁 우려 재점화…위안화 약세 - Investing.com 한국어",
+   "desc": "미국 반도체 수출 규제에 무역전쟁 우려 재점화…위안화 약세 Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 17:07",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnRVpxX3BYbzNaOVJlYUNxMGhLd3ZCMmN6YmM4dWxyUENuZGpOTFU5NXhKT1ZNVmR3YTk2Z2JvemRsazQxak1YRVJjSFE0Qmd5UmNISjQtQnVjUWxiVllnVEJXSzRoZlk?oc=5"
+  },
+  {
+   "id": "ea3f0ccd94fb",
+   "cat": "경제",
+   "tags": [],
+   "title": "모르면 줄줄 새는 보험료…실손보험료 연 186만원 아끼는 방법",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 17:00",
+   "url": "https://www.hankyung.com/article/202612240557i"
+  },
+  {
+   "id": "c1246d649189",
+   "cat": "증권",
+   "tags": [],
+   "title": "실적 부진에도 주가 뛴 현대차그룹주, 현 시점 투자전략은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 17:00",
+   "url": "https://www.hankyung.com/article/202612241063i"
+  },
+  {
+   "id": "a942c3f573b0",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 25일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 16:59",
+   "url": "https://www.hankyung.com/article/202612252248i"
+  },
+  {
+   "id": "a01f26a0eb50",
+   "cat": "증권",
+   "tags": [],
+   "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 16:58",
+   "url": "https://www.hankyung.com/article/202612102543i"
+  },
   {
    "id": "417395927206",
    "cat": "사회",
@@ -23,6 +86,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 16:37",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmRFJtN3VXUGJsOXpxWWdmc19vdXpIUjNkbFRKUVF5R3lrRm1ZMVNNeDFodGszM1pUVVktQnRBd3R2aG90OXpySGNlWFRsNkgyNVVhTzFNdTBBUEgxRUE?oc=5"
+  },
+  {
+   "id": "956e66ead953",
+   "cat": "증권",
+   "tags": [],
+   "title": "개미들 '삼성전자' 살 때, 외국인은 '이 종목' 샀다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 16:30",
+   "url": "https://www.hankyung.com/article/202612241222i"
   },
   {
    "id": "4ffbbef1d74c",
@@ -283,6 +356,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-25 14:40",
    "url": "https://www.hankyung.com/article/2026122521457"
+  },
+  {
+   "id": "257a773d9518",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"트럼프 임기 말까지 아니면 연장 없다\"…결렬 직전까지 간 미중 무역협상 - 시애틀N",
+   "desc": "\"트럼프 임기 말까지 아니면 연장 없다\"…결렬 직전까지 간 미중 무역협상 시애틀N",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 14:35",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53SVA3NFhHX1BqNlpaSVpmNW9BeDlJQkxxU29wbWVuVFZ6LTJuSXdyQUtEcThrSE9mQnZSb09vNWh1WF85bWZ4YkVGbw?oc=5"
   },
   {
    "id": "af97aee8fa45",
