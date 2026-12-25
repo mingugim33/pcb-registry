@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-25 18:45",
+ "updated": "2026-12-25 19:00",
  "count": 4000,
  "items": [
+  {
+   "id": "f9e65b6c1130",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+   "desc": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 18:51",
+   "url": "https://zdnet.co.kr/view/?no=20261225143351"
+  },
+  {
+   "id": "fcd1c3efb7ec",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[올댓차이나] 中 증시, 미국 반도체 수출통제 우려에 반락…창업판 2.18%↓ - 뉴시스",
+   "desc": "[올댓차이나] 中 증시, 미국 반도체 수출통제 우려에 반락…창업판 2.18%↓ 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 18:51",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMVFiS0MwRE9kTXhmLV9IWllvNGVzckJlckhteHkzc29BcG0way1lNVlTYnc4d0ZoRHV3U0JXZm4zRjNqeHluOHFrdW5jVjljR2RreW1Eb0twVldIakRHMNIBeEFVX3lxTE1Ed0FCdk1jYjcwVjU0WHNkdmN5RWE4TFlZQ3diSHNsZTJkajEzQXczMlZ1bW5fa05pOVJzaE8tOEpsVWFIRXpSZlZsZkFzRGlRQW1RZWlQQmpDZXh2RHNmcDlVcTNXalBURFBEeHh5cHIxTVUtWWs3Sw?oc=5"
+  },
+  {
+   "id": "547fa8269331",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 휴머노이드 로봇 핵심 기술 수출 통제… ‘글로벌 로봇 공급망’ 충격파 - 한국안전뉴스",
+   "desc": "중국, 휴머노이드 로봇 핵심 기술 수출 통제… ‘글로벌 로봇 공급망’ 충격파 한국안전뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 18:43",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnb2hLZ09rX3hQTVE1WG5uUmlMclBhd0xoUmxyeGswTFhQT0Y0LTJRUkU2X0d1a1BzM3BSR2ZPMjZjRmk2cHZieG8zZWVVb0dZNjM3ZFVKZVpSS1lu?oc=5"
+  },
   {
    "id": "6be22f758505",
    "cat": "업무",
@@ -18,7 +52,7 @@
    "id": "cd0b9d418664",
    "cat": "업무",
    "tags": [],
-   "title": "\"삼성전자, 새해 HBM 매출 1위 전망\"",
+   "title": "\"삼성전자, 새해 HBM 매출 1위\"",
    "desc": "[지디넷코리아]삼성전자가 새해 SK하이닉스를 제치고 고대역폭메모리(HBM) 매출 1위를 차지할 것이란 전망이 나왔다. 며칠 전에는 삼성전자가 새해 HBM 출하량 1위에 오를 것이란 전망이 나왔다.시장조사업체 트렌드포…",
    "src": "ZDNet Korea",
    "date": "2026-12-25 18:15",
@@ -105,6 +139,56 @@
    "url": "https://www.hankyung.com/article/2026122523571"
   },
   {
+   "id": "4aecf6e91bc9",
+   "cat": "국제",
+   "tags": [],
+   "title": "'세계 최초 발견' 中 흰색 판다…야생서 성체로 성장 \"놀라운 일\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:08",
+   "url": "https://www.hankyung.com/article/2026122524597"
+  },
+  {
+   "id": "1764dc184b85",
+   "cat": "업무",
+   "tags": [],
+   "title": "日, 반도체에 326조원 투자…키옥시아·라피더스 밀어준다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:08",
+   "url": "https://www.hankyung.com/article/2026122524221"
+  },
+  {
+   "id": "ef8dc893cd42",
+   "cat": "국제",
+   "tags": [],
+   "title": "美의회 '대만 지위' NATO급 격상",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:08",
+   "url": "https://www.hankyung.com/article/2026122524211"
+  },
+  {
+   "id": "9dee545ac32e",
+   "cat": "국제",
+   "tags": [],
+   "title": "물가 뜀박질…日, 내년에도 금리 올리나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:08",
+   "url": "https://www.hankyung.com/article/2026122524231"
+  },
+  {
+   "id": "15c19b47aaa0",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 71년째 산타 여정 실시간 중계",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:07",
+   "url": "https://www.hankyung.com/article/2026122524371"
+  },
+  {
    "id": "6acba671682a",
    "cat": "경제",
    "tags": [],
@@ -113,6 +197,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-25 18:06",
    "url": "https://www.hankyung.com/article/2026122524381"
+  },
+  {
+   "id": "d0fa0adadb30",
+   "cat": "업무",
+   "tags": [],
+   "title": "美 서버업체 슈퍼마이크로, 반도체 中 밀수 통로됐다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:06",
+   "url": "https://www.hankyung.com/article/2026122524391"
   },
   {
    "id": "9bad41bc3c9c",
@@ -153,6 +247,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-25 18:05",
    "url": "https://www.hankyung.com/article/2026122523841"
+  },
+  {
+   "id": "719cfdca0b2e",
+   "cat": "국제",
+   "tags": [],
+   "title": "日, 주일미군 분담금 57% 증액",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:05",
+   "url": "https://www.hankyung.com/article/2026122524421"
+  },
+  {
+   "id": "314a8e81ee8b",
+   "cat": "국제",
+   "tags": [],
+   "title": "네덜란드, 메타 AI안경 판매 금지",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:05",
+   "url": "https://www.hankyung.com/article/2026122524411"
   },
   {
    "id": "42f05af54905",
@@ -278,6 +392,16 @@
    "url": "https://www.hankyung.com/article/2026122524281"
   },
   {
+   "id": "6f0801ac32ae",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바, 전시체제로…美 군사행동 임박한 듯",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 17:58",
+   "url": "https://www.hankyung.com/article/2026122524401"
+  },
+  {
    "id": "b8aa82e4f54f",
    "cat": "국제",
    "tags": [
@@ -288,6 +412,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 17:57",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJSU52Vk4xbXcxcDdhSGx5UXNrc2xmTmlCUjQtZEExbERCaU5yRkczdUtoVjZmRG4yVzVEdzlIMkZieUh1X1RtTnM3UTRHRlNVZzZTZTJBdTdJdw?oc=5"
+  },
+  {
+   "id": "8c31a2eb8f7c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "하루 만에 입장 뒤집은 트럼프 \"AI칩 수출통제법 서명하겠다\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 17:57",
+   "url": "https://www.hankyung.com/article/2026122524241"
   },
   {
    "id": "93ad83e0f434",
@@ -43631,148 +43767,6 @@
    "src": "DART 공시",
    "date": "2026-12-21 13:26",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900267"
-  },
-  {
-   "id": "6b9188212785",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)오가닉티코스메틱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 13:25",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900256"
-  },
-  {
-   "id": "3c63d08e8226",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)오가닉티코스메틱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 13:25",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900254"
-  },
-  {
-   "id": "efab60f6f977",
-   "cat": "일반",
-   "tags": [],
-   "title": "지방세 개편안 與주도 행안위 의결…생애 첫 주택 취득세 감면 확대",
-   "desc": "생애 최초 주택 구매자에 대한 취득세 감면 혜택을 확대하는 지방세제 개편안이 21일 국회 행정안전위원회를 통과했다. 전기차 취득세 감면 한도는 내년부터 단계적으로 축소하고, 가상자산에 대한 지방소득세 부과는 2년 유…",
-   "src": "전자신문",
-   "date": "2026-12-21 13:24",
-   "url": "https://www.etnews.com/20261221000240"
-  },
-  {
-   "id": "ee789792815e",
-   "cat": "일반",
-   "tags": [],
-   "title": "[단독] 금융권, 해커 '발신국·사용 AI'까지 공유…피해 없어도 즉시 전파",
-   "desc": "금융권 공동 해킹 관제망에서 공격자 인터넷프로토콜(IP) 주소뿐 아니라 공격 발신 국가와 공격에 쓰인 프런티어 인공지능(AI) 정보까지 공유된다. 실제 피해가 났는지와 관계없이, 공격이 탐지되면 곧바로 전 금융권에…",
-   "src": "전자신문",
-   "date": "2026-12-21 13:24",
-   "url": "https://www.etnews.com/20261221000239"
-  },
-  {
-   "id": "a44cca0c3b71",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"최대 2만원 드립니다\"…네이버가 돈 뿌리는 이유",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 13:24",
-   "url": "https://www.hankyung.com/article/202612212363i"
-  },
-  {
-   "id": "ab4ddbba9d71",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)메가스터디교육 - 주요사항보고서(자기주식취득신탁계약체결결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 13:24",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000071"
-  },
-  {
-   "id": "265e7c4fda5c",
-   "cat": "IT",
-   "tags": [],
-   "title": "콘진원, '2026 이스포츠 실태조사' 보고서 발간...산업·팬덤·지역 현황 집계",
-   "desc": "[지디넷코리아]문화체육관광부(장관 강유정)와 한국콘텐츠진흥원(원장 김윤지, 이하 콘진원)은 국내 이스포츠 산업의 현황과 소비 실태를 종합적으로 분석한 ‘2026 이스포츠 실태조사’ 보고서를 발간할 예정이라고 21일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 13:22",
-   "url": "https://zdnet.co.kr/view/?no=20261221132233"
-  },
-  {
-   "id": "f603bdf55a0a",
-   "cat": "일반",
-   "tags": [],
-   "title": "“청소부 맞아? 배우인 줄”…中 꽃중년 아저씨, 결국 직장 떠났다",
-   "desc": "중국에서 잘생긴 외모로 화제를 모은 55세 청소부가 직장을 그만두고 전업 인플루언서로 활동하는 방안을 고려하고 있다. 당초 유명세에 흔들리지 않고 맡은 일을 계속하겠다던 입장에서 달라진 행보다. 18일(현지시간) 홍…",
-   "src": "전자신문",
-   "date": "2026-12-21 13:21",
-   "url": "https://www.etnews.com/20261221000236"
-  },
-  {
-   "id": "a327027b996c",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"대학 입학 취소 가능\"…고교 졸업해도 학폭 책임 묻는다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 13:21",
-   "url": "https://www.hankyung.com/article/2026122126797"
-  },
-  {
-   "id": "0389301ad296",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 상원, 대중 반도체 수출통제 강화법 만장일치 가결 - K뉴스통신",
-   "desc": "美 상원, 대중 반도체 수출통제 강화법 만장일치 가결 K뉴스통신",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 13:21",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OVTRid3hBMFpZa052dW85bXhGY2R5SXRHQ09uOVZyVFNaM1pacEF6YndkTElaWXZGd3RvM0FkZGxYSmhEOHRQWmdNdXdHc1A2OFJrdFBiNmhwNDdRYktRdng2QWtZRkHSAWtBVV95cUxOQUgzbDlLY3ZqRm1hTGpxWS1JVGN0Z0I3SEZHVmEzRC1aMzE2enAxTVE5eTBIRnVjaWtWcDktY2xmZENKbFNaelFJZWVtV183cGkzMGhSa1RIbS16TDljSHV0anNrRm9jZC14aw?oc=5"
-  },
-  {
-   "id": "263a4ebbdfed",
-   "cat": "일반",
-   "tags": [],
-   "title": "'曺 탄핵' 저지에 범보수 맞손…국힘·개혁신당 “李 대통령, 입장 분명히 표명해야”",
-   "desc": "국민의힘과 개혁신당이 21일 조희대 대법원장 탄핵소추를 규탄하며 공동 대응에 나섰다. 미국·페루 순방을 마치고 귀국한 이재명 대통령을 향해서는 조 대법원장 탄핵에 대한 명확한 입장 표명을 촉구했다. 정점식 국민의힘…",
-   "src": "전자신문",
-   "date": "2026-12-21 13:20",
-   "url": "https://www.etnews.com/20261221000233"
-  },
-  {
-   "id": "3b70bc7c3517",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美상원, 반도체 수출통제법 통과…韓 영향도 주목 - 연합뉴스 한민족센터",
-   "desc": "美상원, 반도체 수출통제법 통과…韓 영향도 주목 연합뉴스 한민족센터",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 13:20",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1cnpYTGc2bjhEUkp0d3g2N0N3RkY0Q0FNQzdDMmg5N2dqWXRZNzR5TEJwMDRkVlZ3NENIcXVCMkxWNEZuclRldzA5bkJWYkVCSlZVVHI1LVZXOG5UMzdrSTBzanBnQ01BYnVQOVVnS3A3cFhD?oc=5"
-  },
-  {
-   "id": "f4e943df13af",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美상원, 반도체 수출통제법 통과…韓 영향도 주목 - 연합뉴스",
-   "desc": "美상원, 반도체 수출통제법 통과…韓 영향도 주목 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 13:20",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zaXM4T2xTYWlHdVNwbTFoWl9jN2dnMm9iSV8xYzBpOVpGank4TnBpaklHTVV1U2VIWlJTSndld3dRQVpzeTBoTmZUU3NvVGZ0a001VXNyT0g2YVnSAWBBVV95cUxPMFlLZkdfb28tWVkySGdoUmpwbFVwQjdtazBYRWNGRFBGQUxrc1NzdUdZRk1oc0N2dzYwYVprRlBNcDJBU2FjN1pINHo2QWhnMHltUlRtZTk1MmpqY1NwM1c?oc=5"
   }
  ]
 }

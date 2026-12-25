@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 16728,
+ "count": 16741,
  "items": [
+  {
+   "id": "f9e65b6c1130",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+   "desc": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 18:51",
+   "url": "https://zdnet.co.kr/view/?no=20261225143351"
+  },
+  {
+   "id": "fcd1c3efb7ec",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[올댓차이나] 中 증시, 미국 반도체 수출통제 우려에 반락…창업판 2.18%↓ - 뉴시스",
+   "desc": "[올댓차이나] 中 증시, 미국 반도체 수출통제 우려에 반락…창업판 2.18%↓ 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 18:51",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GMVFiS0MwRE9kTXhmLV9IWllvNGVzckJlckhteHkzc29BcG0way1lNVlTYnc4d0ZoRHV3U0JXZm4zRjNqeHluOHFrdW5jVjljR2RreW1Eb0twVldIakRHMNIBeEFVX3lxTE1Ed0FCdk1jYjcwVjU0WHNkdmN5RWE4TFlZQ3diSHNsZTJkajEzQXczMlZ1bW5fa05pOVJzaE8tOEpsVWFIRXpSZlZsZkFzRGlRQW1RZWlQQmpDZXh2RHNmcDlVcTNXalBURFBEeHh5cHIxTVUtWWs3Sw?oc=5"
+  },
+  {
+   "id": "547fa8269331",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 휴머노이드 로봇 핵심 기술 수출 통제… ‘글로벌 로봇 공급망’ 충격파 - 한국안전뉴스",
+   "desc": "중국, 휴머노이드 로봇 핵심 기술 수출 통제… ‘글로벌 로봇 공급망’ 충격파 한국안전뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 18:43",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnb2hLZ09rX3hQTVE1WG5uUmlMclBhd0xoUmxyeGswTFhQT0Y0LTJRUkU2X0d1a1BzM3BSR2ZPMjZjRmk2cHZieG8zZWVVb0dZNjM3ZFVKZVpSS1lu?oc=5"
+  },
   {
    "id": "6be22f758505",
    "cat": "업무",
@@ -105,6 +139,56 @@
    "url": "https://www.hankyung.com/article/2026122523571"
   },
   {
+   "id": "4aecf6e91bc9",
+   "cat": "국제",
+   "tags": [],
+   "title": "'세계 최초 발견' 中 흰색 판다…야생서 성체로 성장 \"놀라운 일\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:08",
+   "url": "https://www.hankyung.com/article/2026122524597"
+  },
+  {
+   "id": "1764dc184b85",
+   "cat": "업무",
+   "tags": [],
+   "title": "日, 반도체에 326조원 투자…키옥시아·라피더스 밀어준다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:08",
+   "url": "https://www.hankyung.com/article/2026122524221"
+  },
+  {
+   "id": "ef8dc893cd42",
+   "cat": "국제",
+   "tags": [],
+   "title": "美의회 '대만 지위' NATO급 격상",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:08",
+   "url": "https://www.hankyung.com/article/2026122524211"
+  },
+  {
+   "id": "9dee545ac32e",
+   "cat": "국제",
+   "tags": [],
+   "title": "물가 뜀박질…日, 내년에도 금리 올리나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:08",
+   "url": "https://www.hankyung.com/article/2026122524231"
+  },
+  {
+   "id": "15c19b47aaa0",
+   "cat": "국제",
+   "tags": [],
+   "title": "[포토] 71년째 산타 여정 실시간 중계",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:07",
+   "url": "https://www.hankyung.com/article/2026122524371"
+  },
+  {
    "id": "6acba671682a",
    "cat": "경제",
    "tags": [],
@@ -113,6 +197,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-25 18:06",
    "url": "https://www.hankyung.com/article/2026122524381"
+  },
+  {
+   "id": "d0fa0adadb30",
+   "cat": "업무",
+   "tags": [],
+   "title": "美 서버업체 슈퍼마이크로, 반도체 中 밀수 통로됐다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:06",
+   "url": "https://www.hankyung.com/article/2026122524391"
   },
   {
    "id": "9bad41bc3c9c",
@@ -153,6 +247,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-25 18:05",
    "url": "https://www.hankyung.com/article/2026122523841"
+  },
+  {
+   "id": "719cfdca0b2e",
+   "cat": "국제",
+   "tags": [],
+   "title": "日, 주일미군 분담금 57% 증액",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:05",
+   "url": "https://www.hankyung.com/article/2026122524421"
+  },
+  {
+   "id": "314a8e81ee8b",
+   "cat": "국제",
+   "tags": [],
+   "title": "네덜란드, 메타 AI안경 판매 금지",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 18:05",
+   "url": "https://www.hankyung.com/article/2026122524411"
   },
   {
    "id": "42f05af54905",
@@ -278,6 +392,16 @@
    "url": "https://www.hankyung.com/article/2026122524281"
   },
   {
+   "id": "6f0801ac32ae",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바, 전시체제로…美 군사행동 임박한 듯",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 17:58",
+   "url": "https://www.hankyung.com/article/2026122524401"
+  },
+  {
    "id": "b8aa82e4f54f",
    "cat": "국제",
    "tags": [
@@ -288,6 +412,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 17:57",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJSU52Vk4xbXcxcDdhSGx5UXNrc2xmTmlCUjQtZEExbERCaU5yRkczdUtoVjZmRG4yVzVEdzlIMkZieUh1X1RtTnM3UTRHRlNVZzZTZTJBdTdJdw?oc=5"
+  },
+  {
+   "id": "8c31a2eb8f7c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "하루 만에 입장 뒤집은 트럼프 \"AI칩 수출통제법 서명하겠다\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 17:57",
+   "url": "https://www.hankyung.com/article/2026122524241"
   },
   {
    "id": "93ad83e0f434",
