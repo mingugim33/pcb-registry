@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-25 15:45",
+ "updated": "2026-12-25 16:00",
  "count": 4000,
  "items": [
+  {
+   "id": "11dab2067416",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합 - KB Think",
+   "desc": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합 KB Think",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 15:42",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OVWcxZzF3dWFXbWhDRXo5emFsanAyM2tYWTlHSlVJWVpzV1Z6RFl0U0RVaFhoUFpQdHpVNUwzN0RIdi1IUDBpZHRGa0N6RWVpYklXVm9ndkJyOHFtUE9xQTZKeUJiUXY5a2RGVXUzaWlWdw?oc=5"
+  },
+  {
+   "id": "f61ed73ba8f4",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"교복 입고 모이자\"…중고생도 '탄핵 규탄 시위' 동참",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 15:25",
+   "url": "https://www.hankyung.com/article/2026122522047"
+  },
   {
    "id": "15a940dddad1",
    "cat": "업무",
@@ -27,6 +49,16 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRVFFVW9wTmplSUpiNHdlb0NELXNleGR1am9HbHo5NFEzaGYzTlotc3JGcjJzeklCWlZqR01wLUpENjBBaUt3R3BxZV9TeTE0UVR1TFFOWC1jYlh6dmZ1Rnpnd1dCRE9rR0E?oc=5"
   },
   {
+   "id": "e26e6a82216e",
+   "cat": "사회",
+   "tags": [],
+   "title": "아이유 SNS에 \"국밥 사달라\" 도배…결국 댓글창 폐쇄",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 15:11",
+   "url": "https://www.hankyung.com/article/2026122521807"
+  },
+  {
    "id": "12f75ebb3ce7",
    "cat": "일반",
    "tags": [],
@@ -35,6 +67,16 @@
    "src": "전자신문",
    "date": "2026-12-25 15:06",
    "url": "https://www.etnews.com/20261225000054"
+  },
+  {
+   "id": "97be869739b4",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 “쿠바 군사행동 조만간 결정”…카리브해 전운 고조",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 15:01",
+   "url": "https://www.hankyung.com/article/202612252164i"
   },
   {
    "id": "6b0508d320d9",
@@ -43763,52 +43805,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 10:52",
    "url": "https://zdnet.co.kr/view/?no=20261221105146"
-  },
-  {
-   "id": "7b5adfe90c6b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)민테크 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 10:52",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900180"
-  },
-  {
-   "id": "96136ef2b3ed",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)SDN - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 10:52",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900160"
-  },
-  {
-   "id": "98239c9e4f34",
-   "cat": "경제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "수출통제 강경파 퇴출에 여론전까지…엔비디아의 전방위 로비",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 10:50",
-   "url": "https://www.hankyung.com/article/202612211827i"
-  },
-  {
-   "id": "99e59c16a883",
-   "cat": "IT",
-   "tags": [],
-   "title": "NH투자證, AI힘준다…신설 AX본부장에 이형주 전 카카오페이증권 센터장",
-   "desc": "[지디넷코리아]NH투자증권이 인공지능(AI) 전환을 전담하는 AX본부를 새로 설치하고, 카카오페이증권 출신 이형주 상무를 신임 본부장으로 선임했다고 21일 밝혔다. 이형주 본부장은 SK커뮤니케이션즈·네오위즈·카카오…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 10:49",
-   "url": "https://zdnet.co.kr/view/?no=20261221104954"
   }
  ]
 }
