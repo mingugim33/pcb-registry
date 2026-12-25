@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 15:15",
+ "updated": "2026-12-25 15:30",
  "count": 4000,
  "items": [
   {
@@ -11,6 +11,36 @@
    "src": "전자신문",
    "date": "2026-12-25 15:00",
    "url": "https://www.etnews.com/20261225000020"
+  },
+  {
+   "id": "f025ac72625e",
+   "cat": "증권",
+   "tags": [],
+   "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 15:00",
+   "url": "https://www.hankyung.com/article/202612252081i"
+  },
+  {
+   "id": "4c0ac1eb2d9a",
+   "cat": "증권",
+   "tags": [],
+   "title": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시 밸류체인 대해부下]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 15:00",
+   "url": "https://www.hankyung.com/article/2026122373096"
+  },
+  {
+   "id": "74c1b8b4a85d",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:59",
+   "url": "https://www.hankyung.com/article/202612251927i"
   },
   {
    "id": "35e163fec879",
@@ -33,6 +63,36 @@
    "src": "전자신문",
    "date": "2026-12-25 14:48",
    "url": "https://www.etnews.com/20261225000049"
+  },
+  {
+   "id": "19ce4355a350",
+   "cat": "경제",
+   "tags": [],
+   "title": "제품 다 만들었는데 판로 '막막'…다른 창업자에 팔아볼까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:46",
+   "url": "https://www.hankyung.com/article/2026122521477"
+  },
+  {
+   "id": "fafdc21b0bef",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"알아서 주식 사줘\" AI 믿고 투자했는데…증권사들만 '함박웃음'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 14:46",
+   "url": "https://www.hankyung.com/article/2026122521567"
+  },
+  {
+   "id": "c8d2cf236295",
+   "cat": "경제",
+   "tags": [],
+   "title": "중국차 공세에 무너진 닛산…도요타·혼다와 동시 협상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:40",
+   "url": "https://www.hankyung.com/article/2026122521457"
   },
   {
    "id": "af97aee8fa45",
@@ -63,6 +123,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-25 14:22",
    "url": "https://www.hankyung.com/article/2026122521077"
+  },
+  {
+   "id": "8d4415ed9470",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"지인엔 실속, 나에겐 명품\"…확 바뀐 연말 선물 풍경",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:22",
+   "url": "https://www.hankyung.com/article/2026122521267"
+  },
+  {
+   "id": "37002fc65e59",
+   "cat": "경제",
+   "tags": [],
+   "title": "UAE 왕실의 변심…트럼프 일가 가상자산 사업서 철수",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:21",
+   "url": "https://www.hankyung.com/article/202612252135i"
   },
   {
    "id": "867aa923745e",
@@ -813,6 +893,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 10:12",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSGhlNTZzZVgwWk50amtVUEdtYTgwa25jenpsTl9qUmFIblI2VEVqMVNJaUU3OWJuQVlQVXJWOHVBX0I3RC1EM1pmV1pFZk1RVzEwS3dEOA?oc=5"
+  },
+  {
+   "id": "52d009234fdc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중 반도체 수출통제법 서명 밝힌 트럼프 - 기독일보",
+   "desc": "대중 반도체 수출통제법 서명 밝힌 트럼프 기독일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 10:12",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSGhlNTZzZVgwWk50amtVUEdtYTgwa25jenpsTl9qUmFIblI2VEVqMVNJaUU3OWJuQVlQVXJWOHVBX0I3RC1EM1pmV1pFZk1RVzEwS3dEONIBXEFVX3lxTFBHLVhtR1h3SV9HMV8yQkZEbjFRQXpuN0xSUFVGbUZGN3dIT2hJOWljZUtSUTVCaXg5LUoxcVZDVWFPcmx4UG5kLUlBTVJBLTRaVlRuYm5mSzNmUUh5?oc=5"
   },
   {
    "id": "fcd0b0e00313",
@@ -43713,102 +43805,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-21 10:47",
    "url": "https://www.hankyung.com/article/2026122123616"
-  },
-  {
-   "id": "4a66a8c3db4b",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 상원, AI 칩 수출 통제 법안 3건 묶어 만장일치 통과 - AI 매터스",
-   "desc": "미 상원, AI 칩 수출 통제 법안 3건 묶어 만장일치 통과 AI 매터스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 10:46",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pQUtNQ2Z5QkpHMmROOUxsSHZpSWFuZXBfY2R0NzhzN3ptQjBBam1wZW9tdFFPSmVJWkFjY2Rsb1VLTTJUd3hULVVTZzZlUmhfVjI4cw?oc=5"
-  },
-  {
-   "id": "bd4fe3abf6f5",
-   "cat": "경제",
-   "tags": [],
-   "title": "데이터누리, 소방청 119빅데이터 분석사업 구축 완료",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 10:46",
-   "url": "https://www.hankyung.com/article/202612212369i"
-  },
-  {
-   "id": "979e29f86814",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "인도·미국 잠정 무역 협정: 관세와 5,000억 달러 구매 목표 - 뉴스 및 통계 - IndexBox",
-   "desc": "인도·미국 잠정 무역 협정: 관세와 5,000억 달러 구매 목표 - 뉴스 및 통계 IndexBox",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 10:44",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEVldDJjNVJ4eVFIaG85S3ZUcExYVXFXLV9peEZBRUxUMHNBY2JhSnJudHlRQkswSEMtSG51U3labXcyX3R4aEJZT1VJNmlXZUtRaGVWTkNmVS1FVDBkZ2JUdHpFQUxOVzR5Z0xSdE5TaU51cVlBdW1CZXZRcHVCQW5wZ3dtMnd2cm5KSnJqcWk5S0NBc0FwLVFMU2pMRXJwS2tIcG5Namo?oc=5"
-  },
-  {
-   "id": "d26b2405bc7a",
-   "cat": "IT",
-   "tags": [],
-   "title": "웹케시, AI 경리 에이전트 '경리365' 첫선…새해 2월 정식 출시",
-   "desc": "[지디넷코리아]웹케시가 인공지능(AI) 에이전트를 앞세워 소기업의 경리 업무 자동화를 지원한다.웹케시는 지난 17일 웹케시 본사에서 AI 기반 경리 업무 서비스 검증을 위한 '경리나라 AX 체험단' 발대식을 개최했다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 10:43",
-   "url": "https://zdnet.co.kr/view/?no=20261221104128"
-  },
-  {
-   "id": "04e38a991831",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 상원은 중국에 대한 반도체 수출 통제를 강화하는 법안을 통과시켰다. - Vietnam.vn",
-   "desc": "미국 상원은 중국에 대한 반도체 수출 통제를 강화하는 법안을 통과시켰다. Vietnam.vn",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 10:43",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNndXMDVwbVJaZ0haeE9kaldueGg1aG5EREtrMGxtT3k4bEdpeGpidkkxVVBVamJBQmNiVjlhY1d2SkJCTW1kZnJFN25QX01qM1RpZEM5YldESnFxR2hPNHhZRDRHNXNQWG5Wbi02b1cxTjhIWi1Da1RWZmE5SDZiZ2NEWXYxYjZNS0hKQTZSbzhfSTR3NnJIMlp3WEJlT3AxQ1daSDJoSQ?oc=5"
-  },
-  {
-   "id": "68c7af4554b9",
-   "cat": "IT",
-   "tags": [],
-   "title": "배스킨라빈스 ‘그래이맛 어워드’, 웹어워드코리아 모바일웹 최고대상",
-   "desc": "[지디넷코리아]배스킨라빈스가 인공지능(AI)을 활용한 소비자 참여형 공모전 웹페이지로 디지털 서비스 경쟁력을 인정받았다.비알코리아는 배스킨라빈스의 ‘2026 그래이맛 어워드’ 모바일 웹페이지가 ‘2026 웹어워드코리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 10:42",
-   "url": "https://zdnet.co.kr/view/?no=20261221102910"
-  },
-  {
-   "id": "4a3d2f744e64",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"강남 맛집 좀 알려줘\"…AI 3개에 똑같이 물었더니 '반전'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 10:41",
-   "url": "https://www.hankyung.com/article/202612212310i"
-  },
-  {
-   "id": "5205d445b466",
-   "cat": "IT",
-   "tags": [],
-   "title": "쿠팡이츠, 연말 장보기 할인 행사…최대 1만원 쿠폰 지급",
-   "desc": "[지디넷코리아]쿠팡이츠가 연말연시 장보기와 선물 수요를 겨냥해 퀵커머스 할인 혜택을 확대한다.쿠팡이츠는 오는 27일까지 장보기·쇼핑 할인 행사 ‘이츠 장보기 페스타’를 진행한다고 21일 밝혔다.지난 14일 시작한 외…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 10:40",
-   "url": "https://zdnet.co.kr/view/?no=20261221103218"
-  },
-  {
-   "id": "30fd039acbda",
-   "cat": "IT",
-   "tags": [],
-   "title": "한미마이크로닉스, 160mm 냉각팬 장착 PC 케이스 출시",
-   "desc": "[지디넷코리아]한미마이크로닉스가 21일 냉각 성능과 내부 확장성을 강화한 데스크톱 PC용 케이스 '위즈맥스 AI 에어젠 160 XL'을 출시했다.이 제품은 8월 출시된 '위즈맥스 AI 에어젠 160'을 기반으로 서버…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 10:40",
-   "url": "https://zdnet.co.kr/view/?no=20261221103939"
   }
  ]
 }

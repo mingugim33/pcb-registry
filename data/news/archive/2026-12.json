@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "count": 16633,
+ "count": 16642,
  "items": [
   {
    "id": "6b0508d320d9",
@@ -11,6 +11,36 @@
    "src": "전자신문",
    "date": "2026-12-25 15:00",
    "url": "https://www.etnews.com/20261225000020"
+  },
+  {
+   "id": "f025ac72625e",
+   "cat": "증권",
+   "tags": [],
+   "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 15:00",
+   "url": "https://www.hankyung.com/article/202612252081i"
+  },
+  {
+   "id": "4c0ac1eb2d9a",
+   "cat": "증권",
+   "tags": [],
+   "title": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시 밸류체인 대해부下]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 15:00",
+   "url": "https://www.hankyung.com/article/2026122373096"
+  },
+  {
+   "id": "74c1b8b4a85d",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:59",
+   "url": "https://www.hankyung.com/article/202612251927i"
   },
   {
    "id": "35e163fec879",
@@ -33,6 +63,36 @@
    "src": "전자신문",
    "date": "2026-12-25 14:48",
    "url": "https://www.etnews.com/20261225000049"
+  },
+  {
+   "id": "19ce4355a350",
+   "cat": "경제",
+   "tags": [],
+   "title": "제품 다 만들었는데 판로 '막막'…다른 창업자에 팔아볼까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:46",
+   "url": "https://www.hankyung.com/article/2026122521477"
+  },
+  {
+   "id": "fafdc21b0bef",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"알아서 주식 사줘\" AI 믿고 투자했는데…증권사들만 '함박웃음'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 14:46",
+   "url": "https://www.hankyung.com/article/2026122521567"
+  },
+  {
+   "id": "c8d2cf236295",
+   "cat": "경제",
+   "tags": [],
+   "title": "중국차 공세에 무너진 닛산…도요타·혼다와 동시 협상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:40",
+   "url": "https://www.hankyung.com/article/2026122521457"
   },
   {
    "id": "af97aee8fa45",
@@ -63,6 +123,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-25 14:22",
    "url": "https://www.hankyung.com/article/2026122521077"
+  },
+  {
+   "id": "8d4415ed9470",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"지인엔 실속, 나에겐 명품\"…확 바뀐 연말 선물 풍경",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:22",
+   "url": "https://www.hankyung.com/article/2026122521267"
+  },
+  {
+   "id": "37002fc65e59",
+   "cat": "경제",
+   "tags": [],
+   "title": "UAE 왕실의 변심…트럼프 일가 가상자산 사업서 철수",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-25 14:21",
+   "url": "https://www.hankyung.com/article/202612252135i"
   },
   {
    "id": "867aa923745e",
@@ -813,6 +893,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 10:12",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSGhlNTZzZVgwWk50amtVUEdtYTgwa25jenpsTl9qUmFIblI2VEVqMVNJaUU3OWJuQVlQVXJWOHVBX0I3RC1EM1pmV1pFZk1RVzEwS3dEOA?oc=5"
+  },
+  {
+   "id": "52d009234fdc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중 반도체 수출통제법 서명 밝힌 트럼프 - 기독일보",
+   "desc": "대중 반도체 수출통제법 서명 밝힌 트럼프 기독일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 10:12",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSGhlNTZzZVgwWk50amtVUEdtYTgwa25jenpsTl9qUmFIblI2VEVqMVNJaUU3OWJuQVlQVXJWOHVBX0I3RC1EM1pmV1pFZk1RVzEwS3dEONIBXEFVX3lxTFBHLVhtR1h3SV9HMV8yQkZEbjFRQXpuN0xSUFVGbUZGN3dIT2hJOWljZUtSUTVCaXg5LUoxcVZDVWFPcmx4UG5kLUlBTVJBLTRaVlRuYm5mSzNmUUh5?oc=5"
   },
   {
    "id": "fcd0b0e00313",
