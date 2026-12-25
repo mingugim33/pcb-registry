@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-25 12:45",
+ "updated": "2026-12-25 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "d05ecc5d576a",
+   "cat": "IT",
+   "tags": [],
+   "title": "크리스마스 연휴 뭐 할까…스팀서 할인하는 국산 게임 5선",
+   "desc": "[지디넷코리아]밸브가 크리스마스 연휴를 맞아 글로벌 PC 게임 유통 플랫폼 스팀에서 겨울 할인 행사를 진행한다.새해 1월 5일(한국시간)까지 진행하는 이번 행사에는 국내 주요 게임사도 참여한다. 올해 글로벌 누적 판…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 13:00",
+   "url": "https://zdnet.co.kr/view/?no=20261225122320"
+  },
+  {
+   "id": "62886ac520c7",
+   "cat": "IT",
+   "tags": [],
+   "title": "SOOP, 16회 스트리머 시상식 연다…창작자 성장 돕고 콘텐츠 경쟁력↑",
+   "desc": "[지디넷코리아]라이브 스트리밍 플랫폼 경쟁력은 스트리머가 어떤 콘텐츠를 만들고 얼마나 많은 이용자를 끌어들이느냐에 달려 있다. 플랫폼 사업자 입장에서는 스트리머의 지속적인 활동을 지원하고 새로운 콘텐츠 제작을 유도하…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 12:34",
+   "url": "https://zdnet.co.kr/view/?no=20261225121711"
+  },
   {
    "id": "36291c3375ee",
    "cat": "업무",
@@ -13,6 +33,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 12:32",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaTkI1UlNwdHJIUkh1U3JsTTNyUXFxZEViblhQWVp1cEhpcUNhbG5ZYWxxUnhXYnM0R2M0N3huXzF0NFNhYktEYk5QbmtiTjFXTFlSUEJB?oc=5"
+  },
+  {
+   "id": "939074a64212",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
+   "desc": "[지디넷코리아]도널드 트럼프 미국 대통령이 최근 미 상·하원을 통과한 수출통제 강화 법안 발효를 위해 조만간 서명할 것이라고 밝혔다. 단, 수출을 허용할 반도체 종류는 대통령 재량권으로 직접 결정할 전망이다.미국 상…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 12:32",
+   "url": "https://zdnet.co.kr/view/?no=20261225114854"
   },
   {
    "id": "c6edd9e98bb1",
@@ -225,6 +257,18 @@
    "src": "전자신문",
    "date": "2026-12-25 11:06",
    "url": "https://www.etnews.com/20261225000037"
+  },
+  {
+   "id": "7128e2ecac3b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한미 관세 협상 타결, 국내 자동차 업계에 닥친 변화는? - 다나와 자동차",
+   "desc": "한미 관세 협상 타결, 국내 자동차 업계에 닥친 변화는? 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 11:02",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lLTB5U3pNZHdBbXFHTUZBNkxxZVdCMmxVMFRlajBpeW9qNDljRldGODRSZTctQnM5NE9HWXVkMzhvSURpSmxsQ09MOUNESDBmRXFoTDdiUmhab0p1V0dWdg?oc=5"
   },
   {
    "id": "4c80b66e1c3f",
@@ -43768,48 +43812,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 10:20",
    "url": "https://zdnet.co.kr/view/?no=20261221101527"
-  },
-  {
-   "id": "d1b472324d53",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"지금 행복하신가요?\"…한국인들에 물었더니 '씁쓸한 결과'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 10:20",
-   "url": "https://www.hankyung.com/article/202612211849g"
-  },
-  {
-   "id": "3d080d23579b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 상원, 대중 반도체 수출통제 3법 통과…AI 칩 추적·동맹국 장비 규제 강화 - 직썰",
-   "desc": "美 상원, 대중 반도체 수출통제 3법 통과…AI 칩 추적·동맹국 장비 규제 강화 직썰",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 10:20",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxLWlVSGJRNnVkODQ4VlU5NEpHYmRRdy0tcnhqVENWcEZ2NUVRVEtNc2lMR0hnRnVQd2gyRTNVdThMTGVmVEVJYjFkQ1NuemNSQkNOQ0dBTTNmR0V1d25CTXdDbG9mNTVl0gFsQVVfeXFMT252VzVyRzhtY1Q4RlZWOFFBTkdVM3U5S3ZxQjdjSUNDU24zMjlSdzRhQ0NJZXk5MHdNTXBQcXNFb0RzdEJIeTRWTGdmRDAzbjFack1CV3BuSkFtNFBTVEY5RGtBSThPcXV1ei1L?oc=5"
-  },
-  {
-   "id": "103479771432",
-   "cat": "경제",
-   "tags": [],
-   "title": "삼표시멘트, 삼척 취약계층 어르신 위해 도시락 배달 차량 2대 지원",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 10:19",
-   "url": "https://www.hankyung.com/article/202612212249i"
-  },
-  {
-   "id": "0da425cc54f9",
-   "cat": "경제",
-   "tags": [],
-   "title": "깨끗한나라, 미세먼지 저감 최우수 사업장 선정…대기오염물질 15.6% 줄여",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 10:19",
-   "url": "https://www.hankyung.com/article/202612212228i"
   }
  ]
 }
