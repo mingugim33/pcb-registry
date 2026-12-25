@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-26 07:45",
+ "updated": "2026-12-26 08:00",
  "count": 4000,
  "items": [
+  {
+   "id": "b1962d0592f9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "NYT “美 반도체 수출통제 강화, 中과 AI 격차 2개월 더 벌릴 것” - 이투데이",
+   "desc": "NYT “美 반도체 수출통제 강화, 中과 AI 격차 2개월 더 벌릴 것” 이투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 07:52",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14UlQ2SWU2OEhreHUyVGg1VnFEVXBOekVxNnNRWkJZMjV5UVdvRi1Ja0lNOURBT1N4U1pzOW01aWFLRlFCY2RRenhTejNJWlo4dkVDWTk5b0w1eEVfLWJjYUlYUmwxSlNPbEdlWnppRVk3VExr?oc=5"
+  },
+  {
+   "id": "baec2a83f3f8",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 호황의 그늘…GPU 빌려주던 기업까지 자금난",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-26 07:48",
+   "url": "https://www.hankyung.com/article/202612262824i"
+  },
   {
    "id": "05a30cdeaf8a",
    "cat": "국제",
@@ -18,7 +40,7 @@
    "id": "b02d5ec80eb5",
    "cat": "국제",
    "tags": [],
-   "title": "\"칼퇴 후 집으로\"…日 이자카야 10곳 중 4곳 문 닫았다",
+   "title": "회식 거절하는 직장인들 늘더니…일본서 줄폐업하는 '이곳'",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-26 07:37",
@@ -104,7 +126,7 @@
    "id": "f3709f9ce17a",
    "cat": "경제",
    "tags": [],
-   "title": "\"먹고 환불, 공짜로 받고 되팔고\"…세계로 번진 '거지 소비' [권용훈의 트렌드워치]",
+   "title": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-26 06:00",
@@ -43745,26 +43767,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-21 15:04",
    "url": "https://www.hankyung.com/article/2026122130737"
-  },
-  {
-   "id": "0a367f7d9403",
-   "cat": "IT",
-   "tags": [],
-   "title": "왜 마른 사람도 수면무호흡증 겪을까…베일 벗은 '코골이의 비밀'",
-   "desc": "[지디넷코리아]폐쇄성 수면 무호흡증이 비만뿐만 아니라 뇌의 수면과 호흡 조절 기능에 영향을 미치는 유전적 요인과도 관련이 있다는 연구 결과가 나왔다.폐쇄성 수면 무호흡증은 잠을 자는 동안 목 주변 근육이 이완되면서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 15:03",
-   "url": "https://zdnet.co.kr/view/?no=20261221134731"
-  },
-  {
-   "id": "e7488ea3989b",
-   "cat": "IT",
-   "tags": [],
-   "title": "노타, 서울 도시고속도로에 AI 영상관제 구축…CCTV 자동 확대",
-   "desc": "[지디넷코리아]노타가 서울 주요 도시고속도로에 사고 징후를 감지하고 CCTV로 현장을 자동 확대·분석하는 인공지능(AI) 관제 시스템을 구축했다.노타는 서울시설공단의 '도시고속도로 돌발상황감지시스템 도입 사업'을 통…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 15:03",
-   "url": "https://zdnet.co.kr/view/?no=20261221150306"
   }
  ]
 }
