@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-25 20:15",
+ "updated": "2026-12-25 20:30",
  "count": 4000,
  "items": [
+  {
+   "id": "3a56baf73a61",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"가족 방문 없고 2~3주간 못 봐\"…성탄절 고시원서 60대 숨져",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 20:12",
+   "url": "https://www.hankyung.com/article/2026122525597"
+  },
   {
    "id": "d2867fc15a7a",
    "cat": "국제",
@@ -11,6 +21,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-25 20:05",
    "url": "https://www.hankyung.com/article/2026122525087"
+  },
+  {
+   "id": "2a45bc3241f6",
+   "cat": "사회",
+   "tags": [],
+   "title": "NHN 이어 네이버클라우드도 침해사고…공공용 관리자 정보 유출",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 20:00",
+   "url": "https://www.hankyung.com/article/2026122525627"
   },
   {
    "id": "cc75b382a131",
@@ -3085,6 +3105,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-25 07:30",
    "url": "https://zdnet.co.kr/view/?no=20261225070901"
+  },
+  {
+   "id": "514b17afea2c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"반도체 수출 통제법 곧 서명\"...중국·EU 등 반발 예상 - 여성신문",
+   "desc": "트럼프 \"반도체 수출 통제법 곧 서명\"...중국·EU 등 반발 예상 여성신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 07:23",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51YU9HZWViYlNWb3dudHNvQnBnWExUUFBxT3NRckFaYXY3bHFwc20wcGpNM3NITHJQcDhzLXlhelhxQXFISXE1cFE2WXh6R3FFUk8xUmtINzczZ0dWdFBOeS1vZlJ1cVZxaXBpVDBDQQ?oc=5"
   },
   {
    "id": "2d52c2752b0d",
@@ -43725,38 +43757,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 13:58",
    "url": "https://zdnet.co.kr/view/?no=20261221110846"
-  },
-  {
-   "id": "4c6e1989e7a9",
-   "cat": "업무",
-   "tags": [],
-   "title": "\"애플, 아이폰서 작동하는 AI 에이전트 개발 중\"…시리 진화하나",
-   "desc": "[지디넷코리아]애플이 차세대 인공지능(AI) 에이전트를 개발하고 전 세계 대규모 사용자에게 배포하는 방안을 추진하고 있다고 IT매체 나인투파이브맥이 최근 보도했다. 보도에 따르면 애플은 최근 공개한 채용 공고를 통해…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 13:57",
-   "url": "https://zdnet.co.kr/view/?no=20261221094545"
-  },
-  {
-   "id": "7dad8e287c00",
-   "cat": "IT",
-   "tags": [],
-   "title": "씽크포비엘, AI 신뢰성 인재 발굴…트라이톤 시상식 개최",
-   "desc": "[지디넷코리아]인공지능(AI) 신뢰성을 직접 설계하고 검증하는 대학생 경진대회 '트라이톤'에서 국민대·성신여대 연합팀 'Axis'가 1위를 차지했다.AI 신뢰성 기술 기업 씽크포비엘과 신뢰할 수 있는 AI 국제연대…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 13:54",
-   "url": "https://zdnet.co.kr/view/?no=20261221114204"
-  },
-  {
-   "id": "ee892d9e2929",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 상원, NDAA 부결 속 '반도체 3법' 단독 통과…하원 표결에 韓 업계 촉각",
-   "desc": "미국 의회에서 2027 회계연도 국방수권법(NDAA) 처리가 또다시 불발됐지만, 법안에 담겼던 대중 반도체 수출통제 패키지(이른바 '반도체 3법')가 상원에서 단독 법안으로 기습 통과됐다. 현지시간 21일 추진되는…",
-   "src": "전자신문",
-   "date": "2026-12-21 13:54",
-   "url": "https://www.etnews.com/20261221000255"
   }
  ]
 }
