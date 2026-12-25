@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-25 19:15",
+ "updated": "2026-12-25 19:30",
  "count": 4000,
  "items": [
+  {
+   "id": "27e400d73c7e",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 투어스, '숨막히는 비주얼' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 19:26",
+   "url": "https://www.hankyung.com/article/202612252513H"
+  },
+  {
+   "id": "c71171a53ed4",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 전소연, '과감한 의상 입고 위풍당당' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 19:24",
+   "url": "https://www.hankyung.com/article/202612252510H"
+  },
+  {
+   "id": "7d248c00aa36",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 트럼프 반도체 수출통제 법안 서명 예고에 “강력 대응” 경고 - 뉴시스",
+   "desc": "中, 트럼프 반도체 수출통제 법안 서명 예고에 “강력 대응” 경고 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 19:15",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BaFkzRi1yNlhFc2lzUHFSaTRGT1JLWExVYWt2RVR4WnNQZnl1S3l5cVBOVHFXaW5ObWFlQjJ4MUdFdzVMSm1pUFlraWxfNWJqTXhHWGVUTkdDRkNYMzI4NdIBeEFVX3lxTE9pZ3MwZnR1UXhEd1l6VGZtNGIxYmNlVEN2aE55TXVrRmhqX1V6aDFmTkcxQ290bHpUZUpiTkJtZUdOLWlxYUwwMWgzdGFmWEU5RGtTT19KVDFScThybFctMGQ5cmRJYllycDBmbnNJanVJdzBmRFVTZQ?oc=5"
+  },
+  {
+   "id": "95f0a3a8d95f",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산서 일가족 4명 택시 탔다가…펜스·전봇대 잇따라 충돌 '부상'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 19:07",
+   "url": "https://www.hankyung.com/article/2026122524957"
+  },
   {
    "id": "192cdf7c715c",
    "cat": "업무",
@@ -59,6 +101,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 18:40",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByQ0ZMS2s4dkc2Y2dfdUY5Y0tNX1dlbm9UQTBHVHhadWJBNlZXckMtRjdhWmljeENkdFdHWERRUUtVME5JSUtfX1dURm53bTB0?oc=5"
+  },
+  {
+   "id": "56d76a71e5c7",
+   "cat": "사회",
+   "tags": [],
+   "title": "박진영·아이유·임영웅…스타들 연말 기부만 24억",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 18:23",
+   "url": "https://www.hankyung.com/article/2026122523457"
   },
   {
    "id": "cd0b9d418664",
@@ -119,6 +171,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-25 18:11",
    "url": "https://www.hankyung.com/article/202612252482H"
+  },
+  {
+   "id": "10cb41d295f6",
+   "cat": "사회",
+   "tags": [],
+   "title": "43억 뜯어낸 랜섬웨어 조직원…국제 공조로 7년 만에 송환",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 18:10",
+   "url": "https://www.hankyung.com/article/2026122524181"
   },
   {
    "id": "5652ea0a1c00",
@@ -311,6 +373,16 @@
    "url": "https://www.hankyung.com/article/2026122523911"
   },
   {
+   "id": "4881f5e0f8ed",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 송파 빌라 화재 부상자 7명으로 늘어",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 18:04",
+   "url": "https://www.hankyung.com/article/2026122524737"
+  },
+  {
    "id": "9d94907b15c0",
    "cat": "경제",
    "tags": [],
@@ -374,6 +446,26 @@
    "url": "https://www.hankyung.com/article/202612252458i"
   },
   {
+   "id": "7e1e57963321",
+   "cat": "사회",
+   "tags": [],
+   "title": "이지영 결국 폭탄선언 하더니…드러난 인강 시장의 민낯",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 18:00",
+   "url": "https://www.hankyung.com/article/2026122524261"
+  },
+  {
+   "id": "a2a437f00993",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 함께 나눠 따뜻해지는 성탄절",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 18:00",
+   "url": "https://www.hankyung.com/article/2026122524321"
+  },
+  {
    "id": "dfbc90698313",
    "cat": "사회",
    "tags": [],
@@ -392,6 +484,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-25 17:59",
    "url": "https://www.hankyung.com/article/2026122523891"
+  },
+  {
+   "id": "80815bfbce77",
+   "cat": "사회",
+   "tags": [],
+   "title": "조석래 명예회장 사망 2년만에…경찰 수사 '3대 미스터리'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 17:59",
+   "url": "https://www.hankyung.com/article/2026122524311"
+  },
+  {
+   "id": "c8d0dfd3196d",
+   "cat": "사회",
+   "tags": [],
+   "title": "'뇌물 받고 이사 선출 개입'…지역농협 조합장 징역 5년",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 17:59",
+   "url": "https://www.hankyung.com/article/2026122524301"
   },
   {
    "id": "b173254ebf81",
@@ -545,7 +657,7 @@
    "id": "0f33e19f6736",
    "cat": "사회",
    "tags": [],
-   "title": "장흥서 주택 화재로 3남매 사망…'성탄절 비극' 이웃도 침통",
+   "title": "장흥서 주택 화재로 3남매 사망…'성탄절 비극' 이웃도 침통 [종합]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-25 17:41",
@@ -565,7 +677,7 @@
    "id": "fe7cb34f0616",
    "cat": "사회",
    "tags": [],
-   "title": "변호사-법무사 '영역다툼' 전면전",
+   "title": "변호사-법무사 '영역다툼' 전면전…\"내용증명은 우리 것\" 무더기 고소",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-25 17:37",
@@ -43647,126 +43759,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 13:46",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43SW1KQ0JXUkdwVkFyeHNteGZlZ2tyZEdHSHF3WmVvOU5YVVZuR0VwQkNGaE5IVUlUa1BHdXV6U2ttTzF3NnIzNU80OVQtajNOUVh4RW1xQjJlUThTaXFwOUpwbkl6OXNXenUyN2JR?oc=5"
-  },
-  {
-   "id": "c470a831f40c",
-   "cat": "증권",
-   "tags": [],
-   "title": "美배터리 시장 2년만에 반등…\"내년 K배터리 투자 분기점\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 13:43",
-   "url": "https://www.hankyung.com/article/202612211810i"
-  },
-  {
-   "id": "aef6a589dd31",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)엠디엠위탁관리부동산투자회사 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 13:41",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000092"
-  },
-  {
-   "id": "d8764677837d",
-   "cat": "사회",
-   "tags": [
-    "공시"
-   ],
-   "title": "[속보] 서강대교 차량통제 해제…고공시위자는 경찰로 이송",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 13:40",
-   "url": "https://www.hankyung.com/article/2026122127367"
-  },
-  {
-   "id": "9276a758aaab",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)엠디엠위탁관리부동산투자회사 - 유상증자결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 13:39",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000089"
-  },
-  {
-   "id": "6e83febda047",
-   "cat": "증권",
-   "tags": [],
-   "title": "서학 초고수들, 반도체 상승 베팅하며 엔비디아 집어…6% 내린 마이크론도 담아",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 13:37",
-   "url": "https://www.hankyung.com/article/202612212521i"
-  },
-  {
-   "id": "e81df7fe72e1",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"한국산 어뢰발사관, 대만 잠수함에 장착\"…경찰 수사 '새 국면'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 13:37",
-   "url": "https://www.hankyung.com/article/202612212583i"
-  },
-  {
-   "id": "f40c8a56647d",
-   "cat": "IT",
-   "tags": [],
-   "title": "앤트로픽의 ‘사다리 걷어 차기’ 논란…안전인가 독점인가",
-   "desc": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 오늘은 인공지능 업계를 발칵 뒤집어놓은 앤트로픽의 새로운 정책에 대해 깊이 있게 들여다보려고 해요. 최근 앤트로픽은 자사의 핵심 AI 모델인 '클로드'를 활용해 다른…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 13:36",
-   "url": "https://zdnet.co.kr/view/?no=20261221092306"
-  },
-  {
-   "id": "a8a83b5f2335",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)다스코 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 13:35",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800258"
-  },
-  {
-   "id": "eff9fe4dc84a",
-   "cat": "일반",
-   "tags": [],
-   "title": "'2026 전자신문 기후테크 대상'에 한수원·기아",
-   "desc": "한국수력원자력과 기아가 '2026 전자신문 기후테크 대상 시상식'에서 각각 공기업과 대기업 부문 대상의 영예를 안았다. 중소벤처기업 부문에서는 채비와 에이치에너지가 대상을, 대일텍이 최우수상을 각각 받았다. 전자신문…",
-   "src": "전자신문",
-   "date": "2026-12-21 13:33",
-   "url": "https://www.etnews.com/20261221000245"
-  },
-  {
-   "id": "0b39a9ec771f",
-   "cat": "IT",
-   "tags": [],
-   "title": "정부, 피지컬 AI 실증랩 만든다…내년 1월 가이드라인 1.0 배포",
-   "desc": "[지디넷코리아]정부가 피지컬 인공지능(AI) 경쟁력 강화를 위해 로봇 전용 실증랩을 구축하고 데이터 가이드라인을 마련한다.배경훈 부총리 겸 과학기술정보통신부 장관은 21일 더그랜드롯데 서울에서 열린 '피지컬 AI 얼…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 13:32",
-   "url": "https://zdnet.co.kr/view/?no=20261221125615"
-  },
-  {
-   "id": "60621e404767",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)퀄리타스반도체 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 13:31",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900272"
   }
  ]
 }
