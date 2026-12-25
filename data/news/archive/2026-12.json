@@ -1,7 +1,69 @@
 {
  "month": "2026-12",
- "count": 16580,
+ "count": 16594,
  "items": [
+  {
+   "id": "c6edd9e98bb1",
+   "cat": "IT",
+   "tags": [],
+   "title": "韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재",
+   "desc": "[지디넷코리아]공무원이 개발한 법령 검색·공문서 처리 도구가 오픈AI의 챗GPT 공식 플러그인에 등재됐다. 별도 서버 연동 없이 챗GPT에서 국내 법령과 판례를 조회하고 공문서의 오류를 검토할 수 있게 됐다.기존에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 12:26",
+   "url": "https://zdnet.co.kr/view/?no=20261225114738"
+  },
+  {
+   "id": "3e1280b58f77",
+   "cat": "업무",
+   "tags": [],
+   "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
+   "desc": "[지디넷코리아]한국이 글로벌 산업 인공지능(AI) 시장을 선도할 무기는 이미 반도체 공장과 조선소에 있다는 진단이 나왔다.제이 앨러다이스 옥타브 최고제품책임자(CPO)는 최근 지디넷코리아와 인터뷰에서 산업 AI 시장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 12:24",
+   "url": "https://zdnet.co.kr/view/?no=20261224223949"
+  },
+  {
+   "id": "5cd5df6ba705",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 트럼프 반도체 수출통제법 서명 예고에 반발, “무역·기술 문제 정치화, 무기화 중단하라” - 미주중앙일보",
+   "desc": "중국, 트럼프 반도체 수출통제법 서명 예고에 반발, “무역·기술 문제 정치화, 무기화 중단하라” 미주중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 12:23",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qV1RfdGhrLTc1eFdyVk15ck9zTjJlNzI5ZngtTmlfV3d4WFJ3bWNKeWY5MlNDaC1keHZycmlHYVdtNDd5Z09URktKNnktdGVKYmFremlXYl9kb3hveUtWT0N3?oc=5"
+  },
+  {
+   "id": "ec036afeabdc",
+   "cat": "IT",
+   "tags": [],
+   "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+   "desc": "[지디넷코리아]싱가포르 법무장관실(AGC)이 엔비디아 GPU의 중국 우회수출 의혹을 받고 있는 데이터센터 기업 '메가스피드 인터내셔널'을 오는 28일 형사 기소할 예정이다.24일(현지시간) 채널뉴스아시아(CNA) 등…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 12:21",
+   "url": "https://zdnet.co.kr/view/?no=20261225113221"
+  },
+  {
+   "id": "470adca42531",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국 AI안전연구소, 모델 42종 평가했지만…출시 전 점검 '0건'",
+   "desc": "[지디넷코리아]한국전자통신연구원(ETRI) 부설 AI안전연구소(AISI)가 평가한 인공지능(AI) 모델 42종 가운데 출시 전에 점검한 사례는 없었던 것으로 나타났다. 평가 인력과 연산자원도 부족해 AI 출시 속도에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 12:14",
+   "url": "https://zdnet.co.kr/view/?no=20261225103413"
+  },
+  {
+   "id": "9a9f034cf4fc",
+   "cat": "업무",
+   "tags": [],
+   "title": "“중국에 반도체 팔겠다”던 트럼프 돌연 선회…삼성·SK에 불똥 튀나 - 데일리25",
+   "desc": "“중국에 반도체 팔겠다”던 트럼프 돌연 선회…삼성·SK에 불똥 튀나 데일리25",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 12:13",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81Z2ZLNGNKcWFDeVRSWDNwdnJ2amw2OEJLdzlHaXdmNjJPcnNyc1RfVnhCMTFEcG0yZTQ2dno2MXd3emozLXpncl9td2Zlb1hjT3NKNTBtUnVUS2gyRFJHZzlwTHZ2eVZtVWFjNFh3?oc=5"
+  },
   {
    "id": "28220bf840d7",
    "cat": "사회",
@@ -11,6 +73,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-25 12:12",
    "url": "https://www.hankyung.com/article/2026122520497"
+  },
+  {
+   "id": "10c7b8300c31",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"직장 송년회, 조직 몰입도 높인다\"...강요하면 역효과",
+   "desc": "[지디넷코리아]직장 내 송년회와 사내 행사가 임직원 조직 몰입도를 높일 수 있지만, 참석을 사실상 강요하면 역효과를 낼 수 있다는 연구 결과가 나왔다. 미국 인사관리단체는 기업에 행사 참석을 자율에 맡기고 불참에 따…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 12:12",
+   "url": "https://zdnet.co.kr/view/?no=20261224182349"
+  },
+  {
+   "id": "1bf8ca73d70a",
+   "cat": "IT",
+   "tags": [],
+   "title": "데스크인, 원격 데스크톱 솔루션 한국어 버전 출시",
+   "desc": "[지디넷코리아]싱가포르, 2026년 12월 24일 /PRNewswire/ -- 전 세계 제품군에 걸쳐 3억 대 이상 기기에 설치된 원격 데스크톱 솔루션 데스크인(DeskIn)이 한국어 버전을 공식 출시했다. 싱가포르…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 12:10",
+   "url": "https://zdnet.co.kr/view/?no=20261225121005"
   },
   {
    "id": "6d26ba449ce7",
@@ -45,6 +127,18 @@
    "url": "https://www.hankyung.com/article/202612251977i"
   },
   {
+   "id": "aff09ff550bb",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 수출통제법 곧 서명\"…행정부 재량 발휘도 시사 - JTBC",
+   "desc": "트럼프 \"대중 수출통제법 곧 서명\"…행정부 재량 발휘도 시사 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 11:37",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ic2dDdHQ2cHl0aWN4b3UwZkJVOVQ2dEY5VVlhWVJiT3doWnZSdmVaZXVrOGZodGJiSFJoVndwU2JuZkkwVGJFSm5CeHo4TzRmM0NNeg?oc=5"
+  },
+  {
    "id": "c39a27a2020a",
    "cat": "경제",
    "tags": [],
@@ -53,6 +147,28 @@
    "src": "한국경제 경제",
    "date": "2026-12-25 11:30",
    "url": "https://www.hankyung.com/article/202612241018i"
+  },
+  {
+   "id": "6202199f65ed",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한·에콰도르 SECA 28일 발효, 한국차 관세 인하가 중국차 경쟁을 바꿀까 - 모터매거진",
+   "desc": "한·에콰도르 SECA 28일 발효, 한국차 관세 인하가 중국차 경쟁을 바꿀까 모터매거진",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 11:30",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SWlYyOThaczZaNTJmN2xITktsLWJROHFWZnN4bVpnSUEwWnhCWXRlYXdZNlF6Ri1mclFsTFNucEgxRnpqNmVSaWxLODFGOXFLNFduVmRvcjBIZ0NpTks2RnRLSVlPMVRwTUtTRQ?oc=5"
+  },
+  {
+   "id": "ce012419a8c6",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"주식계좌도 안전지대 아니다\"…개인정보 유출에 불안감 확산",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 11:28",
+   "url": "https://www.hankyung.com/article/202612238529i"
   },
   {
    "id": "35e4673dbc03",
@@ -117,6 +233,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-25 11:00",
    "url": "https://www.hankyung.com/article/202612241161i"
+  },
+  {
+   "id": "651933c3d9b9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수 - 서울경제",
+   "desc": "미·중 관세 휴전 6개월 연장…반도체 수출통제법이 새 변수 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 11:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8taU5DZFhLeERKOFc5LXF2M3R0M2VubUtLTlYwSmxsMlh0elNMR1JXVVdNZlljMHg1TlYtcUp4VlZJUDc4S3JQWDAwRmRvblJ0SFHSAVNBVV95cUxONlRFZl9BVzBBWkhKNFViX21IVG5oQ3FRd2ZYUHlyTExZVFlJakh5ZFNZYVlJNTdVMFBSSVhZbjA3OFJ3V3JmOUpUd3RvcHR6UzRqaw?oc=5"
   },
   {
    "id": "7eefe4bb1c46",
@@ -1165,6 +1293,18 @@
    "url": "https://www.hankyung.com/article/202612251783i"
   },
   {
+   "id": "c789c5c127fa",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\" - MBC 뉴스",
+   "desc": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\" MBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 07:40",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuN2lINVBDR29BZy1TOEFEX0xocHhLYjd2ZGFCeFVnZXkzUWg2ekEyZHR2SG81MUhUaGNOYnFORlRkeVhBeHpjOVpJTC1yOEhaQUV3bWs1RjRTNFB2Qjlac1dSc3dDSTVWMjlTOFdXUDQwd09qbnfSAXZBVV95cUxPNzE1VGZNNTlzNWdkc2ZCLXM3dG4yWkIyR2pHdjFrdWNZSGdRdm1UTkE1LWRHSTBmRDctMTRIN0V5WnREV3B3OENGcm9sczVnWUdWeHhnbnd6R3RqR0FsTU1pMmw5dmszXzNRMDlGb282cmZ4TzNn?oc=5"
+  },
+  {
    "id": "0d2cc6a65c96",
    "cat": "증권",
    "tags": [],
@@ -1819,6 +1959,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 03:22",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSHVkZGdiQ08yejdWTHlpSVNSd1JRSmN0WVZtRGViQzhHdU0zaDM0ZDZ6Rm5jS3JPVWpOS1RHdDhENDBaQllaTGRLUzVOQmR6b01uWF9iSG43aF9LZjRDZzJPaElxNVg4SlFPb3IzcU5EQzFxckZyQ09iRzNkOXdTUw?oc=5"
+  },
+  {
+   "id": "31dd8f94ba81",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 칩 수출통제법 서명키로…中 \"단호한 대응\" 경고 - 이데일리TV",
+   "desc": "트럼프, 대중 칩 수출통제법 서명키로…中 \"단호한 대응\" 경고 이데일리TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 03:22",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mR0JZLWRESzYyMjJkMTFGQXNmUzRzT2dWakliaElENGlDdjBmNHFRSUdjcGRVU19teWtYVUJsbVZpYnUzZU5NUWlqRWE5Zl9MR0J5cDhDVDF0Z2swenNBT0s5X19EREJERE9GN093dnpPQlBrMnNpV21saw?oc=5"
   },
   {
    "id": "311e4c43cb95",
