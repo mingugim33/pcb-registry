@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 16610,
+ "count": 16616,
  "items": [
+  {
+   "id": "adec89b8a48d",
+   "cat": "IT",
+   "tags": [],
+   "title": "채소 많이 먹으면 혈압 낮아지는 이유 찾았다",
+   "desc": "[지디넷코리아]채소와 과일 등에 풍부한 식이섬유가 혈압을 낮추는 데 도움이 되는 이유를 과학자들이 찾아냈다. 장내 세균이 식이섬유를 분해하는 과정에서 대장 내부의 산성도가 높아지고, 이를 감지한 면역세포가 혈압을 높…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 14:00",
+   "url": "https://zdnet.co.kr/view/?no=20261225120836"
+  },
+  {
+   "id": "fb7fac686db9",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"靑心이 天心\"…'큰별쌤' 최태성, '曺 탄핵' 규탄에 소신 발언",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 13:41",
+   "url": "https://www.hankyung.com/article/2026122521007"
+  },
+  {
+   "id": "980bd6318709",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"세무냥이 이어 관세냥이까지\"…결국 경찰 수사 나섰다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 13:32",
+   "url": "https://www.hankyung.com/article/2026122520897"
+  },
   {
    "id": "0bd95417c820",
    "cat": "업무",
@@ -15,6 +47,36 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 13:24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1dkRRRGFSX2lTTzVTVFVxODdyTXNQb05fdXJCOGpXaVV1aGEwb1Z2b3VYMnhWRVZHM0pkM19qZG5KV3BQZzVfd1J4WlpSSzVBdVBUYU8zaXNsS3J6U2pzcUZFRVNiUnZVdXR4Ujh4OFc?oc=5"
+  },
+  {
+   "id": "2cc94f5eb7ff",
+   "cat": "국제",
+   "tags": [],
+   "title": "축구 경기장에 날벼락 떨어졌다…선수·관중 6명 사망 '참변'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 13:24",
+   "url": "https://www.hankyung.com/article/2026122520867"
+  },
+  {
+   "id": "5cb6dbfec8a1",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"이번엔 김밥 안 쏘나요?\"…악플 쏟아지자 소녀시대 유리 결국",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 13:06",
+   "url": "https://www.hankyung.com/article/2026122520677"
+  },
+  {
+   "id": "36ddba1a1613",
+   "cat": "사회",
+   "tags": [],
+   "title": "진도해역 대형운반선 충돌…누출 벙커C유 방제 작업 난항",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-25 13:05",
+   "url": "https://www.hankyung.com/article/2026122520627"
   },
   {
    "id": "d05ecc5d576a",
