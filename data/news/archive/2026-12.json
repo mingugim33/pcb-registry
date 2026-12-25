@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 16626,
+ "count": 16633,
  "items": [
+  {
+   "id": "6b0508d320d9",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
+   "desc": "삼성전자가 반도체 호황으로 확보한 막대한 현금을 금융시장에 투입하고 있다. 올해 1~9월 만기 1년 초과 장기금융상품 순취득액만 34조7200억원에 달했다. 국내 일반기업 전체의 공모 일반회사채 발행액을 웃도는 규모…",
+   "src": "전자신문",
+   "date": "2026-12-25 15:00",
+   "url": "https://www.etnews.com/20261225000020"
+  },
+  {
+   "id": "35e163fec879",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 하루 만에 \"칩 수출통제법 서명\" 입장 표명 …28일 국내 반도체 첫 시험대 - ISSUE ON (이슈온)",
+   "desc": "트럼프, 하루 만에 \"칩 수출통제법 서명\" 입장 표명 …28일 국내 반도체 첫 시험대 ISSUE ON (이슈온)",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 14:52",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1Y3B3ZGlObHU2TUY1UllMdmNETGdySXhoNGhwRnpOMXpzZ1JUd25FV200b3RLeWQyRVdIalk5ajRuQjRRWHpISzRMdnlkMmd4VTNDUlREZGdIMlp6d1ZuOE5SX3lzcGhwMVAw?oc=5"
+  },
+  {
+   "id": "80e2f179042b",
+   "cat": "일반",
+   "tags": [],
+   "title": "성탄절 새벽 소아과, 북새통…독감 유행 여파",
+   "desc": "크리스마스이브인 24일 밤부터 25일 새벽 사이 서울 지역 야간·24시간 소아과에 아픈 아이를 동반한 보호자들의 발길이 이어졌다. 공휴일에도 24시간 진료하는 서울 내 의료기관이 응급센터 3곳을 포함해 11곳 정도에…",
+   "src": "전자신문",
+   "date": "2026-12-25 14:48",
+   "url": "https://www.etnews.com/20261225000049"
+  },
   {
    "id": "af97aee8fa45",
    "cat": "사회",
@@ -11,6 +43,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-25 14:28",
    "url": "https://www.hankyung.com/article/2026122521417"
+  },
+  {
+   "id": "a299bd141c42",
+   "cat": "IT",
+   "tags": [],
+   "title": "크리스마스 때만 애인 만드는 2030…\"오늘 딱 하루만 사귀자\" [박수빈의 요즘것들]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-25 14:28",
+   "url": "https://www.hankyung.com/article/202612240121H"
   },
   {
    "id": "ee5be9c90ed6",
@@ -153,6 +195,16 @@
    "url": "https://www.hankyung.com/article/2026122520677"
   },
   {
+   "id": "c61c581c6a30",
+   "cat": "일반",
+   "tags": [],
+   "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
+   "desc": "기업 사이버보험 시장이 잇단 보안 사고 속에 지난해 연간 규모를 조기 돌파했다. 데이터 복구 비용 등 자체 피해까지 보장하는 종합 상품 수요는 급증했지만, 정체된 의무보험의 가입 유인을 높여야 한다는 지적이다. 25…",
+   "src": "전자신문",
+   "date": "2026-12-25 13:06",
+   "url": "https://www.etnews.com/20261225000045"
+  },
+  {
    "id": "36ddba1a1613",
    "cat": "사회",
    "tags": [],
@@ -221,6 +273,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 12:57",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBZm9aN1dGanpNa1YzRjBpWUUtdDlENzN1RVVNYlhtY1VGR3pPLTFVbTl1dkZ6MjJLeUpxLW5CSlZVbGVMQUp3S1JuLW9zS0FpVzFTTWY0X2VFVDByVk9pRNIBYEFVX3lxTFBBZm9aN1dGanpNa1YzRjBpWUUtdDlENzN1RVVNYlhtY1VGR3pPLTFVbTl1dkZ6MjJLeUpxLW5CSlZVbGVMQUp3S1JuLW9zS0FpVzFTTWY0X2VFVDByVk9pRA?oc=5"
+  },
+  {
+   "id": "78a39a02298c",
+   "cat": "일반",
+   "tags": [],
+   "title": "4대 금융지주 연말 조직개편…포용금융·AI 보안 강화",
+   "desc": "KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융과 인공지능(AI) 보안 체계를 강화하고 있다. 25일 금융권에 따르면 KB·우리금융은 포용금융 최고책임자를 지정·선임했고, 하나금융은 전담 본부를…",
+   "src": "전자신문",
+   "date": "2026-12-25 12:46",
+   "url": "https://www.etnews.com/20261225000042"
   },
   {
    "id": "aa7b0c62219a",
@@ -327,6 +389,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-25 12:14",
    "url": "https://zdnet.co.kr/view/?no=20261225103413"
+  },
+  {
+   "id": "06ab98d29927",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "달러 7.9% 뛰며 4년 만 최대 상승 눈앞…유로 8.8% 하락·원화 7.8% 강세",
+   "desc": "미국 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 달러화가 올해 강한 오름세를 보이고 있다. 주요 10개국(G10) 통화 대부분이 약세를 기록한 가운데 원화와 중국 위안화 등 일부 아시아 통화는 상승해…",
+   "src": "전자신문",
+   "date": "2026-12-25 12:14",
+   "url": "https://www.etnews.com/20261225000041"
   },
   {
    "id": "9a9f034cf4fc",
