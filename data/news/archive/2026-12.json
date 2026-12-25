@@ -1,7 +1,89 @@
 {
  "month": "2026-12",
- "count": 16784,
+ "count": 16797,
  "items": [
+  {
+   "id": "bb3b637b8cba",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체·AI 수출통제 강화에 中 \"단호히 반격\"…기술패권 충돌 격화 - https://www.sisaworld.kr/",
+   "desc": "美 반도체·AI 수출통제 강화에 中 \"단호히 반격\"…기술패권 충돌 격화 https://www.sisaworld.kr/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 22:07",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5aUZQYXVUUWVCU09uY014czJISnJ1YS1rUDd0UkFKeDRuU2Iwdms1eUpKTkVWS3g5S1VmRjdBVjVTejdmTUMtMHVRdWxzN0ZsVUg1MVExNVA5cTZYUi0tTDZ0eGwzMlNoMGc?oc=5"
+  },
+  {
+   "id": "8e3584a02389",
+   "cat": "국제",
+   "tags": [],
+   "title": "BTS 공연 앞둔 인도네시아…'아미' 위해 비자 발급 절차 간소화",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 22:04",
+   "url": "https://www.hankyung.com/article/2026122526117"
+  },
+  {
+   "id": "c9f0eeb2d658",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 유재필,'SBS 가요대전 레드카펫 MC입니다'",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:59",
+   "url": "https://www.hankyung.com/article/202612252624H"
+  },
+  {
+   "id": "fa8053acf49c",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:54",
+   "url": "https://www.hankyung.com/article/202612252622H"
+  },
+  {
+   "id": "e417d94902b9",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] A2O 라이트, '깜찍함 가득~' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:53",
+   "url": "https://www.hankyung.com/article/202612252620H"
+  },
+  {
+   "id": "0289a342db1f",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] A2O 소울, '등장만으로 무대 가득~' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:51",
+   "url": "https://www.hankyung.com/article/202612252618H"
+  },
+  {
+   "id": "838427a38ba1",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 튜이드, '러블리~' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:50",
+   "url": "https://www.hankyung.com/article/202612252617H"
+  },
+  {
+   "id": "e7990f1723e5",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 알파드라이브원, '부드러운 눈빛~' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:48",
+   "url": "https://www.hankyung.com/article/202612252615H"
+  },
   {
    "id": "d81a5048abaf",
    "cat": "업무",
@@ -77,6 +159,26 @@
    "url": "https://www.hankyung.com/article/2026122525987"
   },
   {
+   "id": "80451cc9eb28",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 앤더블, '우월한 비주얼에 시선강탈' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:15",
+   "url": "https://www.hankyung.com/article/202612252605H"
+  },
+  {
+   "id": "49d47c804f40",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 에반, '부드러운 눈빛에 팬들 심쿵' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:13",
+   "url": "https://www.hankyung.com/article/202612252603H"
+  },
+  {
    "id": "88f4610c56b7",
    "cat": "IT",
    "tags": [],
@@ -97,6 +199,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261225210458"
   },
   {
+   "id": "593e74cd3e95",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 미야오, '예쁘다는 말로 부족해' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:11",
+   "url": "https://www.hankyung.com/article/202612252601H"
+  },
+  {
    "id": "9f87435b7bcf",
    "cat": "국제",
    "tags": [],
@@ -107,6 +219,16 @@
    "url": "https://www.hankyung.com/article/2026122522327"
   },
   {
+   "id": "7c4cace7e3d1",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 올데이프로젝트, '눈길 사로잡는 화려한 스타일' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:08",
+   "url": "https://www.hankyung.com/article/202612252600H"
+  },
+  {
    "id": "42b90c4aff9b",
    "cat": "사회",
    "tags": [],
@@ -115,6 +237,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-25 21:06",
    "url": "https://www.hankyung.com/article/2026122525787"
+  },
+  {
+   "id": "42c766ac6cff",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 코르티스, '개성 넘치는 스타일' (SBS 가요대전)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-25 21:06",
+   "url": "https://www.hankyung.com/article/202612252597H"
   },
   {
    "id": "46c5e0c4b7ff",
