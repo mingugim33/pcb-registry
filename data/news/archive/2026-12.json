@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 16527,
+ "count": 16537,
  "items": [
+  {
+   "id": "db87dd8269c1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법, 대통령 재량권 행사\" - 포쓰저널",
+   "desc": "트럼프 \"대중 반도체 수출통제법, 대통령 재량권 행사\" 포쓰저널",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 09:42",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOTFIzLWMzRXJxTHU4M0podEswcWxKWWhOYUxEcVpVS3VMTW1Ua3BPbk9LWEVYZ0txYjlTR1hYYjVuN0pHSWRuTXpXU0xlUENsR083RmlvTXU5QjNaOEFiaHRBNjI?oc=5"
+  },
+  {
+   "id": "995b5051d1e7",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다",
+   "desc": "[지디넷코리아]글로벌 인공지능(AI) 미래 예측 벤치마크 ‘포캐스트벤치’ 종합 리더보드에서 구글 딥마인드, 앤트로픽 등 빅테크를 앞지른 국내 금융 AI 스타트업이 있다. 바로 뉴로퓨전으로, 이들이 개발한 미래 예측…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-25 09:30",
+   "url": "https://zdnet.co.kr/view/?no=20261224183943"
+  },
+  {
+   "id": "faed81151157",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “반도체 수출통제법 서명할 것”…中 “단호한 조치” - 세계일보",
+   "desc": "트럼프 “반도체 수출통제법 서명할 것”…中 “단호한 조치” 세계일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 09:30",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84RkNqTlBJRHoyOTBCcGhUaDBlNTdGc0VmOUIyN2xUdDh2Yk9vbGh5RmxhVU9zbFJGbUVSbXAxVGVqcTE5ejQ5ckVKa0JQV3IyVkl5VFBhbVQ?oc=5"
+  },
   {
    "id": "a5f1f88a62f2",
    "cat": "업무",
@@ -49,6 +85,18 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ldl9GYW41U2V1VUhvbVFxTUVGYy00TEhFUlk0S1M5YUU3cUIzZjM2MzhJSTczR0RSS1RDaDY3WHN0REVwRVhjak45Y3JDVUtDQllQQXZjeGM2dw?oc=5"
   },
   {
+   "id": "cff87c7968d9",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"수출통제 현대화법 서명하겠다…거부권 행사 안해\" [이상은의 워싱턴나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 09:12",
+   "url": "https://www.hankyung.com/article/202612251888i"
+  },
+  {
    "id": "855191339c31",
    "cat": "국제",
    "tags": [
@@ -59,6 +107,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 09:09",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EeFRhclpfYjA1c0tuZUh6Y1RaWE92VXdQUVlOSXcydjgzNHJPakNZeVZhdkx6NDNkQTF0OUt0T1R3QVlDLWxzUkw0VHp4c2xoMVl1S0Y5V3FFQQ?oc=5"
+  },
+  {
+   "id": "26237e059cdb",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"수출통제 현대화법 서명하겠다...거부권 행사 안해\"[워싱턴나우+]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 09:09",
+   "url": "https://www.hankyung.com/article/202612251864i"
   },
   {
    "id": "cba2bc640460",
@@ -83,6 +143,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261225090134"
   },
   {
+   "id": "a482f58c7267",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"통장에 40만원 꽂힌다\"…AI 호황에 전국민 '보너스' 쏜다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-25 09:05",
+   "url": "https://www.hankyung.com/article/2026122518547"
+  },
+  {
    "id": "f34dd7249ef1",
    "cat": "업무",
    "tags": [],
@@ -91,6 +161,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-25 09:04",
    "url": "https://zdnet.co.kr/view/?no=20261223161012"
+  },
+  {
+   "id": "15b3fd36a876",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 09:04",
+   "url": "https://www.hankyung.com/article/202612241223i"
+  },
+  {
+   "id": "0977a1aa5a7c",
+   "cat": "증권",
+   "tags": [],
+   "title": "5월에 주식 산 임원 90%가 손실…11월 공포에 사들인 임원은 75%가 웃었다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 09:01",
+   "url": "https://www.hankyung.com/article/202612241217i"
   },
   {
    "id": "e872fd6ed14d",
@@ -135,6 +225,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 09:00",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdGxKa1l1SWIydHpLdmdVOEJBRnRBazM0TEV0RE9SdmI2enRVVHhPajdxV1pKX3J3Vk1hQk5nZW5vVXlKSVZWXzFscEVuMC0tc051ZExfMVllUQ?oc=5"
+  },
+  {
+   "id": "664e52bd175f",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성·현대차 '로봇 동맹' 시나리오…중국 제칠 승부수 [강경주의 테크X]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-25 09:00",
+   "url": "https://www.hankyung.com/article/2026122497156"
   },
   {
    "id": "a09e827a145f",
@@ -363,6 +463,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 08:20",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MVkJFaGZDanFXSzFhVjZGbllDQ0tJN3NianFQVHF3Q0dvV29RdnlRQzZXaS1BWHRHTk9XLVFfS2V4TkN1ZWx1bEozT1JVU241SVBtRQ?oc=5"
+  },
+  {
+   "id": "c35cc2576176",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"반도체 수출통제법안 서명할 것\" - 초이스경제",
+   "desc": "트럼프 \"반도체 수출통제법안 서명할 것\" 초이스경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 08:19",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xVzB2emZuRUxpQk9iaUxsaW5EclpCLUhfZGp5YUx3OWM3d1Ytb0xXUXhaSFl2bThVc25IZXFfU0JQWEgybEpMVnNKZkNJZG5NODBkSTNrOXdoLTk2NGdVaFpUWVBYSEU0aVhNcXlKbDM?oc=5"
   },
   {
    "id": "140b88870a3c",
