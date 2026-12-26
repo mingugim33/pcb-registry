@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-26 21:15",
+ "updated": "2026-12-26 21:30",
  "count": 4000,
  "items": [
+  {
+   "id": "db2671c84722",
+   "cat": "IT",
+   "tags": [],
+   "title": "미 국방부, 사이버 작전 전반에 AI 적용",
+   "desc": "[지디넷코리아]미국 국방부(전쟁부)가 AI와 머신러닝을 군사 사이버 작전 전반에 적용하고 방어를 자동화하는 계획을 발표했다. 또 민간기업에 기술 제공뿐 아니라 실제 군사 사이버 작전의 일부 수행도 맡기는 등 미 정부…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-26 21:00",
+   "url": "https://zdnet.co.kr/view/?no=20261226210021"
+  },
+  {
+   "id": "4aedd0bbee00",
+   "cat": "사회",
+   "tags": [],
+   "title": "편의점서 쓰러진 외국인 여성…점주가 심폐소생술로 살렸다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-26 20:33",
+   "url": "https://www.hankyung.com/article/2026122632737"
+  },
   {
    "id": "b124d66df208",
    "cat": "사회",
@@ -43731,30 +43751,6 @@
    "src": "디일렉",
    "date": "2026-12-21 16:32",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67150"
-  },
-  {
-   "id": "c0879c384f8f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)블루산업개발 - 주요사항보고서(전환사채매수선택권행사자지정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 16:31",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000279"
-  },
-  {
-   "id": "897db4b2b7af",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)삼천리 - 주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 16:30",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000274"
   }
  ]
 }
