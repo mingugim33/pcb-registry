@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-27 07:45",
+ "updated": "2026-12-27 08:01",
  "count": 4000,
  "items": [
+  {
+   "id": "797f17a3cebd",
+   "cat": "업무",
+   "tags": [],
+   "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란",
+   "desc": "[지디넷코리아]미국 인공지능(AI) 반도체 기업 세레브라스(Cerebras)가 주력 칩의 실제 수명을 축소·은폐했다는 혐의로 집단소송을 당했다. IT 매체 탐스하드웨어는 세레브라스 투자자가 미국 캘리포니아 북부 연방…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261226153941"
+  },
+  {
+   "id": "6e74d2c08715",
+   "cat": "IT",
+   "tags": [],
+   "title": "베트남서 나온 5G SA 이색 서비스...통신사명도 개인화",
+   "desc": "[지디넷코리아]베트남 이동통신사 비엣텔 가입자의 스마트폰 화면에 통신사 이름 ‘Viettel’ 대신 ‘SKY’라는 글자가 등장했다. SKY는 베트남 인기 가수 선뚱 M-TP의 팬덤 이름이다.26일(현지시간) 베트남…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 07:45",
+   "url": "https://zdnet.co.kr/view/?no=20261227074559"
+  },
+  {
+   "id": "b51636ca1ce1",
+   "cat": "IT",
+   "tags": [],
+   "title": "미국·유럽 시민 최대 80% \"AI 기업 못 믿겠다”",
+   "desc": "[지디넷코리아]미국과 유럽 주요국 국민 10명 중 6~8명은 AI 기업이 책임 있게 기술을 개발할 것이라는 믿음이 부족한 것으로 나타났다. AI를 자주 이용하는 사람들조차 규제를 강화하고 기술 개발 속도를 늦춰야 한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 07:30",
+   "url": "https://zdnet.co.kr/view/?no=20261227073048"
+  },
   {
    "id": "273651ae860e",
    "cat": "IT",
@@ -4467,6 +4497,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-25 12:32",
    "url": "https://zdnet.co.kr/view/?no=20261225114854"
+  },
+  {
+   "id": "ae2f1354f09b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕증시] - 매일경제",
+   "desc": "트럼프 “칩 수출통제법 서명”…산타 랠리 속 반도체만 ‘주춤’ [뉴욕증시] 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 12:31",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9waFZLaUYwczkzVnlTUjljejFrak1VLXpTclhCc29PZnpDQlNZZ3B0RlJTbENOeC03RWFSSGNIZzdnZDVQOVE1UWgtVUt2SkJvNFE?oc=5"
   },
   {
    "id": "c6edd9e98bb1",
@@ -43687,52 +43729,6 @@
    "src": "DART 공시",
    "date": "2026-12-21 17:08",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000328"
-  },
-  {
-   "id": "b52ef22151e5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제 강화…韓 소부장 부담, 삼전닉스 반사이익 기대 - 뉴스1",
-   "desc": "美 반도체 수출통제 강화…韓 소부장 부담, 삼전닉스 반사이익 기대 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:07",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lREpuR0t2T09CTHVja1RYVUlhT0lIR3pCWmd3UlhCNWRHRi1nWVBKVE9MRjVUa2tHMXY3NXkyTjlfRGVVNjZzTTBIajl5WmUtbW1fcnB3VWpmU3M5bHJubXhrYVI?oc=5"
-  },
-  {
-   "id": "08658ff320b1",
-   "cat": "IT",
-   "tags": [],
-   "title": "새해 국가·공공·지역 정보보호 구매 예산 첫 1조 돌파...상용SW 1042억",
-   "desc": "[지디넷코리아]새해 2550여 곳의 국가기관 및 지자체, 공공기관의 정보보호 구매(SW+HW) 예산이 처음으로 1조원을 넘을 전망이다.과기정통부가 21일 서울 강남 포스코센터에서 발표한 '2027년 공공부문 SW·I…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 17:07",
-   "url": "https://zdnet.co.kr/view/?no=20261221170725"
-  },
-  {
-   "id": "5b6c4945242f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)삼천리 - [기재정정]주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:06",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000327"
-  },
-  {
-   "id": "52f5abe2fe03",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)콘텐트리중앙 - 투자유의안내 (관리종목지정 우려 예고)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:06",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800675"
   }
  ]
 }
