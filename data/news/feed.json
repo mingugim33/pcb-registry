@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-26 14:45",
+ "updated": "2026-12-26 15:15",
  "count": 4000,
  "items": [
+  {
+   "id": "86ec0c9cebd3",
+   "cat": "일반",
+   "tags": [],
+   "title": "[ET시선]피지컬 AI 원년에 부쳐",
+   "desc": "“정부의 로봇 공공구매가 앞으로 우리나라의 먹거리를 결정하는 데 중요한 계기가 될 수 있습니다. 당장 기대에 미치지 못하는 부분이 있더라도 조금은 이해하고 기다려 주셨으면 합니다.” 새해 로봇과 피지컬 인공지능(AI…",
+   "src": "전자신문",
+   "date": "2026-12-26 15:01",
+   "url": "https://www.etnews.com/20261224000014"
+  },
+  {
+   "id": "afad1b8e1504",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"음의 복리 덫에 빠졌다\"…삼전닉스 단종레 '상폐 경고등' [이수의 ETF줌인]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-26 15:00",
+   "url": "https://www.hankyung.com/article/2026122493436"
+  },
   {
    "id": "79ca6ff2bc1f",
    "cat": "사회",
@@ -53,6 +73,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-26 14:17",
    "url": "https://www.hankyung.com/article/2026122630837"
+  },
+  {
+   "id": "a8bf3cb82a80",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "3만원에 팔고 8000원에 다시 샀다…폭락장에 돌아온 임원들",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-26 14:07",
+   "url": "https://www.hankyung.com/article/202612241229i"
   },
   {
    "id": "a790c21c14f6",
@@ -312,7 +344,7 @@
    "id": "4179cb4f856f",
    "cat": "증권",
    "tags": [],
-   "title": "35조 확정하고도 최대 75조 더?…삼성전자 주주들 '두근' [분석+]",
+   "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-26 11:33",
@@ -43727,38 +43759,6 @@
    "src": "DART 공시",
    "date": "2026-12-21 16:06",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800486"
-  },
-  {
-   "id": "9a7994e36a85",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "LG화학, 美 SAP 반덤핑 재심 '0% 예비판정'···최종 확정 시 예치금 환급 - 현대경제신문",
-   "desc": "LG화학, 美 SAP 반덤핑 재심 '0% 예비판정'···최종 확정 시 예치금 환급 현대경제신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 16:06",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IYTlpMU5LdDhsc0JyeGZJR0psLVpJNkVIcGppSXFwbzhxOFJJaGd0UzhCQ3E0YWtHOFExNEpneE9XVDFnSmtqQlZZa1lyQTV2VjFQMFg5alhtZEhQNlRtZmQ5dUw2Rm120gFrQVVfeXFMTTBaNHZQd3pETXVhR2w5X3VWX1BWNVdKMVVHbXQ1bTRLMFBjMmo2R2w5UFBfZEtoZ0gxUjcyYzhDb3AzSTNaWXJGNHZvTXNNbDZOd0RjR1BkRC1vWkpocUt2WkZhTllVMy1sQ0E?oc=5"
-  },
-  {
-   "id": "ea2f1dc0065d",
-   "cat": "IT",
-   "tags": [],
-   "title": "오픈AI \"이젠 방패의 시간\"…해킹 막는 K화이트해커 키운다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 16:05",
-   "url": "https://www.hankyung.com/article/2026122120281"
-  },
-  {
-   "id": "372b7b47a207",
-   "cat": "IT",
-   "tags": [],
-   "title": "[써보고서] 공연장 vs 스튜디오용…젠하이저 490·480 PRO 착용해보니",
-   "desc": "[지디넷코리아]모니터링 헤드폰을 고를 때 가장 먼저 마주하는 선택지는 오픈형과 밀폐형이다. 같은 브랜드의 전문가용 제품이라도 하우징 구조에 따라 소리의 결이 달라지고, 작업환경에 따라 쓰임새가 뚜렷하게 갈린다. 기자…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 16:04",
-   "url": "https://zdnet.co.kr/view/?no=20261221152820"
   }
  ]
 }
