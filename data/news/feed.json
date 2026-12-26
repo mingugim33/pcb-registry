@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-26 23:30",
+ "updated": "2026-12-26 23:45",
  "count": 4000,
  "items": [
+  {
+   "id": "3119602af1da",
+   "cat": "증권",
+   "tags": [],
+   "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-26 23:29",
+   "url": "https://www.hankyung.com/article/202612263318i"
+  },
   {
    "id": "938787adf4ac",
    "cat": "업무",
@@ -13,6 +23,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 23:13",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWXdaVllXZmoyTVJ2TlY4ZTV2VS1icXNSU212d21EajdVQVdITU9WV2RTZmM0M2phRUIxX3d4bUpUWTJTem5vbUI2eWpaX2F1SkR2TUZCenNvUW96TFE?oc=5"
+  },
+  {
+   "id": "a13338b233af",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"무슨 짓을 하는거야\"…'이삭토스트' 이어 대학생 때린 김어준",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-26 22:46",
+   "url": "https://www.hankyung.com/article/2026122633017"
   },
   {
    "id": "21b6a235ffbe",
@@ -43727,30 +43747,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-21 16:43",
    "url": "https://www.hankyung.com/article/202612213156i"
-  },
-  {
-   "id": "cd22c9ca731b",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "[포토] 삼성전자 4.21% 급등…코스피 5300선 턱밑 마감",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 16:42",
-   "url": "https://www.hankyung.com/article/202612213402i"
-  },
-  {
-   "id": "0773be485201",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)엔피엑스 - 주요사항보고서(타법인주식및출자증권양도결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 16:41",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000299"
   }
  ]
 }
