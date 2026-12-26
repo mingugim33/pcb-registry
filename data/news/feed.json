@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-27 04:30",
+ "updated": "2026-12-27 05:15",
  "count": 4000,
  "items": [
+  {
+   "id": "364f41ceac08",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "15%냐 25%냐…해 넘기는 한미 관세 불확실성 - 노컷뉴스",
+   "desc": "15%냐 25%냐…해 넘기는 한미 관세 불확실성 노컷뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 05:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01THlMSEpaOFNiQ04yUHlBVGZqYzI5RDgyYWZXTHF1TjB3Z0hISU43U3QxZjhaZTE0Zmd1RkpSRk5TaWVvUUNzdzl3WUEzRTJSWUE?oc=5"
+  },
   {
    "id": "f33c9b2e1a36",
    "cat": "연예",
@@ -43725,18 +43737,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-21 16:54",
    "url": "https://zdnet.co.kr/view/?no=20261221165015"
-  },
-  {
-   "id": "436a6bbc5ae3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)메타랩스 - 투자유의안내 (관리종목지정 우려 예고)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 16:53",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800582"
   }
  ]
 }
