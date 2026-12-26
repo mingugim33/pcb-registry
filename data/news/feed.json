@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 12:45",
+ "updated": "2026-12-26 13:00",
  "count": 4000,
  "items": [
   {
@@ -671,6 +671,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-26 08:00",
    "url": "https://www.hankyung.com/article/202612240794i"
+  },
+  {
+   "id": "ca68a93e5433",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "미중 무역휴전 6개월 연장…2027년 7월 10일까지, 반도체·희토류는 여전히 뇌관 - 이뉴스코리아",
+   "desc": "미중 무역휴전 6개월 연장…2027년 7월 10일까지, 반도체·희토류는 여전히 뇌관 이뉴스코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 07:55",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1UW4wbGVtM1dmV09CLTRlOW9ZVmJBLVVpbi01V3poWk5GVmc0aWdvX1JZTjNWTDdpdDF6cUNObkF1UEJjcUQxVEcyLTNTMVE?oc=5"
   },
   {
    "id": "b1962d0592f9",
@@ -43753,16 +43765,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-21 15:58",
    "url": "https://www.hankyung.com/article/2026122120401"
-  },
-  {
-   "id": "eb54d898132b",
-   "cat": "업무",
-   "tags": [],
-   "title": "Samsung Display's QD-OLED panels pass UL's QuantumChroma color verification",
-   "desc": "Samsung Display announced that its QD-OLED TV and monitor panels have passed UL Solutions' QuantumChroma verification. T…",
-   "src": "OLED-Info",
-   "date": "2026-12-21 15:57",
-   "url": "https://www.oled-info.com/samsung-displays-qd-oled-panels-pass-uls-quantumchroma-color-verification"
   }
  ]
 }
