@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-27 02:15",
+ "updated": "2026-12-27 02:30",
  "count": 4000,
  "items": [
+  {
+   "id": "f33c9b2e1a36",
+   "cat": "연예",
+   "tags": [],
+   "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-27 01:50",
+   "url": "https://www.hankyung.com/article/202612273372H"
+  },
   {
    "id": "6187737e2449",
    "cat": "업무",
@@ -733,6 +743,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-26 15:00",
    "url": "https://www.hankyung.com/article/2026122493436"
+  },
+  {
+   "id": "95676f29aaae",
+   "cat": "국제",
+   "tags": [],
+   "title": "새해 미중 'AI 경쟁' 격화 예고…\"칩통제법, 기술 격차 벌릴 것\" - 연합뉴스",
+   "desc": "새해 미중 'AI 경쟁' 격화 예고…\"칩통제법, 기술 격차 벌릴 것\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 14:41",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zYXhxR0otSjI5algxa3Rjbnp6LV9uT1pFcm56VXVCbVVLSDJMUGpwTHExMDl2cjN5M3hLMHp6a09Wa2ZPYi1wdzVGV0ZiNTk1WkVScEgxbFhYUlZoaG5uSNIBYEFVX3lxTE8zYXhxR0otSjI5algxa3Rjbnp6LV9uT1pFcm56VXVCbVVLSDJMUGpwTHExMDl2cjN5M3hLMHp6a09Wa2ZPYi1wdzVGV0ZiNTk1WkVScEgxbFhYUlZoaG5uSA?oc=5"
   },
   {
    "id": "25da9cc9b8fa",
@@ -43715,30 +43735,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:51",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiVHlic20yc0RyV01Kc2JBRkZRcktXT2tDUUtEbUw3OTJKZHZOSFRRX0NXLVBJektnclYwOVVBblVod3o5ZnFlcnZ3NkgtTTFTU01WamY0SHFBZ0ZWVkNYRDVRSW54ZXc3bzNacw?oc=5"
-  },
-  {
-   "id": "4ed66c7eaec4",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)엑스플러스 - 기타경영사항(자율공시) (자기사채(제3회차 무기명식 이권부 무보증 사모 신주인수권부사채) 소각 결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 16:51",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900634"
-  },
-  {
-   "id": "d60ecacff5a2",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)엑스플러스 - 기타경영사항(자율공시) (자기사채(제2회차 무기명식 이권부 무보증 사모 전환사채) 소각 결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 16:51",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900626"
   }
  ]
 }
