@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 17048,
+ "count": 17050,
  "items": [
+  {
+   "id": "8e412cbd7c92",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[글로벌 주간 브리핑] 관세 전쟁은 멈췄지만 기술 전쟁은 계속…불안한 연말 - 월요신문",
+   "desc": "[글로벌 주간 브리핑] 관세 전쟁은 멈췄지만 기술 전쟁은 계속…불안한 연말 월요신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 08:23",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11YzFDVUN2NDR3bmNmc010c2JXREE1QzF5MjAtVzVVeXc3QnZjSVdKTFNXVTFLWXFlTmZWV3NfSS0xakJhdHd1VXZUNFdvLXJhNk5keDcwMlAyOG5ZamR2WHFQT1pCM2NCMXc?oc=5"
+  },
   {
    "id": "b34a8e811cb3",
    "cat": "국제",
@@ -45,6 +57,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-27 08:00",
    "url": "https://www.hankyung.com/article/202612263295i"
+  },
+  {
+   "id": "a8c6a0691848",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"아이폰 에어2 OLED, 삼성D·LGD 함께 납품\"",
+   "desc": "[지디넷코리아]애플이 새해 상반기 출시할 아이폰 에어2용 유기발광다이오드(OLED)를 삼성디스플레이와 LG디스플레이가 함께 납품할 것이라고 시장조사업체 유비리서치가 지난 24일 전망했다. 아이폰 에어는 2025년 처…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261226224541"
   },
   {
    "id": "6e74d2c08715",
