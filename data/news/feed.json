@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 20:30",
+ "updated": "2026-12-26 20:45",
  "count": 4000,
  "items": [
   {
@@ -21,6 +21,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-26 20:00",
    "url": "https://www.hankyung.com/article/2026122632507"
+  },
+  {
+   "id": "1a66303dc175",
+   "cat": "경제",
+   "tags": [],
+   "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-26 20:00",
+   "url": "https://www.hankyung.com/article/202612241656i"
   },
   {
    "id": "ee4880864b4d",
@@ -223,6 +233,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 16:27",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZEVVTFNsN1ZBN3NwNGxZc0tiRjl3cEhYSlBNZjltMUtMVGR4V2ZaemVLdGZMR1FhTEF2UzFiRzNHbzRjczJJdGtsOTJFazdJYnkyeTdTQVE4ZndXcTFQQXhuUjNJUnB6SU5tZERWWFFBajJidGI5N1VNQjZwaHRselNfMA?oc=5"
+  },
+  {
+   "id": "b5da7283bb45",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 대중 반도체 수출통제 강화…AI 기술 격차 2개월 더 벌린다 - 매일경제TV",
+   "desc": "미국, 대중 반도체 수출통제 강화…AI 기술 격차 2개월 더 벌린다 매일경제TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 16:23",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5id0RuWWdwaW9DamhRQ3F3aEJ6Zm1XTzhUTlFEMXM5NmNSRTNpNzFRaTYyRWZvb2FyamFWc2dQY0ktYTBmeXl0Y2lHWFg5NDdvZzlkWGFyZWZVdHM1QlVOb2d6dGMtcVNR?oc=5"
   },
   {
    "id": "7722d0d5960f",
@@ -1427,6 +1449,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-26 07:09",
    "url": "https://www.hankyung.com/article/2026122628037"
+  },
+  {
+   "id": "a8a86bd1d25c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것 - SBS Biz",
+   "desc": "美 반도체 수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 07:06",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53U3dmTDVxVWxwc1B5dU8waE9LbHJBNjdvM3lyYjJia0o0V083MzN3dUhBZmtadHJiNTV1c0JpUTRLaG9RbndrUTZpS3F5aUpSaEdv0gFYQVVfeXFMTWdxSHZqcndoUFNDWE43T1BoS0hYUjBVek43YXk3NnA2LWpua0FkUlhKZnNwTDNGQTFkYUYyNlpBODcxM0Y5OVhIbi1LRHEtS1puTEx3WWw4Mw?oc=5"
   },
   {
    "id": "09c80f1e681f",
@@ -43719,38 +43753,6 @@
    "src": "전자신문",
    "date": "2026-12-21 16:30",
    "url": "https://www.etnews.com/20261221000292"
-  },
-  {
-   "id": "26bd2efbabca",
-   "cat": "일반",
-   "tags": [],
-   "title": "로보택시 사업자, 국내 서버 의무화… 내년 입법",
-   "desc": "정부가 자율주행 유상운송 서비스(로보택시) 사업자의 국내 서버·데이터 저장시설 확보를 의무화하는 방안을 추진한다. 운행데이터를 국내 보관하는 것뿐 아니라 이를 관리하는 인프라의 소재지까지 사업자 자격요건에 반영한다.…",
-   "src": "전자신문",
-   "date": "2026-12-21 16:30",
-   "url": "https://www.etnews.com/20261221000265"
-  },
-  {
-   "id": "729034d6c50e",
-   "cat": "IT",
-   "tags": [],
-   "title": "씨에스리, 치안 특화 AI 기술력 인정…과기정통부 장관 표창 수상",
-   "desc": "[지디넷코리아]씨에스리가 경찰 민생 업무에 특화된 인공지능(AI) 에이전트 개발 성과를 인정받았다.현직 경찰관의 업무 경험과 판단 절차를 AI에 반영하고 국민과 함께 기술을 검증하며 치안·사법 분야 AI 경쟁력을 강…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 16:30",
-   "url": "https://zdnet.co.kr/view/?no=20261221162941"
-  },
-  {
-   "id": "eee8a1102c58",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "인도네시아·미국, 상호무역협정(ART) 개정서 공식 서명… 최고 18% 관세 확실성 확보 - 한인포스트",
-   "desc": "인도네시아·미국, 상호무역협정(ART) 개정서 공식 서명… 최고 18% 관세 확실성 확보 한인포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 16:30",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56VFZsT3h1Z2U1aWpKcktxUFFiT3BmN1Iyd0p2Q0JEX3p2RWgzLU9IeS01YUdPd3RuUzRKRW95TFctLU5ISFBfUWFQRy10QQ?oc=5"
   }
  ]
 }
