@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-26 10:30",
+ "updated": "2026-12-26 11:00",
  "count": 4000,
  "items": [
+  {
+   "id": "aa9bb36efa4a",
+   "cat": "업무",
+   "tags": [],
+   "title": "Korean appeal court raises the prison sentences of three former LG Display employees who leaked OLED technology to China",
+   "desc": "In July we reported that three former LG Display employees were found guilty of passing confidential OLED technology to…",
+   "src": "OLED-Info",
+   "date": "2026-12-26 11:00",
+   "url": "https://www.oled-info.com/korean-appeal-court-raises-prison-sentences-three-former-lg-display-employees"
+  },
+  {
+   "id": "13263ef8d1b0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출 규제 강화…\"미·중 기술격차 2.5개월 더 벌어진다\" - 머니투데이",
+   "desc": "美 반도체 수출 규제 강화…\"미·중 기술격차 2.5개월 더 벌어진다\" 머니투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 10:55",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81TmRCRDJTTW5wX0JsMFZvbDFzRzkwSXcyLWthcWxyVE00eWtsTC1tZG8xTWd0X2tUNVJvLU0xV1paUlpueWNxNE1SMDAwZ3ZZb2hFeklkUmk5Q3UzUjVyUU92bGRBTjBr0gFuQVVfeXFMTzhLOXRNRmtLNjVBSlBZV1ZWTUVQUG5ES0ppWWU2WTFsc00zempDeHQxWXNERDE1WU0xeE11Q204NnRmamlvejdHTmJZUDVpZUdYUjYwbXAyWS01NGV4QzRNcnNfN2pOVjJ6Vzg2R2c?oc=5"
+  },
+  {
+   "id": "845d93914155",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\" - 이데일리",
+   "desc": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\" 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 10:43",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDBfYnNPY1U0UUtXNVRTVFdXY3haMzkxYmloeHIwN0hxTWpfOUNKOWNrU0xPaV9pYlVFVHZJNEw5TU1Xa1M0ZHhRT2E2RzBhd2lPaEZuVEFUelJzWTlBOFdMeXR1VU5ocW9vbVZVcktnZlo1OVIxUTdzdGpnZHA0MQ?oc=5"
+  },
+  {
+   "id": "4f294685b913",
+   "cat": "IT",
+   "tags": [],
+   "title": "만지면 응답하는 스마트반지 나왔다…\"화면 없이 조작\"",
+   "desc": "[지디넷코리아]화면을 보지 않고도 손가락 감각만으로 디지털 기기를 조작할 수 있는 스마트 반지가 등장했다.미국 시카고대 연구진이 만져서 명령을 내리면 전기 자극으로 답해주는 스마트 반지 ‘링아이오(RingIO)’를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-26 10:36",
+   "url": "https://zdnet.co.kr/view/?no=20261225164053"
+  },
   {
    "id": "57d4c8a576e7",
    "cat": "IT",
@@ -11,6 +55,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-26 10:16",
    "url": "https://zdnet.co.kr/view/?no=20261225163819"
+  },
+  {
+   "id": "e54042ab1b15",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "NYT 칩수출통제법, 美中기술격차 6개월서 두 달 더 벌려 - SBS Biz",
+   "desc": "NYT 칩수출통제법, 美中기술격차 6개월서 두 달 더 벌려 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 10:06",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GNkd0MkZKSUdWMUF5Z3pCNEFyUjdoNllPY056QUQtMHMxZGcwTkh6dWY4UVhlYVF6REdESUlsektDOUVQZVVLODZJeklYNkZMVVpJ0gFYQVVfeXFMUFVNR05Yb2ZCN0h6WnUtdUJ0di1GRV8yNk5MVlF6ejk1SGtHNzAwNzdoRndnRVBGa1ZhM3plUmVMeXJockJCd2hodlptaTVySjRvOXp1aUN6cQ?oc=5"
   },
   {
    "id": "2fba0b489b0f",
@@ -370,7 +426,7 @@
    "id": "cdfe7b8404b7",
    "cat": "증권",
    "tags": [],
-   "title": "\"말실수하면 잠도 못잔다더니\"…삭발한 '한은맨' 국회 뒤집나? [여의도는 지금]",
+   "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-26 08:00",
@@ -43701,62 +43757,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-21 15:39",
    "url": "https://www.hankyung.com/article/2026122131426"
-  },
-  {
-   "id": "493f3d2dbcdb",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "에니아이, DI동일서 200억원 투자 유치",
-   "desc": "[지디넷코리아]인공지능(AI) 조리로봇 스타트업 에니아이가 국내 제조기업 DI동일로부터 약 1500만 달러(약 200억원) 규모의 투자를 유치했다고 21일 밝혔다. 이번 투자로 에니아이의 시리즈 A 누적 투자금은 3…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 15:37",
-   "url": "https://zdnet.co.kr/view/?no=20261221153651"
-  },
-  {
-   "id": "eaefa72a0291",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한화엔진 - [기재정정]신규시설투자등",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 15:36",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800452"
-  },
-  {
-   "id": "995f28c3db5c",
-   "cat": "IT",
-   "tags": [],
-   "title": "계정계까지 'AI 에이전트' 직접 연결…3년 내 AI 네이티브 뱅크로",
-   "desc": "[지디넷코리아]우리은행이 은행 코어 뱅킹(계정계)에 직접 연결돼 실제 업무를 수행하는 ‘인공지능(AI) 에이전트’ 기반 ‘AI 네이티브 뱅크(AI Native Bank)’로 거듭나겠다는 목표를 밝혔다.자체 데이터센터…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 15:36",
-   "url": "https://zdnet.co.kr/view/?no=20261221143715"
-  },
-  {
-   "id": "c9531bdb0de9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)리가켐바이오 - 투자판단관련주요경영사항(임상시험계획승인신청) (BCMA 항체약물 접합체 (ADC) LCB43의 제 1a/1b상 임상시험의 미국 임상시험계획(IND) 승인 신청)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 15:35",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900434"
-  },
-  {
-   "id": "49ed5c9de3f2",
-   "cat": "일반",
-   "tags": [],
-   "title": "우리은행, 전사 'AI 에이전트' 도입…기업여신 40% 빨라진다",
-   "desc": "우리은행이 내년부터 은행 업무 전반에 인공지능(AI) 에이전트를 도입해 업무 처리 속도 단축에 나선다. 우리은행은 21일 서울 중구 본점에서 'AI 에이전트, 은행 핵심 업무 속으로'를 주제로 진행한 간담회에서 'A…",
-   "src": "전자신문",
-   "date": "2026-12-21 15:35",
-   "url": "https://www.etnews.com/20261221000320"
   }
  ]
 }
