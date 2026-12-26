@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 19:15",
+ "updated": "2026-12-26 19:30",
  "count": 4000,
  "items": [
   {
@@ -15,10 +15,22 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0wbE9ZX2RFMkk1WGRnSWNhQk12RWNDQzlGWkMyTUlMMklOVVotYURTN1pzT3QtekNld2VxcUY5ZlUtU3lpdGRfOFJn?oc=5"
   },
   {
+   "id": "880200ac9d73",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "인도 관세당국, 삼성전자 고위 임원 소환…OLED TV 관세 탈루 의혹",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-26 19:01",
+   "url": "https://www.hankyung.com/article/202612263227i"
+  },
+  {
    "id": "8dc4cce13920",
    "cat": "사회",
    "tags": [],
-   "title": "\"정년 연장 땐 3000만원 덜 받는다고?\"…직장 곳곳 '지뢰밭' [김대영의 노무스쿨]",
+   "title": "같은 나이에 퇴직해도 3000만원 차이?…정년 연장의 변수 [김대영의 노무스쿨]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-26 18:00",
@@ -90,7 +102,7 @@
    "id": "08b4d8a6aba0",
    "cat": "증권",
    "tags": [],
-   "title": "현대차 팔고 3배 뛴 종목으로…개미들 아슬아슬한 베팅 [한경우의 돈 되는 데이터]",
+   "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-26 17:00",
@@ -43741,16 +43753,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 16:25",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15NHdLeWRCME9PUWw1NTlwUVVnRVAyaS13OEwzV1RkZXQzSlVVRHMxeEVlNmtkR2FYVEVjbk8wQzYtemNqUTNFYkVHdUxJS3hBMWVFNHVZNFFYZnJyX1QzelJqSGphTDJDM2Zr?oc=5"
-  },
-  {
-   "id": "34a3f9244026",
-   "cat": "사회",
-   "tags": [],
-   "title": "김병주 기소 권고받은 공소청…檢 미래위는 \"무리한 기소 막아야\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 16:25",
-   "url": "https://www.hankyung.com/article/202612213311i"
   }
  ]
 }
