@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-26 11:15",
+ "updated": "2026-12-26 11:30",
  "count": 4000,
  "items": [
+  {
+   "id": "795fcde1853b",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"아이폰18·아이폰18e 꼭 닮았네\"…나란히 놓인 모형 사진 유출",
+   "desc": "[지디넷코리아]애플이 내년 초 공개할 예정인 아이폰18, 아이폰18e, 아이폰 에어2 모형 이미지가 유출됐다.맥루머스, 폰아레나 등 IT매체는 IT 팁스터 소니 딕슨이 공개한 해당 제품들의 모형 이미지를 최근 보도했…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-26 11:28",
+   "url": "https://zdnet.co.kr/view/?no=20261226071244"
+  },
+  {
+   "id": "f0d27bc92fed",
+   "cat": "사회",
+   "tags": [],
+   "title": "중학생 제자에 23차례 성범죄…음악교사 징역 4년",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-26 11:07",
+   "url": "https://www.hankyung.com/article/2026122629977"
+  },
   {
    "id": "aa9bb36efa4a",
    "cat": "업무",
@@ -33,6 +53,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 10:55",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81TmRCRDJTTW5wX0JsMFZvbDFzRzkwSXcyLWthcWxyVE00eWtsTC1tZG8xTWd0X2tUNVJvLU0xV1paUlpueWNxNE1SMDAwZ3ZZb2hFeklkUmk5Q3UzUjVyUU92bGRBTjBr0gFuQVVfeXFMTzhLOXRNRmtLNjVBSlBZV1ZWTUVQUG5ES0ppWWU2WTFsc00zempDeHQxWXNERDE1WU0xeE11Q204NnRmamlvejdHTmJZUDVpZUdYUjYwbXAyWS01NGV4QzRNcnNfN2pOVjJ6Vzg2R2c?oc=5"
+  },
+  {
+   "id": "cdb443046413",
+   "cat": "사회",
+   "tags": [],
+   "title": "같은 영화도 '이곳'에서 본다…연말 극장가 흥행 이끈 관객들의 선택",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-26 10:55",
+   "url": "https://www.hankyung.com/article/2026122629907"
   },
   {
    "id": "0aae4947bb6d",
@@ -514,7 +544,7 @@
    "id": "96d0d0181c6c",
    "cat": "사회",
    "tags": [],
-   "title": "겨울마다 못 참는 '이 간식'…앉은자리서 여러 개 먹었다간 [건강!톡]",
+   "title": "슈크림 대신 팥 골랐는데…겨울철 국민 간식의 함정 [건강!톡]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-26 07:49",
@@ -43727,38 +43757,6 @@
    "src": "디일렉",
    "date": "2026-12-21 15:45",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67141"
-  },
-  {
-   "id": "7de0995a30a3",
-   "cat": "업무",
-   "tags": [],
-   "title": "코오롱베니트, 자체 개발 AI 에이전트 결합 지능형 AIoT 서비스 출시",
-   "desc": "코오롱베니트가 AI 에이전트를 결합한 지능형 AIoT 서비스를 출시하고, '코오롱하늘채' 아파트의 스마트홈 플랫폼 '스마트 하늘채'에 적용한다고 21일 밝혔다. 해당 서비스는 내년 초 코오롱하늘채 아파트 일부 단지에…",
-   "src": "디일렉",
-   "date": "2026-12-21 15:44",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67144"
-  },
-  {
-   "id": "23baa4c9ea77",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)미코 - 주요사항보고서(전환사채권발행결정) (자회사의 주요경영사항) (제6회차)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 15:43",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900437"
-  },
-  {
-   "id": "873a6f848bf6",
-   "cat": "경제",
-   "tags": [],
-   "title": "놀유니버스 \"투자·유통·해외 판로까지\"…K공연 생태계 키운다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 15:43",
-   "url": "https://www.hankyung.com/article/202612213034i"
   }
  ]
 }
