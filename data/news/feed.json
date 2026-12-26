@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-26 08:45",
+ "updated": "2026-12-26 09:00",
  "count": 4000,
  "items": [
+  {
+   "id": "0eab296bac50",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국이 인공지능 칩 수출 규제를 강화하려 하자 중국은 보복 조치를 취하겠다고 밝혔다. - Vietnam.vn",
+   "desc": "미국이 인공지능 칩 수출 규제를 강화하려 하자 중국은 보복 조치를 취하겠다고 밝혔다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 08:59",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHlJX0NEQW03N05KS3lHSHEweGM3UXNGaS1iVWhUc3lLYVZXSkpoSnFlMkh6c3dKS2VqNXlEX1k2bks1LXphR3dwSFFLMFBROUkxVk5ZZUp4TF8wQUZIbGZZOG1aekRpYVlGRmNDZl91TEpURF9uV2RCeFJEQkM0SjdxUllxWDRVNHc?oc=5"
+  },
+  {
+   "id": "72df2362f367",
+   "cat": "IT",
+   "tags": [],
+   "title": "국수처럼 생긴 ‘먹는’ 배터리 나왔다",
+   "desc": "[지디넷코리아]중국 연구진이 국수처럼 가늘고 긴 형태의 먹을 수 있는 배터리를 개발해 주목받고 있다.과학매체 인터레스팅엔지니어링은 중국 푸단대학교 연구진이 기존의 부피가 큰 배터리를 대체해 심장박동기나 위 자극기 등…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-26 08:57",
+   "url": "https://zdnet.co.kr/view/?no=20261226071047"
+  },
+  {
+   "id": "69d57ba3bdc1",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘美 AI, 中보다 6개월 앞서’…칩수출통제법 통과에 ‘2개월 더’ 벌린다 - 한국AI부동산신문",
+   "desc": "‘美 AI, 中보다 6개월 앞서’…칩수출통제법 통과에 ‘2개월 더’ 벌린다 한국AI부동산신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 08:46",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45WklkN2RWUWJ0YTlhc0VITFJvU1lmSkdjcWMxUXZ5Q1Z4WHlzdUtKQ3FSaXpZQXNKLXNIdWNlenhtNkZRaFp6ZVo1eUM?oc=5"
+  },
   {
    "id": "7b9739710b4f",
    "cat": "증권",
@@ -54,7 +88,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "머스크 넘어서겠다더니…세계 2위 中 로봇청소기의 추락",
+   "title": "세계 2위 中로봇청소기의 추락…머스크 따라 하다 자금난",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-26 08:00",
@@ -536,7 +570,7 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "관세청, 여행자 세관신고 웹 해킹…86만명 개인정보 유출",
+   "title": "관세청 여행자 세관신고 웹 뚫렸다…86만명 개인정보 유출",
    "desc": "[지디넷코리아]관세청 여행자 휴대품 세관신고 웹이 해킹당해 약 86만명의 개인정보가 유출된 것으로 추정된다. 2021년 개설 이후 약 5년간 축적된 여행자 정보가 노출된 것으로, 이름·생년월일·여권번호 등 6개 항목…",
    "src": "ZDNet Korea",
    "date": "2026-12-25 22:07",
@@ -43739,38 +43773,6 @@
    "src": "DART 공시",
    "date": "2026-12-21 15:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800414"
-  },
-  {
-   "id": "d02775fc24d3",
-   "cat": "IT",
-   "tags": [],
-   "title": "코난테크놀로지, 인터넷 연결 없이 문서 찾는 AI 모델 공개",
-   "desc": "[지디넷코리아]코난테크놀로지가 외부 인터넷 연결 없이도 기기에서 직접 문서를 검색할 수 있는 인공지능(AI) 모델을 공개했다.코난테크놀로지는 지난 17일 경량 임베딩 모델 '코난-임베딩-21'을 글로벌 AI 플랫폼…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 15:18",
-   "url": "https://zdnet.co.kr/view/?no=20261221151546"
-  },
-  {
-   "id": "09e26e3b6070",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)CS - 주요사항보고서(회사합병결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 15:18",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000108"
-  },
-  {
-   "id": "1d5342d55789",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"신년 운세 쪽지 들어있네\"…붉은 양 그려진 '이것'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 15:18",
-   "url": "https://www.hankyung.com/article/202612213119g"
   }
  ]
 }
