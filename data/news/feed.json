@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 18:30",
+ "updated": "2026-12-27 18:45",
  "count": 4000,
  "items": [
   {
@@ -11,6 +11,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 18:01",
    "url": "https://zdnet.co.kr/view/?no=20261227173436"
+  },
+  {
+   "id": "d238059de356",
+   "cat": "증권",
+   "tags": [],
+   "title": "3분기 체면 구긴 LG, 4분기 눈높이는 되레 3배로 뛰었다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:53",
+   "url": "https://www.hankyung.com/article/202612274217i"
+  },
+  {
+   "id": "8a57b622b70a",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 용인 죽전동 아파트서 불…80대 주민 심정지 이송",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:48",
+   "url": "https://www.hankyung.com/article/2026122742627"
+  },
+  {
+   "id": "5c786285ecff",
+   "cat": "증권",
+   "tags": [],
+   "title": "대한항공 주가도 이젠 뜰까 [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:44",
+   "url": "https://www.hankyung.com/article/2026122741781"
   },
   {
    "id": "9202fe67b7df",
@@ -44,6 +74,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 17:41",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLWl83V2VFY3Bvc0JvS3RmSTU0NlR1bXJlZmV4RUlraElOaWQwOXZDaDl3M0MyRDBPMnppQ1A5bDFwVVlxUjFHRnNLMDVfREk?oc=5"
+  },
+  {
+   "id": "88965df45505",
+   "cat": "증권",
+   "tags": [],
+   "title": "의원들 \"신탁이 뭐죠?\"…'혁신 입법' 10년째 표류",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:40",
+   "url": "https://www.hankyung.com/article/2026122741141"
   },
   {
    "id": "0984c8b88cf2",
@@ -3106,6 +3146,18 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWXdaVllXZmoyTVJ2TlY4ZTV2VS1icXNSU212d21EajdVQVdITU9WV2RTZmM0M2phRUIxX3d4bUpUWTJTem5vbUI2eWpaX2F1SkR2TUZCenNvUW96TFE?oc=5"
   },
   {
+   "id": "ce3f3d4befab",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 대중 반도체 수출통제법, AI 기술 격차 2개월 더 벌린다 - Dosya Haber",
+   "desc": "美 대중 반도체 수출통제법, AI 기술 격차 2개월 더 벌린다 Dosya Haber",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 22:54",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhT3FTcXhKdHdlS2tVUUxPZ1JjSzB6RndxdV9LUG1kSFBGRnZPSzNhNlN6OFRJTzJnTktqQTNOSkxuVVVpeDVnNUdnZVFWMDBEOUlrc3F6SEZ3a1JQVVR0emZBeDhMbnM?oc=5"
+  },
+  {
    "id": "a13338b233af",
    "cat": "사회",
    "tags": [],
@@ -4642,6 +4694,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-26 08:30",
    "url": "https://www.hankyung.com/article/202612241116i"
+  },
+  {
+   "id": "36454b202913",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미·중 무역 휴전 연장 하루 만에 반도체 수출 통제 재충돌 - Dosya Haber",
+   "desc": "미·중 무역 휴전 연장 하루 만에 반도체 수출 통제 재충돌 Dosya Haber",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 08:18",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRVmEzbUZFcndSZk54dXJJNXFYRW0wcXFwSngybWtTRXB6N2N5U2kxd2FwNjhtdnVqVFFaNHZqUXROVGluTlJqdGdOYXR6SEM5T2NYbko1SUxDck9KV0s2dTBQMTg?oc=5"
   },
   {
    "id": "fb7f8fbe83b0",
@@ -43566,76 +43630,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 01:24",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCQlFvVm9FTjg0aDhoQkFMTXlETjRfY0JQQi00NnppaFZKWHZONmpCT21YUUJSWnVaNWpEYnFoRThlSmg4ZVJHSkp5U3JwSHl4VXFPTlY3N0hMTFVxaE5USThQTGpDVzVWOW9GWllaVzZYN1dLTDlr?oc=5"
-  },
-  {
-   "id": "fa8d96795d6a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 하원, 포괄적인 반도체 수출 통제 법안 표결 예정 - TradingView",
-   "desc": "미국 하원, 포괄적인 반도체 수출 통제 법안 표결 예정 TradingView",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 01:24",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41TWxXbGNTZ1B2WElIUzRhSUh1OEFyZ09hX2Ewci1hNWhjdVRfSmgzaGQyTTZXZUd2NFh3X1lXdFR5WUFiNjRqMlZnYXVQSGVsdUJSWGg2bk1PeVoyNzVua19RdEQ2MWZSODhJRTZ4LUx3N3ZJbnBr?oc=5"
-  },
-  {
-   "id": "0e392ba45e13",
-   "cat": "경제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 01:11",
-   "url": "https://www.hankyung.com/article/202612224026i"
-  },
-  {
-   "id": "36d2b0afb32f",
-   "cat": "국제",
-   "tags": [],
-   "title": "中, '전략광물' 갈륨 3년반 만에 美 수출",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-22 00:59",
-   "url": "https://www.hankyung.com/article/2026122139841"
-  },
-  {
-   "id": "1c2fb6a76f7c",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 하원, 엔비디아 논란 속 中 첨단 칩 수출통제법 표결 추진 - 블로터",
-   "desc": "美 하원, 엔비디아 논란 속 中 첨단 칩 수출통제법 표결 추진 블로터",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 00:56",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZVpyUk44Y1R0Qnk1WDY4WEVHZlJpWjlOenhjYVh5X2UyZlRoaTNBdF9pbkVvWTMxOUhULUotaDlZREhaQU1vWEp4V2k0alFXdUgydURxV0s3RzRwa3Y5aUhZZDZ3RWJ20gFsQVVfeXFMTmYzbXM3cDNfdGhpczktNE84cXNqM05jNGV3a2YwdU1Oa2kwcjIzN1dzanBfeldFWTBzaHg2TXJXN3FSVjQ3ZkZiZTE2TzhHOVZJc0M1NV8wei1CYkVtdUxaUGlXOFN1MlpJcTg1?oc=5"
-  },
-  {
-   "id": "b4bbed7e3265",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "韓 HBM 장비도 中수출 막히나…美하원, 오늘 수출통제법 표결 - 뉴스1",
-   "desc": "韓 HBM 장비도 中수출 막히나…美하원, 오늘 수출통제법 표결 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 00:54",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tNDZjemNKR2FRSHlZY1IxWVMyZFlXWVk0aEpuTE9PTmlhZi1scmdjTEZBcmRoRjVxR2VYSUc4cXI0R21jckd3ekR0X1U3d1VzSWZlaVRBM1k?oc=5"
-  },
-  {
-   "id": "eddfcb348603",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 상원, 대중 AI 반도체 수출규제 강화 법안 통과… 하원 표결은 월요일 - CEO Economy",
-   "desc": "미 상원, 대중 AI 반도체 수출규제 강화 법안 통과… 하원 표결은 월요일 CEO Economy",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 00:48",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV1BaNTJLTXFDWlo0SkhvQ1FCbk82el9Bd0NmcUNxZ2lUZElwZU9rT1UtaVNmODE4X2pOZWxEZnRkUjF3cEdxWGtKcTRqem1RU1U1UHZ2WXBxVVhDRFZSN3RYNC0xdTl1LThDX1J1QVZIbS0wZ2JiSHFCTW1lYVZHNlBQNXFscXNRZnJPVExzRDBQcVpFXzRPRTZnQnRrZU9laElxV2daTXptM3U5cHc?oc=5"
   }
  ]
 }
