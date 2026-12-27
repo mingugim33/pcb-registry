@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-27 11:30",
+ "updated": "2026-12-27 11:45",
  "count": 4000,
  "items": [
+  {
+   "id": "dcc873afd638",
+   "cat": "경제",
+   "tags": [],
+   "title": "호떡·핫도그·고구마값 줄줄이 올랐다…겨울 간식도 '물가 한파' [정지은의 맛케팅]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 11:37",
+   "url": "https://www.hankyung.com/article/202612273798i"
+  },
+  {
+   "id": "4f4f423aa38e",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"금리 0.25%P 오르면 이자 1.9조 늘어\"…저소득 자영업자 연체율 10년 만에 최고",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 11:29",
+   "url": "https://www.hankyung.com/article/2026122737297"
+  },
+  {
+   "id": "17e65f3de2f5",
+   "cat": "IT",
+   "tags": [],
+   "title": "주말에 감기 걸렸는데 약 처방 가능할까…비대면진료 이용법 [Q&A]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-27 11:24",
+   "url": "https://www.hankyung.com/article/202612273782i"
+  },
+  {
+   "id": "658082f50f4c",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"3년간 반값, 갈아 탈까\"…5세대 실손보험의 득과 실",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 11:18",
+   "url": "https://www.hankyung.com/article/2026122737627"
+  },
   {
    "id": "394ba202c654",
    "cat": "IT",
@@ -23,6 +63,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 11:04",
    "url": "https://zdnet.co.kr/view/?no=20261227103418"
+  },
+  {
+   "id": "3c24403e5198",
+   "cat": "IT",
+   "tags": [],
+   "title": "지인 얼굴로 영상통화했는데 北 해커였다…AI로 가상화폐 4억불 탈취",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-27 11:01",
+   "url": "https://www.hankyung.com/article/202612273700i"
   },
   {
    "id": "d28c6637aef4",
@@ -55,6 +105,16 @@
    "url": "https://www.etnews.com/20261227000054"
   },
   {
+   "id": "b463e357589b",
+   "cat": "증권",
+   "tags": [],
+   "title": "현대차 담더니 일주일새 15% '대박'…수익률 TOP5 휩쓴 ETF 뭐길래",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 10:48",
+   "url": "https://www.hankyung.com/article/202612241272i"
+  },
+  {
    "id": "c0ab534b9928",
    "cat": "일반",
    "tags": [],
@@ -80,7 +140,7 @@
    "id": "caa70b2deb39",
    "cat": "경제",
    "tags": [],
-   "title": "생닭 1000원인데…치킨은 왜 2만원 넘을까 [정희원의 한입물가]",
+   "title": "생닭 1000원인데 치킨은 2만원? 발끈했다가…'반전이네' [정희원의 한입물가]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 10:38",
@@ -43631,72 +43691,6 @@
    "src": "DART 공시",
    "date": "2026-12-21 17:53",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900840"
-  },
-  {
-   "id": "a3fe8799909d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 의회, 대중 반도체 수출 규제 강화…한국도 영향 - OBS경인TV",
-   "desc": "미 의회, 대중 반도체 수출 규제 강화…한국도 영향 OBS경인TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:53",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02SEZXZkh3dDRiNkZ0a0RwSW4yUjlNc3JiQ2hJNHVhWFZsWVZubHVyUERxZS0tMjUtOENxSk5XVGkwQ05yYm10NFRtRVUzWGdXOTRKZU53UGFBQy1XNktvVTNqMldDWlZWbkl0SnB3?oc=5"
-  },
-  {
-   "id": "25829ddfbbdd",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"기술 부사관, 3년 복무하면 최대 1억 마련\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 17:53",
-   "url": "https://www.hankyung.com/article/2026122136381"
-  },
-  {
-   "id": "60e088713119",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)AP시스템 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:52",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900828"
-  },
-  {
-   "id": "95d63ef72680",
-   "cat": "경제",
-   "tags": [],
-   "title": "국세청, 역외탈세 정조준…법인 35곳·개인 11명 조사",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:52",
-   "url": "https://www.hankyung.com/article/2026122136391"
-  },
-  {
-   "id": "bc3a79b10db6",
-   "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "Arm·오픈AI에 자산 75% 몰빵…휘청거리는 '손정의 제국'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:52",
-   "url": "https://www.hankyung.com/article/2026122136761"
-  },
-  {
-   "id": "7f7f957c6732",
-   "cat": "증권",
-   "tags": [],
-   "title": "배당주 변수된 '해킹·주가누르기 방지법'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 17:52",
-   "url": "https://www.hankyung.com/article/2026122135521"
   }
  ]
 }
