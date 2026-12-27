@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-27 21:15",
+ "updated": "2026-12-27 21:30",
  "count": 4000,
  "items": [
+  {
+   "id": "bfd2459ff031",
+   "cat": "IT",
+   "tags": [],
+   "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+   "desc": "[지디넷코리아]토스에서 개인정보 유출 사고가 발생했다. 토스가 이용하는 외부 보안 솔루션 업체가 해킹당하면서 토스와 제휴업체 임직원 개인정보가 유출됐다.토스는 외부 보안 솔루션 업체 보안 사고로 임직원과 외부 제휴…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 21:02",
+   "url": "https://zdnet.co.kr/view/?no=20261227204816"
+  },
   {
    "id": "bd1d52d84cc4",
    "cat": "업무",
@@ -43596,18 +43606,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 05:11",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xd1FjbENEdWpJNG1GNGxLMnc3dFZ6cldHRXlrLUJIR0tOb3NKMXBINjNudXVESWNQUkJ6UHc2cFphQnFKX3ZTRUh2Ym4zQXE5VFNraUFTTkotb1NyQmNMeTlsZ2c2WWxSUzlVNExR?oc=5"
-  },
-  {
-   "id": "bbd941ce131a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "EU, 유제품 관세 부과한 중국 WTO 제소…\"근거 없는 보복 조치\" - 뉴스1",
-   "desc": "EU, 유제품 관세 부과한 중국 WTO 제소…\"근거 없는 보복 조치\" 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 04:43",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ic041WWZxQ0lXWC1RcS1BRHA5SkZrdllVM2ZLS3Vzb0hSRlkyM3dBeFZCd0d4XzE1Nm9ZNkNheF9hWVVkUmxPYmpxdk1kb0tERnBj?oc=5"
   }
  ]
 }
