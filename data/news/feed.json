@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-27 09:00",
+ "updated": "2026-12-27 09:15",
  "count": 4000,
  "items": [
+  {
+   "id": "544ad7d4a95e",
+   "cat": "증권",
+   "tags": [],
+   "title": "고유가에 치이고, 모기업에 밀린 '대한항공' 이젠 뜰까?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 09:06",
+   "url": "https://www.hankyung.com/article/202612252249i"
+  },
+  {
+   "id": "6fe82dfbfb7a",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 수출 통제 ’5번째 도미노’…대만 대형 ODM 독주·중국 AI 고립 심화 By FinancialPost - Investing.com 한국어",
+   "desc": "미국 수출 통제 ’5번째 도미노’…대만 대형 ODM 독주·중국 AI 고립 심화 By FinancialPost Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 09:05",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ybTNiMkNJQVl5UXExTFVWZE1jYkZRd0g2QzN4akZyQlRoVjRTR1ZrT0RndWhJTTcxbU9hbHU5Z1M5X2ZfSVBQQUFoTmJINzZ4ZVdwRndQWHEtdGxyLTZqbXE3QW00QkM4b0FPMWl5R2c?oc=5"
+  },
+  {
+   "id": "f678fd33022b",
+   "cat": "증권",
+   "tags": [],
+   "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 09:00",
+   "url": "https://www.hankyung.com/article/2026122402796"
+  },
+  {
+   "id": "bc956a8605e6",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"외지인은 더 내라\"…日 관광지 '이중가격제' 확산",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 08:59",
+   "url": "https://www.hankyung.com/article/2026122735697"
+  },
   {
    "id": "426eea282238",
    "cat": "IT",
@@ -23,6 +65,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261227084731"
   },
   {
+   "id": "4c2531682251",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
+   "desc": "SK하이닉스가 업계 최초 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다. 차세대 인공지능(AI) 메모리 시장을 선점하기 위한 포문을 연것으로, HBM 시장에서 SK하이닉스 주도권을 보다 견고히하려는 본격적인 행…",
+   "src": "전자신문",
+   "date": "2026-12-27 08:43",
+   "url": "https://www.etnews.com/20261227000005"
+  },
+  {
    "id": "e9091ed3c055",
    "cat": "IT",
    "tags": [],
@@ -31,6 +83,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 08:42",
    "url": "https://zdnet.co.kr/view/?no=20261227084156"
+  },
+  {
+   "id": "95cf65517810",
+   "cat": "국제",
+   "tags": [],
+   "title": "138억에 팔고도 손해?…구준엽·故 서희원 신혼집 얼마였길래",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 08:40",
+   "url": "https://www.hankyung.com/article/2026122735547"
   },
   {
    "id": "70a7574cfd1d",
@@ -43,6 +105,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 08:39",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zdENFWjNtc1hJT29uMExfNzFfRG1lelNudTdCVy1SZHV0YmdwSXdNaVM1eFQ2clpaZVNSZ21Sc0o4cFhBbm9LU2tYaE4xZ2twQXFJOGktZ1BRMzFmN1E?oc=5"
+  },
+  {
+   "id": "2669a171fbb0",
+   "cat": "증권",
+   "tags": [],
+   "title": "지갑 닫은 韓, 카드 긁은 美…양극단 달린 올 연말 소비株",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 08:30",
+   "url": "https://www.hankyung.com/article/202612240736i"
   },
   {
    "id": "8e412cbd7c92",
@@ -43645,84 +43717,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-21 17:29",
    "url": "https://www.hankyung.com/article/2026122135217"
-  },
-  {
-   "id": "84c58140c3b1",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국, 미국 상원 수출통제법 통과에 “불법 제재…단호한 조치” - KBS 뉴스",
-   "desc": "중국, 미국 상원 수출통제법 통과에 “불법 제재…단호한 조치” KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:29",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yVE5aejVFN0w2WEhJTk1hbF80MW5PZnMwektBQndzTUFnek4xNFBHLXRteTdMU2ZZUXJRdFUzY0FrQWlXSU9Ea2pQTjZuRlhFN1NKOUJ1N19jZ2M?oc=5"
-  },
-  {
-   "id": "93aaac599989",
-   "cat": "사회",
-   "tags": [],
-   "title": "동료 차도로 밀어놓고 \"기억 안 난다\"던 50대…거짓말탐지기 '거짓'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 17:27",
-   "url": "https://www.hankyung.com/article/2026122135257"
-  },
-  {
-   "id": "9aca89717848",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 상원, 대중 반도체 수출통제 법안 만장일치 통과 - 스페셜타임스",
-   "desc": "미 상원, 대중 반도체 수출통제 법안 만장일치 통과 스페셜타임스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:26",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByOWNGcF9DajNKQmJicG1hWnk4dzBaaDJjQzFRVHpFclVKVmFQVjBOZ1hTSEZkU0dmT1hCMTk5RVprWlF4UFhocC00NTZCN3owMVJQTWpkWWJrMElCTlFtSUwwTVJ2U0pVeFYtTV9nS3Q3Zw?oc=5"
-  },
-  {
-   "id": "940f07957552",
-   "cat": "사회",
-   "tags": [],
-   "title": "광명, 3기 신도시에 복합형 '돔시티' 띄운다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 17:26",
-   "url": "https://www.hankyung.com/article/2026122135341"
-  },
-  {
-   "id": "94f1a54c84d5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 상원, 대중 반도체 수출통제 법안 만장일치 통과 - 스페셜타임스",
-   "desc": "미 상원, 대중 반도체 수출통제 법안 만장일치 통과 스페셜타임스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:26",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Va1MtRjczM0V3cy1vaG9nOUJIbFp0UWRRYmVBd0NGUnZoUUJKYndlNExwdktMQXg3ODgxNVVzY0dka1ZsdzRHQWliOUJvcDhwYVE2czh3blMyZ1AtZWxTekFXcjlxZzlfQ2VtNzhzQkxfcVU?oc=5"
-  },
-  {
-   "id": "2dc201335a67",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)코오롱글로벌 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:25",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800721"
-  },
-  {
-   "id": "7ae40f6bc7c2",
-   "cat": "사회",
-   "tags": [],
-   "title": "세라믹기술원, 표준물질 개발…K배터리 품질 경쟁력 높인다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 17:25",
-   "url": "https://www.hankyung.com/article/2026122135281"
   }
  ]
 }
