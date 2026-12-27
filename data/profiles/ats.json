@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "summary": "오스트리아 레오벤에 본사를 둔 빈 증시 상장(ATS) 회사로, AI·서버 프로세서용 IC 기판과 고급 HDI·mSAP PCB를 만들어요. 2026/27 회계연도 상반기(4~9월)에 흑자로 돌아섰고, AMD·마벨과 손잡고 말레이시아 쿨림 증설을 키우고 있어요.",
  "facts": [
   {
@@ -35,6 +35,13 @@
  ],
  "news": [
   {
+   "title": "미국 대중 반도체 장비 수출 규제 법안 여파로 주가 이틀간 약 9% 하락",
+   "src": "aktiencheck.de",
+   "date": "2026-12-22",
+   "url": "https://aktiencheck.de/en/artikel/warum-faellt-ats-aktie-heute-22-dezember-2026",
+   "text": "12월 21일 2% 하락에 이어 22일 6.86% 내린 100.40유로로 마감했습니다. 미국 하원이 대중국 반도체 장비 수출 제한 조항이 담긴 법안을 통과시키면서 반도체주 전반이 약세였던 영향으로 풀이되며, 회사 자체의 새 공시는 없었습니다."
+  },
+  {
    "title": "글로벌 반도체 랠리에 주가 하루 8% 상승, 주간 6% 올라",
    "src": "aktiencheck",
    "date": "2026-12-17",
@@ -61,13 +68,6 @@
    "date": "2026-11-05",
    "url": "https://live.deutsche-boerse.com/news/EQS-News-AT-S-reports-record-second-quarter-results-and-fully-confirms-full-year-guidance-a4ccfcd4-af2a-47f9-a2b6-18c633282cfb",
    "text": "분기 매출 6.82억 유로로 최대이고, 상반기 순이익이 흑자로 돌아섰어요."
-  },
-  {
-   "title": "2022년 하이브리드 채권 조기 상환 발표",
-   "src": "AT&S 보도자료",
-   "date": "2026-10-08",
-   "url": "https://www.placera.se/pressmeddelanden/at-s-announces-early-redemption-of-2022-hybrid-bond-20261008",
-   "text": "3.5억 유로 채권을 10월 22일 갚고, 이자가 절반 정도인 새 전환형 채권으로 바꿨어요."
   }
  ],
  "relation": "IT 기기용 HDI 기술과 생산능력이 있어 노트북·태블릿 패널용 HDI의 후보 공급처로 검토할 수는 있지만, 패널용 공급 실적은 확인되지 않았어요. 한국 안산 공장은 2025년에 SOMACIS에 팔아서 국내 거점이 없어요.",
