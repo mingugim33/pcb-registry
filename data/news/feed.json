@@ -1,7 +1,99 @@
 {
- "updated": "2026-12-27 09:15",
+ "updated": "2026-12-27 09:30",
  "count": 4000,
  "items": [
+  {
+   "id": "e185ac6b8fb3",
+   "cat": "IT",
+   "tags": [],
+   "title": "[써보고서] 미루고 미룬 연말 사진 정리, AI에 맡겨보니",
+   "desc": "[지디넷코리아]스마트폰 사진첩만 들여다봐도 한 해를 어떻게 보냈는지 돌아볼 수 있다. 여행지에서 찍은 풍경부터 맛집에서 음식이 나오자마자 찍은 사진, 언제 다시 볼지 모를 각종 화면 캡처까지. 문제는 찍을 때와 달리…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:28",
+   "url": "https://zdnet.co.kr/view/?no=20261226094934"
+  },
+  {
+   "id": "e23def2e0d76",
+   "cat": "국제",
+   "tags": [],
+   "title": "돌아온 '해리 포터', 크리스마스 이브 英 홀렸다...270만명 시청",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 09:20",
+   "url": "https://www.hankyung.com/article/2026122736177"
+  },
+  {
+   "id": "8a4706fe717d",
+   "cat": "업무",
+   "tags": [],
+   "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:19",
+   "url": "https://zdnet.co.kr/view/?no=20261224160524"
+  },
+  {
+   "id": "12b2a06ef6d9",
+   "cat": "IT",
+   "tags": [],
+   "title": "오리온, 외부 공격에 개인정보 2440건 유출…주민번호 포함",
+   "desc": "[지디넷코리아]오리온의 협력사 포털과 일부 내부 시스템이 외부 공격을 받아 개인정보 2440건이 유출됐다. 협력사 관계자의 주민등록번호 등과 임직원 연락처가 포함된 것으로 확인됐다.오리온은 지난 23~24일 ‘상생협…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:19",
+   "url": "https://zdnet.co.kr/view/?no=20261227090927"
+  },
+  {
+   "id": "bbfdc8cfa469",
+   "cat": "IT",
+   "tags": [],
+   "title": "IT·SW 기업 대표들, 연말 맞아 지역 어르신에 삼계탕 나눔",
+   "desc": "[지디넷코리아]국내 IT·소프트웨어(SW) 기업 경영인들이 연말을 맞아 지역 어르신과 이웃들에게 삼계탕을 전달하며 나눔 활동에 나섰다.한국인공지능·소프트웨어산업협회(KOSA)는 산하 SW융합협의회가 지난 24일 서울…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:12",
+   "url": "https://zdnet.co.kr/view/?no=20261227091209"
+  },
+  {
+   "id": "5d2d8eb2b12d",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 우주 수출통제 개편, 내년 6월 시행…한국·일본은 허가 면제서 빠져 - www.sisaworld.kr",
+   "desc": "美 우주 수출통제 개편, 내년 6월 시행…한국·일본은 허가 면제서 빠져 www.sisaworld.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 09:12",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VUDhUaDYySjNDQU14b2hRZ2dZamF3WHFBTXlIS2RfRDRpa05qaFI5ekRmejEyajI5ejVGd3JiSjdPTVFNTWhJelBZNFZ5bXU3WFgwbVJnMDd6VzljOHpuQUJ5QTZYeTRoc2c?oc=5"
+  },
+  {
+   "id": "6dfa2d9003fd",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다",
+   "desc": "[지디넷코리아]CU가 챗GPT와 클로드 등 외부 AI 서비스에서 상품을 추천받고 매장 재고를 확인할 수 있는 기능을 도입했다. 자체 앱을 직접 실행해 검색하던 정보를 AI와의 대화로 찾고, 구매 단계에서는 포켓CU로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:10",
+   "url": "https://zdnet.co.kr/view/?no=20261227090900"
+  },
+  {
+   "id": "d1a06f59d8d8",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편",
+   "desc": "[지디넷코리아]젯브레인이 인공지능(AI) 코딩 에이전트 확산에 따라 26년간 이어온 통합개발환경(IDE) 전략을 전면 개편한다. AI가 코드 작성부터 테스트, 오류 수정까지 수행하면서 개발자의 역할이 직접 코드를 작…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:09",
+   "url": "https://zdnet.co.kr/view/?no=20261226122144"
+  },
+  {
+   "id": "da1f74e991f4",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI와 딜러가 함께 바꾸는 자동차 구매 공식",
+   "desc": "[지디넷코리아]‘모빌리티 판 읽기’는 모빌리티 시장의 흐름을 사회·경제·문화적 관점에서 살펴보고, 변화의 본질과 앞으로의 방향을 짚는 분석 시리즈입니다.퇴근길 지하철에서 한 직장인이 휴대폰에 묻는다.“네 식구가 타고…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:09",
+   "url": "https://zdnet.co.kr/view/?no=20261227090940"
+  },
   {
    "id": "544ad7d4a95e",
    "cat": "증권",
@@ -11,6 +103,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-27 09:06",
    "url": "https://www.hankyung.com/article/202612252249i"
+  },
+  {
+   "id": "13c296f7e427",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+   "desc": "[지디넷코리아]삼성전자, LG전자, 현대차그룹이 내년 초 열리는 'CES 2027'에서 휴머노이드 전략을 공개한다. 구체적인 사업 계획을 발표하면서 휴머노이드 시장에서 경쟁이 본격화될 것으로 예상된다.27일 업계에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:06",
+   "url": "https://zdnet.co.kr/view/?no=20261226193224"
   },
   {
    "id": "6fe82dfbfb7a",
@@ -25,6 +127,36 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ybTNiMkNJQVl5UXExTFVWZE1jYkZRd0g2QzN4akZyQlRoVjRTR1ZrT0RndWhJTTcxbU9hbHU5Z1M5X2ZfSVBQQUFoTmJINzZ4ZVdwRndQWHEtdGxyLTZqbXE3QW00QkM4b0FPMWl5R2c?oc=5"
   },
   {
+   "id": "931ee9cca251",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"엔비디아 GPU 서버, 전자폐기물로 위장해 중국 반입\"",
+   "desc": "[지디넷코리아]엔비디아 GPU 등을 탑재한 서버 제품이 해외 데이터센터에서 불용·폐기 처리된 뒤 전자폐기물로 위장해 중국으로 반출되고 있다는 주장이 나왔다. 디인포메이션이 24일(현지시간) 이같이 보도했다.디인포메이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:04",
+   "url": "https://zdnet.co.kr/view/?no=20261226204042"
+  },
+  {
+   "id": "c025cd393137",
+   "cat": "IT",
+   "tags": [],
+   "title": "와인 덜 마시는 소비자들…독일 와이너리, 무알코올로 돌파구",
+   "desc": "[지디넷코리아]독일 와인 생산업체들이 무알코올 와인으로 눈을 돌리고 있다. 소비자들의 음주 수요 감소와 생산비 상승, 저렴한 수입 와인과의 경쟁으로 경영난이 심화하면서다.25일(현지시간) 파이낸셜타임스(FT)에 따르…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:03",
+   "url": "https://zdnet.co.kr/view/?no=20261227085004"
+  },
+  {
+   "id": "cf7c6a0729be",
+   "cat": "IT",
+   "tags": [],
+   "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입",
+   "desc": "[지디넷코리아]SK하이닉스가 차세대 인공지능(AI)용 초고성능 D램 신제품인 ‘HBM4E’ 개발을 완료하고 조기 양산에 돌입한다. 고객 수요가 집중되는 8단 32GB(기가바이트) 제품을 선제적으로 양산해 글로벌 빅테…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:02",
+   "url": "https://zdnet.co.kr/view/?no=20261227085913"
+  },
+  {
    "id": "f678fd33022b",
    "cat": "증권",
    "tags": [],
@@ -33,6 +165,28 @@
    "src": "한국경제 증권",
    "date": "2026-12-27 09:00",
    "url": "https://www.hankyung.com/article/2026122402796"
+  },
+  {
+   "id": "bc4142d0f653",
+   "cat": "IT",
+   "tags": [],
+   "title": "중국, 새해 '태양광·배터리' 공급과잉 손본다",
+   "desc": "[지디넷코리아]중국이 내년부터 태양광과 리튬이온배터리 산업 생산능력을 규제하겠다고 예고했다. 26일(현지시간) 블룸버그에 따르면 중국 공업정보화부는 지난 25일부터 이틀간 베이징에서 열린 연례 업무 회의에서 새해 추…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 09:00",
+   "url": "https://zdnet.co.kr/view/?no=20261226232844"
+  },
+  {
+   "id": "a67add56a2aa",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한미 정상회담 후폭풍… 1월 301조 관세 분수령 오나 - 천지일보",
+   "desc": "한미 정상회담 후폭풍… 1월 301조 관세 분수령 오나 천지일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZ2tLeEgxVHp1TWd4MkpHT2swa3MwazJjYjJEazlndTBEcmpqd0U4VTJVMzZfb2tQem9LdTNuZVVTNkEycEVrWG1VRXF5WExUSmd2eFpyZHpVWW5LUzl2WkVCYWItM2VxbUE?oc=5"
   },
   {
    "id": "bc956a8605e6",
@@ -4427,6 +4581,18 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kMVk3akRQM2pZSnBjYzlDSThXdVBjSmQ3T2ZtdTFocVo0S2pWLWE5UDl4QU5wWURPT3ZoaXRrYkV4bEZKbE54Q3FnWQ?oc=5"
   },
   {
+   "id": "e58f712bb237",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 첨단 AI칩 수출통제법 서명 예고…中 보복 경고 - Daum",
+   "desc": "트럼프, 첨단 AI칩 수출통제법 서명 예고…中 보복 경고 Daum",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 14:27",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sMWQ1VldQTVAwcGFOS0NLT0JveEE0ZlBwSk1UQXdleVZPbjRxaDYtc2psNEhMRzlYWmpjbjB3Rk55NEJBRFE?oc=5"
+  },
+  {
    "id": "ee5be9c90ed6",
    "cat": "사회",
    "tags": [],
@@ -5347,6 +5513,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 09:57",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIUkpmM2FMd0Y5QV9fV09yUTVod0ExV01yMllCWFVISmhGaHJNamg4dDl3OW9Mc01sNjlGZUNBdnhDS09EVEI0YnVuRFp6YzU5bEZNYUxRUUc3cEhoT1pBdUI1WkVGVDhv?oc=5"
+  },
+  {
+   "id": "e9daac8e4240",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 美 대통령 “칩 수출 통제법안, 거부권 행사 안 하고 서명할 것” - 브릿지경제",
+   "desc": "트럼프 美 대통령 “칩 수출 통제법안, 거부권 행사 안 하고 서명할 것” 브릿지경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 09:57",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13Y0JCRktFbVpQZ09HNno2YWE0V1VEZEdkX3hSdE9EQ2hVTm9BQXhtVkZXRXU3TDZ2a1I4ZmtUUktfZmhpazZoaUNjVmpvVUdDNjBiTV9mbw?oc=5"
   },
   {
    "id": "1f66660dd120",
@@ -43539,184 +43717,6 @@
    "src": "DART 공시",
    "date": "2026-12-21 17:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800749"
-  },
-  {
-   "id": "c9cd60905aa7",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)알지노믹스 - 주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:32",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000337"
-  },
-  {
-   "id": "846d03bc6335",
-   "cat": "IT",
-   "tags": [],
-   "title": "'기적의 비만약' 등장에…1순위 당뇨 치료제도 교체",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 17:32",
-   "url": "https://www.hankyung.com/article/2026122136071"
-  },
-  {
-   "id": "ea32735dbd3b",
-   "cat": "IT",
-   "tags": [],
-   "title": "에이비엘바이오, 담도암 신약…개발 성과로 기술료 80억 수령",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 17:32",
-   "url": "https://www.hankyung.com/article/2026122136081"
-  },
-  {
-   "id": "5bd98e6d37d9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)APS - [기재정정]타법인주식및출자증권처분결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:31",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900812"
-  },
-  {
-   "id": "d7a43f43c117",
-   "cat": "IT",
-   "tags": [],
-   "title": "대웅제약 '나보타' 연 매출 3000억 돌파 눈앞",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 17:31",
-   "url": "https://www.hankyung.com/article/2026122136091"
-  },
-  {
-   "id": "c59748c21080",
-   "cat": "IT",
-   "tags": [],
-   "title": "K바이오 상장사 매출 30조 돌파",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 17:31",
-   "url": "https://www.hankyung.com/article/2026122136101"
-  },
-  {
-   "id": "9fc96536ae78",
-   "cat": "경제",
-   "tags": [],
-   "title": "대동 자회사 대동기어도 법정관리 위기",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:31",
-   "url": "https://www.hankyung.com/article/2026122135671"
-  },
-  {
-   "id": "519639927cb9",
-   "cat": "IT",
-   "tags": [],
-   "title": "스마일게이트, '카오스 제로 나이트메어' 2027년 로드맵 공개",
-   "desc": "[지디넷코리아]스마일게이트가 '카오스 제로 나이트메어'의 전투 콘텐츠를 확대하고 이용자의 성장 부담을 줄인다. 여러 전투원과 덱을 활용하는 신규 콘텐츠를 순차적으로 선보이고 현재 베타 운영 중인 멀티플레이도 정식 출…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 17:30",
-   "url": "https://zdnet.co.kr/view/?no=20261221171606"
-  },
-  {
-   "id": "c7ad7356097b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)대성하이텍 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:30",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900742"
-  },
-  {
-   "id": "26e0b8995d8c",
-   "cat": "일반",
-   "tags": [],
-   "title": "공공기술에 투자 더하니 글로벌 딥테크로…KST, 우수 성장기업 4곳 선정",
-   "desc": "정부출연연구기관(출연연)의 원천기술에 전문적인 투자와 성장 지원이 더해지면서 글로벌 시장을 겨냥한 딥테크 기업 육성 성과가 가시화하고 있다. 친환경 소재부터 차세대 이차전지, 위성 광통신, 바이오 소재까지 새로운 산…",
-   "src": "전자신문",
-   "date": "2026-12-21 17:30",
-   "url": "https://www.etnews.com/20261221000032"
-  },
-  {
-   "id": "164579a170bb",
-   "cat": "IT",
-   "tags": [],
-   "title": "HLB바이오 \"동물실험 없는 차세대 비임상시험 내년 시작\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 17:30",
-   "url": "https://www.hankyung.com/article/2026122135681"
-  },
-  {
-   "id": "5cf19e5d085e",
-   "cat": "IT",
-   "tags": [],
-   "title": "홍원식 전 남양유업 회장, 2심서 징역 5년 법정구속…형량 2년 늘어",
-   "desc": "[지디넷코리아]회삿돈을 사적으로 사용하고 거래업체로부터 수십억원의 리베이트를 받은 혐의 등으로 재판에 넘겨진 홍원식 전 남양유업 회장이 항소심에서 징역 5년을 선고받고 법정구속됐다.1심에서 무죄로 판단한 친인척 업체…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 17:29",
-   "url": "https://zdnet.co.kr/view/?no=20261221172240"
-  },
-  {
-   "id": "f8cb0d396c3f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)엑사이엔씨 - 기타시장안내(관리종목지정우려종목) (시가총액 200억원 미달)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:29",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900726"
-  },
-  {
-   "id": "59db15fd5ac7",
-   "cat": "업무",
-   "tags": [],
-   "title": "소재 양산·수요예측까지…공급망 지키는 中企",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:29",
-   "url": "https://www.hankyung.com/article/2026122135661"
-  },
-  {
-   "id": "755a90441fc3",
-   "cat": "경제",
-   "tags": [],
-   "title": "유진홈센터, 몽골에 건자재·공구 첫 수출",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:29",
-   "url": "https://www.hankyung.com/article/2026122135651"
-  },
-  {
-   "id": "25d0c53b0675",
-   "cat": "경제",
-   "tags": [],
-   "title": "DI동일, 로봇 위탁생산 시장 진출",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:29",
-   "url": "https://www.hankyung.com/article/2026122135641"
-  },
-  {
-   "id": "737eef1dd77f",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"그래도 한국보다 싸다\"...식지 않는 '스시자로' 열풍, 日 제동",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 17:29",
-   "url": "https://www.hankyung.com/article/2026122135217"
   }
  ]
 }
