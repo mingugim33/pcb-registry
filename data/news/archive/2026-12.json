@@ -1,7 +1,59 @@
 {
  "month": "2026-12",
- "count": 17097,
+ "count": 17107,
  "items": [
+  {
+   "id": "2cf4b0c579e2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 강화·D램 현물가 하락…삼성은 내년 사업전략 수립 [위클리반도체] - 디지털데일리",
+   "desc": "美 반도체 수출통제 강화·D램 현물가 하락…삼성은 내년 사업전략 수립 [위클리반도체] 디지털데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 10:03",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83MW1FNDFXaDduekxnTDNmamUzaVVsZ1RLX2tCakw3ZndGY2tWS2dKa1FqdzBGeEdjalJCMk1TckNzanJZZHE4U0RyYUcxTUpDcm50dmp1d3R3ZFQ1SW02TmkxZDQ?oc=5"
+  },
+  {
+   "id": "ea21bc67464a",
+   "cat": "일반",
+   "tags": [],
+   "title": "[딥테크 스케일업, KST가 뛴다] “AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+   "desc": "도로 위 포트홀을 탐지하는 인공지능(AI) 기술에서 출발해 세계 도로 인프라를 디지털화하는 데이터 플랫폼 기업으로 성장한 기업이 있다. 한국과학기술지주(KST) 출자기업 다리소프트다. 다리소프트(대표 정만식·노윤선)…",
+   "src": "전자신문",
+   "date": "2026-12-27 10:00",
+   "url": "https://www.etnews.com/20261223000136"
+  },
+  {
+   "id": "2a147104e5f7",
+   "cat": "일반",
+   "tags": [],
+   "title": "'4400만뷰' 알바생 이순채, 이삭토스트 매출 71.5% 끌어올렸다",
+   "desc": "철판 앞에서 묵묵히 토스트를 만드는 아르바이트생의 영상이 이삭토스트 매출까지 끌어올렸다. 별다른 연출 없이 일하는 모습을 담은 영상이 수천만회의 조회수를 기록하면서 실제 소비로 이어지고 있는 것으로 나타났다. 27일…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:59",
+   "url": "https://www.etnews.com/20261227000028"
+  },
+  {
+   "id": "bd856b43f60a",
+   "cat": "일반",
+   "tags": [],
+   "title": "우리은행, 기업대출 '사후관리' 시스템 다시 짠다",
+   "desc": "우리은행이 기업 고객의 부실 징후를 잡아내는 기업진단시스템을 다시 짠다. 은행이 직접 투자한 자산도 같은 시스템에서 들여다볼 수 있도록 묶는다. 생산적금융으로 기업에 공급하는 자금이 빠르게 늘자 돈을 내준 뒤의 관리…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:55",
+   "url": "https://www.etnews.com/20261227000025"
+  },
+  {
+   "id": "b8aec91948e7",
+   "cat": "일반",
+   "tags": [],
+   "title": "IMA 1년, 금리 상승에 흥행 주춤…내년 성장도 안갯속",
+   "desc": "종합투자계좌(IMA)가 출시 1년 만에 성장세에 제동이 걸렸다. 시장금리 상승으로 은행 예금과 발행어음 등 경쟁 상품의 매력이 높아진 데다 원금 지급 부담을 안고 높은 수익을 거둘 투자처를 확보하기도 어려워졌다. 2…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:54",
+   "url": "https://www.etnews.com/20261227000024"
+  },
   {
    "id": "4df1ba178f26",
    "cat": "IT",
@@ -33,6 +85,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 09:52",
    "url": "https://zdnet.co.kr/view/?no=20261225112121"
+  },
+  {
+   "id": "f888d80c4ed6",
+   "cat": "일반",
+   "tags": [],
+   "title": "SOOP, 내년 플랫폼 전면 개편…스트리머 지원 강화",
+   "desc": "SOOP이 내년 스트리밍 플랫폼을 전면 개편하고 스트리머와 이용자 지원 규모를 120억원으로 확대한다. 인공지능(AI)과 휴머노이드 로봇을 활용해 스트리머의 방송 제작을 지원하는 등 라이브 스트리밍 본연의 경쟁력을…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:50",
+   "url": "https://www.etnews.com/20261227000022"
   },
   {
    "id": "5b1fc4e94846",
@@ -151,6 +213,16 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80T0IzLXppb01kMGttTEhLamJwMWRvVlc2cl96TmNIbnA0Z1ZSTUV4VThjVkl1LVhqcmswWXBORVBlOHA2QnVxckJYbENNX0NFTXBZQ0xTSEIyRXE4bktWQ2FaR3pLV29aa25VamNBWmYybHk2YldSUGpTSdIBgAFBVV95cUxPX19vbXhDN25PLU0teUkxUVFRclhKd3BjMHFlUVVpdDZSY3VLSHJTYnZSRkUzVmhXZFlxVE1VQlBzQnMyb0tNa0lVM0MzdklSdjNTcXhReWFQQ2JvUDQ2b0FucXpEakRFdkRaSmdnWjBEbENyRE96NTJwczR0TVYtVw?oc=5"
   },
   {
+   "id": "8194611e0ae1",
+   "cat": "사회",
+   "tags": [],
+   "title": "故 조석래 효성 명예회장 사망 의혹…의료진 추가 입건",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 09:28",
+   "url": "https://www.hankyung.com/article/2026122736227"
+  },
+  {
    "id": "e23def2e0d76",
    "cat": "국제",
    "tags": [],
@@ -211,6 +283,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 09:10",
    "url": "https://zdnet.co.kr/view/?no=20261227090900"
+  },
+  {
+   "id": "ecca551778be",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 탄핵소추 규탄 대학 22곳으로…30여곳 학생총회 예고",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 09:10",
+   "url": "https://www.hankyung.com/article/2026122735887"
   },
   {
    "id": "d1a06f59d8d8",
@@ -325,6 +407,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 09:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZ2tLeEgxVHp1TWd4MkpHT2swa3MwazJjYjJEazlndTBEcmpqd0U4VTJVMzZfb2tQem9LdTNuZVVTNkEycEVrWG1VRXF5WExUSmd2eFpyZHpVWW5LUzl2WkVCYWItM2VxbUE?oc=5"
+  },
+  {
+   "id": "1ce0078cab58",
+   "cat": "사회",
+   "tags": [],
+   "title": "法 \"독성 물질 든 가습기살균제, 분무 안 돼도 피해자 구제 분담금 내야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 09:00",
+   "url": "https://www.hankyung.com/article/202612252155i"
+  },
+  {
+   "id": "f7077b3fb829",
+   "cat": "사회",
+   "tags": [],
+   "title": "난폭운전으로 경찰 다치게 한 '공황발작' 의사…\"면허 취소 정당\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 09:00",
+   "url": "https://www.hankyung.com/article/202612252207i"
   },
   {
    "id": "bc956a8605e6",

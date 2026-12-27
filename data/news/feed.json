@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-27 10:00",
+ "updated": "2026-12-27 10:15",
  "count": 4000,
  "items": [
+  {
+   "id": "2cf4b0c579e2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 강화·D램 현물가 하락…삼성은 내년 사업전략 수립 [위클리반도체] - 디지털데일리",
+   "desc": "美 반도체 수출통제 강화·D램 현물가 하락…삼성은 내년 사업전략 수립 [위클리반도체] 디지털데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 10:03",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83MW1FNDFXaDduekxnTDNmamUzaVVsZ1RLX2tCakw3ZndGY2tWS2dKa1FqdzBGeEdjalJCMk1TckNzanJZZHE4U0RyYUcxTUpDcm50dmp1d3R3ZFQ1SW02TmkxZDQ?oc=5"
+  },
+  {
+   "id": "ea21bc67464a",
+   "cat": "일반",
+   "tags": [],
+   "title": "[딥테크 스케일업, KST가 뛴다] “AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+   "desc": "도로 위 포트홀을 탐지하는 인공지능(AI) 기술에서 출발해 세계 도로 인프라를 디지털화하는 데이터 플랫폼 기업으로 성장한 기업이 있다. 한국과학기술지주(KST) 출자기업 다리소프트다. 다리소프트(대표 정만식·노윤선)…",
+   "src": "전자신문",
+   "date": "2026-12-27 10:00",
+   "url": "https://www.etnews.com/20261223000136"
+  },
+  {
+   "id": "2a147104e5f7",
+   "cat": "일반",
+   "tags": [],
+   "title": "'4400만뷰' 알바생 이순채, 이삭토스트 매출 71.5% 끌어올렸다",
+   "desc": "철판 앞에서 묵묵히 토스트를 만드는 아르바이트생의 영상이 이삭토스트 매출까지 끌어올렸다. 별다른 연출 없이 일하는 모습을 담은 영상이 수천만회의 조회수를 기록하면서 실제 소비로 이어지고 있는 것으로 나타났다. 27일…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:59",
+   "url": "https://www.etnews.com/20261227000028"
+  },
+  {
+   "id": "bd856b43f60a",
+   "cat": "일반",
+   "tags": [],
+   "title": "우리은행, 기업대출 '사후관리' 시스템 다시 짠다",
+   "desc": "우리은행이 기업 고객의 부실 징후를 잡아내는 기업진단시스템을 다시 짠다. 은행이 직접 투자한 자산도 같은 시스템에서 들여다볼 수 있도록 묶는다. 생산적금융으로 기업에 공급하는 자금이 빠르게 늘자 돈을 내준 뒤의 관리…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:55",
+   "url": "https://www.etnews.com/20261227000025"
+  },
+  {
+   "id": "b8aec91948e7",
+   "cat": "일반",
+   "tags": [],
+   "title": "IMA 1년, 금리 상승에 흥행 주춤…내년 성장도 안갯속",
+   "desc": "종합투자계좌(IMA)가 출시 1년 만에 성장세에 제동이 걸렸다. 시장금리 상승으로 은행 예금과 발행어음 등 경쟁 상품의 매력이 높아진 데다 원금 지급 부담을 안고 높은 수익을 거둘 투자처를 확보하기도 어려워졌다. 2…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:54",
+   "url": "https://www.etnews.com/20261227000024"
+  },
   {
    "id": "4df1ba178f26",
    "cat": "IT",
@@ -33,6 +85,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 09:52",
    "url": "https://zdnet.co.kr/view/?no=20261225112121"
+  },
+  {
+   "id": "f888d80c4ed6",
+   "cat": "일반",
+   "tags": [],
+   "title": "SOOP, 내년 플랫폼 전면 개편…스트리머 지원 강화",
+   "desc": "SOOP이 내년 스트리밍 플랫폼을 전면 개편하고 스트리머와 이용자 지원 규모를 120억원으로 확대한다. 인공지능(AI)과 휴머노이드 로봇을 활용해 스트리머의 방송 제작을 지원하는 등 라이브 스트리밍 본연의 경쟁력을…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:50",
+   "url": "https://www.etnews.com/20261227000022"
   },
   {
    "id": "5b1fc4e94846",
@@ -151,6 +213,16 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80T0IzLXppb01kMGttTEhLamJwMWRvVlc2cl96TmNIbnA0Z1ZSTUV4VThjVkl1LVhqcmswWXBORVBlOHA2QnVxckJYbENNX0NFTXBZQ0xTSEIyRXE4bktWQ2FaR3pLV29aa25VamNBWmYybHk2YldSUGpTSdIBgAFBVV95cUxPX19vbXhDN25PLU0teUkxUVFRclhKd3BjMHFlUVVpdDZSY3VLSHJTYnZSRkUzVmhXZFlxVE1VQlBzQnMyb0tNa0lVM0MzdklSdjNTcXhReWFQQ2JvUDQ2b0FucXpEakRFdkRaSmdnWjBEbENyRE96NTJwczR0TVYtVw?oc=5"
   },
   {
+   "id": "8194611e0ae1",
+   "cat": "사회",
+   "tags": [],
+   "title": "故 조석래 효성 명예회장 사망 의혹…의료진 추가 입건",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 09:28",
+   "url": "https://www.hankyung.com/article/2026122736227"
+  },
+  {
    "id": "e23def2e0d76",
    "cat": "국제",
    "tags": [],
@@ -211,6 +283,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 09:10",
    "url": "https://zdnet.co.kr/view/?no=20261227090900"
+  },
+  {
+   "id": "ecca551778be",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 탄핵소추 규탄 대학 22곳으로…30여곳 학생총회 예고",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 09:10",
+   "url": "https://www.hankyung.com/article/2026122735887"
   },
   {
    "id": "d1a06f59d8d8",
@@ -325,6 +407,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 09:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDZ2tLeEgxVHp1TWd4MkpHT2swa3MwazJjYjJEazlndTBEcmpqd0U4VTJVMzZfb2tQem9LdTNuZVVTNkEycEVrWG1VRXF5WExUSmd2eFpyZHpVWW5LUzl2WkVCYWItM2VxbUE?oc=5"
+  },
+  {
+   "id": "1ce0078cab58",
+   "cat": "사회",
+   "tags": [],
+   "title": "法 \"독성 물질 든 가습기살균제, 분무 안 돼도 피해자 구제 분담금 내야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 09:00",
+   "url": "https://www.hankyung.com/article/202612252155i"
+  },
+  {
+   "id": "f7077b3fb829",
+   "cat": "사회",
+   "tags": [],
+   "title": "난폭운전으로 경찰 다치게 한 '공황발작' 의사…\"면허 취소 정당\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 09:00",
+   "url": "https://www.hankyung.com/article/202612252207i"
   },
   {
    "id": "bc956a8605e6",
@@ -43605,116 +43707,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-21 17:40",
    "url": "https://www.hankyung.com/article/2026122136681"
-  },
-  {
-   "id": "96e2c9fb4431",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제법 상원 통과…中 뚫은 K소부장 타격 받나 - 한국경제",
-   "desc": "美 반도체 수출통제법 상원 통과…中 뚫은 K소부장 타격 받나 한국경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:39",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfX1BXeXhEWmh6MWdCekY3Q0w1MHFHQVliLWhYUW9FQlJIdU5FOUpqcGg2ekxNU2dhdWhqZk5aMzlLamFyVk9zNnNaRUhIa0JmT1JCeHBUU3NiZw?oc=5"
-  },
-  {
-   "id": "479ffe034a89",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제법 상원 통과…中 뚫은 K소부장 타격 받나",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:39",
-   "url": "https://www.hankyung.com/article/2026122136701"
-  },
-  {
-   "id": "9aaa58740909",
-   "cat": "증권",
-   "tags": [],
-   "title": "벅셔가 다시 항공주 사들이는 이유 [한경 프리미엄9 TODAY]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 17:38",
-   "url": "https://www.hankyung.com/article/2026122136161"
-  },
-  {
-   "id": "eb106e59c555",
-   "cat": "경제",
-   "tags": [],
-   "title": "광화문·남산…스타벅스, 다시 '공간'을 판다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:38",
-   "url": "https://www.hankyung.com/article/2026122135391"
-  },
-  {
-   "id": "f6bf4c9068a0",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)샘표식품 - [기재정정]증권신고서(합병)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000367"
-  },
-  {
-   "id": "9ac16a076f61",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)계룡건설산업 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800801"
-  },
-  {
-   "id": "a817ceb33cbe",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI 해킹 시대, 보안주 11곳 연초比 2배 이상 '껑충'",
-   "desc": "[지디넷코리아]모의해킹, 보안 솔루션 수요 증가로 국내 여러 정보보호 상장사의 주가가 나날이 오르고 있다. 아르텍스(ARTEX) 등 인공지능(AI) 기반 해킹 도구의 등장과 랜섬웨어, 개인정보 유출 사고 급증이 배경…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 17:37",
-   "url": "https://zdnet.co.kr/view/?no=20261221171443"
-  },
-  {
-   "id": "0c8a020719e7",
-   "cat": "경제",
-   "tags": [],
-   "title": "4800원 햄버거 세트 속 장난감 뭐길래…4개에 6만원 부른다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:37",
-   "url": "https://www.hankyung.com/article/2026122135361"
-  },
-  {
-   "id": "924d1491d793",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)계룡건설산업 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:36",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800794"
-  },
-  {
-   "id": "513a785da2cf",
-   "cat": "증권",
-   "tags": [],
-   "title": "석화·철강에 메스 댄 정부, 2차전지엔 미온적",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 17:36",
-   "url": "https://www.hankyung.com/article/2026122136171"
   }
  ]
 }
