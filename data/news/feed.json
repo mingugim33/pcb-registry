@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-27 18:45",
+ "updated": "2026-12-27 19:00",
  "count": 4000,
  "items": [
+  {
+   "id": "6c45cc6681db",
+   "cat": "IT",
+   "tags": [],
+   "title": "국민 주문에 달라진 ‘모두의 AI’...전화·길찾기 불편 고쳤다",
+   "desc": "[지디넷코리아]휴대전화에 저장된 지인의 전화번호를 되묻던 AI가 이제는 이름만 듣고 대신 전화를 건다. 대중교통 이용 경로를 제대로 안내하지 못하던 AI에는 지도 서비스를 연동했다. 정부의 ‘모두의 AI(모두아이)’…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 18:41",
+   "url": "https://zdnet.co.kr/view/?no=20261227184147"
+  },
   {
    "id": "a63847231c21",
    "cat": "IT",
@@ -46,7 +56,7 @@
    "id": "9202fe67b7df",
    "cat": "경제",
    "tags": [],
-   "title": "환란 후 환골탈태…1만달러 밑돌던 GNI '5만弗 클럽' 보인다",
+   "title": "나라 살리자고 돌반지까지 모았는데…30년 만에 벌어진 기적",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 17:43",
@@ -243,7 +253,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
+   "title": "이재용, 새해 첫 사장단 만찬…로봇·공조 등 신사업 논의할듯",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 17:29",
@@ -43618,18 +43628,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 01:24",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obFhOVXJQbmJfRTZmQmJwYVdXSjliTG5wazJJV2owbkN0MHF1LU5BRWtPak1LSWtDTWlBaElLTEdJSUZpY0V2Tkl0WE8yOXowZGJXdHdkMWplUEpIVTdiSm9EMTdrWFJId216R0ZDZ2JSa2pPd05F?oc=5"
-  },
-  {
-   "id": "69ec50403c0b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 하원, 포괄적인 반도체 수출 통제 법안 표결 예정 - TradingView",
-   "desc": "미국 하원, 포괄적인 반도체 수출 통제 법안 표결 예정 TradingView",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 01:24",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCQlFvVm9FTjg0aDhoQkFMTXlETjRfY0JQQi00NnppaFZKWHZONmpCT21YUUJSWnVaNWpEYnFoRThlSmg4ZVJHSkp5U3JwSHl4VXFPTlY3N0hMTFVxaE5USThQTGpDVzVWOW9GWllaVzZYN1dLTDlr?oc=5"
   }
  ]
 }
