@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "summary": "비에이치 계열의 FPCB 실장(FPCA) 전문 업체로, 비에이치가 만든 연성기판에 부품을 SMT로 올려 OLED 패널용 모듈로 공급해요. 스마트폰 비중이 높지만 태블릿·노트북용 IT OLED, 차량용 OLED, 배터리관리(BMS)·무선충전 모듈로 사업을 넓히고 있어요.",
  "facts": [
   {
@@ -34,6 +34,13 @@
  ],
  "news": [
   {
+   "title": "비에이치와 디케이티에 매수세 집중…폴더블폰 테마 뜨겁다",
+   "src": "핀포인트뉴스",
+   "date": "2026-12-24",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517737",
+   "text": "폴더블폰 부품 수요 기대에 디케이티 주가가 장중 10% 넘게 올라 2만9,900원을 기록했습니다. 모회사 비에이치도 함께 급등했으며, 회사 실적 발표가 아닌 주가 소식입니다."
+  },
+  {
    "title": "디케이티, 비수기에도 영업익 168% 늘어…휴머노이드 주목",
    "src": "아시아경제",
    "date": "2026-11-18",
@@ -60,13 +67,6 @@
    "date": "2026-04-15",
    "url": "https://dealsite.co.kr/articles/160250",
    "text": "베트남 법인의 한국수출입은행 차입에 대해 자기자본의 약 11% 규모 보증을 결정했어요."
-  },
-  {
-   "title": "디케이티, 실적은 OLED·Auto, 멀티플은 로봇에서",
-   "src": "아시아경제",
-   "date": "2026-02-23",
-   "url": "https://view.asiae.co.kr/article/2026022307540590245",
-   "text": "하나증권은 IT OLED 매출이 2026년 243억원에서 2027년 698억원으로 늘고, 북미 고객 태블릿 모델이 2026년 양산된다고 봤어요."
   }
  ],
  "relation": "비에이치가 만든 FPCB를 실장해 OLED 패널용 모듈로 넘기는 구조라, IT OLED용 FPCB를 조달할 때 비에이치와 묶어서 보게 되는 업체예요. 공개 출처로는 삼성전자 갤럭시용 OLED FPCA와 북미 고객 태블릿용 IT OLED FPCA 공급이 확인되고, 삼성디스플레이와의 직접 거래 품목은 공개 자료에 나오지 않아 사내 자료로 확인이 필요해요.",
@@ -137,6 +137,10 @@
   {
    "title": "StockAnalysis, DK Tech 회사 정보",
    "url": "https://stockanalysis.com/quote/kosdaq/290550/company"
+  },
+  {
+   "title": "비에이치와 디케이티에 매수세 집중…폴더블폰 테마 뜨겁다",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517737"
   }
  ]
 }
