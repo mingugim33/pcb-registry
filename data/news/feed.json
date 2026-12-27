@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 13:45",
+ "updated": "2026-12-27 14:00",
  "count": 4000,
  "items": [
   {
@@ -827,7 +827,7 @@
    "cat": "업무",
    "tags": [],
    "title": "삼성D, 주사율 최대 '1100Hz' 초고성능 게이밍 QD-OLED 공개",
-   "desc": "[지디넷코리아]삼성디스플레이가 내년 1월 CES에서 차세대 퀀텀닷(QD)-OLED 기술을 대거 공개한다. 1초에 1100번 화면을 갱신하는 초고주사율 제품, 1475만 개의 픽셀이 구동하는 초고해상도 제품 등이 전시…",
+   "desc": "[지디넷코리아]삼성디스플레이가 새해 1월 CES에서 차세대 퀀텀닷(QD)-OLED 기술을 대거 공개한다. 1초에 1100번 화면을 갱신하는 초고주사율 제품, 1475만 개의 픽셀이 구동하는 초고해상도 제품 등이 전시…",
    "src": "ZDNet Korea",
    "date": "2026-12-27 09:48",
    "url": "https://zdnet.co.kr/view/?no=20261227090730"
@@ -1463,6 +1463,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 07:01",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yVVV3a0l6ckp2Uy1KSVBrZXNqT2FPTzdBTGZNbU9RVk9GeWFmVEEyckVYTXZCNHFydGNuWTQ4bm91LTVteUhLWFlwczVkMlRGblQ0UXFPMGRDQQ?oc=5"
+  },
+  {
+   "id": "78f9975481cc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "1월 美 관세 향방 갈림길…트럼프, 한국 대미 무역흑자 재차 압박 - 부산파이낸셜뉴스",
+   "desc": "1월 美 관세 향방 갈림길…트럼프, 한국 대미 무역흑자 재차 압박 부산파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 07:01",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfb0ZvbnNTSnc2WEV5MEtOQ0Y1bUs5OFNpSFlfdXhlTjhaaVh0Z0lIRGVIeVpyUVdNck0wUWc4XzJPU2xtVWtOTUpianZndnZPMUowYlRvS2hleUJG?oc=5"
   },
   {
    "id": "8122d3ecc3f9",
@@ -43667,16 +43679,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-21 18:02",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FNTRjVFNjeW1YWkNYN2FWRjZKd1JjOWVIeFhsOXBtRXJiZmZ0ckNzdWhxbUVIaXlBWEZjTTl0dWZUQ1dnbENaMWl6QVAtcWoxUUR0a1l5NHlxa0VWQ19CZTBwa0JWWEdicDA2UTlRMHlWenFD?oc=5"
-  },
-  {
-   "id": "50cc680aa19f",
-   "cat": "경제",
-   "tags": [],
-   "title": "고객에서 AI 동맹으로 달라진 신년 메시지",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 18:01",
-   "url": "https://www.hankyung.com/article/2026122136801"
   }
  ]
 }
