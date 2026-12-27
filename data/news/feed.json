@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-27 14:30",
+ "updated": "2026-12-27 14:45",
  "count": 4000,
  "items": [
+  {
+   "id": "f253c9a5e208",
+   "cat": "사회",
+   "tags": [],
+   "title": "피부과·성형외과는 지원자 넘치는데…서울대병원마저 '전공의 모시기'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 14:43",
+   "url": "https://www.hankyung.com/article/2026122739367"
+  },
+  {
+   "id": "c8c1b9908d04",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "AI로 버틴 中 제조업…내년 美 반도체 수출규제 변수 - 뉴시스",
+   "desc": "AI로 버틴 中 제조업…내년 美 반도체 수출규제 변수 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 14:35",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LM0UxMzIzRG85OU5IRmlybEUxR3g3WXlRSzlBTUtDekZHWE1oa2E3cHFucEZ6VGtEcllCNUplQjM2TmVWZEhBbVNjLUR2WWRfS1RfUDhxQmNrQVE3aDgtZtIBeEFVX3lxTE1oVmFHZ3JyT0Z2bWZUdzZBLURBcm1VWERCM2NkZTJuNDQ2dXpFYlBFMVJfSEN1Wm9EN294a05GUGZlMG5XZS1EZkZZNkVLejJiUU5scFdWVlBWVURKdkxYZEdwN2J1Y2dfWDRFY3VPMmpvUk9VNFlJRA?oc=5"
+  },
+  {
+   "id": "2aa09ca4d43a",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 특검, 28일 노태악 전 중앙선관위원장 2차 소환 조사",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 14:32",
+   "url": "https://www.hankyung.com/article/2026122739437"
+  },
+  {
+   "id": "2f0d03ad6bee",
+   "cat": "일반",
+   "tags": [],
+   "title": "알리, 비브랜드 상품 '실물 검증' 의무화…C커머스 '저가 공식' 벗을까",
+   "desc": "알리익스프레스가 '비브랜드' 상품 등록 기준을 강화하고 실물 사진 검증을 의무화한다. 한국 시장에서 초저가 상품과 다양한 상품 구색을 앞세웠던 C커머스 특유 마케팅 전략에서 벗어나 지속 가능한 성장 기반을 확보하려는…",
+   "src": "전자신문",
+   "date": "2026-12-27 14:29",
+   "url": "https://www.etnews.com/20261223000383"
+  },
+  {
+   "id": "565ef14bd153",
+   "cat": "사회",
+   "tags": [],
+   "title": "'음주 강요에 춤까지 시켜'…회식에 불만 폭발한 직장인들",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 14:15",
+   "url": "https://www.hankyung.com/article/2026122739077"
+  },
   {
    "id": "0b209be0a3ea",
    "cat": "업무",
@@ -15,6 +67,16 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9IV2dPbDZEYmc2cVhicFNhZmJLWFp6bTBGU3N1OFZUQU4wajVYMXNfM2otcVFHbldXTkI1a0p0ZGJaNEdodjBXQmZLc1NrUnNfeV9HcHdJTTlwejUtWUFlQ1R3Yw?oc=5"
   },
   {
+   "id": "259077ee98fa",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG헬로비전 김지훈 CEO, 취임 한 달 '생생토크'…“현장·AX·긍정 경영으로 재도약”",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 14:09",
+   "url": "https://www.hankyung.com/article/202612273916i"
+  },
+  {
    "id": "562386be16a0",
    "cat": "일반",
    "tags": [],
@@ -23,6 +85,16 @@
    "src": "전자신문",
    "date": "2026-12-27 14:03",
    "url": "https://www.etnews.com/20261223000317"
+  },
+  {
+   "id": "4ac00b7fd308",
+   "cat": "경제",
+   "tags": [],
+   "title": "부동산 상위 1% 기준선 34억…집값 상승 영향에 1년새 4억↑",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 14:02",
+   "url": "https://www.hankyung.com/article/202612273906i"
   },
   {
    "id": "43e0b86d5b4c",
@@ -45,6 +117,36 @@
    "url": "https://www.hankyung.com/article/202612273686i"
   },
   {
+   "id": "d19e135da548",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"1000만원 벌고 세금 165만원인데…\" 서학개미 '절세 꿀팁' [노정동의 어쩌다 투자자]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 14:00",
+   "url": "https://www.hankyung.com/article/2026122736816"
+  },
+  {
+   "id": "0e98b0593702",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] '조희대 탄핵규탄' 중고생집회, 주최측 \"2100명 집결\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 13:55",
+   "url": "https://www.hankyung.com/article/2026122739037"
+  },
+  {
+   "id": "b4dc9dede6d9",
+   "cat": "사회",
+   "tags": [],
+   "title": "성탄절 장흥 세 남매 화재 참사…안전보험 사망보험금 지급도 막혀",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 13:54",
+   "url": "https://www.hankyung.com/article/2026122738927"
+  },
+  {
    "id": "5d195d98221c",
    "cat": "일반",
    "tags": [
@@ -57,6 +159,16 @@
    "url": "https://www.etnews.com/20261227000112"
   },
   {
+   "id": "22f5338c4a91",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"1000억 부자도 고점에 못 팔았다\"…개미와 달랐던 대처법은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 13:50",
+   "url": "https://www.hankyung.com/article/202612252230i"
+  },
+  {
    "id": "1bf52426667e",
    "cat": "IT",
    "tags": [],
@@ -65,6 +177,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-27 13:36",
    "url": "https://www.hankyung.com/article/202612273869i"
+  },
+  {
+   "id": "fad75db0d087",
+   "cat": "증권",
+   "tags": [],
+   "title": "개미들 공포 덮쳤는데…\"AI 흔들려도 돈 번다\" 뜻밖의 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 13:36",
+   "url": "https://www.hankyung.com/article/202612273876i"
   },
   {
    "id": "e61e435f1c1a",
@@ -43555,130 +43677,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-21 18:14",
    "url": "https://www.hankyung.com/article/202612213376i"
-  },
-  {
-   "id": "1003e88b1551",
-   "cat": "일반",
-   "tags": [],
-   "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",
-   "desc": "아파트 내 배달 오토바이 출입 제한을 둘러싼 갈등이 고조되고 있다. 배달노조는 부당한 대우가 예상되는 배달을 불이익 없이 거절할 권리를 보장하라고 플랫폼 기업에 요구했다. 정부가 대책 마련에 나서면서 입주민과 라이더…",
-   "src": "전자신문",
-   "date": "2026-12-21 18:13",
-   "url": "https://www.etnews.com/20261221000387"
-  },
-  {
-   "id": "68f80b7a9191",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "첫 후원사와 재회한 최경주 \"PGA 500경기 이룰 것\"",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-12-21 18:12",
-   "url": "https://www.hankyung.com/article/2026122135601"
-  },
-  {
-   "id": "7c7d60e2e738",
-   "cat": "증권",
-   "tags": [],
-   "title": "장기투자 활성화…정부, 세제 지원책 마련한다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 18:11",
-   "url": "https://www.hankyung.com/article/202612213161i"
-  },
-  {
-   "id": "273a400ab197",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "이번엔 '장타자' 친아들과 듀발, PNC 챔피언십 우승",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-12-21 18:10",
-   "url": "https://www.hankyung.com/article/2026122135591"
-  },
-  {
-   "id": "fc2efec397fb",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "이형규 \"맞춤제작 골프공으로 '30m 더 멀리'…왕년의 비거리 되살려드립니다\"",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-12-21 18:10",
-   "url": "https://www.hankyung.com/article/2026122135611"
-  },
-  {
-   "id": "d5354fd92a0c",
-   "cat": "IT",
-   "tags": [],
-   "title": "훙하이 테크놀로지 그룹(폭스콘), CES 2027에서 자동차, AI, 로보틱스, 디지털 헬스 기술 집결",
-   "desc": "[지디넷코리아] 폭스콘, 최초로 부스 2개를 이끌며 스마트 플랫폼 전반의 기술 시연 LVCC 노스홀 #10715에서 AI 인프라, 로보틱스, 디지털 헬스 전시 LVCC 웨스트홀 #5761에서 전기차 하드웨어와 소프트…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 18:10",
-   "url": "https://zdnet.co.kr/view/?no=20261221181002"
-  },
-  {
-   "id": "7d93c6321b2d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 상원, 대중 AI 반도체 수출 규제 강화 법안 통과 - 블루밍비트",
-   "desc": "미국 상원, 대중 AI 반도체 수출 규제 강화 법안 통과 블루밍비트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 18:09",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JeHJZbUFFWTR5OG1OSjNXSTl2cnNCYzdzaFp1OGhCc2RnWjJhTWszVU1CSTk3b2FtSWZNTUZraU1BcTJJTnpGWlRsSWJQeTFQ?oc=5"
-  },
-  {
-   "id": "1ec290339a71",
-   "cat": "사회",
-   "tags": [],
-   "title": "대학 갔어도 고교 학폭 드러나면 '입학 취소'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 18:08",
-   "url": "https://www.hankyung.com/article/2026122136641"
-  },
-  {
-   "id": "24b802d1f7d4",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"서해 공무원 수사과정 인권침해 확인\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 18:07",
-   "url": "https://www.hankyung.com/article/2026122136651"
-  },
-  {
-   "id": "b6d0ecdca4ad",
-   "cat": "사회",
-   "tags": [],
-   "title": "홍원식 전 남양유업 회장, 2심서 징역 5년",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 18:07",
-   "url": "https://www.hankyung.com/article/2026122136631"
-  },
-  {
-   "id": "cd6d492a6a2d",
-   "cat": "사회",
-   "tags": [],
-   "title": "사라진 한국산 어뢰발사관…경찰, 대만에 공조 요청 채비",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 18:06",
-   "url": "https://www.hankyung.com/article/2026122136661"
-  },
-  {
-   "id": "7214a78591a5",
-   "cat": "업무",
-   "tags": [
-    "공시"
-   ],
-   "title": "지슨, 시험장 부정행위 탐지기 양산에 30억원 조달",
-   "desc": "지슨이 시험장 전용 부정행위 탐지기 '알파EX' 양산과 이를 활용한 서비스 '이그잼케어' 사업을 위해 자금 30억원을 조달한다. 21일 금융감독원 전자공시시스템에 따르면 지슨은 이날 이사회를 열고 보통주 108만49…",
-   "src": "디일렉",
-   "date": "2026-12-21 18:04",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67163"
   }
  ]
 }
