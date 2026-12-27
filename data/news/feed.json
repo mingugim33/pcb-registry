@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 21:30",
+ "updated": "2026-12-27 21:45",
  "count": 4000,
  "items": [
   {
@@ -13,6 +13,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261227204816"
   },
   {
+   "id": "0eeeab3b9c58",
+   "cat": "경제",
+   "tags": [],
+   "title": "5m 넘는 거구 앞뒤로 움직이더니…1억대 벤츠의 주차 실력 [신차털기]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 21:00",
+   "url": "https://www.hankyung.com/article/202612239146g"
+  },
+  {
    "id": "bd1d52d84cc4",
    "cat": "업무",
    "tags": [],
@@ -21,6 +31,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-27 20:57",
    "url": "https://www.hankyung.com/article/2026122743647"
+  },
+  {
+   "id": "48a68142af24",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자 반도체부문 임직원 개인정보 유출",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-27 20:35",
+   "url": "https://www.hankyung.com/article/2026122742891"
+  },
+  {
+   "id": "e62b01f4e6be",
+   "cat": "경제",
+   "tags": [],
+   "title": "부동산 '상위 1%' 34억…1년새 4억 높아졌다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 20:35",
+   "url": "https://www.hankyung.com/article/2026122742861"
   },
   {
    "id": "bb717c75912e",
@@ -56,7 +86,7 @@
    "id": "10ac7612345f",
    "cat": "IT",
    "tags": [],
-   "title": "누군 1열 좌석까지 잡아줬다는데…막상 돌아온 대답은 [AI비서 실력고사②]",
+   "title": "명절 기차표 구하려 '광클' 했는데…이젠 말 한마디로 끝? [AI비서 실력고사②]",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-27 19:46",
@@ -43572,40 +43602,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 06:00",
    "url": "https://www.hankyung.com/article/202612177433i"
-  },
-  {
-   "id": "db53123f8501",
-   "cat": "경제",
-   "tags": [],
-   "title": "매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 06:00",
-   "url": "https://www.hankyung.com/article/2026122136211"
-  },
-  {
-   "id": "46207c8bcc01",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "수출통제 감시 강화에…엔비디아, 고객사에 ’중국인 퇴출’ 요구 - 연합뉴스TV",
-   "desc": "수출통제 감시 강화에…엔비디아, 고객사에 ’중국인 퇴출’ 요구 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 05:52",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Uc2psc3cydC1WVDRvUDJxYTlpMFg4UTFpSGhBOXdHcUhiQWJtU1RIcHFWemNVMl9ObUphNW15dXQxcldRbU56Mk5OU0FtX2NlS3lQVXlRdEZraE5yMXhlcnlQU2RrLTg?oc=5"
-  },
-  {
-   "id": "6780af0bad99",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국 \"미 상원 수출통제법에 단호히 조치할 것\" - OBS경인TV",
-   "desc": "중국 \"미 상원 수출통제법에 단호히 조치할 것\" OBS경인TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 05:11",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xd1FjbENEdWpJNG1GNGxLMnc3dFZ6cldHRXlrLUJIR0tOb3NKMXBINjNudXVESWNQUkJ6UHc2cFphQnFKX3ZTRUh2Ym4zQXE5VFNraUFTTkotb1NyQmNMeTlsZ2c2WWxSUzlVNExR?oc=5"
   }
  ]
 }
