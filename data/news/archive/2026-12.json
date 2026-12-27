@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 17166,
+ "count": 17168,
  "items": [
+  {
+   "id": "03eeafff97e4",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, 8단 HBM4E 조기 양산…삼성 대비 성능 우위 강조",
+   "desc": "SK하이닉스가 7세대 고대역폭메모리(HBM)인 HBM4E 개발을 완료하고 당초 계획보다 일찍 양산에 돌입했다. 12단보다 8단 제품을 먼저 양산한다. 경쟁사인 삼성전자를 의식한 듯 기술적 우위도 구체적으로 강조했다.…",
+   "src": "디일렉",
+   "date": "2026-12-27 12:44",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67410"
+  },
   {
    "id": "bcb53b022e42",
    "cat": "업무",
@@ -2175,6 +2185,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 14:19",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBvOVpqMDl6emxlQXRaRkl6RVJ1NkhtM0NrNUxLck1aRjRqUlVXdVl5OUNRZ2FDRnZkSzNVSGktN2VLZw?oc=5"
+  },
+  {
+   "id": "46790acea31c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 강화..\"미·중 AI 기술격차 더 벌어질 것\" - 브레이크뉴스",
+   "desc": "美 반도체 수출통제 강화..\"미·중 AI 기술격차 더 벌어질 것\" 브레이크뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 14:19",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU0tqcGNvRmhsRUdMVHlQcEdvZHk3N2xUeDNMWUloYUVTS1pmaXEweDBydnBqMHBaMFRyaTZIR3ZZRDJCZjFGSg?oc=5"
   },
   {
    "id": "14b254c3ab25",
