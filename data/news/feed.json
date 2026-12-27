@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-27 15:45",
+ "updated": "2026-12-27 16:00",
  "count": 4000,
  "items": [
+  {
+   "id": "db6dbd42ffbc",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"24시간으론 부족해\"…하루 32시간 사는 미국인",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 15:40",
+   "url": "https://www.hankyung.com/article/202612274021i"
+  },
   {
    "id": "8b50e5ed5456",
    "cat": "IT",
@@ -91,6 +101,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-27 14:53",
    "url": "https://www.hankyung.com/article/202612273963i"
+  },
+  {
+   "id": "02b7c6fd7b0c",
+   "cat": "국제",
+   "tags": [],
+   "title": "고점 대비 34% 떨어졌는데…월가가 다시 주목하는 '이것'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 14:47",
+   "url": "https://www.hankyung.com/article/202612273938i"
+  },
+  {
+   "id": "5ea4eac216bc",
+   "cat": "국제",
+   "tags": [],
+   "title": "'집값 떨어지는 소리도 안 들려'…'조용한 하락장' 경고한 까닭",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 14:45",
+   "url": "https://www.hankyung.com/article/202612273887i"
   },
   {
    "id": "f253c9a5e208",
@@ -2935,6 +2965,16 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2ZFhqQzB4Uk5aM0xUUEFuUFg1UDVIOTVfeHh3SzRoeTVrQ1gxR3YzNGR3dFNmWHRBQnZudVJZZEJEVk40LTlicWRPTjdlZWMwV0FVTw?oc=5"
   },
   {
+   "id": "83bf78745e27",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국이 인공지능 칩 수출을 제한할 경우 중국은 강력하게 보복할 것이다. - Vietnam.vn",
+   "desc": "미국이 인공지능 칩 수출을 제한할 경우 중국은 강력하게 보복할 것이다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 12:07",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEMtZ0lOWHpaMVlzX0RyY0w4RDF1cDZUYXpkU0U5X3dPSWNtbWtvRUI1Y0tmYnhzRHlRWjU0aVZlOVVvRmdVenRXRmMzZDNPMGpSVExoMXBoUTlWbGxMYW1nQm5IcXk2WlZfZFVkbUNHUEpzYVNLUWZDcFd4dUZFaEZibnZzWkZ0SnlFQnRKcUpZQQ?oc=5"
+  },
+  {
    "id": "2eb535225b42",
    "cat": "업무",
    "tags": [
@@ -4737,6 +4777,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 19:09",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RVUtQVUY5NkN5WkZmS0JmY1ZRMUhEcVFsN3JBeEdxTEhWa043aFYydTQxcFM3X1NHNlNLd1REampEZ3hYSFhaQ0lWRQ?oc=5"
+  },
+  {
+   "id": "e10a6106557a",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, AI칩 수출통제 법안 서명 방침…하루 만에 선회 - 재경일보",
+   "desc": "트럼프, AI칩 수출통제 법안 서명 방침…하루 만에 선회 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 19:08",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XWEFjVFpUX1A1YVRhMDVXVGpSMlh5MzlNYjl5anZTVG1QRG9oU0V3WWdFNm5GODJrZ1M0QVN4WUhOY29EUTVlRWZ4dw?oc=5"
   },
   {
    "id": "95f0a3a8d95f",
@@ -43631,56 +43683,6 @@
    "src": "DART 공시",
    "date": "2026-12-21 18:29",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000394"
-  },
-  {
-   "id": "5a0ce73d9479",
-   "cat": "업무",
-   "tags": [],
-   "title": "부산 '부캉이' 이모티콘 무료 배포",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 18:29",
-   "url": "https://www.hankyung.com/article/2026122135931"
-  },
-  {
-   "id": "8dbcc0c3d906",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 與윤리심판원, 최민희 당원권 정지 2년 확정…재심신청 기각",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 18:29",
-   "url": "https://www.hankyung.com/article/2026122137657"
-  },
-  {
-   "id": "520977cb86f9",
-   "cat": "사회",
-   "tags": [],
-   "title": "경남, 백엽장학재단 장학생 모집",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 18:29",
-   "url": "https://www.hankyung.com/article/2026122135921"
-  },
-  {
-   "id": "fe16d48244e4",
-   "cat": "증권",
-   "tags": [],
-   "title": "회계학회, 'KAA-한경 언론상'에 권수영·김진욱·박성진·이준일·임욱빈 교수 선정",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 18:29",
-   "url": "https://www.hankyung.com/article/202612213764i"
-  },
-  {
-   "id": "30c7260b3fbd",
-   "cat": "사회",
-   "tags": [],
-   "title": "대구 AX혁신기술개발사업단 단장에 박철순",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 18:28",
-   "url": "https://www.hankyung.com/article/2026122135911"
   }
  ]
 }
