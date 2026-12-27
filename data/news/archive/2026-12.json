@@ -1,7 +1,122 @@
 {
  "month": "2026-12",
- "count": 17255,
+ "count": 17278,
  "items": [
+  {
+   "id": "64fd9a20b21f",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세 - 센머니",
+   "desc": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세 센머니",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 17:41",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLWl83V2VFY3Bvc0JvS3RmSTU0NlR1bXJlZmV4RUlraElOaWQwOXZDaDl3M0MyRDBPMnppQ1A5bDFwVVlxUjFHRnNLMDVfREk?oc=5"
+  },
+  {
+   "id": "1a8b7a70e529",
+   "cat": "증권",
+   "tags": [
+    "공시"
+   ],
+   "title": "위기에 빠진 회사…경고등은 공시에 먼저 켜진다[돈 되는 공시 읽기]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:38",
+   "url": "https://www.hankyung.com/article/202612274249i"
+  },
+  {
+   "id": "83fdc892b1fa",
+   "cat": "증권",
+   "tags": [],
+   "title": "환율·채권, 하이닉스 분기 배당…원·달러 환율 변수",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:22",
+   "url": "https://www.hankyung.com/article/2026122741311"
+  },
+  {
+   "id": "8e8458267c31",
+   "cat": "증권",
+   "tags": [],
+   "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:21",
+   "url": "https://www.hankyung.com/article/2026122741301"
+  },
+  {
+   "id": "e9f57d823044",
+   "cat": "증권",
+   "tags": [],
+   "title": "현대차그룹ETF 뜀박질…아틀라스 호재 올라탔다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:21",
+   "url": "https://www.hankyung.com/article/2026122741021"
+  },
+  {
+   "id": "48045884b69e",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"서울서 국제중재 올림픽…韓 경쟁력 알릴 기회\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:07",
+   "url": "https://www.hankyung.com/article/2026122741341"
+  },
+  {
+   "id": "3f49e75f4922",
+   "cat": "사회",
+   "tags": [],
+   "title": "재판소원 '1호 인용' 이끈 율촌…\"엇갈린 민형사 판결 파고들어\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:06",
+   "url": "https://www.hankyung.com/article/2026122741351"
+  },
+  {
+   "id": "efd24cadac2d",
+   "cat": "사회",
+   "tags": [],
+   "title": "210개社 전자주총 코앞…대형 로펌, 자문시장 선점 경쟁",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:06",
+   "url": "https://www.hankyung.com/article/2026122741361"
+  },
+  {
+   "id": "730f71e377a7",
+   "cat": "사회",
+   "tags": [],
+   "title": "공정위 先시정조치·後기준에 제동…아시아나에 121억 부과 '없던 일로'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:06",
+   "url": "https://www.hankyung.com/article/2026122741371"
+  },
+  {
+   "id": "94cea3238392",
+   "cat": "사회",
+   "tags": [],
+   "title": "지방변호사회장 속속 새 얼굴…'최대 격전지' 서울은 내달 25일",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:05",
+   "url": "https://www.hankyung.com/article/2026122741331"
+  },
+  {
+   "id": "e7d94c1c5e0f",
+   "cat": "사회",
+   "tags": [],
+   "title": "'산불' 뛰어든 배우 김민·400억 기부자…'제야의 종' 울린다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:01",
+   "url": "https://www.hankyung.com/article/2026122741467"
+  },
   {
    "id": "7badea42f0c3",
    "cat": "일반",
@@ -21,6 +136,36 @@
    "src": "전자신문",
    "date": "2026-12-27 17:00",
    "url": "https://www.etnews.com/20261224000007"
+  },
+  {
+   "id": "179cd8bed036",
+   "cat": "업무",
+   "tags": [],
+   "title": "새해 '패널 레벨 패키징(PLP)' 공정 시장 본격 개화…공급망 구축 잰걸음",
+   "desc": "반도체 칩을 웨이퍼 대신 사각 패널에서 패키징해 완성하는 '패널레벨패키징(PLP)' 공정이 새해 본격 확대될 것으로 전망된다. 글로벌 반도체 제조사들이 서둘러 PLP 공정에 뛰어든데다, 자체 인공지능(AI) 칩을 준…",
+   "src": "전자신문",
+   "date": "2026-12-27 17:00",
+   "url": "https://www.etnews.com/20261223000320"
+  },
+  {
+   "id": "4f12a69bd992",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성D, EL-QD 조직 연구소 산하로 재편…대형 디스플레이 드라이브",
+   "desc": "삼성디스플레이가 차세대 디스플레이 핵심 기술인 전계발광 퀀텀닷(EL-QD) 개발 조직을 기존 최고기술책임자(CTO) 직속에서 디스플레이 연구소 소속으로 재편했다. 개발을 책임지던 핵심 인력들의 퇴임과 맞물려 대형 디…",
+   "src": "전자신문",
+   "date": "2026-12-27 17:00",
+   "url": "https://www.etnews.com/20261223000319"
+  },
+  {
+   "id": "e5cd40a6ab58",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"애기 엄마? 아랫집이에요\"…층간소음 걱정하던 엄마 '눈물'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:00",
+   "url": "https://www.hankyung.com/article/2026122742017"
   },
   {
    "id": "32e8add67f08",
@@ -65,6 +210,26 @@
    "url": "https://www.hankyung.com/article/2026122741621"
   },
   {
+   "id": "72e38e28f325",
+   "cat": "사회",
+   "tags": [],
+   "title": "교복 입고 모인 중·고생…\"대법원장 탄핵 반대\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:56",
+   "url": "https://www.hankyung.com/article/2026122741661"
+  },
+  {
+   "id": "77ed55a9f153",
+   "cat": "사회",
+   "tags": [],
+   "title": "지방대가 키운 외국인 인재, 취업 땐 '인서울'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:56",
+   "url": "https://www.hankyung.com/article/2026122741691"
+  },
+  {
    "id": "999511001017",
    "cat": "경제",
    "tags": [],
@@ -83,6 +248,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-27 16:55",
    "url": "https://www.hankyung.com/article/2026122741671"
+  },
+  {
+   "id": "c4de7a4cdf35",
+   "cat": "사회",
+   "tags": [],
+   "title": "고교생 \"정치 위기, 사회참여로 바꿀 수 있어\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:55",
+   "url": "https://www.hankyung.com/article/2026122741701"
+  },
+  {
+   "id": "8a7b5d4d043d",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울대공원 리프트, 역사 속으로",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:55",
+   "url": "https://www.hankyung.com/article/2026122741711"
   },
   {
    "id": "82a4e63185b3",
@@ -115,6 +300,26 @@
    "url": "https://www.hankyung.com/article/2026122741421"
   },
   {
+   "id": "b4356e70a6e7",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 허강 삼일제약 명예회장 별세 外",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:46",
+   "url": "https://www.hankyung.com/article/2026122742051"
+  },
+  {
+   "id": "7a2355f89bd3",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 근로복지공단",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:46",
+   "url": "https://www.hankyung.com/article/2026122742041"
+  },
+  {
    "id": "8a59836328e8",
    "cat": "업무",
    "tags": [
@@ -125,6 +330,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 16:40",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OeG5YRW1fUGxUek5FRzZvcVpXa0VUUUJXeDM3dW9lcjFtWEs5eHhiamRpLWp0UlAxeGdMZWs5MUdJZE4wNDV2LXRrdDYtMUlUelZlS1R5OXhFUDdMWlpES0pLeTdXYTNxU0lDQnZCNHg?oc=5"
+  },
+  {
+   "id": "383832075718",
+   "cat": "사회",
+   "tags": [],
+   "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 구금 [종합]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:39",
+   "url": "https://www.hankyung.com/article/2026122741247"
   },
   {
    "id": "cf9c8fa668e5",
@@ -257,6 +472,16 @@
    "src": "전자신문",
    "date": "2026-12-27 16:00",
    "url": "https://www.etnews.com/20261223000187"
+  },
+  {
+   "id": "8d4b95ba6c6c",
+   "cat": "일반",
+   "tags": [],
+   "title": "지리·샤오펑·체리·창청까지…내년 중국차 한국 상륙 '2라운드'",
+   "desc": "새해 국내 자동차 시장에 중국 차의 '2라운드' 공세가 시작된다. 올해 BYD와 지커가 안착한 데 이어, 2027년에는 지리·샤오펑·체리·창청·립모터 등이 진입을 예고하고 있다. 진출 방식과 차종 전략 모두 한 단계…",
+   "src": "전자신문",
+   "date": "2026-12-27 16:00",
+   "url": "https://www.etnews.com/20261226000072"
   },
   {
    "id": "2f9282327d0d",
@@ -1037,6 +1262,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-27 11:00",
    "url": "https://www.hankyung.com/article/202612273665i"
+  },
+  {
+   "id": "b70fa9e098c1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "내년 1분기 수출 개선 흐름 계속…반도체·통신·선박 호조, 자동차·관세는 부담",
+   "desc": "우리나라 수출이 올해 사상 처음 연간 1조달러를 돌파한 가운데 내년 1분기에도 반도체·무선통신기기·선박 등 주력 품목이 수출 개선 흐름을 이끌 전망이다. 다만 15개 품목 중 9개 품목의 업황 악화가 예상되고 미국…",
+   "src": "전자신문",
+   "date": "2026-12-27 11:00",
+   "url": "https://www.etnews.com/20261227000001"
   },
   {
    "id": "5a1ad720e85a",

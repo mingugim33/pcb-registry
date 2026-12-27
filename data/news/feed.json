@@ -1,7 +1,122 @@
 {
- "updated": "2026-12-27 17:30",
+ "updated": "2026-12-27 17:45",
  "count": 4000,
  "items": [
+  {
+   "id": "64fd9a20b21f",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세 - 센머니",
+   "desc": "[뉴욕증시 브리핑] 다우존스 0.86% 오르며 50,539.15…반도체주는 수출 통제 우려에 약세 센머니",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 17:41",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLWl83V2VFY3Bvc0JvS3RmSTU0NlR1bXJlZmV4RUlraElOaWQwOXZDaDl3M0MyRDBPMnppQ1A5bDFwVVlxUjFHRnNLMDVfREk?oc=5"
+  },
+  {
+   "id": "1a8b7a70e529",
+   "cat": "증권",
+   "tags": [
+    "공시"
+   ],
+   "title": "위기에 빠진 회사…경고등은 공시에 먼저 켜진다[돈 되는 공시 읽기]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:38",
+   "url": "https://www.hankyung.com/article/202612274249i"
+  },
+  {
+   "id": "83fdc892b1fa",
+   "cat": "증권",
+   "tags": [],
+   "title": "환율·채권, 하이닉스 분기 배당…원·달러 환율 변수",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:22",
+   "url": "https://www.hankyung.com/article/2026122741311"
+  },
+  {
+   "id": "8e8458267c31",
+   "cat": "증권",
+   "tags": [],
+   "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:21",
+   "url": "https://www.hankyung.com/article/2026122741301"
+  },
+  {
+   "id": "e9f57d823044",
+   "cat": "증권",
+   "tags": [],
+   "title": "현대차그룹ETF 뜀박질…아틀라스 호재 올라탔다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-27 17:21",
+   "url": "https://www.hankyung.com/article/2026122741021"
+  },
+  {
+   "id": "48045884b69e",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"서울서 국제중재 올림픽…韓 경쟁력 알릴 기회\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:07",
+   "url": "https://www.hankyung.com/article/2026122741341"
+  },
+  {
+   "id": "3f49e75f4922",
+   "cat": "사회",
+   "tags": [],
+   "title": "재판소원 '1호 인용' 이끈 율촌…\"엇갈린 민형사 판결 파고들어\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:06",
+   "url": "https://www.hankyung.com/article/2026122741351"
+  },
+  {
+   "id": "efd24cadac2d",
+   "cat": "사회",
+   "tags": [],
+   "title": "210개社 전자주총 코앞…대형 로펌, 자문시장 선점 경쟁",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:06",
+   "url": "https://www.hankyung.com/article/2026122741361"
+  },
+  {
+   "id": "730f71e377a7",
+   "cat": "사회",
+   "tags": [],
+   "title": "공정위 先시정조치·後기준에 제동…아시아나에 121억 부과 '없던 일로'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:06",
+   "url": "https://www.hankyung.com/article/2026122741371"
+  },
+  {
+   "id": "94cea3238392",
+   "cat": "사회",
+   "tags": [],
+   "title": "지방변호사회장 속속 새 얼굴…'최대 격전지' 서울은 내달 25일",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:05",
+   "url": "https://www.hankyung.com/article/2026122741331"
+  },
+  {
+   "id": "e7d94c1c5e0f",
+   "cat": "사회",
+   "tags": [],
+   "title": "'산불' 뛰어든 배우 김민·400억 기부자…'제야의 종' 울린다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:01",
+   "url": "https://www.hankyung.com/article/2026122741467"
+  },
   {
    "id": "7badea42f0c3",
    "cat": "일반",
@@ -21,6 +136,36 @@
    "src": "전자신문",
    "date": "2026-12-27 17:00",
    "url": "https://www.etnews.com/20261224000007"
+  },
+  {
+   "id": "179cd8bed036",
+   "cat": "업무",
+   "tags": [],
+   "title": "새해 '패널 레벨 패키징(PLP)' 공정 시장 본격 개화…공급망 구축 잰걸음",
+   "desc": "반도체 칩을 웨이퍼 대신 사각 패널에서 패키징해 완성하는 '패널레벨패키징(PLP)' 공정이 새해 본격 확대될 것으로 전망된다. 글로벌 반도체 제조사들이 서둘러 PLP 공정에 뛰어든데다, 자체 인공지능(AI) 칩을 준…",
+   "src": "전자신문",
+   "date": "2026-12-27 17:00",
+   "url": "https://www.etnews.com/20261223000320"
+  },
+  {
+   "id": "4f12a69bd992",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성D, EL-QD 조직 연구소 산하로 재편…대형 디스플레이 드라이브",
+   "desc": "삼성디스플레이가 차세대 디스플레이 핵심 기술인 전계발광 퀀텀닷(EL-QD) 개발 조직을 기존 최고기술책임자(CTO) 직속에서 디스플레이 연구소 소속으로 재편했다. 개발을 책임지던 핵심 인력들의 퇴임과 맞물려 대형 디…",
+   "src": "전자신문",
+   "date": "2026-12-27 17:00",
+   "url": "https://www.etnews.com/20261223000319"
+  },
+  {
+   "id": "e5cd40a6ab58",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"애기 엄마? 아랫집이에요\"…층간소음 걱정하던 엄마 '눈물'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 17:00",
+   "url": "https://www.hankyung.com/article/2026122742017"
   },
   {
    "id": "32e8add67f08",
@@ -65,6 +210,26 @@
    "url": "https://www.hankyung.com/article/2026122741621"
   },
   {
+   "id": "72e38e28f325",
+   "cat": "사회",
+   "tags": [],
+   "title": "교복 입고 모인 중·고생…\"대법원장 탄핵 반대\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:56",
+   "url": "https://www.hankyung.com/article/2026122741661"
+  },
+  {
+   "id": "77ed55a9f153",
+   "cat": "사회",
+   "tags": [],
+   "title": "지방대가 키운 외국인 인재, 취업 땐 '인서울'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:56",
+   "url": "https://www.hankyung.com/article/2026122741691"
+  },
+  {
    "id": "999511001017",
    "cat": "경제",
    "tags": [],
@@ -83,6 +248,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-27 16:55",
    "url": "https://www.hankyung.com/article/2026122741671"
+  },
+  {
+   "id": "c4de7a4cdf35",
+   "cat": "사회",
+   "tags": [],
+   "title": "고교생 \"정치 위기, 사회참여로 바꿀 수 있어\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:55",
+   "url": "https://www.hankyung.com/article/2026122741701"
+  },
+  {
+   "id": "8a7b5d4d043d",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울대공원 리프트, 역사 속으로",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:55",
+   "url": "https://www.hankyung.com/article/2026122741711"
   },
   {
    "id": "82a4e63185b3",
@@ -115,6 +300,26 @@
    "url": "https://www.hankyung.com/article/2026122741421"
   },
   {
+   "id": "b4356e70a6e7",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 허강 삼일제약 명예회장 별세 外",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:46",
+   "url": "https://www.hankyung.com/article/2026122742051"
+  },
+  {
+   "id": "7a2355f89bd3",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 근로복지공단",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:46",
+   "url": "https://www.hankyung.com/article/2026122742041"
+  },
+  {
    "id": "8a59836328e8",
    "cat": "업무",
    "tags": [
@@ -125,6 +330,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 16:40",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OeG5YRW1fUGxUek5FRzZvcVpXa0VUUUJXeDM3dW9lcjFtWEs5eHhiamRpLWp0UlAxeGdMZWs5MUdJZE4wNDV2LXRrdDYtMUlUelZlS1R5OXhFUDdMWlpES0pLeTdXYTNxU0lDQnZCNHg?oc=5"
+  },
+  {
+   "id": "383832075718",
+   "cat": "사회",
+   "tags": [],
+   "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 구금 [종합]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 16:39",
+   "url": "https://www.hankyung.com/article/2026122741247"
   },
   {
    "id": "cf9c8fa668e5",
@@ -257,6 +472,16 @@
    "src": "전자신문",
    "date": "2026-12-27 16:00",
    "url": "https://www.etnews.com/20261223000187"
+  },
+  {
+   "id": "8d4b95ba6c6c",
+   "cat": "일반",
+   "tags": [],
+   "title": "지리·샤오펑·체리·창청까지…내년 중국차 한국 상륙 '2라운드'",
+   "desc": "새해 국내 자동차 시장에 중국 차의 '2라운드' 공세가 시작된다. 올해 BYD와 지커가 안착한 데 이어, 2027년에는 지리·샤오펑·체리·창청·립모터 등이 진입을 예고하고 있다. 진출 방식과 차종 전략 모두 한 단계…",
+   "src": "전자신문",
+   "date": "2026-12-27 16:00",
+   "url": "https://www.etnews.com/20261226000072"
   },
   {
    "id": "2f9282327d0d",
@@ -1037,6 +1262,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-27 11:00",
    "url": "https://www.hankyung.com/article/202612273665i"
+  },
+  {
+   "id": "b70fa9e098c1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "내년 1분기 수출 개선 흐름 계속…반도체·통신·선박 호조, 자동차·관세는 부담",
+   "desc": "우리나라 수출이 올해 사상 처음 연간 1조달러를 돌파한 가운데 내년 1분기에도 반도체·무선통신기기·선박 등 주력 품목이 수출 개선 흐름을 이끌 전망이다. 다만 15개 품목 중 9개 품목의 업황 악화가 예상되고 미국…",
+   "src": "전자신문",
+   "date": "2026-12-27 11:00",
+   "url": "https://www.etnews.com/20261227000001"
   },
   {
    "id": "5a1ad720e85a",
@@ -1833,7 +2070,7 @@
    "cat": "업무",
    "tags": [],
    "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
-   "desc": "SK하이닉스가 업계 최초 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다. 경쟁사보다 수개월 이상 빠른 것으로 차세대 인공지능(AI) 메모리 시장 주도권을 보다 견고히하려는 포석이다. SK하이닉스는 27일 HBM…",
+   "desc": "SK하이닉스가 업계 처음으로 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다. 경쟁사보다 수개월 이상 빠른 것으로 차세대 인공지능(AI) 메모리 시장 주도권을 보다 견고히 하려는 포석이다. SK하이닉스는 27일…",
    "src": "전자신문",
    "date": "2026-12-27 08:43",
    "url": "https://www.etnews.com/20261227000005"
@@ -43419,248 +43656,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-21 21:00",
    "url": "https://www.hankyung.com/article/202612212738g"
-  },
-  {
-   "id": "06ef77e7a628",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"시위 폭력 피하자\"…프랑스 대선 투표 일주일 당긴다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 20:53",
-   "url": "https://www.hankyung.com/article/2026122137997"
-  },
-  {
-   "id": "df7dd3243d39",
-   "cat": "IT",
-   "tags": [],
-   "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
-   "desc": "[지디넷코리아]업스테이지에서 외부 해킹 공격으로 개발자 포털 '콘솔' 이용자 약 1%의 개인정보가 유출되는 사고가 발생했다.21일 업스테이지에 따르면 회사는 지난 15일 신원 미상의 해커가 사내 운영용 사이트를 통해…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 20:45",
-   "url": "https://zdnet.co.kr/view/?no=20261221204251"
-  },
-  {
-   "id": "05d71aaf17ce",
-   "cat": "IT",
-   "tags": [],
-   "title": "오픈생활건강, 쇼핑몰 전면 개편…의료기기 넘어 산업용품까지",
-   "desc": "[지디넷코리아]의료기기 전문 쇼핑몰 오픈생활건강이 산업용품과 안전용품으로 판매 영역을 넓힌다. 기존 개인과 병원 중심에서 관공서, 학교, 건설현장, 식당 등으로 고객층을 확대한다는 전략이다.오픈생활건강은 온라인 쇼핑…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 20:35",
-   "url": "https://zdnet.co.kr/view/?no=20261221202800"
-  },
-  {
-   "id": "fe5632e91272",
-   "cat": "사회",
-   "tags": [],
-   "title": "음성 제약업체서 폐유기용제 300ℓ 누출…방제 작업 중",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 20:34",
-   "url": "https://www.hankyung.com/article/2026122138767"
-  },
-  {
-   "id": "5132fe1fefb9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 상원, 대중 AI 반도체 수출통제법 만장일치 통과 - AMEET MEDIA",
-   "desc": "미 상원, 대중 AI 반도체 수출통제법 만장일치 통과 AMEET MEDIA",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 20:29",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZM01XZVVjbUdqdnY0cWltbHZOMl92QzlHM3hKdkpmRHB1Tk0yT2w1clJBclNJcVhsZWdXZ0tkRU5ZMFpKX0V3eU1XbF9LazdFT09NYTZYcTJxZzg3Z1A4RkY5VDZaNHdyWjd3Z25qSmdqMVRyZ2hV?oc=5"
-  },
-  {
-   "id": "0adcee1b2695",
-   "cat": "국제",
-   "tags": [],
-   "title": "청소하던 미중년, 55세 퇴사 후 첫 생방송에 2만명 몰려",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 20:29",
-   "url": "https://www.hankyung.com/article/2026122138477"
-  },
-  {
-   "id": "3f73f64e21d0",
-   "cat": "국제",
-   "tags": [],
-   "title": "'별별 기네스'…해발 5895m 킬리만자로 정상서 스탠드업 코미디 공연",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 20:27",
-   "url": "https://www.hankyung.com/article/2026122138547"
-  },
-  {
-   "id": "29056fe95eed",
-   "cat": "IT",
-   "tags": [],
-   "title": "놀이공원 안 부럽네...바운스 유니버스 부산, 방문객 10만명 돌파",
-   "desc": "[지디넷코리아]부산 기장군 오시리아 관광단지에 들어선 대형 실내 테마파크 '바운스 유니버스 부산'이 개장 5개월여 만에 누적 방문객 10만명을 넘어섰다. 날씨에 관계없이 놀이시설을 이용할 수 있다는 점에서 가족 단위…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 20:26",
-   "url": "https://zdnet.co.kr/view/?no=20261221202300"
-  },
-  {
-   "id": "7d5a9bd2b1a6",
-   "cat": "IT",
-   "tags": [],
-   "title": "강남언니, 강남 이어 명동에 외국인 전용 뷰티센터 '언니가이드' 개소",
-   "desc": "[지디넷코리아]미용의료 플랫폼 강남언니가 외국인 관광객이 몰리는 서울 명동에 오프라인 거점을 마련했다. 강남에 이어 명동까지 서비스 접점을 확대해 한국을 찾는 외국인의 미용의료 수요를 흡수한다는 전략이다.강남언니 운…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 20:20",
-   "url": "https://zdnet.co.kr/view/?no=20261221201913"
-  },
-  {
-   "id": "d88e19c537dd",
-   "cat": "IT",
-   "tags": [],
-   "title": "SISA, IDC 마켓스케이프 2026 아시아태평양(일본 및 중국 제외) 관리형 보안 서비스 부문 메이저 플레이어로 선정",
-   "desc": "[지디넷코리아] 벵갈루루, 인도, 2026년 12월 21일 /PRNewswire/ -- 결제 생태계를 위한 사이버 보안 분야의 글로벌 선도 기업 SISA가 2026 IDC 마켓스케이프 아시아태평양(일본 및 중국 제외…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-21 20:10",
-   "url": "https://zdnet.co.kr/view/?no=20261221201004"
-  },
-  {
-   "id": "996158481925",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 잔디광장 줄지어 선 중앙대생…정족수 2384명 모여야...",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 20:10",
-   "url": "https://www.hankyung.com/article/202612213842i"
-  },
-  {
-   "id": "2ccb9c9b6c9c",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 20:00",
-   "url": "https://www.hankyung.com/article/202612213624i"
-  },
-  {
-   "id": "a81959ce3015",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 상원, 첨단 AI칩 수출통제 법안 가결… 발효시 韓도 영향권 - 세계일보",
-   "desc": "美 상원, 첨단 AI칩 수출통제 법안 가결… 발효시 韓도 영향권 세계일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 20:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ySWVFQXZ3RVczOFdSb2FGYk1xMFpPSnVuRTlYMlAxNk5lajVQVU5VbXVoSHpGbzdBdy1ub2tZbktIS2Z2c085bWJfNVdkS3VPWWZlWXFhYzBxMDlkakwtSVQyTUxKeWE3VHZ3?oc=5"
-  },
-  {
-   "id": "53cabea1cdb2",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 상원, 첨단 AI칩 수출통제 법안 가결… 발효시 韓도 영향권 - 세계일보",
-   "desc": "美 상원, 첨단 AI칩 수출통제 법안 가결… 발효시 韓도 영향권 세계일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 20:00",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YblBBNUpGcGxjSkxySHBIRjliWm1aellVSG5CeDhkNFJ4a1V6R2Z5ZWF5VUYzaFV2VmVUM3I2WWlHa3Y1M21kSFNXbDN5aWpUQUZrRQ?oc=5"
-  },
-  {
-   "id": "11a279d2d6a7",
-   "cat": "사회",
-   "tags": [],
-   "title": "1.3m 눈에 묻힌 설악산…64명 투입해 탐방로 27㎞ 뚫었다 [영상]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 19:46",
-   "url": "https://www.hankyung.com/article/2026122138147"
-  },
-  {
-   "id": "681eb9de288a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 의회, 대중 반도체 수출 규제 강화…한국도 영향 - OBS경인TV",
-   "desc": "미 의회, 대중 반도체 수출 규제 강화…한국도 영향 OBS경인TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 19:45",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Rc0xod3pHbjJfbWF3TzFpekZXcnMxUmZpS1c4ajhodFpyVHdhalJCd1FxZ1l3S19fY0J2blU1aUxYLWJva3pBWTR0QjdGQnpkanI4ZTZyUUdNVWRXYXJPbjhYMW9JbTk1V3h2eXhn?oc=5"
-  },
-  {
-   "id": "94444f977503",
-   "cat": "국제",
-   "tags": [],
-   "title": "헐값에 팔릴 뻔한 14세기 명작…'예상가 13억원' 경매 나온다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 19:42",
-   "url": "https://www.hankyung.com/article/2026122138077"
-  },
-  {
-   "id": "1666cf59977a",
-   "cat": "경제",
-   "tags": [],
-   "title": "우리은행, AI 에이전트 250여개 도입한다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 19:35",
-   "url": "https://www.hankyung.com/article/2026122138131"
-  },
-  {
-   "id": "05ddea2a132e",
-   "cat": "경제",
-   "tags": [],
-   "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 19:24",
-   "url": "https://www.hankyung.com/article/202612213804i"
-  },
-  {
-   "id": "71b6b8afe696",
-   "cat": "IT",
-   "tags": [],
-   "title": "아리바이오, 中 푸싱제약과 경구용 치매약 AR1001 글로벌 판권 본계약",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-21 19:23",
-   "url": "https://www.hankyung.com/article/202612213809i"
-  },
-  {
-   "id": "489ef4e7aa91",
-   "cat": "업무",
-   "tags": [],
-   "title": "앤앤에스피, IT·OT 통합 보안 플랫폼 '앤넷' 공급 확대",
-   "desc": "앤앤에스피가 정보기술(IT)과 운영기술(OT)의 보안을 통합 관리하는 플랫폼 '앤넷'을 글로벌 제조사와 에너지 관련 기관에 공급했다고 21일 밝혔다 .앤넷은 기업의 IT 인프라부터 현장의 OT 설비까지 보안 상태를…",
-   "src": "디일렉",
-   "date": "2026-12-21 19:17",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67168"
-  },
-  {
-   "id": "ef6c6841bbb8",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)육일씨엔에쓰 - [기재정정]최대주주변경을수반하는주식양수도계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 19:15",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221900868"
-  },
-  {
-   "id": "cf9bf3078743",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)비트맥스 - 주요사항보고서(자기전환사채만기전취득결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 19:11",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000400"
   }
  ]
 }
