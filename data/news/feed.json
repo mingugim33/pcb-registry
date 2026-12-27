@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 01:15",
+ "updated": "2026-12-28 01:30",
  "count": 4000,
  "items": [
   {
@@ -11,6 +11,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 00:47",
    "url": "https://www.hankyung.com/article/2026122844327"
+  },
+  {
+   "id": "57d64cf1d2af",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 가치주, 성장주 26%P 앞섰다…닷컴버블 이후 최대 격차 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 00:40",
+   "url": "https://www.hankyung.com/article/202612284433i"
   },
   {
    "id": "98bf25bad3ac",
@@ -399,7 +409,7 @@
    "id": "6848607d5df9",
    "cat": "경제",
    "tags": [],
-   "title": "일본 대신 한국으로 몰려오더니…10년 만에 뒤바뀐 운명",
+   "title": "'유커 귀환'에 뷰티·의료 특수…카드 소비액도 180% 늘었다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 17:36",
@@ -409,7 +419,7 @@
    "id": "4b2629de7406",
    "cat": "경제",
    "tags": [],
-   "title": "\"퇴근 후 양꼬치 먹으러가요\"…한국인, 상하이 가장 많이 찾았다",
+   "title": "\"퇴근 후 주말 원정쇼핑\"…한국인, 상하이 가장 많이 찾았다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 17:34",
@@ -511,7 +521,7 @@
    "tags": [
     "신생·주목"
    ],
-   "title": "이재용, 새해 첫 사장단 만찬…로봇·공조 등 신사업 논의할듯",
+   "title": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 17:29",
@@ -571,7 +581,7 @@
    "id": "760c275cf6bb",
    "cat": "경제",
    "tags": [],
-   "title": "12월·연간 수출입 발표…'수출 빅4' 달성 유력",
+   "title": "연간 수출입 발표…'수출 빅4' 달성 유력",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 17:24",
@@ -611,7 +621,7 @@
    "id": "5efbf60195f6",
    "cat": "IT",
    "tags": [],
-   "title": "삼성, HBM 공급 다각화…\"내년 시장 점유율 1위 될 것\"",
+   "title": "삼성, HBM 공급 다각화…\"내년 시장 점유율 선두\"",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-27 17:19",
@@ -833,7 +843,7 @@
    "id": "ef78d791f2de",
    "cat": "경제",
    "tags": [],
-   "title": "'HBM 속도전' 하이닉스, 삼성과 격차 벌린다",
+   "title": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 17:02",
@@ -933,7 +943,7 @@
    "id": "32e8add67f08",
    "cat": "경제",
    "tags": [],
-   "title": "'현대냐? 삼성이냐?'…세계 3위 일궈낸 정주영의 결단",
+   "title": "'현대냐? 삼성이냐?'…파산 직전 기업을 둘러싼 인수 전쟁",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 16:58",
@@ -943,7 +953,7 @@
    "id": "cd1a6371fbfe",
    "cat": "경제",
    "tags": [],
-   "title": "'부채 비율 트라우마'…韓기업 DNA 바꾸다",
+   "title": "'부채비율 트라우마'…韓기업 DNA 바꾸다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 16:57",
@@ -1060,6 +1070,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-27 16:52",
    "url": "https://www.hankyung.com/article/2026122741421"
+  },
+  {
+   "id": "8193b38411c0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "캐나다·중국 관세 장벽 완화… 지리자동차 로터스 EV 이 달 첫 상륙 - 다나와 자동차",
+   "desc": "캐나다·중국 관세 장벽 완화… 지리자동차 로터스 EV 이 달 첫 상륙 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 16:49",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzSXlHclNLeUZyS2k0eU1wd0U1R1JVYl9qTnloeWUzeEV5dmhtYVktRnJxQUVSWUhTQV9oOEZYVmY1WTZQaDBrUWlObUliVmpOSkdCZGZ5WVJsdlRxcGc?oc=5"
   },
   {
    "id": "b4356e70a6e7",
@@ -1274,6 +1296,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 15:29",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZlFDZ2Zwc1ZrUERXUnFhTm1KYzZvZy1EWWI2VXE2bHptZzhZeGEzUzc1RmJ4c2hFRUY0ZTBudGJ0QkFWamZRVzJQaFlXNXlEcExJYU9QVVBKUTRoX0pCOTI2ZUMyRXJfQ0xLc3ZCaEdhbXdTY25JcU41MFlNNmt3eUlR?oc=5"
+  },
+  {
+   "id": "f95e5f79eaa0",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 관세 통하나... 혼다, 美 판매차 최대 90% 현지 생산 전환 추진 - 다나와 자동차",
+   "desc": "트럼프 관세 통하나... 혼다, 美 판매차 최대 90% 현지 생산 전환 추진 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 15:24",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JbEJzSFktaDk1Rl85RUNabGRWampNYTA5Vy1CdUh6c2k5Qmdxc2RoV1hIa1VZYUVfb1Noby10MEpBM2xRX0wwQklyMWY?oc=5"
   },
   {
    "id": "8b50e5ed5456",
@@ -43576,38 +43610,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 06:30",
    "url": "https://www.hankyung.com/article/2026120995596"
-  },
-  {
-   "id": "7b527f69ee23",
-   "cat": "증권",
-   "tags": [],
-   "title": "삼성전자 이익 70% 줄어야 이 주가라니…증권가 내놓은 계산 [분석+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-22 06:30",
-   "url": "https://www.hankyung.com/article/2026122133956"
-  },
-  {
-   "id": "edf7c9d52665",
-   "cat": "증권",
-   "tags": [],
-   "title": "20년 중 17번 코스피 이겼다…코스닥 '28일' 주목하는 이유 [분석+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-22 06:30",
-   "url": "https://www.hankyung.com/article/2026122132326"
-  },
-  {
-   "id": "079efc13c8b4",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"엔비디아는 총기상\" 영업총괄 충격 발언…中 수출통제 '방조'했나 - 머니투데이",
-   "desc": "\"엔비디아는 총기상\" 영업총괄 충격 발언…中 수출통제 '방조'했나 머니투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 06:29",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOOHRVTUJZQThoc3g4RnRUVE8tSUhLM04yNzJ6UmZaVmNnLWI2TU9HclNtWUNtb2MtTnBPblhqdnpJNDFhS3lvN185QWhMaUpkeDVDUnNjcW5JT0l1dGVDT1ZvZWZPQmw00gFuQVVfeXFMT3FjeUhPa3ZPREZRcGNrRVdidEpqYm5yZTFSbWQyNVM4NXpydGlLMlFPd05GN25ZQkg4eFcxeWY5ZFhzeVdIXzdTaU8tN0gwMEQxdk5zUUxvR0E4OUVtQ3BBb2ZhXzBIMXgwbFUzZGc?oc=5"
   }
  ]
 }
