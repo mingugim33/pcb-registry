@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-27 22:15",
+ "updated": "2026-12-27 22:30",
  "count": 4000,
  "items": [
+  {
+   "id": "8a1b6fc6d391",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성전자, 협력사 해킹으로 개인정보 1600건 이상 유출",
+   "desc": "[지디넷코리아]삼성전자에서 반도체 사업을 담당하는 디바이스솔루션(DS)부문이 외부 협력사 해킹으로 개인정보가 1600건 이상 유출됐다.27일 김형연 조국혁신당 의원실이 개인정보보호위원회에서 제출받은 자료에 따르면 개…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 22:04",
+   "url": "https://zdnet.co.kr/view/?no=20261227220133"
+  },
+  {
+   "id": "44a41da768ae",
+   "cat": "업무",
+   "tags": [],
+   "title": "Samsung Display to unveil the first 1,100Hz OLED monitor panel at CES 2027, as well as a 5K QD-OLED",
+   "desc": "Samsung Display announced that it will unveil several new QD-OLED monitor panels at CES 2027, led by a 27-inch panel tha…",
+   "src": "OLED-Info",
+   "date": "2026-12-27 21:16",
+   "url": "https://www.oled-info.com/samsung-display-unveil-first-1100hz-oled-monitor-panel-ces-2027-well-5k-qd-oled"
+  },
   {
    "id": "bfd2459ff031",
    "cat": "IT",
@@ -16,7 +36,7 @@
    "id": "0eeeab3b9c58",
    "cat": "경제",
    "tags": [],
-   "title": "5m 넘는 거구 앞뒤로 움직이더니…1억대 벤츠의 주차 실력 [신차털기]",
+   "title": "운전하다 \"안녕 벤츠\" 불렀더니…1억대 SUV에 생긴 변화 [신차털기]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 21:00",
@@ -43584,26 +43604,6 @@
    "src": "전자신문",
    "date": "2026-12-22 06:00",
    "url": "https://www.etnews.com/20261221000330"
-  },
-  {
-   "id": "c9a97e8f469a",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"월 100만원 줄게\"…'골프 와이프' 제안한 남자의 최후 [판결문 속의 세상]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 06:00",
-   "url": "https://www.hankyung.com/article/202612188522i"
-  },
-  {
-   "id": "585c87af5076",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"새벽배송 포기 못해\" 쿠팡 고집했는데…네이버의 반격",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-22 06:00",
-   "url": "https://www.hankyung.com/article/202612212290g"
   }
  ]
 }
