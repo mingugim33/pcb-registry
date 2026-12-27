@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-27 12:45",
+ "updated": "2026-12-27 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "ed3d28cdd3f4",
+   "cat": "IT",
+   "tags": [],
+   "title": "일 정부, 들끓는 해킹에 '사이버보안 긴급대책' 발표",
+   "desc": "[지디넷코리아]일본 정부가 해킹 피해 신고를 기다리지 않고 피해가 우려되는 조직에 먼저 연락하는 사이버보안 긴급대책을 가동한다. 인공지능(AI)을 활용한 모의 해킹으로 약점을 앞서 찾고 지원이 시급한 피해 조직에는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 12:55",
+   "url": "https://zdnet.co.kr/view/?no=20261227111518"
+  },
   {
    "id": "03eeafff97e4",
    "cat": "업무",
@@ -11,6 +21,16 @@
    "src": "디일렉",
    "date": "2026-12-27 12:44",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67410"
+  },
+  {
+   "id": "72cc1ebcbe67",
+   "cat": "IT",
+   "tags": [],
+   "title": "[고삼석 칼럼] CES 2027을 통해 보는 글로벌 엔터테크 산업 트렌드",
+   "desc": "[지디넷코리아]AI 음악 프로젝트 머무르의 ‘꿈꾸던 어른이 되었나요?’란 곡이 국내 주요 음원 차트에 이어 SBS ‘인기가요’에서 아이돌 그룹을 제치고 1위를 차지하여 화제가 됐다. 생성형 AI를 활용해 제작한 노래…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 12:44",
+   "url": "https://zdnet.co.kr/view/?no=20261227123721"
   },
   {
    "id": "bcb53b022e42",
@@ -23,6 +43,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 12:26",
    "url": "https://zdnet.co.kr/view/?no=20261227120019"
+  },
+  {
+   "id": "b6d070fa1dc9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 - 지디넷코리아",
+   "desc": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각 지디넷코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 12:26",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBseEdzUm9oU3lWTmdTdXpTRF9iYVpzVGVwemxZY2F0VGp1U3lYY0tNQm1jOGRmQUdiYUhUSENYTWlld0dXRGdSQzFaTkpzd21kcWg5Z2RR?oc=5"
   },
   {
    "id": "3ac6137661d2",
@@ -63,6 +95,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 12:10",
    "url": "https://zdnet.co.kr/view/?no=20261227120954"
+  },
+  {
+   "id": "d02a6c6d3458",
+   "cat": "일반",
+   "tags": [],
+   "title": "레디로버스트머신, 굴착기 붐·스윙 에너지 회수 기술로 '최대 31.5%' 연료 절감 달성",
+   "desc": "중장비 에너지 솔루션 전문기업 레디로버스트머신(대표 정태랑)이 굴착기 붐과 스윙(선회) 복합 동작에서 버려지는 유압 에너지를 회수, 저장해 재사용하는 차세대 연료 절감 시스템 'READi X30'으로 최대 31.5%…",
+   "src": "전자신문",
+   "date": "2026-12-27 12:10",
+   "url": "https://www.etnews.com/20261224000043"
   },
   {
    "id": "1472504e8386",
@@ -113,6 +155,36 @@
    "src": "한국경제 사회",
    "date": "2026-12-27 12:00",
    "url": "https://www.hankyung.com/article/202612252274i"
+  },
+  {
+   "id": "29fc3870868f",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"우유 말고 누룽지 라떼 주세요\" K열풍에 카페 점령한 '할매니얼'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 12:00",
+   "url": "https://www.hankyung.com/article/202612273736i"
+  },
+  {
+   "id": "e634acc36a51",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"MZ 간식인 줄 알았는데\"…무가당 요거트에 지갑 활짝 연 5060 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 12:00",
+   "url": "https://www.hankyung.com/article/202612262930i"
+  },
+  {
+   "id": "ab643d439eb0",
+   "cat": "경제",
+   "tags": [],
+   "title": "커피는 카페에서만?…빵집·편의점의 '맛있는 반전' [박상경의 영수증 리뷰]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 12:00",
+   "url": "https://www.hankyung.com/article/202612240178g"
   },
   {
    "id": "3891564c91c6",
@@ -5431,6 +5503,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 14:27",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sMWQ1VldQTVAwcGFOS0NLT0JveEE0ZlBwSk1UQXdleVZPbjRxaDYtc2psNEhMRzlYWmpjbjB3Rk55NEJBRFE?oc=5"
+  },
+  {
+   "id": "775fe9b3734f",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" - 시사일보",
+   "desc": "\"미중 무역휴전 연장, 협상 결렬될 뻔…中 '장기 갱신' 요구\" 시사일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 14:24",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvSGJIWktWblc3aW94SEFNMWtrcnNMRmhhc24tWjlzWm13cHNlMUZqeU5BVmhHVkJBeFlDVHgzaV9lRGk1d3FzRVNhNXdJY3BRQmlLNUdGRTJqQQ?oc=5"
   },
   {
    "id": "ee5be9c90ed6",
@@ -43595,90 +43677,6 @@
    "src": "DART 공시",
    "date": "2026-12-21 17:58",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000387"
-  },
-  {
-   "id": "67c395346c18",
-   "cat": "경제",
-   "tags": [
-    "신소재"
-   ],
-   "title": "LS전선, 美 희토류 영구자석 공장 내년 착공",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:58",
-   "url": "https://www.hankyung.com/article/2026122136831"
-  },
-  {
-   "id": "1422965f0c2d",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성디스플레이 OLED '퀀텀 크로마' 검증 통과",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:58",
-   "url": "https://www.hankyung.com/article/2026122136821"
-  },
-  {
-   "id": "361d955f7992",
-   "cat": "증권",
-   "tags": [],
-   "title": "국내 상장사 영구채 발행액 40% 늘어",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-21 17:58",
-   "url": "https://www.hankyung.com/article/2026122136881"
-  },
-  {
-   "id": "ac32cb826749",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)PS일렉트로닉스 - 주요사항보고서(자본으로인정되는채무증권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:57",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000386"
-  },
-  {
-   "id": "1057ac3f8cfa",
-   "cat": "국제",
-   "tags": [],
-   "title": "美 고금리 충격파…제록스도 자금난에 '휘청'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 17:57",
-   "url": "https://www.hankyung.com/article/2026122136331"
-  },
-  {
-   "id": "856fb8d64d3f",
-   "cat": "국제",
-   "tags": [],
-   "title": "'듄3' 시사회 취소한 중국…\"달라이 라마 의상서 영감\" 문제 됐나",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 17:57",
-   "url": "https://www.hankyung.com/article/2026122137107"
-  },
-  {
-   "id": "04fc9f93436b",
-   "cat": "국제",
-   "tags": [],
-   "title": "美 의회 65년 관행 깨졌다…국방수권법 연내 처리 불발",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 17:57",
-   "url": "https://www.hankyung.com/article/2026122136341"
-  },
-  {
-   "id": "539c79208901",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] \"한은 이전 반대\" \"정년 연장\" \"曺 탄핵 규탄\"…시위로 뜨거워진 겨울",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 17:57",
-   "url": "https://www.hankyung.com/article/2026122136611"
   }
  ]
 }
