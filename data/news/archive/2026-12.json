@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 17347,
+ "count": 17349,
  "items": [
+  {
+   "id": "bd1d52d84cc4",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼전닉스 취업 보장돼도 안 간다…연고대 반도체학과 줄이탈한 이유",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-27 20:57",
+   "url": "https://www.hankyung.com/article/2026122743647"
+  },
   {
    "id": "bb717c75912e",
    "cat": "IT",
@@ -3324,6 +3334,19 @@
    "src": "ZDNet Korea",
    "date": "2026-12-26 21:38",
    "url": "https://zdnet.co.kr/view/?no=20261226213825"
+  },
+  {
+   "id": "3d6c0f6d6f19",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "트럼프, 중국에 대한 AI 칩 수출 제한 법안 서명 예고…베이징 '단호한 보복' 경고, 희토류 수출 규제 검토 소식 - VOCO News",
+   "desc": "트럼프, 중국에 대한 AI 칩 수출 제한 법안 서명 예고…베이징 '단호한 보복' 경고, 희토류 수출 규제 검토 소식 VOCO News",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-26 21:15",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yYlpnSlV0cXJGblRLa2hXaUx6WjNYTnlGYXdmT2UweXI0eF9MZXk4bGxNMlBrV3hxRkxZNC1wT01icUdBMmdIS3VRRXU4RWtMY0l1TXNtWEZZc2NnY01tRjFSRVVnNkhPNzhtUFROX0R3djVBUmFaeGdQaw?oc=5"
   },
   {
    "id": "db2671c84722",
