@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 19:00",
+ "updated": "2026-12-27 19:15",
  "count": 4000,
  "items": [
   {
@@ -11,6 +11,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 18:41",
    "url": "https://zdnet.co.kr/view/?no=20261227184147"
+  },
+  {
+   "id": "968265312a33",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"세차장 갈 때 걸어가라\"던 모두의AI…황당 오류 손본다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-27 18:20",
+   "url": "https://www.hankyung.com/article/2026122742747"
   },
   {
    "id": "a63847231c21",
@@ -293,7 +303,7 @@
    "id": "b462ef4f4513",
    "cat": "IT",
    "tags": [],
-   "title": "미국도 일본도 앞지른 암 성적표…한국은 어떻게 해냈나",
+   "title": "미국도 일본도 앞지른 '암 성적표'…한국은 어떻게 해냈나",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-27 17:26",
@@ -43616,18 +43626,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 01:24",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xcGRncExfY3FucGJVS0R4aUM5LXRCNTkta0JpVmlzRzRXZHRJUGc4UDltSWRKZnN3NDNfdk1XMGFNY29nd3Azb0IteFZZQmhnbHI4bkZXcjBvZTNoenZQNVZJaWlBaG53M1d4eVpfQXJKUjQ2YnZKZg?oc=5"
-  },
-  {
-   "id": "ec0aa814bf28",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 하원, 포괄적인 반도체 수출 통제 법안 표결 예정 - TradingView",
-   "desc": "미국 하원, 포괄적인 반도체 수출 통제 법안 표결 예정 TradingView",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 01:24",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obFhOVXJQbmJfRTZmQmJwYVdXSjliTG5wazJJV2owbkN0MHF1LU5BRWtPak1LSWtDTWlBaElLTEdJSUZpY0V2Tkl0WE8yOXowZGJXdHdkMWplUEpIVTdiSm9EMTdrWFJId216R0ZDZ2JSa2pPd05F?oc=5"
   }
  ]
 }
