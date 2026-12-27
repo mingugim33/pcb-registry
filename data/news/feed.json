@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-27 09:30",
+ "updated": "2026-12-27 09:38",
  "count": 4000,
  "items": [
+  {
+   "id": "6768d3a91a88",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 - 지디넷코리아",
+   "desc": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 지디넷코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 09:31",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wbnBNU0pMQjdGQzRJMDBOZ3ZFSHMyS1o2ZGswWlNoUloxd1RrUTFROGljNUFodUJmLVNCeDBJOHBLMDlITU9iVDB6eUowOWNobUhBTWpB?oc=5"
+  },
+  {
+   "id": "6e98988c691f",
+   "cat": "일반",
+   "tags": [],
+   "title": "전남광주시, 첨단기업 유치 '세제 날개' 달았다…최대 7년 감면",
+   "desc": "전남광주통합특별시는 내년부터 투자진흥지구와 문화산업진흥지구에서 창업하거나 사업장을 새로 설치하는 기업에 최대 7년간 소득세와 법인세 감면 혜택을 제공한다고 27일 밝혔다. 시는 내년 개정세법의 핵심은 특구 내 창업기…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:30",
+   "url": "https://www.etnews.com/20261222000533"
+  },
   {
    "id": "e185ac6b8fb3",
    "cat": "IT",
@@ -58,8 +80,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "美 우주 수출통제 개편, 내년 6월 시행…한국·일본은 허가 면제서 빠져 - www.sisaworld.kr",
-   "desc": "美 우주 수출통제 개편, 내년 6월 시행…한국·일본은 허가 면제서 빠져 www.sisaworld.kr",
+   "title": "美 우주 수출통제 개편, 내년 6월 시행…한국·일본은 허가 면제서 빠져 - https://www.sisaworld.kr/",
+   "desc": "美 우주 수출통제 개편, 내년 6월 시행…한국·일본은 허가 면제서 빠져 https://www.sisaworld.kr/",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 09:12",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VUDhUaDYySjNDQU14b2hRZ2dZamF3WHFBTXlIS2RfRDRpa05qaFI5ekRmejEyajI5ejVGd3JiSjdPTVFNTWhJelBZNFZ5bXU3WFgwbVJnMDd6VzljOHpuQUJ5QTZYeTRoc2c?oc=5"
@@ -209,6 +231,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261227084916"
   },
   {
+   "id": "a60d7f52763f",
+   "cat": "업무",
+   "tags": [],
+   "title": "내년 D램 매출 1조 달러 돌파 전망…HBM4E 조기 양산으로 삼성·SK 경쟁 본격화",
+   "desc": "내년 글로벌 D램 시장 매출이 사상 처음으로 1조달러를 넘어설 전망이다. 고대역폭메모리(HBM) 시장에서 엔비디아의 수요 비중이 절반 아래로 줄어들며 고객사가 다변화되는 가운데, SK하이닉스가 7세대 HBM4E 양산…",
+   "src": "전자신문",
+   "date": "2026-12-27 08:57",
+   "url": "https://www.etnews.com/20261227000007"
+  },
+  {
    "id": "31710d017849",
    "cat": "IT",
    "tags": [],
@@ -223,7 +255,7 @@
    "cat": "업무",
    "tags": [],
    "title": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입",
-   "desc": "SK하이닉스가 업계 최초 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다. 차세대 인공지능(AI) 메모리 시장을 선점하기 위한 포문을 연것으로, HBM 시장에서 SK하이닉스 주도권을 보다 견고히하려는 본격적인 행…",
+   "desc": "SK하이닉스가 업계 최초 7세대 고대역폭메모리 'HBM4E' 양산에 돌입했다. 경쟁사보다 수개월 이상 빠른 것으로 차세대 인공지능(AI) 메모리 시장 주도권을 보다 견고히하려는 포석이다. SK하이닉스는 27일 HBM…",
    "src": "전자신문",
    "date": "2026-12-27 08:43",
    "url": "https://www.etnews.com/20261227000005"
@@ -43681,42 +43713,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-21 17:33",
    "url": "https://www.hankyung.com/article/2026122136051"
-  },
-  {
-   "id": "7dd8b11d6c98",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美상원, '中 반도체 수출통제법' 만장일치 통과…中 \"조치 취할 것\"(종합) - 뉴시스",
-   "desc": "美상원, '中 반도체 수출통제법' 만장일치 통과…中 \"조치 취할 것\"(종합) 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:33",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ed1hxel9tVGZNUld0SlZWVU9Fb1JvMG1qZmhMQTBqZWkwTDBVbFEyMFM2OTNIS3c3UEdudnBWMEFfbmVuREs4ZzVRZXU1V1VsNEdBWTFWLUl5N2Z4XzJBRkxvY19JUmZCUXRpVWNEYUV6bEc4Wmg0TNIBeEFVX3lxTE9Ed1hxel9tVGZNUld0SlZWVU9Fb1JvMG1qZmhMQTBqZWkwTDBVbFEyMFM2OTNIS3c3UEdudnBWMEFfbmVuREs4ZzVRZXU1V1VsNEdBWTFWLUl5N2Z4XzJBRkxvY19JUmZCUXRpVWNEYUV6bEc4Wmg0TA?oc=5"
-  },
-  {
-   "id": "8db7fde55227",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)코오롱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:32",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800792"
-  },
-  {
-   "id": "610721e89fb4",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)까뮤이앤씨 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:32",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221800749"
   }
  ]
 }

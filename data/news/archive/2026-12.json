@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 17083,
+ "count": 17086,
  "items": [
+  {
+   "id": "6768d3a91a88",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 - 지디넷코리아",
+   "desc": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 지디넷코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 09:31",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wbnBNU0pMQjdGQzRJMDBOZ3ZFSHMyS1o2ZGswWlNoUloxd1RrUTFROGljNUFodUJmLVNCeDBJOHBLMDlITU9iVDB6eUowOWNobUhBTWpB?oc=5"
+  },
+  {
+   "id": "6e98988c691f",
+   "cat": "일반",
+   "tags": [],
+   "title": "전남광주시, 첨단기업 유치 '세제 날개' 달았다…최대 7년 감면",
+   "desc": "전남광주통합특별시는 내년부터 투자진흥지구와 문화산업진흥지구에서 창업하거나 사업장을 새로 설치하는 기업에 최대 7년간 소득세와 법인세 감면 혜택을 제공한다고 27일 밝혔다. 시는 내년 개정세법의 핵심은 특구 내 창업기…",
+   "src": "전자신문",
+   "date": "2026-12-27 09:30",
+   "url": "https://www.etnews.com/20261222000533"
+  },
   {
    "id": "e185ac6b8fb3",
    "cat": "IT",
@@ -207,6 +229,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 08:57",
    "url": "https://zdnet.co.kr/view/?no=20261227084916"
+  },
+  {
+   "id": "a60d7f52763f",
+   "cat": "업무",
+   "tags": [],
+   "title": "내년 D램 매출 1조 달러 돌파 전망…HBM4E 조기 양산으로 삼성·SK 경쟁 본격화",
+   "desc": "내년 글로벌 D램 시장 매출이 사상 처음으로 1조달러를 넘어설 전망이다. 고대역폭메모리(HBM) 시장에서 엔비디아의 수요 비중이 절반 아래로 줄어들며 고객사가 다변화되는 가운데, SK하이닉스가 7세대 HBM4E 양산…",
+   "src": "전자신문",
+   "date": "2026-12-27 08:57",
+   "url": "https://www.etnews.com/20261227000007"
   },
   {
    "id": "31710d017849",
