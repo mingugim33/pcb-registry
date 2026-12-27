@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-27 10:30",
+ "updated": "2026-12-27 10:45",
  "count": 4000,
  "items": [
+  {
+   "id": "ef26dcc2d29c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 中 반도체 수출통제법 서명 예고..국내 산업계 공급망 변수로 - 한국정경신문",
+   "desc": "트럼프, 中 반도체 수출통제법 서명 예고..국내 산업계 공급망 변수로 한국정경신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 10:39",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTGlsUHVXTTZQV1YxVk1HNVcySnhTdVZnV0RlN2NDUWtGNFpBV19QaUxEcG9Edk56dV9SbDJPbE1SZnBPSVNsUFNuRDdOckVmYVE?oc=5"
+  },
+  {
+   "id": "caa70b2deb39",
+   "cat": "경제",
+   "tags": [],
+   "title": "생닭 1000원인데…치킨은 왜 2만원 넘을까 [정희원의 한입물가]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 10:38",
+   "url": "https://www.hankyung.com/article/202612273620i"
+  },
+  {
+   "id": "1d4e2896e919",
+   "cat": "일반",
+   "tags": [],
+   "title": "저작권위·보호원 통합 '한국저작권원' 법안 발의…“보호 전문성 반영해야”",
+   "desc": "한국저작권위원회와 한국저작권보호원이 기관 통합을 추진 중인 가운데 문화체육관광위원회에서 두 기관을 합치는 내용의 저작권법 개정안이 발의됐다. 신설되는 '한국저작권원'은 저작권 등록과 교육·홍보, 감정, 침해 대응 업…",
+   "src": "전자신문",
+   "date": "2026-12-27 10:30",
+   "url": "https://www.etnews.com/20261223000441"
+  },
+  {
+   "id": "10f03cf67a1b",
+   "cat": "일반",
+   "tags": [],
+   "title": "5G 식별암호도 양자컴에 취약…이통사, 접속구간에 PQC 도입 검토",
+   "desc": "이동통신 민간표준화기구(3GPP)가 5G 가입자 식별정보를 보호하는 암호 기술에 양자내성암호(PQC)를 도입하는 규격을 마련하도록 권고했다. 현행 암호가 향후 양자컴퓨터 공격에 취약할 수 있다는 우려에서다. 5G 단…",
+   "src": "전자신문",
+   "date": "2026-12-27 10:30",
+   "url": "https://www.etnews.com/20261223000431"
+  },
+  {
+   "id": "5b2485fd7b6c",
+   "cat": "IT",
+   "tags": [],
+   "title": "오리온 협력사 포털 해킹…주민등록번호 등 개인정보 2440건 유출",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-27 10:30",
+   "url": "https://www.hankyung.com/article/2026122737087"
+  },
   {
    "id": "f2f2af1822a9",
    "cat": "IT",
@@ -13,6 +65,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261227091815"
   },
   {
+   "id": "ca3f772cd7e7",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"35년간 3000만명 탔다\"…서울대공원 리프트, 추억 속으로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 10:24",
+   "url": "https://www.hankyung.com/article/2026122736857"
+  },
+  {
    "id": "10f249dbb544",
    "cat": "IT",
    "tags": [],
@@ -21,6 +83,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 10:23",
    "url": "https://zdnet.co.kr/view/?no=20261227100015"
+  },
+  {
+   "id": "559c899e3df7",
+   "cat": "경제",
+   "tags": [],
+   "title": "'알바생 시점' 15분 영상에 열광…매출 급증한 '이 프랜차이즈'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 10:23",
+   "url": "https://www.hankyung.com/article/202612273696i"
   },
   {
    "id": "d64cd257f0a7",
@@ -43,6 +115,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261227102113"
   },
   {
+   "id": "3da3c8edf176",
+   "cat": "경제",
+   "tags": [],
+   "title": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 10:20",
+   "url": "https://www.hankyung.com/article/202612273664i"
+  },
+  {
+   "id": "f918e60792c1",
+   "cat": "경제",
+   "tags": [],
+   "title": "영하권 추위에 히터 매출 42% 뛰었다…난방가전 '불티'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 10:17",
+   "url": "https://www.hankyung.com/article/202612273701i"
+  },
+  {
    "id": "5516f1b235c0",
    "cat": "국제",
    "tags": [],
@@ -51,6 +143,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-27 10:13",
    "url": "https://www.hankyung.com/article/202612273692i"
+  },
+  {
+   "id": "ed2ffe37c0c8",
+   "cat": "경제",
+   "tags": [],
+   "title": "크리스마스에 쓰러진 외국인 살린 CU 점주…심폐소생술로 구조",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 10:11",
+   "url": "https://www.hankyung.com/article/202612273684i"
+  },
+  {
+   "id": "80584cc159fb",
+   "cat": "국제",
+   "tags": [],
+   "title": "'삐끼삐끼' 이주은, 열애설 난 농구선수 누구길래…크리스마스 목격담",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 10:11",
+   "url": "https://www.hankyung.com/article/2026122736627"
   },
   {
    "id": "2cf4b0c579e2",
@@ -63,6 +175,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 10:03",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83MW1FNDFXaDduekxnTDNmamUzaVVsZ1RLX2tCakw3ZndGY2tWS2dKa1FqdzBGeEdjalJCMk1TckNzanJZZHE4U0RyYUcxTUpDcm50dmp1d3R3ZFQ1SW02TmkxZDQ?oc=5"
+  },
+  {
+   "id": "72c33fbe155b",
+   "cat": "경제",
+   "tags": [],
+   "title": "오리온 협력사 포털 해킹…주민번호 등 개인정보 2440건 유출",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 10:02",
+   "url": "https://www.hankyung.com/article/202612273667i"
   },
   {
    "id": "ea21bc67464a",
@@ -83,6 +205,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261227095303"
+  },
+  {
+   "id": "39ea028e48e5",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"똑같은 귤인데 4000원 vs 4만3000원\"…가격 10배 차이의 비밀 [프라이스&]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 10:00",
+   "url": "https://www.hankyung.com/article/202612241595i"
   },
   {
    "id": "2a147104e5f7",
@@ -217,6 +349,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261227093454"
   },
   {
+   "id": "a3da4da9aa0e",
+   "cat": "경제",
+   "tags": [],
+   "title": "10년간 6000만원 모았는데 맞선 5번 퇴짜…中 남성들의 눈물 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 09:43",
+   "url": "https://www.hankyung.com/article/202612273638i"
+  },
+  {
    "id": "a57af9cf55f7",
    "cat": "업무",
    "tags": [],
@@ -225,6 +367,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 09:41",
    "url": "https://zdnet.co.kr/view/?no=20261224225112"
+  },
+  {
+   "id": "c72d12a84481",
+   "cat": "경제",
+   "tags": [],
+   "title": "한달새 비트코인 180만개 '대이동'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 09:40",
+   "url": "https://www.hankyung.com/article/202612241144i"
   },
   {
    "id": "6d39f2841a7a",
@@ -824,7 +976,7 @@
    "id": "43fccec3bce6",
    "cat": "경제",
    "tags": [],
-   "title": "직원 3명 무단결근에 문 닫은 사장님…\"5000만원 물어내\" [사장님 고충백서]",
+   "title": "낮엔 사장님, 밤엔 '자기야'…직원 3명에 \"5000만원 물어내\" 왜? [사장님 고충백서]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-27 07:00",
@@ -43543,164 +43695,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-21 17:47",
    "url": "https://www.hankyung.com/article/2026122137001"
-  },
-  {
-   "id": "e62892247645",
-   "cat": "경제",
-   "tags": [],
-   "title": "성탄절 카드 대신 날아든 청구서 폭탄…'K배터리' 줄도산 공포",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:46",
-   "url": "https://www.hankyung.com/article/2026122137011"
-  },
-  {
-   "id": "eda6add65b78",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)엑시온그룹 - [첨부정정]주요사항보고서(자기전환사채매도결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:46",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000375"
-  },
-  {
-   "id": "27b32d74fea7",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"대구서 차 몰고 올라와요\"…'李 대통령 모교' 중앙대 가보니…[현장+]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 17:45",
-   "url": "https://www.hankyung.com/article/202612213126H"
-  },
-  {
-   "id": "2e4081c564e8",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 헌재 \"조희대 측 각하 요구, 재판관 회의서 논의될 수도\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 17:45",
-   "url": "https://www.hankyung.com/article/2026122137087"
-  },
-  {
-   "id": "6263e9378f50",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 상원, 대중 반도체 수출통제법 통과…K반도체 영향은 - 매일경제 마켓",
-   "desc": "미 상원, 대중 반도체 수출통제법 통과…K반도체 영향은 매일경제 마켓",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:45",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aUxoRExlWWc0M1R0ZVRyNWlXU0YxSnVmRTZvTzNkSndRdDd6NW5oOE83LWR3Q2R0RGk5a3E4eHJyY2xDOTlmOHRSYmMzMVhfb1E?oc=5"
-  },
-  {
-   "id": "e597774640fe",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 美상원 반도체 수출통제법 통과에 반발‥\"단호히 조치할 것\" - MBC 뉴스",
-   "desc": "中, 美상원 반도체 수출통제법 통과에 반발‥\"단호히 조치할 것\" MBC 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-21 17:45",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90SHFVM0t1OS1ydl9UWnRPNGszWkF1OE1ZRGxySTVySWdIZWoxUUNuaHhLY3FZMkNhalJKeDdONlkweDZ6VHk2cjJJTDIyQzQ4UW5FdXlWc0syT1hrOW1TY0ljcXJEVUlmUjhlVWczQWNCS3hLUFHSAXZBVV95cUxQX0xlVmFEV3VnTTlDcHFORm5xZUNGcUxYMjVCM0ZaRm5lcFAwbTYzRFpYRG15WnJMSGZjbFFMS2hoSXpDdFc2TDFONWZoZ3pacnd3Y0s2VksxckRXX0hRZVJ3c21nTnNpMVZMa1haQkZtcTlIcmN3?oc=5"
-  },
-  {
-   "id": "1cd338cecf39",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)엑시온그룹 - [기재정정]주요사항보고서(자기전환사채매도결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-21 17:44",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261221000364"
-  },
-  {
-   "id": "b19d45f1ca5e",
-   "cat": "경제",
-   "tags": [],
-   "title": "니프코코리아, 현대차와 개발한 차량용 액세서리로 신기술 인증",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:44",
-   "url": "https://www.hankyung.com/article/202612213689i"
-  },
-  {
-   "id": "6c1de25c6cc3",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 헌재 \"曺 탄핵 소추권남용 주장·효력정지 전반적 논의\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-21 17:43",
-   "url": "https://www.hankyung.com/article/2026122137057"
-  },
-  {
-   "id": "dd866986e16e",
-   "cat": "경제",
-   "tags": [],
-   "title": "숨만 쉬어도 하루에 115억 줄줄…'210조 빚더미' 한전 어쩌나",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:43",
-   "url": "https://www.hankyung.com/article/2026122136561"
-  },
-  {
-   "id": "0d117ec4a041",
-   "cat": "경제",
-   "tags": [],
-   "title": "정부, 한은 이익금 서민금융 지원요구 논란",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:43",
-   "url": "https://www.hankyung.com/article/2026122136581"
-  },
-  {
-   "id": "4d6b33481db9",
-   "cat": "경제",
-   "tags": [],
-   "title": "믿었던 비상금마저 초비상…'이 통장' 가진 직장인들 난리",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:43",
-   "url": "https://www.hankyung.com/article/2026122135761"
-  },
-  {
-   "id": "58ab58c896a1",
-   "cat": "업무",
-   "tags": [],
-   "title": "AI 반도체 특수…韓, 올해 경제성적표 세계 2위",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-21 17:43",
-   "url": "https://www.hankyung.com/article/2026122136591"
-  },
-  {
-   "id": "0b70aad4b4d3",
-   "cat": "경제",
-   "tags": [],
-   "title": "회사채 이어 CP 금리까지 치솟아",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:42",
-   "url": "https://www.hankyung.com/article/2026122135771"
-  },
-  {
-   "id": "141fd1dfa71a",
-   "cat": "경제",
-   "tags": [],
-   "title": "위기 때마다 살아난 '불사조'…이번에는",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-21 17:42",
-   "url": "https://www.hankyung.com/article/2026122136781"
   }
  ]
 }
