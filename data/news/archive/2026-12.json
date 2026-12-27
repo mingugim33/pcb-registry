@@ -1,7 +1,37 @@
 {
  "month": "2026-12",
- "count": 17296,
+ "count": 17327,
  "items": [
+  {
+   "id": "a63847231c21",
+   "cat": "IT",
+   "tags": [],
+   "title": "2174억 K-에듀파인 사업 협상 결렬…아이티센, 재협상 요청",
+   "desc": "[지디넷코리아]2174억원 규모의 K-에듀파인 고도화 사업 협상이 기술 요건 충족 여부를 둘러싼 이견으로 결렬됐다. 우선협상대상자인 아이티센엔텍 컨소시엄은 미충족 판정에 이의를 제기하고 재협상을 요청했다.27일 업계…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 18:01",
+   "url": "https://zdnet.co.kr/view/?no=20261227173436"
+  },
+  {
+   "id": "9202fe67b7df",
+   "cat": "경제",
+   "tags": [],
+   "title": "환란 후 환골탈태…1만달러 밑돌던 GNI '5만弗 클럽' 보인다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:43",
+   "url": "https://www.hankyung.com/article/2026122741631"
+  },
+  {
+   "id": "ad36f24aa2fd",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "'세계 2위' 안드레예바, 사발렌카 꺾고 '더 식스' 우승",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-27 17:42",
+   "url": "https://www.hankyung.com/article/202612274250i"
+  },
   {
    "id": "64fd9a20b21f",
    "cat": "업무",
@@ -16,6 +46,16 @@
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLWl83V2VFY3Bvc0JvS3RmSTU0NlR1bXJlZmV4RUlraElOaWQwOXZDaDl3M0MyRDBPMnppQ1A5bDFwVVlxUjFHRnNLMDVfREk?oc=5"
   },
   {
+   "id": "0984c8b88cf2",
+   "cat": "경제",
+   "tags": [],
+   "title": "강만수 \"외환위기는 숨겨진 축복…이젠 달러보다 리더십 필요\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:39",
+   "url": "https://www.hankyung.com/article/2026122741921"
+  },
+  {
    "id": "1a8b7a70e529",
    "cat": "증권",
    "tags": [
@@ -26,6 +66,46 @@
    "src": "한국경제 증권",
    "date": "2026-12-27 17:38",
    "url": "https://www.hankyung.com/article/202612274249i"
+  },
+  {
+   "id": "e579b07a38bc",
+   "cat": "경제",
+   "tags": [],
+   "title": "'30년 묶인' 상속세…\"집 한 채만 있어도 과세\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:37",
+   "url": "https://www.hankyung.com/article/2026122741221"
+  },
+  {
+   "id": "1b3dee01bcc9",
+   "cat": "경제",
+   "tags": [],
+   "title": "무협 \"내년 1분기도 수출 호조 이어질 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:36",
+   "url": "https://www.hankyung.com/article/2026122741211"
+  },
+  {
+   "id": "6848607d5df9",
+   "cat": "경제",
+   "tags": [],
+   "title": "일본 대신 한국으로 몰려오더니…10년 만에 뒤바뀐 운명",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:36",
+   "url": "https://www.hankyung.com/article/2026122740851"
+  },
+  {
+   "id": "4b2629de7406",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"퇴근 후 양꼬치 먹으러가요\"…한국인, 상하이 가장 많이 찾았다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:34",
+   "url": "https://www.hankyung.com/article/2026122740831"
   },
   {
    "id": "304a70063e2c",
@@ -88,6 +168,78 @@
    "url": "https://www.hankyung.com/article/2026122741551"
   },
   {
+   "id": "bbb2ba6a6f63",
+   "cat": "경제",
+   "tags": [],
+   "title": "중국산 공포 덮친 한국 '희소식'…中, 11년만에 결단 내렸다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:31",
+   "url": "https://www.hankyung.com/article/2026122740911"
+  },
+  {
+   "id": "66b0470e5859",
+   "cat": "경제",
+   "tags": [],
+   "title": "튀김 요리 로봇, 커피 주문 車…미리 본 '피지컬AI 시대'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:31",
+   "url": "https://www.hankyung.com/article/2026122740871"
+  },
+  {
+   "id": "4b4b72382fee",
+   "cat": "경제",
+   "tags": [],
+   "title": "대한항공, 통합 원년 국내외 브랜드 순위 상승",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:29",
+   "url": "https://www.hankyung.com/article/2026122740901"
+  },
+  {
+   "id": "406ab2b6d831",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:29",
+   "url": "https://www.hankyung.com/article/2026122740891"
+  },
+  {
+   "id": "8e96e544f958",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG, B2B 전용 AI홈 '씽큐 프로' 국내 출시",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:29",
+   "url": "https://www.hankyung.com/article/2026122740881"
+  },
+  {
+   "id": "7514d2980bb0",
+   "cat": "경제",
+   "tags": [],
+   "title": "KB금융, 생산적 금융에 올들어 총 25조원 공급",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:28",
+   "url": "https://www.hankyung.com/article/2026122740921"
+  },
+  {
+   "id": "5e8b19260fcc",
+   "cat": "경제",
+   "tags": [],
+   "title": "연말 보너스, 연금저축·IRP 넣고 '절세 막차' 타볼까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:28",
+   "url": "https://www.hankyung.com/article/2026122741271"
+  },
+  {
    "id": "b462ef4f4513",
    "cat": "IT",
    "tags": [],
@@ -96,6 +248,26 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-27 17:26",
    "url": "https://www.hankyung.com/article/2026122741791"
+  },
+  {
+   "id": "173e10ac599a",
+   "cat": "경제",
+   "tags": [],
+   "title": "금융소득 2000만원 초과땐 최고 45% 누진세 주의해야",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:24",
+   "url": "https://www.hankyung.com/article/2026122741251"
+  },
+  {
+   "id": "760c275cf6bb",
+   "cat": "경제",
+   "tags": [],
+   "title": "12월·연간 수출입 발표…'수출 빅4' 달성 유력",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:24",
+   "url": "https://www.hankyung.com/article/2026122741321"
   },
   {
    "id": "83fdc892b1fa",
@@ -178,6 +350,16 @@
    "url": "https://www.hankyung.com/article/2026122740971"
   },
   {
+   "id": "310c05667f19",
+   "cat": "경제",
+   "tags": [],
+   "title": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:17",
+   "url": "https://www.hankyung.com/article/2026122740981"
+  },
+  {
    "id": "a4661f09fc16",
    "cat": "IT",
    "tags": [],
@@ -186,6 +368,66 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-27 17:16",
    "url": "https://www.hankyung.com/article/2026122740951"
+  },
+  {
+   "id": "6d0eea077da5",
+   "cat": "경제",
+   "tags": [],
+   "title": "지역 소상공인 판로 뚫은 한국중소벤처유통원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:16",
+   "url": "https://www.hankyung.com/article/2026122740961"
+  },
+  {
+   "id": "cca7994a1659",
+   "cat": "경제",
+   "tags": [],
+   "title": "15억 못 갚아 하루아침에 부도…대한민국 위기의 서막이었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:15",
+   "url": "https://www.hankyung.com/article/2026122741611"
+  },
+  {
+   "id": "cf07dcd39ba5",
+   "cat": "경제",
+   "tags": [],
+   "title": "호떡·핫도그·군고구마…겨울 간식 가격 줄인상",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:14",
+   "url": "https://www.hankyung.com/article/2026122740731"
+  },
+  {
+   "id": "cff246cf12b3",
+   "cat": "경제",
+   "tags": [],
+   "title": "돌아온 꽃무늬 치마…고프코어 지고 클래식 뜬다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:14",
+   "url": "https://www.hankyung.com/article/2026122740741"
+  },
+  {
+   "id": "c6175ecef3ab",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"깃발 따라 관광하던 시대 끝\"…해외 패키지여행 공식 달라졌다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:14",
+   "url": "https://www.hankyung.com/article/2026122740721"
+  },
+  {
+   "id": "b6b4b8b885eb",
+   "cat": "경제",
+   "tags": [],
+   "title": "'9990원 피자' 새 성장 거점은 마트",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:14",
+   "url": "https://www.hankyung.com/article/2026122740751"
   },
   {
    "id": "6dc36883fd51",
@@ -258,6 +500,26 @@
    "url": "https://www.hankyung.com/article/2026122741331"
   },
   {
+   "id": "124ca4e69ff4",
+   "cat": "경제",
+   "tags": [],
+   "title": "그날 이후, 우리는 강해졌지만…위기는 다른 얼굴로 온다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:04",
+   "url": "https://www.hankyung.com/article/2026122741851"
+  },
+  {
+   "id": "ef78d791f2de",
+   "cat": "경제",
+   "tags": [],
+   "title": "'HBM 속도전' 하이닉스, 삼성과 격차 벌린다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:02",
+   "url": "https://www.hankyung.com/article/2026122741091"
+  },
+  {
    "id": "e7d94c1c5e0f",
    "cat": "사회",
    "tags": [],
@@ -266,6 +528,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-27 17:01",
    "url": "https://www.hankyung.com/article/2026122741467"
+  },
+  {
+   "id": "d7ddfb68b8a8",
+   "cat": "경제",
+   "tags": [],
+   "title": "SK하이닉스, HBM4E 8단 조기 양산",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:01",
+   "url": "https://www.hankyung.com/article/2026122741891"
   },
   {
    "id": "7badea42f0c3",
@@ -316,6 +588,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-27 17:00",
    "url": "https://www.hankyung.com/article/2026122742017"
+  },
+  {
+   "id": "ee6729270dca",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아 GPU 임대료 떨어져도…AI 기업 연산비 두 배 뛸 수 있다 [김주완의 글로벌머니 X파일]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 17:00",
+   "url": "https://www.hankyung.com/article/202612263302i"
+  },
+  {
+   "id": "06841974de21",
+   "cat": "경제",
+   "tags": [],
+   "title": "'드디어 1억 넘겼는데…' 고연봉 직장인 '화들짝' 놀란 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-27 16:59",
+   "url": "https://www.hankyung.com/article/2026122741201"
   },
   {
    "id": "32e8add67f08",
@@ -2518,6 +2810,18 @@
    "url": "https://www.hankyung.com/article/202612251936i"
   },
   {
+   "id": "046628989b6e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 반도체 수출통제 전운에 코스피 출렁…5,246선 마감 뒤 관망세 - Dosya Haber",
+   "desc": "미중 반도체 수출통제 전운에 코스피 출렁…5,246선 마감 뒤 관망세 Dosya Haber",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 06:18",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zLWhpZ01FZ2pvWGlzMkNZd2pCZmZJYWltU2VnTjloTnRzQ1BXRjZTU2dDdHJEU1BqWUlNR0RreFlibWFxYXFSUFNDVENYblBZQTBSWGxHVWtweU0xUXhENm43OTA4RHc0?oc=5"
+  },
+  {
    "id": "c1635fbff50f",
    "cat": "일반",
    "tags": [],
@@ -2560,6 +2864,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 05:00",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfQjdTdVM2SG9rbmktemw1bFBCZkJZNmZyVFdkY0lQUllwc3pvZ2kyejNnc0ttRFNQaEZmYWxSMXlLTklFUmZwc3pfYUcybERZUWpRNTBHYVc?oc=5"
+  },
+  {
+   "id": "169e7bc1cc61",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미 반도체 수출통제법 파장…중 '글로벌 공급망 대혼란' 경고 - Dosya Haber",
+   "desc": "미 반도체 수출통제법 파장…중 '글로벌 공급망 대혼란' 경고 Dosya Haber",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-27 04:34",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FOTVtZllTYXphc2xEa3VKR0FfTWJMeHh5SFhJbmtuSlhMUW5UNXEyaG51RzZDbEVSdE0tTHlmU0dBRjU2cWM1S21PaG11UXllOVBzOWFlQ2EzM1FKN0t5NWIwdFk?oc=5"
   },
   {
    "id": "f33c9b2e1a36",
