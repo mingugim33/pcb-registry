@@ -1,7 +1,57 @@
 {
  "month": "2026-12",
- "count": 17107,
+ "count": 17118,
  "items": [
+  {
+   "id": "f2f2af1822a9",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG전자 \"B2B AI홈 솔루션 글로벌 서비스 확대\"",
+   "desc": "[지디넷코리아]LG전자가 B2B용 인공지능(AI)홈 솔루션 'LG 씽큐 프로' 북미 시장 성과를 바탕으로 서비스를 국내와 유럽으로 확대할 계획이라고 27일 밝혔다.LG전자는 올해 3월 북미 시장에 출시한 씽큐 프로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 10:25",
+   "url": "https://zdnet.co.kr/view/?no=20261227091815"
+  },
+  {
+   "id": "10f249dbb544",
+   "cat": "IT",
+   "tags": [],
+   "title": "내 말에 무조건 동의하는 AI...건강 상담도 믿어도 될까",
+   "desc": "[지디넷코리아]인공지능(AI)이 검색을 대신해 건강 상담과 의료 정보 제공에 활용되고 있지만 사용자의 의견에 지나치게 동조하는 성향이 오히려 건강을 위협할 수 있다는 연구 결과가 나왔다. 처음에는 올바른 의료 정보를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 10:23",
+   "url": "https://zdnet.co.kr/view/?no=20261227100015"
+  },
+  {
+   "id": "d64cd257f0a7",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"가격 올려도 잘 팔린다\"…美 기업들의 인상 행렬에 Fed 비상",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 10:22",
+   "url": "https://www.hankyung.com/article/202612273706i"
+  },
+  {
+   "id": "2ec1af56d591",
+   "cat": "IT",
+   "tags": [],
+   "title": "정기선·이규호 등 80년대생 회장 8명…재계 세대교체 속도",
+   "desc": "[지디넷코리아]국내 주요 기업에서 1980년대생 오너 경영자들이 잇따라 회장직에 오르고 1990년대생까지 임원 대열에 합류하면서 재계 세대교체가 빨라지고 있다.기업분석 전문 한국CXO연구소는 1970년 이후 출생한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 10:21",
+   "url": "https://zdnet.co.kr/view/?no=20261227102113"
+  },
+  {
+   "id": "5516f1b235c0",
+   "cat": "국제",
+   "tags": [],
+   "title": "中, 내년 배터리·태양광 증설에 제동…K배터리 숨통 트이나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 10:13",
+   "url": "https://www.hankyung.com/article/202612273692i"
+  },
   {
    "id": "2cf4b0c579e2",
    "cat": "업무",
@@ -25,6 +75,16 @@
    "url": "https://www.etnews.com/20261223000136"
   },
   {
+   "id": "dee9e2dcc444",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성전자, 에어컨·보일러 합쳤다…올인원 히트펌프 국내 출시",
+   "desc": "[지디넷코리아]삼성전자가 여름철 냉방 과정에서 버려지는 열을 온수 생산에 활용하는 가정용 히트펌프를 국내에 출시한다.삼성전자는 실외기 한 대로 공기 냉방부터 바닥 난방, 급탕까지 제공하는 고효율 가정용 히트펌프 시스…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-27 10:00",
+   "url": "https://zdnet.co.kr/view/?no=20261227095303"
+  },
+  {
    "id": "2a147104e5f7",
    "cat": "일반",
    "tags": [],
@@ -35,6 +95,16 @@
    "url": "https://www.etnews.com/20261227000028"
   },
   {
+   "id": "6f1f1d30d1a5",
+   "cat": "국제",
+   "tags": [],
+   "title": "북한 해커, 美 챗GPT·제미나이로 무장…가상자산 5350억원 털었다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 09:56",
+   "url": "https://www.hankyung.com/article/202612273657i"
+  },
+  {
    "id": "bd856b43f60a",
    "cat": "일반",
    "tags": [],
@@ -43,6 +113,16 @@
    "src": "전자신문",
    "date": "2026-12-27 09:55",
    "url": "https://www.etnews.com/20261227000025"
+  },
+  {
+   "id": "f547f8a02199",
+   "cat": "국제",
+   "tags": [],
+   "title": "곳간 빈 중국…부자들 해외 재산까지 뒤져 세금 걷는다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 09:55",
+   "url": "https://www.hankyung.com/article/202612273644i"
   },
   {
    "id": "b8aec91948e7",
@@ -95,6 +175,16 @@
    "src": "전자신문",
    "date": "2026-12-27 09:50",
    "url": "https://www.etnews.com/20261227000022"
+  },
+  {
+   "id": "c821133bd6da",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"가슴 근육 만들려다 여자 됐다\"…35세 남성의 원정 성형 악몽",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 09:50",
+   "url": "https://www.hankyung.com/article/2026122736487"
   },
   {
    "id": "5b1fc4e94846",
@@ -221,6 +311,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-27 09:28",
    "url": "https://www.hankyung.com/article/2026122736227"
+  },
+  {
+   "id": "4c914c006f6c",
+   "cat": "국제",
+   "tags": [],
+   "title": "中, 이번엔 다이아몬드까지…95% 싼 가격에 명품업계 발칵",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-27 09:28",
+   "url": "https://www.hankyung.com/article/202612273621i"
   },
   {
    "id": "e23def2e0d76",
@@ -5549,6 +5649,18 @@
    "src": "전자신문",
    "date": "2026-12-25 10:34",
    "url": "https://www.etnews.com/20261225000025"
+  },
+  {
+   "id": "243700e711d1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 성탄절에도 관세 강조…\"수입 무연탄에 100%\" - 마켓인",
+   "desc": "트럼프, 성탄절에도 관세 강조…\"수입 무연탄에 100%\" 마켓인",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-25 10:34",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BRWdjZk8zd29tOG9KU0JYV1A3enpnZ01LQ3BBUE5hbWFMOUZvNmQ5eW1kazlWdWNwcjE4U3hFLUxOQ0FzajNYYXZSVHlZS2tNaE42TjdOOGpxNTAwS2w2RkVOd29hT1dCb0tLWkFZWUh6Wmc?oc=5"
   },
   {
    "id": "629505331a69",
