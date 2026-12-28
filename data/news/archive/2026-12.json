@@ -1,7 +1,83 @@
 {
  "month": "2026-12",
- "count": 17899,
+ "count": 17918,
  "items": [
+  {
+   "id": "c17bc65ef175",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)DMS - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900409"
+  },
+  {
+   "id": "b61496a2679f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑시콘 - [기재정정]주요사항보고서(타법인주식및출자증권양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000330"
+  },
+  {
+   "id": "b8c5dd7a97a5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아크릴 - 단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900346"
+  },
+  {
+   "id": "8328ff599a5b",
+   "cat": "IT",
+   "tags": [],
+   "title": "페르소나AI, 기술성평가 ‘A·A’ 획득…새해 코스닥 상장 추진",
+   "desc": "[지디넷코리아]엔터프라이즈 AI 에이전트 기업 페르소나에이아이(페르소나AI, 대표 유승재)가 코스닥 기술특례상장을 위한 기술성 평가에서 전문평가기관 두 곳 모두로부터 ‘A’ 등급을 받았다. 새해 코스닥시장에 상장할…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 15:21",
+   "url": "https://zdnet.co.kr/view/?no=20261228152137"
+  },
+  {
+   "id": "bfe693c544e0",
+   "cat": "사회",
+   "tags": [],
+   "title": "울산대·UNIST도 학생총회…조희대 탄핵소추 규탄안 상정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 15:21",
+   "url": "https://www.hankyung.com/article/2026122860057"
+  },
+  {
+   "id": "a8375a4df6a6",
+   "cat": "IT",
+   "tags": [],
+   "title": "현대 ‘더 뉴 싼타페’ 신차 견적 1위...KGM 렉스턴 PHEV 4위",
+   "desc": "[지디넷코리아]카랩이 지난 21~27일 자사 플랫폼에 접수된 신차 견적 신청 3700건을 분석한 결과, 현대 '더 뉴 싼타페'가 점유율 9.51%로 모델별 1위를 차지했다. 제조사별로는 현대·기아 2개 브랜드가 합산…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 15:16",
+   "url": "https://zdnet.co.kr/view/?no=20261228145258"
+  },
+  {
+   "id": "4641a3e64ed1",
+   "cat": "사회",
+   "tags": [],
+   "title": "옥외광고 규제 풀린 광화문·명동…전광판 16곳서 새해 카운트다운",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 15:13",
+   "url": "https://www.hankyung.com/article/202612285914i"
+  },
   {
    "id": "a30ec5b43fc4",
    "cat": "공시",
@@ -13,6 +89,48 @@
    "src": "DART 공시",
    "date": "2026-12-28 15:08",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000291"
+  },
+  {
+   "id": "0e581374c89b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도 - 연합뉴스",
+   "desc": "美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 15:08",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tWV8weTE3NHg5ckpzUE9OYk1reWlkTFBhUWR3NU04eHVXdm1jWDdaZ2dkMFotdU0wazZpMm9wOHpXYlRCbEMwWWNLRlFlcEVKdGM2Q0FFRndGSEXSAWBBVV95cUxOcUprOXB2d19XUTdfM3piN19aUy1nQ05hZnNkS2lqUlFkT2tyQnp5WEJMcHVYWWpoYjRHaEJ3Qkpkd0RZeHNhMDBCUnRSeHFfTnZXYmhOcFBPZ1NrSkFGQU8?oc=5"
+  },
+  {
+   "id": "d659f3b99ed2",
+   "cat": "IT",
+   "tags": [],
+   "title": "SAF 의무화 청사진 나왔지만…정유업계 숙원 '세액공제' 빠졌다",
+   "desc": "[지디넷코리아]정부가 지속가능항공유(SAF) 혼합의무화 속도를 조절하며 정유업계 부담을 덜어줬다. 다만 원료 확보와 생산비 부담을 해소할 추가 지원책은 미흡한 데다 업계 숙원인 생산세액공제도 이번 대책에서 빠졌다.산…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 15:03",
+   "url": "https://zdnet.co.kr/view/?no=20261228150328"
+  },
+  {
+   "id": "5e21eb5b03d5",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국인은 왜 당뇨·고혈압에 걸릴까…21만명 건강 빅데이터 개방",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 15:03",
+   "url": "https://www.hankyung.com/article/202612285983i"
+  },
+  {
+   "id": "19a03e4ae1c3",
+   "cat": "IT",
+   "tags": [],
+   "title": "에이프릴바이오, JP모간서 기술수출 탐색 나선다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 15:02",
+   "url": "https://www.hankyung.com/article/202612285976i"
   },
   {
    "id": "863376afffa3",
@@ -77,6 +195,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 15:00",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zVHNUUlVoa1pIb1JVeVZOemFLSk9YelhXbFZsQkFUaUVCV3MzcW54a0VXcml0YkdQZWZ0UUpJbHZ1YU9XeHM2dXRicTZCU1dvZjZIaWtRZ3A2OE95WHJiX0tJSmRPQWxjbzBKMC02X2JzOVk?oc=5"
+  },
+  {
+   "id": "2c754748e535",
+   "cat": "IT",
+   "tags": [],
+   "title": "강스템바이오텍, 글로벌 제약사 오가노이드 평가 연구 마쳐",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 14:59",
+   "url": "https://www.hankyung.com/article/202612285954i"
   },
   {
    "id": "7765061e3975",
@@ -185,6 +313,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228144403"
   },
   {
+   "id": "103309ea6f6a",
+   "cat": "IT",
+   "tags": [],
+   "title": "중국서 메르스 환자 1명 사망…새해 집중검역 대상 20곳",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 14:54",
+   "url": "https://www.hankyung.com/article/202612285936i"
+  },
+  {
    "id": "3c36eaba4fda",
    "cat": "IT",
    "tags": [],
@@ -257,6 +395,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228140417"
   },
   {
+   "id": "a208cef0ab99",
+   "cat": "IT",
+   "tags": [],
+   "title": "셀트리온, 혈액암 치료제 '트룩시마' 日 허가",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 14:50",
+   "url": "https://www.hankyung.com/article/202612285924i"
+  },
+  {
    "id": "9ccfe0dfd08d",
    "cat": "IT",
    "tags": [],
@@ -295,6 +443,28 @@
    "src": "한국경제 국제",
    "date": "2026-12-28 14:46",
    "url": "https://www.hankyung.com/article/202612285859i"
+  },
+  {
+   "id": "5612c732959c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘반도체 수출통제’ 못막은 트럼프…中 달래려 대만 문제 꺼냈나 - 에너지경제신문",
+   "desc": "‘반도체 수출통제’ 못막은 트럼프…中 달래려 대만 문제 꺼냈나 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 14:45",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NTjNBeHFRMUtIQ2JUYUFtQXpoOEN6SmJkaFB3U3l1bm1jbWJxYkV0enZtcjVqc2RSaTZ0a3czaGstRGlHYWZNZXIyZFJsS0p2eWR6ZVdBenRMUzA?oc=5"
+  },
+  {
+   "id": "975c9d2c413c",
+   "cat": "IT",
+   "tags": [],
+   "title": "차AI헬스케어, 日에 탈모 관리 제품 첫 공급",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 14:44",
+   "url": "https://www.hankyung.com/article/202612285890i"
   },
   {
    "id": "febb979ec9d6",
@@ -601,6 +771,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 14:20",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oalEwTVB6cHg0VjFlT2xHdThMeERMbUVaUkgzQWdRNDdNYVpNb242a0NrY3RZcUhsS0RwcnJKZUVSSzlxYWxIUUJPZ0lFMERwQl9HUmJGV1BlcW9Td1BYWnVzclRYYXQ5WGg1TExvNWFQaFnSAWZBVV95cUxQYnB6ZnpXaXBiVUhsX2xpMTZpUU9ySWdPUTd2VjROYm93bjcxT1ZXTUdKQUZhV2hmSEN5eFlaVi11WGUxMnZydXo0TENPWFlLNlFUVmQtNnhrTC1UdU9LLWhPLXRfZVE?oc=5"
+  },
+  {
+   "id": "fc04c5caebe6",
+   "cat": "IT",
+   "tags": [],
+   "title": "“아이엠바이오로직스, 내년이 기대된다 … 1.8조 기술이전 신약 임상 결과 주목”",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 14:20",
+   "url": "https://www.hankyung.com/article/202612285767i"
   },
   {
    "id": "6910ddf23a56",
@@ -941,6 +1121,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-28 13:54",
    "url": "https://www.hankyung.com/article/202612285673i"
+  },
+  {
+   "id": "daa103caa17d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 관세 환급길 넓어졌는데…수출 중소 절반은 신청도 안했다 - 매일경제",
+   "desc": "美 관세 환급길 넓어졌는데…수출 중소 절반은 신청도 안했다 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 13:52",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5kMjU5WEFtQm9LSVkxOG04OVFla29zVk1aRkczaF9IdHROT1dreWtsUS01ZWZuWXI3VGIzNFRmOVZTMmdHbXc?oc=5"
   },
   {
    "id": "a5125d2c3d64",
@@ -1994,6 +2186,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 11:26",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Cc0YwMTB6ekdZeVd1b3VlTi1uaFJZZ2Y0aFpZUi1sVlh6R1BBc2hkQnhmNWNIWlk4SlZBQ3JVaEc3LVBZTWFvdDgtMFpIQkd2RkQw0gFYQVVfeXFMTTNXSnFqRVV1MGRVcGlMYTJsdWlhVVkzdTFqTWRCTmd4ekNNSFo4bjg5VldTUkl1S3lkeVM5RHFNQS1uXy1pM1AtWHdiSWJjdGROcThUb0RZaw?oc=5"
+  },
+  {
+   "id": "1321e67bb3d6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중 반도체 수출통제법 1월 발효 '글로벌 무역전쟁 격화 한국도 불똥 우려' - 베이비타임즈",
+   "desc": "대중 반도체 수출통제법 1월 발효 '글로벌 무역전쟁 격화 한국도 불똥 우려' 베이비타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:26",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xUDJmM05sOTVfcHVMZ1Jpa0YwcnJxYTZOVlFkcEthZWVnTXczekltTTFJcTRqMFRKZ01YY05PbE95c3REUFpoRGdnOExrWGpYblRnOGFYcTRxTDJOOThlMmdPeGFQaGFqUEVaUTdR?oc=5"
   },
   {
    "id": "bc22e3f4e985",
