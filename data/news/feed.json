@@ -1,13 +1,37 @@
 {
- "updated": "2026-12-28 12:15",
+ "updated": "2026-12-28 12:30",
  "count": 4000,
  "items": [
+  {
+   "id": "a4b99fcaf5ea",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법 서명 않을 것\" - 연합뉴스 한민족센터",
+   "desc": "트럼프 \"대중 반도체 수출통제법 서명 않을 것\" 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 12:15",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SRnk3RmJtRTZWRmJqZVVYYk5IWHZzYUNORVBYWkh3WjVXN1NxQU45c3RNajk0d0c1WjZ5d3BDRVIycVh0emg3cnpHR3BXQ3RWMWNfa01qcmNtYk54VXZ6RmsyUHdRZ1NDYW1ZZm1RMjBnMU9O?oc=5"
+  },
+  {
+   "id": "94234f85eb4a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권 없이 법률 효력은 유지 - 미디어이슈",
+   "desc": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권 없이 법률 효력은 유지 미디어이슈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 12:13",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42dU1QdkFaSlNSX3JPdFByS0ZxajNqLXhPT29CTjlPUzBuYTJXajlwY3RKck5sNFpUcEVxd0F3U0FXSmFxcmlFag?oc=5"
+  },
   {
    "id": "7de524254582",
    "cat": "업무",
    "tags": [],
-   "title": "중국과는 휴전했는데…美, 반도체 수출 두고 쪼개진 이유 - 한국경제",
-   "desc": "중국과는 휴전했는데…美, 반도체 수출 두고 쪼개진 이유 한국경제",
+   "title": "중국에 반도체 팔아야 중국 막는다…트럼프의 복잡한 셈법 - 한국경제",
+   "desc": "중국에 반도체 팔아야 중국 막는다…트럼프의 복잡한 셈법 한국경제",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 12:07",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQ3ljZUowaXUyNy1idW9PbGNjNU1yY3h6eDdDN0d2MjdHeWI0T2JBTXcxV1RQZkhmTzhYSFEtdnMzaVRxZGQzUGRRUkpnblhJUUJ1M3Rzclk4QQ?oc=5"
@@ -33,6 +57,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 12:00",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDVWdKbWwwdWlIMjBjekx4Zk54S3dhNnc2VldkckRXMjhudDJLd0h2QW5tVVNlTlBYU1pJZHdraVZOLW5qUDl3aW9Ha2huLU1ad3ZlVTZtZEM?oc=5"
+  },
+  {
+   "id": "fd76a131ead6",
+   "cat": "IT",
+   "tags": [],
+   "title": "우주관련 발사대·시험시설·원격탐사 수출 전무",
+   "desc": "[지디넷코리아]지난해 우주항공 분야 매출액이 가장 큰 부분은 항공기 부품 제조였던 것으로 나타났다. 지난 2024년 대비 38.3% 증가했다. 증감률만으로는 발사체 제작 부문이 169.9%로 큰폭으로 늘었다. 이 분…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261228100008"
+  },
+  {
+   "id": "3bfd9bc6fb13",
+   "cat": "IT",
+   "tags": [],
+   "title": "‘액티브X 퇴출’ 앞장선 오정택 국립전파연구원 과장, 근정포장",
+   "desc": "[지디넷코리아]국립전파연구원은 오정택 정보운영과장이 제12회 대한민국 공무원상 근정포장을 수상했다고 밝혔다.오 과장은 법률 전문성을 바탕으로 정보통신기술(ICT) 분야의 규제를 개선하고 디지털 신산업의 성장 기반을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261228095855"
   },
   {
    "id": "d54188ff959a",
@@ -43550,48 +43594,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 11:09",
    "url": "https://zdnet.co.kr/view/?no=20261222110916"
-  },
-  {
-   "id": "03922d3e1810",
-   "cat": "IT",
-   "tags": [],
-   "title": "정부, AI 통제권 상실 우려에 대응…국가 AI 안전 인프라 확충",
-   "desc": "[지디넷코리아]정부가 프런티어 인공지능(AI) 발전에 따른 사이버 위협과 인간의 통제권 상실 우려에 대응해 국가 차원의 AI 안전관리 체계 구축에 속도를 낸다.법·제도와 기술, 전문조직, 기업 지원체계를 아우르는 A…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:09",
-   "url": "https://zdnet.co.kr/view/?no=20261222105905"
-  },
-  {
-   "id": "307fc047bb65",
-   "cat": "IT",
-   "tags": [],
-   "title": "한컴 \"2030년 매출 1조원 목표…AI·해외 비중 50%로 확대\"",
-   "desc": "[지디넷코리아]한컴이 오는 2030년까지 매출 1조원을 달성하고 인공지능(AI)과 해외 사업 비중을 각각 50%로 확대한다. 2026년 결산배당 확대와 자사주 취득·소각을 통해 약 343억원 규모 주주환원도 추진한다…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:09",
-   "url": "https://zdnet.co.kr/view/?no=20261222103829"
-  },
-  {
-   "id": "7b4b86a6277b",
-   "cat": "IT",
-   "tags": [],
-   "title": "와이바이오로직스, 7억8000만달러 기술수출 이끈 글로벌 BD 전문가 영입",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-22 11:08",
-   "url": "https://www.hankyung.com/article/202612224986i"
-  },
-  {
-   "id": "55ca952c14c8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[위클리오늘] 미국 의회, 대중 반도체 수출통제 강화 법안 처리…한국 반도체 공급망에도 새로운 규제 압박 - 위클리오늘",
-   "desc": "[위클리오늘] 미국 의회, 대중 반도체 수출통제 강화 법안 처리…한국 반도체 공급망에도 새로운 규제 압박 위클리오늘",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 11:06",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CX3hvSFNiTmpQbEpFN25fdmN0azVZTzlqdXhHQ0REZmZzUWhPNmdLSzNReEdmdEJ3bWFpUmNYSkxCaldGMGI2ZFNkS1ZETFVZcFBkNTBERlBxOFd6QjBiVzVWVUR4OWF3YU5Xckp3?oc=5"
   }
  ]
 }
