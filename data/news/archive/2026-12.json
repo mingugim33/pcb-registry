@@ -1,7 +1,43 @@
 {
  "month": "2026-12",
- "count": 17649,
+ "count": 17666,
  "items": [
+  {
+   "id": "58e6e7193635",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)주성코퍼레이션 - 합병등종료보고서 (합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 11:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000149"
+  },
+  {
+   "id": "d7a139d4185b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)주성코퍼레이션 - 합병등종료보고서 (합병)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 11:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000146"
+  },
+  {
+   "id": "23ae5a46b275",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 ‘대중 반도체 수출통제법’ 서명 않기로…거부권도 안 행사 - 공감신문",
+   "desc": "트럼프 ‘대중 반도체 수출통제법’ 서명 않기로…거부권도 안 행사 공감신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:04",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kM1ZqR0pfTmRZd3ByZ3EzWGJUOHBoaGNRbkhkQ29qTy0xeGwwajd3ZzVFS0V1LV9PWGVhd241Tk03WEl3WW9YeGhWYWFKQXV4X0FNaE5EU0FQOG9qUHEzb0ZVc1Z2MEVJ?oc=5"
+  },
   {
    "id": "31a7493f29f7",
    "cat": "IT",
@@ -11,6 +47,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 11:00",
    "url": "https://zdnet.co.kr/view/?no=20261228102514"
+  },
+  {
+   "id": "6e2b819d1ce7",
+   "cat": "일반",
+   "tags": [],
+   "title": "프랑스 유명 래퍼 공연에 티켓 없는 사람까지 몰렸다…카메룬서 압사 사고로 21명 사망",
+   "desc": "아프리카 카메룬에서 프랑스 래퍼의 콘서트를 앞두고 대규모 압사 사고가 발생해 최소 21명이 숨지고 31명이 다쳤다. 27일(현지시간) AP통신에 따르면 전날 늦은 저녁 카메룬 수도 야운데의 응고아에켈레 군사경기장에서…",
+   "src": "전자신문",
+   "date": "2026-12-28 11:00",
+   "url": "https://www.etnews.com/20261228000187"
   },
   {
    "id": "7518bbaea46c",
@@ -33,6 +79,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 10:56",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VWUZSajF5ck12eUxrYm1wMUtBSU1IbENsR05TVFc5Sy1jQmtrY1lGYnRCaGtEeTJlN0ppMmNJck5FVjljOGVZbmtBQlBTZGVsWm9xdGZ3NW5rdnNnb2I4bQ?oc=5"
+  },
+  {
+   "id": "b92e48fe0e2c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법 서명 안 해...3차 대전 촉발할 수도\" - YTN",
+   "desc": "트럼프 \"대중 반도체 수출통제법 서명 안 해...3차 대전 촉발할 수도\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:54",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pWFpzYnROZWdVbEJaX1N6QUxkb01ETXVTckNPWFdta3lYM2t6SDgwN3lkRnJkZGV6OEdvbGctYzZXWGtxdTR1SG5VWUNUakNBMXh3Ym8yRkZlS3gtVkE?oc=5"
   },
   {
    "id": "2c7ab9c94e48",
@@ -77,6 +135,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261228102339"
   },
   {
+   "id": "6a844db33a12",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한국 반도체와 소·부·장 '미국 수출통제법' 즉시 타격 아냐 - 코리아리포트",
+   "desc": "한국 반도체와 소·부·장 '미국 수출통제법' 즉시 타격 아냐 코리아리포트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:50",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHUlgwSU9iUzJWMXdxMllqMUVGdURVN1A2cnNmZmxSTU41NDVJb1FZdVpVTGJlUlFnNHBaVnA5Q2kzYzZrT09UN292NVA1aTJ0ei1wME13OEJCeGVqWWtIUDRySkk1ZF84djNhWFhnSng?oc=5"
+  },
+  {
    "id": "df4711cad635",
    "cat": "국제",
    "tags": [
@@ -111,6 +181,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228091219"
   },
   {
+   "id": "af4bc891f03b",
+   "cat": "일반",
+   "tags": [],
+   "title": "“월 370만원에 주방 업무라더니”…러·우 전쟁 최전방에 끌려간 아르헨 청년들",
+   "desc": "경제적 어려움과 일자리 부족에 직면한 아르헨티나 청년들이 높은 급여를 보장한다는 제안에 속아 러시아·우크라이나 전쟁에 투입되는 사례가 잇따르고 있다. 소셜미디어(SNS)에 허위 채용 공고를 올려 청년들을 전쟁터로 유…",
+   "src": "전자신문",
+   "date": "2026-12-28 10:45",
+   "url": "https://www.etnews.com/20261228000167"
+  },
+  {
    "id": "6d49ff3770d8",
    "cat": "IT",
    "tags": [],
@@ -129,6 +209,16 @@
    "src": "디일렉",
    "date": "2026-12-28 10:42",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67430"
+  },
+  {
+   "id": "883d92168e0c",
+   "cat": "일반",
+   "tags": [],
+   "title": "BYD, 中서 1300만원대 보급형 전기차에도 도심 자율주행 무료 탑재",
+   "desc": "중국 전기차 BYD가 1000만~2000만원대 보급형 전기차를 포함한 약 300만대 차량에 도심 자율주행 보조 기능(레벨2++)을 평생 무료로 제공한다. BYD는 27일(현지시간) 중국에서 열린 차량 지능화 발표회에…",
+   "src": "전자신문",
+   "date": "2026-12-28 10:42",
+   "url": "https://www.etnews.com/20261228000163"
   },
   {
    "id": "515f79ddc486",
@@ -163,6 +253,31 @@
    "url": "https://zdnet.co.kr/view/?no=20261228102051"
   },
   {
+   "id": "eea1b3121e2a",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "SK하이닉스 주가 장중 2%대 내려, 미국 '대중 반도체 수출통제법' 발효 임박에 반도체주 약세 - 비즈니스포스트",
+   "desc": "SK하이닉스 주가 장중 2%대 내려, 미국 '대중 반도체 수출통제법' 발효 임박에 반도체주 약세 비즈니스포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:39",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdnV0SXY3RjVkSjBmbUh5R2QzbzdLbmtPUENBemh6THNoOVVlcXdWZVQ3MGlXZDZNZGkycHk4OWpEejk1QXVkOHExZkxaNjJINWZxeXBDR3JBWlJBaWlIM2RuaXJ5VzlWcG1kUVZYdFQyUk0?oc=5"
+  },
+  {
+   "id": "45b65eb12f47",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 캐나다산 車 50% 관세 인상 시한 임박 … 현대차·기아 반사이익 얻나 - 뉴데일리 경제",
+   "desc": "美, 캐나다산 車 50% 관세 인상 시한 임박 … 현대차·기아 반사이익 얻나 뉴데일리 경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:39",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fZERENHRBZE5pOG4tNVRib3dWdzBIdE5fczVqUi1laEMxbEQtWGVtaFBmSEt0R2hVTnp4NzBSX2k2OUZKbzJ2bFIwYlVpYlk5RTB0U0pUN2JEdGc5bVFVclNQMURBRjJkTjFhTVcxSnVIVndBZUtPVjdLa9IBgAFBVV95cUxNOWZORFpqSW5QVHRKOGh4SDFxanhiVXRBWW9ndmZGSEJ0NFoyQ0JMVFI4RVhURV9NN3lDaGY4ZDZuYXZ0cDVKN3VUU2pHTzZMcFFXWUk3VDh4RXRBY0VpUHk2RUFPc1p2RVZtOVYwdENiSkxTZ2dvdzBYLVU5cExULQ?oc=5"
+  },
+  {
    "id": "61eae848828b",
    "cat": "IT",
    "tags": [],
@@ -183,6 +298,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261228101354"
   },
   {
+   "id": "a74bcd935ea0",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'스페이스X 2주' 기부에 '트럼프 계좌' 하루만에 100만개 추가개설",
+   "desc": "일론 머스크 스페이스X 최고경영자(CEO)가 이른바 '트럼프 계좌'에 자사 주식 2주를 기부하자 하루 만에 계좌 100만개가 새롭게 개설됐다. 26일(현지시간) 포브스에 따르면 재무부는 활성 트럼프 계좌 수가 22일…",
+   "src": "전자신문",
+   "date": "2026-12-28 10:35",
+   "url": "https://www.etnews.com/20261228000150"
+  },
+  {
    "id": "6c0992e02981",
    "cat": "IT",
    "tags": [],
@@ -191,6 +318,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 10:34",
    "url": "https://zdnet.co.kr/view/?no=20261228102930"
+  },
+  {
+   "id": "5ea8f045cbc1",
+   "cat": "일반",
+   "tags": [],
+   "title": "대학가 반발에 힘 받은 국힘…曺 탄핵 철회 장외 총력전",
+   "desc": "국민의힘이 조희대 대법원장 탄핵심판 첫 변론준비기일을 하루 앞두고 장외 여론전에 당력을 집중했다. 장동혁 국민의힘 대표는 도보 투쟁 닷새째인 28일 오전 9시 경기 광명시 철산역을 출발해 국회로 향하는 마지막 행진에…",
+   "src": "전자신문",
+   "date": "2026-12-28 10:33",
+   "url": "https://www.etnews.com/20261228000149"
   },
   {
    "id": "3a59425eb504",
@@ -659,6 +796,18 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjUjFYbXJ0Mkl6U2tsUmNKaGpkMlFsLWJqVEZvQVBlZXE3MmxURUJFQV9BekhnYjVlbzA2OFBkUkJzck1RY1VNV2hqdXhZRnFsdFFIZF9ZNFdHZVpvQXRXatIBeEFVX3lxTE5keTlfYUhVXzgzZ3BMTVlyb0hTeWE2ZThwTXFDX29oeUl0LTlfUnpSaHJFVmF4U2d3cTNjeGt4QURUMlFPVlFPd29CcnBCYWNDdUpLdngxYklCNDB3Z3ZtUC1CQVZXX3UtbjRTV1Atb1BLQmtKVGFHNw?oc=5"
   },
   {
+   "id": "cb68a48591cb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 미국 반도체 수출통제법 서명 거부, 내년 1월1일 법률 성립 전망 - 비즈니스포스트",
+   "desc": "트럼프 미국 반도체 수출통제법 서명 거부, 내년 1월1일 법률 성립 전망 비즈니스포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 09:50",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRMTk2VlBieU9QcGh4cmZrX3ZzS3gzbEFCa0lTWUZadzBSS09TNnNKT3phaDhfZVpwX0VZZ1NtWmhSR1RBZUdHc3dUejhsQ3BOUnpoenJSUmdyOUkxcHZNU0pONENHUWdEZVUxZ0xfdE9TazQ?oc=5"
+  },
+  {
    "id": "edd02004e5d5",
    "cat": "IT",
    "tags": [],
@@ -917,6 +1066,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 09:23",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BbXZqZUZQLUhHbjhiTmZoWDExY1h0Rk94TFp5ZExod2FxeG01cGUtRkFWOFBpRktMckFOd2xWT2ZIeG5Zb3R5Y2VYSlQ0bmRYa1dsT2FUUjlhMXJrdlk4SdIBeEFVX3lxTFBieFpONldlLTdnV2dwYjhndnZLRkt5WE5na1RsVzZWRC1LZ09ocHEyVkRpZ1dGT1lzclR6aXBfQmtWNXlQdDJBcFFxUFc5YTlKbFk5ZVgxTlhqSUZDOTllamJKZDItT09veXZVcVFJbHNwcmF4eWRPYQ?oc=5"
+  },
+  {
+   "id": "2566a74d93d9",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "삼전·SK하닉, 장 초반 1%대↓…美 수출 규제·연말 수급 부담[핫스탁] - 뉴시스",
+   "desc": "삼전·SK하닉, 장 초반 1%대↓…美 수출 규제·연말 수급 부담[핫스탁] 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 09:23",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBieFpONldlLTdnV2dwYjhndnZLRkt5WE5na1RsVzZWRC1LZ09ocHEyVkRpZ1dGT1lzclR6aXBfQmtWNXlQdDJBcFFxUFc5YTlKbFk5ZVgxTlhqSUZDOTllamJKZDItT09veXZVcVFJbHNwcmF4eWRPYdIBeEFVX3lxTFBieFpONldlLTdnV2dwYjhndnZLRkt5WE5na1RsVzZWRC1LZ09ocHEyVkRpZ1dGT1lzclR6aXBfQmtWNXlQdDJBcFFxUFc5YTlKbFk5ZVgxTlhqSUZDOTllamJKZDItT09veXZVcVFJbHNwcmF4eWRPYQ?oc=5"
   },
   {
    "id": "c2a1d0059807",
@@ -1925,6 +2087,18 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uQlUxZHlBRVkybEs0ZUJYQ2o1QS00cTduQ01PSndreFdkSTlyQkFuUXVPN0E2c1BFbmxEOVV3T3JBMWVUc2dRR0xEYXF0dHJ5enliV29idU5GQTQ1UHYwb3EtODh5TzQ?oc=5"
   },
   {
+   "id": "52b65d2a1af6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 반도체 수출통제법, 크게 바뀌는 것은 AI 칩이 아니라 장비다 - 네이버 프리미엄콘텐츠",
+   "desc": "미국 반도체 수출통제법, 크게 바뀌는 것은 AI 칩이 아니라 장비다 네이버 프리미엄콘텐츠",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:00",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTzd3dWZlM0JNSGZVSlFkS056aDdCdU55eFlpd2xNRmlXclk3YVotQ2lBOEJ1NzNxWnl6c3R6cFFTanFJWGR4UURvREZKQm5pWDg4TVZYSDBZbnc3b3RXb2gwekR6N3VrbnpvenlzZmFsaTllWlJneGYtdE1zVmFacmFkTmtmaXkyeWZVTVJpODE1UQ?oc=5"
+  },
+  {
    "id": "24629d59ebcc",
    "cat": "국제",
    "tags": [
@@ -2121,6 +2295,31 @@
    "src": "전자신문",
    "date": "2026-12-28 07:33",
    "url": "https://www.etnews.com/20261228000014"
+  },
+  {
+   "id": "9f52004668f5",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "미·중 반도체 패권 경쟁, 희토류 수출 통제로 확산…공급망 불확실성 확대 - 에너지프로슈머",
+   "desc": "미·중 반도체 패권 경쟁, 희토류 수출 통제로 확산…공급망 불확실성 확대 에너지프로슈머",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 07:31",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JVjA0ZEExR2FhTEppWXh5MUFhZUJGX1J2TW9xOFg0d2pKZFdpVDJRY2FRZ1g3dDdfMmNXUVlVNUhaZ1Fja0FuSmNRbGE?oc=5"
+  },
+  {
+   "id": "65fc405ad718",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"중국 반도체 수출통제법 서명하지 않겠다\" - 여성신문",
+   "desc": "트럼프 \"중국 반도체 수출통제법 서명하지 않겠다\" 여성신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 07:31",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mRGpwUHdVN2FEVkROME9DcGVCeUM4cS1KaEpzNkZJQzlRSWY5bmJWLXJTQ1A3RkRBTUVwOE9qTEstU3FNNzFrcXdWc3pNMkFGQzFKNUxNSkxDMzBaQ0Y4djhTbHVLQ2VENklHOE0ybw?oc=5"
   },
   {
    "id": "a7c9e882a950",
