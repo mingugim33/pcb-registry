@@ -1,7 +1,55 @@
 {
  "month": "2026-12",
- "count": 17689,
+ "count": 17701,
  "items": [
+  {
+   "id": "a828288d044e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)풍강 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 11:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000174"
+  },
+  {
+   "id": "6cccedb8e1c5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 11:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800190"
+  },
+  {
+   "id": "a25824d6339b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL이앤씨 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 11:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800183"
+  },
+  {
+   "id": "3d692854b89c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)세보엠이씨 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 11:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900180"
+  },
   {
    "id": "27aaee3dfe80",
    "cat": "업무",
@@ -15,6 +63,18 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRjlNbWQwcmdSXy1LSV9JSmRLd3FJcXVJRDFNTENsZ3Jjemk3MUl3OVpyYjRuVDNVSXVHandWcmJlWnhfejFuamc3enVWYVpxMDlESUk4X2VTSlB5TFNkbS16b3h5T1RLbjc3TQ?oc=5"
   },
   {
+   "id": "9d9a1c2f9c43",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “3차 세계대전 될수도”…美 수출통제법에 경고 - 서울경제",
+   "desc": "트럼프 “3차 세계대전 될수도”…美 수출통제법에 경고 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:24",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02NVV4UFZRMUlGR0RONGFFcDdiWUJiY0Q0SHpCV3NUbURxSGxYbm13UjhaUXUwajFHQTE5T1VUc0FsTVJPb1ZhM1hFZnRvQUlyQmfSAVNBVV95cUxPN2RvNnQ2MGR0NXNZcnlQelNZbmUtZG4zOVg5NlliWEhDWnNPX294V2JKMHhKOTBPNzFyU1M0S0U4R20ySVpQcE5KYVNLcmpUMUZ5NA?oc=5"
+  },
+  {
    "id": "d1d33e2b2f14",
    "cat": "IT",
    "tags": [],
@@ -23,6 +83,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 11:21",
    "url": "https://zdnet.co.kr/view/?no=20261228112151"
+  },
+  {
+   "id": "30a51b5c0a7e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한국계 앤디 김이 이끈 美 반도체 수출통제 강화…삼성·SK에 미칠 영향은 - 재외동포신문",
+   "desc": "한국계 앤디 김이 이끈 美 반도체 수출통제 강화…삼성·SK에 미칠 영향은 재외동포신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:21",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpc1VRRmJQM0h3QUpLVmtOZ0dUY3BReHo1a1lqaHlGMGZURlZ2OXU2VExPYW1lV0VwQXNKLWRiSXZGazVzcl94NFFIUW9yRTVoU19HVlItZkloOVBDX0pPeTN4Tk9tQlExcTNn?oc=5"
+  },
+  {
+   "id": "e30e27a8ac49",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성바이오로직스, JP모간서 글로벌 성장 전략 공개",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 11:20",
+   "url": "https://www.hankyung.com/article/202612285166i"
   },
   {
    "id": "96ff8ccc717c",
@@ -337,6 +419,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261228104626"
   },
   {
+   "id": "c39fb4827075",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "관세 압박에도 미국이 K-푸드 최대 시장…현지 식탁까지 잡을 수 있을까? - 내외뉴스통신",
+   "desc": "관세 압박에도 미국이 K-푸드 최대 시장…현지 식탁까지 잡을 수 있을까? 내외뉴스통신",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:53",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ic3FHbmQxbmNEeHVNV05Ib2VNUGJlT19lTUdsemJFRWNHcW1PRzNlTFhkdkVCcmVORmJIRlo5VnZ0VmhyV1J6TXRFMVZKdTRXOWVydUxhR0lLX0ZqMWtOZ3dKc19jN0ZLTC14adIBcEFVX3lxTE9jaUQtY2ViVTF0WjRCamFscE8yTTllVktqWEtxbU1PNTJhSHVMWTItMTc3UEl3b1JLWXN1QTZ2cWN3cVI0V2xROEwzanlOaFJBTWVlMEFGRHdDU1VlWnl6U3dRMGhnZWdKenVzM3V3Smc?oc=5"
+  },
+  {
    "id": "ed525fc36f6c",
    "cat": "업무",
    "tags": [
@@ -487,6 +581,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 10:40",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmczVQRm1SV0ZQSXFOV0d1TVZuSVI3WjFvV0hIZElCSEs4RTltb1VncDR0UGFsNmVueU9OdGJKTWE5WEF2RnNQZXVkWFJuSFVjQW9rUDJQUVh0UVJlTkF4UTN2cTFoNXFMRjdWQldJZTlWMF9xYUhxVjkwc9IBgAFBVV95cUxNNHBuVmhQUFk0OUJhd05nc2QtV19CQjNacXotem81YlNNLXNfa0swMXVYd0t0emxGQlBnc0Y0UXU4X0FZZXBjVVNjNUZSSjN2LWNrbUYweHFLTlk0Y1gyamZXOGJPUU11cG9MaHctNnE1UkthM21kdE4xTHNDcmZkNw?oc=5"
+  },
+  {
+   "id": "bafbe2566725",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴스후] 중국 반도체 수출 통제, 미국 의회와 기업 사이에 놓인 공급망 - 데일리연합",
+   "desc": "뉴스후] 중국 반도체 수출 통제, 미국 의회와 기업 사이에 놓인 공급망 데일리연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:40",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkUG5CLUdSWUFreml1OWQwMWJid0dUVTJnNE9VVlMzLV95NmxEd0ZteUllazFsTGdUcDQta2Y1SFdvQ1NqblJHbWRNLVV6SGN4Q014ZHNUcHZZSVk?oc=5"
   },
   {
    "id": "eea1b3121e2a",
@@ -664,6 +770,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261228102735"
   },
   {
+   "id": "9cec1f59e264",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법, 서명 않고 발효 허용\" - 대전일보",
+   "desc": "트럼프 \"대중 반도체 수출통제법, 서명 않고 발효 허용\" 대전일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:27",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ESVhPMTNnRXo2V1FEeEowWHdTNm5aNS1UczhBVWJOV0U1Tzg4UzZYVWJGT2d4dmx4NnJUNVNQUnZxR2VGcnZIeThaRWlUd25naXdJZ3FGbFdyaHA2RllYd3djN1kxd0FFY29qNnJxVQ?oc=5"
+  },
+  {
    "id": "b9f868e7fa45",
    "cat": "공시",
    "tags": [
@@ -786,6 +904,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 10:12",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53OE5ITzdUVVRGclV5eEhhWnNzSGc3SHQ4SzB1Mmt6cHhGUW1idzVlMzBzb0FPUGxtTHl5T0JiMnJ6ZDZEXzRIc3F3RVQtc0V2T2dtVjEyQdIBXEFVX3lxTE1BSXhqLVlwcDREd3YyX3p6ejQwLVVtcFZIRlRXb3BZTkJCTUR0LXZWR2kxQ2NtZllxcklNUnpJRDV5SU1uRFNfaXAyVExRUUdkVjNKOGxHd2hHMDYz?oc=5"
+  },
+  {
+   "id": "834c96d255d6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중국 반도체 수출통제 법안, 서명 않고 발효 허용\" - SBS 뉴스",
+   "desc": "트럼프 \"대중국 반도체 수출통제 법안, 서명 않고 발효 허용\" SBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:12",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdDFIMi1hejdRU3BKem1LRWRLWmVaQUpyUmQ5a2VzVkdLWloyN3FaaW5hZ1otZmVkNmxzSXFMUEZFSHNVemlZbTZ6RGU5RkJYV3hGSk5Ybm9JZ3ZHMFlBbXppRjkxZG0xWWNjZGxjMFdYTW9obDRBc2ZvYnI2M3Q1UGY5WnJoSVgzZGZsZGpzWdIBZkFVX3lxTFBFTHdfTU04UVFaOE9STHY3U3k2RU5DTHFKWnN1ZkViY0FjWTJhU3RLblVnN1MzRU0zN0I2TzZoREVfUkU0dnItQUtmSTlPZUVRUXctbXdabVA0Rjk1ODBjVEdtZW82QQ?oc=5"
   },
   {
    "id": "8013a07886ed",
@@ -1713,6 +1843,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 08:59",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjaVRxeVlBWDcwdFZGdTVEZFUwS3RmX2VZX1RCSm9meEk3WlRPUW0xOVZ2U05VNWl3a0s0?oc=5"
+  },
+  {
+   "id": "3c39615e122a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 반도체 수출통제법 서명 않기로…거부권 행사 없이 발효 허용 - 민중의소리",
+   "desc": "트럼프, 대중 반도체 수출통제법 서명 않기로…거부권 행사 없이 발효 허용 민중의소리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:59",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55b09lY3lja1hWV1pqdG9ZajdQQlJvZ3hGU1haU1lyZDlIY1h6Mlh6dUdDcTRfWU5TbFl2UnlkMWE1cFA1ZVBiV0FHZw?oc=5"
   },
   {
    "id": "defd79358916",
