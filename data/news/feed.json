@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-28 16:45",
+ "updated": "2026-12-28 17:01",
  "count": 4000,
  "items": [
+  {
+   "id": "6ad4e1783119",
+   "cat": "IT",
+   "tags": [],
+   "title": "금보원, 조직 개편...모의해킹·취약점 분석 평가 본부 신설",
+   "desc": "[지디넷코리아]금융보안원이 취약점 분석 평가와 모의해킹을 전담하는 본부(금융보안평가본부)를 신설했다. 침해사고조사팀도 2개 팀으로 확대했다. 자체 정보보호 역량도 강화, 전담 조직을 부서 단위로 확대하는 한편 IT…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:59",
+   "url": "https://zdnet.co.kr/view/?no=20261228162154"
+  },
+  {
+   "id": "a190d11ea59f",
+   "cat": "IT",
+   "tags": [],
+   "title": "마크애니, 문서보안 DRM '다큐먼트세이퍼'에 양자내성암호 적용",
+   "desc": "[지디넷코리아]정보보호 전문기업 마크애니가 문서보안 솔루션 '다큐먼트세이퍼(documentSAFER)'에 양자내성암호(PQC)를 적용하고, 앞으로 전 제품으로 확대한다고 밝혔다.다큐먼트세이퍼는 사내에서 생성되는 업무…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:56",
+   "url": "https://zdnet.co.kr/view/?no=20261228165417"
+  },
+  {
+   "id": "f1814095b80f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중국 반도체 수출통제법 서명 철회… 매치법 자동 발효 수순 - 기독일보",
+   "desc": "트럼프, 대중국 반도체 수출통제법 서명 철회… 매치법 자동 발효 수순 기독일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:54",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52d2VHWWxFcDZza2poZ0F3MndHd0dtNWlSR08tcHczRXlKWTdyZDVROVhHeEQ4RFdRTGsxNVd3a0F0MVJjNVJwQkR1TzNtT1lXR3pvVTZKZ9IBXEFVX3lxTFAwUXdfdTZMd0tUMzRTSFpLcUppai14MUM2cVFtTHY0T21xOUc4ZTktd3QybXQ1VjJrSlRqd19xLVBRenk3TkM5QkhyV2FWM181RzlyZ0Z3dE1qSTVj?oc=5"
+  },
+  {
+   "id": "3d06e0142940",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[만평]삼전닉스 흔들 .... AI반도체 대중국 美 수출통제법 시행 임박 - 매일산업뉴스",
+   "desc": "[만평]삼전닉스 흔들 .... AI반도체 대중국 美 수출통제법 시행 임박 매일산업뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:54",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFbmY5czZFVDRPbzBzTmV4bW1SbDRXdTRGUVFOX3RrRTllWUlObm5VTDNFbWNrMFJMVkFLaGQ0bVA1TGJ3TGNZYm1tbF9nQ2JseUNxZHBzV21LYlJfbW1FMnZkaw?oc=5"
+  },
+  {
+   "id": "8a3bd336983a",
+   "cat": "IT",
+   "tags": [],
+   "title": "자율주행 실증 무대 전국 확산…새해 5개 도시에 실증차량 2000대 투입",
+   "desc": "[지디넷코리아]새해 자율주행 실증 무대가 전남광주를 포함한 5~6개 도시로 확대되고 투입 실증차량도 200대에서 3000대로 늘어난다.국토교통부는 새해 자율주행 실증도시 확대와 교통취약지역의 이동 편의 증진을 위해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:53",
+   "url": "https://zdnet.co.kr/view/?no=20261228165314"
+  },
   {
    "id": "7b8a2fce2bea",
    "cat": "공시",
@@ -62,6 +116,26 @@
    "src": "DART 공시",
    "date": "2026-12-28 16:41",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900505"
+  },
+  {
+   "id": "07b794d00b86",
+   "cat": "IT",
+   "tags": [],
+   "title": "엠브이아이, 엠블루 고령층 이용자 의견 청취",
+   "desc": "[지디넷코리아]엠브이아이(MVI, 대표 김용태)는 대전광역시립산성종합복지관 정보화 교육실에서 엠블루(M-BLUE) 이용자 간담회를 열고, 고령층을 중심으로 한 실사용자와 사회복지사의 의견을 청취했다고 28일 밝혔다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:41",
+   "url": "https://zdnet.co.kr/view/?no=20261228164107"
+  },
+  {
+   "id": "97c3f6ceee3d",
+   "cat": "IT",
+   "tags": [],
+   "title": "에쓰핀테크놀로지, MS 우선 지원 체계로 문의·장애 대응 강화",
+   "desc": "[지디넷코리아]에쓰핀테크놀로지가 지난 11월 마이크로소프트의 고객 기술지원 인증을 획득했다. 올해 확보한 클라우드 인프라·데이터·AI 분야 인증 3건에 이어 구축 이후 기술지원 역량까지 인정받았다. 28일 에쓰핀테크…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:41",
+   "url": "https://zdnet.co.kr/view/?no=20261228164122"
   },
   {
    "id": "63100603e2a3",
@@ -304,6 +378,19 @@
    "url": "https://www.hankyung.com/article/2026122849941"
   },
   {
+   "id": "9ee9dbd20b96",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "신소재"
+   ],
+   "title": "[특징주] 미중 갈등 재점화에 희토류株 또 급등…정책 뉴스에 롤러코스터 - https://www.moneystorm.kr/",
+   "desc": "[특징주] 미중 갈등 재점화에 희토류株 또 급등…정책 뉴스에 롤러코스터 https://www.moneystorm.kr/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:13",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43LWlWOWZwUktiNXNtZEllZE5pc1JDTHVnRWhpcmJEQ3dfamtIdkJOYnlPZUQzZE1vamh0S3RQNWhDZF9tcHFjTGFLa19UNEZEeTFVUWdRTkVGTThhX1FIbVp1QVVVZnBBbnJj?oc=5"
+  },
+  {
    "id": "99f626e2773c",
    "cat": "IT",
    "tags": [],
@@ -531,6 +618,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900459"
   },
   {
+   "id": "1ac59a179257",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법 서명 안 해...3차 대전 촉발할 수도\" - YTN 사이언스",
+   "desc": "트럼프 \"대중 반도체 수출통제법 서명 안 해...3차 대전 촉발할 수도\" YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:02",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHFNNFpNa3lSeWRtVnR5RTd5bjJCWkp6TTZGMlowaVRTTWROV3ltN2NmSEFKY29QaVZZWThHMUplRTV3YktubXZTMmRXOGMzbzdCWjFyQUpPdGg1YTdfWldnVzBIWjVwZlFLRlQ4eVVXYnl3U1BOck1VY3BIT2s5UVpxdlZIbm9ueU1Pbw?oc=5"
+  },
+  {
    "id": "6cc2edeafb54",
    "cat": "경제",
    "tags": [],
@@ -635,6 +734,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-28 15:59",
    "url": "https://www.hankyung.com/article/2026122849831"
+  },
+  {
+   "id": "ff62870ee300",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[집중취재] 휴머노이드 97% 장악한 중국, 기술 수출통제…K로봇엔 오히려 기회? - 매일경제TV",
+   "desc": "[집중취재] 휴머노이드 97% 장악한 중국, 기술 수출통제…K로봇엔 오히려 기회? 매일경제TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 15:58",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jbDVoOHFYUUEwWFFoNm1ER21NM01tR19DNEJNX1BMaWo2N3MyN3VHUFp0SFlmUzI3TkNia1hrejRNSGt1RVBXbnhTUWl2eGlsdWVvLUdkVlczbkhjNE5yZXRJTVZyb2FJ?oc=5"
   },
   {
    "id": "648f4de68cce",
@@ -1698,6 +1809,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 14:45",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NTjNBeHFRMUtIQ2JUYUFtQXpoOEN6SmJkaFB3U3l1bm1jbWJxYkV0enZtcjVqc2RSaTZ0a3czaGstRGlHYWZNZXIyZFJsS0p2eWR6ZVdBenRMUzA?oc=5"
+  },
+  {
+   "id": "1373cd8688e9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘반도체 수출통제’ 못막은 트럼프…中 달래려 대만 문제 꺼냈나 - 에너지경제신문",
+   "desc": "‘반도체 수출통제’ 못막은 트럼프…中 달래려 대만 문제 꺼냈나 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 14:45",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DWG5id2daOFFBUTRIMnRzYmJKa2tOTERPZXhPWFAxNFdmUjVGbTh1eHRpMHdvdkN6X0xXVS1pQzhzbWJ5clhrckZBZlh1MmhMMlg5dGg3NUJiOHZJeUxoX2RNSQ?oc=5"
   },
   {
    "id": "975c9d2c413c",
@@ -6294,6 +6417,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 07:29",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NdzA4cHhqZlp3STBFNFEyMzVueHI3N1M5YVlEbnoxWElfY09LMllwYS1MZ05qWWNGa1NySVRQS3N0RkgteFVNVm9aWE56cTJaVVZwSjNFeW5pSHluMVdSajRBNWlmVE9kbmRBRkcybzdJUQ?oc=5"
+  },
+  {
+   "id": "53900ad6a53d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법 서명 안해…발효는 허용\" - 연합뉴스TV",
+   "desc": "트럼프 \"대중 반도체 수출통제법 서명 안해…발효는 허용\" 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 07:27",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TM3VsX2xobjE5Z25oSlhWem5FNXNna0ZWYXVscUxQMHQ5eFgzR2NaY3RMSjJUSGJQUzg3N2s0ZzBQY21udm9zRm4wbnF2M0cwUVZPU0tyeW9mS2VBRlhOMnpvR3g1cDQ?oc=5"
   },
   {
    "id": "20f8979b4c76",
@@ -43434,138 +43569,6 @@
    "src": "DART 공시",
    "date": "2026-12-22 16:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000463"
-  },
-  {
-   "id": "52ad9ee9f3ae",
-   "cat": "일반",
-   "tags": [],
-   "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁",
-   "desc": "오픈AI와 앤트로픽, 구글 등 빅테크 3사의 신규 인공지능(AI) 모델 경쟁이 점입가경이다. 오픈AI와 앤트로픽은 21일(현지시간) 'GPT-에이다'와 '클로드 오퍼스 5.6' 등 나란히 새 모델 2개씩 공개했다.…",
-   "src": "전자신문",
-   "date": "2026-12-22 16:00",
-   "url": "https://www.etnews.com/20261222000343"
-  },
-  {
-   "id": "48bd8a80eacd",
-   "cat": "일반",
-   "tags": [],
-   "title": "입원환자 AI 모니터링 4만병상 시대…새해 1.8兆 시장 열린다",
-   "desc": "입원환자의 생체신호를 실시간 확인할 수 있는 웨어러블 인공지능(AI) 모니터링 솔루션의 국내 누적 공급 규모가 연내 4만병상을 훌쩍 넘어설 전망이다. 대형병원 중심으로 도입이 시작돼 지역 종합병원과 요양병원으로 확산…",
-   "src": "전자신문",
-   "date": "2026-12-22 16:00",
-   "url": "https://www.etnews.com/20261222000313"
-  },
-  {
-   "id": "1677ae97f377",
-   "cat": "일반",
-   "tags": [],
-   "title": "글로벌 공조 대형 M&A 가속화…AI 데이터센터 냉각 시장 '패권 경쟁'",
-   "desc": "삼성전자에 이어 글로벌 냉난방공조(HVAC) 강자인 트레인 테크놀로지스가 데이터센터 냉각 사업 강화를 위한 대형 인수합병(M&A)을 단행했다. 인공지능(AI) 인프라 시장이 급성장하면서 냉각 기술을 고도화하기 위한…",
-   "src": "전자신문",
-   "date": "2026-12-22 16:00",
-   "url": "https://www.etnews.com/20261222000306"
-  },
-  {
-   "id": "34f8d935c2a0",
-   "cat": "일반",
-   "tags": [],
-   "title": "“기술 패권 속 연구안보 절실한데”…과학기술 국제협력 입법 공백 지속",
-   "desc": "첨단 과학기술이 국가안보와 경제안보의 핵심 요소로 부상한 가운데, 대한민국 과학기술의 국제 협력 체계와 연구안보를 총괄할 법안이 1년 넘게 국회에 잠들어 있다. 국제 협력 업무 주도권에 대한 부처 간 입장 차 때문이…",
-   "src": "전자신문",
-   "date": "2026-12-22 16:00",
-   "url": "https://www.etnews.com/20261222000148"
-  },
-  {
-   "id": "baad40e3d31c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中상무부, 美 반도체 수출통제법 통과에 \"반드시 반격할 것\" - MBC 뉴스",
-   "desc": "中상무부, 美 반도체 수출통제법 통과에 \"반드시 반격할 것\" MBC 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 16:00",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJNVg0T29UdWxkN0RsZF9hdWszcklrY2lpMzBJZjNLakM1TEl0WVZ2d05ieExPRUI3VjI3aFNqM2RIOC1DUVZnaHJSdm9RSXJzaU90cV9TemFPdzBjUEUxTVRyUlFmS2xGVC1aNDV1QW5IWld0d1HSAXZBVV95cUxPZVdLVDk2QUhsUndiSVp0ZUo4VFpxeVVlNVNmRUxKbmFqVDUzdlVEVVBtWXZmMWdTX2tjdUhUUFdiNkVVRFQ2SGF1TDFkeGFES3d6Mmp6UE85Vmt1dllQN0p6T0VOekZMelAzNjRmcHIyeUE0Wk5R?oc=5"
-  },
-  {
-   "id": "4119bb8de4d0",
-   "cat": "IT",
-   "tags": [],
-   "title": "포스코퓨처엠, LFP 양극재 첫 출하…ESS 시장 본격 공략",
-   "desc": "[지디넷코리아]포스코퓨처엠이 22일 포항 양극재 공장에서 리튬인산철(LFP) 양극재를 첫 출하하며 급성장하는 에너지저장장치(ESS) 시장 공략에 나섰다고 밝혔다.이날 출하한 제품은 지난 10월 국내 주요 배터리사와…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 15:59",
-   "url": "https://zdnet.co.kr/view/?no=20261222152922"
-  },
-  {
-   "id": "bd62f72c745d",
-   "cat": "업무",
-   "tags": [],
-   "title": "스페이스프로, 美 RTX와 RAM 발사관 직수출 추진",
-   "desc": "방산용 복합재 부품 전문기업 스페이스프로가 미국 방산기업 RTX와 RAM(Rolling Airframe Missile) 발사관 공급을 협의한 것으로 22일 파악됐다. 사업이 성사되면 해외 방산기업에 직접 부품을 수출…",
-   "src": "디일렉",
-   "date": "2026-12-22 15:58",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=66856"
-  },
-  {
-   "id": "0ba7784a7218",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 신규 수출통제법안 통과 앞두고…中, 반도체업체 소집",
-   "desc": "[지디넷코리아]중국 정부가 미국 의회의 '수출통제 현대화법안' 통과를 앞두고 자국 반도체 업체에 규제대상 장비 재고 현황 보고를 요구했다고 파이낸셜타임스(FT)가 22일(현지시간) 보도했다. FT에 따르면 중국 국가…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 15:58",
-   "url": "https://zdnet.co.kr/view/?no=20261222154722"
-  },
-  {
-   "id": "bbdea7fdf708",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "피클, 1000억원 규모 투자 유치…개인 AI 시장 공략",
-   "desc": "[지디넷코리아]개인용 인공지능(AI) 에이전트 '피클' 운영사가 알토스벤처스 등 국내외 투자사로부터 시드 투자 이후 총 7300만 달러(약 980억원)를 유치했다.피클은 알토스벤처스와 DSC인베스트먼트, 베이스벤처스…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 15:58",
-   "url": "https://zdnet.co.kr/view/?no=20261222155812"
-  },
-  {
-   "id": "5618d18c4769",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)수산인더스트리 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 15:58",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800531"
-  },
-  {
-   "id": "6edca541a2ca",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "'한국판 그레일' 찾아라…유전자 검사株 사흘째 급등",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-22 15:58",
-   "url": "https://www.hankyung.com/article/202612225424i"
-  },
-  {
-   "id": "f8058e69fa27",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 신규 수출통제법안 통과 앞두고…中, 반도체업체 소집 - 지디넷코리아",
-   "desc": "美 신규 수출통제법안 통과 앞두고…中, 반도체업체 소집 지디넷코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:58",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZS1A3bVVfaVp3VU5GMUx3MnpKSkVualJPSzVCSU5QVmVHbTdtamJVc0NvRHN2ZXRteDFXVHRUVnlEa2gxaGNWekU1RjMwSjhYRFRla09R?oc=5"
   }
  ]
 }
