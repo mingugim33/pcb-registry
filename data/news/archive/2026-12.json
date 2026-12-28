@@ -1,7 +1,153 @@
 {
  "month": "2026-12",
- "count": 17986,
+ "count": 18006,
  "items": [
+  {
+   "id": "bd0c182d48e9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프리시젼바이오 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900552"
+  },
+  {
+   "id": "69858ab2beae",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프리시젼바이오 - 단일판매ㆍ공급계약해지",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900542"
+  },
+  {
+   "id": "38030631c9b9",
+   "cat": "IT",
+   "tags": [],
+   "title": "허윤철 인터넷신문협회 사무총장, 문체부 장관 표창 수상",
+   "desc": "[지디넷코리아]한국인터넷신문협회는 허윤철 사무총장이 언론산업 발전에 기여한 공로로 문화체육관광부 장관 표창을 받았다고 28일 밝혔다.문화체육관광부는 언론진흥 관련 업무 성과와 산업 발전에 대한 기여도를 평가해 이날…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:29",
+   "url": "https://zdnet.co.kr/view/?no=20261228162803"
+  },
+  {
+   "id": "9ecf80251f0f",
+   "cat": "IT",
+   "tags": [],
+   "title": "캐시워크, ‘캐시로또’ 응모권 획득 경로 늘리고 보상 강화",
+   "desc": "[지디넷코리아]넛지헬스케어가 운영하는 캐시워크가 응모권 획득 경로 확대와 5000만원 규모 특별등 신설로 '캐시로또'의 참여 편의성·리워드 혜택을 강화했다. 기존 1~5등 보상 체계에 이월 누적 방식의 특별등을 추가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:29",
+   "url": "https://zdnet.co.kr/view/?no=20261228162932"
+  },
+  {
+   "id": "7405cb0a1786",
+   "cat": "사회",
+   "tags": [],
+   "title": "이지영이 해냈다…'46만원 패스' 반발에 결국 고개 숙인 이투스",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 16:26",
+   "url": "https://www.hankyung.com/article/202612286266H"
+  },
+  {
+   "id": "09f0295edbe3",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘첨단산업 특성화대학원 협의체’ 발족…20개 특성화대학원 석·박사 인재양성",
+   "desc": "[지디넷코리아]첨단산업 석·박사 인재를 양성하는 ‘첨단산업 특성화대학원 협의체’가 28일 출범했했다.산업통상부는 이날 20개 첨단산업 특성화대학원 사업 책임자와 실무자가 참석한 가운데 첨단산업 특성화대학원 협의체를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:24",
+   "url": "https://zdnet.co.kr/view/?no=20261228162438"
+  },
+  {
+   "id": "014b793ac071",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK증권 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000442"
+  },
+  {
+   "id": "e72e6663fe23",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)레이 - 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900553"
+  },
+  {
+   "id": "8ff13149c823",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미코 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900521"
+  },
+  {
+   "id": "62f90b6c0ba6",
+   "cat": "IT",
+   "tags": [],
+   "title": "‘고객’ 외치던 정용진 회장, 새해 ‘주주’ 우대 이유",
+   "desc": "[지디넷코리아]정용진 신세계그룹 회장이 내년 경영의 핵심 화두로 ‘주주 친화 기업’을 제시했다. 그간 신년사를 통해 '고객 중심의 성장'과 '본업 경쟁력 강화'를 강조해 온 것과는 달라진 모습이다. 내년 이마트 대표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:21",
+   "url": "https://zdnet.co.kr/view/?no=20261228153653"
+  },
+  {
+   "id": "ac8c6e0b73f4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아인스팩씨엔에스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900516"
+  },
+  {
+   "id": "1a714f15ea6f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 반도체 수출통제법 1월 1일 발효 유력…트럼프 재량에 주목 - 전남일보|진일보",
+   "desc": "미국 반도체 수출통제법 1월 1일 발효 유력…트럼프 재량에 주목 전남일보|진일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:14",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PMkRVU3Q4SzJuMUhTZ0ZiLUNnOWZkcnhCLVRLV3czNXZPajdVWW5IUjI5b3R4TGIwX2w5bENGb2d5TFp3LXJCaGh6b1FxaThfZ3FxMkVKLS1oTTFZSHo1LURySHJmbmUtVXFBR2g0TQ?oc=5"
+  },
+  {
+   "id": "817e8b3b1762",
+   "cat": "사회",
+   "tags": [],
+   "title": "대교, 한부모 자녀에 '눈높이' 학습…월남전 참전유공자 건강 교육",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 16:13",
+   "url": "https://www.hankyung.com/article/2026122849941"
+  },
   {
    "id": "54fd6cedd3a0",
    "cat": "공시",
@@ -73,6 +219,16 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04aXBNSk84czgzTWlTQTFONHAyMFpaZkRCMG5XVTRRSmxGVmt0eXE0a2NzWDY0SnB3WTRCR0I3cmVPRW1ZUE8yQklrYjdMbEVBbWF5QXp5bDZmV21ON0xxdllQajdZeld5VWtZSEwybkR3QQ?oc=5"
   },
   {
+   "id": "8d77156cd5eb",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"드디어 폭발했구나\"…90세 노교수가 고대생에 쓴 편지",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 16:05",
+   "url": "https://www.hankyung.com/article/2026122861267"
+  },
+  {
    "id": "9e35e0ff85f6",
    "cat": "연예",
    "tags": [],
@@ -81,6 +237,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-28 16:04",
    "url": "https://www.hankyung.com/article/202612285622H"
+  },
+  {
+   "id": "dfc248d9c4be",
+   "cat": "IT",
+   "tags": [],
+   "title": "中, 19인승 전기 여객기 첫 유인비행…친환경 항공 시대 열리나",
+   "desc": "[지디넷코리아]중국 엔지니어들이 지난 달 완전 전기식 여객기 첫 유인 시험 비행에 성공해 화제가 됐다.과학매체 라이브사이언스는 중국 국영 항공기 제조사 중국상용항공기공사(COMAC)가 개발한 전기 여객기 CE-25A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:04",
+   "url": "https://zdnet.co.kr/view/?no=20261228151257"
   },
   {
    "id": "7a726e0a8b1b",
@@ -138,6 +304,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 16:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000410"
+  },
+  {
+   "id": "da28f642b397",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 특검, 선관위 직원 2명 구속영장 청구…전산 보안 부실 은폐·조작 의혹",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 16:01",
+   "url": "https://www.hankyung.com/article/2026122861937"
   },
   {
    "id": "7f024859cbe5",
@@ -595,6 +771,16 @@
    "url": "https://www.hankyung.com/article/202612285888i"
   },
   {
+   "id": "d80db06d80cc",
+   "cat": "사회",
+   "tags": [],
+   "title": "JYP에 남을 일 없다더니…'패노메논' 상표권 이전 착수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 15:40",
+   "url": "https://www.hankyung.com/article/202612286015H"
+  },
+  {
    "id": "c90e43f5d3a8",
    "cat": "공시",
    "tags": [
@@ -651,6 +837,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900420"
   },
   {
+   "id": "349e39a2ffe6",
+   "cat": "사회",
+   "tags": [],
+   "title": "544일 비어 있던 검찰총장 인선 시동…추천위 심사 착수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 15:37",
+   "url": "https://www.hankyung.com/article/2026122860407"
+  },
+  {
    "id": "cfe0001391fa",
    "cat": "공시",
    "tags": [
@@ -681,6 +877,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 15:33",
    "url": "https://zdnet.co.kr/view/?no=20261228152936"
+  },
+  {
+   "id": "47b6ece06bb3",
+   "cat": "사회",
+   "tags": [],
+   "title": "새 청사 건립 결국 백지화…서울시 깊어진 '셋방살이' 고민 [관가 포커스]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 15:32",
+   "url": "https://www.hankyung.com/article/202612286070i"
   },
   {
    "id": "c17bc65ef175",
@@ -857,6 +1063,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 15:08",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XdkxyQ3ptMUVYOFk1UnE4OWJsNE5HdHBPaWw1eHQ4RlVlLS1URUJ3OWFycXZoYnc0cGdVbUNmREhMSGN0VmFVTWNDT1QtNElhcGc?oc=5"
+  },
+  {
+   "id": "c5886393fe34",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"3차 세계대전·중국의 대만 침공 부를 수도\"…트럼프, 반도체 수출통제법 서명 거부 - AI포스트",
+   "desc": "\"3차 세계대전·중국의 대만 침공 부를 수도\"…트럼프, 반도체 수출통제법 서명 거부 AI포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 15:06",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZTno4YTdWbVpDNFV3NnV4d1RNUGc5T0V3MjlpeGRUVnpxRUtTLUdDYXUwZ05zN3FaZnN4d1FPZG5BT29BZ3RCX3lrNUM0RGFGRlJMZWFtdlpwRXZOUzBsWEJNanY2LTZOMGdjMTVB0gFyQVVfeXFMUGw3SUFCLU84X1Q4QTNkaW04QmFPMVVsd05NSmtqRHpsU1d1VUF4Q3Qya3VKRUxOMHR3T01RWHRaLVdrTVF4Qks1QXhIMUwwUHJ4UERkTUQyWHJmMVJ1a05GeHNJVlo4RDNMTTlXcVlRSVpB?oc=5"
   },
   {
    "id": "d659f3b99ed2",

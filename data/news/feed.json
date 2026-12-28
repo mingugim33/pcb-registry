@@ -1,7 +1,153 @@
 {
- "updated": "2026-12-28 16:15",
+ "updated": "2026-12-28 16:30",
  "count": 4000,
  "items": [
+  {
+   "id": "bd0c182d48e9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프리시젼바이오 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900552"
+  },
+  {
+   "id": "69858ab2beae",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프리시젼바이오 - 단일판매ㆍ공급계약해지",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900542"
+  },
+  {
+   "id": "38030631c9b9",
+   "cat": "IT",
+   "tags": [],
+   "title": "허윤철 인터넷신문협회 사무총장, 문체부 장관 표창 수상",
+   "desc": "[지디넷코리아]한국인터넷신문협회는 허윤철 사무총장이 언론산업 발전에 기여한 공로로 문화체육관광부 장관 표창을 받았다고 28일 밝혔다.문화체육관광부는 언론진흥 관련 업무 성과와 산업 발전에 대한 기여도를 평가해 이날…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:29",
+   "url": "https://zdnet.co.kr/view/?no=20261228162803"
+  },
+  {
+   "id": "9ecf80251f0f",
+   "cat": "IT",
+   "tags": [],
+   "title": "캐시워크, ‘캐시로또’ 응모권 획득 경로 늘리고 보상 강화",
+   "desc": "[지디넷코리아]넛지헬스케어가 운영하는 캐시워크가 응모권 획득 경로 확대와 5000만원 규모 특별등 신설로 '캐시로또'의 참여 편의성·리워드 혜택을 강화했다. 기존 1~5등 보상 체계에 이월 누적 방식의 특별등을 추가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:29",
+   "url": "https://zdnet.co.kr/view/?no=20261228162932"
+  },
+  {
+   "id": "7405cb0a1786",
+   "cat": "사회",
+   "tags": [],
+   "title": "이지영이 해냈다…'46만원 패스' 반발에 결국 고개 숙인 이투스",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 16:26",
+   "url": "https://www.hankyung.com/article/202612286266H"
+  },
+  {
+   "id": "09f0295edbe3",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "‘첨단산업 특성화대학원 협의체’ 발족…20개 특성화대학원 석·박사 인재양성",
+   "desc": "[지디넷코리아]첨단산업 석·박사 인재를 양성하는 ‘첨단산업 특성화대학원 협의체’가 28일 출범했했다.산업통상부는 이날 20개 첨단산업 특성화대학원 사업 책임자와 실무자가 참석한 가운데 첨단산업 특성화대학원 협의체를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:24",
+   "url": "https://zdnet.co.kr/view/?no=20261228162438"
+  },
+  {
+   "id": "014b793ac071",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK증권 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000442"
+  },
+  {
+   "id": "e72e6663fe23",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)레이 - 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900553"
+  },
+  {
+   "id": "8ff13149c823",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미코 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900521"
+  },
+  {
+   "id": "62f90b6c0ba6",
+   "cat": "IT",
+   "tags": [],
+   "title": "‘고객’ 외치던 정용진 회장, 새해 ‘주주’ 우대 이유",
+   "desc": "[지디넷코리아]정용진 신세계그룹 회장이 내년 경영의 핵심 화두로 ‘주주 친화 기업’을 제시했다. 그간 신년사를 통해 '고객 중심의 성장'과 '본업 경쟁력 강화'를 강조해 온 것과는 달라진 모습이다. 내년 이마트 대표…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:21",
+   "url": "https://zdnet.co.kr/view/?no=20261228153653"
+  },
+  {
+   "id": "ac8c6e0b73f4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아인스팩씨엔에스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 16:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900516"
+  },
+  {
+   "id": "1a714f15ea6f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 반도체 수출통제법 1월 1일 발효 유력…트럼프 재량에 주목 - 전남일보|진일보",
+   "desc": "미국 반도체 수출통제법 1월 1일 발효 유력…트럼프 재량에 주목 전남일보|진일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:14",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PMkRVU3Q4SzJuMUhTZ0ZiLUNnOWZkcnhCLVRLV3czNXZPajdVWW5IUjI5b3R4TGIwX2w5bENGb2d5TFp3LXJCaGh6b1FxaThfZ3FxMkVKLS1oTTFZSHo1LURySHJmbmUtVXFBR2g0TQ?oc=5"
+  },
+  {
+   "id": "817e8b3b1762",
+   "cat": "사회",
+   "tags": [],
+   "title": "대교, 한부모 자녀에 '눈높이' 학습…월남전 참전유공자 건강 교육",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 16:13",
+   "url": "https://www.hankyung.com/article/2026122849941"
+  },
   {
    "id": "54fd6cedd3a0",
    "cat": "공시",
@@ -73,6 +219,16 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04aXBNSk84czgzTWlTQTFONHAyMFpaZkRCMG5XVTRRSmxGVmt0eXE0a2NzWDY0SnB3WTRCR0I3cmVPRW1ZUE8yQklrYjdMbEVBbWF5QXp5bDZmV21ON0xxdllQajdZeld5VWtZSEwybkR3QQ?oc=5"
   },
   {
+   "id": "8d77156cd5eb",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"드디어 폭발했구나\"…90세 노교수가 고대생에 쓴 편지",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 16:05",
+   "url": "https://www.hankyung.com/article/2026122861267"
+  },
+  {
    "id": "9e35e0ff85f6",
    "cat": "연예",
    "tags": [],
@@ -81,6 +237,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-28 16:04",
    "url": "https://www.hankyung.com/article/202612285622H"
+  },
+  {
+   "id": "dfc248d9c4be",
+   "cat": "IT",
+   "tags": [],
+   "title": "中, 19인승 전기 여객기 첫 유인비행…친환경 항공 시대 열리나",
+   "desc": "[지디넷코리아]중국 엔지니어들이 지난 달 완전 전기식 여객기 첫 유인 시험 비행에 성공해 화제가 됐다.과학매체 라이브사이언스는 중국 국영 항공기 제조사 중국상용항공기공사(COMAC)가 개발한 전기 여객기 CE-25A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 16:04",
+   "url": "https://zdnet.co.kr/view/?no=20261228151257"
   },
   {
    "id": "7a726e0a8b1b",
@@ -138,6 +304,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 16:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000410"
+  },
+  {
+   "id": "da28f642b397",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 특검, 선관위 직원 2명 구속영장 청구…전산 보안 부실 은폐·조작 의혹",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 16:01",
+   "url": "https://www.hankyung.com/article/2026122861937"
   },
   {
    "id": "7f024859cbe5",
@@ -595,6 +771,16 @@
    "url": "https://www.hankyung.com/article/202612285888i"
   },
   {
+   "id": "d80db06d80cc",
+   "cat": "사회",
+   "tags": [],
+   "title": "JYP에 남을 일 없다더니…'패노메논' 상표권 이전 착수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 15:40",
+   "url": "https://www.hankyung.com/article/202612286015H"
+  },
+  {
    "id": "c90e43f5d3a8",
    "cat": "공시",
    "tags": [
@@ -651,6 +837,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900420"
   },
   {
+   "id": "349e39a2ffe6",
+   "cat": "사회",
+   "tags": [],
+   "title": "544일 비어 있던 검찰총장 인선 시동…추천위 심사 착수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 15:37",
+   "url": "https://www.hankyung.com/article/2026122860407"
+  },
+  {
    "id": "cfe0001391fa",
    "cat": "공시",
    "tags": [
@@ -681,6 +877,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 15:33",
    "url": "https://zdnet.co.kr/view/?no=20261228152936"
+  },
+  {
+   "id": "47b6ece06bb3",
+   "cat": "사회",
+   "tags": [],
+   "title": "새 청사 건립 결국 백지화…서울시 깊어진 '셋방살이' 고민 [관가 포커스]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 15:32",
+   "url": "https://www.hankyung.com/article/202612286070i"
   },
   {
    "id": "c17bc65ef175",
@@ -859,6 +1065,18 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XdkxyQ3ptMUVYOFk1UnE4OWJsNE5HdHBPaWw1eHQ4RlVlLS1URUJ3OWFycXZoYnc0cGdVbUNmREhMSGN0VmFVTWNDT1QtNElhcGc?oc=5"
   },
   {
+   "id": "c5886393fe34",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"3차 세계대전·중국의 대만 침공 부를 수도\"…트럼프, 반도체 수출통제법 서명 거부 - AI포스트",
+   "desc": "\"3차 세계대전·중국의 대만 침공 부를 수도\"…트럼프, 반도체 수출통제법 서명 거부 AI포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 15:06",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZTno4YTdWbVpDNFV3NnV4d1RNUGc5T0V3MjlpeGRUVnpxRUtTLUdDYXUwZ05zN3FaZnN4d1FPZG5BT29BZ3RCX3lrNUM0RGFGRlJMZWFtdlpwRXZOUzBsWEJNanY2LTZOMGdjMTVB0gFyQVVfeXFMUGw3SUFCLU84X1Q4QTNkaW04QmFPMVVsd05NSmtqRHpsU1d1VUF4Q3Qya3VKRUxOMHR3T01RWHRaLVdrTVF4Qks1QXhIMUwwUHJ4UERkTUQyWHJmMVJ1a05GeHNJVlo4RDNMTTlXcVlRSVpB?oc=5"
+  },
+  {
    "id": "d659f3b99ed2",
    "cat": "IT",
    "tags": [],
@@ -978,7 +1196,7 @@
    "tags": [
     "신소재"
    ],
-   "title": "도레이첨단소재, 고분자학회와 '기술교류회' 개최",
+   "title": "도레이첨단소재, 고분자학회와 기술교류회 개최",
    "desc": "[지디넷코리아]도레이첨단소재가 22일 서울 마곡동 본사에서 한국고분자학회 소속 대학 연구진과 '산학협동기술교류회'를 개최했다고 밝혔다. 도레이첨단소재는 올해 학회 회장사다. 도레이첨단소재는 \"학계와 유대 강화와 미래…",
    "src": "ZDNet Korea",
    "date": "2026-12-28 14:57",
@@ -43359,232 +43577,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 15:49",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KUGVpbXNnNkJ2bllSdG9GTmpkeG5hc1AtdkNobEM4Szl2a0taMkZKRmo2Vk5KT2ZIbVRSQlB4SUxsQW1SaF9CMWFNLUpiS3RKQ2c?oc=5"
-  },
-  {
-   "id": "857f7b6c5f67",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"중국, 미국의 반도체 수출 통제에 양대 메모리사 소집\" - SBS 뉴스",
-   "desc": "\"중국, 미국의 반도체 수출 통제에 양대 메모리사 소집\" SBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:49",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oVGRSeWpPQm5RbUZEUkJOUHRaa1E4UWJXckpLbUIwTlJMR3lfeUk4czd5V05JLWxsb2dIZGxpZ2p0V1BqenlTTDkybjBLUkg4MzZXNVNPLWRCMnJrQlVJUVNUaFAxbV9VTUE?oc=5"
-  },
-  {
-   "id": "789ccdef9d19",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中상무부, 美 반도체 수출통제법 통과에 \"반드시 반격할 것\" - 연합뉴스",
-   "desc": "中상무부, 美 반도체 수출통제법 통과에 \"반드시 반격할 것\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:49",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WUDg5UWFtUEstclJWMlJsRjNHb1FNNU9QY3Jab0FaY0FrUHVVUW92aTBvdGJSNWY2QnFDdmtPWkZPWTJfaWdDUGZUVko1N3lyTjZtYVFMREpWLWPSAWBBVV95cUxONkkwVVlTUkUyRXkzTjJ4cmVFRlljN1MzaS1weFJCZXp0NFZvVUFXalJrYnI4b05oczNRN3hiVzlfTVpHQ25IMXpFcW42ZXp2V0l1YUYwRjB5aUMwM0FuUXE?oc=5"
-  },
-  {
-   "id": "fa1a671f9c27",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "한미반도체 향한 우려에 답답한 곽동신, \"미국의 반도체 수출규제 영향 없다\" - 비즈니스포스트",
-   "desc": "한미반도체 향한 우려에 답답한 곽동신, \"미국의 반도체 수출규제 영향 없다\" 비즈니스포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:49",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83d2ROZjUxdmhlcm5GRkhCczhTS1hKQVZLd0dzalNoWDFHWjZId3dnM29jcllid2xWc05LZ3lwVEZXNldmUzZ1WW1lcmVDYXZRbmpNWVVhdXZpUlBxbWpXVEU0ZW1MTnMzcmVueDM4SHB4V2c?oc=5"
-  },
-  {
-   "id": "6f427908989a",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "인포시즈, IPO 준비 착수…2028년 상장 목표",
-   "desc": "[지디넷코리아]인포시즈가 2028년 상장을 목표로 미래에셋증권을 주관사로 선정하고 기업공개(IPO) 준비에 착수했다.인포시즈는 미래에셋증권과 함께 상장 준비를 추진하고, 산업용 인공지능(AI)과 보안 사업을 확대할…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 15:48",
-   "url": "https://zdnet.co.kr/view/?no=20261222154729"
-  },
-  {
-   "id": "e3e41231deb2",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)GS건설 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 15:48",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800516"
-  },
-  {
-   "id": "6b51832ed1ca",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[마켓뷰] 美 반도체 수출 규제 우려에…코스피, 2% 하락 마감 - Chosunbiz",
-   "desc": "[마켓뷰] 美 반도체 수출 규제 우려에…코스피, 2% 하락 마감 Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:46",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUtGbTZ5WEdGRnlvUVUwdGpfNXFtZHZ6ZnQtTG1CdC1rekstNHBlcXdRN0pwa3A4ejhXbkJ2dDRiUEloWG04eFVMa0F6NWFndnBLeThYS0I0RE5aMkNvRGx1NUMwbHZTSTNpaGZIOVJfaldxUk41SFRCQTRuVXNGY2pmZHFJdzFw?oc=5"
-  },
-  {
-   "id": "cb273ba8e518",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)프리티 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 15:45",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000416"
-  },
-  {
-   "id": "b4368f614079",
-   "cat": "업무",
-   "tags": [],
-   "title": "아이언디바이스, 화면서 소리 내는 반도체 개발",
-   "desc": "아이언디바이스가 디스플레이 화면을 진동시켜 소리를 내는 '사운드 온 디스플레이'용 반도체를 개발했다. 글로벌 수요처의 성능 검증과 양산 신뢰성 평가까지 마치면서 상용화를 위한 준비를 마쳤다.아이언디바이스는 22일 필…",
-   "src": "디일렉",
-   "date": "2026-12-22 15:45",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67231"
-  },
-  {
-   "id": "6441992c7245",
-   "cat": "사회",
-   "tags": [],
-   "title": "개발도상국과 우리 기업이 함께 성장하는 전략적 공적개발원조(ODA) [황우진의 글로벌 퍼스펙티브]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 15:43",
-   "url": "https://www.hankyung.com/article/202612225610i"
-  },
-  {
-   "id": "a319937afbb5",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "KLPGA TV, 2026년 유튜브·인스타 인기 콘텐츠 톱5 공개",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-12-22 15:41",
-   "url": "https://www.hankyung.com/article/202612225696i"
-  },
-  {
-   "id": "59f5f5f6bf5f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국, 美 반도체 장비 수출 규제 영향 점검 위해 CXMT·YMTC 소집 - FT - Investing.com 한국어",
-   "desc": "중국, 美 반도체 장비 수출 규제 영향 점검 위해 CXMT·YMTC 소집 - FT Investing.com 한국어",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:40",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XSThqb0paY1RrVm5nRXBwR0tneHR1QmZJWmlHY2JmNHYxZk54bG54d3lXendpcGZEc1hfLTJrcjdjWUd2bmZOOC1OU3Rxc0JidTJhSDRaN3FBel9hUUJ1UWVsajBrb3dGOGRRcm9VRFA?oc=5"
-  },
-  {
-   "id": "ed5a8888af02",
-   "cat": "업무",
-   "tags": [],
-   "title": "콘진원 ‘게임이용자 패널 연구’ 발간…성취·소통 경험, 삶의 만족도와 관련",
-   "desc": "[지디넷코리아]게임에서 성취감을 느끼고 관계에 대한 욕구를 충족한 이용자일수록 삶의 만족도와 자기효능감이 높은 경향을 보인다는 조사 결과가 나왔다.문화체육관광부와 한국콘텐츠진흥원(이하 콘진원)은 게임 이용 경험과 삶…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 15:40",
-   "url": "https://zdnet.co.kr/view/?no=20261222152210"
-  },
-  {
-   "id": "9619e9fb4c6e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 의회, 중국의 첨단 AI 반도체 접근 차단…수출통제 강화 법안 통과 - 프리진경제",
-   "desc": "美 의회, 중국의 첨단 AI 반도체 접근 차단…수출통제 강화 법안 통과 프리진경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:39",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NS3lTZE4xZ2pBUkZiTDZmRzNrQUI3ZGt3Nk8zYUxkc211SUUxZ2thMzZ3VS1oek1vWTRUQlE2RWlGejRWc1laUGJUaDBOSGdJZ0dWdmVGWG90UVVCdk0xekp1cUo5WEpDVVo3aA?oc=5"
-  },
-  {
-   "id": "76257f7b5f7c",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)비트맥스 - [기재정정]타법인주식및출자증권취득결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 15:39",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900496"
-  },
-  {
-   "id": "c4fe40d7737e",
-   "cat": "사회",
-   "tags": [],
-   "title": "25년 전 포장지째 그대로…7500만원에 팔린 포켓몬 카드",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 15:38",
-   "url": "https://www.hankyung.com/article/2026122256557"
-  },
-  {
-   "id": "2a3be07c7e84",
-   "cat": "일반",
-   "tags": [],
-   "title": "주식 팔았는데 현금화가 안된다?…“연말 '28일' 꼭 확인하세요”",
-   "desc": "연말을 앞두고 대출금 상환이나 생활비 마련을 위해 주식을 처분하려는 투자자라면 오는 28일을 매도 마지노선으로 고려해야 한다. 국내 증시는 주식 매매 후 실제 결제까지 2영업일이 걸리는 구조여서 매도 시점에 따라 현…",
-   "src": "전자신문",
-   "date": "2026-12-22 15:37",
-   "url": "https://www.etnews.com/20261222000378"
-  },
-  {
-   "id": "8eb056864b24",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제 강화에 중국 정부 양대 메모리 반도체 기업 소집 - 전남일보|진일보",
-   "desc": "美 반도체 수출통제 강화에 중국 정부 양대 메모리 반도체 기업 소집 전남일보|진일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:36",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nMDFhVmVvZWNLSk5wVGlfd05La3NzQXIzNEZLNUFVamI2eWtQZTBTXzJrckE3dE9ndzdJQ3JGZFJaYkFLSmdraEg2ZFk2QXZhdEhkeDRmVU5xQzdXUm8zeERkekZfNElOZ0VPdUZ3Yw?oc=5"
-  },
-  {
-   "id": "3110ae6a6b94",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 AI칩 수출통제 강화…엔비디아·미중 무역휴전에 어떤 영향? - 이데일리",
-   "desc": "美 AI칩 수출통제 강화…엔비디아·미중 무역휴전에 어떤 영향? 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:35",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZEJWRjZsd01VRXRhSzdQYTcwUWNSQkhONUpRV2UtTHFLNGprbE56WGlzQU15YVB4eFVsSHRBaDRuaEcwQjFUUko2UjVsVkFPc2lXU1N2Z1VLN0YzbG1tWl9XSURMY2pZTksyM2hLLW82SHRQYUZ5TDJlbzRaalVKRA?oc=5"
-  },
-  {
-   "id": "ccbeabfcbc0a",
-   "cat": "경제",
-   "tags": [],
-   "title": "나눔에 혁신을 보태자…도약의 기회가 커졌다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 15:34",
-   "url": "https://www.hankyung.com/article/2026122245611"
-  },
-  {
-   "id": "8c2df7e1f7ca",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"中, 美 추가 수출통제에…양대 메모리사 소집\" - 연합뉴스TV",
-   "desc": "\"中, 美 추가 수출통제에…양대 메모리사 소집\" 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 15:34",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9udWZlMlNFenVGb010ZzdyRV9NUlhUVklUQW9tRkdBdWlxRFRMY1JCcHkyRlRfdzZlYVJVWmwwNFRGZFBPTV9wWHJRLWRrMU1ySWwwNmpFaWJMbnpYRE1PWEI5UnIzSVE?oc=5"
   }
  ]
 }
