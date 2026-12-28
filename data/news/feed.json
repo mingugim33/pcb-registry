@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-29 07:30",
+ "updated": "2026-12-29 07:45",
  "count": 4000,
  "items": [
+  {
+   "id": "588f2be84f4d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)앱클론 - 투자판단관련주요경영사항(임상시험결과) (AT101 (네스페셀) 임상 제1/2상 시험 Topline data 수령)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 07:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900001"
+  },
   {
    "id": "a1c8b8e28a4e",
    "cat": "공시",
@@ -13,6 +25,66 @@
    "src": "DART 공시",
    "date": "2026-12-29 07:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000579"
+  },
+  {
+   "id": "4604e980504b",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"당장 인터넷 선 뽑아라\"…AI 해킹에 발칵 뒤집힌 중국 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 07:23",
+   "url": "https://www.hankyung.com/article/202612286915i"
+  },
+  {
+   "id": "359812f3b440",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"당신 알 바 아니다\"…무기 공급처 묻자 발끈한 트럼프",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 07:21",
+   "url": "https://www.hankyung.com/article/2026122971567"
+  },
+  {
+   "id": "6ff3495d6817",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 한국이 6900억 들이는데…AI칩 주인은 엔비디아? [김주완의 AX 인사이드]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 07:00",
+   "url": "https://www.hankyung.com/article/202612285948i"
+  },
+  {
+   "id": "e124c29f2629",
+   "cat": "경제",
+   "tags": [],
+   "title": "상장회사 합병, 이제 시가 아닌 '공정가액'이 원칙 [서이헌의 법과 기업]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 07:00",
+   "url": "https://www.hankyung.com/article/202612285600i"
+  },
+  {
+   "id": "f15ff802f5ad",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"AI 몰려와도 끄떡없다\"…직장인들 '이 기술' 배우겠다고 난리",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 07:00",
+   "url": "https://www.hankyung.com/article/2026122865271"
+  },
+  {
+   "id": "a2eaa03a9e8d",
+   "cat": "경제",
+   "tags": [],
+   "title": "악취 나는 상가서 시작한 반란…삼성이 3000억 베팅 검토하는 NPU [리벨리온 대해부]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 06:58",
+   "url": "https://www.hankyung.com/article/2026122254686"
   },
   {
    "id": "16b8cbd21eb3",
@@ -49,6 +121,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 06:48",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjZlSktYYmM3WUNJSDQwdG5sUGRBTEpjczZhbGFWZWFFUFZMVV9OTlVSRXVNR1BnVFlWT1ZNTTRiVzdjdE1qTTRoZi1XNkFRQ196RHAwN2R6N0EyNUI1QlhVaE1nVVN6Q1VPZERlSmVlS28xWTdXb3duYzFLamJkdmtlcjlibHl6aGhlWnVXYkhyTjR0QzhmZ3ozcnVVd9IBsgFBVV95cUxPU1Nfazd5akN1b0o0bGRxTTgyWFlHU0JqYnlia3NGQjg0a0h3V1ZSelRaVldSQnhRTTdjaEpQdmMzcFpLYlRnaHUwSDc3V1loUzJ4bVRSS1c4ZGdOQzh0NEJ1d1R3a0M4NWVOYlpMXzdtazlkVkpMTjhHby1zOWs2ZG5GLTdYUkdXZVpTZW85TThoZG5sVmtha29tUXlEUkY5MmtZSU1mRHZsLWFpNmNES2x3?oc=5"
+  },
+  {
+   "id": "d8516425378e",
+   "cat": "경제",
+   "tags": [],
+   "title": "정부 \"충분히 소통했다\"더니…한은 \"이전 가능성 들은 바 없다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 06:42",
+   "url": "https://www.hankyung.com/article/2026122971377"
   },
   {
    "id": "fed26605b6a7",
@@ -43402,90 +43484,6 @@
    "src": "DART 공시",
    "date": "2026-12-22 20:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900983"
-  },
-  {
-   "id": "5052b763ac8d",
-   "cat": "IT",
-   "tags": [],
-   "title": "[부음] 권석윤 한국생명공학연구원장 모친상",
-   "desc": "[지디넷코리아]▲ 이순희씨 별세, 권석윤(한국생명공학연구원장)씨 모친상=쉴낙원 당진장례식장 VIP 1호실(충청남도 당진시 남부로 28), 발인 24일(목) 오전 7시, 장지 홍성추모공원, 정미면 선영. (042)86…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 20:33",
-   "url": "https://zdnet.co.kr/view/?no=20261222203334"
-  },
-  {
-   "id": "55a7fd1686a0",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 서울대 학생총회 개의…조희대 탄핵소추 규탄 논의",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 20:25",
-   "url": "https://www.hankyung.com/article/2026122264257"
-  },
-  {
-   "id": "d2e0d6057fbf",
-   "cat": "사회",
-   "tags": [],
-   "title": "잠옷 차림으로 사라진 10대…3년 10개월 만에 부산서 찾았다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 20:24",
-   "url": "https://www.hankyung.com/article/2026122264217"
-  },
-  {
-   "id": "9ac50f69a1da",
-   "cat": "사회",
-   "tags": [],
-   "title": "김동성, 밀린 양육비 8900만원 갚더니…2심서 실형 면했다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 20:20",
-   "url": "https://www.hankyung.com/article/2026122264187"
-  },
-  {
-   "id": "985503280bb6",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)미래에셋비전스팩4호 - 주권매매거래정지 (상장폐지 사유발생)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 20:18",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900979"
-  },
-  {
-   "id": "9d552731405b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락 - MBC 뉴스",
-   "desc": "美 하원도 대중국 반도체 수출 통제‥삼전·닉스 3~5%대 하락 MBC 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 20:13",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OZk1BSTFTaXhiTFZ1a3IzWVdLZmZxaXJjajY4MEI3SnpJb3NRaHFaR3docHhKdWI5QTlYYk9kNURHQjFsaGVhX2hIenQxU3ZGMm8zaW05VTgxZHNKX2xtMUVRR2plVnhVd2g1WkgzaGI2ek1BcUJPR0pR0gF6QVVfeXFMTjlCckw5enNneEZ3YzF5aVNRdmZ5c2loVUlWR3BQc1RsT3FKOW0yMEJjRG93bXlyVkpfeUpTRjVNaWZlWXl2ZllzeWRYUG5ZU3d4emQtZVd4QkswU1hJQkNrdkZDdmZINHdLcWNJZGR3dGhzNmg0bVNKSWc?oc=5"
-  },
-  {
-   "id": "faef8c883338",
-   "cat": "업무",
-   "tags": [],
-   "title": "“8700만원, 연봉인줄 알았더니 보너스”…30세 연봉 1억4700만원 찍은 반도체 회사 정체",
-   "desc": "일본의 한 반도체 장비업체가 직원들에게 겨울 보너스로 1인당 3700만원이 넘는 금액을 지급했다. 연간 상여금은 8700만원에 달한다. 인공지능(AI) 반도체 시장의 급성장으로 실적이 크게 개선되면서 직원들에게 이익…",
-   "src": "전자신문",
-   "date": "2026-12-22 20:10",
-   "url": "https://www.etnews.com/20261222000415"
-  },
-  {
-   "id": "8f1c20e8fa33",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"포르쉐까지 제쳤다\"…중국이 만든 2억짜리 전기車 정체",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 20:03",
-   "url": "https://www.hankyung.com/article/2026122263897"
   }
  ]
 }

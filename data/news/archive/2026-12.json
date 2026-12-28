@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 18414,
+ "count": 18422,
  "items": [
+  {
+   "id": "588f2be84f4d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)앱클론 - 투자판단관련주요경영사항(임상시험결과) (AT101 (네스페셀) 임상 제1/2상 시험 Topline data 수령)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 07:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900001"
+  },
   {
    "id": "a1c8b8e28a4e",
    "cat": "공시",
@@ -13,6 +25,66 @@
    "src": "DART 공시",
    "date": "2026-12-29 07:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000579"
+  },
+  {
+   "id": "4604e980504b",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"당장 인터넷 선 뽑아라\"…AI 해킹에 발칵 뒤집힌 중국 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 07:23",
+   "url": "https://www.hankyung.com/article/202612286915i"
+  },
+  {
+   "id": "359812f3b440",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"당신 알 바 아니다\"…무기 공급처 묻자 발끈한 트럼프",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 07:21",
+   "url": "https://www.hankyung.com/article/2026122971567"
+  },
+  {
+   "id": "6ff3495d6817",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 한국이 6900억 들이는데…AI칩 주인은 엔비디아? [김주완의 AX 인사이드]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 07:00",
+   "url": "https://www.hankyung.com/article/202612285948i"
+  },
+  {
+   "id": "e124c29f2629",
+   "cat": "경제",
+   "tags": [],
+   "title": "상장회사 합병, 이제 시가 아닌 '공정가액'이 원칙 [서이헌의 법과 기업]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 07:00",
+   "url": "https://www.hankyung.com/article/202612285600i"
+  },
+  {
+   "id": "f15ff802f5ad",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"AI 몰려와도 끄떡없다\"…직장인들 '이 기술' 배우겠다고 난리",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 07:00",
+   "url": "https://www.hankyung.com/article/2026122865271"
+  },
+  {
+   "id": "a2eaa03a9e8d",
+   "cat": "경제",
+   "tags": [],
+   "title": "악취 나는 상가서 시작한 반란…삼성이 3000억 베팅 검토하는 NPU [리벨리온 대해부]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 06:58",
+   "url": "https://www.hankyung.com/article/2026122254686"
   },
   {
    "id": "16b8cbd21eb3",
@@ -49,6 +121,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 06:48",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjZlSktYYmM3WUNJSDQwdG5sUGRBTEpjczZhbGFWZWFFUFZMVV9OTlVSRXVNR1BnVFlWT1ZNTTRiVzdjdE1qTTRoZi1XNkFRQ196RHAwN2R6N0EyNUI1QlhVaE1nVVN6Q1VPZERlSmVlS28xWTdXb3duYzFLamJkdmtlcjlibHl6aGhlWnVXYkhyTjR0QzhmZ3ozcnVVd9IBsgFBVV95cUxPU1Nfazd5akN1b0o0bGRxTTgyWFlHU0JqYnlia3NGQjg0a0h3V1ZSelRaVldSQnhRTTdjaEpQdmMzcFpLYlRnaHUwSDc3V1loUzJ4bVRSS1c4ZGdOQzh0NEJ1d1R3a0M4NWVOYlpMXzdtazlkVkpMTjhHby1zOWs2ZG5GLTdYUkdXZVpTZW85TThoZG5sVmtha29tUXlEUkY5MmtZSU1mRHZsLWFpNmNES2x3?oc=5"
+  },
+  {
+   "id": "d8516425378e",
+   "cat": "경제",
+   "tags": [],
+   "title": "정부 \"충분히 소통했다\"더니…한은 \"이전 가능성 들은 바 없다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 06:42",
+   "url": "https://www.hankyung.com/article/2026122971377"
   },
   {
    "id": "fed26605b6a7",
