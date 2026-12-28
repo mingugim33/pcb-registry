@@ -1,7 +1,139 @@
 {
  "month": "2026-12",
- "count": 17500,
+ "count": 17526,
  "items": [
+  {
+   "id": "860b84a79dda",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한국에이아이컴퓨팅센터 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 09:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000030"
+  },
+  {
+   "id": "7e70b99c2b7c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)발안남양도로 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 09:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000028"
+  },
+  {
+   "id": "ae0f061ea1ea",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한국에이아이컴퓨팅센터 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 09:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000025"
+  },
+  {
+   "id": "5fb16d5b72d7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한국에이아이컴퓨팅센터 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 09:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000023"
+  },
+  {
+   "id": "5713b024a943",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"반도체 수출통제법 서명도 거부권도 않겠다\" - 코리아리포트",
+   "desc": "트럼프 \"반도체 수출통제법 서명도 거부권도 않겠다\" 코리아리포트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 09:10",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nVDc2eDhxdGhKazY0WUpUaS02aFYwbUtVMkFHRGh3WUE1U2xjbEtONGl1SUlWbTVtTUpseFlxMGZxcHVZSktpQTQtR2hxZmRMZWI4WThVbHY4ZnFLRlFiT25vTWQ3Mm50S3dhWWVYZ0Q?oc=5"
+  },
+  {
+   "id": "e68d2bf6b05b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)발안남양도로 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 09:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000022"
+  },
+  {
+   "id": "fdcc544fb6f7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)발안남양도로 - 유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 09:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000019"
+  },
+  {
+   "id": "0281fda74728",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 대중 반도체 수출통제 강화법 서명 거부 : 거부권 행사 없이 오는 1월1일 법률 확정 전망 - Howl.link",
+   "desc": "트럼프 대중 반도체 수출통제 강화법 서명 거부 : 거부권 행사 없이 오는 1월1일 법률 확정 전망 Howl.link",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 09:01",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3OEVaMWpkTUpMbHBGNmRpTHJwQWloV25sM1B1WUdrRE1FNW5jamFtcjZUNnVDcHBoMnhJ?oc=5"
+  },
+  {
+   "id": "c5be3224e259",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권 행사 없이 발효 전망 - 더쎈뉴스",
+   "desc": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권 행사 없이 발효 전망 더쎈뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tNGo4R01QZnMxZEdncF9QVDBkWEdOT0pVVkJqQnhRWjZsbDREOGZrZW5sTmxBN05WMFRkQW5PaXZGaVFzODQzeXFBUVZmOU5LZllvVml5dWw5SXc2eVotNmx3Mm9ENzlB?oc=5"
+  },
+  {
+   "id": "997430122a2e",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "美 반도체법 발효 임박…中 희토류 반격 채비 - 아주경제",
+   "desc": "美 반도체법 발효 임박…中 희토류 반격 채비 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90STVVTS03WW5YREIwV2VwdXYyN1Z0X2xMN1ZFZ2x0LU1MY2NUV1YtczF4dlNraTRXWnNlZGdZUTlpd0V0d19panE1Y2JUYVBXRFZwOVV3clB4UQ?oc=5"
+  },
+  {
+   "id": "aff136254d61",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 반도체 수출통제법 서명 않기로…거부권 행사 없이 발효 허용 - Howl.link",
+   "desc": "트럼프, 대중 반도체 수출통제법 서명 않기로…거부권 행사 없이 발효 허용 Howl.link",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:59",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjaVRxeVlBWDcwdFZGdTVEZFUwS3RmX2VZX1RCSm9meEk3WlRPUW0xOVZ2U05VNWl3a0s0?oc=5"
+  },
   {
    "id": "defd79358916",
    "cat": "공시",
@@ -25,6 +157,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261228085653"
   },
   {
+   "id": "54ea962afb08",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 반도체 수출통제법 서명 거부…거부권 없이 자동 발효 선택 - 주간시사매거진",
+   "desc": "트럼프, 반도체 수출통제법 서명 거부…거부권 없이 자동 발효 선택 주간시사매거진",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:54",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pZEdGa0xHQlZxWTlNeEJSTE04Q3d4VG1MNmtSUURoMmdVMGdLc1NEU3RRTGRQeEFqbjFxTG1SZkJhcUcwLXBIYmp0UHVoREFsWWUzVHJYN29rQ0NyUDFKQXVncHR4VllHSWFYWjl3?oc=5"
+  },
+  {
    "id": "17a15b248f29",
    "cat": "공시",
    "tags": [
@@ -35,6 +179,28 @@
    "src": "DART 공시",
    "date": "2026-12-28 08:53",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800037"
+  },
+  {
+   "id": "fd932b5caa2e",
+   "cat": "일반",
+   "tags": [],
+   "title": "英 공공·민간 잇단 사이버 공격…최대 이통사 보다폰도 뚫려",
+   "desc": "영국에서 사이버 공격이 이어지는 가운데 최대 이동통신업체 보다폰도 사이버 공격을 받았다. 일간 더타임스와 가디언에 따르면 보다폰은 27일(현지시간) 성명에서 “자사의 제한된 디지털 영역에 대한 무단 접근이 확인돼 이…",
+   "src": "전자신문",
+   "date": "2026-12-28 08:53",
+   "url": "https://www.etnews.com/20261228000023"
+  },
+  {
+   "id": "fbed92b0d068",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 반도체 수출 규제 강화에 코스피 하락? '삼성전자-SK하이닉스 매도 우위' - 베이비타임즈",
+   "desc": "미국 반도체 수출 규제 강화에 코스피 하락? '삼성전자-SK하이닉스 매도 우위' 베이비타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:53",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0T1V2RE1pdWp0R2FKWHBjRXVfdTRRMk15TXhQdjlYZG5ROFRxWWY2LUJBQ3lsTm1BUFNBNDdReEFmVU5rbTJlWDRhMXVBVGN0ZjUxSkxNdUVtTUhSclNNb0pBU0JUX1V4eng3TA?oc=5"
   },
   {
    "id": "0cf1f88e0a6e",
@@ -59,6 +225,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261228085230"
   },
   {
+   "id": "2a57a726e706",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “대중 반도체 수출통제법, 3차 세계대전 촉발할 수도”···대통령 서명 없이 발효할 듯 - 경향신문",
+   "desc": "트럼프 “대중 반도체 수출통제법, 3차 세계대전 촉발할 수도”···대통령 서명 없이 발효할 듯 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:48",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02TWNOYkxWbHZTTjNlS2IwdEVzX2VqQ203aVhXb3p5ZjhOYk8ycDJHV2Q2bTNleVFRanZOQVE1N2tyS1IzcUtEdUJwZTNKY04wY0ZsZF9MOWhKczNQN3Nj0gFfQVVfeXFMTTZNY05iTFZsdlNOM2VLYjB0RXNfZWpDbTdpWFdvenlmOE5iTzJwMkdXZDZtM2V5UVFqdk5BUTU3a3JLUjNxS0R1QnBlM0pjTjBjRmxkX0w5aEpzM1A3c2M?oc=5"
+  },
+  {
    "id": "0b12fa5b65d9",
    "cat": "업무",
    "tags": [],
@@ -79,6 +257,30 @@
    "url": "https://www.hankyung.com/article/202612284782i"
   },
   {
+   "id": "da7f253baa68",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 중국 AI 칩 수출 규제 법안 서명 없이 발효…미국 주가지수 선물 하락 - Investing.com 한국어",
+   "desc": "트럼프, 중국 AI 칩 수출 규제 법안 서명 없이 발효…미국 주가지수 선물 하락 Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:42",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Xb0ZmWUdCeS1ROWd1cThWT0I3OThvcmxPdmQzVzFBYmo3RlpsNnIzSXF3dVlTc2RKRDlSX0gzWXFDZS14aHU5bVBjVFkzQjgtZGxYYktEQTJkS3hXbHFSSUR0S2VyYS1TY042VzB6Tlg?oc=5"
+  },
+  {
+   "id": "62dd3a238311",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중국 AI칩 수출규제 법안 통과 허용 - 데일리바이트",
+   "desc": "트럼프, 대중국 AI칩 수출규제 법안 통과 허용 데일리바이트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:42",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDVocTBOYklvQWdkbmwwZ1JOTnhRdHluaUpUYnhHbnN4ZnRkU21RQkpVUmVmTnRuNkFUXzQ3UTJaUjVyc3ZuWTlRQTRDUzV6U0lKYmJVYVVGVUZJTUZBY1JEZjhBc3Vrd0tRZ21QdzhCOVl2anpGNFNPUlh2WVpzNU45azI1NU83V2NSWU9HUjlpRDJ6VEo3UA?oc=5"
+  },
+  {
    "id": "e91059133753",
    "cat": "증권",
    "tags": [],
@@ -87,6 +289,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-28 08:41",
    "url": "https://www.hankyung.com/article/2026122848236"
+  },
+  {
+   "id": "6d3a9e98d475",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"서명은 안 해도 막지는 않는다\"…대중 반도체 수출통제법 새해 첫날 발효 - ISSUE ON (이슈온)",
+   "desc": "트럼프 \"서명은 안 해도 막지는 않는다\"…대중 반도체 수출통제법 새해 첫날 발효 ISSUE ON (이슈온)",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:40",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13cVQySk1SVk10RkVqM2pTbC1xUlpod1YwSUxHWDVfelR1NkZWd0pkRkJiejBVUDQxdnpNelp1TUt5OFd2OGd0b2xuUUtzcnZtaUY4Sm56ZHJ2Znk5YkJfS0c4TDdlT2tPMjRR?oc=5"
   },
   {
    "id": "61a4b660d1f9",
@@ -129,6 +343,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-28 08:35",
    "url": "https://www.hankyung.com/article/202612284732i"
+  },
+  {
+   "id": "2e01feeb3789",
+   "cat": "일반",
+   "tags": [],
+   "title": "오픈AI 사장 “AI 코드도 개발자가 책임져야…정부·민간 안보 표준 시급”",
+   "desc": "인공지능(AI)이 작성한 소프트웨어 코드가 전 세계 디지털 생태계로 확산하는 가운데 AI가 생성한 코드라고 하더라도 최종 책임은 개발자가 져야 한다는 지적이 나왔다. 27일(현지시간) 그레그 브록먼 오픈AI 사장은…",
+   "src": "전자신문",
+   "date": "2026-12-28 08:35",
+   "url": "https://www.etnews.com/20261228000019"
   },
   {
    "id": "242c8c031be3",
@@ -241,6 +465,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 08:26",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aSXRBa2R3WmE4eThqSFl4RDlOZ0F6RDJBODExTjZMTlpid1V3ZHdmcWF4dlBDVHY2QkNuUG13TU5TSXBEczJhV2ZoTjlzREdvOG1QVlA4Um8zUEY4VkFGOEpTTC1zZkNDTEVN?oc=5"
+  },
+  {
+   "id": "370185c7f806",
+   "cat": "일반",
+   "tags": [],
+   "title": "“내년 체르노빌급 대재앙 올수도”…'AI 대부' 힌턴, 초지능 위험 경고",
+   "desc": "'인공지능(AI) 대부'로 불리는 노벨 물리학상 수상자 제프리 힌턴 캐나다 토론토대 명예교수가 내년에 AI 분야의 체르노빌 원전 사고가 일어날 가능성을 경고했다. 힌턴 교수는 27일(현지시간) 미국 ABC 방송 인터…",
+   "src": "전자신문",
+   "date": "2026-12-28 08:26",
+   "url": "https://www.etnews.com/20261228000017"
+  },
+  {
+   "id": "00218cfa2c3f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 반도체 수출통제법 '서명 없는 발효' 선택… 책임 의회로 돌리나 - 서울뉴스통신",
+   "desc": "트럼프, 대중 반도체 수출통제법 '서명 없는 발효' 선택… 책임 의회로 돌리나 서울뉴스통신",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:26",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVzNjZzNwV0dtM3pEaElMSkN0NkdWZ3U3YmlJNDN5OFh5NWJ6Sk9VM0g3V1gxMEo0dGxuTEcyRlRBQXRneV9UT0dQeVNFSUNkSzdCOG9iMjhIOVZndTc1NDdmNEZ5b1ZlMEhOUg?oc=5"
   },
   {
    "id": "7cad7df89298",
@@ -421,6 +667,18 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWkM4Nm5CZUhaNHRLbU0tZGMtWHhQOXhSUmVjYjZ6RkNmUHFaS1E0eEFMOWd0emRVeHRJU01IMGRfempaRFpxbEphNTVIaTZlZUZCM3RodU96Zw?oc=5"
   },
   {
+   "id": "10ee69559e77",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\" - 부산파이낸셜뉴스",
+   "desc": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\" 부산파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 07:55",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aaHBTb0FYUXA2LW1PQ1pzRVFxMWdzTTE1WHB0Z3ZWaW1vTVBLbFQtbS1zWDBwN3ZDM1JUcFFJLTcwa1A1V2pKTzhLVENXN3owVmEycFV6ZElUT1h6?oc=5"
+  },
+  {
    "id": "4c8321d75b62",
    "cat": "업무",
    "tags": [
@@ -573,6 +831,16 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfQU1QdXZMME9VcVdFLWZmdWZtTy1pWk5TVnV1Ry1KSF9SRUJDUGFfZHpoa1o1SERJUThoZFFvTkF5aXNRMWNuYTFHNmNqaE02UFBiMVN5akRlcldWbzJXRzJQS2M3U0RFUkJmT2thWQ?oc=5"
   },
   {
+   "id": "9f4a094f2b3c",
+   "cat": "일반",
+   "tags": [],
+   "title": "금감원, 4대 금융 은행장 인선 집중 점검…농협금융은 제외",
+   "desc": "금융감독원이 내년 초 4대 금융지주의 은행장 선임 절차를 집중적으로 점검한다. 지배구조의 투명성과 공정성 제고가 목표지만, 이세훈 전 금감원 수석부원장이 차기 회장으로 내정된 NH농협금융지주는 대상에서 빠져 이해충돌…",
+   "src": "전자신문",
+   "date": "2026-12-28 07:33",
+   "url": "https://www.etnews.com/20261228000014"
+  },
+  {
    "id": "a7c9e882a950",
    "cat": "국제",
    "tags": [],
@@ -685,6 +953,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 07:22",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lYTZfVWl0X1p3Ukg4WUVsaFNmWTUwQkpnS005QTJnalhfUGVveGxQeEpiZ2lQY09Jb2IzZjV6TjlLWl9SN3owUUc1QWR1RnpJalprSHJVMjItZ1JKcW9vOFA3MG5hbXQ5Sl9QVnFPQWp5azRINDRfR9IBeEFVX3lxTE1lYTZfVWl0X1p3Ukg4WUVsaFNmWTUwQkpnS005QTJnalhfUGVveGxQeEpiZ2lQY09Jb2IzZjV6TjlLWl9SN3owUUc1QWR1RnpJalprSHJVMjItZ1JKcW9vOFA3MG5hbXQ5Sl9QVnFPQWp5azRINDRfRw?oc=5"
+  },
+  {
+   "id": "6a5e114f9595",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법, 서명 않고 발효 허용\" - news.sbs.co.kr",
+   "desc": "트럼프 \"대중 반도체 수출통제법, 서명 않고 발효 허용\" news.sbs.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 07:20",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcDlYX2w2YnNLczJ4ckFiczdjM0ZPNlc1dGFZNE9WOUxDSnl3allycU1OZV9aZnl6VU9EZmZzUDBOYmU3MzV2U25Fa1l2Yl91NldVTmd0dkw3NUNWZ0hlTWE0TjA3TU5mdWM1U3pHS3BFTUVDTGY3aFV1aFAwcWEtNVRFX1F5Y3lvWmZUR1RIcw?oc=5"
   },
   {
    "id": "3b62e461822c",
@@ -917,6 +1197,16 @@
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSHVxRFZOZHhscG40MDQ2dGRucUhuenZOMld6NTl5cDdUQUlaWk5COF9QUHJkeHdKOHp4bTV3LUdSbzBILWNTRmFHZVlPeXRCc2VpOWowZjhpTFBGdmV0ZVhOM0pzYXlOaHQ4Q2tMODhPczVhUzktTG8xbUxBUFU5OTV3ekYxcEhDX1QtWFgzNnJHTDZTMEVFRmdhSGVJeTkwWVhhWExSaDNNdllfZUt1cjU2SWNwQ2hVUjlpUDZfLXBTa3F2NmU1OWJBeG44Z2swQUs4cmRCaTl0UnhYX3RwcDBrdmNuc2RkUE94RFN1ak94NDNTS0RFck1aLXFZZ215c1lkZjVNQ0lEUWlVSlFxc09vTFBWZkFq?oc=5"
   },
   {
+   "id": "cfa7661ab924",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프 “對中 반도체 통제법 탓에 中의 대만 공격 불가피” - 데일리안",
+   "desc": "트럼프 “對中 반도체 통제법 탓에 中의 대만 공격 불가피” 데일리안",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 06:59",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OdVZxMERtdGw3TXREOXRnMmgyQUpuNGZJZi13cHRrTWpGeFNjMVkzbFZTUGFVQjg3VUJMcGxCNjRIcm1wX0x4c2swakdlZFhLVEgtUQ?oc=5"
+  },
+  {
    "id": "9ab6bfd03f93",
    "cat": "일반",
    "tags": [],
@@ -1115,6 +1405,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 06:35",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsWFRQS09fSUNHdURISU1HTVlyYzBmX25MSlRQRzVXMHRDZnRtQzBjNkxPRWJFbDlmcUE3NDM2TktKZEswRFVOdHZqa1E1NXh1WkR5YVVTWV9FcW_SAWBBVV95cUxQZ1lGcDFrQUtULXJuRjNfQW4yN1oyZ2pVWnlNcHRBS2VwRmF5aFpHenRta2VuMFQ3Y1I0X1NDdmRRWjd5MW8tRkJ5S0lZSk1uNEhOZF84X1RodnFSbGU1cjg?oc=5"
+  },
+  {
+   "id": "052faeb11c2c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법 서명 안해…발효는 허용\" - 아시아경제",
+   "desc": "트럼프 \"대중 반도체 수출통제법 서명 안해…발효는 허용\" 아시아경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 06:32",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOckluYklnaHVEdDJKWm80OEJiUzl4Sjd6cjJzai1fWkpqX0F0cWhkVVdsemVPVE1sUkl5TFRmZ190YmVQUm9kU1VxR0J5UjdkNmFhSmsxTy1lLXVIM3FhbmtyZ2lKaWw3b25teXktNlRZOGdQVnpPeG9TOHZ0RDFiQnBR?oc=5"
   },
   {
    "id": "6b193cb520a9",
