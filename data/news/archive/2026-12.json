@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 18328,
+ "count": 18330,
  "items": [
+  {
+   "id": "df9f7a17e358",
+   "cat": "IT",
+   "tags": [],
+   "title": "투썸플레이스 임직원 개인정보 유출…LG CNS 시스템에 불법 접근",
+   "desc": "[지디넷코리아]투썸플레이스 임직원 개인정보가 인사시스템 위탁 운영사인 LG CNS의 지원서비스에 대한 외부 불법 접근으로 유출됐다. 주민등록번호와 급여 지급 내역 등 민감한 개인정보가 유출 항목에 포함됐다.28일 투…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 20:47",
+   "url": "https://zdnet.co.kr/view/?no=20261228204145"
+  },
   {
    "id": "bfbec84319be",
    "cat": "업무",
@@ -25,6 +35,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 20:24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzOVphSVRmdVRSaE9tMDBES2thNVBBMENwOGVCQzA0SldpQUxPU1kxWnlYS19EOG1aNjM4ZHdkMkNqNzBhX29kN2x6UURNaURNS2MxTGdxaDVzZUhEdXVHaW9RczZSckRhcExIY2xNelk?oc=5"
+  },
+  {
+   "id": "3d0c05d2d16a",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 쿠바 대통령 \"확전 피하기 위해 가능한 모든 노력할 것\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 20:14",
+   "url": "https://www.hankyung.com/article/2026122869107"
   },
   {
    "id": "eaec8b3eecb1",

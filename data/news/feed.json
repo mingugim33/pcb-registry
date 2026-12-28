@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-28 20:45",
+ "updated": "2026-12-28 21:00",
  "count": 4000,
  "items": [
+  {
+   "id": "df9f7a17e358",
+   "cat": "IT",
+   "tags": [],
+   "title": "투썸플레이스 임직원 개인정보 유출…LG CNS 시스템에 불법 접근",
+   "desc": "[지디넷코리아]투썸플레이스 임직원 개인정보가 인사시스템 위탁 운영사인 LG CNS의 지원서비스에 대한 외부 불법 접근으로 유출됐다. 주민등록번호와 급여 지급 내역 등 민감한 개인정보가 유출 항목에 포함됐다.28일 투…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 20:47",
+   "url": "https://zdnet.co.kr/view/?no=20261228204145"
+  },
   {
    "id": "bfbec84319be",
    "cat": "업무",
@@ -25,6 +35,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 20:24",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzOVphSVRmdVRSaE9tMDBES2thNVBBMENwOGVCQzA0SldpQUxPU1kxWnlYS19EOG1aNjM4ZHdkMkNqNzBhX29kN2x6UURNaURNS2MxTGdxaDVzZUhEdXVHaW9RczZSckRhcExIY2xNelk?oc=5"
+  },
+  {
+   "id": "3d0c05d2d16a",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 쿠바 대통령 \"확전 피하기 위해 가능한 모든 노력할 것\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 20:14",
+   "url": "https://www.hankyung.com/article/2026122869107"
   },
   {
    "id": "eaec8b3eecb1",
@@ -1119,7 +1139,7 @@
    "id": "1e243a9eb9bb",
    "cat": "IT",
    "tags": [],
-   "title": "\"이건 미친 짓\"…'AI 대부' 경고한 2027년 대재앙의 실체",
+   "title": "돈 있어도 못 쓰는 AI 나왔다…오픈AI가 꺼내 든 '섬뜩한 룰'",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-28 17:55",
@@ -1649,7 +1669,7 @@
    "id": "754bc941d52a",
    "cat": "국제",
    "tags": [],
-   "title": "對中 칩 통제법 서명 않는 트럼프…발효는 허용",
+   "title": "中 의식했나…트럼프 서명 없이 칩 통제법 발효",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-28 17:35",
@@ -43451,26 +43471,6 @@
    "src": "DART 공시",
    "date": "2026-12-22 17:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800910"
-  },
-  {
-   "id": "11bf7506d55e",
-   "cat": "경제",
-   "tags": [],
-   "title": "송지연 BCG MD파트너 \"美 월마트 뚫기 전 틱톡·인스타부터 잡아라\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:59",
-   "url": "https://www.hankyung.com/article/2026122262031"
-  },
-  {
-   "id": "104a996701eb",
-   "cat": "사회",
-   "tags": [],
-   "title": "김민재 학생 등 '대한민국 인재상' 수상",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 17:59",
-   "url": "https://www.hankyung.com/article/2026122262071"
   }
  ]
 }
