@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-29 01:30",
+ "updated": "2026-12-29 02:00",
  "count": 4000,
  "items": [
+  {
+   "id": "d150ac59e2b7",
+   "cat": "증권",
+   "tags": [],
+   "title": "쿠바 공습에 미·중 갈등까지…다시 힘받는 '킹달러'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 01:36",
+   "url": "https://www.hankyung.com/article/202612297048i"
+  },
+  {
+   "id": "47c6934b5e4c",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 \"쿠바 측이 '올바른 답' 내놓지 않으면 끝난 것 아니야\" [이상은의 워싱턴나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 01:23",
+   "url": "https://www.hankyung.com/article/202612297039i"
+  },
   {
    "id": "50e688beb68b",
    "cat": "업무",
@@ -13,6 +33,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 01:16",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYNG9aT25uUlR0M0RIcGJnSDVJYXo3VlNUcWtzMXNuVjc3ZGhmWVZ4b01icDcyX2hRU2F1c1Z2ZUc3bk4wRUZ3ajNFaEZGTUFfYXRMbFRIWWE1UEVPbEdNSk1HOEk?oc=5"
+  },
+  {
+   "id": "7d23d89a3d55",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프, 쿠바 군사시설 기습 공격",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 00:53",
+   "url": "https://www.hankyung.com/article/202612297038i"
   },
   {
    "id": "bf7c7af290f0",
@@ -820,7 +850,7 @@
    "id": "075e49fb4861",
    "cat": "사회",
    "tags": [],
-   "title": "경기 하남 '미사·감일2지구' 문화·첨단산업 자족도시 추진",
+   "title": "경기 하남 '미사·감일2지구'…문화·첨단산업 자족도시 추진",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-28 18:37",
@@ -1434,7 +1464,7 @@
    "id": "44b47dcb39c0",
    "cat": "증권",
    "tags": [],
-   "title": "ETF가 연말에 쓸어담은 종목 [한경 프리미엄9 TODAY]",
+   "title": "반등하는 테슬라, 투자전략 짜보니 [한경 프리미엄9 TODAY]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-28 18:02",
@@ -1872,7 +1902,7 @@
    "id": "78895e6e639a",
    "cat": "업무",
    "tags": [],
-   "title": "정덕구 이사장 \"반도체 산업 같은 '초크포인트' 지켜야…노사안정·교육시스템 개선이 정부 할 일\"",
+   "title": "\"반도체 산업 같은 '초크포인트' 지켜야…노사안정·교육시스템 개선이 정부 할 일\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 17:44",
@@ -43446,36 +43476,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 18:24",
    "url": "https://www.hankyung.com/article/2026122261571"
-  },
-  {
-   "id": "adfc8f97acfe",
-   "cat": "경제",
-   "tags": [],
-   "title": "무심코 시켜 먹던 배달 치킨…2028년부터 달라지는 '이것'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 18:22",
-   "url": "https://www.hankyung.com/article/2026122261631"
-  },
-  {
-   "id": "4a8605389815",
-   "cat": "IT",
-   "tags": [],
-   "title": "SK바이오팜, 방사성 항암제 첫 임상 투약",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-22 18:21",
-   "url": "https://www.hankyung.com/article/2026122261641"
-  },
-  {
-   "id": "4845e5b41268",
-   "cat": "IT",
-   "tags": [],
-   "title": "메타바이오 소액주주 '경영권 캐스팅보트' 쥐나",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-22 18:21",
-   "url": "https://www.hankyung.com/article/2026122261621"
   }
  ]
 }
