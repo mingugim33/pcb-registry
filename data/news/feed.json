@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 03:45",
+ "updated": "2026-12-29 04:00",
  "count": 4000,
  "items": [
   {
@@ -53,6 +53,19 @@
    "src": "한국경제 국제",
    "date": "2026-12-29 01:23",
    "url": "https://www.hankyung.com/article/202612297039i"
+  },
+  {
+   "id": "df5c05dbce01",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재"
+   ],
+   "title": "[미국 특징주] 美 반도체 규제에 中 보복 우려…희토류주 급등 - 뉴스핌",
+   "desc": "[미국 특징주] 美 반도체 규제에 中 보복 우려…희토류주 급등 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 01:18",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zUzF6QnN2LU9Ocjd5dE5iQnBWZE9WUmhvNV8zSS1xV2ExQzFwbkhuSG9CeFQ5VFlfZDFlSVdhS0RxcVE2clFqMEVRRUhodGh6eTZxM3YtVU44dzY2?oc=5"
   },
   {
    "id": "50e688beb68b",
@@ -192,6 +205,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 23:42",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TWWhpZmFjQWVIS3M5dkszSG9CbGEyd1FQblhMSlowcDJIZ2JaOEUwM1dJb3Z0Snp2UzFIY2pERVVLSl9FNGJ2NHd5YkhtaFhfaWFfVkg2WHBLeC1NamlIbGZ1eU5RRjY4VWRKYkRmb1lxdw?oc=5"
+  },
+  {
+   "id": "c585b195a5f1",
+   "cat": "업무",
+   "tags": [],
+   "title": "KDIA: OLED monitor and laptop panel market to grow 30% in 2027, while the total display market remains flat",
+   "desc": "The Korea Display Industry Association (KDIA) expects the OLED panel market for monitors and laptops to grow by about 30…",
+   "src": "OLED-Info",
+   "date": "2026-12-28 23:42",
+   "url": "https://www.oled-info.com/kdia-oled-monitor-and-laptop-panel-market-grow-30-2027-while-total-display"
   },
   {
    "id": "7b29b4cd5e8d",
@@ -715,6 +738,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 19:12",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZml6LUdPclRDdkRWSksyWG5QR25WeUs2VHViV1lZNkFZOUJGMlZDZDhYYVhQYWZrWVZLUXBPNjBBR2o1ZUZheXFzTnhyZDVubmMxLVF5UlhPR3dPTFpjbnFwZXZpQUZBWUszd1hLRVFXNVVsTTBxRA?oc=5"
+  },
+  {
+   "id": "86850959116d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "칩 수출통제 법안 우려에 미국 반도체주 하락 - TradingView",
+   "desc": "칩 수출통제 법안 우려에 미국 반도체주 하락 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 19:12",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoVUdIVG1PenpNOXhVYi1LdWZuaDFPNXozUEhUbGtINlRWSkRTSXN2NGpIVHByWDAzX3hJbVZuVWpIeFBnbGdIY3U1cE13TmNYVU1rdDZnVHc0TmpuUkxuUE5adXJ1UnU3S3BLZVNlNXVadUstVUhn?oc=5"
   },
   {
    "id": "995b5bcbee7d",
@@ -43438,42 +43473,6 @@
    "src": "DART 공시",
    "date": "2026-12-22 18:55",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000671"
-  },
-  {
-   "id": "1bbce36ae086",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)SKAI - 주요사항보고서(유형자산양수결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 18:55",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000670"
-  },
-  {
-   "id": "bc782bf0df47",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)아이티아이즈 - 주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 18:51",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000669"
-  },
-  {
-   "id": "3f45838bb852",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[마켓뷰] 美 반도체 수출 규제 우려에…코스피, 2% 하락 마감 - Chosunbiz",
-   "desc": "[마켓뷰] 美 반도체 수출 규제 우려에…코스피, 2% 하락 마감 Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 18:51",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUtGbTZ5WEdGRnlvUVUwdGpfNXFtZHZ6ZnQtTG1CdC1rekstNHBlcXdRN0pwa3A4ejhXbkJ2dDRiUEloWG04eFVMa0F6NWFndnBLeThYS0I0RE5aMkNvRGx1NUMwbHZTSTNpaGZIOVJfaldxUk41SFRCQTRuVXNGY2pmZHFJdzFw0gGcAUFVX3lxTE1QS3ZTX0xYN1ZVdmVEQ1FqdXBfMGFzTHowaTBGSko0d3VYai1CRGc1NkxtWlFrWDYyaXZkRVVpTjI1SWZ2NUV4OENyUlNQNTF1SUpiSUVVY251ci0tY1drZ2tJSFh6WnhCV2ZxTTdUVEJVSlpQbFZTQWFDNk1jYnZSSlN0WnBxNHFQaUxWVjlUbDRIZXRKaDlRNmhYdw?oc=5"
   }
  ]
 }
