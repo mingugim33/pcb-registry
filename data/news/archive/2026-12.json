@@ -1,7 +1,127 @@
 {
  "month": "2026-12",
- "count": 18167,
+ "count": 18187,
  "items": [
+  {
+   "id": "815fc6bde2e5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)STX - [기재정정]타법인주식및출자증권처분결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 18:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800841"
+  },
+  {
+   "id": "cf53b82650ef",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비츠로시스 - [기재정정]주요사항보고서(자기전환사채매도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 18:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000578"
+  },
+  {
+   "id": "e48a797e7fd8",
+   "cat": "증권",
+   "tags": [],
+   "title": "가치주의 역습…성장주보다 더 '성장'했다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:08",
+   "url": "https://www.hankyung.com/article/2026122865111"
+  },
+  {
+   "id": "a67d9c2db219",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이오플로우 - 주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 18:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000574"
+  },
+  {
+   "id": "8d95771095f2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동부건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 18:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800774"
+  },
+  {
+   "id": "1f58ece4f666",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)스코넥 - 기타시장안내 (코스닥시장위원회 개최 결과 및 상장폐지 결정 안내)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 18:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900810"
+  },
+  {
+   "id": "2ff33d1285d0",
+   "cat": "증권",
+   "tags": [],
+   "title": "'파죽지세' 안랩, 시총 100위 진입",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:04",
+   "url": "https://www.hankyung.com/article/2026122865061"
+  },
+  {
+   "id": "4a799f7d69c8",
+   "cat": "증권",
+   "tags": [],
+   "title": "내년 만기 회사채 75조…고금리 청구서 비상등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:03",
+   "url": "https://www.hankyung.com/article/2026122865091"
+  },
+  {
+   "id": "73f3f4abc30d",
+   "cat": "증권",
+   "tags": [],
+   "title": "[단독] 신동국, 한미약품 주식으로 EB 발행 추진",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:03",
+   "url": "https://www.hankyung.com/article/2026122865041"
+  },
+  {
+   "id": "44b47dcb39c0",
+   "cat": "증권",
+   "tags": [],
+   "title": "ETF가 연말에 쓸어담은 종목 [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:02",
+   "url": "https://www.hankyung.com/article/2026122866511"
+  },
+  {
+   "id": "a662e87c5daf",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"외국인 돌아와야 1월 효과\"…컴백의 조건은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:00",
+   "url": "https://www.hankyung.com/article/2026122865081"
+  },
   {
    "id": "8ef4c7c5f09f",
    "cat": "IT",
@@ -37,6 +157,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800779"
   },
   {
+   "id": "09a96367be1e",
+   "cat": "일반",
+   "tags": [],
+   "title": "美, 쿠바 정밀 타격…韓 금융·산업·안보 영향 촉각",
+   "desc": "도널드 트럼프 미국 대통령은 28일(현지시간) 소셜미디어 트루스소셜을 통해 미군과 미 남부사령부가 쿠바에 대한 정밀 타격을 단행했다고 밝혔다. 트럼프 대통령은 아바나항의 군사시설과 해군 조선소를 파괴하고 공격용 드론…",
+   "src": "전자신문",
+   "date": "2026-12-28 17:54",
+   "url": "https://www.etnews.com/20261228000427"
+  },
+  {
    "id": "258d4730c19c",
    "cat": "공시",
    "tags": [
@@ -47,6 +177,18 @@
    "src": "DART 공시",
    "date": "2026-12-28 17:53",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000559"
+  },
+  {
+   "id": "d77bba55f4f3",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황이 좋아해서?…화사 30분 공연에 4억 썼다는 대만기업",
+   "desc": "대만 정보기술(IT) 기업 기가바이트가 창립 40주년 행사에 가수 화사를 초청하면서 약 4억원의 공연료를 지급했다는 보도가 나왔다. 젠슨 황 엔비디아 최고경영자(CEO)가 평소 화사의 팬이라고 밝힌 만큼, 황 CEO…",
+   "src": "전자신문",
+   "date": "2026-12-28 17:51",
+   "url": "https://www.etnews.com/20261228000426"
   },
   {
    "id": "ea7c19bc2e2f",
@@ -69,6 +211,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 17:45",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800763"
+  },
+  {
+   "id": "943e9a182920",
+   "cat": "일반",
+   "tags": [],
+   "title": "노후자금 5억? 13년이면 동나…“다 큰 자녀 돈 주지 마라” 말리는 전문가",
+   "desc": "은퇴 시점에 5억원의 자산을 확보했더라도 매달 350만원을 지출한다면 74세 무렵에는 노후자금이 모두 소진될 수 있다는 분석이 제기됐다. 자녀의 경제적 자립을 돕는 것도 중요하지만, 부모 자신의 노후 대책을 먼저 마…",
+   "src": "전자신문",
+   "date": "2026-12-28 17:44",
+   "url": "https://www.etnews.com/20261228000425"
   },
   {
    "id": "cfd89fea26da",
@@ -285,6 +437,16 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KQnBoaHVnQnNiNEhsUklyWEFJUV82V2lwVnRhOF85QzQwV3JCWEdIOV93S01QdGRneW9ZdjBpMUszR3FfQWpyYnRDZDdYaHJndlU3U19MT3hrQWRJSjEtM18ybExSSmh6?oc=5"
   },
   {
+   "id": "1366f454ea6c",
+   "cat": "증권",
+   "tags": [],
+   "title": "농협 추가과세 추진에…\"農心 잃을라\" 힘 합친 여야",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 17:29",
+   "url": "https://www.hankyung.com/article/2026122864931"
+  },
+  {
    "id": "b92d6c029ad2",
    "cat": "공시",
    "tags": [
@@ -295,6 +457,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 17:28",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900746"
+  },
+  {
+   "id": "8ff1cb0e684d",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"대여투쟁 집중할 때\"…국힘 안팎서 보수 대통합 목소리 커져",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 17:28",
+   "url": "https://www.hankyung.com/article/2026122864871"
   },
   {
    "id": "87ec0d162578",
@@ -672,6 +844,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-28 17:13",
    "url": "https://www.hankyung.com/article/202612286365g"
+  },
+  {
+   "id": "f7ce3f51eadf",
+   "cat": "증권",
+   "tags": [],
+   "title": "트럼프, 또 너냐…2% 넘게 하락한 코스피, 더 두려운 내일",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 17:13",
+   "url": "https://www.hankyung.com/article/202612286349i"
   },
   {
    "id": "58586fe0c0c8",
@@ -1281,6 +1463,18 @@
    "url": "https://www.hankyung.com/article/202612286307i"
   },
   {
+   "id": "df384ad7dedf",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 강화 임박…中 \"한국과 협력 확대해야\" - 아이뉴스24",
+   "desc": "美 반도체 수출통제 강화 임박…中 \"한국과 협력 확대해야\" 아이뉴스24",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:37",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DMVVRSEM0RGRxQWdUbWtmaTItbTdHRnVUNFFkZ1UwamhXYl9kUGwta0V2RmZUckFNLVVjck5hbnpiZUIzd0FDdW1Dbw?oc=5"
+  },
+  {
    "id": "a5a9b5d359ed",
    "cat": "국제",
    "tags": [],
@@ -1439,6 +1633,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 16:28",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mcndIb2ZFcElkWWVCd21ENkhnQUNaSHByMlJJaTVvSUxkWUI5NEpxb09TNHNnanhCWFpZRjU5NFpPNjZOdE5KSGdudjA5RkRMV1l2cWpjQmxudzDSAWBBVV95cUxQeTE2WHJKZkpNaHBpMHBURk9XNVJVX0dlbTc1U2kwUW1CT1I2WGFQSVN0VWpMQV9heVpTaTNSNmoxaWhhTWwtRXNKWTc3SWo4N2ZqNmJackZHbXp5QllobXQ?oc=5"
+  },
+  {
+   "id": "3a704123d9b5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합) - 매일경제 마켓",
+   "desc": "미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합) 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:28",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kVmJBT3J3WkFGekZmY3RnakhjS1NHZmNIanVNeXk2czhSbFFZS3hMNElFYVIwaWxjcGhlN01BX0lUbURfVkY2SVJmcUhNVEc0WVE?oc=5"
   },
   {
    "id": "7405cb0a1786",
@@ -5818,6 +6024,18 @@
    "src": "DART 공시",
    "date": "2026-12-28 10:17",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800116"
+  },
+  {
+   "id": "8bdd3be9c0f3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 반도체 수출통제법 서명 거부…내년 1월 발효 전망 - 엠에스투데이",
+   "desc": "트럼프, 대중 반도체 수출통제법 서명 거부…내년 1월 발효 전망 엠에스투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:17",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12MG5Relg1R2hWUTV4aUtfMnlQdG54eHJ5WUE5ZUpNbXpxOHZEWm14d1hIUVFXeFprQlpwVU55cmxILUd2Qjlhdk8zUzFHbG11QnpheVdIbENETWZrWXZNcE1YTWVEbVREeXdwadIBcEFVX3lxTFBiX2FRZ0dYaS1UVGo1LXJ6SDlRM09iWkM3cXE4X3M4YUxFek5ndW5ZTE9ldXFPSGdDZURPaEYzSXUzaGt3TE1vZDQ5V0dpWWNadmRrWnlJWnlUMWhYMUYxd21uRm9YemVETG1QQUFueEw?oc=5"
   },
   {
    "id": "34027d19a3f8",
