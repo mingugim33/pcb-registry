@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-28 15:30",
+ "updated": "2026-12-28 15:45",
  "count": 4000,
  "items": [
+  {
+   "id": "c5012d46d8f3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)금호건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800437"
+  },
+  {
+   "id": "acb27e7652b9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제닉스로보틱스 - 투자판단관련주요경영사항 (중국 샤먼 티안마 물류자동화설비 공급사업 낙찰자 선정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900419"
+  },
+  {
+   "id": "714cdee6ff74",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)퍼시픽개발 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000369"
+  },
+  {
+   "id": "21cc22e25b40",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)기가비스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900416"
+  },
+  {
+   "id": "c90e43f5d3a8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨큐브 - 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900438"
+  },
+  {
+   "id": "cc6782a21bd3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔비알모션 - [기재정정]주요사항보고서(전환사채매수선택권행사자지정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000355"
+  },
+  {
+   "id": "9cbb96be3641",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이엔셀 - [기재정정]투자판단관련주요경영사항(임상시험계획변경승인) (샤르코마리투스(CharcotMarieTooth disease, CMT) 1A형 환자를 대상으로 EN001의 유효성 및 안전성을 평가하기 위해 1b/2a상 임상시험계획 변경승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:37",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900420"
+  },
+  {
+   "id": "cfe0001391fa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제테마 - [기재정정]주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000338"
+  },
   {
    "id": "c17bc65ef175",
    "cat": "공시",
@@ -37,6 +133,18 @@
    "src": "DART 공시",
    "date": "2026-12-28 15:26",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900346"
+  },
+  {
+   "id": "7042d50e038d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 中 반도체 수출 통제 본격화…두산, 생산거점 다변화로 CCL 성장 '가속' - 뉴시스",
+   "desc": "美, 中 반도체 수출 통제 본격화…두산, 생산거점 다변화로 CCL 성장 '가속' 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 15:24",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hTlM3ZnNPekZSbTRob3hkTjRGNDRkSEp2aWpYSENYeDBObXlLUF9YSER3Y3NZeDYyQUhNeTdMQkJ6WVI4TDJuZmRhaWEwZ1g0SXpwbllxRk1xNGpxLVBEMdIBeEFVX3lxTFBKMjdaSmF2cDFmbzZaYWtqRGd6aDUyNC1oWm9oQmROQk9RZU5hYTNSMU9ua25UbGlseHliMlZqZnktOEVUNjh6Y2lNelVIeW1leFhwT2wxWXpIb1IyZzRnMkdqZVVZczhDVEdlcm10TDdjZS1aOHZqYQ?oc=5"
   },
   {
    "id": "8328ff599a5b",
@@ -103,6 +211,18 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tWV8weTE3NHg5ckpzUE9OYk1reWlkTFBhUWR3NU04eHVXdm1jWDdaZ2dkMFotdU0wazZpMm9wOHpXYlRCbEMwWWNLRlFlcEVKdGM2Q0FFRndGSEXSAWBBVV95cUxOcUprOXB2d19XUTdfM3piN19aUy1nQ05hZnNkS2lqUlFkT2tyQnp5WEJMcHVYWWpoYjRHaEJ3Qkpkd0RZeHNhMDBCUnRSeHFfTnZXYmhOcFBPZ1NrSkFGQU8?oc=5"
   },
   {
+   "id": "8a376ea85c86",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도 - 매일경제 마켓",
+   "desc": "美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 15:08",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XdkxyQ3ptMUVYOFk1UnE4OWJsNE5HdHBPaWw1eHQ4RlVlLS1URUJ3OWFycXZoYnc0cGdVbUNmREhMSGN0VmFVTWNDT1QtNElhcGc?oc=5"
+  },
+  {
    "id": "d659f3b99ed2",
    "cat": "IT",
    "tags": [],
@@ -136,7 +256,7 @@
    "id": "863376afffa3",
    "cat": "경제",
    "tags": [],
-   "title": "[단독] SK하이닉스, '3D 적층 디램' 넥스트 HBM으로 낙점..삼성과 정면 승부",
+   "title": "[단독] SK하이닉스, '3D 적층 디램' 넥스트 HBM으로 낙점…삼성과 정면 승부",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 15:01",
@@ -146,7 +266,7 @@
    "id": "40d8207a4604",
    "cat": "경제",
    "tags": [],
-   "title": "\"굳이 서울에 있어야 하나\"…IT 기업들 흔드는 광주의 '月 15만원 GPU'",
+   "title": "굳이 서울에 있어야 하나…AI 기업들 광주에 눈 돌린 까닭",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 15:01",
@@ -1171,6 +1291,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-28 13:49",
    "url": "https://www.hankyung.com/article/202612284965i"
+  },
+  {
+   "id": "f2922cfb9b72",
+   "cat": "일반",
+   "tags": [],
+   "title": "'세제혜택' 효과 중고폰 안심거래 사업자 급증…통신비 인하 효과 기대",
+   "desc": "중고단말 안심거래 사업자 신규 인증이 이달 들어 전월 대비 두 배 가까이 늘어나며 올해 들어 월 최대치를 기록했다. 정부가 중고단말 매입세액공제 특례 시행을 예고하면서 정책 효과가 반영됐다는 분석이다. 28일 한국정…",
+   "src": "전자신문",
+   "date": "2026-12-28 13:49",
+   "url": "https://www.etnews.com/20261228000256"
   },
   {
    "id": "97d9f2616691",
@@ -43427,126 +43557,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-22 14:57",
    "url": "https://www.hankyung.com/article/202612225393i"
-  },
-  {
-   "id": "8d00a076fb29",
-   "cat": "일반",
-   "tags": [],
-   "title": "“사유지는 어려워” 기대했던 정부마저 선긋기…아파트 배달 갈등 장기화 우려",
-   "desc": "아파트 단지 내 배달 오토바이 출입을 둘러싼 입주민과 라이더 간 갈등이 장기화할 전망이다. 업계는 최근 정부가 배달 플랫폼 기업과 만난 자리에서 해법을 모색할 것으로 기대했지만 구체적인 대책 논의는 없었던 것으로 확…",
-   "src": "전자신문",
-   "date": "2026-12-22 14:56",
-   "url": "https://www.etnews.com/20261222000355"
-  },
-  {
-   "id": "584f528f4c89",
-   "cat": "사회",
-   "tags": [],
-   "title": "양손 모아도 성추행 오해…\"차라리 지하철 남녀 칸 나눠달라\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 14:56",
-   "url": "https://www.hankyung.com/article/2026122255017"
-  },
-  {
-   "id": "a8b530a1786c",
-   "cat": "IT",
-   "tags": [],
-   "title": "경콘진, 올해 해양 쓰레기 1.1톤 수거…소아암재단에 헌혈증 기부",
-   "desc": "[지디넷코리아]경기콘텐츠진흥원(이하 경콘진) 임직원들이 올해 오이도항과 월곶항에서 해양 쓰레기 약 1.1톤을 수거하고, 단체 헌혈로 모은 헌혈증을 한국소아암재단에 기부했다.경콘진은 올해 임직원이 참여하는 환경 보호,…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 14:55",
-   "url": "https://zdnet.co.kr/view/?no=20261222145537"
-  },
-  {
-   "id": "9c067754ac2b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)시너지이노베이션 - 기타경영사항(자율공시) (자기사채(제14회차 전환사채) 소각 결정의 건)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 14:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900393"
-  },
-  {
-   "id": "543ff5c6e632",
-   "cat": "IT",
-   "tags": [],
-   "title": "문체부, '국립5·18민주항쟁역사관' 신설",
-   "desc": "[지디넷코리아]문화체육관광부(장관 강유정, 이하 문체부)는 옛 전남도청의 보존·관리와 5·18민주화운동 역사 자료의 수집·조사·전시·교육 등을 상시 수행할 ‘국립5·18민주항쟁역사관(이하 5·18민주항쟁역사관)’을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 14:53",
-   "url": "https://zdnet.co.kr/view/?no=20261222145329"
-  },
-  {
-   "id": "5f334522a211",
-   "cat": "IT",
-   "tags": [],
-   "title": "SKB 분할 인허가 마무리...AIDC 전문 'SK호라이즌' 출범 초읽기",
-   "desc": "[지디넷코리아]SK브로드밴드의 데이터센터와 해저케이블 사업을 전담할 AI 인프라 전문기업 SK호라이즌 출범이 초읽기에 들어갔다. 방송미디어통신위원회에 이어 과학기술정보통신부까지 법인 분할을 승인하면서 내년 2월 신설…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 14:52",
-   "url": "https://zdnet.co.kr/view/?no=20261222145102"
-  },
-  {
-   "id": "d1a2af341ab7",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "제3회 민-관 산업안보 대화 개최…美수출통제법 영향 점검",
-   "desc": "[지디넷코리아]전 세계 반도체 공급망을 둘러싼 불확실성이 커지는 가운데, 우리 정부과 기업이 대응방안을 함께 마련하기 위해 머리를 맞댄다. 22일 산업통상부는 서울 강남구 무역안보관리원에서 반도체 분야 주요기업 및…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 14:52",
-   "url": "https://zdnet.co.kr/view/?no=20261222140847"
-  },
-  {
-   "id": "2f70214d58a9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)HJ중공업 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 14:52",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800404"
-  },
-  {
-   "id": "63dcc582d682",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "제3회 민-관 산업안보 대화 개최…美수출통제법 영향 점검 - 지디넷코리아",
-   "desc": "제3회 민-관 산업안보 대화 개최…美수출통제법 영향 점검 지디넷코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 14:52",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ST0htSDAtZzBKaW5Gamt4VGF5aWJTVGZzWGtVTV9IeHBjYWdPUm81NzdlbWdCZVhhaE9HRHdFZk5lU05LOWZZcmNMQTV4UjJYdlNBTlZB?oc=5"
-  },
-  {
-   "id": "12353c1fead9",
-   "cat": "경제",
-   "tags": [],
-   "title": "내년 중소기업 정책자금 5조2506억원…올해보다 18.5% 확대",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 14:52",
-   "url": "https://www.hankyung.com/article/202612225336i"
-  },
-  {
-   "id": "ff350071b77f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "한국, 美 추가 관세 압박에 “기존 15% 합의 유지해야” - https://www.sisaworld.kr/",
-   "desc": "한국, 美 추가 관세 압박에 “기존 15% 합의 유지해야” https://www.sisaworld.kr/",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 14:51",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDRE1iWnA3ZGZtRmdtX0Qwckw0eThJdEdLQzRpQnMyYk1sSFgtclhWeXVpXzVDNVBZU0pZNF9xVjJ2TmNLdEx2UHVZQmkxeXdjMnBxTXByektyR3ZoUlJtVHlKYkpHWUFMTWc?oc=5"
   }
  ]
 }
