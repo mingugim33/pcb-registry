@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-28 21:30",
+ "updated": "2026-12-28 21:45",
  "count": 4000,
  "items": [
+  {
+   "id": "e31129846046",
+   "cat": "국제",
+   "tags": [],
+   "title": "12시간 동안 턱걸이 5011개…기네스 신기록 나왔다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 21:20",
+   "url": "https://www.hankyung.com/article/2026122869497"
+  },
   {
    "id": "3bae2467167f",
    "cat": "사회",
@@ -114,7 +124,7 @@
    "id": "3d0c05d2d16a",
    "cat": "국제",
    "tags": [],
-   "title": "[속보] 쿠바 대통령 \"확전 피하기 위해 가능한 모든 노력할 것\"",
+   "title": "쿠바 \"美 공격 명분은 허위…공격용 무기 개발한 적 없어\"",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-28 20:14",
@@ -174,7 +184,7 @@
    "id": "17be3c0281ef",
    "cat": "증권",
    "tags": [],
-   "title": "37만전자 기대했는데 어쩌나…보고서 한 장에 개미들 '술렁' [종목+]",
+   "title": "'37만전자' 기대했는데 어쩌나…보고서 한 장에 개미들 술렁 [종목+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-28 20:00",
@@ -960,6 +970,18 @@
    "url": "https://www.hankyung.com/article/2026122865111"
   },
   {
+   "id": "4f04f6ea4ec2",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 보복 겁낸 트럼프, 수출통제법 ‘반쪽 거부’ - 서울경제",
+   "desc": "中 보복 겁낸 트럼프, 수출통제법 ‘반쪽 거부’ 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 18:07",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53ZUlsX1RrOTZSVVdRTnRxT0pyMElIZWktcHFVMy1LUFlfR1dGbEtrcGtmRVBsbU5qRlhtbVVPTjd6WkxreGEwczFuRmxlNHRmakHSAVNBVV95cUxOa01xLUQwTHJFX2dNVjR6alZmYlhvdm5Mdm8xN2VVX1U2M1Z2Q0J5YmxfX3hqc29JaWJiVmR4UUpPU1RRSS1JanJxbkJrU3kxbzllcw?oc=5"
+  },
+  {
    "id": "a67d9c2db219",
    "cat": "공시",
    "tags": [
@@ -1490,6 +1512,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 17:45",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BQ0d5MGRpSXNIeE1nS2ZOS1h6bmdiOHMta0stbU81WjA5QTdKOWNBVzJIcnJ0QTQ1dXlnMl9tc2ZOVDEyY0JrLTlQaTI1U2E3ZEppRUxOR0JQeHpua19UM3RZWGoxOWdHRlVDb1VwZEs2d1HSAXNBVV95cUxOQUNHeTBkaUlzSHhNZ0tmTktYem5nYjhzLWtLLW1PNVowOUE3SjljQVcySHJydEE0NXV5ZzJfbXNmTlQxMmNCay05UGkyNVNhN2RKaUVMTkdCUHh6bmtfVDN0WVhqMTlnR0ZVQ29VcGRLNndR?oc=5"
+  },
+  {
+   "id": "49cd5cbe72c1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "새해 美 반도체 수출통제법 시행… 中 반격하면 한국도 영향받나 - 한국일보",
+   "desc": "새해 美 반도체 수출통제법 시행… 中 반격하면 한국도 영향받나 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 17:45",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zV2ZVU2xrSGpOZ3lSQjhlNVlwLXkyekxIOF9ZenFzdnhFRDk1UjhCOXBHeVY0VEFyQTgxMWczYll4R1BwaTBCYncwbjRNb2cwQjVFVGU2MkJrQ3B2QzBwbjNZOEhXdFI3ODVFYkx30gFzQVVfeXFMTkFDR3kwZGlJc0h4TWdLZk5LWHpuZ2I4cy1rSy1tTzVaMDlBN0o5Y0FXMkhycnRBNDV1eWcyX21zZk5UMTJjQmstOVBpMjVTYTdkSmlFTE5HQlB4em5rX1QzdFlYajE5Z0dGVUNvVXBkSzZ3UQ?oc=5"
   },
   {
    "id": "943e9a182920",
@@ -4273,6 +4307,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 15:34",
    "url": "https://zdnet.co.kr/view/?no=20261228152856"
+  },
+  {
+   "id": "45fe0bc9ba2d",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "멕시코 전·현직 대통령, 쿠바 옹호…美무역 협상 변수 부상 - 뉴스핌",
+   "desc": "멕시코 전·현직 대통령, 쿠바 옹호…美무역 협상 변수 부상 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 15:34",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEN0FScXhMMFpxRTBfT196UURWY1pZVVFWanN6X1V6LWZ6Z1Z0Rm4xeTFaeGdhLXM0em45VDVrUXhnaDJJRTgxaGVLd2xxNGx6NlJTRER3RWJybklX?oc=5"
   },
   {
    "id": "b5e56e6a92b8",
@@ -43424,49 +43470,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-22 18:03",
    "url": "https://www.hankyung.com/article/2026122261781"
-  },
-  {
-   "id": "60ba88cfca20",
-   "cat": "업무",
-   "tags": [],
-   "title": "SKB서 분리되는 SK호라이즌…부채비율 3배",
-   "desc": "SK브로드밴드(SKB)에서 내년 2월 분리되는 SK호라이즌의 부채비율이 분할 후 존속 회사의 3배에 달하는 것으로 나타났다.22일 SK브로드밴드가 금융감독원에 제출한 분할 증권신고서에 따르면 SK호라이즌에 귀속될 사…",
-   "src": "디일렉",
-   "date": "2026-12-22 18:02",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67263"
-  },
-  {
-   "id": "85e8bae972cb",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "미국 수출 통제법 충격에 반도체 하락, 우주테마 강세. - 네이버 프리미엄콘텐츠",
-   "desc": "미국 수출 통제법 충격에 반도체 하락, 우주테마 강세. 네이버 프리미엄콘텐츠",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 18:02",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUVdHV05YTjBwLTBjbWdpa19iRjQ4X0R4dVpCeS13V1RZckZfLXNic0hTR0M4ZnFBdkk0dkdiaHR4LUw0S2t1VTJVWTAzdjhOUlhnaDNWV2owREZXemVWeVlyTDRiOVNaNGRsYkQtVVdvNXExZ2FsRE9JQVpOLXNzNFdyQQ?oc=5"
-  },
-  {
-   "id": "da7fc1d317fe",
-   "cat": "경제",
-   "tags": [],
-   "title": "LG, 사회복지공동모금회에 성금 기탁",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 18:01",
-   "url": "https://www.hankyung.com/article/2026122262061"
-  },
-  {
-   "id": "0d73d079d98e",
-   "cat": "업무",
-   "tags": [],
-   "title": "내년 공공 보안 수요 1조163억...올해 예정치 대비 33%↑",
-   "desc": "2027년 공공부문 정보보호 수요가 1조163억원으로 집계됐다. 올해 예정조사(7660억원)보다 32.7% 많고, 확정 구매예산(9733억원)과 비교하면 4.4% 늘었다.과학기술정보통신부는 지난 21일 2027년 공…",
-   "src": "디일렉",
-   "date": "2026-12-22 18:00",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67264"
   }
  ]
 }
