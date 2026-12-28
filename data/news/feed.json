@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-29 08:15",
+ "updated": "2026-12-29 08:30",
  "count": 4000,
  "items": [
+  {
+   "id": "f9e0394db9c8",
+   "cat": "국제",
+   "tags": [],
+   "title": "美도 부동산 거래절벽, 주택부족에 집값은 '고공행진'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 08:27",
+   "url": "https://www.hankyung.com/article/202612297315i"
+  },
+  {
+   "id": "db4284093967",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "진학사 캐치, 실무형 AI 검사 도입처 확대…대학 교육·기업 채용 활용",
+   "desc": "[지디넷코리아]진학사 캐치의 'CATCH-UP AX 직무역량검사'가 출시 4개월 만에 대학·기업 20곳에 도입됐다. 지난 8월 말 선보인 이 검사는 직무별 실무 과제로 AI 협업역량·문제해결역량을 진단하며, 객관식…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 08:24",
+   "url": "https://zdnet.co.kr/view/?no=20261229082422"
+  },
+  {
+   "id": "64a6e1278d09",
+   "cat": "IT",
+   "tags": [],
+   "title": "생산 부산물→바이오 원료화 기술, 사회문제해결 우수성과에",
+   "desc": "[지디넷코리아]한국해양과학기술원(KIOST)은 오철홍 박사(제주바이오연구센터) 연구팀이 개발한 생선 부산물의 바이오 원료 전환 기술이 사회문제해결 R&D 우수성과로 선정됐다고 29일 밝혔다.한국과학기술기획평가원(KI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 08:23",
+   "url": "https://zdnet.co.kr/view/?no=20261229080818"
+  },
+  {
+   "id": "ce828e0f352a",
+   "cat": "국제",
+   "tags": [],
+   "title": "[밤 사이 해외뉴스 영상] “1억 벌었다가 9100만원 손실”…FT가 조명한 한국 증시의 명암",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 08:22",
+   "url": "https://www.hankyung.com/article/202612297335i"
+  },
+  {
+   "id": "d0e3fd00b07a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[코인시황] 비트코인, 美 반도체 수출 규제·쿠바 공습에 4.8만달러대로 밀려 - 블록미디어",
+   "desc": "[코인시황] 비트코인, 美 반도체 수출 규제·쿠바 공습에 4.8만달러대로 밀려 블록미디어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 08:19",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TW5zNGhlYUVhS3gwbkJfX0pRQTU1UUJKcm9udGlyX0NwVGRDbmdvMEU5RW0wcHpDVnRmc0RSZGdsY0dUZVhrRmJORG5wNjMwVjNYQUFTZ2I?oc=5"
+  },
   {
    "id": "fa5a5a47cacf",
    "cat": "업무",
@@ -166,6 +220,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 07:35",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zOXJlNjdacWY5dEFOWmFWUmtMUTJ5SHdGa2hKX2xVOS1MY3hhd3JiSmZjMjhSR2hfTTFhYVBoenpQeHpfb0YycWQtWQ?oc=5"
+  },
+  {
+   "id": "897be7b19734",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"같은 비용이면 이 비만약 쓰세요\"…전문가 연구결과 봤더니",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 07:33",
+   "url": "https://www.hankyung.com/article/202612297169H"
+  },
+  {
+   "id": "cf968ab95fa7",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"매일 쓰는데 찜찜하네\"…키보드 친 횟수까지 수집한 클로드",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 07:32",
+   "url": "https://www.hankyung.com/article/2026122971967"
   },
   {
    "id": "f6754182a76e",
@@ -414,6 +488,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-29 06:22",
    "url": "https://www.hankyung.com/article/2026122971127"
+  },
+  {
+   "id": "3e409a26bb66",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 반도체 수출통제·쿠바 공습에 하락…나스닥 0.38%↓ - 뉴스핌",
+   "desc": "뉴욕증시, 반도체 수출통제·쿠바 공습에 하락…나스닥 0.38%↓ 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 06:20",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dktzQ0Y5dmh0WXpZS1FqaEZNOGl1bE1wekFPMmVfQ1g5bmxhN3RZOGR2VFlxSVhtSDA1bzRqT2FyZmFmS3ZuZFNfRlZkVUxqc0Q1RkxvMzJiWDdK?oc=5"
   },
   {
    "id": "e1786ad115a9",
@@ -43396,88 +43482,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-22 21:57",
    "url": "https://www.hankyung.com/article/2026122263917"
-  },
-  {
-   "id": "f37476319299",
-   "cat": "사회",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "올트먼 '400억 목장' 사진 공개되자…종말 대비설까지 나왔다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 21:56",
-   "url": "https://www.hankyung.com/article/2026122264517"
-  },
-  {
-   "id": "5d1a716b4b49",
-   "cat": "일반",
-   "tags": [],
-   "title": "李 대통령 “중소기업인 단결해야”…중기중앙회장 선거전은 과열",
-   "desc": "“중소기업인들이 많이 단결하셔야 돼요. 힘을 모아야 하고, 한 방향으로 목소리와 행동을 모을 필요가 있습니다.” 이재명 대통령이 중소기업계의 결집을 주문했다. 중소기업이 국내 고용의 상당 부분을 책임지고 있음에도 낮…",
-   "src": "전자신문",
-   "date": "2026-12-22 21:52",
-   "url": "https://www.etnews.com/20261222000543"
-  },
-  {
-   "id": "da3899daf641",
-   "cat": "업무",
-   "tags": [],
-   "title": "美 반도체 봉쇄에 미·중 무역휴전 흔들…中 반격카드는?",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 21:47",
-   "url": "https://www.hankyung.com/article/202612226420i"
-  },
-  {
-   "id": "a23731c4dc34",
-   "cat": "사회",
-   "tags": [],
-   "title": "공사장에 두고 간 이동식 화장실…10년째 성탄 명물 된 사연",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 21:41",
-   "url": "https://www.hankyung.com/article/2026122264447"
-  },
-  {
-   "id": "a0aa96050cd7",
-   "cat": "업무",
-   "tags": [],
-   "title": "힘스, 삼성D에 포토마스크 검사기 공급…100억원 수주",
-   "desc": "힘스가 삼성디스플레이로부터 대형 포토마스크 검사장비를 수주했다. 지난달 기술평가를 통과한 지 한 달여 만이다. 일본 레이저텍이 독점해온 대형 디스플레이용 포토마스크 검사장비 시장에 국내 업체가 진입하게 됐다.힘스는…",
-   "src": "디일렉",
-   "date": "2026-12-22 21:39",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67260"
-  },
-  {
-   "id": "9db4562ce2bd",
-   "cat": "업무",
-   "tags": [],
-   "title": "인텔, 中서 AI GPU 200만개 구매 약정 확보... 엔비디아 대체재로 부상",
-   "desc": "인텔이 중국에서 최대 220억달러 규모의 인공지능(AI) 반도체 구매 약정을 확보했다. 엔비디아가 중국 수출용 AI 반도체 공급을 중단한 가운데 인텔이 대체 공급사로 부상한 것으로 풀이된다.22일 로이터통신에 따르면…",
-   "src": "디일렉",
-   "date": "2026-12-22 21:37",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67262"
-  },
-  {
-   "id": "cc4e8e806522",
-   "cat": "국제",
-   "tags": [],
-   "title": "美 하원 331대 0, 중국 AI칩 봉쇄…한국 HBM 장비까지 규제권 - OBC 뉴스",
-   "desc": "美 하원 331대 0, 중국 AI칩 봉쇄…한국 HBM 장비까지 규제권 OBC 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 21:35",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zTUItZnU5Q1dxem1lcmw1eFZwRVhvVXNyYjhSUDBqSTJxVWMtS2RObFdXV0wyeVlUb3Q3Qmg5QmtwYldsUS1FRm9NMkpidnZjcURaN0NxM1dlSEhoQW9ZSWRzZWwtTmZGVkE?oc=5"
-  },
-  {
-   "id": "f706dd20167b",
-   "cat": "국제",
-   "tags": [],
-   "title": "아내 약물 먹인 뒤 '초대남' 불러 성폭행…英 남편 종신형",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-22 21:35",
-   "url": "https://www.hankyung.com/article/2026122264377"
   }
  ]
 }

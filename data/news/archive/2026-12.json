@@ -1,7 +1,61 @@
 {
  "month": "2026-12",
- "count": 18444,
+ "count": 18452,
  "items": [
+  {
+   "id": "f9e0394db9c8",
+   "cat": "국제",
+   "tags": [],
+   "title": "美도 부동산 거래절벽, 주택부족에 집값은 '고공행진'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 08:27",
+   "url": "https://www.hankyung.com/article/202612297315i"
+  },
+  {
+   "id": "db4284093967",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "진학사 캐치, 실무형 AI 검사 도입처 확대…대학 교육·기업 채용 활용",
+   "desc": "[지디넷코리아]진학사 캐치의 'CATCH-UP AX 직무역량검사'가 출시 4개월 만에 대학·기업 20곳에 도입됐다. 지난 8월 말 선보인 이 검사는 직무별 실무 과제로 AI 협업역량·문제해결역량을 진단하며, 객관식…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 08:24",
+   "url": "https://zdnet.co.kr/view/?no=20261229082422"
+  },
+  {
+   "id": "64a6e1278d09",
+   "cat": "IT",
+   "tags": [],
+   "title": "생산 부산물→바이오 원료화 기술, 사회문제해결 우수성과에",
+   "desc": "[지디넷코리아]한국해양과학기술원(KIOST)은 오철홍 박사(제주바이오연구센터) 연구팀이 개발한 생선 부산물의 바이오 원료 전환 기술이 사회문제해결 R&D 우수성과로 선정됐다고 29일 밝혔다.한국과학기술기획평가원(KI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 08:23",
+   "url": "https://zdnet.co.kr/view/?no=20261229080818"
+  },
+  {
+   "id": "ce828e0f352a",
+   "cat": "국제",
+   "tags": [],
+   "title": "[밤 사이 해외뉴스 영상] “1억 벌었다가 9100만원 손실”…FT가 조명한 한국 증시의 명암",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 08:22",
+   "url": "https://www.hankyung.com/article/202612297335i"
+  },
+  {
+   "id": "d0e3fd00b07a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[코인시황] 비트코인, 美 반도체 수출 규제·쿠바 공습에 4.8만달러대로 밀려 - 블록미디어",
+   "desc": "[코인시황] 비트코인, 美 반도체 수출 규제·쿠바 공습에 4.8만달러대로 밀려 블록미디어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 08:19",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TW5zNGhlYUVhS3gwbkJfX0pRQTU1UUJKcm9udGlyX0NwVGRDbmdvMEU5RW0wcHpDVnRmc0RSZGdsY0dUZVhrRmJORG5wNjMwVjNYQUFTZ2I?oc=5"
+  },
   {
    "id": "fa5a5a47cacf",
    "cat": "업무",
@@ -166,6 +220,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 07:35",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zOXJlNjdacWY5dEFOWmFWUmtMUTJ5SHdGa2hKX2xVOS1MY3hhd3JiSmZjMjhSR2hfTTFhYVBoenpQeHpfb0YycWQtWQ?oc=5"
+  },
+  {
+   "id": "897be7b19734",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"같은 비용이면 이 비만약 쓰세요\"…전문가 연구결과 봤더니",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 07:33",
+   "url": "https://www.hankyung.com/article/202612297169H"
+  },
+  {
+   "id": "cf968ab95fa7",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"매일 쓰는데 찜찜하네\"…키보드 친 횟수까지 수집한 클로드",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 07:32",
+   "url": "https://www.hankyung.com/article/2026122971967"
   },
   {
    "id": "f6754182a76e",
@@ -414,6 +488,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-29 06:22",
    "url": "https://www.hankyung.com/article/2026122971127"
+  },
+  {
+   "id": "3e409a26bb66",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 반도체 수출통제·쿠바 공습에 하락…나스닥 0.38%↓ - 뉴스핌",
+   "desc": "뉴욕증시, 반도체 수출통제·쿠바 공습에 하락…나스닥 0.38%↓ 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 06:20",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dktzQ0Y5dmh0WXpZS1FqaEZNOGl1bE1wekFPMmVfQ1g5bmxhN3RZOGR2VFlxSVhtSDA1bzRqT2FyZmFmS3ZuZFNfRlZkVUxqc0Q1RkxvMzJiWDdK?oc=5"
   },
   {
    "id": "e1786ad115a9",
