@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 17881,
+ "count": 17899,
  "items": [
+  {
+   "id": "a30ec5b43fc4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제놀루션 - 주요사항보고서(유형자산양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000291"
+  },
+  {
+   "id": "863376afffa3",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] SK하이닉스, '3D 적층 디램' 넥스트 HBM으로 낙점…삼성과 정면 승부",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 15:01",
+   "url": "https://www.hankyung.com/article/202612285925i"
+  },
+  {
+   "id": "40d8207a4604",
+   "cat": "경제",
+   "tags": [],
+   "title": "굳이 서울에 있어야 하나…AI 기업들 광주에 눈 돌린 까닭",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 15:01",
+   "url": "https://www.hankyung.com/article/202612241233i"
+  },
   {
    "id": "b49bc06f76a5",
    "cat": "공시",
@@ -47,6 +79,16 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zVHNUUlVoa1pIb1JVeVZOemFLSk9YelhXbFZsQkFUaUVCV3MzcW54a0VXcml0YkdQZWZ0UUpJbHZ1YU9XeHM2dXRicTZCU1dvZjZIaWtRZ3A2OE95WHJiX0tJSmRPQWxjbzBKMC02X2JzOVk?oc=5"
   },
   {
+   "id": "7765061e3975",
+   "cat": "경제",
+   "tags": [],
+   "title": "공정위, 쿠팡 본사 현장조사…김범석 동일인 지정 자료 확보",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:58",
+   "url": "https://www.hankyung.com/article/202612285916g"
+  },
+  {
    "id": "3b5ae030a75f",
    "cat": "IT",
    "tags": [
@@ -81,6 +123,18 @@
    "url": "https://www.etnews.com/20261228000332"
   },
   {
+   "id": "7da665570a99",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[단독] 이메일 대신 최태원 AI 아바타 등장…\"모든 업무 성패 AI로 남겨야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:56",
+   "url": "https://www.hankyung.com/article/202612285865i"
+  },
+  {
    "id": "6a92a44db115",
    "cat": "업무",
    "tags": [],
@@ -89,6 +143,16 @@
    "src": "디일렉",
    "date": "2026-12-28 14:55",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67455"
+  },
+  {
+   "id": "a25e3e5300bf",
+   "cat": "경제",
+   "tags": [],
+   "title": "조현문 전 효성 부사장, 아버지 조석래 회장 수사에 \"진실 밝혀져야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:55",
+   "url": "https://www.hankyung.com/article/202612285847i"
   },
   {
    "id": "c5c4b9a522cf",
@@ -139,6 +203,16 @@
    "src": "전자신문",
    "date": "2026-12-28 14:53",
    "url": "https://www.etnews.com/20261228000328"
+  },
+  {
+   "id": "654da86c5358",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바에서 떠오르는 카스트로 후계자는 누구?",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 14:53",
+   "url": "https://www.hankyung.com/article/202612285933i"
   },
   {
    "id": "73dc7fd84cb7",
@@ -203,6 +277,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261228143215"
   },
   {
+   "id": "0a4509782fec",
+   "cat": "경제",
+   "tags": [],
+   "title": "이러다 삼성에 따라잡힐라…SK하이닉스 '승부수' 띄웠다 [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:46",
+   "url": "https://www.hankyung.com/article/202612285721g"
+  },
+  {
+   "id": "1de0b9d1cca0",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프, \"中·러 아닌 연준이 美 최대의 적\" 맹비난",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 14:46",
+   "url": "https://www.hankyung.com/article/202612285859i"
+  },
+  {
    "id": "febb979ec9d6",
    "cat": "공시",
    "tags": [
@@ -245,6 +339,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 14:40",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3UFF0T3BXTE5SaUVva2JnOEs1d3V0clhRN0lKUlhiUHpqTzNIWG5KLTlQRDctWWpKQkU3d3p5UUc5eWtmUF9aOEVidU13cjBreWxQR09STjF1UQ?oc=5"
+  },
+  {
+   "id": "fe6a215d3169",
+   "cat": "경제",
+   "tags": [],
+   "title": "韓 노동유연성, 中·베트남에도 밀렸다…주요 9개국 중 꼴찌",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:39",
+   "url": "https://www.hankyung.com/article/202612285842i"
   },
   {
    "id": "11bb07d4d369",
@@ -311,6 +415,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-28 14:36",
    "url": "https://www.hankyung.com/article/202612285681i"
+  },
+  {
+   "id": "45bdbd123461",
+   "cat": "국제",
+   "tags": [],
+   "title": "'530억' 날벼락 맞을 판…'미국 vs 캐나다' 또 맞붙은 사연",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 14:36",
+   "url": "https://www.hankyung.com/article/202612285740i"
   },
   {
    "id": "c82ce1c07862",
@@ -399,6 +513,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228142951"
   },
   {
+   "id": "2520433b852f",
+   "cat": "경제",
+   "tags": [],
+   "title": "금감원 신임 수석부원장에 안창국 전 금융위 상임위원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:30",
+   "url": "https://www.hankyung.com/article/202612285237i"
+  },
+  {
    "id": "786f5a9e3b9e",
    "cat": "공시",
    "tags": [
@@ -409,6 +533,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 14:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000238"
+  },
+  {
+   "id": "ebccb60bcbac",
+   "cat": "경제",
+   "tags": [],
+   "title": "진에어만 88번 탔다…국제선 '단골왕'의 남다른 기록",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:27",
+   "url": "https://www.hankyung.com/article/202612285713g"
   },
   {
    "id": "b12aba88ed89",
@@ -445,6 +579,16 @@
    "src": "디일렉",
    "date": "2026-12-28 14:22",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67428"
+  },
+  {
+   "id": "1a5485f80670",
+   "cat": "경제",
+   "tags": [],
+   "title": "씨엔티테크 벤처스튜디오 1호 창작 뮤지컬 '닥터 두리틀' 흥행 가도",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:21",
+   "url": "https://www.hankyung.com/article/202612285785i"
   },
   {
    "id": "67ba6a5394c3",
@@ -503,6 +647,16 @@
    "url": "https://www.etnews.com/20261228000282"
   },
   {
+   "id": "4eff53765069",
+   "cat": "경제",
+   "tags": [],
+   "title": "해지 대비해 묶어둔 39조 풀린다…보험사 배당확대 기대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:17",
+   "url": "https://www.hankyung.com/article/202612285772i"
+  },
+  {
    "id": "39ff9bb0441c",
    "cat": "IT",
    "tags": [],
@@ -538,6 +692,16 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rd3FhWFpUclpvQzdSWG13WkxUU3U1cDA0STNRanZVeV9Hdm8xVXZiSU9mVDl5anBvSWNfZnlyNFJXNE9zUU1HUjBsSlJjUQ?oc=5"
   },
   {
+   "id": "3f6c9d6faa53",
+   "cat": "경제",
+   "tags": [],
+   "title": "코로나 때보다 더 줄었다…치킨집·술집에 무슨 일이",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:16",
+   "url": "https://www.hankyung.com/article/2026122857877"
+  },
+  {
    "id": "21f7a6e7a2c9",
    "cat": "업무",
    "tags": [],
@@ -546,6 +710,26 @@
    "src": "OLED-Info",
    "date": "2026-12-28 14:15",
    "url": "https://www.oled-info.com/samsung-displays-cto-steps-down-company-reorganizes-its-next-generation-display"
+  },
+  {
+   "id": "6bf154e7c011",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"전자담배도 예술 작품처럼\"…8만8000원 한정판 떴다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:15",
+   "url": "https://www.hankyung.com/article/202612285783g"
+  },
+  {
+   "id": "936c953afbf4",
+   "cat": "경제",
+   "tags": [],
+   "title": "14년 장기집권 무너뜨린 세르비아 대학생들…대선도 압승",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:15",
+   "url": "https://www.hankyung.com/article/202612285688i"
   },
   {
    "id": "ca0065808a5b",

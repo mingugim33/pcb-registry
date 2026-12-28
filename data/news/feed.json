@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-28 15:08",
+ "updated": "2026-12-28 15:15",
  "count": 4000,
  "items": [
+  {
+   "id": "a30ec5b43fc4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제놀루션 - 주요사항보고서(유형자산양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 15:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000291"
+  },
+  {
+   "id": "863376afffa3",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] SK하이닉스, '3D 적층 디램' 넥스트 HBM으로 낙점…삼성과 정면 승부",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 15:01",
+   "url": "https://www.hankyung.com/article/202612285925i"
+  },
+  {
+   "id": "40d8207a4604",
+   "cat": "경제",
+   "tags": [],
+   "title": "굳이 서울에 있어야 하나…AI 기업들 광주에 눈 돌린 까닭",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 15:01",
+   "url": "https://www.hankyung.com/article/202612241233i"
+  },
   {
    "id": "b49bc06f76a5",
    "cat": "공시",
@@ -47,6 +79,16 @@
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zVHNUUlVoa1pIb1JVeVZOemFLSk9YelhXbFZsQkFUaUVCV3MzcW54a0VXcml0YkdQZWZ0UUpJbHZ1YU9XeHM2dXRicTZCU1dvZjZIaWtRZ3A2OE95WHJiX0tJSmRPQWxjbzBKMC02X2JzOVk?oc=5"
   },
   {
+   "id": "7765061e3975",
+   "cat": "경제",
+   "tags": [],
+   "title": "공정위, 쿠팡 본사 현장조사…김범석 동일인 지정 자료 확보",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:58",
+   "url": "https://www.hankyung.com/article/202612285916g"
+  },
+  {
    "id": "3b5ae030a75f",
    "cat": "IT",
    "tags": [
@@ -81,6 +123,18 @@
    "url": "https://www.etnews.com/20261228000332"
   },
   {
+   "id": "7da665570a99",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[단독] 이메일 대신 최태원 AI 아바타 등장…\"모든 업무 성패 AI로 남겨야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:56",
+   "url": "https://www.hankyung.com/article/202612285865i"
+  },
+  {
    "id": "6a92a44db115",
    "cat": "업무",
    "tags": [],
@@ -89,6 +143,16 @@
    "src": "디일렉",
    "date": "2026-12-28 14:55",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67455"
+  },
+  {
+   "id": "a25e3e5300bf",
+   "cat": "경제",
+   "tags": [],
+   "title": "조현문 전 효성 부사장, 아버지 조석래 회장 수사에 \"진실 밝혀져야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:55",
+   "url": "https://www.hankyung.com/article/202612285847i"
   },
   {
    "id": "c5c4b9a522cf",
@@ -139,6 +203,16 @@
    "src": "전자신문",
    "date": "2026-12-28 14:53",
    "url": "https://www.etnews.com/20261228000328"
+  },
+  {
+   "id": "654da86c5358",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바에서 떠오르는 카스트로 후계자는 누구?",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 14:53",
+   "url": "https://www.hankyung.com/article/202612285933i"
   },
   {
    "id": "73dc7fd84cb7",
@@ -203,6 +277,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261228143215"
   },
   {
+   "id": "0a4509782fec",
+   "cat": "경제",
+   "tags": [],
+   "title": "이러다 삼성에 따라잡힐라…SK하이닉스 '승부수' 띄웠다 [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:46",
+   "url": "https://www.hankyung.com/article/202612285721g"
+  },
+  {
+   "id": "1de0b9d1cca0",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프, \"中·러 아닌 연준이 美 최대의 적\" 맹비난",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 14:46",
+   "url": "https://www.hankyung.com/article/202612285859i"
+  },
+  {
    "id": "febb979ec9d6",
    "cat": "공시",
    "tags": [
@@ -245,6 +339,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 14:40",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3UFF0T3BXTE5SaUVva2JnOEs1d3V0clhRN0lKUlhiUHpqTzNIWG5KLTlQRDctWWpKQkU3d3p5UUc5eWtmUF9aOEVidU13cjBreWxQR09STjF1UQ?oc=5"
+  },
+  {
+   "id": "fe6a215d3169",
+   "cat": "경제",
+   "tags": [],
+   "title": "韓 노동유연성, 中·베트남에도 밀렸다…주요 9개국 중 꼴찌",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:39",
+   "url": "https://www.hankyung.com/article/202612285842i"
   },
   {
    "id": "11bb07d4d369",
@@ -311,6 +415,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-28 14:36",
    "url": "https://www.hankyung.com/article/202612285681i"
+  },
+  {
+   "id": "45bdbd123461",
+   "cat": "국제",
+   "tags": [],
+   "title": "'530억' 날벼락 맞을 판…'미국 vs 캐나다' 또 맞붙은 사연",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 14:36",
+   "url": "https://www.hankyung.com/article/202612285740i"
   },
   {
    "id": "c82ce1c07862",
@@ -399,6 +513,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228142951"
   },
   {
+   "id": "2520433b852f",
+   "cat": "경제",
+   "tags": [],
+   "title": "금감원 신임 수석부원장에 안창국 전 금융위 상임위원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:30",
+   "url": "https://www.hankyung.com/article/202612285237i"
+  },
+  {
    "id": "786f5a9e3b9e",
    "cat": "공시",
    "tags": [
@@ -409,6 +533,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 14:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000238"
+  },
+  {
+   "id": "ebccb60bcbac",
+   "cat": "경제",
+   "tags": [],
+   "title": "진에어만 88번 탔다…국제선 '단골왕'의 남다른 기록",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:27",
+   "url": "https://www.hankyung.com/article/202612285713g"
   },
   {
    "id": "b12aba88ed89",
@@ -447,13 +581,21 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67428"
   },
   {
+   "id": "1a5485f80670",
+   "cat": "경제",
+   "tags": [],
+   "title": "씨엔티테크 벤처스튜디오 1호 창작 뮤지컬 '닥터 두리틀' 흥행 가도",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:21",
+   "url": "https://www.hankyung.com/article/202612285785i"
+  },
+  {
    "id": "67ba6a5394c3",
    "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “대중 반도체 수출통제법 진행되도록 허용…하지만 서명은 안 해” - 동아일보",
-   "desc": "트럼프 “대중 반도체 수출통제법 진행되도록 허용…하지만 서명은 안 해” 동아일보",
+   "tags": [],
+   "title": "트럼프 “반도체 규제땐 中의 대만 공격 불가피”…의회에 각세워 - 동아일보",
+   "desc": "트럼프 “반도체 규제땐 中의 대만 공격 불가피”…의회에 각세워 동아일보",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 14:20",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oalEwTVB6cHg0VjFlT2xHdThMeERMbUVaUkgzQWdRNDdNYVpNb242a0NrY3RZcUhsS0RwcnJKZUVSSzlxYWxIUUJPZ0lFMERwQl9HUmJGV1BlcW9Td1BYWnVzclRYYXQ5WGg1TExvNWFQaFnSAWZBVV95cUxQYnB6ZnpXaXBiVUhsX2xpMTZpUU9ySWdPUTd2VjROYm93bjcxT1ZXTUdKQUZhV2hmSEN5eFlaVi11WGUxMnZydXo0TENPWFlLNlFUVmQtNnhrTC1UdU9LLWhPLXRfZVE?oc=5"
@@ -503,6 +645,16 @@
    "url": "https://www.etnews.com/20261228000282"
   },
   {
+   "id": "4eff53765069",
+   "cat": "경제",
+   "tags": [],
+   "title": "해지 대비해 묶어둔 39조 풀린다…보험사 배당확대 기대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:17",
+   "url": "https://www.hankyung.com/article/202612285772i"
+  },
+  {
    "id": "39ff9bb0441c",
    "cat": "IT",
    "tags": [],
@@ -538,6 +690,16 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rd3FhWFpUclpvQzdSWG13WkxUU3U1cDA0STNRanZVeV9Hdm8xVXZiSU9mVDl5anBvSWNfZnlyNFJXNE9zUU1HUjBsSlJjUQ?oc=5"
   },
   {
+   "id": "3f6c9d6faa53",
+   "cat": "경제",
+   "tags": [],
+   "title": "코로나 때보다 더 줄었다…치킨집·술집에 무슨 일이",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:16",
+   "url": "https://www.hankyung.com/article/2026122857877"
+  },
+  {
    "id": "21f7a6e7a2c9",
    "cat": "업무",
    "tags": [],
@@ -546,6 +708,26 @@
    "src": "OLED-Info",
    "date": "2026-12-28 14:15",
    "url": "https://www.oled-info.com/samsung-displays-cto-steps-down-company-reorganizes-its-next-generation-display"
+  },
+  {
+   "id": "6bf154e7c011",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"전자담배도 예술 작품처럼\"…8만8000원 한정판 떴다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:15",
+   "url": "https://www.hankyung.com/article/202612285783g"
+  },
+  {
+   "id": "936c953afbf4",
+   "cat": "경제",
+   "tags": [],
+   "title": "14년 장기집권 무너뜨린 세르비아 대학생들…대선도 압승",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 14:15",
+   "url": "https://www.hankyung.com/article/202612285688i"
   },
   {
    "id": "ca0065808a5b",
@@ -824,7 +1006,7 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "[단독] 현대차 호세 무뇨스 \"관세·공급망 등 4대 악재에도 저력 발휘\"",
+   "title": "[단독] 현대차 호세 무뇨스 \"관세 등 악재에도 저력 발휘…내년 역대 최대 규모의 신차 출시\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 13:46",
@@ -43375,200 +43557,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-22 14:37",
    "url": "https://www.hankyung.com/article/202612225466i"
-  },
-  {
-   "id": "8c8747fa38b5",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] 2027년 경제정책방향 및 3대 민생 프로젝트 관계부처 합동 브리핑",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 14:35",
-   "url": "https://www.hankyung.com/article/202612225458i"
-  },
-  {
-   "id": "e22d053e76d3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)시너지이노베이션 - 전환사채(해외전환사채포함)발행후만기전사채취득",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 14:34",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900391"
-  },
-  {
-   "id": "28e74beea086",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제 3법·바세나르 확대…산업부, 메모리·후공정 업계 점검 - 전자신문",
-   "desc": "美 반도체 수출통제 3법·바세나르 확대…산업부, 메모리·후공정 업계 점검 전자신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 14:33",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqbF9IcXZCVGtjM1ZMdE5sTVIzMUVrcDdqamxYUTJOMkNwanVJNkxDUTFIYTF4VlM4TTVwOHg0M3dkeURUMElldTdRVkRhZw?oc=5"
-  },
-  {
-   "id": "dec101c8154d",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"하나증권V 출시 경품 이벤트에 8만9000여명 참여\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-22 14:33",
-   "url": "https://www.hankyung.com/article/2026122254626"
-  },
-  {
-   "id": "06ae7eb33c72",
-   "cat": "IT",
-   "tags": [],
-   "title": "신용카드 크기 초소형폰 돌아온다…칩 개선·5G 통신 기능 탑재",
-   "desc": "[지디넷코리아]초소형 스마트폰을 선호하는 소비자들의 관심을 끌었던 신용카드 크기 정사각형 스마트폰 후속작이 내년 초 공개된다.IT매체 디지털트렌드 등 외신은 중국 스마트폰 제조사 아이코(iKKO)가 내년 초 신제품…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 14:32",
-   "url": "https://zdnet.co.kr/view/?no=20261222122551"
-  },
-  {
-   "id": "be7143df7e4f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "한미반도체·한화세미텍, 美 본더 수출규제 영향권…실적 타격은 제한적 - 녹색경제신문",
-   "desc": "한미반도체·한화세미텍, 美 본더 수출규제 영향권…실적 타격은 제한적 녹색경제신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 14:32",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiREs4MWlxajVjWkJqU1V2ZmxaNzVLaVFvYmpBalNVTFVjWWU4VGwxVWtXbmZlaExlWmhtdkZVOWhRM2dXakEzQTdFa3pVZmp5X1lfXzVJV2JzbE1SSlJmM3V6MHpLODUy?oc=5"
-  },
-  {
-   "id": "f902a8e1042b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 의회, 중국행 첨단 AI 반도체 수출 규제 강화 법안 통과 - 데일리환경",
-   "desc": "미 의회, 중국행 첨단 AI 반도체 수출 규제 강화 법안 통과 데일리환경",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 14:32",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGUGczbzRud0ZDcDJQYWY2RExOckNnUTJYcnFWMFhUQXRHVlNTYzNQbXlDNTJJQjhwY3BCTEFtbnhaUXBDWUJjMGE0WFE3Y2xUUkprVDZQeEpvSzFPRFRTOHFWcw?oc=5"
-  },
-  {
-   "id": "3b0bff6eda10",
-   "cat": "국제",
-   "tags": [],
-   "title": "100만명 몰린 일본 스키장…기온 오르자 줄폐업 위기",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-22 14:30",
-   "url": "https://www.hankyung.com/article/2026122253877"
-  },
-  {
-   "id": "8a84d3a97a04",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제 강화에…산업부, 업계와 영향·대응 논의 - 뉴시스",
-   "desc": "美 반도체 수출통제 강화에…산업부, 업계와 영향·대응 논의 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 14:30",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XM0x0aVBaZGdGdTFfM2ZGLVptZU1CZGZLZGpXSHhGSWxBY1phZW9CQng3dzJnZkZCUGlXbjVOZGNPdE1KZlRsTDVTY1pyVjZuMlpVU3BvU0RpVGk5LUVZQdIBeEFVX3lxTE52d3VYNUZkd2x5TXJmWmhpdmxfa0REM3NhbWlMUTI1UTZ2NGFEUXMtRmVuemt5WFk0Yl9uc25SZ1ZRaG9mc0Jac1d2Um1jOWdXTnBBNVdKV2pCdU9KMHRHUlZlMG9OS2lWcTBwc1dfVFBfc3JtWVd1cQ?oc=5"
-  },
-  {
-   "id": "c8e10f5fc7ad",
-   "cat": "증권",
-   "tags": [],
-   "title": "앤트로픽은 과연 '타임지의 저주'를 피해갈 수 있을까?",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-22 14:26",
-   "url": "https://www.hankyung.com/article/202612213246i"
-  },
-  {
-   "id": "fb73acdbcf61",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 조희대측, 대법관 재제청 관련 대통령실·대법에 문서요청",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 14:25",
-   "url": "https://www.hankyung.com/article/2026122254307"
-  },
-  {
-   "id": "bd88c54b3b00",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 조희대측, 헌법재판소에 탄핵심판 입증계획 제출",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 14:23",
-   "url": "https://www.hankyung.com/article/2026122254197"
-  },
-  {
-   "id": "52330718c361",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 조희대측, 헌재에 \"대법관·연구관 증인 채택해선 안 돼\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 14:23",
-   "url": "https://www.hankyung.com/article/2026122254177"
-  },
-  {
-   "id": "ddf5a90e2e7b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제 강화⋯정부·업계 대응 전략 점검 - 이투데이",
-   "desc": "美 반도체 수출통제 강화⋯정부·업계 대응 전략 점검 이투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 14:23",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UY1A4eGNhODJ1Um56RzhZTmRuTE1VeWVzdDlXLUFTZDBlc2otaUx3MUFQdGVleXRmOEdPbVNmT1JFMkNSa1hxR2NOVnpyaDA1VGFVOQ?oc=5"
-  },
-  {
-   "id": "147e4704e8a9",
-   "cat": "IT",
-   "tags": [],
-   "title": "과기정통부, SK브로드밴드 AIDC법인 분할 조건부 인가",
-   "desc": "[지디넷코리아]정부가 SK브로드밴드의 데이터센터와 해저케이블 사업 분할을 조건부로 인가했다. 성장사업 분리 이후에도 기존 통신사업 투자가 위축되지 않도록 5년간 4조1700억원 이상의 통신망 투자 의무를 부과했다.과…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 14:21",
-   "url": "https://zdnet.co.kr/view/?no=20261222142151"
-  },
-  {
-   "id": "5c0773dd6dac",
-   "cat": "IT",
-   "tags": [],
-   "title": "강진-광주 고속도로 24일 개통…30분대 생활권",
-   "desc": "[지디넷코리아]국토교통부는 광주 도심과 강진군을 30분대 생활권으로 묶는 강진-광주 고속도로가 24일 오전 10시 개통한다고 22일 밝혔다.강진-광주 고속도로는 완도-광주-아산-수원-파주 등을 연결하는 총연장 521…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 14:20",
-   "url": "https://zdnet.co.kr/view/?no=20261222142033"
-  },
-  {
-   "id": "79e6966a55f5",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "‘中 AI 칩 수출 통제법’, 미 의회 문턱 넘어⋯日ㆍEU 장비업계 반발 - 이투데이",
-   "desc": "‘中 AI 칩 수출 통제법’, 미 의회 문턱 넘어⋯日ㆍEU 장비업계 반발 이투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 14:20",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zTkVUQzJWeE52d3lpSG5rZUV5MzBGd0ZNT1hfaEdNRzFLcFJybXctWGRWOVlLajFKNTc5Y2o1dm53NURfZW5tWjRadVNuaUs3WnRySA?oc=5"
-  },
-  {
-   "id": "ec2aea2a54da",
-   "cat": "IT",
-   "tags": [],
-   "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주…아프리카 공략 확대",
-   "desc": "[지디넷코리아]엘리스그룹이 세네갈 국가 인공지능(AI) 전환 사업에 참여하며 아프리카 시장 공략에 속도를 낸다.엘리스그룹은 한국국제협력단(KOICA·코이카)의 '세네갈 AI 전환센터 구축을 통한 디지털 역량 강화사업…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 14:18",
-   "url": "https://zdnet.co.kr/view/?no=20261222141255"
   }
  ]
 }
