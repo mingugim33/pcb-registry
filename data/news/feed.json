@@ -1,7 +1,57 @@
 {
- "updated": "2026-12-28 11:45",
+ "updated": "2026-12-28 12:00",
  "count": 4000,
  "items": [
+  {
+   "id": "e96203e36108",
+   "cat": "업무",
+   "tags": [],
+   "title": "새해 산업기상도, 반도체만 '쾌청'…철강·자동차 등 6개 업종 '흐림'",
+   "desc": "[지디넷코리아]새해 인공지능(AI) 투자 확대에 힘입어 반도체와 배터리 산업이 성장세를 이어가는 반면 철강과 자동차 등 전통 제조업은 수출 여건 악화로 어려움을 겪을 전망이다.대한상공회의소는 11개 주요 업종별 협회…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261228084947"
+  },
+  {
+   "id": "d54188ff959a",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 시험 부정행위 확산에 새 먹거리 찾은 지슨…내년 흑자전환 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 11:52",
+   "url": "https://www.hankyung.com/article/202612285228i"
+  },
+  {
+   "id": "a6617e24a65f",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"삼성·SK·마이크론 모두 HBM 기술 사용료 낸다…반도체 특허 앞으로 적극 매입할 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:48",
+   "url": "https://www.hankyung.com/article/202612285179i"
+  },
+  {
+   "id": "cdaa4969cea4",
+   "cat": "IT",
+   "tags": [],
+   "title": "공공 LLM 서비스 77%가 외산…국산 AI 현주소는",
+   "desc": "[지디넷코리아]국내 공공기관에서 운영하는 거대언어모델(LLM) 기반 인공지능(AI) 서비스 10개 중 8개가 외산 모델을 활용하는 것으로 나타났다.문서 작성과 질의응답 등 일상적인 행정업무에서 외산 모델 활용 비중이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 11:46",
+   "url": "https://zdnet.co.kr/view/?no=20261228095228"
+  },
+  {
+   "id": "c0ad24f395d7",
+   "cat": "IT",
+   "tags": [],
+   "title": "왓츠랩, CES서 휴머노이드 수주 노린다…개선형 모션 캡처 글러브 선봬",
+   "desc": "[지디넷코리아]국내 피지컬 인공지능(AI) 기업 왓츠랩이 다음 달 초 열리는 'CES 2027'에서 성능을 개선한 모션 캡처 글러브를 공개하고 글로벌 휴머노이드 기업 수주를 노린다.왓츠랩은 자체 개발한 모션 캡처 글…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 11:45",
+   "url": "https://zdnet.co.kr/view/?no=20261228113953"
+  },
   {
    "id": "a828288d044e",
    "cat": "공시",
@@ -15,6 +65,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000174"
   },
   {
+   "id": "75a88f949f2b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[해설] 미국 《2026년 수출통제 현대화 법안》은 도대체 무엇이 ‘새로운’가? 이전보다 더 위험한가 - www.cn-insight.kr",
+   "desc": "[해설] 미국 《2026년 수출통제 현대화 법안》은 도대체 무엇이 ‘새로운’가? 이전보다 더 위험한가 www.cn-insight.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:41",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14V3N5TEtPQ1UzdHNoOS1vdDdqRjZCdjVsaEo1b2RIcFZmTHdnNUhzRVZjeEVUSTg5NGVvVlJzRllJS2dNbWtfREN2NWlRN3ItaEhGVWtNWFpmSmRzSHRWeVI0YlBDeVJSTUE?oc=5"
+  },
+  {
+   "id": "26ca7cd645d7",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼바·유한양행 줄줄이 뺐다…ETF가 연말에 쓸어담은 종목은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 11:39",
+   "url": "https://www.hankyung.com/article/202612284902i"
+  },
+  {
    "id": "6cccedb8e1c5",
    "cat": "공시",
    "tags": [
@@ -25,6 +97,36 @@
    "src": "DART 공시",
    "date": "2026-12-28 11:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800190"
+  },
+  {
+   "id": "9d3bbe3bdc82",
+   "cat": "경제",
+   "tags": [],
+   "title": "이병헌 없는 BH?…소속사 결별설에 \"확정된 바 없다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:38",
+   "url": "https://www.hankyung.com/article/202612285204H"
+  },
+  {
+   "id": "2d4bbf2bb86b",
+   "cat": "경제",
+   "tags": [],
+   "title": "BTS 공연 때 방값 올리려 예약 취소하더니…앞으론 '2배 배상'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:36",
+   "url": "https://www.hankyung.com/article/2026122852087"
+  },
+  {
+   "id": "984b1be4cc22",
+   "cat": "IT",
+   "tags": [],
+   "title": "한미마이크로닉스, GPU 냉각효율 높이는 주변기기 출시",
+   "desc": "[지디넷코리아]한미마이크로닉스가 28일 데스크톱 PC용 그래픽카드 냉각 효율을 높이는 'HAVN 마그네틱 에어플로우 디바이더'를 출시했다.이 제품은 PC 케이스 'HAVN HS 360 VGPU'에 포함된 '에어플로우…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 11:35",
+   "url": "https://zdnet.co.kr/view/?no=20261228112347"
   },
   {
    "id": "a25824d6339b",
@@ -51,6 +153,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900180"
   },
   {
+   "id": "e7d32ac224cb",
+   "cat": "증권",
+   "tags": [],
+   "title": "초고수들, 삼성전자 사고 현대차 팔아…반도체 하락에 베팅",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 11:28",
+   "url": "https://www.hankyung.com/article/202612284862i"
+  },
+  {
    "id": "27aaee3dfe80",
    "cat": "업무",
    "tags": [
@@ -61,6 +173,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 11:26",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRjlNbWQwcmdSXy1LSV9JSmRLd3FJcXVJRDFNTENsZ3Jjemk3MUl3OVpyYjRuVDNVSXVHandWcmJlWnhfejFuamc3enVWYVpxMDlESUk4X2VTSlB5TFNkbS16b3h5T1RLbjc3TQ?oc=5"
+  },
+  {
+   "id": "bc22e3f4e985",
+   "cat": "경제",
+   "tags": [],
+   "title": "한국인들 주말마다 마트서 장 보더니 이젠…'달라진 풍경' [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:25",
+   "url": "https://www.hankyung.com/article/202612284649g"
   },
   {
    "id": "9d9a1c2f9c43",
@@ -117,6 +239,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228110912"
   },
   {
+   "id": "4541b51fa3a1",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼성 TV 수장 \"에이전틱 AI 시대, TV 역할 새롭게 정의해야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:18",
+   "url": "https://www.hankyung.com/article/202612285161g"
+  },
+  {
    "id": "7a842472cea7",
    "cat": "IT",
    "tags": [
@@ -147,6 +279,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 11:13",
    "url": "https://zdnet.co.kr/view/?no=20261228111353"
+  },
+  {
+   "id": "77f12e2594e7",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 팔아 떼돈 벌어도 '한숨'…한국과 닮아도 너무 닮았다 [테크로그]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:13",
+   "url": "https://www.hankyung.com/article/202612284765g"
   },
   {
    "id": "f121ca462e8f",
@@ -351,6 +493,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 11:00",
    "url": "https://zdnet.co.kr/view/?no=20261228110003"
+  },
+  {
+   "id": "d9656d126f6c",
+   "cat": "증권",
+   "tags": [],
+   "title": "자고 일어나면 돈 복사…일주일 만에 20% 뛰었다 [한경우의 돈 되는 데이터]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 11:00",
+   "url": "https://www.hankyung.com/article/2026122737206"
   },
   {
    "id": "7518bbaea46c",
@@ -3276,6 +3428,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 06:39",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LOGc5c0Vfdk9NdENWUWFmTmZmQlJsVTQ2ejNtRTRsSFpkZnNQTjVHTEVFaF9hV3dyQkhWTGJiWlR5YVV4YmY3RzF2MEpkRGQ5ZGp0MW5n?oc=5"
+  },
+  {
+   "id": "7104445dadd3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “대중 반도체 수출통제법 서명 않겠다…발효는 허용” - 미주중앙일보",
+   "desc": "트럼프 “대중 반도체 수출통제법 서명 않겠다…발효는 허용” 미주중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 06:39",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lYUtud2M5N3NVZm1PbnBqZGVxS3g0TjVVeWFiV1F0SkNWMXhJSkJBbFdhMGJWeDNvTEVEendxX3FETXByZlRBcnd0eHZ5aUtQN3pqekdDRWR4dFBlZUcxWG1n?oc=5"
   },
   {
    "id": "27909bcc38ee",
@@ -43430,178 +43594,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-22 11:05",
    "url": "https://zdnet.co.kr/view/?no=20261222110550"
-  },
-  {
-   "id": "1d0b2dfbce8d",
-   "cat": "IT",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "배민서 옷도 배달받는다…패션 브랜드 ‘제너럴아이디어’ 입점",
-   "desc": "[지디넷코리아]배달의민족이 패션 브랜드 제너럴아이디어와 손잡고 의류 즉시배달 서비스를 확대한다.배민 운영사 우아한형제들은 장보기·쇼핑에 제너럴아이디어가 공식 입점했다고 22일 밝혔다.입점 매장은 신사점, 한남점, 서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:05",
-   "url": "https://zdnet.co.kr/view/?no=20261222110443"
-  },
-  {
-   "id": "8203489846a5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "통상본부장, USTR 대표 만나 15% 관세합의 유지 요청 - 연합뉴스",
-   "desc": "통상본부장, USTR 대표 만나 15% 관세합의 유지 요청 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 11:05",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6REJuSnViS01nOE5hb1MwR2laYXBodFBzTXFnU3FBT05JajVaT2pid3g5VW11Rmt0cnhHbEw3TGstQzVjaUVxenBJUUpDTU43M253WDhyeXo4NHfSAWBBVV95cUxOeUdCNUdfemR4NFRVZmZtTEtPWjFreElkTmgtZGNCQnVaOU4wMGs0M1lQS0hHeFlncTFWNUhhdThOQ094aTB2Q2w0UG8xbm93bWkyRlFDWUU3V0htanJ2OGU?oc=5"
-  },
-  {
-   "id": "d70d4737873f",
-   "cat": "IT",
-   "tags": [],
-   "title": "엔씨, 모바일 캐주얼 사업 영토 넓힌다…다음 무대는 아시아",
-   "desc": "[지디넷코리아]엔씨가 북미 시장을 중심으로 구축해 온 모바일 캐주얼 사업 기반을 아시아로 확대한다. 독일 리워드 플랫폼 기업 저스트플레이에 이어 이탈리아 스크램블리 인수에 나서며 게임 유통과 수익화 역량을 강화한다.…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:04",
-   "url": "https://zdnet.co.kr/view/?no=20261222110219"
-  },
-  {
-   "id": "0d88f5740df7",
-   "cat": "IT",
-   "tags": [],
-   "title": "넷마블, 새해 신작 13종 이상 출격…'PC·콘솔·장르 다변화'로 반등 시동",
-   "desc": "[지디넷코리아]넷마블이 새해 PC·콘솔용 신작 비중을 늘리며 작품마다 주력 플랫폼과 출시 지역을 달리하는 맞춤형 전략을 본격화한다. 모바일에서 다져온 MMORPG 노하우를 이어가는 동시에 PC·콘솔에서는 협동 액션과…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:04",
-   "url": "https://zdnet.co.kr/view/?no=20261222105402"
-  },
-  {
-   "id": "62a35f3f1273",
-   "cat": "IT",
-   "tags": [],
-   "title": "대전방산사업협동조합, 가나와 드론 협력 본격화",
-   "desc": "[지디넷코리아]전국 첫 방산 중소기업 협력 공동체인 대전방산사업협동조합(이사장 이계광)이 아프라카 가나와 드론 협력 사업을 본격화했다.조합은 대전테크노파크에서 임시 총회를 지난 21일 개최했다. 지난해 설립이후 추진…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:03",
-   "url": "https://zdnet.co.kr/view/?no=20261222110311"
-  },
-  {
-   "id": "377d90e9715f",
-   "cat": "IT",
-   "tags": [],
-   "title": "데이터 자산화 기반으로 한 AI 기술 사업화 실행 로드맵",
-   "desc": "[지디넷코리아]1. 딥테크 산업과 데이터 자산화의 필요성이제 우리는 더 이상 인공지능이 없는 일상을 생각하기 어렵다. 얼마 전 까지만 해도 우리는 상품을 구매하기 전에 해당 상품을 구매한 사람들의 후기를 찾아보고,…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:02",
-   "url": "https://zdnet.co.kr/view/?no=20261222110253"
-  },
-  {
-   "id": "eee84408fb2b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)코오롱하우스비전 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 11:01",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000132"
-  },
-  {
-   "id": "eebea44c8762",
-   "cat": "업무",
-   "tags": [],
-   "title": "[핫이슈] 美 의회, 중국 반도체 봉쇄 전면전…한국 반도체도 사정권에 - CEONEWS",
-   "desc": "[핫이슈] 美 의회, 중국 반도체 봉쇄 전면전…한국 반도체도 사정권에 CEONEWS",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 11:01",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iNWtwVDVTY0prT3dMLUhXQ2RsRjdOZnFwaHZMay0xQ3o2MGlzU2NNRUkySlJoSmgxTGdvVXNNcWhLZ3VFRWVaRkFnMUFmSFoxYUY5ZE1mb3ZKeDhGaTdJ?oc=5"
-  },
-  {
-   "id": "b956bf5d5bbf",
-   "cat": "IT",
-   "tags": [],
-   "title": "번개장터, 혜택 탭 신설…신규 콘텐츠 추가",
-   "desc": "[지디넷코리아]번개장터는 앱 하단 메뉴에 '혜택' 탭을 새롭게 마련하고 신규 콘텐츠를 추가해 이용자 리워드 혜택을 확대한다고 22일 밝혔다.새 메뉴에는 번개포인트 잔액 조회 기능과 함께 각종 적립 프로그램을 모았다.…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:01",
-   "url": "https://zdnet.co.kr/view/?no=20261222104746"
-  },
-  {
-   "id": "50f99f9e91fd",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 美 반도체 수출통제 강화 법안에 반발…\"수출통제 남용\" - 연합인포맥스",
-   "desc": "中, 美 반도체 수출통제 강화 법안에 반발…\"수출통제 남용\" 연합인포맥스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 11:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Cam96djRRWWlhMERTSHJIVlJmdHBhTEJLX3hITWZiMDJKTGdJc01pZHRDRzRTaUJJdkprbkdRNWY3emdVMF84VmlRVmRyejczVVJfaUl6SFFja2JDRzR2czlZRk5tOWRqaDBjTjY4NHY?oc=5"
-  },
-  {
-   "id": "7e8b0dd83a28",
-   "cat": "경제",
-   "tags": [],
-   "title": "신발끈까지 빼버렸다…1초 줄이려 시작된 러닝화 '1g 전쟁' [권용훈의 트렌드워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 11:00",
-   "url": "https://www.hankyung.com/article/202612188268i"
-  },
-  {
-   "id": "da261e143555",
-   "cat": "IT",
-   "tags": [],
-   "title": "인터넷 트래픽 주도권 '봇'으로…올해 자동화 트래픽 94% 급증",
-   "desc": "[지디넷코리아]올해 자동화 프로그램인 봇이 생성하는 인터넷 트래픽이 두 배 가까이 늘어난 것으로 나타났다. 인공지능(AI) 학습용 데이터 수집 비중이 검색엔진의 데이터 수집 비중에 근접하는 등 AI 확산이 인터넷 생…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 10:58",
-   "url": "https://zdnet.co.kr/view/?no=20261222105752"
-  },
-  {
-   "id": "0b08e82fb4af",
-   "cat": "IT",
-   "tags": [],
-   "title": "카카오, '프렌즈 유니버스 앳 DDP' 현장 특별 프로그램 마련",
-   "desc": "[지디넷코리아]카카오는 크리스마스와 연말을 맞아 서울시와 함께하는 '프렌즈 유니버스 앳 DDP' 현장에서만 볼 수 있는 특별 프로그램을 선보인다고 22일 밝혔다.오는 24~25일 동대문디자인플라자(DDP)를 찾으면…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 10:57",
-   "url": "https://zdnet.co.kr/view/?no=20261222100234"
-  },
-  {
-   "id": "b2517d799c57",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "코스피, 美 반도체 수출통제 우려에 1%대 하락...증권가 “산타랠리는 코스닥 주목” - M이코노미뉴스",
-   "desc": "코스피, 美 반도체 수출통제 우려에 1%대 하락...증권가 “산타랠리는 코스닥 주목” M이코노미뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 10:57",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rVmhIbkNodncxODdEX0F5WnJNU1ViV3hzSEN1c01JNmtTX2NBRHQtcTltdUtJVVVwRV9Cd0dNeW9ETk8taGJqNk1nYlVpYUtFeHZrNEJZZlI0LThNYjVBVGJEeWVuM2c?oc=5"
-  },
-  {
-   "id": "d19da3ad45dd",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"英 마지막 마녀는 남성이었다\"…100년 믿어온 역사 뒤집혀",
-   "desc": "[지디넷코리아]영국에서는 18세기까지도 마녀사냥이 이어졌다. 더욱 놀라운 사실은 당시 마녀 혐의로 처형된 사람 가운데 남성도 있었다는 점이다.IT매체 기즈모도는 21일(현지시간) 역사 전문지 '히스토리 투데이'에 발…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 10:55",
-   "url": "https://zdnet.co.kr/view/?no=20261222103433"
-  },
-  {
-   "id": "0d82dd826a0e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)예스티 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 10:55",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900164"
   }
  ]
 }

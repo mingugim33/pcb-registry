@@ -1,7 +1,57 @@
 {
  "month": "2026-12",
- "count": 17701,
+ "count": 17717,
  "items": [
+  {
+   "id": "e96203e36108",
+   "cat": "업무",
+   "tags": [],
+   "title": "새해 산업기상도, 반도체만 '쾌청'…철강·자동차 등 6개 업종 '흐림'",
+   "desc": "[지디넷코리아]새해 인공지능(AI) 투자 확대에 힘입어 반도체와 배터리 산업이 성장세를 이어가는 반면 철강과 자동차 등 전통 제조업은 수출 여건 악화로 어려움을 겪을 전망이다.대한상공회의소는 11개 주요 업종별 협회…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261228084947"
+  },
+  {
+   "id": "d54188ff959a",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 시험 부정행위 확산에 새 먹거리 찾은 지슨…내년 흑자전환 전망",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 11:52",
+   "url": "https://www.hankyung.com/article/202612285228i"
+  },
+  {
+   "id": "a6617e24a65f",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"삼성·SK·마이크론 모두 HBM 기술 사용료 낸다…반도체 특허 앞으로 적극 매입할 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:48",
+   "url": "https://www.hankyung.com/article/202612285179i"
+  },
+  {
+   "id": "cdaa4969cea4",
+   "cat": "IT",
+   "tags": [],
+   "title": "공공 LLM 서비스 77%가 외산…국산 AI 현주소는",
+   "desc": "[지디넷코리아]국내 공공기관에서 운영하는 거대언어모델(LLM) 기반 인공지능(AI) 서비스 10개 중 8개가 외산 모델을 활용하는 것으로 나타났다.문서 작성과 질의응답 등 일상적인 행정업무에서 외산 모델 활용 비중이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 11:46",
+   "url": "https://zdnet.co.kr/view/?no=20261228095228"
+  },
+  {
+   "id": "c0ad24f395d7",
+   "cat": "IT",
+   "tags": [],
+   "title": "왓츠랩, CES서 휴머노이드 수주 노린다…개선형 모션 캡처 글러브 선봬",
+   "desc": "[지디넷코리아]국내 피지컬 인공지능(AI) 기업 왓츠랩이 다음 달 초 열리는 'CES 2027'에서 성능을 개선한 모션 캡처 글러브를 공개하고 글로벌 휴머노이드 기업 수주를 노린다.왓츠랩은 자체 개발한 모션 캡처 글…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 11:45",
+   "url": "https://zdnet.co.kr/view/?no=20261228113953"
+  },
   {
    "id": "a828288d044e",
    "cat": "공시",
@@ -15,6 +65,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000174"
   },
   {
+   "id": "75a88f949f2b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[해설] 미국 《2026년 수출통제 현대화 법안》은 도대체 무엇이 ‘새로운’가? 이전보다 더 위험한가 - www.cn-insight.kr",
+   "desc": "[해설] 미국 《2026년 수출통제 현대화 법안》은 도대체 무엇이 ‘새로운’가? 이전보다 더 위험한가 www.cn-insight.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:41",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14V3N5TEtPQ1UzdHNoOS1vdDdqRjZCdjVsaEo1b2RIcFZmTHdnNUhzRVZjeEVUSTg5NGVvVlJzRllJS2dNbWtfREN2NWlRN3ItaEhGVWtNWFpmSmRzSHRWeVI0YlBDeVJSTUE?oc=5"
+  },
+  {
+   "id": "26ca7cd645d7",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼바·유한양행 줄줄이 뺐다…ETF가 연말에 쓸어담은 종목은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 11:39",
+   "url": "https://www.hankyung.com/article/202612284902i"
+  },
+  {
    "id": "6cccedb8e1c5",
    "cat": "공시",
    "tags": [
@@ -25,6 +97,36 @@
    "src": "DART 공시",
    "date": "2026-12-28 11:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800190"
+  },
+  {
+   "id": "9d3bbe3bdc82",
+   "cat": "경제",
+   "tags": [],
+   "title": "이병헌 없는 BH?…소속사 결별설에 \"확정된 바 없다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:38",
+   "url": "https://www.hankyung.com/article/202612285204H"
+  },
+  {
+   "id": "2d4bbf2bb86b",
+   "cat": "경제",
+   "tags": [],
+   "title": "BTS 공연 때 방값 올리려 예약 취소하더니…앞으론 '2배 배상'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:36",
+   "url": "https://www.hankyung.com/article/2026122852087"
+  },
+  {
+   "id": "984b1be4cc22",
+   "cat": "IT",
+   "tags": [],
+   "title": "한미마이크로닉스, GPU 냉각효율 높이는 주변기기 출시",
+   "desc": "[지디넷코리아]한미마이크로닉스가 28일 데스크톱 PC용 그래픽카드 냉각 효율을 높이는 'HAVN 마그네틱 에어플로우 디바이더'를 출시했다.이 제품은 PC 케이스 'HAVN HS 360 VGPU'에 포함된 '에어플로우…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 11:35",
+   "url": "https://zdnet.co.kr/view/?no=20261228112347"
   },
   {
    "id": "a25824d6339b",
@@ -51,6 +153,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900180"
   },
   {
+   "id": "e7d32ac224cb",
+   "cat": "증권",
+   "tags": [],
+   "title": "초고수들, 삼성전자 사고 현대차 팔아…반도체 하락에 베팅",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 11:28",
+   "url": "https://www.hankyung.com/article/202612284862i"
+  },
+  {
    "id": "27aaee3dfe80",
    "cat": "업무",
    "tags": [
@@ -61,6 +173,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 11:26",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRjlNbWQwcmdSXy1LSV9JSmRLd3FJcXVJRDFNTENsZ3Jjemk3MUl3OVpyYjRuVDNVSXVHandWcmJlWnhfejFuamc3enVWYVpxMDlESUk4X2VTSlB5TFNkbS16b3h5T1RLbjc3TQ?oc=5"
+  },
+  {
+   "id": "bc22e3f4e985",
+   "cat": "경제",
+   "tags": [],
+   "title": "한국인들 주말마다 마트서 장 보더니 이젠…'달라진 풍경' [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:25",
+   "url": "https://www.hankyung.com/article/202612284649g"
   },
   {
    "id": "9d9a1c2f9c43",
@@ -117,6 +239,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228110912"
   },
   {
+   "id": "4541b51fa3a1",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼성 TV 수장 \"에이전틱 AI 시대, TV 역할 새롭게 정의해야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:18",
+   "url": "https://www.hankyung.com/article/202612285161g"
+  },
+  {
    "id": "7a842472cea7",
    "cat": "IT",
    "tags": [
@@ -147,6 +279,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 11:13",
    "url": "https://zdnet.co.kr/view/?no=20261228111353"
+  },
+  {
+   "id": "77f12e2594e7",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 팔아 떼돈 벌어도 '한숨'…한국과 닮아도 너무 닮았다 [테크로그]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 11:13",
+   "url": "https://www.hankyung.com/article/202612284765g"
   },
   {
    "id": "f121ca462e8f",
@@ -351,6 +493,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 11:00",
    "url": "https://zdnet.co.kr/view/?no=20261228110003"
+  },
+  {
+   "id": "d9656d126f6c",
+   "cat": "증권",
+   "tags": [],
+   "title": "자고 일어나면 돈 복사…일주일 만에 20% 뛰었다 [한경우의 돈 되는 데이터]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 11:00",
+   "url": "https://www.hankyung.com/article/2026122737206"
   },
   {
    "id": "7518bbaea46c",
@@ -3276,6 +3428,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 06:39",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LOGc5c0Vfdk9NdENWUWFmTmZmQlJsVTQ2ejNtRTRsSFpkZnNQTjVHTEVFaF9hV3dyQkhWTGJiWlR5YVV4YmY3RzF2MEpkRGQ5ZGp0MW5n?oc=5"
+  },
+  {
+   "id": "7104445dadd3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “대중 반도체 수출통제법 서명 않겠다…발효는 허용” - 미주중앙일보",
+   "desc": "트럼프 “대중 반도체 수출통제법 서명 않겠다…발효는 허용” 미주중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 06:39",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lYUtud2M5N3NVZm1PbnBqZGVxS3g0TjVVeWFiV1F0SkNWMXhJSkJBbFdhMGJWeDNvTEVEendxX3FETXByZlRBcnd0eHZ5aUtQN3pqekdDRWR4dFBlZUcxWG1n?oc=5"
   },
   {
    "id": "27909bcc38ee",
