@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-28 19:15",
+ "updated": "2026-12-28 19:30",
  "count": 4000,
  "items": [
+  {
+   "id": "0476292476c8",
+   "cat": "업무",
+   "tags": [],
+   "title": "카카오클라우드 내부 시스템 뚫렸다…관리자 계정 탈취 정황",
+   "desc": "카카오엔터프라이즈가 운영하는 카카오클라우드에서 관리자 계정이 탈취된 정황이 확인됐다. 공격자는 카카오엔터프라이즈 내부 시스템에 침입해 개인정보를 빼냈다. 고객사가 클라우드 서버와 저장장치 등에 접근할 때 사용하는 인…",
+   "src": "디일렉",
+   "date": "2026-12-28 19:20",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67479"
+  },
   {
    "id": "bd2a02dd9272",
    "cat": "증권",
@@ -13,6 +23,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-28 19:04",
    "url": "https://www.hankyung.com/article/202612286683i"
+  },
+  {
+   "id": "f072f5dcbac4",
+   "cat": "경제",
+   "tags": [],
+   "title": "케이뱅크, 구로에 AI 전용 데이터센터 신설",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:56",
+   "url": "https://www.hankyung.com/article/202612286725i"
   },
   {
    "id": "3f1500e85715",
@@ -93,6 +113,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 18:40",
    "url": "https://www.hankyung.com/article/2026122864211"
+  },
+  {
+   "id": "cdaa83c3a7f8",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 초호황·해킹·커닝·롤러코스피…AI에 울고 웃었다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:40",
+   "url": "https://www.hankyung.com/article/2026122866041"
   },
   {
    "id": "43323647f6ec",
@@ -179,6 +209,16 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4b3BBOUh2TXVCUTltV1d1bTJaNnNJU3ZkM29ValBaaFgwSVhJUkRBUGY1RF9rVTRZb3VZbHJzUE5seDU3dmJFZGthcnFxSnd1V2xoV2lIejdyWXRh?oc=5"
   },
   {
+   "id": "20c6fe7f7d72",
+   "cat": "경제",
+   "tags": [],
+   "title": "4대 은행에 토스까지 뚫렸다…올해 개인정보 유출만 759만건",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:34",
+   "url": "https://www.hankyung.com/article/202612286342i"
+  },
+  {
    "id": "e9fd7a9e4895",
    "cat": "사회",
    "tags": [],
@@ -209,6 +249,36 @@
    "url": "https://www.hankyung.com/article/202612286789i"
   },
   {
+   "id": "950e7eea0af2",
+   "cat": "경제",
+   "tags": [],
+   "title": "두산, 이웃사랑 성금 20억 기부",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:30",
+   "url": "https://www.hankyung.com/article/2026122865341"
+  },
+  {
+   "id": "01ae4e21a7d2",
+   "cat": "경제",
+   "tags": [],
+   "title": "김재철 동원 명예회장 일대기 학습만화로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:29",
+   "url": "https://www.hankyung.com/article/2026122865371"
+  },
+  {
+   "id": "a3b4b3a83722",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"정부는 떳떳하지 못했다\"…조종사 노조, 무안참사 2주기 앞두고 성명",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:29",
+   "url": "https://www.hankyung.com/article/202612286771i"
+  },
+  {
    "id": "a9b330d5d24d",
    "cat": "IT",
    "tags": [],
@@ -229,6 +299,36 @@
    "url": "https://www.hankyung.com/article/2026122867867"
   },
   {
+   "id": "18fe5f143a6a",
+   "cat": "경제",
+   "tags": [],
+   "title": "LG전자 임직원, 올해 4544시간 봉사",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:28",
+   "url": "https://www.hankyung.com/article/2026122865431"
+  },
+  {
+   "id": "d91a5dd761fd",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 쿠바 타격에 산업부 \"우리 기업에 미치는 영향 제한적\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:28",
+   "url": "https://www.hankyung.com/article/2026122867637"
+  },
+  {
+   "id": "07d76c24874c",
+   "cat": "경제",
+   "tags": [],
+   "title": "양이원영 前 민주당 의원 한국환경보전원장 취임",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:28",
+   "url": "https://www.hankyung.com/article/2026122865381"
+  },
+  {
    "id": "7e6887d31c40",
    "cat": "사회",
    "tags": [],
@@ -237,6 +337,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 18:27",
    "url": "https://www.hankyung.com/article/2026122865391"
+  },
+  {
+   "id": "30dce606cbf2",
+   "cat": "경제",
+   "tags": [],
+   "title": "황병우 회장, iM금융 3년 더 이끈다...시중금융그룹 전환에 잰걸음",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:27",
+   "url": "https://www.hankyung.com/article/202612286738i"
   },
   {
    "id": "461fd33be859",
@@ -323,6 +433,16 @@
    "url": "https://www.hankyung.com/article/2026122867707"
   },
   {
+   "id": "7566d976e8a4",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대로템, 해병대에도 K-2 전차 공급",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:22",
+   "url": "https://www.hankyung.com/article/2026122867681"
+  },
+  {
    "id": "52b815d48073",
    "cat": "국제",
    "tags": [
@@ -355,6 +475,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 18:16",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PeW5GcWptZU9BYzdKMm5VMG1MNUFrbU13SFI3NlRpWnBKdGI2Ym41RE95WEZ1UEhuaE1QaGhTeTZ4WFVFYy1TRUg5VUEzNFBFS18tcFZMYVVJNWppOFpQXzQ1bS1oODFL0gFuQVVfeXFMUE5HVnlmek12YWh3cHVFbklPc2t1RTBrR2VDZjZNa3EtQ21pSVFhbGpRbXpKdlNpOHhfT2RRVHBiZEZWV2RfSDhnZ1BJQkNWdlNkYU1zYk1KUUtwVDAyRFA0YkNubUFEUk5UUHp6MHc?oc=5"
+  },
+  {
+   "id": "ca9982a23ed7",
+   "cat": "경제",
+   "tags": [],
+   "title": "'빌린 자본' 빼도 탄탄…미래에셋생명 \"기본자본비율 규제 기준의 1.9배\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 18:16",
+   "url": "https://www.hankyung.com/article/2026122864536"
   },
   {
    "id": "96906a843803",
@@ -640,7 +770,7 @@
    "id": "5e4c214571c9",
    "cat": "경제",
    "tags": [],
-   "title": "\"IMF쇼크, 약 됐지만…노동은 미완의 개혁\"",
+   "title": "IMF 쇼크가 오히려 '약' 됐다는데…30년째 풀지 못한 숙제",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 18:00",
@@ -734,7 +864,7 @@
    "id": "9a778d237a24",
    "cat": "경제",
    "tags": [],
-   "title": "해약준비금 39조 풀린다…보험사 '배당여력' 확대",
+   "title": "보험사들 쌓아둔 '39조' 풀린다는데…파격 전망에 '들썩'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 17:55",
@@ -922,7 +1052,7 @@
    "id": "63653b0eb11c",
    "cat": "경제",
    "tags": [],
-   "title": "공장서 갓 나온 맥주 판다…카스·테라 '신선도 전쟁'",
+   "title": "공장서 갓 나온 맥주 팔았더니…주문량 15배 뛰었다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 17:48",
@@ -962,7 +1092,7 @@
    "id": "bc7b2d130092",
    "cat": "경제",
    "tags": [],
-   "title": "\"도장 찍으러 왔어요\"…루이비통에 여행 순례族 북적",
+   "title": "명품 지갑 하나 샀을 뿐인데…루이비통 단골 되는 이유",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 17:47",
@@ -1009,6 +1139,18 @@
    "src": "DART 공시",
    "date": "2026-12-28 17:45",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800763"
+  },
+  {
+   "id": "6d43d5e315de",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "새해 美 반도체 수출통제법 시행… 中 반격하면 한국도 영향 받나 - 한국일보",
+   "desc": "새해 美 반도체 수출통제법 시행… 中 반격하면 한국도 영향 받나 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 17:45",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BQ0d5MGRpSXNIeE1nS2ZOS1h6bmdiOHMta0stbU81WjA5QTdKOWNBVzJIcnJ0QTQ1dXlnMl9tc2ZOVDEyY0JrLTlQaTI1U2E3ZEppRUxOR0JQeHpua19UM3RZWGoxOWdHRlVDb1VwZEs2d1HSAXNBVV95cUxOQUNHeTBkaUlzSHhNZ0tmTktYem5nYjhzLWtLLW1PNVowOUE3SjljQVcySHJydEE0NXV5ZzJfbXNmTlQxMmNCay05UGkyNVNhN2RKaUVMTkdCUHh6bmtfVDN0WVhqMTlnR0ZVQ29VcGRLNndR?oc=5"
   },
   {
    "id": "943e9a182920",
@@ -43322,154 +43464,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 17:48",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nbEpBZjFfOGUtY3R4T2V1cHhzQ0pESlZlTnprb1FJdThabXV4Y3lCbmFza3Q3blZtdTBGMHY0WFRkQVR2ZWZlYmkyYjdXLVZOVWM0QndwdldhNlFyeXlvZFBXQlVzR3pKVUU0NA?oc=5"
-  },
-  {
-   "id": "eb3b170278ef",
-   "cat": "경제",
-   "tags": [],
-   "title": "생명보험 신계약 보험료, 2년5개월 만에 최저치",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:48",
-   "url": "https://www.hankyung.com/article/2026122260891"
-  },
-  {
-   "id": "e9592b3861bb",
-   "cat": "경제",
-   "tags": [],
-   "title": "이란戰 여파에 해상보험료 9개월 만에 1조 돌파",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:48",
-   "url": "https://www.hankyung.com/article/2026122260881"
-  },
-  {
-   "id": "526d65d255c5",
-   "cat": "경제",
-   "tags": [],
-   "title": "[포토] KB금융-오픈AI 협력 방안 논의",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:48",
-   "url": "https://www.hankyung.com/article/2026122260851"
-  },
-  {
-   "id": "5ca1bdaa3197",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제법 통과에 中 격앙 - 아시아투데이",
-   "desc": "美 반도체 수출통제법 통과에 中 격앙 아시아투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 17:48",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNZ1NJY1FZb0lXN2ZsUmxDMzNUdEExVFY0VUpBVjFtZFRjWmd3dE5XdlkxNl9OZjFlX00xOGNPQ1dwZlh0RDd6TjFKNkM4c0Juak9DWjlfdTZ3V0pIcVJXWTZGc1NOVXZjUEx3OVhn?oc=5"
-  },
-  {
-   "id": "58ed29cf0af5",
-   "cat": "경제",
-   "tags": [],
-   "title": "하나금융, 자체개발 AI 플랫폼…은행 수출 서류 업무에 첫 적용",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:47",
-   "url": "https://www.hankyung.com/article/2026122260841"
-  },
-  {
-   "id": "b646a026d4db",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)LS - [기재정정]타법인주식및출자증권취득결정 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 17:46",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800898"
-  },
-  {
-   "id": "8aaf7620ed0c",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"집주인이 5700만원 더 달래요\"…세입자들 '눈물의 결단'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:46",
-   "url": "https://www.hankyung.com/article/2026122260901"
-  },
-  {
-   "id": "13ce72c74cdf",
-   "cat": "경제",
-   "tags": [],
-   "title": "[단독] 콧대 낮춘 루이비통, 온라인몰에 첫 쇼룸",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:46",
-   "url": "https://www.hankyung.com/article/2026122261921"
-  },
-  {
-   "id": "5217e652e304",
-   "cat": "경제",
-   "tags": [],
-   "title": "AI 시대에 더 귀해졌다…명품업계가 다시 꺼내 든 '장인정신'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:46",
-   "url": "https://www.hankyung.com/article/2026122261941"
-  },
-  {
-   "id": "bf47c04643c3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한화시스템 - 주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 17:45",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000622"
-  },
-  {
-   "id": "ac31869561eb",
-   "cat": "국제",
-   "tags": [],
-   "title": "흔들리는 명품 제국 케링…구찌·발렌티노까지 줄줄이 부진",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-22 17:45",
-   "url": "https://www.hankyung.com/article/2026122261951"
-  },
-  {
-   "id": "bc4120b87d40",
-   "cat": "경제",
-   "tags": [],
-   "title": "비싸도 잘 팔리던 명품…자라에 추월당해 자존심 구겼다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:45",
-   "url": "https://www.hankyung.com/article/2026122261931"
-  },
-  {
-   "id": "79b00aa723d4",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)티와이홀딩스 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 17:44",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800862"
-  },
-  {
-   "id": "0ffec1f47b8f",
-   "cat": "업무",
-   "tags": [],
-   "title": "미·중 다시 고래 싸움 … 韓반도체 새우 신세 - 매일경제 마켓",
-   "desc": "미·중 다시 고래 싸움 … 韓반도체 새우 신세 매일경제 마켓",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 17:44",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQk5mYkhsRThvZ2Rld3pxS3gtUXNtN0pMc19jQlpFZWFfV1paU2ZPWTZkRV8zZzJHU3dCd2dkSF9nYmgyMzhjVjlPcXVWYkw4UHc?oc=5"
   }
  ]
 }
