@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-28 23:30",
+ "updated": "2026-12-28 23:45",
  "count": 4000,
  "items": [
+  {
+   "id": "7b29b4cd5e8d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...대중 반도체 수출 통제 우려에 '일제 하락' - 뉴스핌",
+   "desc": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...대중 반도체 수출 통제 우려에 '일제 하락' 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 23:34",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ycGRZNllneEl1MXM3SEc3NjlYbEt1czd0WkdnZVEtQnd2X0dFRkFiaDMzd2ZVVlIzb1R3dXZXdkQ4VmhrbWN5NERpT1hTQ2dEX3oydzRHUHk2UXlI?oc=5"
+  },
+  {
+   "id": "8a9ef2e6aca5",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 쿠바 외교장관 \"아바나 주재 미 외교관 추방 명령할 것\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 23:27",
+   "url": "https://www.hankyung.com/article/2026122870107"
+  },
   {
    "id": "a265c3917a9a",
    "cat": "업무",
@@ -15,6 +37,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 23:03",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mMzFnWmNpWmtZc2Uya183QjR2cUhwcEJQbWpEdHVCX0hSTlNoTXQ2bEg4WWd2WXI2WWIzYk9zTFZwbmtKN3lxSFJraEtXQkQ0TEt6bmRLaXU2MENP?oc=5"
+  },
+  {
+   "id": "076d50d9d895",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프도 반대한 '中반도체봉쇄법'1월 성립…삼성·SK에도 불똥",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 22:56",
+   "url": "https://www.hankyung.com/article/202612286987i"
   },
   {
    "id": "6a2aafcc3e80",
@@ -35,6 +67,16 @@
    "src": "전자신문",
    "date": "2026-12-28 22:30",
    "url": "https://www.etnews.com/20261228000304"
+  },
+  {
+   "id": "a6d4708c4e25",
+   "cat": "경제",
+   "tags": [],
+   "title": "빛줄기 뻗은 여의도…2027년 정미년 증시에 훈풍 불길",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 22:29",
+   "url": "https://www.hankyung.com/article/202612286983i"
   },
   {
    "id": "90e7fce31ee2",
@@ -43434,48 +43476,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 18:10",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rV1o5TldVQmpHVG9wa08zQW45QWlMbXlfeDNBa1htQnZPaUk2VWtHd1ZfdURpRkptMFhadWRLQmdodkw5cjc3NDA4b0kwUEo0aGZOeWFYX0RudVkyVlE?oc=5"
-  },
-  {
-   "id": "093ae0ad3d61",
-   "cat": "IT",
-   "tags": [],
-   "title": "다안바이오, 항암 신약 2종 국가신약개발사업 선정",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-22 18:08",
-   "url": "https://www.hankyung.com/article/202612226296i"
-  },
-  {
-   "id": "65481e6d40aa",
-   "cat": "경제",
-   "tags": [],
-   "title": "새 성장축 서비스업, R&D 稅혜택 늘린다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 18:08",
-   "url": "https://www.hankyung.com/article/2026122261871"
-  },
-  {
-   "id": "ddcf7836eb0f",
-   "cat": "경제",
-   "tags": [],
-   "title": "'호남 팹' 전력·용수시설, 내년에 첫삽",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 18:07",
-   "url": "https://www.hankyung.com/article/2026122261891"
-  },
-  {
-   "id": "c9ace6c5c204",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)아이에이 - 주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 18:06",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000656"
   }
  ]
 }
