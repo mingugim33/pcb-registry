@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-28 19:00",
+ "updated": "2026-12-28 19:15",
  "count": 4000,
  "items": [
+  {
+   "id": "bd2a02dd9272",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'쿠바 공습' 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 19:04",
+   "url": "https://www.hankyung.com/article/202612286683i"
+  },
+  {
+   "id": "3f1500e85715",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 시대에도 돈 번 건 가치주…뒤집힌 성장주 공식",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:55",
+   "url": "https://www.hankyung.com/article/202612286713i"
+  },
   {
    "id": "f0acffd5da06",
    "cat": "사회",
@@ -175,6 +197,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 18:33",
    "url": "https://www.hankyung.com/article/2026122864561"
+  },
+  {
+   "id": "a606ec3ffdd1",
+   "cat": "증권",
+   "tags": [],
+   "title": "배당 가로막던 보험규제 풀려...현대해상·한화손보 주주환원 나설까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:33",
+   "url": "https://www.hankyung.com/article/202612286789i"
   },
   {
    "id": "a9b330d5d24d",
@@ -452,7 +484,7 @@
    "id": "e48a797e7fd8",
    "cat": "증권",
    "tags": [],
-   "title": "가치주의 역습…성장주보다 더 '성장'했다",
+   "title": "반도체도 아닌데 올해만 212% 뛰었다…소외주의 '반란'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-28 18:08",
@@ -588,7 +620,7 @@
    "id": "a662e87c5daf",
    "cat": "증권",
    "tags": [],
-   "title": "\"외국인 돌아와야 1월 효과\"…컴백의 조건은",
+   "title": "'집 나간 외국인 1월까지 못 기다려'…돈 버는 개미는 달랐다",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-28 18:00",
@@ -43438,38 +43470,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 17:44",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TQk5mYkhsRThvZ2Rld3pxS3gtUXNtN0pMc19jQlpFZWFfV1paU2ZPWTZkRV8zZzJHU3dCd2dkSF9nYmgyMzhjVjlPcXVWYkw4UHc?oc=5"
-  },
-  {
-   "id": "369e759be172",
-   "cat": "경제",
-   "tags": [],
-   "title": "민생 드라이브…일자리·주거·금융에 50조",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 17:44",
-   "url": "https://www.hankyung.com/article/2026122262151"
-  },
-  {
-   "id": "c08ce01d051e",
-   "cat": "업무",
-   "tags": [],
-   "title": "미국, 대중 반도체 수출 ‘더 어렵게’…국내 ‘소부장’ 기업에 악영향 줄까 - 한겨레",
-   "desc": "미국, 대중 반도체 수출 ‘더 어렵게’…국내 ‘소부장’ 기업에 악영향 줄까 한겨레",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 17:44",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41Q1I4VHR4REl3akVVTlBCY0paVWhHbHBKa3MtREJoUmV2ZUFOakdJU3Y0OGdhNGdQQldocXdHN09nZWctc2JqRkV4Q3NxTXB6M2s1UVZFNzQyN294QjZLWk9BZ0RzYTZNUHc?oc=5"
-  },
-  {
-   "id": "66d8eaf7587e",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코넥스)세븐브로이맥주 - [기재정정]주요사항보고서(감자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 17:43",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000640"
   }
  ]
 }

@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 18284,
+ "count": 18287,
  "items": [
+  {
+   "id": "bd2a02dd9272",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'쿠바 공습' 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 19:04",
+   "url": "https://www.hankyung.com/article/202612286683i"
+  },
+  {
+   "id": "3f1500e85715",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 시대에도 돈 번 건 가치주…뒤집힌 성장주 공식",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:55",
+   "url": "https://www.hankyung.com/article/202612286713i"
+  },
   {
    "id": "f0acffd5da06",
    "cat": "사회",
@@ -175,6 +197,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 18:33",
    "url": "https://www.hankyung.com/article/2026122864561"
+  },
+  {
+   "id": "a606ec3ffdd1",
+   "cat": "증권",
+   "tags": [],
+   "title": "배당 가로막던 보험규제 풀려...현대해상·한화손보 주주환원 나설까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 18:33",
+   "url": "https://www.hankyung.com/article/202612286789i"
   },
   {
    "id": "a9b330d5d24d",
