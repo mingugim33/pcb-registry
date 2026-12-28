@@ -1,7 +1,75 @@
 {
- "updated": "2026-12-28 13:45",
+ "updated": "2026-12-28 14:00",
  "count": 4000,
  "items": [
+  {
+   "id": "ad2e81c2622b",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "그라비티 네오싸이언, '퍼즐앤드래곤' 애니메이션 '약사의 혼잣말'과 협업",
+   "desc": "[지디넷코리아]그라비티 네오싸이언이 애니메이션 '약사의 혼잣말' 지식재산(IP)을 활용한 신규 게임 콘텐츠를 선보인다. 주요 등장인물을 비롯해 작품을 소재로 한 특별 던전과 이벤트를 마련했다.그라비티 네오싸이언은 겅…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 13:57",
+   "url": "https://zdnet.co.kr/view/?no=20261228131712"
+  },
+  {
+   "id": "a5125d2c3d64",
+   "cat": "경제",
+   "tags": [],
+   "title": "24억 주택에 차린 카페였는데…권은비, 2년 만에 문 닫는다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 13:50",
+   "url": "https://www.hankyung.com/article/2026122856377"
+  },
+  {
+   "id": "00f147f4ea5d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[단독] 호세 무뇨스 \"관세·공급망 등 4대 악재에도 저력 발휘\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 13:46",
+   "url": "https://www.hankyung.com/article/202612285636i"
+  },
+  {
+   "id": "cf7461fd7b37",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL이앤씨 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 13:46",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800254"
+  },
+  {
+   "id": "a0a305c113f5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 반도체 수출통제법 서명 거부…자동 발효 수순 - 스페셜경제",
+   "desc": "트럼프, 반도체 수출통제법 서명 거부…자동 발효 수순 스페셜경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 13:45",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90aVhodzVGRjdCUzhyeUNfVTJXWWpEdXVVRWtieGdPdThtZmRVM2ptODhJakFoNG9qd1RnNm9iVEk5RWF2dW9meVJ1Q2pabEdmclhSektBWTQ2VUpZMTlHdWUtNG5MbDg2eU81Sw?oc=5"
+  },
+  {
+   "id": "f55725177533",
+   "cat": "IT",
+   "tags": [],
+   "title": "릴리스게임즈, 신작 '원더 파우스' 첫 비공개 테스트 참가자 모집",
+   "desc": "[지디넷코리아]릴리스게임즈가 인간과 동물이 함께 살아가는 도시를 배경으로 한 생활 시뮬레이션 신작을 선보인다. 동물 캐릭터와의 교류부터 다양한 직업 체험까지 이용자가 자신만의 일상을 만들어가는 방식이다.릴리스게임즈는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 13:44",
+   "url": "https://zdnet.co.kr/view/?no=20261228131544"
+  },
   {
    "id": "e728e227caea",
    "cat": "공시",
@@ -13,6 +81,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 13:40",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900242"
+  },
+  {
+   "id": "4600debd47fd",
+   "cat": "연예",
+   "tags": [],
+   "title": "SM 새 보이그룹 익스틴스, 내년 1월 11일 데뷔",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-28 13:34",
+   "url": "https://www.hankyung.com/article/202612285594H"
   },
   {
    "id": "2b93f17411ae",
@@ -105,6 +183,16 @@
    "url": "https://www.hankyung.com/article/202612285549i"
   },
   {
+   "id": "c40b887af808",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대차그룹, 美 IIHS '톱 세이프티'에 18개 차종…글로벌 최다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 13:13",
+   "url": "https://www.hankyung.com/article/202612285307g"
+  },
+  {
    "id": "289247c28d59",
    "cat": "업무",
    "tags": [],
@@ -143,6 +231,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 13:07",
    "url": "https://zdnet.co.kr/view/?no=20261222154511"
+  },
+  {
+   "id": "9296c6b3daee",
+   "cat": "연예",
+   "tags": [],
+   "title": "수지 \"'실조찬'에서 파란 목도리 한 이유는…\" [인터뷰]",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-28 13:06",
+   "url": "https://www.hankyung.com/article/202612285524H"
   },
   {
    "id": "ffff64d3bbec",
@@ -273,6 +371,18 @@
    "src": "디일렉",
    "date": "2026-12-28 12:52",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67437"
+  },
+  {
+   "id": "6daa64f3a301",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"3차 대전 날 수도\"... 트럼프, 반도체 수출통제법 서명 안 한다 - OhmyNews",
+   "desc": "\"3차 대전 날 수도\"... 트럼프, 반도체 수출통제법 서명 안 한다 OhmyNews",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 12:49",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NcEJvWnRIcm1ESW0wM1JMRDA1eWd4c2t1RGMxYlhhaUVwZ1ZsUVRieVY4aTlsUGJVcFhTYVJNMTYxVHFUZS1rS3RVTml3X0J0RUZua2RGSHh0UVNzeGpwU0NKaGU3NWhqZnRXTjNOUk5NbjBhOGhZ0gF0QVVfeXFMTVBPWHRRX0JQT0NDajlaelZMYU9SMjhTTjFuMWVqR3ZDZmozQzQxbXI1Nnlobi1wX0VTVTF1MnBteGtGTXJ4VW9zUzV3cFgyZDFYWXhjb3dlZTF4ZkZOa1dHR1RKRWdNc25IU0VnZGYwemNuY00?oc=5"
   },
   {
    "id": "1400153ff2ae",
@@ -592,7 +702,7 @@
    "id": "0afa7ab42a57",
    "cat": "경제",
    "tags": [],
-   "title": "남이 쓰던 물건이지만 뭐 어때?…1020이 푹 빠진 '보물찾기'",
+   "title": "\"1~2주마다 사요\"…Z세대 달라진 소비에 들썩이는 유통업계",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 12:00",
@@ -622,7 +732,7 @@
    "id": "4bdd2d90ac37",
    "cat": "경제",
    "tags": [],
-   "title": "정용진 \"승계자 아닌 창업자 자세로 일하겠다\"…주주 친화 경영 강조",
+   "title": "정용진 \"승계자 아닌 창업자 자세로 일하겠다\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-28 11:51",
@@ -1613,6 +1723,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 10:27",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ESVhPMTNnRXo2V1FEeEowWHdTNm5aNS1UczhBVWJOV0U1Tzg4UzZYVWJGT2d4dmx4NnJUNVNQUnZxR2VGcnZIeThaRWlUd25naXdJZ3FGbFdyaHA2RllYd3djN1kxd0FFY29qNnJxVQ?oc=5"
+  },
+  {
+   "id": "57c4b597ebcb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "반도체 수출통제법 서명 않겠다는 트럼프 - 아시아경제",
+   "desc": "반도체 수출통제법 서명 않겠다는 트럼프 아시아경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:26",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSUdFR28xYlJoOXNPaVU4WnhpOFJyTWNzNDZXc3FjR1ZnWWlFZjVoak5hNTZzanpKOUtNNXN1clpIV0RzaE9kN0VkTlpuSDI5eURqazZENU1yQUhfWjYyaV9SMmpPWTRMek5oU3YtQmxtbmdUbVZWYWZUWWdMREZCSWNn?oc=5"
   },
   {
    "id": "b9f868e7fa45",
@@ -43459,136 +43581,6 @@
    "src": "DART 공시",
    "date": "2026-12-22 13:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000164"
-  },
-  {
-   "id": "e934dd368d7f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” - Chosunbiz",
-   "desc": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:58",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnY1dnJ4Tl83VXp1VldSNnRPLWhQMm00TnhDQU53bGlrOEhreUxPRXVYS2tvY1BwYWFvTHJpX2FaRzRfNjBCTWtnTzNVa1ZaS09iZFlkU29ET0tudkl2ajRjbHRBWnU5SWQ1TWtIYWV6Z0hKd3RhVGt1V25kUG5nX3VVbFZwd9IBmgFBVV95cUxPQ3J0M3paY3lHa1F1Yzg0QTBwUmtQTlhEd2JFM25KX25YT1h4VXVaV2FUNGxtazlKaHk4OHJzUWJvMGRFNm53LVY1UllWMm9NNDZwNW1HMENoRnk3a3doNDFpMFpRT0dWUmFuZTJxUHFDY2d1cVNBWnBSVlg0blJIOUx5dk04cXdPNVVqbjFXcTAxVmpQQk1GdzdR?oc=5"
-  },
-  {
-   "id": "ef45e593b19f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” - Chosunbiz",
-   "desc": "통상본부장, 美 USTR 대표 만나 “15% 관세합의 유지해야” Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:58",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3J0M3paY3lHa1F1Yzg0QTBwUmtQTlhEd2JFM25KX25YT1h4VXVaV2FUNGxtazlKaHk4OHJzUWJvMGRFNm53LVY1UllWMm9NNDZwNW1HMENoRnk3a3doNDFpMFpRT0dWUmFuZTJxUHFDY2d1cVNBWnBSVlg0blJIOUx5dk04cXdPNVVqbjFXcTAxVmpQQk1GdzdR0gGaAUFVX3lxTE9DcnQzelpjeUdrUXVjODRBMHBSa1BOWER3YkUzbkpfblhPWHhVdVpXYVQ0bG1rOUpoeTg4cnNRYm8wZEU2bnctVjVSWVYyb000NnA1bUcwQ2hGeTdrd2g0MWkwWlFPR1ZSYW5lMnFQcUNjZ3VxU0FacFJWWDRuUkg5THl2TThxd081VWpuMVdxMDFWalBCTUZ3N1E?oc=5"
-  },
-  {
-   "id": "8f713bf42e46",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中매체 \"美 수출통제법은 종이호랑이…韓 자율성 지켜야\" - 연합뉴스 한민족센터",
-   "desc": "中매체 \"美 수출통제법은 종이호랑이…韓 자율성 지켜야\" 연합뉴스 한민족센터",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:57",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zb2N3UTd4UjRpcHVXTXlHMzlhYklnQVdPLVB6RFN2VVVOY3dCV3llcHVvaEE2X29wRC1uTG90cGF4dFlOWDJXYTU1NXV2bGRSZXJmc0VDNzBGSWZNZkpiMUhUbzd2ZW5ZNmsxSkNXSndXazBH?oc=5"
-  },
-  {
-   "id": "b0ccaf781706",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 - YTN",
-   "desc": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:56",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xSV9NUVVqZURJTXRwNWJIbzFLSjNQRVZ1VnVNUlBCX1hKZmY1SFl5WEFYMDNzTnlGaHpJSklTWDZyUnJDQnJXNkEtWmNhWW1QMDE1VU1hYmpNdExnd2c?oc=5"
-  },
-  {
-   "id": "f9791eced746",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 - YTN",
-   "desc": "AI 칩 중국 수출 통제법 가결...고민 더해진 트럼프 YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:56",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNZjJjQnVEOGhHVHhKU3BUazFnU0hSa1BlRTVCNWpVZ2FnQjdUVEZZblFrVXFWX1d5VEV4TGc4ZEtHXzZSd25mSTNKTExueEo1dW1wbFlzc19ONHM5X0g2U29XRVlWMFcwcjZVV05yWQ?oc=5"
-  },
-  {
-   "id": "635e9aafe5d6",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中매체 \"美 수출통제법은 종이호랑이…韓 자율성 지켜야\" - 연합뉴스TV",
-   "desc": "中매체 \"美 수출통제법은 종이호랑이…韓 자율성 지켜야\" 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:56",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tTFRpdFNhX1N3MWp2TGVJSWtDd1E2cjNFNUpMZlZNOWV1bUVzSDREWlZRYmFOdTdhdFRiMFlyWExEbjRCeWdlZkRZbFFocnpmLXdfamdOX3p1QlF3dGRVQmxYdDUyYUU?oc=5"
-  },
-  {
-   "id": "123503676b83",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)HJ중공업 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 12:53",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800224"
-  },
-  {
-   "id": "6ac857dff468",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)강원랜드 - 자기주식취득결과보고서",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 12:52",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000163"
-  },
-  {
-   "id": "6380ae317bf9",
-   "cat": "국제",
-   "tags": [],
-   "title": "일 시켰더니 자기들끼리 결혼식 올리고…'딸'까지 만든 AI",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-22 12:52",
-   "url": "https://www.hankyung.com/article/202612225111i"
-  },
-  {
-   "id": "6fb2023560dc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美의회, 대중 AI 반도체 수출통제법 만장일치 통과...韓 반도체 업계 긴장 - 위키리크스한국",
-   "desc": "美의회, 대중 AI 반도체 수출통제법 만장일치 통과...韓 반도체 업계 긴장 위키리크스한국",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:50",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXU1RuXzM3QW1nMTRwVHNKalBrSlJqRGFsS2pQSklEcmJzWElxZl9XelE4X3hhbXk5bEJjVkRVNVZEUy1aUll4bXowclpVbTdIS0hyQzdWUGRtdFM0d1gzY3lFaUV1bnhHZTRsRTU5c1U?oc=5"
-  },
-  {
-   "id": "a20d83a1339c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 하원, AI 반도체 수출 규제 강화법 채택…중국 반발 - 세상을 바꾸는 시민언론 민들레",
-   "desc": "미 하원, AI 반도체 수출 규제 강화법 채택…중국 반발 세상을 바꾸는 시민언론 민들레",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:50",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Z1FMVnZKZGh1TkVkeTgyVjlUMjdBR2tlUlN1bkdLMEJOdzRsamF3aTBwTEpDMHJDdGpZX01hbktXT0E4OTFWTVdaZXhCaWFpVE81NzdubTlqOTFCaW9RbUNEOURoX1dQc0o3eg?oc=5"
   }
  ]
 }
