@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 17617,
+ "count": 17628,
  "items": [
+  {
+   "id": "5fcf6a02d282",
+   "cat": "업무",
+   "tags": [],
+   "title": "웹젠 ‘뮤 온라인’·‘썬 클래식’ 해킹…이벤트 웹서버가 뚫렸다",
+   "desc": "웹젠이 해외 시장을 대상으로 서비스하는 PC 다중접속역할수행게임(MMORPG) ‘뮤 온라인’과 ‘썬 클래식’에서 개인정보 유출 정황이 확인됐다. 친구 초대 이벤트를 위해 운영한 웹서버가 외부 공격에 노출됐다. 일부…",
+   "src": "디일렉",
+   "date": "2026-12-28 10:42",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67430"
+  },
+  {
+   "id": "c64a91506108",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)서원 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 10:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000114"
+  },
+  {
+   "id": "ae801785edfe",
+   "cat": "업무",
+   "tags": [],
+   "title": "한화시스템, '지상·공중·우주' 잇는 전술통신기술 개발",
+   "desc": "한화시스템이 지상과 공중, 우주 전력을 연결하는 미래형 전술통신기술 개발을 추진한다. 한화시스템은 국방기술진흥연구소가 발주한 무기 체계 패키지형 핵심 기술 과제 3건의 총괄 주관 기관으로 선정돼 협약을 체결했다고 2…",
+   "src": "디일렉",
+   "date": "2026-12-28 10:31",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67426"
+  },
   {
    "id": "f3f96d4c903c",
    "cat": "IT",
@@ -13,6 +45,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261228101816"
   },
   {
+   "id": "e65491010f74",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "KT&G, 릴 하이브리드 3.0 아트 컬렉션 출시",
+   "desc": "KT&G가 드로잉 작가 성립과 협업한 궐련형 전자담배 '릴 하이브리드 3.0 아트 컬렉션' 2종을 지난 23일 출시했다.한정판 제품은 자연 풍경을 디자인에 반영한 화이트 색상의 '한낮의 바다'와 블랙 색상의 '밤의…",
+   "src": "디일렉",
+   "date": "2026-12-28 10:30",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67427"
+  },
+  {
+   "id": "ca536d16d9c9",
+   "cat": "일반",
+   "tags": [],
+   "title": "농협은행 6200억 차세대 'NEO', 성능검증 단계 진입",
+   "desc": "NH농협은행의 차세대 계정계 시스템 구축 사업 '프로젝트 NEO'가 성능 검증 단계에 들어간 것으로 확인됐다. 고객 계좌와 예금·대출 거래를 처리하는 은행의 심장을 통째로 바꾸는 작업이 본격화한 것이다. 금융권에 따…",
+   "src": "전자신문",
+   "date": "2026-12-28 10:30",
+   "url": "https://www.etnews.com/20261228000137"
+  },
+  {
    "id": "1f1f5a1a94cd",
    "cat": "IT",
    "tags": [],
@@ -21,6 +75,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 10:29",
    "url": "https://zdnet.co.kr/view/?no=20261228102935"
+  },
+  {
+   "id": "4c2e5714d66d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "코스피 장중 미국 반도체 수출통제 우려에 5190선 하락, 코스닥은 상승전환 - 비즈니스포스트",
+   "desc": "코스피 장중 미국 반도체 수출통제 우려에 5190선 하락, 코스닥은 상승전환 비즈니스포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 10:29",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92SHUtcEFETHRjTVlqazF1VktBM3M2bE1xZzhtWGw3U2xCRDR0SktkQjAtVEw1ZFFha0pRbVVUMDZscTF0UTF5UVhXS0xIeXRJVkxqRXRreEFuQWVGRzlVQVhiS0RMTGE3WjdfNHh2bm02SFE?oc=5"
   },
   {
    "id": "152bbdfe8d26",
@@ -77,6 +143,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 10:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800128"
+  },
+  {
+   "id": "06bf176cb6bc",
+   "cat": "일반",
+   "tags": [],
+   "title": "LG유플러스 TV 셋톱박스 'E-순환우수제품' 인증…재활용성도 확인",
+   "desc": "LG유플러스 TV 셋톱박스가 사용 후 재활용의 용이성을 인정받았다. LG유플러스는 TV 셋톱박스 'UHD5KW'가 전기·전자제품 자원순환 전문기관인 E-순환거버넌스로부터 'E-순환우수제품' 인증을 받았다고 28일 밝…",
+   "src": "전자신문",
+   "date": "2026-12-28 10:20",
+   "url": "https://www.etnews.com/20261228000121"
   },
   {
    "id": "66db4eeb47db",
@@ -213,6 +289,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228100702"
   },
   {
+   "id": "90832f951e2a",
+   "cat": "일반",
+   "tags": [],
+   "title": "연어 실은 트럭 전복되자 500명 몰려들어…90분 만에 24톤 사라졌다",
+   "desc": "아르헨티나에서 연어 24톤(t)을 싣고 가던 화물차가 전복되자 수백명이 몰려들어 화물을 약탈하는 사건이 발생했다. 부상자까지 나온 사고였지만 이후 현장에 몰려든 사람들은 연어를 챙기는 데 여념이 없었다. 약탈된 연어…",
+   "src": "전자신문",
+   "date": "2026-12-28 10:07",
+   "url": "https://www.etnews.com/20261228000102"
+  },
+  {
    "id": "621de4463e18",
    "cat": "IT",
    "tags": [],
@@ -283,6 +369,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261228100007"
+  },
+  {
+   "id": "94439408872a",
+   "cat": "경제",
+   "tags": [],
+   "title": "디지털 교육 앞장섰는데…태블릿 대신 '종이책' 꺼내든 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-28 10:00",
+   "url": "https://www.hankyung.com/article/202612274389i"
   },
   {
    "id": "3b92dcd284c7",
@@ -733,6 +829,18 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50cXBRWjE3cXV5NXo0RExxS2JCU1h2SGRteVpfbGpMS1FtTklUckVLNDBXMGRRQTJiWGdQeVJ2T18za3VtaHY5RW5La1JZVjNtRTFfM1N2VmdqR0V5eFJEczV6c1pUaUpXeVF5LQ?oc=5"
   },
   {
+   "id": "c89df5561200",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"칩 수출통제법 서명 않겠다\"…거부권 포기, 발효는 허용 - 티제이비",
+   "desc": "트럼프 \"칩 수출통제법 서명 않겠다\"…거부권 포기, 발효는 허용 티제이비",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 09:13",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLYVV4M0hDNUNCNGlpMTJScUROWU0wamF0YzVXQnFhdDc1N3BFbkduak1jRU82NDdGZ2dSbnRLUkVOX0VRdl84dzM1Qkw1S1NHblVmUzFUdkdZRUd0?oc=5"
+  },
+  {
    "id": "860b84a79dda",
    "cat": "공시",
    "tags": [
@@ -839,6 +947,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 09:10",
    "url": "https://zdnet.co.kr/view/?no=20261228090915"
+  },
+  {
+   "id": "53f572848131",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI로 반도체 웨이퍼 결함 찾고 입체 영상 비교분석까지 한번에",
+   "desc": "한국세라믹기술원(KICET·원장 윤종석) 신윤지 박사 연구팀이 연암공과대학교(총장 안승권) 김영수 교수 연구팀과 함께 인공지능(AI) 기반 웨이퍼 결함 분석 프로그램 'KICETIC-DefectView'를 개발했다.…",
+   "src": "전자신문",
+   "date": "2026-12-28 09:10",
+   "url": "https://www.etnews.com/20261228000021"
   },
   {
    "id": "79eb29ee02bb",
