@@ -1,7 +1,74 @@
 {
- "updated": "2026-12-28 14:00",
+ "updated": "2026-12-28 14:15",
  "count": 4000,
  "items": [
+  {
+   "id": "44469815dd88",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 대중 수출통제 법안 서명 안해도 반도체 불확실성 국면 불가피 - 오피니언뉴스",
+   "desc": "트럼프, 대중 수출통제 법안 서명 안해도 반도체 불확실성 국면 불가피 오피니언뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 14:13",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XRXJvemZJZDU0RDBuYjYwQ3pkSjMyd0UtdzlvWlR0a1ZnaHNUUGRJMTVSQ05EUEQ4ZFhMM3RJQk9DYUdCWGFIMl8za0htbm1MN3V5NnlNTzAtTGl6dGRPeHNUb0RQSm92Q3NaaDFoYlhpdw?oc=5"
+  },
+  {
+   "id": "5fa52c03c442",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)영진약품 - 유상증자또는주식관련사채등의발행결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 14:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800285"
+  },
+  {
+   "id": "0b8c5edb4737",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "코스피, 美 반도체 수출 규제 우려에 약세 지속…코스닥 상승 전환 - 블루밍비트",
+   "desc": "코스피, 美 반도체 수출 규제 우려에 약세 지속…코스닥 상승 전환 블루밍비트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 14:10",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUOWVqN3k3UXVSZnhXN1ZieUk4X0VvQUZfVTlPX0xLanJvUmxwSm02c2NDMlRnTDJQNWFDT0pDbzh0cVF4SjAtS2VtWDlhNFhj?oc=5"
+  },
+  {
+   "id": "d907cffa4252",
+   "cat": "국제",
+   "tags": [],
+   "title": "中 AI 산업 파고드는 화웨이…엔비디아 의존도 낮춘다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 14:08",
+   "url": "https://www.hankyung.com/article/202612285530i"
+  },
+  {
+   "id": "dc7a505a8936",
+   "cat": "IT",
+   "tags": [],
+   "title": "부모님과 여행 맡겼더니…\"오, 스케줄 잘짰네\"→\"예약·계산 잘했는지 봐야\" [AI비서 실력고사③]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 14:07",
+   "url": "https://www.hankyung.com/article/202612284632g"
+  },
+  {
+   "id": "3debc22e7711",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 거품 우려에 美 가치주 부활…성장주와 수익률 격차 26년 만에 최대",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 14:07",
+   "url": "https://www.hankyung.com/article/202612285733i"
+  },
   {
    "id": "ad2e81c2622b",
    "cat": "IT",
@@ -15,6 +82,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261228131712"
   },
   {
+   "id": "ba4520085a8d",
+   "cat": "IT",
+   "tags": [],
+   "title": "한의원서 맞는 '약침'…공동조제시설 3곳 중 2곳 미인증",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 13:55",
+   "url": "https://www.hankyung.com/article/202612285674i"
+  },
+  {
+   "id": "d93729e8cea0",
+   "cat": "IT",
+   "tags": [],
+   "title": "'제육볶음이냐 돈가스냐'…구내식당 '칼로리 표시' 쉬워진다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-28 13:54",
+   "url": "https://www.hankyung.com/article/202612285673i"
+  },
+  {
    "id": "a5125d2c3d64",
    "cat": "경제",
    "tags": [],
@@ -23,6 +110,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-28 13:50",
    "url": "https://www.hankyung.com/article/2026122856377"
+  },
+  {
+   "id": "4784939dc80a",
+   "cat": "국제",
+   "tags": [],
+   "title": "핀란드 영공 침범 미사일, 러시아제 결론…\"나토 방공망 시험대\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 13:49",
+   "url": "https://www.hankyung.com/article/202612284965i"
+  },
+  {
+   "id": "97d9f2616691",
+   "cat": "국제",
+   "tags": [],
+   "title": "카리브해로 美 항공기·군함 이동…쿠바 공격 임박 관측",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 13:48",
+   "url": "https://www.hankyung.com/article/202612285646i"
   },
   {
    "id": "00f147f4ea5d",
@@ -101,6 +208,29 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 13:33",
    "url": "https://www.hankyung.com/article/202612285598i"
+  },
+  {
+   "id": "38862232f68a",
+   "cat": "일반",
+   "tags": [],
+   "title": "국토부, 한은 세종 이전 '보복성 결정' 일축…허위사실 수사 의뢰 방침",
+   "desc": "정부가 한국은행 세종 이전을 둘러싼 보복성 결정 의혹을 전면 부인했다. 공공기관 지방이전 계획 수립 초기부터 검토한 사안으로 중앙은행의 독립성과도 무관하다는 입장이다. 허위사실 유포에 대해서는 경찰 수사 의뢰 등 엄…",
+   "src": "전자신문",
+   "date": "2026-12-28 13:33",
+   "url": "https://www.etnews.com/20261228000249"
+  },
+  {
+   "id": "f3e7bde0c677",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "비트코인, 4만8500달러선 하회…美 반도체 수출 규제에 위험자산 약세 - 블루밍비트",
+   "desc": "비트코인, 4만8500달러선 하회…美 반도체 수출 규제에 위험자산 약세 블루밍비트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 13:33",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YRWhlSlBvR2I3amhBTWNHeVVfRG05RmZxUmVtU1BjUG0xT0ljUlZSV29TRnphNFRoSlhWSHVuZ1VKQ0xBRUFjVTJkR3ZuejNX?oc=5"
   },
   {
    "id": "ef3476827d6b",
@@ -243,6 +373,16 @@
    "url": "https://www.hankyung.com/article/202612285524H"
   },
   {
+   "id": "651e497c122a",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"좌시하지 않겠다\" 美 때리더니…'SK하닉' 띄운 중국의 속내",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 13:06",
+   "url": "https://www.hankyung.com/article/2026122855417"
+  },
+  {
    "id": "ffff64d3bbec",
    "cat": "공시",
    "tags": [
@@ -258,7 +398,7 @@
    "id": "7ffce53bdb7d",
    "cat": "국제",
    "tags": [],
-   "title": "수익성 악화에 몸집 키우는 글로벌 자산운용사...올해 M&A 107조 '사상 최대'",
+   "title": "ETF 돌풍에 판이 바뀌었다…107조원 '빅딜' 쏟아진 이유",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-28 13:03",
@@ -293,6 +433,18 @@
    "src": "OLED-Info",
    "date": "2026-12-28 13:00",
    "url": "https://www.oled-info.com/multi-primary-displays-are-back-what-fourth-color-could-mean-oled-displays-and"
+  },
+  {
+   "id": "8ac9ab66d623",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "1년도 안 돼 주가 '393%' 폭등…올해 대박 난 '이 종목' [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 13:00",
+   "url": "https://www.hankyung.com/article/2026122631606"
   },
   {
    "id": "9665d5fb3d2f",
@@ -996,6 +1148,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 11:21",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpc1VRRmJQM0h3QUpLVmtOZ0dUY3BReHo1a1lqaHlGMGZURlZ2OXU2VExPYW1lV0VwQXNKLWRiSXZGazVzcl94NFFIUW9yRTVoU19HVlItZkloOVBDX0pPeTN4Tk9tQlExcTNn?oc=5"
+  },
+  {
+   "id": "86288a901430",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 강화법안 연방의회 통과…삼성·SK 미칠 영향은 - 재외동포신문",
+   "desc": "美 반도체 수출통제 강화법안 연방의회 통과…삼성·SK 미칠 영향은 재외동포신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:21",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UMXdGbmJEVm94OF8wdTJEWjVSeEt2Mi1iUzVOMWQ3T2JMdVZMREVzVTJfR2ZfcHpVenk2TkVOU1FKMEEtX3NxaDFsc0xkX0RENFdrUzlFSHpWZUd2M2JtY1Z2eFNBeUgwdzM2Xw?oc=5"
   },
   {
    "id": "e30e27a8ac49",
@@ -43410,177 +43574,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-22 13:22",
    "url": "https://www.hankyung.com/article/202612225215i"
-  },
-  {
-   "id": "5e2ebfb248ec",
-   "cat": "업무",
-   "tags": [],
-   "title": "보스반도체, 반도체 인력 양성 공로로 중기부 장관 표창",
-   "desc": "보스반도체가 반도체 전문인력 양성과 산학 공동 연구개발 공로를 인정받아 중소벤처기업부 장관 표창을 받았다.보스반도체는 지난 18일 경기지방중소벤처기업청이 주관한 '2026년 산학연협력 유공 포상'에서 중기부 장관 표…",
-   "src": "디일렉",
-   "date": "2026-12-22 13:21",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67207"
-  },
-  {
-   "id": "b3e0e95b6349",
-   "cat": "IT",
-   "tags": [],
-   "title": "스튜디오메타케이, 방송 제작에 생성형 AI 활용 확대…시안부터 본방송 영상까지",
-   "desc": "[지디넷코리아]스튜디오메타케이가 방송 제작 현장에서 생성형 인공지능(AI) 활용 범위를 넓히고 있다. 제작진이 촬영 전에 연출 방향을 검토하는 영상 시안부터 해외에서 드론 촬영이 어려운 지역의 전경을 담은 본방송 영…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 13:20",
-   "url": "https://zdnet.co.kr/view/?no=20261222132040"
-  },
-  {
-   "id": "f31988a0f10b",
-   "cat": "업무",
-   "tags": [
-    "신소재",
-    "신생·주목"
-   ],
-   "title": "\"TGV 대신 TSG\"…신공정으로 유리기판 시장 노리는 스타트업",
-   "desc": "[지디넷코리아]\"기존 유리기판에 미세 홀을 뚫고 구리를 채우는 방식 대신, 구리핀을 직접 열합착하는 새로운 공정을 제안한다. 이를 활용하면 유리 미세 균열 등 결함을 줄일 수 있다. 현재 주요 패키징 기업들과 협력…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 13:20",
-   "url": "https://zdnet.co.kr/view/?no=20261222121054"
-  },
-  {
-   "id": "8e301a995918",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[뉴스후] AI 칩 수출 통제의 두 갈림길…안보와 산업 공급망의 충돌 - 데일리연합",
-   "desc": "[뉴스후] AI 칩 수출 통제의 두 갈림길…안보와 산업 공급망의 충돌 데일리연합",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 13:20",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11eWxSV205RU5lMUhMMVJyakxWYk9aeEVpMjFmeUhOdkJwWTFuZEgwdXpiLWpydEpERVNZODd4aVhObG1qd1FiTjhXTFRveG9MdVpnVUdYMjJfWUlNOVE?oc=5"
-  },
-  {
-   "id": "01b21481425f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)DH오토넥스 - [기재정정]주요사항보고서(회사합병결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 13:16",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000175"
-  },
-  {
-   "id": "f872de9432eb",
-   "cat": "업무",
-   "tags": [],
-   "title": "코인베이스 고객 얼굴·신분증 털렸다…KYC 외주화의 덫",
-   "desc": "세계 최대 암호화폐 거래소 중 하나인 코인베이스(Coinbase)가 신원인증(KYC) 서비스 협력사의 해킹 피해로 일부 고객 정보가 탈취당했다고 밝혔다. 코인베이스는 이스라엘 KYC 기업 오텐틱스(AU10TIX)로부…",
-   "src": "디일렉",
-   "date": "2026-12-22 13:15",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67219"
-  },
-  {
-   "id": "4f56eaa6cd49",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)SK오션플랜트 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 13:14",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800233"
-  },
-  {
-   "id": "154b350ee91d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 대중국 반도체 수출 규제 강화에 아시아 증시 하락 - Investing.com 한국어",
-   "desc": "미국의 대중국 반도체 수출 규제 강화에 아시아 증시 하락 Investing.com 한국어",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 13:12",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VcGJBbVl5UG43cV9HdmhxalJhQ0czUnRDVE41Y0pfYU5vc2tvTEZLOXhZSW9VVTJVYTZNN012anN0Zk5vTzdDSXRrZjBCaG1fMFZmaTBZYmUzNEI1cVAwMDVvZW1WN0htZ2kyam5idjA?oc=5"
-  },
-  {
-   "id": "7a56c6da4aa7",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)이랜드스포츠 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 13:06",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000166"
-  },
-  {
-   "id": "e3f4f8b6fa60",
-   "cat": "IT",
-   "tags": [],
-   "title": "여행사 최대 실적 쓴 '이 사람'…잡코리아 '인재 매칭' 이끈다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-22 13:06",
-   "url": "https://www.hankyung.com/article/202612225207g"
-  },
-  {
-   "id": "5e9307267f1d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 - 연합뉴스 한민족센터",
-   "desc": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 연합뉴스 한민족센터",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 13:04",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nR2p2c0tRWVktR2JaZENFMVFBR3NfQ2x1UzRGR1FBWXdYRVpfNTJBWGgyel91NndrdDlkQ3dQZlpZSER1eGtJUm5KaWw0anprN1IxOTdRM1E3THdNQWo1UWMtelJzRnVKd3JBczlCOEpEN3J5?oc=5"
-  },
-  {
-   "id": "7f91d188193e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 - 연합뉴스",
-   "desc": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 13:04",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LdDJVeUdlVkNWa1BPN3VUaTV2Sm9VdnNSY3FRd0ZxR0ZKUFZvZVJRNE8tT19yOVlndlJqQzFBcVpDNERzLVJ5cmZjWUd1b2VnUTRLZ3F6ZGJXR0XSAWBBVV95cUxOUnhJOXJLV2szcWlxazYzNFgtYkJyd09BUUxiNUoxZ09Yai1vbE05V25VODI0ZFJxRHhaVnFwZlh4Wmtmd3pScjN4cUwyS3hfRV9scXR4STRMeFo2Rmh5dDA?oc=5"
-  },
-  {
-   "id": "2be3963e0107",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 - 연합뉴스TV",
-   "desc": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 13:03",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZMkM1WF9DeS1RcG93WVh0dVZIUEpkb1FWa2NJTlE4aVgwYVVrVzQ1VXJCSTNsMFY5U1dBZ2RmNVhTZy1weXZZU1NjM1R5YjgyaDZOMDVKTnV0d0MyVG96WFdJek9PX1k?oc=5"
-  },
-  {
-   "id": "4d01dc6bf303",
-   "cat": "IT",
-   "tags": [],
-   "title": "CDMA 세계 최초 상용화 기틀 닦은 윤동윤 전 체신부 장관 별세",
-   "desc": "[지디넷코리아]대한민국 정보통신산업 현대화와 CDMA(코드분할다중접속) 상용화, 그리고 정보통신부 출범의 기틀을 마련했던 윤동윤 전 체신부 장관이 향년 88세로 21일 별세했다.윤 전 장관은 1938년 경남 부산 출…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 13:03",
-   "url": "https://zdnet.co.kr/view/?no=20261222130327"
-  },
-  {
-   "id": "1d73ee960c95",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)이랜드스포츠 - 유상증자결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 13:00",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000164"
   }
  ]
 }
