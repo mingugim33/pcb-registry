@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 23:15",
+ "updated": "2026-12-28 23:30",
  "count": 4000,
  "items": [
   {
@@ -414,6 +414,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-28 19:19",
    "url": "https://www.hankyung.com/article/202612286829i"
+  },
+  {
+   "id": "c2e22522f0b6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "칩 수출통제 법안 우려에 미국 반도체주 하락 - TradingView",
+   "desc": "칩 수출통제 법안 우려에 미국 반도체주 하락 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 19:12",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IZml6LUdPclRDdkRWSksyWG5QR25WeUs2VHViV1lZNkFZOUJGMlZDZDhYYVhQYWZrWVZLUXBPNjBBR2o1ZUZheXFzTnhyZDVubmMxLVF5UlhPR3dPTFpjbnFwZXZpQUZBWUszd1hLRVFXNVVsTTBxRA?oc=5"
   },
   {
    "id": "995b5bcbee7d",
@@ -43464,18 +43476,6 @@
    "src": "DART 공시",
    "date": "2026-12-22 18:06",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000656"
-  },
-  {
-   "id": "81e591fed68d",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)엔젠바이오 - [기재정정]타법인주식및출자증권취득결정(자율공시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 18:06",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900935"
   }
  ]
 }
