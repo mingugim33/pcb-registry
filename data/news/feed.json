@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 00:45",
+ "updated": "2026-12-29 01:00",
  "count": 4000,
  "items": [
   {
@@ -56,6 +56,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-29 00:03",
    "url": "https://www.hankyung.com/article/202612287021i"
+  },
+  {
+   "id": "b2cbcdbf138d",
+   "cat": "증권",
+   "tags": [],
+   "title": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 00:01",
+   "url": "https://www.hankyung.com/article/202612287019i"
   },
   {
    "id": "c9dfa9691737",
@@ -2142,7 +2152,7 @@
    "id": "8060c6b97aee",
    "cat": "사회",
    "tags": [],
-   "title": "[단독] 서울대병원, UAE 의료기관…위탁운영 5년 더 연장한다",
+   "title": "[단독] 서울대병원, UAE 의료기관…위탁운영 5년 더 연장 가닥",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-28 17:34",
@@ -4011,6 +4021,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 16:02",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR21sTWdOWVpvQTdZYnQ4TUJ4RVJlV2hfN2x0Vm9zWjBMcVBqb0EwX3UwMnFidEF0dXRCNFktZTV0T3pnUEdZdENLajVmaHl2b2JaMG1sR1IzMldtbzU5dVBYZ2tOYnp4Sk13SkJjLUl1WWdHWHAtdUVoQVJsWU9OVzdBQzlBdkNicHhyWGI5eGIyajQ?oc=5"
+  },
+  {
+   "id": "ad5d97c89c9a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법 서명 안 해...3차 대전 촉발할 수도\" - YTN 사이언스",
+   "desc": "트럼프 \"대중 반도체 수출통제법 서명 안 해...3차 대전 촉발할 수도\" YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 16:02",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EWVU0QUFmaTZQX3BqTl9rSkJqM0tlSGdxUzJwSUJFNy1vYlJiTG81OUZLRkxITDltSVVRVVhkMEtsNUxiTjJLbFBQd3cyYVk3YzZpcllGbGZJclFNQXY4NlZ5ekF2dWd0MU1HdUtDeW5tNFQ1czVVS0VxUVhZczg?oc=5"
   },
   {
    "id": "6cc2edeafb54",
@@ -43450,28 +43472,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 18:19",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URHVkZGlDLTJkeWtRelNKYUZ0dWZLV3dHNnlaNllyTE5HbkEwN2x1SWRyVnJDMFY4Y2lrU2o3Z1dld0dheDgyRElNdFNWRkdqUndMZUt6VGR5bi1aQXJMUkdseTRpNjFRSHpQX1YtU2R4V2I5?oc=5"
-  },
-  {
-   "id": "c18979dfba3f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)삼부토건 - 주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 18:19",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222000655"
-  },
-  {
-   "id": "584f1affab30",
-   "cat": "업무",
-   "tags": [],
-   "title": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\" - 연합뉴스",
-   "desc": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 18:19",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45TlE2UU5ILWlFaTNNVi05N1Z2Y2U3TGNralMwV082d3lfNTNodE1LTWFpa2JheVNFUkFPb01Qc0FMZ2Q3dGJxM0NTOXRna05jdkhDUUU5Yk0zT03SAWBBVV95cUxOSzlWWWhPZEFDcDlOeEtUb2RoanNydVRheF9lZjd1YWJhbVkxLUp4VXlzMWNGakduQTRwOWgzcFBPUWRDVEZvdG9QNS1JWHlhVlFVdEFvSXRDUUUyQXNRV3A?oc=5"
   }
  ]
 }
