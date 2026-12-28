@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-29 07:15",
+ "updated": "2026-12-29 07:30",
  "count": 4000,
  "items": [
+  {
+   "id": "a1c8b8e28a4e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이오플로우 - 주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 07:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000579"
+  },
   {
    "id": "16b8cbd21eb3",
    "cat": "업무",
@@ -43474,18 +43486,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-22 20:03",
    "url": "https://www.hankyung.com/article/2026122263897"
-  },
-  {
-   "id": "3e16578954e3",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 반도체 수출 규제 조치로 AI 관련 불안감이 재점화되면서 구리 가격이 12,000달러 아래로 떨어졌다 - TradingView",
-   "desc": "미국의 반도체 수출 규제 조치로 AI 관련 불안감이 재점화되면서 구리 가격이 12,000달러 아래로 떨어졌다 TradingView",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 20:02",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54VnV4SWZsYnVUVHEtRmpEV0FTa0F0YWd6VE1kcG5nT2x0VHREeWROem4wWXlmNlM0VmhDVnozbFk5UDlDX3Q1VlZ2UEthQmhkUGEyOFNjVk1zU1RzS0tUYzlhci12OE5FZzdSWi1xQzJ6aVoybTNTbA?oc=5"
   }
  ]
 }
