@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28 23:00",
+ "updated": "2026-12-28 23:15",
  "count": 4000,
  "items": [
+  {
+   "id": "a265c3917a9a",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "뉴욕증시 개장 전 특징주...美 대중 반도체 수출 규제에 엔비디아↓·희토류주 급등 - 뉴스핌",
+   "desc": "뉴욕증시 개장 전 특징주...美 대중 반도체 수출 규제에 엔비디아↓·희토류주 급등 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 23:03",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mMzFnWmNpWmtZc2Uya183QjR2cUhwcEJQbWpEdHVCX0hSTlNoTXQ2bEg4WWd2WXI2WWIzYk9zTFZwbmtKN3lxSFJraEtXQkQ0TEt6bmRLaXU2MENP?oc=5"
+  },
   {
    "id": "6a2aafcc3e80",
    "cat": "증권",
@@ -2012,6 +2026,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 17:30",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KQnBoaHVnQnNiNEhsUklyWEFJUV82V2lwVnRhOF85QzQwV3JCWEdIOV93S01QdGRneW9ZdjBpMUszR3FfQWpyYnRDZDdYaHJndlU3U19MT3hrQWRJSjEtM18ybExSSmh6?oc=5"
+  },
+  {
+   "id": "aeb267e3f8fc",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 중국 반도체 수출 통제 법안 서명 않기로…내년 1월 발효 예정 - 유스연합",
+   "desc": "트럼프, 중국 반도체 수출 통제 법안 서명 않기로…내년 1월 발효 예정 유스연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 17:30",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nU1ptLW1hRE5oR1FCMWZJalEycURoZUp2YzlUZ2RSQ0M5c2dVRjdoLUFYQ0lHX3NQWUlQN0N0a25XMWJBcVJCLW54TTZiTF9jaFBz?oc=5"
   },
   {
    "id": "1366f454ea6c",
@@ -43450,26 +43476,6 @@
    "src": "DART 공시",
    "date": "2026-12-22 18:06",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900935"
-  },
-  {
-   "id": "2b7232989a97",
-   "cat": "경제",
-   "tags": [],
-   "title": "저신용자 '月 1만원 갚는 대출' 나온다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 18:06",
-   "url": "https://www.hankyung.com/article/2026122261831"
-  },
-  {
-   "id": "8413e8a5354c",
-   "cat": "경제",
-   "tags": [],
-   "title": "직무교육 바우처, 5년마다 최대 1000만 포인트",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 18:06",
-   "url": "https://www.hankyung.com/article/2026122261821"
   }
  ]
 }
