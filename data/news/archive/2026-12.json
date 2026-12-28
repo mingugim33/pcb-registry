@@ -1,7 +1,100 @@
 {
  "month": "2026-12",
- "count": 18422,
+ "count": 18438,
  "items": [
+  {
+   "id": "bb4ed8deb52b",
+   "cat": "IT",
+   "tags": [],
+   "title": "후지필름코리아 \"색감·조작 편의성 갖춘 카메라로 승부\"",
+   "desc": "[지디넷코리아]\"소비자들이 후지필름 카메라를 선택하는 가장 큰 이유는 바로 필름 시절부터 축적한 색감에 대한 노하우와 다이얼을 이용한 직관적인 조작 편의성이다. 경쟁사 대비 차별화된 강점도 여기에 있다고 본다.\"28…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 08:00",
+   "url": "https://zdnet.co.kr/view/?no=20261228180359"
+  },
+  {
+   "id": "609f3563fd8d",
+   "cat": "증권",
+   "tags": [],
+   "title": "[오늘의 증권가 콜]“너무 따뜻한 겨울 때문에”…증권가, 유통주 목표주가 줄하향",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:57",
+   "url": "https://www.hankyung.com/article/202612297206i"
+  },
+  {
+   "id": "94659eac8138",
+   "cat": "국제",
+   "tags": [],
+   "title": "[밤 사이 해외뉴스] 쿠바 때린 트럼프 “협상 결렬 땐 추가 공격”…美 민주당은 탄핵론",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 07:55",
+   "url": "https://www.hankyung.com/article/202612297223i"
+  },
+  {
+   "id": "fccbb24e75e9",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"카카오게임즈, 신작 모멘텀 회복 전망\"-대신",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:53",
+   "url": "https://www.hankyung.com/article/2026122972326"
+  },
+  {
+   "id": "4cf0596b4a4e",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"크래프톤, 게임 회사에서 IP 플랫폼으로…목표가 28만원\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:52",
+   "url": "https://www.hankyung.com/article/2026122972296"
+  },
+  {
+   "id": "1a6a9a295af7",
+   "cat": "증권",
+   "tags": [],
+   "title": "[마켓라이브] 12월 29일 증시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:50",
+   "url": "https://www.hankyung.com/article/202612297199i"
+  },
+  {
+   "id": "69bcbdff0fd3",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 쿠바 공습·반도체 수출 규제에 일제히 하락...국제유가도 약세 - M이코노미뉴스",
+   "desc": "뉴욕증시, 쿠바 공습·반도체 수출 규제에 일제히 하락...국제유가도 약세 M이코노미뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 07:45",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iN3JZS1lIbGVfYlg1X0tDaEV6NWh4ZDJvUmtOWTFSNFJqM2VLMTdzTU1lNnhGUXBjcWZBb24tZHNTdExpYlFWUmY0TlJ2TFo1MmRVYm5wM1o5R3hONUl3ZWZOa3BmNTA?oc=5"
+  },
+  {
+   "id": "81e388b3114c",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"서진시스템, ESS 정상화·반도체 호조에 내년 고성장 기대\"-SK",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:44",
+   "url": "https://www.hankyung.com/article/2026122972196"
+  },
+  {
+   "id": "8146bd037ca6",
+   "cat": "국제",
+   "tags": [],
+   "title": "연락 안 닿자 자택까지 방문…쿠바 체류 한국인 '20명' 모두 안전",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 07:42",
+   "url": "https://www.hankyung.com/article/202612297213H"
+  },
   {
    "id": "588f2be84f4d",
    "cat": "공시",
@@ -13,6 +106,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 07:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900001"
+  },
+  {
+   "id": "f6754182a76e",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"포스코인터내셔널, 인니 가스전 인수로 LNG 사업 강화\"-하나",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:31",
+   "url": "https://www.hankyung.com/article/2026122972056"
   },
   {
    "id": "a1c8b8e28a4e",
@@ -47,6 +150,18 @@
    "url": "https://www.hankyung.com/article/2026122971567"
   },
   {
+   "id": "652d66b411fd",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 쿠바 공습·대중 반도체 규제에 기술주 약세…나스닥 0.38%↓ [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:03",
+   "url": "https://www.hankyung.com/article/2026122971546"
+  },
+  {
    "id": "6ff3495d6817",
    "cat": "경제",
    "tags": [],
@@ -77,6 +192,26 @@
    "url": "https://www.hankyung.com/article/2026122865271"
   },
   {
+   "id": "00a2c2f5a7a4",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘은 배당락일…\"진짜 배당주 쇼핑 기회 온다\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:00",
+   "url": "https://www.hankyung.com/article/202612286066i"
+  },
+  {
+   "id": "cabbe7d35454",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"거기 갈 때 아닙니다\"…'라스베이거스 출장' 막은 野 [여의도는 지금]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 07:00",
+   "url": "https://www.hankyung.com/article/202612286779i"
+  },
+  {
    "id": "a2eaa03a9e8d",
    "cat": "경제",
    "tags": [],
@@ -85,6 +220,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 06:58",
    "url": "https://www.hankyung.com/article/2026122254686"
+  },
+  {
+   "id": "b2f3584facf9",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"쌀 때 사두자\" 너도나도 모으더니…115조원 뭉칫돈 쌓였다 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 06:58",
+   "url": "https://www.hankyung.com/article/2026122854886"
+  },
+  {
+   "id": "c4dbf1535233",
+   "cat": "증권",
+   "tags": [],
+   "title": "'8000피까지 언제 기다리나'…29조 물린 개미들 '피눈물'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 06:57",
+   "url": "https://www.hankyung.com/article/2026122971467"
   },
   {
    "id": "16b8cbd21eb3",
@@ -121,6 +276,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 06:48",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjZlSktYYmM3WUNJSDQwdG5sUGRBTEpjczZhbGFWZWFFUFZMVV9OTlVSRXVNR1BnVFlWT1ZNTTRiVzdjdE1qTTRoZi1XNkFRQ196RHAwN2R6N0EyNUI1QlhVaE1nVVN6Q1VPZERlSmVlS28xWTdXb3duYzFLamJkdmtlcjlibHl6aGhlWnVXYkhyTjR0QzhmZ3ozcnVVd9IBsgFBVV95cUxPU1Nfazd5akN1b0o0bGRxTTgyWFlHU0JqYnlia3NGQjg0a0h3V1ZSelRaVldSQnhRTTdjaEpQdmMzcFpLYlRnaHUwSDc3V1loUzJ4bVRSS1c4ZGdOQzh0NEJ1d1R3a0M4NWVOYlpMXzdtazlkVkpMTjhHby1zOWs2ZG5GLTdYUkdXZVpTZW85TThoZG5sVmtha29tUXlEUkY5MmtZSU1mRHZsLWFpNmNES2x3?oc=5"
+  },
+  {
+   "id": "fe9f2988ca55",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 美 반도체 수출통제 강화·쿠바 공격 여파에 하락 마감 - Chosunbiz",
+   "desc": "뉴욕증시, 美 반도체 수출통제 강화·쿠바 공격 여파에 하락 마감 Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 06:48",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1Nfazd5akN1b0o0bGRxTTgyWFlHU0JqYnlia3NGQjg0a0h3V1ZSelRaVldSQnhRTTdjaEpQdmMzcFpLYlRnaHUwSDc3V1loUzJ4bVRSS1c4ZGdOQzh0NEJ1d1R3a0M4NWVOYlpMXzdtazlkVkpMTjhHby1zOWs2ZG5GLTdYUkdXZVpTZW85TThoZG5sVmtha29tUXlEUkY5MmtZSU1mRHZsLWFpNmNES2x30gGyAUFVX3lxTE9TU19rN3lqQ3VvSjRsZHFNODJYWUdTQmpieWJrc0ZCODRrSHdXVlJ6VFpWV1JCeFFNN2NoSlB2YzNwWktiVGdodTBINzdXWWhTMnhtVFJLVzhkZ05DOHQ0QnV3VHdrQzg1ZU5iWkxfN21rOWRWSkxOOEdvLXM5azZkbkYtN1hSR1dlWlNlbzlNOGhkbmxWa2Frb21ReURSRjkya1lJTWZEdmwtYWk2Y0RLbHc?oc=5"
   },
   {
    "id": "d8516425378e",
