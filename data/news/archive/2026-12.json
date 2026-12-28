@@ -1,7 +1,158 @@
 {
  "month": "2026-12",
- "count": 17813,
+ "count": 17833,
  "items": [
+  {
+   "id": "786f5a9e3b9e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)삼목에스폼 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 14:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000238"
+  },
+  {
+   "id": "b12aba88ed89",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한창제지 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 14:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800280"
+  },
+  {
+   "id": "69ff6bd62170",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)금양그린파워 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 14:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900286"
+  },
+  {
+   "id": "fc0bf24890cc",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "현대로템, 해병대용 K2 전차 양산 계약 체결",
+   "desc": "현대로템이 방위사업청과 K2 전차 4차 양산 계약을 체결했다고 28일 공시를 통해 밝혔다.계약 금액은 지난해 매출의 6.4%인 3729억원이다. 계약 기간은 2030년 12월 31일까지다. 그동안 K1 전차를 운용하…",
+   "src": "디일렉",
+   "date": "2026-12-28 14:22",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67428"
+  },
+  {
+   "id": "67ba6a5394c3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “대중 반도체 수출통제법 진행되도록 허용…하지만 서명은 안 해” - 동아일보",
+   "desc": "트럼프 “대중 반도체 수출통제법 진행되도록 허용…하지만 서명은 안 해” 동아일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 14:20",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oalEwTVB6cHg0VjFlT2xHdThMeERMbUVaUkgzQWdRNDdNYVpNb242a0NrY3RZcUhsS0RwcnJKZUVSSzlxYWxIUUJPZ0lFMERwQl9HUmJGV1BlcW9Td1BYWnVzclRYYXQ5WGg1TExvNWFQaFnSAWZBVV95cUxQYnB6ZnpXaXBiVUhsX2xpMTZpUU9ySWdPUTd2VjROYm93bjcxT1ZXTUdKQUZhV2hmSEN5eFlaVi11WGUxMnZydXo0TENPWFlLNlFUVmQtNnhrTC1UdU9LLWhPLXRfZVE?oc=5"
+  },
+  {
+   "id": "6910ddf23a56",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KCC건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 14:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900284"
+  },
+  {
+   "id": "9fb52809d77e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)브이엠 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 14:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900282"
+  },
+  {
+   "id": "151dcc06f165",
+   "cat": "업무",
+   "tags": [],
+   "title": "이원진 삼성전자 사장 \"에이전틱 AI, TV 역할 재정의\"",
+   "desc": "이원진 삼성전자 영상디스플레이(VD)사업부장 사장이 에이전틱 인공지능(AI)이 TV의 역할을 재정의할 것으로 예상했다. TV가 단순한 콘텐츠 시청 기기를 넘어 지능과 기기, 서비스를 유기적으로 통합해 사용자의 일상을…",
+   "src": "디일렉",
+   "date": "2026-12-28 14:18",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67431"
+  },
+  {
+   "id": "39ff9bb0441c",
+   "cat": "IT",
+   "tags": [],
+   "title": "제논, 키페어와 양자내성암호 AI 플랫폼 공동 개발",
+   "desc": "[지디넷코리아]제논이 키페어와 양자내성암호(PQC) 기반 차세대 인공지능(AI) 플랫폼을 공동 개발한다.생성형 AI 솔루션 기업 제논은 양자내성암호·하드웨어 보안 기업 키페어와 차세대 AI 플랫폼 개발·사업화 업무협…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 14:16",
+   "url": "https://zdnet.co.kr/view/?no=20261228141631"
+  },
+  {
+   "id": "7d27a9ae70ff",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "강원한우-감자밭, 협업 신제품 '한우감자빵' 출시",
+   "desc": "[지디넷코리아]강원한우조합공동사업법인(이하 강원한우)은 춘천을 대표하는 로컬 베이커리 브랜드 감자밭과 손잡고 협업 신제품 ‘한우감자빵’을 선보였다고 28일 밝혔다. 강원한우는 지난 24일 농업회사법인 감자밭과의 공동…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 14:16",
+   "url": "https://zdnet.co.kr/view/?no=20261228141632"
+  },
+  {
+   "id": "5dc5d6c45639",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…희토류 보복 우려했나 - 전자신문",
+   "desc": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…희토류 보복 우려했나 전자신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 14:16",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rd3FhWFpUclpvQzdSWG13WkxUU3U1cDA0STNRanZVeV9Hdm8xVXZiSU9mVDl5anBvSWNfZnlyNFJXNE9zUU1HUjBsSlJjUQ?oc=5"
+  },
+  {
+   "id": "21f7a6e7a2c9",
+   "cat": "업무",
+   "tags": [],
+   "title": "Samsung Display reorganizes its next-generation display R&D, moving its inkjet printing and QD-EL teams to its display research center",
+   "desc": "Samsung Display's CTO, Changhee Lee, has stepped down, according to industry sources in Korea. Following a reorganizatio…",
+   "src": "OLED-Info",
+   "date": "2026-12-28 14:15",
+   "url": "https://www.oled-info.com/samsung-displays-cto-steps-down-company-reorganizes-its-next-generation-display"
+  },
+  {
+   "id": "ca0065808a5b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 폐배터리 수출통제 완제품까지 확대…내년 1월 시행 - https://www.sisaworld.kr/",
+   "desc": "美, 폐배터리 수출통제 완제품까지 확대…내년 1월 시행 https://www.sisaworld.kr/",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 14:14",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMWFFqMW1OaUp3QWs0M1dtdTVVZXpXWmtlWGVCeVV5NERpRVJkX1FaSVlSWXZ1LUpQTjFRR2RPb3pNQ09IN1dwWmdmYlZqUXE1dHc0YWxMb0FEd1ZrdXB5a2ZmOEdjWHg5VHc?oc=5"
+  },
   {
    "id": "44469815dd88",
    "cat": "업무",
@@ -25,6 +176,46 @@
    "src": "DART 공시",
    "date": "2026-12-28 14:12",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800285"
+  },
+  {
+   "id": "385457f03cdd",
+   "cat": "IT",
+   "tags": [],
+   "title": "애니맥스, 올해 애니·키즈 채널 시청률 1위",
+   "desc": "[지디넷코리아]애니플러스는 애니메이션 채널 애니맥스가 올해 애니·키즈 분야 13개 채널 가운데 시청률 1위를 차지했다고 28일 밝혔다. 애니플러스 채널은 3위에 올랐다.시청률은 AGB닐슨코리아가 올해 1월1일부터 1…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 14:12",
+   "url": "https://zdnet.co.kr/view/?no=20261228141230"
+  },
+  {
+   "id": "7a001293a089",
+   "cat": "IT",
+   "tags": [],
+   "title": "환경보전원장에 양이원영 전 의원…\"국민 신뢰받는 환경보전 전문기관 도약” 포부",
+   "desc": "[지디넷코리아]한국환경보전원은 제2대 원장으로 양이원영 전 국회의원이 취임했다고 28일 밝혔다. 임기는 2026년 12월 28일부터 2029년 12월 27일까지 3년이다.양 원영 원장은 당곡고와 서강대 생물학과를 졸…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 14:12",
+   "url": "https://zdnet.co.kr/view/?no=20261228141203"
+  },
+  {
+   "id": "6346271f9c73",
+   "cat": "IT",
+   "tags": [],
+   "title": "레벨인피니트, '승리의 여신: 니케' 새해 업데이트 공개",
+   "desc": "[지디넷코리아]레벨 인피니트가 새해를 맞아 '승리의 여신: 니케' 신규 캐릭터와 전투 콘텐츠를 선보인다. 최대 115회 캐릭터 모집 기회를 제공하는 이벤트와 오프라인 행사도 마련했다.레벨 인피니트는 시프트업이 개발한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 14:12",
+   "url": "https://zdnet.co.kr/view/?no=20261228131838"
+  },
+  {
+   "id": "63aee3679447",
+   "cat": "IT",
+   "tags": [],
+   "title": "김형연 의원 \"위탁 개인정보 감독 기준 마련해야\"",
+   "desc": "[지디넷코리아]김형연 국회 정무위원회 조국혁신당 의원(비례대표)이 28일 개인정보 처리를 맡긴 기업에 감독 의무를 지우면서 기준은 정하지 않은 현행법을 고치겠다고 나섰다.김 의원은 이날 국회 의원회관에서 열린 '위탁…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 14:11",
+   "url": "https://zdnet.co.kr/view/?no=20261228133313"
   },
   {
    "id": "0b8c5edb4737",
@@ -68,6 +259,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-28 14:07",
    "url": "https://www.hankyung.com/article/202612285733i"
+  },
+  {
+   "id": "593c87811dd1",
+   "cat": "IT",
+   "tags": [],
+   "title": "韓中 피지컬 AI 투자 논의…'스파크 아시아 코리아 테크 포럼' 개막",
+   "desc": "[지디넷코리아]중국 패밀리오피스와 한중 기업이 피지컬 인공지능(AI) 투자와 기술 검증을 논의하는 ‘스파크 아시아 코리아 테크 포럼’이 서울 강남 팁스타운 S6에서 28일 열렸다.비욘드가 주최하는 이번 행사는 오후…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-28 14:07",
+   "url": "https://zdnet.co.kr/view/?no=20261228140620"
   },
   {
    "id": "ad2e81c2622b",
@@ -1091,6 +1292,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 11:26",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nRjlNbWQwcmdSXy1LSV9JSmRLd3FJcXVJRDFNTENsZ3Jjemk3MUl3OVpyYjRuVDNVSXVHandWcmJlWnhfejFuamc3enVWYVpxMDlESUk4X2VTSlB5TFNkbS16b3h5T1RLbjc3TQ?oc=5"
+  },
+  {
+   "id": "8a8dd4680bf1",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 대중 수출 통제법, 서명 없이 진행될 것 - SBS Biz",
+   "desc": "트럼프 대중 수출 통제법, 서명 없이 진행될 것 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:26",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Cc0YwMTB6ekdZeVd1b3VlTi1uaFJZZ2Y0aFpZUi1sVlh6R1BBc2hkQnhmNWNIWlk4SlZBQ3JVaEc3LVBZTWFvdDgtMFpIQkd2RkQw0gFYQVVfeXFMTTNXSnFqRVV1MGRVcGlMYTJsdWlhVVkzdTFqTWRCTmd4ekNNSFo4bjg5VldTUkl1S3lkeVM5RHFNQS1uXy1pM1AtWHdiSWJjdGROcThUb0RZaw?oc=5"
   },
   {
    "id": "bc22e3f4e985",
@@ -2542,6 +2755,20 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 09:26",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yOE84NWxxckFjWmxoVE5iR3pXOVd0clFqMVRHeWFmWC1aVV9ySVZ3VTFzOWdYSUhpWXkwS1RpcW1VZkF1bVF0Z0c3SS1vQXVsdzZMUVNXYkZ0XzDSAWBBVV95cUxOX2pTTlFzeWxWNjBSbk1sYk9RemdYRUhHQlZDTkEybmM4R2loemw2MDlRT3FYSnJxRE5zTXdEOGxnX1lEVkNOY0ttdUJhVFhBOHk2dkNnS214V1dVdllqdno?oc=5"
+  },
+  {
+   "id": "baaadbbbbe15",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "[특징주] 美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세 - 매일경제 마켓",
+   "desc": "[특징주] 美 반도체 수출통제법 발효 수순, 中반격?…희토류 관련주 강세 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 09:26",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52LWpfcTlSckhqcDFDbVlQbXBCZXdXb2RwdzhwR1pFVkRKVExGbVdseWRmQ2M4M3lOM0VnS2NJZHQyMGx0WE9Gck43TW1CLS0zNEE?oc=5"
   },
   {
    "id": "327515e10a53",
