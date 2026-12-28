@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 17777,
+ "count": 17787,
  "items": [
+  {
+   "id": "e728e227caea",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디케이락 - 단일판매ㆍ공급계약해지(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 13:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900242"
+  },
+  {
+   "id": "2b93f17411ae",
+   "cat": "사회",
+   "tags": [],
+   "title": "구로구, 안양천 축구장·도림천 농구장 새단장…내년 1월 축구장 개장 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 13:33",
+   "url": "https://www.hankyung.com/article/202612285598i"
+  },
+  {
+   "id": "ef3476827d6b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 - 베이비타임즈",
+   "desc": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 베이비타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 13:30",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NzJNUDltTVpINHhsU2F2WXY4d3Z0eVBOMm9XV1NoS1dVZEY4bnN1WnhscDBUZm9HTzA1Qm8wMTlMUmJ2M05fZTQyeE1WTWt0TkJyQ3ZfZ2J4RGs0eC1OQ3RJY2pSOVE0R1RoUA?oc=5"
+  },
   {
    "id": "c8ca12468e18",
    "cat": "공시",
@@ -27,6 +61,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900239"
   },
   {
+   "id": "651b32650bef",
+   "cat": "일반",
+   "tags": [],
+   "title": "크리스마스 밤 노렸다…“한곳만 수억원 털려” 中 결제업체 50여곳 AI 해킹에 당해",
+   "desc": "인공지능(AI)을 활용하는 해커들이 중국 결제 서비스 업체 50여곳의 전산 시스템을 공격해 돈을 빼내는 사건이 발생했다. 이들은 기업 내부 업무망에 침투한 뒤 시스템 정보를 변조해 은행에 가짜 자금 이체 지시를 전달…",
+   "src": "전자신문",
+   "date": "2026-12-28 13:23",
+   "url": "https://www.etnews.com/20261228000247"
+  },
+  {
    "id": "ceb99213d0e3",
    "cat": "IT",
    "tags": [
@@ -49,6 +93,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 13:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900221"
+  },
+  {
+   "id": "25420ab35897",
+   "cat": "사회",
+   "tags": [],
+   "title": "오토바이 막고 신분증까지 요구…배달기사들 '전국 지도' 만든다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 13:18",
+   "url": "https://www.hankyung.com/article/202612285549i"
   },
   {
    "id": "289247c28d59",
@@ -219,6 +273,26 @@
    "src": "디일렉",
    "date": "2026-12-28 12:52",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67437"
+  },
+  {
+   "id": "1400153ff2ae",
+   "cat": "업무",
+   "tags": [],
+   "title": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구 - 연합뉴스",
+   "desc": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 12:41",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83YVduWWhOc01zX0dhMTZDcXhaRU5EaUVKTXR2SGJPeGFRc3JBWml3bnptSDNjYXFwdXFkd0FhTVotX3NsNVptU1YxeHNFaXRGa3lfa0ZfbDhUSXfSAWBBVV95cUxQNTR0TEI0R1BWdllBOTlrTHFxMXZJRDIxZnB2NHpsRVRDVDFVMV9mdmRoQTlNUjE3UVVNMVFNS21sTWFhbGdMeXQtTGJvOGIxV2Rjb3pnNUM4UHhmNWp3ZUo?oc=5"
+  },
+  {
+   "id": "d58d3a458d15",
+   "cat": "사회",
+   "tags": [],
+   "title": "K컬처 넘어 역사·평화까지…서울관광재단, 관광 콘텐츠 확장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 12:38",
+   "url": "https://www.hankyung.com/article/202612285511i"
   },
   {
    "id": "44eac95409e7",
@@ -1048,6 +1122,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 11:01",
    "url": "https://zdnet.co.kr/view/?no=20261228105312"
+  },
+  {
+   "id": "d74406a13a46",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"반도체 수출통제법이 3차 세계대전 부를 수도\" - YTN 사이언스",
+   "desc": "트럼프 \"반도체 수출통제법이 3차 세계대전 부를 수도\" YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:01",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeENrSENneFdaVG1Wc25WUFpXd1hwdXQ5SnRCOXVLLTdYX1lGd3YzSk1IMzZzUG85LUQtMFNkZS04SGtCWXd1S2gydHFTWEpRTkkwQjlOZm1Sa0pHU2hhX05zY2o2VVoxRVlRMTBRdXlsaFNMYWQwbVo1aDdsaTY4MU82Wlk3SlNWaW5QaQ?oc=5"
   },
   {
    "id": "31a7493f29f7",
@@ -2784,6 +2870,16 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41VzBvQnFILWZrYXpQaW0tczg3TVpwMm0tLUgxTWZLVl9iYmpWN0J3Z0UwN2NlTTVQVk14aFdMRjNlR1Zta3NoYXhESWluQmQ3UUVJNkZqSjVud9IBX0FVX3lxTE02TWNOYkxWbHZTTjNlS2IwdEVzX2VqQ203aVhXb3p5ZjhOYk8ycDJHV2Q2bTNleVFRanZOQVE1N2tyS1IzcUtEdUJwZTNKY04wY0ZsZF9MOWhKczNQN3Nj?oc=5"
   },
   {
+   "id": "e6e604a03bd8",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프, 대중 반도체법 서명거부…러·우 공방 재개 - 연합뉴스",
+   "desc": "트럼프, 대중 반도체법 서명거부…러·우 공방 재개 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:48",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HVEdZcHctM1RvY00tX1l3Ti1NWktGN28wOXpqN24zWDlXdHJLMEpCM0dESUFnMW15QVZsRmlUeFpaRW1Lbm94dEZTdUYwY3ZvRGhxLUVXQlhueEd2aExtadIBYEFVX3lxTE1HVEdZcHctM1RvY00tX1l3Ti1NWktGN28wOXpqN24zWDlXdHJLMEpCM0dESUFnMW15QVZsRmlUeFpaRW1Lbm94dEZTdUYwY3ZvRGhxLUVXQlhueEd2aExtaQ?oc=5"
+  },
+  {
    "id": "0b12fa5b65d9",
    "cat": "업무",
    "tags": [],
@@ -3631,6 +3727,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 07:16",
    "url": "https://www.hankyung.com/article/202612284575H"
+  },
+  {
+   "id": "b713252b65aa",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프 “중국 반도체 수출 제한 법안에 서명 않지만 법제화는 허용” - Investing.com 한국어",
+   "desc": "트럼프 “중국 반도체 수출 제한 법안에 서명 않지만 법제화는 허용” Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 07:16",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FWUc3QWFROWU2WHREUDB4NEE5UXBkZDNBYjVaVUtEa1BmLVM0cEItd2ZMdWozYTJ5TGVQXzZleW9sbXdOSnNwbVkyNkhrVW9NZWNiV3VDYV9WYU9Bbk9BVHNGclVZdkl4UVVKZTgxdUw?oc=5"
   },
   {
    "id": "429cf8dc7c76",

@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-28 13:30",
+ "updated": "2026-12-28 13:45",
  "count": 4000,
  "items": [
+  {
+   "id": "e728e227caea",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)디케이락 - 단일판매ㆍ공급계약해지(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 13:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900242"
+  },
+  {
+   "id": "2b93f17411ae",
+   "cat": "사회",
+   "tags": [],
+   "title": "구로구, 안양천 축구장·도림천 농구장 새단장…내년 1월 축구장 개장 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 13:33",
+   "url": "https://www.hankyung.com/article/202612285598i"
+  },
+  {
+   "id": "ef3476827d6b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 - 베이비타임즈",
+   "desc": "대중 수출통제법 발효 파장 확산 아시아 증시-미국 선물 일제히 하락세 베이비타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 13:30",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NzJNUDltTVpINHhsU2F2WXY4d3Z0eVBOMm9XV1NoS1dVZEY4bnN1WnhscDBUZm9HTzA1Qm8wMTlMUmJ2M05fZTQyeE1WTWt0TkJyQ3ZfZ2J4RGs0eC1OQ3RJY2pSOVE0R1RoUA?oc=5"
+  },
   {
    "id": "c8ca12468e18",
    "cat": "공시",
@@ -27,6 +61,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900239"
   },
   {
+   "id": "651b32650bef",
+   "cat": "일반",
+   "tags": [],
+   "title": "크리스마스 밤 노렸다…“한곳만 수억원 털려” 中 결제업체 50여곳 AI 해킹에 당해",
+   "desc": "인공지능(AI)을 활용하는 해커들이 중국 결제 서비스 업체 50여곳의 전산 시스템을 공격해 돈을 빼내는 사건이 발생했다. 이들은 기업 내부 업무망에 침투한 뒤 시스템 정보를 변조해 은행에 가짜 자금 이체 지시를 전달…",
+   "src": "전자신문",
+   "date": "2026-12-28 13:23",
+   "url": "https://www.etnews.com/20261228000247"
+  },
+  {
    "id": "ceb99213d0e3",
    "cat": "IT",
    "tags": [
@@ -49,6 +93,16 @@
    "src": "DART 공시",
    "date": "2026-12-28 13:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228900221"
+  },
+  {
+   "id": "25420ab35897",
+   "cat": "사회",
+   "tags": [],
+   "title": "오토바이 막고 신분증까지 요구…배달기사들 '전국 지도' 만든다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 13:18",
+   "url": "https://www.hankyung.com/article/202612285549i"
   },
   {
    "id": "289247c28d59",
@@ -221,6 +275,26 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67437"
   },
   {
+   "id": "1400153ff2ae",
+   "cat": "업무",
+   "tags": [],
+   "title": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구 - 연합뉴스",
+   "desc": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 12:41",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83YVduWWhOc01zX0dhMTZDcXhaRU5EaUVKTXR2SGJPeGFRc3JBWml3bnptSDNjYXFwdXFkd0FhTVotX3NsNVptU1YxeHNFaXRGa3lfa0ZfbDhUSXfSAWBBVV95cUxQNTR0TEI0R1BWdllBOTlrTHFxMXZJRDIxZnB2NHpsRVRDVDFVMV9mdmRoQTlNUjE3UVVNMVFNS21sTWFhbGdMeXQtTGJvOGIxV2Rjb3pnNUM4UHhmNWp3ZUo?oc=5"
+  },
+  {
+   "id": "d58d3a458d15",
+   "cat": "사회",
+   "tags": [],
+   "title": "K컬처 넘어 역사·평화까지…서울관광재단, 관광 콘텐츠 확장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 12:38",
+   "url": "https://www.hankyung.com/article/202612285511i"
+  },
+  {
    "id": "44eac95409e7",
    "cat": "사회",
    "tags": [],
@@ -326,7 +400,7 @@
    "id": "22ae33f96e71",
    "cat": "사회",
    "tags": [],
-   "title": "지난해 노조 조직률 13.1%…조합원 89%는 '대기업 직원'",
+   "title": "지난해 노조 조직률 13.1%…조합원 89%는 대기업 소속",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-28 12:16",
@@ -1048,6 +1122,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 11:01",
    "url": "https://zdnet.co.kr/view/?no=20261228105312"
+  },
+  {
+   "id": "d74406a13a46",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"반도체 수출통제법이 3차 세계대전 부를 수도\" - YTN 사이언스",
+   "desc": "트럼프 \"반도체 수출통제법이 3차 세계대전 부를 수도\" YTN 사이언스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:01",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeENrSENneFdaVG1Wc25WUFpXd1hwdXQ5SnRCOXVLLTdYX1lGd3YzSk1IMzZzUG85LUQtMFNkZS04SGtCWXd1S2gydHFTWEpRTkkwQjlOZm1Sa0pHU2hhX05zY2o2VVoxRVlRMTBRdXlsaFNMYWQwbVo1aDdsaTY4MU82Wlk3SlNWaW5QaQ?oc=5"
   },
   {
    "id": "31a7493f29f7",
@@ -2784,6 +2870,16 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41VzBvQnFILWZrYXpQaW0tczg3TVpwMm0tLUgxTWZLVl9iYmpWN0J3Z0UwN2NlTTVQVk14aFdMRjNlR1Zta3NoYXhESWluQmQ3UUVJNkZqSjVud9IBX0FVX3lxTE02TWNOYkxWbHZTTjNlS2IwdEVzX2VqQ203aVhXb3p5ZjhOYk8ycDJHV2Q2bTNleVFRanZOQVE1N2tyS1IzcUtEdUJwZTNKY04wY0ZsZF9MOWhKczNQN3Nj?oc=5"
   },
   {
+   "id": "e6e604a03bd8",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프, 대중 반도체법 서명거부…러·우 공방 재개 - 연합뉴스",
+   "desc": "트럼프, 대중 반도체법 서명거부…러·우 공방 재개 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:48",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HVEdZcHctM1RvY00tX1l3Ti1NWktGN28wOXpqN24zWDlXdHJLMEpCM0dESUFnMW15QVZsRmlUeFpaRW1Lbm94dEZTdUYwY3ZvRGhxLUVXQlhueEd2aExtadIBYEFVX3lxTE1HVEdZcHctM1RvY00tX1l3Ti1NWktGN28wOXpqN24zWDlXdHJLMEpCM0dESUFnMW15QVZsRmlUeFpaRW1Lbm94dEZTdUYwY3ZvRGhxLUVXQlhueEd2aExtaQ?oc=5"
+  },
+  {
    "id": "0b12fa5b65d9",
    "cat": "업무",
    "tags": [],
@@ -3631,6 +3727,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 07:16",
    "url": "https://www.hankyung.com/article/202612284575H"
+  },
+  {
+   "id": "b713252b65aa",
+   "cat": "업무",
+   "tags": [],
+   "title": "트럼프 “중국 반도체 수출 제한 법안에 서명 않지만 법제화는 허용” - Investing.com 한국어",
+   "desc": "트럼프 “중국 반도체 수출 제한 법안에 서명 않지만 법제화는 허용” Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 07:16",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FWUc3QWFROWU2WHREUDB4NEE5UXBkZDNBYjVaVUtEa1BmLVM0cEItd2ZMdWozYTJ5TGVQXzZleW9sbXdOSnNwbVkyNkhrVW9NZWNiV3VDYV9WYU9Bbk9BVHNGclVZdkl4UVVKZTgxdUw?oc=5"
   },
   {
    "id": "429cf8dc7c76",
@@ -43483,110 +43589,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 12:50",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51Z1FMVnZKZGh1TkVkeTgyVjlUMjdBR2tlUlN1bkdLMEJOdzRsamF3aTBwTEpDMHJDdGpZX01hbktXT0E4OTFWTVdaZXhCaWFpVE81NzdubTlqOTFCaW9RbUNEOURoX1dQc0o3eg?oc=5"
-  },
-  {
-   "id": "844fd7bd16d9",
-   "cat": "IT",
-   "tags": [],
-   "title": "유니온바이오, 생체인증 기반 출입·로그인 '오피스가드' 1월 출시",
-   "desc": "[지디넷코리아]유니온바이오메트릭스가 물리보안과 정보보안을 통합한 융합보안 솔루션 '오피스가드'로 보안 사각지대를 줄이는 데 나선다. 오피스가드는 얼굴과 지문 등 생체인증 기술을 기반으로 출입 기록과 PC 사용 이력을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 12:40",
-   "url": "https://zdnet.co.kr/view/?no=20261222123631"
-  },
-  {
-   "id": "c5778c681a15",
-   "cat": "IT",
-   "tags": [],
-   "title": "고려대, 취약점 탐지 AI '벌파인더' 무료 공개",
-   "desc": "[지디넷코리아]고려대학교가 보안 결함 설명을 입력하면 소프트웨어(SW)에서 해당 취약점을 찾아내고, 이를 실제로 일으키는 입력값(재현 코드)으로 증명하는 인공지능(AI) 도구를 무료로 공개한다.고려대 정보보호대학원과…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 12:30",
-   "url": "https://zdnet.co.kr/view/?no=20261222121308"
-  },
-  {
-   "id": "d6aaea6176b2",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 반도체 제조장비 중국 수출 통제 강화…유지보수도 규제 - 아이티데일리",
-   "desc": "美, 반도체 제조장비 중국 수출 통제 강화…유지보수도 규제 아이티데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:30",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIekRCWi1UdFllQVp4TEJxR29Bd3NZZ1NCRS03WEt4Q2NobHFqNTVlRVBacFVkYU5GaWNZWWF3WFZaSlNReC1NTllBbS1ScF8tNVZrdUNJZHhOZ3RhWHdqSU53Qzluc0Rf?oc=5"
-  },
-  {
-   "id": "55d1e2dc86f3",
-   "cat": "IT",
-   "tags": [],
-   "title": "은행업무 '속속' 진출하는 AI",
-   "desc": "[지디넷코리아]하나금융티아이가 자체 개발한 금융 전용 인공지능(AI) 통합 플랫폼 ‘Hana AX Hub’를 하나은행에 우선 도입하고, 이후 하나금융그룹 계열사로 순차 보급한다고 22일 발표했다.이 플랫폼은 하나금융…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 12:29",
-   "url": "https://zdnet.co.kr/view/?no=20261222104457"
-  },
-  {
-   "id": "620dce6b0b19",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국의 대중국 반도체 수출 규제 강화에 아시아 반도체주 하락 - Investing.com 한국어",
-   "desc": "미국의 대중국 반도체 수출 규제 강화에 아시아 반도체주 하락 Investing.com 한국어",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 12:25",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yVUZmVjhrdkZqdGJLd0dQTFlNYlk3cUpJN0xJYlkxMEVrcGt1WjZlWGMtRjJIOVpPRkZIM3NmSEo2SzJ0bUM0YmJtNG1odDRSeUhEbGplZWlQUWlsbG91ZHVfZU9waDRFQ3RXaUplNks?oc=5"
-  },
-  {
-   "id": "79863964edb8",
-   "cat": "IT",
-   "tags": [],
-   "title": "산업용 지역전기요금 1kWh당 최대 17.4원 인하…새해 4월 1일 시행",
-   "desc": "[지디넷코리아]새해 4월 1일부터 수도권에서 멀수록 산업용 전기요금이 낮아지는 ‘산업용 지역요금제’가 시행된다. 수도권은 1kWh당 최대 1원, 수도권 북부는 4.4~7.4원, 중부권은 9.5~13.5원, 남부권은…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 12:24",
-   "url": "https://zdnet.co.kr/view/?no=20261222112920"
-  },
-  {
-   "id": "76186fe026bc",
-   "cat": "경제",
-   "tags": [],
-   "title": "아이맥스는 듄, 어벤져스는 돌비…티켓값은 누가 가져갔나 [오기자의 미주ㅊㅊ+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 12:22",
-   "url": "https://www.hankyung.com/article/202612225129i"
-  },
-  {
-   "id": "01fe789ce723",
-   "cat": "IT",
-   "tags": [],
-   "title": "나루씨큐리티, '글로벌 팁스' 선정...AI해킹 대응 자율시스템 개발",
-   "desc": "[지디넷코리아]사이버위협관리 전문기업 나루씨큐리티(대표 김혁준)는 중소벤처기업부의 투·융자 연계 기술개발사업(R&D)인 ‘2026 글로벌 팁스(Global TIPS)’ 일반형 과제에 선정됐다고 21일 밝혔다.AI 해…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 12:19",
-   "url": "https://zdnet.co.kr/view/?no=20261222121915"
-  },
-  {
-   "id": "0e466a7c0025",
-   "cat": "사회",
-   "tags": [],
-   "title": "中企 직원 22만명 노후자금 모으니…2조원 '뭉칫돈' 됐다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 12:16",
-   "url": "https://www.hankyung.com/article/202612225174i"
-  },
-  {
-   "id": "484f1a09b205",
-   "cat": "경제",
-   "tags": [],
-   "title": "'듄스데이' 터져도 마냥 웃을 수 없다…영화관의 속사정 [오기자의 미주ㅊㅊ]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 12:12",
-   "url": "https://www.hankyung.com/article/202612225106i"
   }
  ]
 }
