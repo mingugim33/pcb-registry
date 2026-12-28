@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 18311,
+ "count": 18317,
  "items": [
+  {
+   "id": "eaec8b3eecb1",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 쿠바 대통령 \"美 공습은 제한적 타격…1명 부상\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 20:12",
+   "url": "https://www.hankyung.com/article/2026122869057"
+  },
+  {
+   "id": "d25848334401",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바, 美 타격에 \"정당화할 수 없는 침략…국제법 위반\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 20:11",
+   "url": "https://www.hankyung.com/article/2026122868807"
+  },
   {
    "id": "31db7c26b4d1",
    "cat": "국제",
@@ -48,6 +68,26 @@
    "url": "https://www.hankyung.com/article/2026122868517"
   },
   {
+   "id": "49b345c237d6",
+   "cat": "사회",
+   "tags": [],
+   "title": "법원, '고려아연 이사 6명 직무 정지' 가처분 기각…영풍·MBK \"즉시항고\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 19:27",
+   "url": "https://www.hankyung.com/article/202612286840i"
+  },
+  {
+   "id": "732da018beda",
+   "cat": "사회",
+   "tags": [],
+   "title": "광주 순경 합격자 70%가 여성…청장 \"충분한 역량 있어\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 19:23",
+   "url": "https://www.hankyung.com/article/2026122868377"
+  },
+  {
    "id": "0476292476c8",
    "cat": "업무",
    "tags": [],
@@ -90,6 +130,26 @@
    "src": "한국경제 증권",
    "date": "2026-12-28 19:04",
    "url": "https://www.hankyung.com/article/202612286683i"
+  },
+  {
+   "id": "5ebebc635111",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 영남대 학생총회서 '조희대 탄핵소추 규탄안' 가결",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 19:02",
+   "url": "https://www.hankyung.com/article/2026122868287"
+  },
+  {
+   "id": "accaa989cde6",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"본가서 출퇴근했는데 강제 독립할 판\"…속 타는 직장인들 [이슈+]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-28 19:00",
+   "url": "https://www.hankyung.com/article/202612285623H"
   },
   {
    "id": "bd11ee904e88",
