@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-28 13:00",
+ "updated": "2026-12-28 13:15",
  "count": 4000,
  "items": [
+  {
+   "id": "ffff64d3bbec",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)일성건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-28 13:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800212"
+  },
+  {
+   "id": "7ffce53bdb7d",
+   "cat": "국제",
+   "tags": [],
+   "title": "수익성 악화에 몸집 키우는 글로벌 자산운용사...올해 M&A 107조 '사상 최대'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 13:03",
+   "url": "https://www.hankyung.com/article/202612285211i"
+  },
+  {
+   "id": "d33cad21f69a",
+   "cat": "업무",
+   "tags": [],
+   "title": "숲·구글플레이, '스타크래프트' 팀리그 공동 투자…내년 1월 개막",
+   "desc": "숲(SOOP)과 구글플레이가 내년 1월 스타크래프트 팀 대항전 ‘ASTL’을 공동 투자·운영한다. 기존 스타크래프트 개인리그 후원에 이어 스타크래프트2와 워크래프트3까지 협력 종목을 확대한다.SOOP은 지난 27일…",
+   "src": "디일렉",
+   "date": "2026-12-28 13:01",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67433"
+  },
   {
    "id": "7fdc7f41efbd",
    "cat": "업무",
@@ -31,6 +63,54 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 12:56",
    "url": "https://zdnet.co.kr/view/?no=20261228125648"
+  },
+  {
+   "id": "44ad126ac862",
+   "cat": "일반",
+   "tags": [],
+   "title": "與, 曺 탄핵심판 앞두고 여론전·내부 단속…철회론에 선 긋기",
+   "desc": "조희대 대법원장 탄핵심판 첫 변론준비기일을 하루 앞둔 28일 더불어민주당은 탄핵 정당성을 강조하는 여론전과 당내 이견 차단에 나섰다. 청년층을 중심으로 탄핵 추진에 반대하는 여론이 확산하는 가운데 탄핵소추 취소 요구…",
+   "src": "전자신문",
+   "date": "2026-12-28 12:56",
+   "url": "https://www.etnews.com/20261228000232"
+  },
+  {
+   "id": "71ca0e3381c5",
+   "cat": "증권",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "[오전시황] 삼전닉스 울고, 희토류株 웃고...美 반도체 수출통제에 코스피 1% 하락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 12:55",
+   "url": "https://www.hankyung.com/article/202612274403i"
+  },
+  {
+   "id": "32e0bf673fe1",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "[오전시황] 삼전닉스 울고, 희토류株 웃고...美 반도체 수출통제에 코스피 1% 하락 - 한국경제",
+   "desc": "[오전시황] 삼전닉스 울고, 희토류株 웃고...美 반도체 수출통제에 코스피 1% 하락 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 12:55",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUVRBQ1JjS3lVQVphRE9HejRzM0o1RWdZZzBfRE5vcnFLNlZqNHh5YzlGSnV4OFVIa2V4WDllQm12bGZoVDVremZzME1IMWF6T0VxNlg1TFNkdw?oc=5"
+  },
+  {
+   "id": "00ce8dcd3e31",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, AI 칩 수출통제법에 강력 반발...\"3차 세계대전 초래할 수도\" - AI타임스",
+   "desc": "트럼프, AI 칩 수출통제법에 강력 반발...\"3차 세계대전 초래할 수도\" AI타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 12:53",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BQzZSQzhOSmI5YlMwdm5Vd3E2QUJQY1FVemNzeURQNkZLN0pYdG1rUDljLW8xNXBGTGxxV3lodUJkcEt1NGlTU09fLVRDeFByYldLNVFMQzY4R25ZTjJfZ1ZVNTBzbjdWQWc?oc=5"
   },
   {
    "id": "092de16eb34d",
@@ -85,6 +165,16 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGcDRoeEtRdWwxT2Q0NERSTGNSakppSVZ0VlctdzkxVmV2UXA4a0g4V3N0MFdST25mei05bURQVnptbTUycmN0OHFMYmJSNFRTM05TNkFHVVdBcDNoY1VrdWNSX1dzTW5aLW1YaFVZM3pUdw?oc=5"
   },
   {
+   "id": "46428c0e9c82",
+   "cat": "증권",
+   "tags": [],
+   "title": "금감원 수석부원장에 안창국 전 금융위 상임위원…자본시장 부원장 서재완 임명",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 12:24",
+   "url": "https://www.hankyung.com/article/2026122854866"
+  },
+  {
    "id": "50fb2bcf63af",
    "cat": "사회",
    "tags": [],
@@ -93,6 +183,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 12:22",
    "url": "https://www.hankyung.com/article/202612285477i"
+  },
+  {
+   "id": "2e98b3608d5e",
+   "cat": "증권",
+   "tags": [],
+   "title": "북한 해커들이 가장 많이 쓴 AI는?…5300억 암호화폐 탈취의 전말",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 12:21",
+   "url": "https://www.hankyung.com/article/202612285251i"
   },
   {
    "id": "9324df19b832",
@@ -147,6 +247,30 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SRnk3RmJtRTZWRmJqZVVYYk5IWHZzYUNORVBYWkh3WjVXN1NxQU45c3RNajk0d0c1WjZ5d3BDRVIycVh0emg3cnpHR3BXQ3RWMWNfa01qcmNtYk54VXZ6RmsyUHdRZ1NDYW1ZZm1RMjBnMU9O?oc=5"
   },
   {
+   "id": "ddb0aff42654",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "中, 미국에 강력한 보복 예고하자…장중 상한가 찍은 종목",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 12:14",
+   "url": "https://www.hankyung.com/article/2026122853106"
+  },
+  {
+   "id": "463cdef455bf",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"대중 반도체 수출통제법 서명 않을 것\" - 연합뉴스TV",
+   "desc": "트럼프 \"대중 반도체 수출통제법 서명 않을 것\" 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 12:14",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NOXE4ZVNZTGpCZmpKY3BqZ1pXemdFcmhVSVpnWDNpa0pJNkNxX1JuY3JVNHhnUlB5ZnJ4c2NwamR5UUljV1JaNkFKZVAxYzhsVjNaR0NDZ3JMS1QzT3U4SVZBUlF3OFk?oc=5"
+  },
+  {
    "id": "94234f85eb4a",
    "cat": "업무",
    "tags": [
@@ -189,6 +313,16 @@
    "url": "https://www.hankyung.com/article/202612285250i"
   },
   {
+   "id": "3c07d9496131",
+   "cat": "증권",
+   "tags": [],
+   "title": "금감원 금융투자 부원장보에 김형순…회계 전문심의위원 김은순",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 12:08",
+   "url": "https://www.hankyung.com/article/2026122852526"
+  },
+  {
    "id": "7de524254582",
    "cat": "업무",
    "tags": [],
@@ -199,6 +333,16 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQ3ljZUowaXUyNy1idW9PbGNjNU1yY3h6eDdDN0d2MjdHeWI0T2JBTXcxV1RQZkhmTzhYSFEtdnMzaVRxZGQzUGRRUkpnblhJUUJ1M3Rzclk4QQ?oc=5"
   },
   {
+   "id": "cd1b2b9007ad",
+   "cat": "업무",
+   "tags": [],
+   "title": "중국에 반도체 팔아야 중국 막는다…트럼프의 복잡한 셈법",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-28 12:07",
+   "url": "https://www.hankyung.com/article/202612284727i"
+  },
+  {
    "id": "f9917b84157b",
    "cat": "사회",
    "tags": [],
@@ -207,6 +351,28 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 12:03",
    "url": "https://www.hankyung.com/article/202612285247i"
+  },
+  {
+   "id": "02235920548d",
+   "cat": "증권",
+   "tags": [],
+   "title": "한국거래소, 데이터 마켓플레이스 개편…국내외 투자자 접근성 강화",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 12:03",
+   "url": "https://www.hankyung.com/article/202612285243i"
+  },
+  {
+   "id": "e184beed2add",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "외국인 '팔자'에 코스피 1% 하락…삼전닉스 동반 약세",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-28 12:01",
+   "url": "https://www.hankyung.com/article/2026122852446"
   },
   {
    "id": "e96203e36108",
@@ -513,6 +679,19 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 11:24",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02NVV4UFZRMUlGR0RONGFFcDdiWUJiY0Q0SHpCV3NUbURxSGxYbm13UjhaUXUwajFHQTE5T1VUc0FsTVJPb1ZhM1hFZnRvQUlyQmfSAVNBVV95cUxPN2RvNnQ2MGR0NXNZcnlQelNZbmUtZG4zOVg5NlliWEhDWnNPX294V2JKMHhKOTBPNzFyU1M0S0U4R20ySVpQcE5KYVNLcmpUMUZ5NA?oc=5"
+  },
+  {
+   "id": "8f268e572f81",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "트럼프 대중 반도체 수출통제법 서명 않고 자동 발효… 삼성전자 SK하이닉스 약세 - 뉴스클레임",
+   "desc": "트럼프 대중 반도체 수출통제법 서명 않고 자동 발효… 삼성전자 SK하이닉스 약세 뉴스클레임",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 11:22",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpMG8xN19sd1hkYTQ3M3diMFJHSS01MFNVYm0xVUl4U1pQVHVPSVFkUmo4RkF5T2FxZlcxZEMzc0xSeW1uUGhJNUVYbFVOTEZqRzJyQzc5MnVkZmxoTFhVNXJqVjB6d2Z0OFlCSWlISWjSAXRBVV95cUxNczFPQXZWdmlpMjdEeUNaUXJOS1RjYzFkX1BsRUlWQjBkOVNQQ0hBSG02Z0RUd21wZ3VrMFJ6dXVfRnZxWjhlQjd1aU1OSkJxdGxWV2VUcGpUWmFZeDY3Q3JicEtYZndjQUthSldJNGhLd1pHaw?oc=5"
   },
   {
    "id": "d1d33e2b2f14",
@@ -2454,7 +2633,7 @@
    "id": "689ffe769b02",
    "cat": "증권",
    "tags": [],
-   "title": "美·中 반도체 갈등에도… \" SK하이닉스 주가 더 빠지기 어렵다\"",
+   "title": "美·中 반도체 갈등에도… \"SK하이닉스 주가 더 빠지기 어렵다\"",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-28 08:53",
@@ -2493,6 +2672,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 08:48",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02TWNOYkxWbHZTTjNlS2IwdEVzX2VqQ203aVhXb3p5ZjhOYk8ycDJHV2Q2bTNleVFRanZOQVE1N2tyS1IzcUtEdUJwZTNKY04wY0ZsZF9MOWhKczNQN3Nj0gFfQVVfeXFMTTZNY05iTFZsdlNOM2VLYjB0RXNfZWpDbTdpWFdvenlmOE5iTzJwMkdXZDZtM2V5UVFqdk5BUTU3a3JLUjNxS0R1QnBlM0pjTjBjRmxkX0w5aEpzM1A3c2M?oc=5"
+  },
+  {
+   "id": "197f2d074278",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “대중 반도체 수출통제법, 3차 세계대전 촉발할 수도”···대통령 서명 없이 발효할 듯 - 경향신문",
+   "desc": "트럼프 “대중 반도체 수출통제법, 3차 세계대전 촉발할 수도”···대통령 서명 없이 발효할 듯 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 08:48",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41VzBvQnFILWZrYXpQaW0tczg3TVpwMm0tLUgxTWZLVl9iYmpWN0J3Z0UwN2NlTTVQVk14aFdMRjNlR1Zta3NoYXhESWluQmQ3UUVJNkZqSjVud9IBX0FVX3lxTE02TWNOYkxWbHZTTjNlS2IwdEVzX2VqQ203aVhXb3p5ZjhOYk8ycDJHV2Q2bTNleVFRanZOQVE1N2tyS1IzcUtEdUJwZTNKY04wY0ZsZF9MOWhKczNQN3Nj?oc=5"
   },
   {
    "id": "0b12fa5b65d9",
@@ -3750,6 +3941,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 06:44",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wZjdGcGpfYURGTEpXLTJQT0NUdktuU0JwOU5taGFzU1JRQmlnSmg5YjJHb0Y0dmJvaWc1US1fYklVX21pOTZRTDBUYzgyc3RHd3ZmUE5wWTVRMHfSAWBBVV95cUxQWWtiYmZTNUd6QWNpbzkxM1NqZTNtUkxPSlo5STJ4bDZGci1BRnBQZGQtSGRfdzBfTWMtcVltOENmV0tER0NFU0J0STItUmg5V1ZzZE4zNzNoQ1M5ZklGdTE?oc=5"
+  },
+  {
+   "id": "19e71b3aa07b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"…거부권 안쓸듯 - 연합뉴스 한민족센터",
+   "desc": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"…거부권 안쓸듯 연합뉴스 한민족센터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 06:44",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4WmFWNXRES3lCWUhna3haRDBpLTlQeU9qV2UyR0xrTkVJcnBfaUlxZzlONkRPU1NKY0VDX1g5RmpRcW5mdTJHVXFSaDhTajNTTEZPOHZObkk2bjkzR1k2aFN0UlpKSzNMbEN3UHp4akxxam1W?oc=5"
   },
   {
    "id": "4cf7897c17b8",
@@ -43380,200 +43583,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-22 12:00",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YVjVuNnBIYjlZMVk0RmducVFvSlpuNkM4YkRfcGJoZTl3Q2J1N3d1S1VVLTlrS0VNZGFKeE1yYTk1TnJ5NzFHSmlkUW92Wms?oc=5"
-  },
-  {
-   "id": "f2c0ef4165d8",
-   "cat": "IT",
-   "tags": [],
-   "title": "목베개로 변하는 후드티가 단체복으로…키크, 스타자동차에 공급",
-   "desc": "[지디넷코리아]라이프스타일 테크 브랜드 키크가 목베개로 변형할 수 있는 기능성 의류를 앞세워 기업 간 거래(B2B) 사업을 확대한다.키크 운영사 커버써먼은 메르세데스-벤츠 공식 파트너사인 스타자동차에 전 직원용 단체…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:59",
-   "url": "https://zdnet.co.kr/view/?no=20261222115939"
-  },
-  {
-   "id": "6e05b12204e0",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 중수청, 한화오션 서울 중구 사무실도 압수수색",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 11:57",
-   "url": "https://www.hankyung.com/article/2026122251287"
-  },
-  {
-   "id": "d3fcf1dfa95a",
-   "cat": "IT",
-   "tags": [],
-   "title": "비에이티, ‘2026 올리브영 어워즈’ 5개 부문 1위",
-   "desc": "[지디넷코리아]비에이티가 마케팅을 맡은 파트너 브랜드들이 '2026 올리브영 어워즈'에서 5개 부문 1위를 포함해 총 7개 부문에서 9개 제품이 톱3에 올랐다. 정샘물·유시몰과 대기업 리테일 PB 브랜드 4곳 등이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:53",
-   "url": "https://zdnet.co.kr/view/?no=20261222115348"
-  },
-  {
-   "id": "b902e0165f64",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한신공영 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 11:45",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222800207"
-  },
-  {
-   "id": "a717e2b92a67",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 대중 반도체 수출 통제 강화…삼전·닉스 中공장 투자 전략에도 '변수' - 뉴시스",
-   "desc": "美, 대중 반도체 수출 통제 강화…삼전·닉스 中공장 투자 전략에도 '변수' 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 11:45",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mNEprLVQ5b1piZlp3VThJd2dOZEl1ZzBpb091aS1PcG53YXhiWEVWOWxiWjY3VkUwM0JZRl9yejBzdFMtWEU3aDJWckRnLS1qMnN6VldLZUhvc2FGOUFWTtIBeEFVX3lxTE1wTzhiS09TbEZyV3pDaGltMVpqWUo0dXY3em9QYnVIVmZLSlhPS2R4RENySVRKN0FSNUUzcjdKQWVKWVZnWVRidW9zRjl3aGRxaVhEZVZwNWJ1dWZLc3lWcGdHcVBwb0tVN3ZkaW9XNTl6MVE0WGpKaQ?oc=5"
-  },
-  {
-   "id": "9dce228586fe",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 대중 반도체 수출 통제 강화…삼전·닉스 中공장 투자 전략에도 '변수' - 뉴시스",
-   "desc": "美, 대중 반도체 수출 통제 강화…삼전·닉스 中공장 투자 전략에도 '변수' 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 11:45",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1wTzhiS09TbEZyV3pDaGltMVpqWUo0dXY3em9QYnVIVmZLSlhPS2R4RENySVRKN0FSNUUzcjdKQWVKWVZnWVRidW9zRjl3aGRxaVhEZVZwNWJ1dWZLc3lWcGdHcVBwb0tVN3ZkaW9XNTl6MVE0WGpKadIBeEFVX3lxTE1wTzhiS09TbEZyV3pDaGltMVpqWUo0dXY3em9QYnVIVmZLSlhPS2R4RENySVRKN0FSNUUzcjdKQWVKWVZnWVRidW9zRjl3aGRxaVhEZVZwNWJ1dWZLc3lWcGdHcVBwb0tVN3ZkaW9XNTl6MVE0WGpKaQ?oc=5"
-  },
-  {
-   "id": "ec92eb3bbdf8",
-   "cat": "증권",
-   "tags": [],
-   "title": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-22 11:43",
-   "url": "https://www.hankyung.com/article/202612225109i"
-  },
-  {
-   "id": "767223bc0e2f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "코스피, 美 반도체 수출규제 충격에 1.49% 하락…5,210선 후퇴 - 산경투데이",
-   "desc": "코스피, 美 반도체 수출규제 충격에 1.49% 하락…5,210선 후퇴 산경투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 11:41",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMlVtVnZ0OFV6aW5vN3djanQ0Q2RTdDd0UFJQdnp0SXM5Vmx1N1hFLXdudUlyM3JMRGxKLXladTRLMUZROGp0UDRwcXZqVWNmdXJncldwUkRpOG9raVdxVFFqVm5feDJNa2tITlNOQXrSAXRBVV95cUxNNlhOR2poTjVEZTVkRTAtakR6WWdHWUNlSGhraEZOYXV1amJMNGhndVVCcUFlOE1Hc0huUGNqUk1nYlNSWUpEaU04N2lZdk5XUGRoNWlTRURnZXF5M2tYTFRtVUJsVDJjZzVHdGFnVGQ0M0dxSQ?oc=5"
-  },
-  {
-   "id": "bfdb968df19c",
-   "cat": "업무",
-   "tags": [],
-   "title": "트럼프 반대에도…美 의회, 대중 반도체 규제 강화법 만장일치",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-22 11:41",
-   "url": "https://www.hankyung.com/article/202612224916i"
-  },
-  {
-   "id": "f7097c5c713b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)대아티아이 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 11:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900201"
-  },
-  {
-   "id": "6697189772ce",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’ - 매일일보",
-   "desc": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’ 매일일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-22 11:36",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHamxrRF9jUGd1M3pPRy1rTzBlMXE2TENFd2x4T1NzZ3BiZVJsTkpNMkZONmdrbDlUVm1JWUFBTFBpTEhkUE9xNXh6SzBTS0MwY1hvQ1U5c3JVTmpvTkdmaElEM08?oc=5"
-  },
-  {
-   "id": "dfa1bc65b2a0",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 중수청, 한화오션 거제 본사 압수수색…직원 기술유출 혐의",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 11:35",
-   "url": "https://www.hankyung.com/article/2026122250947"
-  },
-  {
-   "id": "2916816a9529",
-   "cat": "사회",
-   "tags": [],
-   "title": "시험관 시술로 아이까지 가졌는데…출산 두 달 전 '날벼락'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-22 11:35",
-   "url": "https://www.hankyung.com/article/202612225071i"
-  },
-  {
-   "id": "ae2dfed4d2d3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)동원개발 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-22 11:35",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261222900195"
-  },
-  {
-   "id": "7d8678442601",
-   "cat": "증권",
-   "tags": [],
-   "title": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-22 11:34",
-   "url": "https://www.hankyung.com/article/202612224939i"
-  },
-  {
-   "id": "666724f3e964",
-   "cat": "IT",
-   "tags": [],
-   "title": "웍스피어 새 대표에 '송미선' 전 하나투어 대표 내정",
-   "desc": "[지디넷코리아]송미선 전 하나투어 대표가 웍스피어를 이끌며 잡코리아·알바몬 등 주요 서비스의 AI 기반 채용 경쟁력 강화에 나선다.HR테크 플랫폼 웍스피어는 송미선 전 하나투어 대표를 신임 대표로 내정했다고 22일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:33",
-   "url": "https://zdnet.co.kr/view/?no=20261222112703"
-  },
-  {
-   "id": "bdf7d591782c",
-   "cat": "IT",
-   "tags": [],
-   "title": "농심, 냉동김밥 기업 '올곧'에 150억원 투자",
-   "desc": "[지디넷코리아]라면을 앞세워 해외시장을 공략해 온 농심이 냉동김밥 제조업체 올곧에 약 150억원을 투자했다. 미국에서 품절 대란을 일으킨 냉동김밥의 성장 가능성에 주목한 것으로 풀이된다. 전환사채(CB) 인수 방식으…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-22 11:31",
-   "url": "https://zdnet.co.kr/view/?no=20261222111304"
-  },
-  {
-   "id": "5b2e11bca278",
-   "cat": "경제",
-   "tags": [],
-   "title": "950평 올리브영 vs 180평 이케아…'엇갈린 행보' 이유 있었다 [트렌드+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-22 11:30",
-   "url": "https://www.hankyung.com/article/202612224259g"
   }
  ]
 }
