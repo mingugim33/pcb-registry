@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 06:30",
+ "updated": "2026-12-30 06:49",
  "count": 4000,
  "items": [
   {
@@ -41,6 +41,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 06:00",
    "url": "https://zdnet.co.kr/view/?no=20261229170452"
+  },
+  {
+   "id": "2d2add9a81d0",
+   "cat": "경제",
+   "tags": [],
+   "title": "출근할 때도 주말에도 입는다…요즘 여성들 푹 빠진 '이 옷'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 06:00",
+   "url": "https://www.hankyung.com/article/2026122992001"
+  },
+  {
+   "id": "2cadb6194550",
+   "cat": "경제",
+   "tags": [],
+   "title": "햄버거 먹겠다고 새벽 2시부터…한국인들 참 부지런했다 [2026 트렌드워치 ②]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 06:00",
+   "url": "https://www.hankyung.com/article/202612297693i"
+  },
+  {
+   "id": "2f1190236dfc",
+   "cat": "경제",
+   "tags": [],
+   "title": "남의 집에선 헤매더니 자기 집에선 척척…장보기 맡겼더니 [AI비서 실력고사⑤]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 06:00",
+   "url": "https://www.hankyung.com/article/202612241260g"
   },
   {
    "id": "a334508b9a99",
@@ -43225,38 +43255,6 @@
    "src": "DART 공시",
    "date": "2026-12-23 17:37",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900764"
-  },
-  {
-   "id": "3da1f097894a",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)타임X AI - 주요사항보고서(자본으로인정되는채무증권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 17:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000770"
-  },
-  {
-   "id": "902b85586dbc",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI 셜로킹 공포…\"오픈AI가 제품 다 죽였다\"",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-23 17:37",
-   "url": "https://www.hankyung.com/article/2026122387641"
-  },
-  {
-   "id": "67efb716f020",
-   "cat": "경제",
-   "tags": [],
-   "title": "LG전자, 폴란드에 히트펌프 생산라인 신설",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 17:37",
-   "url": "https://www.hankyung.com/article/2026122387551"
   }
  ]
 }
