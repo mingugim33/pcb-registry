@@ -1,7 +1,71 @@
 {
  "month": "2026-12",
- "count": 18644,
+ "count": 18656,
  "items": [
+  {
+   "id": "e8a185200b43",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)삐아 - 주요사항보고서(자기주식취득신탁계약체결결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 11:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000186"
+  },
+  {
+   "id": "873316c7e32f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KC코트렐 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 11:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800203"
+  },
+  {
+   "id": "3a8f8331d018",
+   "cat": "IT",
+   "tags": [],
+   "title": "피씨엔, 종합 AX 서비스 기업 전환 선언…기업공개 추진",
+   "desc": "[지디넷코리아]피씨엔(PCN)이 공공 정보시스템 구축 경험과 자체 인공지능(AI) 솔루션을 결합해 종합 AI 전환(AX) 서비스 기업으로 거듭난다. 피씨엔은 29일 비전선포식에서 우주항공·국방 등으로 AI 사업을 확…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 11:19",
+   "url": "https://zdnet.co.kr/view/?no=20261229111914"
+  },
+  {
+   "id": "32ed9f210b3f",
+   "cat": "IT",
+   "tags": [],
+   "title": "기업 탄소중립 선언, 조직·제품 검증으로 입증한다",
+   "desc": "[지디넷코리아]기업의 탄소중립 선언을 국제표준에 따라 조직·제품 부문을 검증해 입증할 수 있게 됐다.한국표준협회(회장 문동민)는 탄소중립 국제표준(ISO 14068-1:2023)에 따라 조직과 제품 부문 탄소중립 시…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 11:19",
+   "url": "https://zdnet.co.kr/view/?no=20261229111904"
+  },
+  {
+   "id": "63571b94f168",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"뚜레주르 케이크는 시가\"…판매처별 지나친 가격 차 논란",
+   "desc": "[지디넷코리아]CJ푸드빌이 운영하는 뚜레쥬르의 크리스마스 시즌 케이크가 판매처에 따라 최대 두 배까지 가격 차이를 보여 논란이 됐다. 최종 판매가 결정권은 각 가맹점이 쥐고 있지만, 어디에서 구매하느냐에 따라 가격…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 11:17",
+   "url": "https://zdnet.co.kr/view/?no=20261229110044"
+  },
+  {
+   "id": "2b45520aba29",
+   "cat": "IT",
+   "tags": [],
+   "title": "폴라리스AI, 웰니스 로봇 사업 진출…새안양신협에 '나무엑스' 공급",
+   "desc": "[지디넷코리아]폴라리스AI가 산업용·상업용 휴머노이드에 이어 인공지능(AI) 웰니스 로봇으로 사업 영역을 넓힌다.폴라리스AI는 SK인텔릭스와 AI 웰니스 로봇 '나무엑스(NAMUHX)' 사업 협력을 맺고 새안양신협에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 11:15",
+   "url": "https://zdnet.co.kr/view/?no=20261229111431"
+  },
   {
    "id": "428ead5a3f86",
    "cat": "공시",
@@ -27,6 +91,29 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900178"
   },
   {
+   "id": "d0ca14296d86",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 인사이트코리아",
+   "desc": "[지디넷코리아]▲미래산업부 팀장 김동수 ▲머니테크부 팀장 박지훈",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 11:10",
+   "url": "https://zdnet.co.kr/view/?no=20261229111056"
+  },
+  {
+   "id": "1dbed0679847",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "美 수출통제법 무서명 발효 첫날…개인 2조 던지자 코스피 2% 급락 - ISSUE ON (이슈온)",
+   "desc": "美 수출통제법 무서명 발효 첫날…개인 2조 던지자 코스피 2% 급락 ISSUE ON (이슈온)",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 11:10",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxVExzS0VKZEtWMGNQLThnTW1GU2pGbm82d0lVNE5yblpGa213WHFHd0xFWlNwb3Q5bktHRVBCZTlOSVVIaW1uNnpfbTlJVkpDWGl4T1ZidXZSdXE0WjltNUQtNVBKUjdUaUJB?oc=5"
+  },
+  {
    "id": "286694e57ffd",
    "cat": "업무",
    "tags": [
@@ -47,6 +134,36 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 11:07",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS3h2Um9jWmtDYmNVNXd0aGY5bFBFVDJNWWxhTG9ULXZKWkllaGdRR3BOVTVIbXQzUnlfZ2ZjRS1tWkVXV0l6cTdVcDZCUzg1SjdNX3d5c253Zw?oc=5"
+  },
+  {
+   "id": "6a9dfa65b36b",
+   "cat": "IT",
+   "tags": [],
+   "title": "두산로보틱스, 새해 AI 디팔레타이저 출시…로봇 포트폴리오 확대",
+   "desc": "[지디넷코리아]두산로보틱스가 내년 상반기 비정형 화물까지 스스로 처리하는 인공지능(AI) 디팔레타이저 로봇을 출시한다. AI 로봇 포트폴리오를 다변화해 매출 성장을 이끈다는 전략이다.29일 업계에 따르면 두산로보틱스…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 11:07",
+   "url": "https://zdnet.co.kr/view/?no=20261229104150"
+  },
+  {
+   "id": "303785e87949",
+   "cat": "IT",
+   "tags": [],
+   "title": "셋톱박스 더 빨리 켜지고, 유료 VOD 광고는 짧아졌다",
+   "desc": "[지디넷코리아]유료방송 셋톱박스를 켜고 방송을 시청하기까지 걸리는 시간이 평균 2.45초로 지난해보다 0.51초 줄었다. 유료 주문형비디오(VOD) 한 편당 광고시간은 평균 10초를 밑돌았다.방송미디어통신위원회와 한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 11:07",
+   "url": "https://zdnet.co.kr/view/?no=20261229110719"
+  },
+  {
+   "id": "73336bdf2865",
+   "cat": "IT",
+   "tags": [],
+   "title": "그래파이, AI 에이전트용 DB 엔진 ‘아카식DB 라이트’ 무료 공개",
+   "desc": "[지디넷코리아]그래파이가 AI 에이전트용 데이터베이스(DB) 엔진 '아카식DB 라이트'를 무료로 공개했다. 더 많은 기업이 AI 에이전트 개발에 활용할 수 있도록 컨테이너 이미지 공유 플랫폼 '도커 허브'와 아마존웹…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 11:02",
+   "url": "https://zdnet.co.kr/view/?no=20261229105847"
   },
   {
    "id": "9222b22b3675",
@@ -1016,6 +1133,20 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 09:35",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZXNxTHdNd0JNMzBYQTBQVnVsYWFkdTI4QjBwSzZjbk5iQ2V1UzdqNjhCcEp3dmI2UEd5TzVHSWZ2YVdoakVyQVl4bXlPRGdDNmc?oc=5"
+  },
+  {
+   "id": "81a7a1eb4f6b",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세 - 매일경제",
+   "desc": "美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 09:35",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6S0ZyMG54aUF0QXNVWGxkS1ViQjZYbXRLUFpvMC13enRCOVRNeFczTVZBRENockpFbVppVDF4Tk83RmdQWmc?oc=5"
   },
   {
    "id": "38701c113100",
