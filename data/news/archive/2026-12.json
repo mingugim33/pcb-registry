@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 18631,
+ "count": 18644,
  "items": [
+  {
+   "id": "428ead5a3f86",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한국항공우주 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 11:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800191"
+  },
+  {
+   "id": "b8d78c9cb439",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)지슨 - 유상증자또는주식관련사채등의청약결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 11:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900178"
+  },
+  {
+   "id": "286694e57ffd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 내년 936개 품목에 낮은 수입 관세…말차는 별도 번호로 분류 - 뉴스N연합",
+   "desc": "중국, 내년 936개 품목에 낮은 수입 관세…말차는 별도 번호로 분류 뉴스N연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 11:08",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IbXl3aUJCZWNnRFYwcW9FTDlIeWR0M3c3ZjZOOFU5RllJeGxyUVJpTTZCeDhFWXdLMHFCTG9MY0V0Qm1kNTJCRnJn?oc=5"
+  },
+  {
+   "id": "6db363bdd853",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 AI 핵심 부품 60% 쥔 中…보복 카드 만지작 - 한국경제",
+   "desc": "美 AI 핵심 부품 60% 쥔 中…보복 카드 만지작 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 11:07",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS3h2Um9jWmtDYmNVNXd0aGY5bFBFVDJNWWxhTG9ULXZKWkllaGdRR3BOVTVIbXQzUnlfZ2ZjRS1tWkVXV0l6cTdVcDZCUzg1SjdNX3d5c253Zw?oc=5"
+  },
   {
    "id": "9222b22b3675",
    "cat": "업무",
@@ -23,6 +69,50 @@
    "url": "https://zdnet.co.kr/view/?no=20261228101721"
   },
   {
+   "id": "f66d98de856a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "유럽, 전력수요 증가·대중 수출규제 강화에 韓 ‘반사이익 기대감’ - 전기신문",
+   "desc": "유럽, 전력수요 증가·대중 수출규제 강화에 韓 ‘반사이익 기대감’ 전기신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 10:58",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TOHZEdnRRS2JsNHpnSDgzRUFVSW5lekRkUkpDVnViMTlsOU5odW1oX2EzQ3h4d0hyWkpJcUhIQXljb3BoazlOc1YwUVVHVGhaQld3RjRLNnBZcXlQX0ZrbHlmaTdIZDZONGlyN9IBcEFVX3lxTE9oRnR1bzliWVhrS0hrN3l0SmNScDBsR2NHbk5tbWFkUnR4OUY1THNvU3AwblFrLTZreXA2c1NneVQtTDJpbkV1N0pXMXZILXNXZE9uSVZwbjh4ZFhsSnQwMXFCc2VYa1JCeTM5RUdiOTM?oc=5"
+  },
+  {
+   "id": "f321cd20ee96",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 개인 매수에 강세…5200선 등락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 10:56",
+   "url": "https://www.hankyung.com/article/2026122979866"
+  },
+  {
+   "id": "c6dd1febf770",
+   "cat": "일반",
+   "tags": [],
+   "title": "태블릿에서 붓에 먹 묻혀 글씨 쓴다…'서예 앱' 등장",
+   "desc": "태블릿 화면에서 붓에 먹을 묻혀 글씨를 쓰는 서예 앱이 등장했습니다. 개발자 쉬즈젠이 선보인 '한모'는 종이와 벼루, 물통과 붓이 놓인 서예 책상을 화면에 구현한 앱입니다. 사용자는 가상의 붓을 벼루에 담가 먹을 묻…",
+   "src": "전자신문",
+   "date": "2026-12-29 10:55",
+   "url": "https://www.etnews.com/20261228000431"
+  },
+  {
+   "id": "fd5479126b00",
+   "cat": "증권",
+   "tags": [],
+   "title": "이란 때와는 다르다…\"쿠바 공습에도 방산·정유株 상승 제한적\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 10:54",
+   "url": "https://www.hankyung.com/article/202612297819i"
+  },
+  {
    "id": "df42767e3650",
    "cat": "IT",
    "tags": [
@@ -33,6 +123,46 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 10:52",
    "url": "https://zdnet.co.kr/view/?no=20261229105226"
+  },
+  {
+   "id": "d4294d2a62ab",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼전닉스 잔치 안 끝났다?…개미들 설레게 할 '35배' 전망",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 10:50",
+   "url": "https://www.hankyung.com/article/2026122979447"
+  },
+  {
+   "id": "00f436509be0",
+   "cat": "일반",
+   "tags": [],
+   "title": "'해리포터' 드라마도 통했다…공개 3일만에 전 세계 시청자 4680만명 돌파",
+   "desc": "전 세계적으로 사랑받은 판타지 소설 '해리포터'를 원작으로 한 HBO의 새 드라마가 공개 3일 만에 전 세계 시청자 4680만명을 끌어모으며 역대 최고 흥행 기록을 세웠다. 드라마의 인기에 힘입어 기존 영화 시리즈까…",
+   "src": "전자신문",
+   "date": "2026-12-29 10:47",
+   "url": "https://www.etnews.com/20261229000217"
+  },
+  {
+   "id": "0e8fb28a9a0d",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI 추론에 떠오른 고대역폭 낸드…“2032년 340억달러 시장 열린다”",
+   "desc": "인공지능(AI) 추론 시장 확대에 힘입어 낸드플래시가 초호황 국면에 진입했다는 분석이 나왔다. 고대역폭메모리(HBM)와 솔리드스테이트드라이브(SSD) 사이의 성능·용량 격차를 메우는 고대역폭 낸드(HBN)도 새로운…",
+   "src": "전자신문",
+   "date": "2026-12-29 10:47",
+   "url": "https://www.etnews.com/20261229000216"
+  },
+  {
+   "id": "7522b07401de",
+   "cat": "경제",
+   "tags": [],
+   "title": "'가전은 LG'라더니 일냈다…북미·유럽서 쏟아진 '극찬'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 10:47",
+   "url": "https://www.hankyung.com/article/202612297950g"
   },
   {
    "id": "a80664dc4d51",
@@ -152,6 +282,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 10:33",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfcExVeDkwTGt3VEhWMXNiUTFlemVEUXllTUdXQWJUenhXVXFIU2xKNUhnVHJyUC1KWnM5N3diSVFwNmtvbEdZVVJyYmhoSmdUeDVtc05na9IBXEFVX3lxTE1mcHhOUzJ4R3paX0ZaVDN5cm1RLVhZWUt0Y0FfY3VyM2NZTHVxYlBBVEdrYVBjMElzV21nNGUwOWl5VEhXY0hSYjBRc3JvS1Q2eFB5bGJZd0p4elE4?oc=5"
+  },
+  {
+   "id": "7490dad31624",
+   "cat": "일반",
+   "tags": [],
+   "title": "베트남 여성 거절에도 손 잡아끈 男…한국말로 “나 일본 사람”",
+   "desc": "베트남의 대표적인 휴양지 다낭에서 한국어를 쓰는 남성이 현지 여성에게 무리하게 헌팅을 시도하는 모습이 공개돼 공분을 사고 있다. 여성의 거듭된 거절에도 신체 접촉을 시도한 남성은 자신이 '일본인'이라고 주장해 누리꾼…",
+   "src": "전자신문",
+   "date": "2026-12-29 10:33",
+   "url": "https://www.etnews.com/20261229000203"
   },
   {
    "id": "13024d71520f",

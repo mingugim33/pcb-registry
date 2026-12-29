@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-29 11:00",
+ "updated": "2026-12-29 11:15",
  "count": 4000,
  "items": [
+  {
+   "id": "428ead5a3f86",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한국항공우주 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 11:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800191"
+  },
+  {
+   "id": "b8d78c9cb439",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)지슨 - 유상증자또는주식관련사채등의청약결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 11:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900178"
+  },
+  {
+   "id": "286694e57ffd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 내년 936개 품목에 낮은 수입 관세…말차는 별도 번호로 분류 - 뉴스N연합",
+   "desc": "중국, 내년 936개 품목에 낮은 수입 관세…말차는 별도 번호로 분류 뉴스N연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 11:08",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IbXl3aUJCZWNnRFYwcW9FTDlIeWR0M3c3ZjZOOFU5RllJeGxyUVJpTTZCeDhFWXdLMHFCTG9MY0V0Qm1kNTJCRnJn?oc=5"
+  },
+  {
+   "id": "6db363bdd853",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 AI 핵심 부품 60% 쥔 中…보복 카드 만지작 - 한국경제",
+   "desc": "美 AI 핵심 부품 60% 쥔 中…보복 카드 만지작 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 11:07",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QS3h2Um9jWmtDYmNVNXd0aGY5bFBFVDJNWWxhTG9ULXZKWkllaGdRR3BOVTVIbXQzUnlfZ2ZjRS1tWkVXV0l6cTdVcDZCUzg1SjdNX3d5c253Zw?oc=5"
+  },
   {
    "id": "9222b22b3675",
    "cat": "업무",
@@ -23,6 +69,50 @@
    "url": "https://zdnet.co.kr/view/?no=20261228101721"
   },
   {
+   "id": "f66d98de856a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "유럽, 전력수요 증가·대중 수출규제 강화에 韓 ‘반사이익 기대감’ - 전기신문",
+   "desc": "유럽, 전력수요 증가·대중 수출규제 강화에 韓 ‘반사이익 기대감’ 전기신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 10:58",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TOHZEdnRRS2JsNHpnSDgzRUFVSW5lekRkUkpDVnViMTlsOU5odW1oX2EzQ3h4d0hyWkpJcUhIQXljb3BoazlOc1YwUVVHVGhaQld3RjRLNnBZcXlQX0ZrbHlmaTdIZDZONGlyN9IBcEFVX3lxTE9oRnR1bzliWVhrS0hrN3l0SmNScDBsR2NHbk5tbWFkUnR4OUY1THNvU3AwblFrLTZreXA2c1NneVQtTDJpbkV1N0pXMXZILXNXZE9uSVZwbjh4ZFhsSnQwMXFCc2VYa1JCeTM5RUdiOTM?oc=5"
+  },
+  {
+   "id": "f321cd20ee96",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "코스피, 개인 매수에 강세…5200선 등락",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 10:56",
+   "url": "https://www.hankyung.com/article/2026122979866"
+  },
+  {
+   "id": "c6dd1febf770",
+   "cat": "일반",
+   "tags": [],
+   "title": "태블릿에서 붓에 먹 묻혀 글씨 쓴다…'서예 앱' 등장",
+   "desc": "태블릿 화면에서 붓에 먹을 묻혀 글씨를 쓰는 서예 앱이 등장했습니다. 개발자 쉬즈젠이 선보인 '한모'는 종이와 벼루, 물통과 붓이 놓인 서예 책상을 화면에 구현한 앱입니다. 사용자는 가상의 붓을 벼루에 담가 먹을 묻…",
+   "src": "전자신문",
+   "date": "2026-12-29 10:55",
+   "url": "https://www.etnews.com/20261228000431"
+  },
+  {
+   "id": "fd5479126b00",
+   "cat": "증권",
+   "tags": [],
+   "title": "이란 때와는 다르다…\"쿠바 공습에도 방산·정유株 상승 제한적\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 10:54",
+   "url": "https://www.hankyung.com/article/202612297819i"
+  },
+  {
    "id": "df42767e3650",
    "cat": "IT",
    "tags": [
@@ -33,6 +123,46 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 10:52",
    "url": "https://zdnet.co.kr/view/?no=20261229105226"
+  },
+  {
+   "id": "d4294d2a62ab",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼전닉스 잔치 안 끝났다?…개미들 설레게 할 '35배' 전망",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 10:50",
+   "url": "https://www.hankyung.com/article/2026122979447"
+  },
+  {
+   "id": "00f436509be0",
+   "cat": "일반",
+   "tags": [],
+   "title": "'해리포터' 드라마도 통했다…공개 3일만에 전 세계 시청자 4680만명 돌파",
+   "desc": "전 세계적으로 사랑받은 판타지 소설 '해리포터'를 원작으로 한 HBO의 새 드라마가 공개 3일 만에 전 세계 시청자 4680만명을 끌어모으며 역대 최고 흥행 기록을 세웠다. 드라마의 인기에 힘입어 기존 영화 시리즈까…",
+   "src": "전자신문",
+   "date": "2026-12-29 10:47",
+   "url": "https://www.etnews.com/20261229000217"
+  },
+  {
+   "id": "0e8fb28a9a0d",
+   "cat": "업무",
+   "tags": [],
+   "title": "AI 추론에 떠오른 고대역폭 낸드…“2032년 340억달러 시장 열린다”",
+   "desc": "인공지능(AI) 추론 시장 확대에 힘입어 낸드플래시가 초호황 국면에 진입했다는 분석이 나왔다. 고대역폭메모리(HBM)와 솔리드스테이트드라이브(SSD) 사이의 성능·용량 격차를 메우는 고대역폭 낸드(HBN)도 새로운…",
+   "src": "전자신문",
+   "date": "2026-12-29 10:47",
+   "url": "https://www.etnews.com/20261229000216"
+  },
+  {
+   "id": "7522b07401de",
+   "cat": "경제",
+   "tags": [],
+   "title": "'가전은 LG'라더니 일냈다…북미·유럽서 쏟아진 '극찬'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 10:47",
+   "url": "https://www.hankyung.com/article/202612297950g"
   },
   {
    "id": "a80664dc4d51",
@@ -152,6 +282,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 10:33",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfcExVeDkwTGt3VEhWMXNiUTFlemVEUXllTUdXQWJUenhXVXFIU2xKNUhnVHJyUC1KWnM5N3diSVFwNmtvbEdZVVJyYmhoSmdUeDVtc05na9IBXEFVX3lxTE1mcHhOUzJ4R3paX0ZaVDN5cm1RLVhZWUt0Y0FfY3VyM2NZTHVxYlBBVEdrYVBjMElzV21nNGUwOWl5VEhXY0hSYjBRc3JvS1Q2eFB5bGJZd0p4elE4?oc=5"
+  },
+  {
+   "id": "7490dad31624",
+   "cat": "일반",
+   "tags": [],
+   "title": "베트남 여성 거절에도 손 잡아끈 男…한국말로 “나 일본 사람”",
+   "desc": "베트남의 대표적인 휴양지 다낭에서 한국어를 쓰는 남성이 현지 여성에게 무리하게 헌팅을 시도하는 모습이 공개돼 공분을 사고 있다. 여성의 거듭된 거절에도 신체 접촉을 시도한 남성은 자신이 '일본인'이라고 주장해 누리꾼…",
+   "src": "전자신문",
+   "date": "2026-12-29 10:33",
+   "url": "https://www.etnews.com/20261229000203"
   },
   {
    "id": "13024d71520f",
@@ -417,7 +557,7 @@
    "id": "b2560af981e6",
    "cat": "증권",
    "tags": [],
-   "title": "한화생명, 3년 만에 배당 재개할까…증권가 전망은 엇갈려 [종목+]",
+   "title": "2년간 배당금 '0원'이었는데…주주들 기대감 커졌다 [종목+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-29 10:01",
@@ -471,7 +611,7 @@
    "id": "9e209717a10d",
    "cat": "증권",
    "tags": [],
-   "title": "\"소비 줄어도 결제 회사는 돈 번다\" 나이스정보통신 주가 1만원 넘을까",
+   "title": "불황에 '소비 줄어도 돈 번다'는데…의외의 기업 '주목'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-29 10:00",
@@ -533,7 +673,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "'AI 해킹' 공포에 주목받는 코스닥 보안주...한 달 새 147% 급등한 종목은?",
+   "title": "'AI 해킹' 공포 먹고 웃었다…한 달 새 147% 급등한 종목",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-29 09:58",
@@ -1053,7 +1193,7 @@
    "id": "fdc49901cee6",
    "cat": "증권",
    "tags": [],
-   "title": "현대차·LG전자 210억 담은 '여의도 큰손'…HD현대는 비중 축소",
+   "title": "CES 앞두고 뭉칫돈…로봇주 쓸어담은 '여의도 큰손'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-29 09:22",
@@ -43194,145 +43334,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-23 08:44",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5VXM3cEZ5bVFwbWRBaTFLbjE0WE85ZXlSNnJpVWpMU2ZLdWNtVW5oVkg3bVVIY1hESFhZOEZISkNQMXJkV0ZUaEhXUVRGSUx1?oc=5"
-  },
-  {
-   "id": "6dd8f93271fe",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속 - 이투데이",
-   "desc": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속 이투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 08:43",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KNkxJZC1XVTFSU1hKODM1cXAzTE1iSXBGRWd4QWZ2RzRoR19VS0ZuY0R0UGxHWEZjdHp2Z3YyZ2FzTEdseUlVdWNMS3ctejY3RUgxQQ?oc=5"
-  },
-  {
-   "id": "487ea987c398",
-   "cat": "경제",
-   "tags": [],
-   "title": "내년 상장 추진하는 오픈AI…투심 악화·실적 부진 이중고",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 08:40",
-   "url": "https://www.hankyung.com/article/202612236837i"
-  },
-  {
-   "id": "60b6d6099844",
-   "cat": "경제",
-   "tags": [],
-   "title": "맛집 후기에 링크만 달았더니…쏠쏠한 부수익 챙긴다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 08:40",
-   "url": "https://www.hankyung.com/article/202612236796g"
-  },
-  {
-   "id": "d9dcc860c51c",
-   "cat": "국제",
-   "tags": [],
-   "title": "물가지표 발표 앞둔 美증시 숨 고르기…\"1월 금리 인상 가능성 85% 전망\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 08:40",
-   "url": "https://www.hankyung.com/article/202612236802i"
-  },
-  {
-   "id": "c3704ddee041",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스닥 1.08%↓ - 프라임경제",
-   "desc": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스닥 1.08%↓ 프라임경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 08:39",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EUXZXM0pFU0FFX2FQQ01selBtMGxZMFVCMXl3SDNMXzlzTGJOWmJna1RYNUFvMFhsazdmU3Vzck5IWDByc2lqemV6MFZmUnkxaHpUUnpkcjQwZHZNV2xoSQ?oc=5"
-  },
-  {
-   "id": "4f497f6dd616",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스닥 1.08%↓ - 프라임경제",
-   "desc": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스닥 1.08%↓ 프라임경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 08:39",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qcEM0M3dTTmVnRTFqRXBudE1ZM1FnRmUtX1BvRzVNNkZvX1o1aGlNWGNrLWJudGV5bEh1NWN4Q2JpdmJYcnNFNXFLa3FjNGF2STRYbE9WdUF5cWZOQzA3UUR4dGt4ZDdEa2NGRA?oc=5"
-  },
-  {
-   "id": "74f91458fc6a",
-   "cat": "IT",
-   "tags": [],
-   "title": "네이버, 공정거래 자율준수 프로그램 3년 연속 AA 등급 획득",
-   "desc": "[지디넷코리아]네이버가 공정거래 자율준수 프로그램(Compliance Program, 이하 CP)에서 IT플랫폼 기업 최초로 3년 연속 AA(더블 에이) 등급을 획득했다. 회사는 23일 경기도 성남시 1784 사옥에…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 08:37",
-   "url": "https://zdnet.co.kr/view/?no=20261223082933"
-  },
-  {
-   "id": "6873a4614cc1",
-   "cat": "사회",
-   "tags": [],
-   "title": "한밤중 충남 서천서 규모 3.6 지진…올해 최대 규모",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 08:35",
-   "url": "https://www.hankyung.com/article/202612236816i"
-  },
-  {
-   "id": "733881755c48",
-   "cat": "증권",
-   "tags": [],
-   "title": "올해 많이 울었던 한국 증시에 산타는 올까…\"온다면 코스피보단 코스닥\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 08:35",
-   "url": "https://www.hankyung.com/article/202612236786i"
-  },
-  {
-   "id": "e97efdcffed0",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성디스플레이, CES서 최대밝기 5200니트 QD-OLED 공개",
-   "desc": "[지디넷코리아]삼성디스플레이가 다음달 미국에서 열리는 CES에서 최대 휘도(밝기) 5200니트 퀀텀닷(QD)-유기발광다이오드(OLED) 신제품을 공개한다고 23일 밝혔다. 2027년형 신제품 최대 밝기 5200니트는…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 08:34",
-   "url": "https://zdnet.co.kr/view/?no=20261223081941"
-  },
-  {
-   "id": "a3b5e56bb0e3",
-   "cat": "국제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "사우디 석유시설까지 타격한 후티…국제유가 3%대 급등",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 08:33",
-   "url": "https://www.hankyung.com/article/202612236814i"
-  },
-  {
-   "id": "7404a2f9b9f2",
-   "cat": "증권",
-   "tags": [],
-   "title": "칩 규제? 월가 \"못 한다\"…7400 앞 숨고르기 [김현석의 월스트리트나우]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 08:32",
-   "url": "https://www.hankyung.com/article/202612236758i"
-  },
-  {
-   "id": "63b169751260",
-   "cat": "IT",
-   "tags": [],
-   "title": "지식의 희소성이 사라진 시대, 학습의 가치는 어디에 있는가",
-   "desc": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관련 최신 트렌드와 인사이트를 전달합니다.[편집자 주]나…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 08:30",
-   "url": "https://zdnet.co.kr/view/?no=20261222231001"
   }
  ]
 }
