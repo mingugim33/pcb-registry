@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-30 08:29",
+ "updated": "2026-12-30 08:30",
  "count": 4000,
  "items": [
+  {
+   "id": "6a115fa0ba65",
+   "cat": "IT",
+   "tags": [],
+   "title": "일 잘하는 사람들인데, 왜 팀은 성과를 못 낼까",
+   "desc": "[지디넷코리아]'HR을 부탁해'는 일과 사람에 대한 고민을 가진 이 시대 직장인 모두를 위한 기획 연재물입니다. 다방면에서 활약 중인 HR 전문가들이 인적자원 관련 최신 트렌드와 인사이트를 전달합니다.[편집자 주]함…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20261229204310"
+  },
   {
    "id": "8200e2d2ed00",
    "cat": "업무",
@@ -53,6 +63,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-30 08:13",
    "url": "https://www.hankyung.com/article/202612309814i"
+  },
+  {
+   "id": "54746a3b189b",
+   "cat": "IT",
+   "tags": [],
+   "title": "GIST, 독일과 '리튬-황 전지' 수명 개선…성능 41% 개선",
+   "desc": "[지디넷코리아]한독 연구진이 차세대 배터리로 주목받는 리튬-황 전지 수명 저하 문제를 획기적으로 개선하는데 성공했다.광주과학기술원(GIST)은 ·지스트, 총장 임기철)은 환경·에너지공학과 박지현 박사와 이재영 교수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 08:10",
+   "url": "https://zdnet.co.kr/view/?no=20261230081004"
   },
   {
    "id": "5129c2bd821a",
@@ -43232,28 +43252,6 @@
    "src": "DART 공시",
    "date": "2026-12-23 17:56",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000766"
-  },
-  {
-   "id": "cfc8f3ab829a",
-   "cat": "증권",
-   "tags": [],
-   "title": "주가 반의 반토막 났는데…\"지금이 기회\" 쇼핑 나선 큰손들",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 17:56",
-   "url": "https://www.hankyung.com/article/2026122387821"
-  },
-  {
-   "id": "322d2aec5e75",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "대중 반도체 수출 통제 강화 차질? “트럼프 거부권 가능성은 낮아” - 이데일리",
-   "desc": "대중 반도체 수출 통제 강화 차질? “트럼프 거부권 가능성은 낮아” 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 17:55",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS2szZTFjUV9IeE1HYWlJamlFUEdzdTRpX1dyQ0FGbDhKOWNtMU9YRmRCdVBIUDBrNmttdDJIQmlubFA1d2lnQnpDWEVSRmhMV182TEh1TXRUTFl0ZU9xZXkzR0ZBMVUzMWFQZ0tmMTZaRG0xbEQ1UEFzZWlINnNrag?oc=5"
   }
  ]
 }
