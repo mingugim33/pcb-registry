@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 18674,
+ "count": 18688,
  "items": [
+  {
+   "id": "10b19d680b97",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국정보인증 - [첨부정정]주요사항보고서(회사합병결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 12:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000208"
+  },
   {
    "id": "2221b531c421",
    "cat": "IT",
@@ -11,6 +23,36 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 12:00",
    "url": "https://zdnet.co.kr/view/?no=20261228222120"
+  },
+  {
+   "id": "968abe4df082",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"정년만 늘렸다간…\" 반도체 호황 속 '뼈있는 쓴소리'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 12:00",
+   "url": "https://www.hankyung.com/article/202612298136g"
+  },
+  {
+   "id": "268788a94184",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"21살 유튜버가 만든 10만원짜리 신발\"…쿠팡까지 나섰다 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 12:00",
+   "url": "https://www.hankyung.com/article/202612297697i"
+  },
+  {
+   "id": "37ef0c44d1c4",
+   "cat": "사회",
+   "tags": [],
+   "title": "대법원 \"법인이 기소된 경우, 적법한 대표자·대리인이 출석해야\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 12:00",
+   "url": "https://www.hankyung.com/article/202612297729i"
   },
   {
    "id": "196c314b7b51",
@@ -57,6 +99,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800225"
   },
   {
+   "id": "3316d546d59b",
+   "cat": "일반",
+   "tags": [],
+   "title": "이노티움, 데이터 가치 기반 AI DLP 'innoAI ZIKION' 출시",
+   "desc": "데이터 보안 플랫폼 전문기업 이노티움(대표 이형택·김종필)은 기업의 안전한 인공지능(AI) 활용을 위한 데이터 가치 기반 AI 정보유출방지(DLP) 솔루션 'innoAI ZIKION(지키온)'을 새해 1일 정식 출시…",
+   "src": "전자신문",
+   "date": "2026-12-29 11:35",
+   "url": "https://www.etnews.com/20261229000060"
+  },
+  {
    "id": "dba159230880",
    "cat": "공시",
    "tags": [
@@ -91,6 +143,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 11:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000186"
+  },
+  {
+   "id": "fd7c0ea31006",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"이젠 광화문 직장인 맛집\"…15년 만에 돌아온 빵집의 대변신 [현장+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 11:28",
+   "url": "https://www.hankyung.com/article/202612297475g"
   },
   {
    "id": "873316c7e32f",
@@ -167,6 +229,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261229111904"
   },
   {
+   "id": "62de2af74b47",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"HBM 수요 35배\" 대박 전망…삼전닉스, 내년 승부처는?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 11:18",
+   "url": "https://www.hankyung.com/article/202612298051g"
+  },
+  {
    "id": "63571b94f168",
    "cat": "IT",
    "tags": [],
@@ -175,6 +247,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 11:17",
    "url": "https://zdnet.co.kr/view/?no=20261229110044"
+  },
+  {
+   "id": "93c28c74db91",
+   "cat": "경제",
+   "tags": [],
+   "title": "나흘 만에 200억 팔았다…크리스마스 연휴 대박 난 이곳",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 11:16",
+   "url": "https://www.hankyung.com/article/202612297448g"
   },
   {
    "id": "2b45520aba29",
@@ -211,6 +293,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900178"
   },
   {
+   "id": "604e813a52b8",
+   "cat": "경제",
+   "tags": [],
+   "title": "저축은행 단독조사 늘어난 예보… 담당 금융사 84.5% 수도권에",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 11:14",
+   "url": "https://www.hankyung.com/article/202612286655i"
+  },
+  {
    "id": "7705d1351e06",
    "cat": "국제",
    "tags": [
@@ -221,6 +313,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 11:13",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TMmxpZUpDdnJBdmZveERibXlrTzNzLWdzdV9RRmY1enZ5WDhNRmZJaEdiOXlnQjJKRHlEeS1JazZNblFqbklaY3JMalllYzJmZFlSRmNxQnBZMi1qYm5ubHBmUWxiWXpuM2RGa1N30gFyQVVfeXFMTU16bng2a1JUb2R2TnAtcHZoVmxJX3ZyNFFlalZnZzFsWFItUUFVU2M4b3o4c0h2dkphaGVPSUYza2l0OW1rWFlQYk84U1pxVlJHOUpTYVZCQ2RrS1BScjVCRTRJMjlNRnR6SENZVldWT053?oc=5"
+  },
+  {
+   "id": "557c198e3219",
+   "cat": "증권",
+   "tags": [],
+   "title": "마이클 버리 \"AI 거품 이미 터졌다…내년 설비투자 정점 찍을 수도\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 11:13",
+   "url": "https://www.hankyung.com/article/202612297809i"
   },
   {
    "id": "d0ca14296d86",
@@ -244,6 +346,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 11:10",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxVExzS0VKZEtWMGNQLThnTW1GU2pGbm82d0lVNE5yblpGa213WHFHd0xFWlNwb3Q5bktHRVBCZTlOSVVIaW1uNnpfbTlJVkpDWGl4T1ZidXZSdXE0WjltNUQtNVBKUjdUaUJB?oc=5"
+  },
+  {
+   "id": "51789b40c968",
+   "cat": "증권",
+   "tags": [],
+   "title": "같은 금리 인상, 다른 은행주 성적표…2016년엔 웃고 2022년엔 운 까닭",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 11:10",
+   "url": "https://www.hankyung.com/article/202612241200i"
+  },
+  {
+   "id": "e6f0be9f13bb",
+   "cat": "증권",
+   "tags": [],
+   "title": "한 달 새 28% 뛴 '참치왕' 동원산업, 목표가 5만4000원…\"자회사 고른 성장 기대\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 11:09",
+   "url": "https://www.hankyung.com/article/202612298013i"
   },
   {
    "id": "286694e57ffd",
@@ -330,6 +452,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 11:02",
    "url": "https://zdnet.co.kr/view/?no=20261229105847"
+  },
+  {
+   "id": "326539c5a20a",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "[이슈 직썰] 美 반도체 통제 강화에 中 희토류로 맞불…AI 공급망 전면전 확산 - 직썰",
+   "desc": "[이슈 직썰] 美 반도체 통제 강화에 中 희토류로 맞불…AI 공급망 전면전 확산 직썰",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 11:01",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yUDFDRE9RWUcwVmQxNmhJMTVOVkR1aGJQbkJUWjVydVQzbVVDTnlpVjloUWFPVjVyOU1nUjBDM0szWnQyOVlBT3Njb09MRmcxcGF5Zm00Q0Z1aEpCcF9kRVhCN0xacG1U0gFsQVVfeXFMUDI2cWRzN2xRVGowaXd5aERxMWJHZklNV055VDViREZiSWdMSmM4SUc5QTgyMS1EcFhxN1c3UW1NbFRKZHhFZjFkMjhySEMwVy1wVk5pTmNNOHVtTDljUzZDUEdQcVhVNVh0NkhN?oc=5"
   },
   {
    "id": "9222b22b3675",
@@ -5677,6 +5811,18 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-28 17:18",
    "url": "https://www.hankyung.com/article/202612286445g"
+  },
+  {
+   "id": "e612642a797c",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "거부권 행사도 서명도 안 한다…대중 수출통제법 앞 '트럼프 속내' - 뉴스토마토",
+   "desc": "거부권 행사도 서명도 안 한다…대중 수출통제법 앞 '트럼프 속내' 뉴스토마토",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 17:18",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZXdnbDdnc01Fa2NScnRQN2Y5NUExYWwwcEJoLW9XdFBQVzJQWEZCVVZ2ZW9tZ3F2VGNFV1RMd1BLRXZEamZqcWRyR3hLbkxEZzV5ejE0Vmw0YlFDQVRhRA?oc=5"
   },
   {
    "id": "e131884f75ab",
