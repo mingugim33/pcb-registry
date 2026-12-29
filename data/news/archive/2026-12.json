@@ -1,7 +1,91 @@
 {
  "month": "2026-12",
- "count": 19149,
+ "count": 19165,
  "items": [
+  {
+   "id": "c51cb78b39f5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HDC - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 18:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801100"
+  },
+  {
+   "id": "7428af943c53",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)IPARK현대산업개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 18:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801098"
+  },
+  {
+   "id": "b18b306ca284",
+   "cat": "국제",
+   "tags": [],
+   "title": "美본토 공격한다던 쿠바 무기…알고보니 200弗짜리 '취미용 드론'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 18:22",
+   "url": "https://www.hankyung.com/article/2026122992691"
+  },
+  {
+   "id": "26e685eecd13",
+   "cat": "업무",
+   "tags": [],
+   "title": "[알립니다] 미승인 기사의 외부 노출 사고에 대한 설명",
+   "desc": "지난 12월 28일 오전 11시경 디일렉 콘텐츠관리시스템(CMS)의 오류로 이라는 제목의 미승인 기사의 제목과 일부 내용이 일부 SNS에 공유되는 사고가 발생했습니다.이로 인해 해당 기사에 언급된 기업의 주가가 장중…",
+   "src": "디일렉",
+   "date": "2026-12-29 18:20",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67582"
+  },
+  {
+   "id": "2a375a6b31ec",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 동맹국도 \"국제법 위반\"…유엔 안보리 긴급 소집",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 18:20",
+   "url": "https://www.hankyung.com/article/2026122992701"
+  },
+  {
+   "id": "3b5e462abd1c",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 명령 32분만에 폭격…쿠바, F-35A 4대에 당했다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 18:20",
+   "url": "https://www.hankyung.com/article/2026122992721"
+  },
+  {
+   "id": "934e8c6d2556",
+   "cat": "국제",
+   "tags": [],
+   "title": "공습 직전 폴리마켓서 '수상한 베팅'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 18:19",
+   "url": "https://www.hankyung.com/article/2026122992751"
+  },
+  {
+   "id": "d5b70c332501",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 “대만은 중국” 발언 파장…흔들리는 미국의 ‘전략적 모호성’ - 아세안익스프레스",
+   "desc": "트럼프 “대만은 중국” 발언 파장…흔들리는 미국의 ‘전략적 모호성’ 아세안익스프레스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 18:19",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDVnduQVlQSGM1aTNUOTNLcTlUWTFvMGVLRl96T3FYZVF3blZQYUxXREViZG50RVFnZld6aDZpNTFxcUhvZkMzeTZ1Um9DQ1dEd1pab255VDRFOVlLeTNqNkpUOVgybFBy?oc=5"
+  },
   {
    "id": "218ef518657d",
    "cat": "공시",
@@ -37,6 +121,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 18:05",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229901062"
+  },
+  {
+   "id": "4c953ab7a513",
+   "cat": "증권",
+   "tags": [],
+   "title": "쿠바 공습에 방산주 담았다간… [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 18:05",
+   "url": "https://www.hankyung.com/article/2026122991401"
   },
   {
    "id": "59315954fd06",
@@ -117,6 +211,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 18:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801058"
+  },
+  {
+   "id": "284dce1f7fe6",
+   "cat": "증권",
+   "tags": [],
+   "title": "'M&A 큰손' 된 삼성…SK는 팔았다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 18:01",
+   "url": "https://www.hankyung.com/article/2026122992411"
   },
   {
    "id": "a0cd5287ccca",
@@ -655,6 +759,16 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ydEN4RjVudXJZUzFpU3o4ek1xMmpqdEMyaFFKOHVHbHlUS1NWX0VhcnNodnlUQW1NeTVrQ0hmdUVFUkdFNzd6eDlMbjU3NkkxMGfSAVNBVV95cUxPTXNJMnhwMnBxeF9IdlYxdTVYYUVCel9zXzNuZEJ2cWdWWmNDRnFITUZLQ0Z2aGdOUFVJME1tdEVuTUZCd3p6X0xEWGJNSVhtRmUyTQ?oc=5"
   },
   {
+   "id": "f2ece84e3bb2",
+   "cat": "증권",
+   "tags": [],
+   "title": "바이오 덜고, 보험 담고…ETF의 '송구영신'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 17:35",
+   "url": "https://www.hankyung.com/article/2026122991301"
+  },
+  {
    "id": "8aaacff3c43b",
    "cat": "공시",
    "tags": [
@@ -721,6 +835,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261229173351"
   },
   {
+   "id": "a44e48f146eb",
+   "cat": "증권",
+   "tags": [],
+   "title": "하루만 돈 맡겨도 이자 쌓인다…한 달 새 5.5조 몰린 '이곳'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 17:33",
+   "url": "https://www.hankyung.com/article/2026122991261"
+  },
+  {
    "id": "9d9184912959",
    "cat": "국제",
    "tags": [],
@@ -729,6 +853,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-29 17:32",
    "url": "https://www.hankyung.com/article/2026122991491"
+  },
+  {
+   "id": "7c6e063010ea",
+   "cat": "증권",
+   "tags": [],
+   "title": "'월가 신중론자'들이 찜한 브로드컴·시놉시스",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 17:32",
+   "url": "https://www.hankyung.com/article/2026122991251"
   },
   {
    "id": "f553e0f34aba",
@@ -759,6 +893,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-29 17:31",
    "url": "https://www.hankyung.com/article/2026122991481"
+  },
+  {
+   "id": "63e1e15f95d4",
+   "cat": "증권",
+   "tags": [
+    "공시"
+   ],
+   "title": "수십억 퇴직금 임원, 공시서 사라진다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 17:31",
+   "url": "https://www.hankyung.com/article/2026122991271"
   },
   {
    "id": "70fc3a2d1cc0",
@@ -875,6 +1021,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 17:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229901003"
+  },
+  {
+   "id": "5f9b8cd29652",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼일PwC, M&A 재무·회계 2관왕…ECM 한투·DCM KB 1위",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 17:27",
+   "url": "https://www.hankyung.com/article/2026122991141"
   },
   {
    "id": "8e8878d8a112",
@@ -2150,6 +2306,18 @@
    "src": "DART 공시",
    "date": "2026-12-29 16:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900790"
+  },
+  {
+   "id": "efa4c5b680e9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 로봇 수출통제 본격화…K피지컬 AI 공급망 시험대 올라 - 포인트데일리",
+   "desc": "中 로봇 수출통제 본격화…K피지컬 AI 공급망 시험대 올라 포인트데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 16:27",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LdmF1RFRBUm1TY1NCclNDaktXVkVzNExsVHF5dDdEX0lMbzhHZmZqYjVKaTdVbDVwRDh3OWJjcVNBaXNWcUFRNGtFNE9IamZGNk1LejZhYk1rMFgwNXJVeXowdkFYOUczYnRndTBvOVLSAXRBVV95cUxOUWlxeVN5dl9Cci1pLXpYVW9ZRWVDeHFXT3lNa3Vhd2pFbkU2aG00TnhhdFpmdjNjbVpOMGo2NWVTejNLT2REc2Z0Rm5jTE5USW9haW9BaHJweVp6NnRjQVF2SHNUaEN3QVdLbVBGNm4zdTNkZw?oc=5"
   },
   {
    "id": "dbe6d2544b2a",
