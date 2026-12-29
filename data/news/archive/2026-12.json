@@ -1,7 +1,325 @@
 {
  "month": "2026-12",
- "count": 19017,
+ "count": 19068,
  "items": [
+  {
+   "id": "11b8265babb7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동부건설 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801036"
+  },
+  {
+   "id": "b9e555956ab0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)신송홀딩스 - [기재정정]회사합병결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801050"
+  },
+  {
+   "id": "0dca1f330bba",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)대아티아이 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229901043"
+  },
+  {
+   "id": "fe7b073f92df",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)예스티 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900994"
+  },
+  {
+   "id": "d7dcf89b06b3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성에스디에스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801039"
+  },
+  {
+   "id": "099cc6f3a2fc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한신공영 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801002"
+  },
+  {
+   "id": "7d01b6a1376a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "아우토크립트, 자동차 PQC 전환 로드맵 공개",
+   "desc": "아우토크립트는 내년 1월 6일부터 9일까지 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 CES 2027에서 양자내성암호(PQC) 전환 로드맵을 공개한다고 29일 밝혔다. 자동차는 한번 출고되면 통상 10…",
+   "src": "디일렉",
+   "date": "2026-12-29 17:38",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67579"
+  },
+  {
+   "id": "9bcb5dbb5436",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)레이저쎌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229901012"
+  },
+  {
+   "id": "398ba5de10c7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)보로노이 - [기재정정]주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000726"
+  },
+  {
+   "id": "8aaacff3c43b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HJ중공업 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801006"
+  },
+  {
+   "id": "497797385452",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)계룡건설산업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800962"
+  },
+  {
+   "id": "70fc3a2d1cc0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)프리티 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800939"
+  },
+  {
+   "id": "6a3850cbe365",
+   "cat": "사회",
+   "tags": [],
+   "title": "시청자 10명 중 6명 \"AI 영상, 실제인줄 알았다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:28",
+   "url": "https://www.hankyung.com/article/2026122991211"
+  },
+  {
+   "id": "e05f1c14adde",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"주 52시간은 남의 얘기\"…더 바빠진 방송 제작환경",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:28",
+   "url": "https://www.hankyung.com/article/2026122991221"
+  },
+  {
+   "id": "d5b00ebc2456",
+   "cat": "사회",
+   "tags": [],
+   "title": "대졸 프리랜서 年 5만명…달라진 대학생 취업 공식",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:27",
+   "url": "https://www.hankyung.com/article/2026122991351"
+  },
+  {
+   "id": "08bd45195334",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑스페릭스 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000725"
+  },
+  {
+   "id": "a59189acf172",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피에스케이 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229901003"
+  },
+  {
+   "id": "8e8878d8a112",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)알파칩스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900980"
+  },
+  {
+   "id": "3749ace528c9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)신송홀딩스 - [기재정정]회사합병결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801005"
+  },
+  {
+   "id": "c5ba9983ebaf",
+   "cat": "사회",
+   "tags": [],
+   "title": "인천공항 올해 여객 7911만명 '역대 최대'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:25",
+   "url": "https://www.hankyung.com/article/2026122991091"
+  },
+  {
+   "id": "603490ed51df",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비투엔 - 전환사채(해외전환사채포함)발행후만기전사채취득 (제3회차)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:25",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900975"
+  },
+  {
+   "id": "41aa523d0a92",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)지아이이노베이션 - 투자판단관련주요경영사항(임상시험계획변경승인) (건강한 성인 및 암 생존자를 대상으로 한 GI102와 GIB7 병용요법의 노화 관련 생체지표를 평가하기 위한 호주 제2a상 임상시험 (GIANTS1) 변경승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900977"
+  },
+  {
+   "id": "3a78549ed36c",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체로 몸집 커진 용인, 中企·골목상권도 키운다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:23",
+   "url": "https://www.hankyung.com/article/2026122991061"
+  },
+  {
+   "id": "f0a2e7c1eb35",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울시, 결혼하면 '축의금' 100만원 쏜다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:23",
+   "url": "https://www.hankyung.com/article/2026122991071"
+  },
+  {
+   "id": "95bcac573a22",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼호개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800983"
+  },
+  {
+   "id": "376aea7ec0af",
+   "cat": "사회",
+   "tags": [],
+   "title": "인천시, 일자리 정책 '양보다 질'로",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:22",
+   "url": "https://www.hankyung.com/article/2026122991101"
+  },
+  {
+   "id": "2cbf4fe30999",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"고작 6곳 온다\"…공공기관 이전 들끓는 경남",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:22",
+   "url": "https://www.hankyung.com/article/2026122990951"
+  },
+  {
+   "id": "3a982b2ed48e",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산의 밤에 빠진 여행객…야간관광, 4년새 8배 급증",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:21",
+   "url": "https://www.hankyung.com/article/2026122990941"
+  },
   {
    "id": "0c744446064a",
    "cat": "업무",
@@ -11,6 +329,50 @@
    "src": "디일렉",
    "date": "2026-12-29 17:20",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67575"
+  },
+  {
+   "id": "1ad173ed2b23",
+   "cat": "사회",
+   "tags": [],
+   "title": "북울산역에서 부산 부전역까지 환승 없이 간다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:20",
+   "url": "https://www.hankyung.com/article/2026122990921"
+  },
+  {
+   "id": "b82af26920b4",
+   "cat": "사회",
+   "tags": [],
+   "title": "포항 호미곶 해맞이축전 전면 취소",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:20",
+   "url": "https://www.hankyung.com/article/2026122990931"
+  },
+  {
+   "id": "eb9824ff56bb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔켐 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900881"
+  },
+  {
+   "id": "8429cf062f7b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)테라사이언스 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:17",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000700"
   },
   {
    "id": "77f74132a8c0",
@@ -23,6 +385,18 @@
    "src": "DART 공시",
    "date": "2026-12-29 17:14",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000687"
+  },
+  {
+   "id": "561f3e9d708d",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 로봇 수출통제 시작… 韓 연구실은 비용 걱정, 산업계는 기회 기대 - 한국일보",
+   "desc": "中 로봇 수출통제 시작… 韓 연구실은 비용 걱정, 산업계는 기회 기대 한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 17:14",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1aTBmTkxDa2VXOUlBWndudm5XTWVXVE1obW1JZUxoalBXWjhzTlZtSmZKSURwbmlQLVJ1MGktb2FycUtjTkF3eFNqNkI4ODRydVE1UEIzb29naHY4Yk9iWkh1VDB1amM5aEVUYkFB0gFzQVVfeXFMUC1TQzhPZURac2hqZDlxZjNXYVN2S0loZGVIT1ExTU1LLU5lSkNZZjB6alc5anRHUE9sY1czX3dONnJfNGFLSmxISnNXSFRmdHhGb0g4QTVSa1V2SExVQV9POE1jN2o2Z2FlRzR5RGk5N2RtTQ?oc=5"
   },
   {
    "id": "0d2b6e6f4f9a",
@@ -47,6 +421,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800904"
   },
   {
+   "id": "678be58d77bc",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 曺탄핵심판 첫 변론준비기일 종료…다음달 12일 추가 기일",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:11",
+   "url": "https://www.hankyung.com/article/2026122990717"
+  },
+  {
    "id": "563e2eacaec2",
    "cat": "업무",
    "tags": [],
@@ -67,6 +451,16 @@
    "src": "디일렉",
    "date": "2026-12-29 17:05",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67565"
+  },
+  {
+   "id": "aa7de59c8e6f",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"내년 AI 산업 성장 지속, 불확실성도 증대…채권형 펀드 투자 매력 확대\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 17:05",
+   "url": "https://www.hankyung.com/article/202612298968i"
   },
   {
    "id": "1125c6873a32",
@@ -111,6 +505,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 17:02",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900910"
+  },
+  {
+   "id": "c660c1e82d38",
+   "cat": "사회",
+   "tags": [],
+   "title": "헌재, 조희대 탄핵 사유 6개 보완·계엄 당일 회의 목적 요구 [종합]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:02",
+   "url": "https://www.hankyung.com/article/2026122989867"
   },
   {
    "id": "c45aad134d04",
@@ -219,6 +623,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000670"
   },
   {
+   "id": "c1dd03a68a90",
+   "cat": "증권",
+   "tags": [],
+   "title": "금투협, 비상근부회장에 김승호 현대인베운용 대표 선임",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 16:59",
+   "url": "https://www.hankyung.com/article/2026122989726"
+  },
+  {
    "id": "085cf30bc6ff",
    "cat": "업무",
    "tags": [],
@@ -287,6 +701,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900911"
   },
   {
+   "id": "c79049c210c4",
+   "cat": "증권",
+   "tags": [],
+   "title": "쿠바 공습보다 무서운 양도소득세…코스피 상승의 원동력으로",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 16:56",
+   "url": "https://www.hankyung.com/article/202612298883i"
+  },
+  {
    "id": "4a0ccd18ca1c",
    "cat": "공시",
    "tags": [
@@ -311,6 +735,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000677"
   },
   {
+   "id": "5ec8c5b93281",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 성북구 10대 살인범 前연인 '보복살인 교사'로 송치",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 16:54",
+   "url": "https://www.hankyung.com/article/2026122990157"
+  },
+  {
    "id": "14e3d07da88a",
    "cat": "IT",
    "tags": [],
@@ -332,6 +766,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 16:53",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000669"
+  },
+  {
+   "id": "bd36a9a56aae",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌법재판소 \"대법관 격려금, 대법원장의 관여 여부가 쟁점\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 16:53",
+   "url": "https://www.hankyung.com/article/2026122990137"
   },
   {
    "id": "48dfee8eb110",
@@ -425,6 +869,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261229164943"
   },
   {
+   "id": "53d33af9d471",
+   "cat": "증권",
+   "tags": [],
+   "title": "배당락 지나자 성장주 '들썩'…한 달간 고배당주와 수익률 격차 12%P",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 16:49",
+   "url": "https://www.hankyung.com/article/202612298942i"
+  },
+  {
    "id": "77e639297af0",
    "cat": "업무",
    "tags": [],
@@ -479,6 +933,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261229164439"
   },
   {
+   "id": "0448ac5b0e7f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 연말에도 멈추지 않는 최전방 경계",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 16:44",
+   "url": "https://www.hankyung.com/article/202612298957i"
+  },
+  {
+   "id": "ff04669edbc3",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"내년에 뜬다\"…월가 신중론자들이 콕 찜한 유망주",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 16:43",
+   "url": "https://www.hankyung.com/article/202612298946i"
+  },
+  {
    "id": "5e144bf736aa",
    "cat": "업무",
    "tags": [],
@@ -487,6 +961,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 16:42",
    "url": "https://zdnet.co.kr/view/?no=20261229160322"
+  },
+  {
+   "id": "5ab68158b6d5",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 한강하구 최전방 지키는 해병대 장병들",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 16:42",
+   "url": "https://www.hankyung.com/article/202612298930i"
   },
   {
    "id": "1ef103cb796c",
@@ -610,6 +1094,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000635"
   },
   {
+   "id": "3b5fa3acf242",
+   "cat": "사회",
+   "tags": [],
+   "title": "단국대병원, 충남 유일 6회 연속 상급종합병원 지정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 16:37",
+   "url": "https://www.hankyung.com/article/202612298805i"
+  },
+  {
    "id": "9c07dbd6c8c3",
    "cat": "공시",
    "tags": [
@@ -676,6 +1170,16 @@
    "url": "https://www.etnews.com/20261229000418"
   },
   {
+   "id": "b6b2790f4efb",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재, 曺측에 \"이재명사건 예외적 신속 기일지정 이유 밝혀달라\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 16:32",
+   "url": "https://www.hankyung.com/article/2026122989197"
+  },
+  {
    "id": "52b8f995088f",
    "cat": "공시",
    "tags": [
@@ -700,6 +1204,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000629"
   },
   {
+   "id": "6b7aaf272969",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 헌재 \"이재명 사건 신속배당 관련 공개할 부분도 검토사항\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 16:31",
+   "url": "https://www.hankyung.com/article/2026122989177"
+  },
+  {
    "id": "bc958960bbc1",
    "cat": "공시",
    "tags": [
@@ -720,6 +1234,16 @@
    "src": "전자신문",
    "date": "2026-12-29 16:30",
    "url": "https://www.etnews.com/20261229000180"
+  },
+  {
+   "id": "f5f1927c338b",
+   "cat": "증권",
+   "tags": [],
+   "title": "[장마감 시황] 배당락에도 코스피 1.9% 반등…HD현대에너지솔루션 27%↑",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 16:30",
+   "url": "https://www.hankyung.com/article/202612298897i"
   },
   {
    "id": "d3877e2a21c2",
@@ -786,6 +1310,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 16:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900790"
+  },
+  {
+   "id": "dbe6d2544b2a",
+   "cat": "증권",
+   "tags": [],
+   "title": "'반도체 ETF' 눈물의 손절?…'5.5조' 싸들고 개미들 몰려간 곳",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 16:24",
+   "url": "https://www.hankyung.com/article/202612298851i"
   },
   {
    "id": "75d3ec5f4c19",
@@ -868,6 +1402,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 16:21",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900707"
+  },
+  {
+   "id": "6778b6a03aad",
+   "cat": "증권",
+   "tags": [],
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 29일)",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 16:21",
+   "url": "https://www.hankyung.com/article/202612298847i"
   },
   {
    "id": "8e06483eaa8a",
@@ -1754,6 +2298,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 15:25",
    "url": "https://www.hankyung.com/article/2026122976921"
+  },
+  {
+   "id": "6740e40e2881",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 '반도체 수출규제' 발효 앞둬…K-반도체 영향 미미할 듯 - 한국아이닷컴",
+   "desc": "美 '반도체 수출규제' 발효 앞둬…K-반도체 영향 미미할 듯 한국아이닷컴",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 15:25",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXVEY1X2hvTHFMZlEza19Qbjh6Ny0ybldoNGpNa25tbW1SZEFka0xDYnV2UHprc0lMbzdoZ2pvajE0c2ctdlJvSm9tSG05TGVYQW9VZEFXVU9mRnNGSzBZMU1JdDhzYmFCMUNJ0gFvQVVfeXFMTXh3MGk1STd5TElibGN0ajZSTnNxZHh5dEZjeVdDRlN4NnhfVDQxVFY2SkZaUWtOU3N0alluTllCUDQtcVUwOENTYkZZZHFwNk10QjBGaUNPd2RIcWEtdEZNVVI4eGpfNEhlNHJLLTU4?oc=5"
   },
   {
    "id": "5f17dff31af8",
