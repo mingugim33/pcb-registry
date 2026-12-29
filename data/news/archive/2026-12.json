@@ -1,7 +1,49 @@
 {
  "month": "2026-12",
- "count": 18610,
+ "count": 18631,
  "items": [
+  {
+   "id": "9222b22b3675",
+   "cat": "업무",
+   "tags": [],
+   "title": "이번엔 랜섬웨어 공격?...하이플록 \"삼성 1TB 데이터 탈취\" 주장",
+   "desc": "삼성전자 임직원 개인정보 1600여건이 유출된 가운데 랜섬웨어 조직이 삼성그룹 내부 데이터 1테라바이트(TB)를 탈취했다고 주장하고 나서 사실 여부에 관심이 집중된다.29일 랜섬웨어 추적 사이트 랜섬웨어닷라이브에 따…",
+   "src": "디일렉",
+   "date": "2026-12-29 11:00",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67504"
+  },
+  {
+   "id": "0daeff280957",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] AI가 일자리가 아니라 성장의 계단을 지운다",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. AI가 쉬운 일을 척척 해버리면 새내기는 어디서 일을 배워야 할까요? 에스엘즈라는 회사가 낡은 공장의 설계 그림인 도면을 AI로 되살리는 실증을 마쳤는데, 작업 시간…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:59",
+   "url": "https://zdnet.co.kr/view/?no=20261228101721"
+  },
+  {
+   "id": "df42767e3650",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "페리지 메탄엔진, 한화에어로 HLV에 공급…2028년 발사",
+   "desc": "[지디넷코리아]우주 모빌리티 기업 페리지에어로스페이스가 한화에어로스페이스와 ‘HLV(한화독자발사체) 상단 3톤급 엔진 개발 및 공급 협력사업’을 위한 협약(MOU)을 체결했다고 29일 밝혔다.페리지는 이번 협약에 따…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:52",
+   "url": "https://zdnet.co.kr/view/?no=20261229105226"
+  },
+  {
+   "id": "a80664dc4d51",
+   "cat": "국제",
+   "tags": [],
+   "title": "'줄 잘못 섰네'…트럼프에 베팅했다가 줄도산 위기",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 10:44",
+   "url": "https://www.hankyung.com/article/202612297807i"
+  },
   {
    "id": "9d1620c0cb98",
    "cat": "공시",
@@ -15,6 +57,90 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900156"
   },
   {
+   "id": "f0c39669dde1",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠스파크, MS 손잡고 기업용 AI 에이전트 사업 확대",
+   "desc": "[지디넷코리아]젠스파크가 마이크로소프트(MS)와 협력해 기업용 인공지능(AI) 에이전트 사업 확대에 나선다.젠스파크는 MS와의 협업을 기반으로 기업 업무 환경에 AI 에이전트를 연계하고 조직 내부 지식 활용을 지원하…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:43",
+   "url": "https://zdnet.co.kr/view/?no=20261229104258"
+  },
+  {
+   "id": "12a442801df4",
+   "cat": "IT",
+   "tags": [],
+   "title": "오늘의집, 은평천사원 재단장…사내 구성원·협력사 참여",
+   "desc": "[지디넷코리아]오늘의집은 자사 유튜브 콘텐츠 '비포애프터' 100화 특집으로 아동양육시설 은평천사원의 생활공간을 재단장했다고 29일 밝혔다.이번 작업 대상은 어린이 38명이 지내는 호실 네 곳으로, 전체 면적은 약…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:42",
+   "url": "https://zdnet.co.kr/view/?no=20261229095539"
+  },
+  {
+   "id": "dc364c7f9bc4",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"말하듯 인재 찾는다\"…후보자 검색 AI '휴리' 써보니",
+   "desc": "[지디넷코리아]채용 공고를 올려두고 지원자가 찾아오길 기다리는 '인바운드 채용' 시대가 저물고 있다. 경력직 핵심 인재일수록 구직 플랫폼에 이력서를 올리지 않는 탓에, 이제는 기업이 직접 원하는 인재를 찾아 나서는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:42",
+   "url": "https://zdnet.co.kr/view/?no=20261229104225"
+  },
+  {
+   "id": "94e66354d06e",
+   "cat": "국제",
+   "tags": [],
+   "title": "두상에 필러 50개 맞은 中 성형 인플루언서, 장원영 만나더니…",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 10:42",
+   "url": "https://www.hankyung.com/article/202612297876H"
+  },
+  {
+   "id": "a6a7a6b94032",
+   "cat": "사회",
+   "tags": [],
+   "title": "밤새 23곳 늘었다…'조희대 탄핵 규탄' 대학 50곳 육박",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 10:42",
+   "url": "https://www.hankyung.com/article/2026122978507"
+  },
+  {
+   "id": "7c4c6e597990",
+   "cat": "IT",
+   "tags": [],
+   "title": "[영상] 얼음 위서 회전하고 점프까지…스케이트 타는 드론 등장",
+   "desc": "[지디넷코리아]스위스 드론 개발업체 볼리로(Voliro)가 개발한 드론이 최근 스위스 취리히의 아이스링크 위를 미끄러지듯 주행하는 모습이 포착돼 주목받고 있다.과학기술매체 인터레스팅엔지니어링은 구조물에 밀착해 검사를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:41",
+   "url": "https://zdnet.co.kr/view/?no=20261229100928"
+  },
+  {
+   "id": "4546720f2ad0",
+   "cat": "IT",
+   "tags": [],
+   "title": "이노그리드, 국민신문고·모바일 주민등록증 등 4개 시스템 DR 설계 완료",
+   "desc": "[지디넷코리아]이노그리드가 국민신문고와 모바일 주민등록증 등 중앙부처 주요 행정시스템 4개의 재해복구(DR) 설계를 완료하며 공공 DR 사업 영역을 확대하고 있다.이노그리드는 한국지능정보사회진흥원(NIA)이 발주한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:36",
+   "url": "https://zdnet.co.kr/view/?no=20261229103519"
+  },
+  {
+   "id": "2d3a40ca995b",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "고인 휴대폰 해지할 때 구독서비스도 한 번에 정리",
+   "desc": "[지디넷코리아]고인의 휴대폰을 해지하러 KT플라자를 찾은 유족이 고인이 생전에 가입한 구독서비스와 정기결제 내역까지 확인하고 해지할 수 있게 된다.KTis는 구독관리 플랫폼 기업 왓섭과 업무협약을 체결하고 자사가 운…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:35",
+   "url": "https://zdnet.co.kr/view/?no=20261229103544"
+  },
+  {
    "id": "e1220f72657a",
    "cat": "국제",
    "tags": [
@@ -26,6 +152,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 10:33",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfcExVeDkwTGt3VEhWMXNiUTFlemVEUXllTUdXQWJUenhXVXFIU2xKNUhnVHJyUC1KWnM5N3diSVFwNmtvbEdZVVJyYmhoSmdUeDVtc05na9IBXEFVX3lxTE1mcHhOUzJ4R3paX0ZaVDN5cm1RLVhZWUt0Y0FfY3VyM2NZTHVxYlBBVEdrYVBjMElzV21nNGUwOWl5VEhXY0hSYjBRc3JvS1Q2eFB5bGJZd0p4elE4?oc=5"
+  },
+  {
+   "id": "13024d71520f",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"30분 내내 같은 질문, 끊어도 또 전화\"…공무원들 결국 터졌다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 10:31",
+   "url": "https://www.hankyung.com/article/202612297855i"
   },
   {
    "id": "6f9e8756f6c5",
@@ -48,6 +184,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 10:29",
    "url": "https://zdnet.co.kr/view/?no=20261229102858"
+  },
+  {
+   "id": "16a5b9f85dfa",
+   "cat": "국제",
+   "tags": [],
+   "title": "중국 '가성비 브랜드' 들였다가 망했다…170년 된 백화점 결국",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 10:29",
+   "url": "https://www.hankyung.com/article/202612297558g"
   },
   {
    "id": "a43d3f918706",
@@ -192,6 +338,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261229100646"
   },
   {
+   "id": "0e47e80b1493",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "이상고온에 美 천연가스값 하루 만에 13% 폭락",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 10:11",
+   "url": "https://www.hankyung.com/article/202612297814i"
+  },
+  {
    "id": "a47fe193c84b",
    "cat": "업무",
    "tags": [
@@ -202,6 +360,36 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 10:09",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sM3J4M2xPQmxCRG1fVGF3TnpXRGtjUnpIenhaU2NYVldYZEtYV18zMG9mSFg2b1NxbVVpQk4yU2hyYXU1NVNiMlg0TFc2TVNlczF4MWRxRS1Pamw0ME9oRlRXaW4wbTA?oc=5"
+  },
+  {
+   "id": "dcda4158732a",
+   "cat": "국제",
+   "tags": [],
+   "title": "F-35 4대에 속수무책 당한 쿠바…지상전 땐 얘기 달라진다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 10:06",
+   "url": "https://www.hankyung.com/article/202612297711i"
+  },
+  {
+   "id": "fa7c870decff",
+   "cat": "사회",
+   "tags": [],
+   "title": "밥값 아끼려 김밥 반 줄 먹는다더니…지갑 열리는 곳은 '반전'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 10:05",
+   "url": "https://www.hankyung.com/article/202612297751i"
+  },
+  {
+   "id": "b8873a3d3327",
+   "cat": "국제",
+   "tags": [],
+   "title": "5000달러가 5만달러로…쿠바 공습 앞두고 벌어진 '수상한 베팅'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 10:04",
+   "url": "https://www.hankyung.com/article/202612297551i"
   },
   {
    "id": "b3b34d513980",
@@ -362,6 +550,16 @@
    "url": "https://www.hankyung.com/article/202612297766i"
   },
   {
+   "id": "f4f5817fbe57",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바까지 때린 트럼프…美 민주당 \"전쟁 '돈줄' 끊겠다\" 경고",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 09:58",
+   "url": "https://www.hankyung.com/article/202612297758i"
+  },
+  {
    "id": "0abe72c8e973",
    "cat": "일반",
    "tags": [],
@@ -382,6 +580,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 09:55",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000073"
+  },
+  {
+   "id": "8536b0a58ca3",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"이러다 달러당 170엔 간다\"…美 쿠바 공격에 日 '비상'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 09:55",
+   "url": "https://www.hankyung.com/article/202612297741i"
   },
   {
    "id": "ab63e3d9ff69",
@@ -12530,6 +12738,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 07:24",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rRHV5bkh1ZGEwUkZILVk1dmxzTm1MSGVqUlp1bnM4VWFGTFpsN3RjVXZOck10WFd1SmctN1hHalB0X0RKMVFNVkp3VFY1dk9md0pTX0c3eFlrN1JaYkU4MFhCQ2p5Z2JNWHdueFJyME5lNGt2?oc=5"
+  },
+  {
+   "id": "a9d9e7d08bf8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"중국 반도체 수출통제법, 미중관계에 심각한 타격\" - 부산일보",
+   "desc": "트럼프 \"중국 반도체 수출통제법, 미중관계에 심각한 타격\" 부산일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 07:24",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqSWQ5bDg4ejhNYk1yMzBDRFZpejRXbGN3UlJxQ1V4aUxUQlhsT2ZyUzRyd0ttOHdVY1ZIRHNvX1VrQ2FlWVFrTDk0NGhPdEhwOW53aDJDR3JhNjM5RVU5bFZ1VGhEbXAxd0gwdmxXV0VtLU53QmU1RXlXQQ?oc=5"
   },
   {
    "id": "9c23991881cc",
