@@ -1,7 +1,201 @@
 {
  "month": "2026-12",
- "count": 18746,
+ "count": 18780,
  "items": [
+  {
+   "id": "7e14398a9dfd",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "페리지에어로, 한화에어로에 우주 발사체 엔진 공급",
+   "desc": "민간 우주 발사체·추진 시스템 기업 페리지에어로스페이스는 지난 28일 한화에어로스페이스와 HLV(Hanwha Launch Vehicle) 상단 3톤(t)급 엔진 개발과 공급 사업 협력을 위한 양해각서(MOU)를 체결…",
+   "src": "디일렉",
+   "date": "2026-12-29 14:29",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67544"
+  },
+  {
+   "id": "74c238ebc910",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)퀀텀레일 - [기재정정]주요사항보고서(타법인주식및출자증권양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000328"
+  },
+  {
+   "id": "4581b6be856f",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국저작권위, AI·딥페이크 등 저작권 기술 용어집 전면 개정",
+   "desc": "[지디넷코리아]한국저작권위원회가 생성형 인공지능(AI)과 딥페이크, 디지털 워터마크 등 최신 기술을 반영한 저작권 기술 용어집을 10년 만에 전면 개정했다.한국저작권위원회는 디지털 환경 변화와 신기술 발전에 대응하기…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 14:27",
+   "url": "https://zdnet.co.kr/view/?no=20261229142745"
+  },
+  {
+   "id": "f8d98b769a73",
+   "cat": "IT",
+   "tags": [],
+   "title": "에스넷그룹, 새해 AI 중심 조직개편…저수익 사업 정리",
+   "desc": "[지디넷코리아]에스넷그룹이 수익성이 낮은 사업을 정리하고 인공지능(AI) 인프라와 운영 서비스 중심으로 사업구조를 재편한다. 계열사별 전문성을 강화하고 AI를 활용한 업무 자동화를 확대해 수익성과 사업 실행력을 높인…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 14:27",
+   "url": "https://zdnet.co.kr/view/?no=20261229142706"
+  },
+  {
+   "id": "785a2c8d2e8b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)셀비온 - 투자판단관련주요경영사항(임상시험계획변경승인신청) (Lutetium(177Lu) DGUL(포큐보타이드 사테트라세탄)의 국내 제3상 임상시험 계획 변경승인신청)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900388"
+  },
+  {
+   "id": "1789c2b27e84",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)다스코 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800399"
+  },
+  {
+   "id": "c505fc909692",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼호개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800391"
+  },
+  {
+   "id": "9e4b642d34f0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)그린케미칼 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800384"
+  },
+  {
+   "id": "e3ddae347269",
+   "cat": "IT",
+   "tags": [],
+   "title": "가맹점주 5명이면 본사와 재협상 테이블 앉는 자격 얻는다",
+   "desc": "[지디넷코리아]이달 31일부터 소규모 프랜차이즈 가맹점주들은 5명만 모여도 단체를 등록해 본사에 광고·판촉비 분담 등 거래조건 변경을 요구할 수 있게 된다. 가맹본부가 정당한 사유 없이 협의를 거부하거나 결정 권한이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 14:19",
+   "url": "https://zdnet.co.kr/view/?no=20261229141343"
+  },
+  {
+   "id": "d319aaaa7543",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동아제약 - 투자판단관련주요경영사항 (자회사의 주요경영사항) (제2형 당뇨병 치료 복합제 슈가노바서방정 국내 품목허가 승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800386"
+  },
+  {
+   "id": "e2f6223fb2b1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)형지글로벌 - [기재정정]주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000320"
+  },
+  {
+   "id": "be80eb17d817",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동아제약 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800352"
+  },
+  {
+   "id": "884c43ba2ac0",
+   "cat": "업무",
+   "tags": [],
+   "title": "애플, 20주년 아이폰용 삼성D 차세대 OLED 소재 'M17' 승인",
+   "desc": "애플이 아이폰 20주년 모델용으로 삼성디스플레이의 차세대 유기발광다이오드(OLED) 재료세트 M17을 승인한 것으로 확인됐다.M17은 녹색 발광층에 인광감광형 형광(PSF) 기술을 적용해 색재현율을 높인 것이 특징이…",
+   "src": "디일렉",
+   "date": "2026-12-29 14:17",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67541"
+  },
+  {
+   "id": "e5bc88b7ccb4",
+   "cat": "IT",
+   "tags": [],
+   "title": "폴라리스오피스, AI 해킹 위협 대응…금융권 계정 보안 사업 확대",
+   "desc": "[지디넷코리아]폴라리스오피스가 인공지능(AI)을 악용한 해킹 수법이 갈수록 정교해지자 금융권 계정 보안 사업 확대에 나섰다. 금융사 임직원 계정 탈취를 예방하고 내부 시스템에 대한 비정상적인 접근을 실시간으로 탐지하…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 14:17",
+   "url": "https://zdnet.co.kr/view/?no=20261229141710"
+  },
+  {
+   "id": "6e5e2c85568f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼호개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800377"
+  },
+  {
+   "id": "711db07dc31d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)JW중외제약 - 투자판단관련주요경영사항 (비만치료제 Bofanglutide Injection의 한국 식약처(MFDS) 제3상 임상시험 계획 승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800382"
+  },
+  {
+   "id": "2d6b9ff756b0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하스 - 신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900373"
+  },
   {
    "id": "7246924fd385",
    "cat": "업무",
@@ -11,6 +205,28 @@
    "src": "디일렉",
    "date": "2026-12-29 14:13",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67545"
+  },
+  {
+   "id": "1445b9a04069",
+   "cat": "IT",
+   "tags": [],
+   "title": "스마일게이트 ‘로스트아크’, 겨울 업데이트 후 복귀 이용자 383% 증가",
+   "desc": "[지디넷코리아]스마일게이트의 ‘로스트아크’가 겨울 업데이트 ‘신들의 전쟁’ 이후 올해 여름 시즌 업데이트 때보다 신규·복귀 이용자가 늘며 주간 활성 이용자 수 연중 최고치를 기록했다.스마일게이트는 지난 23일 ‘신들…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 14:13",
+   "url": "https://zdnet.co.kr/view/?no=20261229141335"
+  },
+  {
+   "id": "7d8819fbb146",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동아에스티 - 투자판단관련주요경영사항 (제2형 당뇨병 치료 복합제 슈가노바서방정 국내 품목허가 승인)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800347"
   },
   {
    "id": "b0d665527ca7",
@@ -25,6 +241,64 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mZk5hZG5ZUURqUXVBOFRyMlZmUnlLbm5neEhtbGdQQ3ByXzBnck1PU3hrNmFyVWdmem5vUzUxZjBfc1Z6bkNIUzF1QWVWeHhGLUhldTVldVNaMGtlT1F0bzRQcHFYb2UtbzR5Y3RWYXR4QQ?oc=5"
   },
   {
+   "id": "7fc94ee7180b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서희건설 - 단일판매ㆍ공급계약해지",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900358"
+  },
+  {
+   "id": "0b9da111bf47",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의",
+   "desc": "[지디넷코리아]삼성전자와 SK하이닉스 낸드 사업부가 올해에 이어 새해에도 생산능력 확대 대신 전환투자에 무게를 둔다. 수요·공급 측면에서 낸드 병목현상이 거의 해소된 가운데, 인공지능(AI)용 고부가품 비중 확대로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 14:10",
+   "url": "https://zdnet.co.kr/view/?no=20261229101708"
+  },
+  {
+   "id": "5379c54d8cf2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서전기전 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900370"
+  },
+  {
+   "id": "d5cc22ca6001",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)노머스 - 주요사항보고서(자기주식취득신탁계약해지결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000305"
+  },
+  {
+   "id": "5320f0439ae3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한신공영 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 14:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800349"
+  },
+  {
    "id": "0a134287fded",
    "cat": "공시",
    "tags": [
@@ -35,6 +309,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 14:01",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900351"
+  },
+  {
+   "id": "712e55c7e2e7",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"중국산 생수까지 밀려오는데\"…삼다수가 1529억 쏟아붓는 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 14:00",
+   "url": "https://www.hankyung.com/article/202612298091i"
   },
   {
    "id": "24c300749395",
@@ -89,6 +373,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 13:56",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900327"
+  },
+  {
+   "id": "f1fce8bf4b80",
+   "cat": "사회",
+   "tags": [],
+   "title": "경찰, 'AI 부정행위' 세무사 수석 여자친구 압수수색",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 13:55",
+   "url": "https://www.hankyung.com/article/202612298323i"
   },
   {
    "id": "d2da8a951ad3",
@@ -149,6 +443,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000284"
   },
   {
+   "id": "66ad69518156",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"너희가 좋다\" 대구 청년 고백에…전북대생 \"우덜도 징하게 좋다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 13:51",
+   "url": "https://www.hankyung.com/article/2026122983217"
+  },
+  {
    "id": "e765b9b09a85",
    "cat": "IT",
    "tags": [
@@ -185,6 +489,38 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800298"
   },
   {
+   "id": "ba74d0c6d8eb",
+   "cat": "사회",
+   "tags": [],
+   "title": "8년 만에 다시 '본부'로 돌아간 서울시…조직개편의 속사정 [관가 포커스]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 13:47",
+   "url": "https://www.hankyung.com/article/202612298337i"
+  },
+  {
+   "id": "27c69c2571b3",
+   "cat": "경제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "자금세탁방지 제재 100건 한눈에… FIU, 10개 업권 사례집 발간",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 13:43",
+   "url": "https://www.hankyung.com/article/202612298322i"
+  },
+  {
+   "id": "3d877d8320a9",
+   "cat": "사회",
+   "tags": [],
+   "title": "오뚜기, 콜센터 운영사 서버 해킹 피해…전화번호 등 1621건 유출",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 13:43",
+   "url": "https://www.hankyung.com/article/202612298306g"
+  },
+  {
    "id": "111d27c01e15",
    "cat": "공시",
    "tags": [
@@ -207,6 +543,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 13:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000258"
+  },
+  {
+   "id": "89ad886bcb79",
+   "cat": "증권",
+   "tags": [],
+   "title": "금융권 해킹의심 정보 실시간 공유…30일부터 시범 운영",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 13:40",
+   "url": "https://www.hankyung.com/article/2026122983116"
   },
   {
    "id": "4b7393ce916d",
@@ -303,6 +649,26 @@
    "src": "DART 공시",
    "date": "2026-12-29 13:28",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900283"
+  },
+  {
+   "id": "03d9cdbbfb63",
+   "cat": "사회",
+   "tags": [],
+   "title": "산불 막은 '자연인 히어로' 김민, 출연료 1000만원 털어 기부",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 13:27",
+   "url": "https://www.hankyung.com/article/202612298274H"
+  },
+  {
+   "id": "c23c368dea2b",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"알투스, 신한카드 디지털자산 컨설팅 완료\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 13:27",
+   "url": "https://www.hankyung.com/article/2026122982906"
   },
   {
    "id": "4c1b65a4f2e9",
@@ -1785,6 +2151,16 @@
    "src": "전자신문",
    "date": "2026-12-29 09:56",
    "url": "https://www.etnews.com/20261229000156"
+  },
+  {
+   "id": "7cea9e5c05c1",
+   "cat": "일반",
+   "tags": [],
+   "title": "국산 분광기로 외계행성 대기 정밀 분석…15년 학계 논쟁 풀었다",
+   "desc": "국산 적외선 고분산 분광기가 15년간 이어진 외계행성 대기 조성 논쟁에 종지부를 찍었다. 초고온 목성형 외계행성의 대기 조성을 정밀하게 분석해 행성 탄생과 진화 과정은 물론 극한 환경에서의 대기 순환 원리를 규명할…",
+   "src": "전자신문",
+   "date": "2026-12-29 09:56",
+   "url": "https://www.etnews.com/20261229000157"
   },
   {
    "id": "871c628d699d",
