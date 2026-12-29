@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-29 12:45",
+ "updated": "2026-12-29 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "f9b01032e47d",
+   "cat": "업무",
+   "tags": [],
+   "title": "현우산업, 보스턴다이내믹스 공급망 진입",
+   "desc": "[지디넷코리아]인쇄회로기판(PCB) 업체 현우산업이 현대차그룹 로봇 계열사 보스턴다이내믹스 공급망에 진입했다. 현우산업은 새해 로봇 PCB 매출 발생을 기대하고 있다.29일 업계에 따르면 현우산업은 최근 자사 홈페이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 12:43",
+   "url": "https://zdnet.co.kr/view/?no=20261229121255"
+  },
   {
    "id": "4007c3a7e536",
    "cat": "업무",
@@ -35,6 +45,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 12:16",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZU2ZNVUx4bENOcjU3RlNmY1N5OGJUc2NFU0M5VlNGVW8yRTFqaTZyeFBESTJYejZwZzVhOVJzbzdCd0tIbWNVY1FPcDd2bXFOeGNnTTdTelZJVlA1dm9QYtIBeEFVX3lxTE9DLTR0WFF3NzJhYTBGa1IwVllSaWtVZnFpNFBKU0ZIMHRob2YyTVUyNEpQOEMzakZGVG83NVFLTFFTQV95ak5SSEpJR0VxMnNIWlRfLXA5TXZ4aUZudGZiaWZpOHNRZHpzSUxNZnJGU1d2UXhwbU9Faw?oc=5"
+  },
+  {
+   "id": "3886a07492fb",
+   "cat": "국제",
+   "tags": [],
+   "title": "소비세 8%→1% 파격 인하에도…카레값은 더 오른다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 12:16",
+   "url": "https://www.hankyung.com/article/202612298203i"
   },
   {
    "id": "4a5b49798eb4",
@@ -2664,6 +2684,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 08:00",
    "url": "https://zdnet.co.kr/view/?no=20261228180359"
+  },
+  {
+   "id": "2d5fd94a439c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "한국타이어, 관세 돌파구 찾았지만…3053억 풋옵션 코앞 - IB토마토",
+   "desc": "한국타이어, 관세 돌파구 찾았지만…3053억 풋옵션 코앞 IB토마토",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 08:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GVkFaSURMZnppeWoxRGlLeFg5Qmp3ZTNKOXVnS3RqVzFHV0hVejVvdDQ5alg3S1Rad0Iyd0w1YTZsRVZYaHBVTUI3YjlyT1dkdG5lQmtDWUxZNFdFZzJMVXZtcHFnelpuYmc?oc=5"
   },
   {
    "id": "3ab0e28887c2",
@@ -43276,38 +43308,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 09:32",
    "url": "https://www.hankyung.com/article/202612237037i"
-  },
-  {
-   "id": "5ce8005f054b",
-   "cat": "IT",
-   "tags": [],
-   "title": "CJ, 이웃사랑 성금 20억원 기탁…12년간 240억원",
-   "desc": "[지디넷코리아]CJ는 사회복지공동모금회가 진행하는 ‘희망 2027 나눔캠페인’에 이웃돕기 성금 20억원을 전달했다고 23일 밝혔다.CJ는 2015년부터 매년 20억원씩 기부했다. 올해까지 12년간 누적 기부액은 24…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 09:31",
-   "url": "https://zdnet.co.kr/view/?no=20261223093134"
-  },
-  {
-   "id": "658bf9534a18",
-   "cat": "국제",
-   "tags": [],
-   "title": "트럼프, 이스라엘 신임 총리와 첫 정상회담…이란 등 중동 현안 논의",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 09:31",
-   "url": "https://www.hankyung.com/article/2026122366867"
-  },
-  {
-   "id": "b26cd99cad18",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "월가 하락, 미국 칩 수출 규제에 기술주 압박 - IDNFinancials",
-   "desc": "월가 하락, 미국 칩 수출 규제에 기술주 압박 IDNFinancials",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 09:30",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPcnZMTTFSQzZiQ2FVNERuMjlmRUVPSzZJcWpWYUFzTkVRTnZUTGZXSGliZ1QwakpvV1ZWcUVLS0phM2c3TnhrR3pNaUxXRXIxOHVmLTB5cEc3VkZCZFFYOVphZXk4LThMbnU2U084dFN0ZklNcFJTenFUamJwbmhFSnJFUXNpTWhsUWxQN2dJN2JfYkRtbmhrVzRJenNQVzhpeVBUcUI3RjlHcDRKbU94SlBUYmtONE5SQm13VEkwNFU5cVp1dnRDY2xMZ0Z4X0F4OXg0TXNMVXRXRjYtVHhzcXdlLVdGSXJDZ29jZmJTSDBPbGlXMGJncU5oME9fZXY1TW9SZlEzc3dqay1fU3RhZjdGOUFpTG54OG5RWGxQQkhJZzhPd0VkYkNWYzk?oc=5"
   }
  ]
 }
