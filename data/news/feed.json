@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-30 07:00",
+ "updated": "2026-12-30 07:30",
  "count": 4000,
  "items": [
+  {
+   "id": "84febc6f7330",
+   "cat": "증권",
+   "tags": [],
+   "title": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 07:15",
+   "url": "https://www.hankyung.com/article/2026123097136"
+  },
+  {
+   "id": "2373535c6624",
+   "cat": "사회",
+   "tags": [],
+   "title": "의대 대신 '이 길' 택했다…과학 영재 고3의 '깜짝 선택'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 07:00",
+   "url": "https://www.hankyung.com/article/2026122992131"
+  },
+  {
+   "id": "148f31ff7d96",
+   "cat": "사회",
+   "tags": [],
+   "title": "2027년, 우리는 무엇을 AI에게 넘기는가 [태평양의 미래금융]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 07:00",
+   "url": "https://www.hankyung.com/article/202612286362i"
+  },
+  {
+   "id": "74eb097bc696",
+   "cat": "증권",
+   "tags": [],
+   "title": "美투자 집중도 50년만 최고치…“관건은 AI 수익성”〔모건스탠리 분석〕",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 07:00",
+   "url": "https://www.hankyung.com/article/202612252200i"
+  },
   {
    "id": "f81736711c61",
    "cat": "업무",
@@ -13,6 +53,50 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 06:44",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ybnZJZGJ3b0NwMVAwbmRjd2dlNEtWcmlvNnpjVjhyMXNJX2tyR3NONTZtMXlJUjI0NDl5MzVCMGlQeVhWcjNPckJxTTN5QkRrYWtVNg?oc=5"
+  },
+  {
+   "id": "da9d5f26d6d4",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국 내년 관세 조정: 936개 상품 감세, 항암제·인공수정체 포함 - www.cn-insight.kr",
+   "desc": "중국 내년 관세 조정: 936개 상품 감세, 항암제·인공수정체 포함 www.cn-insight.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 06:40",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GdFJ4MzhpdFRSVkM3RkJuTUhxanRNTnB5YndWUWNzblV3RHhzVmg4NXg3bENHN0pneWNzRnJhWjFnTVlfZUxPS1pXZjZza0laZ01qOVJhRVN0cWlSNHRTdmNxRmNreXdUQUE?oc=5"
+  },
+  {
+   "id": "18512b7ea406",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "고래 싸움에 신난 개미들…주가 74% 폭등에 \"흐뭇한 연말\" [종목+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 06:30",
+   "url": "https://www.hankyung.com/article/2026122988216"
+  },
+  {
+   "id": "89e93615e1fa",
+   "cat": "증권",
+   "tags": [],
+   "title": "'주식 사자니 겁나고 현금 놀리자니 아깝고'…4조 몰린 곳 [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 06:30",
+   "url": "https://www.hankyung.com/article/2026122980286"
+  },
+  {
+   "id": "43a03bc6e848",
+   "cat": "증권",
+   "tags": [],
+   "title": "S&P500 '데드크로스' 발생…美 국채 10년물 연 5.06%로 상승[월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 06:24",
+   "url": "https://www.hankyung.com/article/202612309667i"
   },
   {
    "id": "9b5e47e5c42c",
@@ -43171,90 +43255,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 17:42",
    "url": "https://www.hankyung.com/article/2026122388041"
-  },
-  {
-   "id": "953dd4abdac7",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"5만원인데 수수료 15만원\"…'성심당' 열풍에 대만도 놀랐다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 17:42",
-   "url": "https://www.hankyung.com/article/2026122387407"
-  },
-  {
-   "id": "09df2ec3b42b",
-   "cat": "증권",
-   "tags": [],
-   "title": "코스피 22% 오를 때, 19% 떨어진 코스닥",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 17:40",
-   "url": "https://www.hankyung.com/article/2026122388331"
-  },
-  {
-   "id": "8cdc4405ed2e",
-   "cat": "증권",
-   "tags": [],
-   "title": "서울 아파트값 상승률 10% 육박",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 17:40",
-   "url": "https://www.hankyung.com/article/2026122388341"
-  },
-  {
-   "id": "ae5750120d14",
-   "cat": "연예",
-   "tags": [],
-   "title": "어반자카파, 연말 콘서트 '매진'…조현아 \"마음 다해 노래할 것\"",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-23 17:39",
-   "url": "https://www.hankyung.com/article/202612238771H"
-  },
-  {
-   "id": "ef39a8efbce7",
-   "cat": "업무",
-   "tags": [
-    "신소재"
-   ],
-   "title": "[단독] 삼성 파운드리, '1.4나노 원팀' 꾸렸다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 17:39",
-   "url": "https://www.hankyung.com/article/2026122387591"
-  },
-  {
-   "id": "384d5f024033",
-   "cat": "업무",
-   "tags": [],
-   "title": "바이브컴퍼니, 과기부 AX실증밸리 '모두의 AI' 플랫폼 주관기관 선정",
-   "desc": "AI 기업 바이브컴퍼니가 '2026년도 AX실증밸리조성(R&D) 사업'의 'AI 기반 직접 참여형 민주주의, 모두의 AI 플랫폼' 과제에서 주관기관으로 선정됐다고 23일 밝혔다.해당 사업은 과학기술정보통신부와 전남광…",
-   "src": "디일렉",
-   "date": "2026-12-23 17:38",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67336"
-  },
-  {
-   "id": "072641151832",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)원일티엔아이 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 17:38",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900810"
-  },
-  {
-   "id": "88df817af2bd",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"내년 물량 벌써 동나\"…뜨거운 웨이퍼 확보전",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 17:38",
-   "url": "https://www.hankyung.com/article/2026122387621"
   }
  ]
 }
