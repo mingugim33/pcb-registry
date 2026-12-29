@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-29 09:30",
+ "updated": "2026-12-29 09:45",
  "count": 4000,
  "items": [
+  {
+   "id": "8ec35e983344",
+   "cat": "연예",
+   "tags": [],
+   "title": "김윤석이 돌아온다…20년 만의 TV 드라마 복귀작 보니",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-29 09:37",
+   "url": "https://www.hankyung.com/article/202612297654H"
+  },
+  {
+   "id": "116fdc868ec7",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세 - 매일경제 마켓",
+   "desc": "美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 09:35",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZXNxTHdNd0JNMzBYQTBQVnVsYWFkdTI4QjBwSzZjbk5iQ2V1UzdqNjhCcEp3dmI2UEd5TzVHSWZ2YVdoakVyQVl4bXlPRGdDNmc?oc=5"
+  },
+  {
+   "id": "ae2500c469fe",
+   "cat": "연예",
+   "tags": [],
+   "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-29 09:33",
+   "url": "https://www.hankyung.com/article/202612297476H"
+  },
+  {
+   "id": "3b76902ad95c",
+   "cat": "업무",
+   "tags": [],
+   "title": "윤여정, 지드래곤과 한솥밥…갤럭시코퍼레이션行",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-29 09:30",
+   "url": "https://www.hankyung.com/article/202612297602H"
+  },
   {
    "id": "2d6eec0e727f",
    "cat": "IT",
@@ -11,6 +55,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 09:29",
    "url": "https://zdnet.co.kr/view/?no=20261229091038"
+  },
+  {
+   "id": "8a55970b8a37",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아 서버 2300억원어치 넘겼나…싱가포르, 메가스피드 첫 기소",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 09:27",
+   "url": "https://www.hankyung.com/article/202612297574i"
   },
   {
    "id": "bc0cfb466383",
@@ -23,6 +77,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 09:26",
    "url": "https://zdnet.co.kr/view/?no=20261229091304"
+  },
+  {
+   "id": "352a4b649407",
+   "cat": "일반",
+   "tags": [],
+   "title": "美 쿠바 공습에 뉴욕 증시 하락…코스피, 0.82% 상승 5181.18 개장",
+   "desc": "미국의 쿠바 공습으로 뉴욕 증시가 소폭 하락한 가운데 코스피는 전장 대비 0.82% 상승한 5181.18에 개장했다. 29일 한국거래소에 따르면 코스피는 전장 대비 0.82% 오른 5181.18에 개장한 뒤 오전 9…",
+   "src": "전자신문",
+   "date": "2026-12-29 09:24",
+   "url": "https://www.etnews.com/20261229000090"
   },
   {
    "id": "b970e5e197ae",
@@ -47,6 +111,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 09:18",
    "url": "https://zdnet.co.kr/view/?no=20261224174647"
+  },
+  {
+   "id": "0f7c3c97af50",
+   "cat": "경제",
+   "tags": [],
+   "title": "새해 첫 일출을 스파에서?…파라다이스 호텔 부산, 특별 이벤트",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 09:18",
+   "url": "https://www.hankyung.com/article/202612297469g"
   },
   {
    "id": "581e407f0de8",
@@ -120,6 +194,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 09:11",
    "url": "https://zdnet.co.kr/view/?no=20261229091115"
+  },
+  {
+   "id": "c84e7b70bebc",
+   "cat": "경제",
+   "tags": [],
+   "title": "회원 가입은 그렇게 쉽더니…쇼핑몰 '꼼수'에 칼 빼들었다 [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 09:11",
+   "url": "https://www.hankyung.com/article/202612297233g"
   },
   {
    "id": "95536384256b",
@@ -230,6 +314,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228111154"
   },
   {
+   "id": "f6cdb9a73ed8",
+   "cat": "경제",
+   "tags": [],
+   "title": "5000원짜리가 이 정도였어?…160만개 팔린 다이소 '대박템' [2026 트렌드워치 ①]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 09:00",
+   "url": "https://www.hankyung.com/article/202612274373i"
+  },
+  {
    "id": "0abe12a98552",
    "cat": "IT",
    "tags": [],
@@ -296,6 +390,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 08:53",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNzJPVlo5Z2xHZ0RHUkFhSlNmcjl5Zm9kNlJPSlgyR1c3X3hCUlRHOWE5Zms4TzNjejJidUVBcXcyZ0pOMTFjOFdNZWxCT1NrYm5zUHdB?oc=5"
+  },
+  {
+   "id": "9b365e7daccf",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"50만원 넘는 화장품도\"…같은 샤넬이라도 구성이 다르다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 08:53",
+   "url": "https://www.hankyung.com/article/202612297341g"
   },
   {
    "id": "58490d4b25c2",
@@ -43326,114 +43430,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 06:00",
    "url": "https://zdnet.co.kr/view/?no=20261222170108"
-  },
-  {
-   "id": "3ea65cd60e9a",
-   "cat": "일반",
-   "tags": [],
-   "title": "3년간 미궁에 빠진 실종사건… 美 대학생들이 과제하다 시신 찾아냈다",
-   "desc": "미국에서 대학생들이 수업에 참여했다가 3년간 해결되지 않은 미제 실종사건을 풀어내 화제다. 학생들은 휴대전화 기지국 접속 기록과 지형도를 분석하고 실종자의 성격과 생활 습관까지 파악해 수색 범위를 좁혔고, 결국 유해…",
-   "src": "전자신문",
-   "date": "2026-12-23 06:00",
-   "url": "https://www.etnews.com/20261222000412"
-  },
-  {
-   "id": "7200d0cbb52b",
-   "cat": "일반",
-   "tags": [],
-   "title": "경기 도중 바닥에 엎드린 축구선수들… 벌떼 난입에 포복으로 대피",
-   "desc": "아프리카 베냉에서 열린 축구 경기 도중 벌떼가 경기장에 난입해 선수들이 그라운드에 엎드리는 등 한바탕 소동이 벌어졌다. 21일(현지시간) AFP통신에 따르면 소동은 최근 베냉 북부 사발루의 옴니스포츠 경기장에서 열린…",
-   "src": "전자신문",
-   "date": "2026-12-23 06:00",
-   "url": "https://www.etnews.com/20261222000316"
-  },
-  {
-   "id": "a83f9264a210",
-   "cat": "증권",
-   "tags": [],
-   "title": "얼굴 한 번 실렸을 뿐인데 주가가…개미들 소름 돋게 한 '저주'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 06:00",
-   "url": "https://www.hankyung.com/article/2026122261211"
-  },
-  {
-   "id": "d504bd545e60",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"2년 만에 해냈다\"…부산서 키운 연어, 동네 슈퍼에 풀린다 [프라이스&]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 06:00",
-   "url": "https://www.hankyung.com/article/202612213726i"
-  },
-  {
-   "id": "f87125bdba68",
-   "cat": "경제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "\"1300만원짜리 반지 사려다 포기\"…주가 급락에 달라진 연말",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 06:00",
-   "url": "https://www.hankyung.com/article/202612225533i"
-  },
-  {
-   "id": "8271af7de4ed",
-   "cat": "경제",
-   "tags": [],
-   "title": "종이 쓰더니…'친환경' 외치던 컬리, 다시 비닐 꺼낸 까닭 [트렌드+]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 06:00",
-   "url": "https://www.hankyung.com/article/202612225721g"
-  },
-  {
-   "id": "5188f8b6d09a",
-   "cat": "사회",
-   "tags": [],
-   "title": "전자발찌 차고도 멈추지 않았다…법정에 선 스토킹 男의 최후 [판결문 속의 세상]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 06:00",
-   "url": "https://www.hankyung.com/article/202612201135i"
-  },
-  {
-   "id": "2e53986b81e9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美, 2조원대 멕시코산 트레일러 관세 확정…현대드멕시코 2.53% - 한국신용신문",
-   "desc": "美, 2조원대 멕시코산 트레일러 관세 확정…현대드멕시코 2.53% 한국신용신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 05:53",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrT2FISVFWNlBQNmU5ZnFIOVVUOW12TTJENTZYaFNTTlEzdXRpdXBNOHVpZlFnWFNraG5RVjlrWHg5TzRjZXA0dGdCUUZBYlM4aUxVdXdoUUVDcGhBNV84a3B6MzlsaTRTYTk4?oc=5"
-  },
-  {
-   "id": "f8cb6996e441",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 반도체 수출 통제 강화…정부·업계 대응 논의 - 연합뉴스TV",
-   "desc": "미국 반도체 수출 통제 강화…정부·업계 대응 논의 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 05:32",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFUFB4djE4YkFReGo0dHR4THY4UTZkcHhrd05hbWdUczFjaDhNbWJ6VlN6Yk5ZVlExNmVyNm1NWUNOdmVDQ0gtallnb2dyZUlzR2dFMWdwR3c4UnRoYWpERV8wc3NyRmM?oc=5"
-  },
-  {
-   "id": "70cd155a04fb",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 반도체 수출 통제 강화…정부·업계 대응 논의 - 연합뉴스 한민족센터",
-   "desc": "미국 반도체 수출 통제 강화…정부·업계 대응 논의 연합뉴스 한민족센터",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 05:32",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02d3RxcEcwM2ZRdVI2V1RTSlNUOFNXempONkJNZk1rd2R2bnlXQW5vdTFSSEVoTnlPcUxQcWVReHZZMEN3b1B3M0V1LVhUMUVUTmhwUWwxOGotSmlncXJoQkR1NDRQOFdLZ3R1OFUxbkowRmk2?oc=5"
   }
  ]
 }
