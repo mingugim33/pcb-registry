@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 19256,
+ "count": 19260,
  "items": [
+  {
+   "id": "17fe8b58726e",
+   "cat": "IT",
+   "tags": [],
+   "title": "한싹, 고립·은둔 청년 자립 지원 공로 강동구청장 표창",
+   "desc": "[지디넷코리아]정보보안 전문 기업 한싹(대표 이주도)은 지역 고립·은둔 청년의 회복과 자립을 지원한 공로로 강동구청장 표창을 받았다고 28일 밝혔다. 표창 수여식은 지난 22일 서울 강동구청 5층 대강당에서 열렸다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 22:52",
+   "url": "https://zdnet.co.kr/view/?no=20261229225222"
+  },
   {
    "id": "1ab9f6233af3",
    "cat": "업무",
@@ -43,6 +53,16 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67589"
   },
   {
+   "id": "846dad66bcad",
+   "cat": "IT",
+   "tags": [],
+   "title": "공공 개인정보보호 전담인력 올 402명 확충...총 832명",
+   "desc": "[지디넷코리아]올해 중앙행정기관, 공공기관, 지방자치단체, 시·도교육청에서 개인정보보호 전담 인력이 402명(증원 251명, 재배치151명) 늘었다. 기존보다 1.93배 증가했다.그동안 개인정보위는 국민의 개인정보를…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 22:37",
+   "url": "https://zdnet.co.kr/view/?no=20261229223723"
+  },
+  {
    "id": "3d7b29bafbc7",
    "cat": "일반",
    "tags": [],
@@ -53,6 +73,16 @@
    "url": "https://www.etnews.com/20261229000369"
   },
   {
+   "id": "ff2a195feaa1",
+   "cat": "증권",
+   "tags": [],
+   "title": "“내년엔 AI로 돈 버는 기업 사라”…월가가 꼽은 유망주 10곳[월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 22:29",
+   "url": "https://www.hankyung.com/article/202612299526i"
+  },
+  {
    "id": "1c3c016d9c4a",
    "cat": "IT",
    "tags": [],
@@ -61,6 +91,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 22:22",
    "url": "https://zdnet.co.kr/view/?no=20261229222205"
+  },
+  {
+   "id": "0ebc3329ea9e",
+   "cat": "업무",
+   "tags": [],
+   "title": "Noctiluca raises up to $4.8 million to build its own OLED device lab in Poland",
+   "desc": "Poland-based OLED material developer Noctiluca has signed an investment agreement for a new funding round of up to $4.8…",
+   "src": "OLED-Info",
+   "date": "2026-12-29 22:20",
+   "url": "https://www.oled-info.com/noctiluca-raise-48-million-build-its-own-oled-device-lab-poland"
   },
   {
    "id": "d58d428f483c",
