@@ -1,7 +1,32 @@
 {
  "month": "2026-12",
- "count": 18479,
+ "count": 18487,
  "items": [
+  {
+   "id": "95536384256b",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "삼성D, 에브리사이트와 올레도스 AR 글라스 개발",
+   "desc": "삼성디스플레이가 증강현실(AR) 글라스 전문기업 에브리사이트와 차세대 디스플레이 솔루션을 개발한다. 삼성디스플레이는 에브리사이트와 AR 글라스용 디스플레이 공동 개발과 마케팅을 위한 양해각서(MOU)를 체결했다고 2…",
+   "src": "디일렉",
+   "date": "2026-12-29 09:10",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67498"
+  },
+  {
+   "id": "77831c22caf9",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "신생·주목"
+   ],
+   "title": "삼성전자, 스타트업 15곳과 CES 간다",
+   "desc": "삼성전자가 국내 스타트업과 공동 검증한 기술을 CES에서 공개한다. 인공지능(AI)을 활용한 신소재 개발부터 로봇, 디지털 헬스케어까지 기술 협력 범위를 넓히고 스타트업의 해외 시장 진출을 지원한다.삼성전자는 내년…",
+   "src": "디일렉",
+   "date": "2026-12-29 09:10",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67500"
+  },
   {
    "id": "0abe12a98552",
    "cat": "IT",
@@ -73,6 +98,16 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4U1FOUGpQZUFjNXFQSlREX0xGdTBpY1Rqb3VvSFpXOG1mamNCVUUtVUNnYnYyekdxRWhvblplYTRWZGNlVC1FVTQ5eGNVaGttX2NhNA?oc=5"
   },
   {
+   "id": "2f1b98f24028",
+   "cat": "증권",
+   "tags": [],
+   "title": "초고수들, 삼성전자 사고 LG전자 팔아…코스피 상승·하락 동시 베팅",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 08:49",
+   "url": "https://www.hankyung.com/article/202612297366i"
+  },
+  {
    "id": "1a05e90e4dfa",
    "cat": "국제",
    "tags": [],
@@ -103,6 +138,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-29 08:43",
    "url": "https://www.hankyung.com/article/202612297364i"
+  },
+  {
+   "id": "cb89d8ecd3a4",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"SOOP, 구조적 성장 한계 직면…보수적 접근 필요\"-한국",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 08:43",
+   "url": "https://www.hankyung.com/article/2026122974106"
   },
   {
    "id": "1e7b86b7d622",
@@ -212,6 +257,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261228150919"
   },
   {
+   "id": "35347a29b4a7",
+   "cat": "증권",
+   "tags": [],
+   "title": "쿠바 사태, 하루로 끝?…후반 회복세, 메모리만 소외된 이유 [김현석의 월스트리트나우]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 08:28",
+   "url": "https://www.hankyung.com/article/202612297152i"
+  },
+  {
    "id": "f9e0394db9c8",
    "cat": "국제",
    "tags": [],
@@ -240,6 +295,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 08:26",
    "url": "https://www.hankyung.com/article/202612297343i"
+  },
+  {
+   "id": "3679762ae4ce",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성전자 올해 반토막 났는데…\"지금이 매수 타이밍\" 외쳤다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 08:26",
+   "url": "https://www.hankyung.com/article/202612286242i"
   },
   {
    "id": "db4284093967",
@@ -284,6 +349,16 @@
    "url": "https://www.hankyung.com/article/202612297328H"
   },
   {
+   "id": "c63521cf7053",
+   "cat": "일반",
+   "tags": [],
+   "title": "앤트로픽, '키보드 조작 횟수' 등 PC 개인정보 수집 논란",
+   "desc": "앤트로픽이 인공지능(AI) 서비스 '클로드' 이용자의 컴퓨터에서 기기 정보뿐만 아니라 키보드·마우스 조작 횟수 등 이용 정보까지 수집했다는 의혹이 제기됐다. 28일(현지시간) AI 개발자와 보안 분석가들은 사회관계망…",
+   "src": "전자신문",
+   "date": "2026-12-29 08:22",
+   "url": "https://www.etnews.com/20261229000055"
+  },
+  {
    "id": "82d3294c865b",
    "cat": "업무",
    "tags": [
@@ -306,6 +381,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 08:19",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TW5zNGhlYUVhS3gwbkJfX0pRQTU1UUJKcm9udGlyX0NwVGRDbmdvMEU5RW0wcHpDVnRmc0RSZGdsY0dUZVhrRmJORG5wNjMwVjNYQUFTZ2I?oc=5"
+  },
+  {
+   "id": "7a831ecd9b79",
+   "cat": "증권",
+   "tags": [],
+   "title": "방어주 넘어 성장주로…삼양식품·누보 'K푸드' 모멘텀 기대",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 08:18",
+   "url": "https://www.hankyung.com/article/2026122972476"
   },
   {
    "id": "fa5a5a47cacf",
