@@ -1,7 +1,126 @@
 {
  "month": "2026-12",
- "count": 18487,
+ "count": 18514,
  "items": [
+  {
+   "id": "2d6eec0e727f",
+   "cat": "IT",
+   "tags": [],
+   "title": "리눅스 기술문서 관리자, 경제적 어려움에 유지보수 무기한 중단",
+   "desc": "[지디넷코리아]리눅스 기술문서와 사용자 계정 관리 도구 유지보수를 책임져 온 개발자가 경제적 어려움으로 활동을 무기한 중단한다.2년 전 재정난을 호소한 뒤 기업 후원으로 활동을 재개했지만 후원금 동결과 후원사 이탈로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:29",
+   "url": "https://zdnet.co.kr/view/?no=20261229091038"
+  },
+  {
+   "id": "bc0cfb466383",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "샌드위치에 QWER 포토카드…이마트24, 팬덤 고객 잡는다",
+   "desc": "[지디넷코리아]이마트24가 샌드위치에 걸밴드 QWER의 포토카드를 넣고 팬덤 고객 공략에 나선다. 상품 개편 이후 이어진 매출 성장세를 협업 신제품과 구매 혜택으로 뒷받침한다는 전략이다.이마트24는 오는 30일부터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:26",
+   "url": "https://zdnet.co.kr/view/?no=20261229091304"
+  },
+  {
+   "id": "b970e5e197ae",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "[특징주] 美 반도체 수출통제에…장 초반 희토류주 강세 - Chosunbiz",
+   "desc": "[특징주] 美 반도체 수출통제에…장 초반 희토류주 강세 Chosunbiz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 09:20",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXFFVkh4aGtONWdCTTh6bHdWUGlHN200bG1rT2pvMl9Gek51RlhPaHB4c3kwSm10U0lTZ1pELVJXYTJZbVBKQzRBdENLdEVoTS0zSjVGQ1VaeWwxSU5zUHNVRG9XbHkxLUI5Zkdtd082YmotR1RURloyRlhuelVKWVBvZjl4cEpy0gGcAUFVX3lxTE1IZU1xcnBZdkNEalhRQTZEeTc1MjVLaG9aZ3JaVUFPNDdFNmwxS3hnRmtnaTJ6emJVenRvMGZpX2ZRV2s3NXRzazRIYUhSZFFkU2xqX3l1LVlzM2d2TzA5bFhMOXpwNkdWWVNWZWl2UWJNYlBFaEkzaXJVY3hubFl4ckRYT2dyVndPd2JwYk9oVHZKdkxuNGZVODdmaA?oc=5"
+  },
+  {
+   "id": "b5541ab34cc9",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"사이버 펜데믹 막아라\"…AI 공격 맞설 AI 방어 뜬다",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬AI가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:18",
+   "url": "https://zdnet.co.kr/view/?no=20261224174647"
+  },
+  {
+   "id": "581e407f0de8",
+   "cat": "업무",
+   "tags": [],
+   "title": "테슬라, '비상 정차' 특허...\"자율주행 칩 고장 대비\"",
+   "desc": "[지디넷코리아]테슬라가 자율주행 반도체에 고장이 발생해도 차량을 안전하게 정차시킬 수 있는 기술을 개발하고 있다. 반도체 작동 상태에 따라 차량 제어권을 전환하고 자율주행 연산이 중단되면 별도 안전장치가 차량을 제어…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:16",
+   "url": "https://zdnet.co.kr/view/?no=20261229085018"
+  },
+  {
+   "id": "bdc1eb582d02",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "중국, 美 반도체 수출규제 강화에 반격 나설까?…희토류株 동반상승 - 머니투데이",
+   "desc": "중국, 美 반도체 수출규제 강화에 반격 나설까?…희토류株 동반상승 머니투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 09:14",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wb1MzbXJEdnRpM2h2NFhIOUtJVWdSY2ZEYkVlbTFXWWZoeU1VM1lqSm9NSENqYjlQNmdNVnl2Y01IY1MzWlRsMDB1UkptNTJhdG9jc2ZCcEw0bDNfUVlnX2dycDVudXc40gFuQVVfeXFMT1hEMTJmblE5SWJmS2ZrbFFRWXhYZ3JOWXdwSFU4ZTZrZXdFU3dYR3ZzZ1haV1ZDNXFpaElmTTg1NUhOR2FiNjEtSTItZGFka2dzUzA4U1ByOHFnZGM1RGhTaC03UllqeGNRdzZoU3c?oc=5"
+  },
+  {
+   "id": "3c45a1038885",
+   "cat": "IT",
+   "tags": [],
+   "title": "국가R&D본산 대덕-실증 및 제조기반 부울경…\"교류 스타트\"",
+   "desc": "[지디넷코리아]정부출연연구기관이 모여 있는 국가 R&D의 산실, 대덕특구와 국가 제조업의 메가 클러스터로 불리는 부울경(부산·울산·경남)을 연결하기 위한 민간 차원의 전략적 시도가 처음 이루어졌다. 지난 28일 연구…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:13",
+   "url": "https://zdnet.co.kr/view/?no=20261229091308"
+  },
+  {
+   "id": "6c7ac9c8fe53",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성D·LGD, 새해 전방시장 전망에 '실적 먹구름'",
+   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:12",
+   "url": "https://zdnet.co.kr/view/?no=20261222012435"
+  },
+  {
+   "id": "d16b54a7753d",
+   "cat": "IT",
+   "tags": [],
+   "title": "100만개 팔린 CU ‘치트키’ 라면…튀김우동·멸치칼국수 추가",
+   "desc": "[지디넷코리아]CU가 누적 판매량 100만개를 넘긴 자체 라면 시리즈 ‘치트키’에 신제품 2종을 추가한다. 내년 1월에는 카드 할인과 증정 행사를 함께 적용해 겨울철 라면 수요를 공략한다.29일 BGF리테일이 운영하…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:12",
+   "url": "https://zdnet.co.kr/view/?no=20261229085924"
+  },
+  {
+   "id": "23c0b215a900",
+   "cat": "IT",
+   "tags": [],
+   "title": "엠넷플러스 신규 가입 1위 미국, 콘서트 생중계 조회수 8배로",
+   "desc": "[지디넷코리아]CJ ENM의 글로벌 K팝 콘텐츠 플랫폼 엠넷플러스에서 올해 신규 가입자가 가장 많은 국가는 미국으로 나타났다. 기존 한국과 중국, 일본에 집중됐던 신규 가입자 유입이 북미와 유럽으로 확대됐다.엠넷플러…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:11",
+   "url": "https://zdnet.co.kr/view/?no=20261229091150"
+  },
+  {
+   "id": "662b83fc96b2",
+   "cat": "IT",
+   "tags": [],
+   "title": "볼보, ES90 스탠다드 서스펜션 출시…실구매가 7673만원부터",
+   "desc": "[지디넷코리아]볼보자동차코리아가 플래그십 전기차 ES90의 서스펜션 사양을 변경해 가격 경쟁력을 높였다. 창립 100주년 기념 할인과 전기차 구매보조금을 적용하면 7천만원대에 구매할 수 있다.볼보자동차코리아는 ES9…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:11",
+   "url": "https://zdnet.co.kr/view/?no=20261229091115"
+  },
   {
    "id": "95536384256b",
    "cat": "업무",
@@ -28,6 +147,89 @@
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67500"
   },
   {
+   "id": "c6cd49f33163",
+   "cat": "IT",
+   "tags": [],
+   "title": "후지필름BI, 복합기 세계 최초 'UL 그린가드 골드' 인증 획득",
+   "desc": "[지디넷코리아]실내 공기질 개선부터 에너지 효율 향상까지… 국제 친환경 인증 잇따라 받아 A3 컬러 복합기 '아페오스 C7072 시리즈', 실내 공기질 안전성 평가 최고 등급 인정받아 국제 환경 인증 '그린 프로덕트…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:10",
+   "url": "https://zdnet.co.kr/view/?no=20261229091002"
+  },
+  {
+   "id": "471cffc03870",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체는 AI 핵심연료…'하루 5% 등락 33일' 수치로 입증",
+   "desc": "[지디넷코리아]전 세계 인공지능(AI) 혁명의 핵심 연료인 반도체가 2026년 세계 경제를 지배한 키워드인 것으로 나타났다. 야후 파이낸스는 29일(현지시간) 반도체 주식이 2026년 한 해 동안 투자자들에게 극심한…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:08",
+   "url": "https://zdnet.co.kr/view/?no=20261229080757"
+  },
+  {
+   "id": "fe6690ce9dc0",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"환영합니다\"만 50번…中 무인양품, 과잉 친절에 역풍",
+   "desc": "[지디넷코리아]일본 생활용품 브랜드 무인양품이 중국에서 과도한 친절로 고객들의 반발을 사고 있다. 매장을 방문한 고객에게 반복적으로 인사하거나 필요 이상의 상품 추천을 하는 것이 오히려 쇼핑을 방해한다는 지적이다.…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:08",
+   "url": "https://zdnet.co.kr/view/?no=20261229085806"
+  },
+  {
+   "id": "62e2735f8e18",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[특징주]LS에코에너지, 美 수출통제법 발효 수순에 9.67% 상승…비중국 사마륨 1월 시양산 부각 - 남도일보",
+   "desc": "[특징주]LS에코에너지, 美 수출통제법 발효 수순에 9.67% 상승…비중국 사마륨 1월 시양산 부각 남도일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 09:07",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lanBCVTRLVXhjSDdFRlRYb1FHQkgxM0czczdaUm1reHY0SGVSMTFqV0tFY2R5RkEta1RwUDJSMHRjRlFNckNnZ3lBeTFabGNsWWd4c21nbklhVzhuSVNYUlRtanhDREZNaVVIb9IBcEFVX3lxTFBLdkJnTmVhMW9yOHBOU0ZYenpxOTI4RVdwcGREc2U2TkVMZTdJTzM3ZEthOFdXeldTd1ktMEI2MWhjcWU5eFJycjFFcWlQT1o4X3RScWpDX1FHc193VDFsVE9UeS1Vc194a3dybDdXNW8?oc=5"
+  },
+  {
+   "id": "7bfa3c10e06d",
+   "cat": "업무",
+   "tags": [],
+   "title": "국민성장펀드 첫해 34조 7000억…AI 반도체·데이터센터 지원",
+   "desc": "[지디넷코리아]국민성장펀드가 해외에 본사를 둔 국내 창업기업에 처음으로 투자한다. 첫 투자 대상은 서울대 연구실에서 출발해 미국으로 본사를 옮긴 AI 반도체 기업 망고부스트다.충남 천안에는 약 1조원을 투입해 AI…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:05",
+   "url": "https://zdnet.co.kr/view/?no=20261229090515"
+  },
+  {
+   "id": "36f2168e9468",
+   "cat": "IT",
+   "tags": [],
+   "title": "앱클론 CAR-T 치료제, 임상 2상서 완전관해율 67%",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 09:04",
+   "url": "https://www.hankyung.com/article/202612297495i"
+  },
+  {
+   "id": "d5bb5fae2d55",
+   "cat": "IT",
+   "tags": [],
+   "title": "라온시큐리티 사명 핵스피언으로 변경...인스피언과 시너지 확대",
+   "desc": "[지디넷코리아]AI 기반 엔터프라이즈 IT 솔루션 전문기업 인스피언은 지난 11월 인수를 결정한 모의해킹 및 보안컨설팅 전문기업 라온시큐리티가 ‘핵스피언 주식회사(HAXPIEN)’으로 사명을 변경하고, 오펜시브 시큐…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:00",
+   "url": "https://zdnet.co.kr/view/?no=20261229090056"
+  },
+  {
+   "id": "8bcc0e74c00d",
+   "cat": "IT",
+   "tags": [],
+   "title": "파업 풀고 협상 재개했지만…효성중공업 임단협 연내 타결 불투명",
+   "desc": "[지디넷코리아]효성중공업이 올해 임금 및 단체협약(임단협) 교섭에서 사업부문별 보상금을 기존 제시안보다 300만원씩 올렸으나 부문 간 보상 격차는 그대로 유지한 것으로 확인됐다. 노동조합은 기존 경영성과급에 이어 임…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:00",
+   "url": "https://zdnet.co.kr/view/?no=20261228111154"
+  },
+  {
    "id": "0abe12a98552",
    "cat": "IT",
    "tags": [],
@@ -48,6 +250,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 08:56",
    "url": "https://zdnet.co.kr/view/?no=20261229085033"
+  },
+  {
+   "id": "561b64d88c8b",
+   "cat": "IT",
+   "tags": [],
+   "title": "지아이이노베이션, 유한양행에 알레르기 신약 5035억 기술수출",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 08:55",
+   "url": "https://www.hankyung.com/article/202612297457i"
   },
   {
    "id": "5634102ec701",
@@ -84,6 +296,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 08:53",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNzJPVlo5Z2xHZ0RHUkFhSlNmcjl5Zm9kNlJPSlgyR1c3X3hCUlRHOWE5Zms4TzNjejJidUVBcXcyZ0pOMTFjOFdNZWxCT1NrYm5zUHdB?oc=5"
+  },
+  {
+   "id": "58490d4b25c2",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성바이오 노사, 1년 만에 임단협 잠정합의…30일까지 찬반투표",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 08:52",
+   "url": "https://www.hankyung.com/article/202612297441i"
   },
   {
    "id": "c610a0c750f1",
@@ -128,6 +350,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 08:45",
    "url": "https://zdnet.co.kr/view/?no=20261229084504"
+  },
+  {
+   "id": "eb2f4ae550e7",
+   "cat": "IT",
+   "tags": [],
+   "title": "[이나경 변리사의 전지적 특허 시점]연구용 오가노이드 배지, 약물평가 서비스에도 쓸 수 있을까",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 08:45",
+   "url": "https://www.hankyung.com/article/202611309452i"
+  },
+  {
+   "id": "e7827436a8a9",
+   "cat": "IT",
+   "tags": [],
+   "title": "[한상춘의 세계경제 읽기]빅 스텝 인상까지 거론되는 12월 연준 회의… 한국의 美 국채 매입 검토가 바람직한 이유",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 08:44",
+   "url": "https://www.hankyung.com/article/202611309404i"
   },
   {
    "id": "4eeff9225904",
@@ -359,6 +601,19 @@
    "url": "https://www.etnews.com/20261229000055"
   },
   {
+   "id": "90e5d036b062",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "中, 수소부품 관세 낮추고 LCD 유리기판 우대 폐지…한국 기업 득실은 - 대한데일리",
+   "desc": "中, 수소부품 관세 낮추고 LCD 유리기판 우대 폐지…한국 기업 득실은 대한데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 08:22",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QdnM1Y3RUNkNlSURrY2hKQlNBN0M3a1dyZzZGMzhWN21KWjI1NUp5VVdnWmdJVC1FSGthN1hwdG94WGZTd1hxMXpvLVRMR2FlblFwUnlBTF9mUE45LXVzTWRLYTQwVDhMV0lr?oc=5"
+  },
+  {
    "id": "82d3294c865b",
    "cat": "업무",
    "tags": [
@@ -391,6 +646,28 @@
    "src": "한국경제 증권",
    "date": "2026-12-29 08:18",
    "url": "https://www.hankyung.com/article/2026122972476"
+  },
+  {
+   "id": "a80e62947c7d",
+   "cat": "업무",
+   "tags": [],
+   "title": "[굿모닝! 글로벌 뉴욕증시] 쿠바 공습에 흔들린 증시…반도체 반등에 나스닥 낙폭 축소 - 뉴스퀘스트",
+   "desc": "[굿모닝! 글로벌 뉴욕증시] 쿠바 공습에 흔들린 증시…반도체 반등에 나스닥 낙폭 축소 뉴스퀘스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 08:17",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBReDg4c3BibFdod1o5YU11aGVmVTdLdml5MDBRMWU5ODllY212TGlUb0s5SXRXam9GbjE0c1d1TE50SnViYzVLb0wzdlVBOGFoUlVHRHE5eDRwQmFxendqVWstaW5CdDhIeGx4cHFPOA?oc=5"
+  },
+  {
+   "id": "2d04d0ab793f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[박정식의 국내 주식시황] 美 첨단 AI 반도체 수출통제 법안 발표 소식에도 저가 매수세 유입으로 견조한 흐름 예상 - 뉴스퀘스트",
+   "desc": "[박정식의 국내 주식시황] 美 첨단 AI 반도체 수출통제 법안 발표 소식에도 저가 매수세 유입으로 견조한 흐름 예상 뉴스퀘스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 08:17",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FVFg5WlJQZWZVZHEtTWI3M1pOemhOS3Rib2hEOGtXT0g1OUVFcmpyZXVDSUZFVS16NTRWTkRIYlNhak01REdOdnhJeEMyLTFKZGZlUHJhZC1CSG1feUMtdDNCRFpReXlfZlFUYVkxcw?oc=5"
   },
   {
    "id": "fa5a5a47cacf",
@@ -1378,6 +1655,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-28 22:46",
    "url": "https://www.hankyung.com/article/2026122869707"
+  },
+  {
+   "id": "ba2596cb5fb9",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 로봇 수출통제 29일 시행…韓 ‘피지컬 AI’ 기술자립 시험대 - 중소기업투데이",
+   "desc": "中 로봇 수출통제 29일 시행…韓 ‘피지컬 AI’ 기술자립 시험대 중소기업투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 22:46",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11VHQ2LVd4MzZiOTVYM3I0SW90N0pNZ0pBZkJDbktSVmV3MUpiZXpoeXMyTVdTV2gzUW1aMlNVM2VYcmdWSm9wbHJhb0IwQ25WR3NsQmFkUlM5MWJ0a3dQVHFkQnlseS1p0gFsQVVfeXFMTTl6OGRodWFVQkhkTGloYkg1aEhSMmZsWV9pYmRDZWxINDB4ZWpnWEtpOEdqY242SzFZWkhMNjRJY3EzVzZVYkhRUk0zSGx3QTdJOFgzVXZtWDRMN2Z2SzN6NXBjLVByakVYV2R4?oc=5"
   },
   {
    "id": "6a2aafcc3e80",
