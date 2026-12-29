@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-29 21:01",
+ "updated": "2026-12-29 21:15",
  "count": 4000,
  "items": [
+  {
+   "id": "ba950c7d4ec3",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "엔비디아, 프리마켓 약세…반도체 수출규제 불확실성 주목 - 제민일보",
+   "desc": "엔비디아, 프리마켓 약세…반도체 수출규제 불확실성 주목 제민일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 21:01",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iRkNpczY0V3d3Ylh0NHZVY29sZEtIZm5yLXNWQWVKNXRyX3RXM0xwYXJic2pVbWNSdXpVTno1bHluZDR0MVdhcXBRZ2U2UTlHY1VQcmxkMXhZemM1TGdxUmw5OUgyZw?oc=5"
+  },
+  {
+   "id": "669cf2db1858",
+   "cat": "사회",
+   "tags": [],
+   "title": "'술 좀 그만 마셔'…생일파티서 아내 살해한 60대 '구속'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 20:43",
+   "url": "https://www.hankyung.com/article/2026122994737"
+  },
   {
    "id": "09ea09dafe99",
    "cat": "국제",
@@ -25,10 +48,20 @@
    "url": "https://zdnet.co.kr/view/?no=20261229203013"
   },
   {
+   "id": "7486e9cd78d6",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"일시적 분노일 뿐\"…13초 경적 울리고 욕한 보복운전자 무죄 판결",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 20:22",
+   "url": "https://www.hankyung.com/article/2026122994547"
+  },
+  {
    "id": "8cf070a9a498",
    "cat": "IT",
    "tags": [],
-   "title": "미국선 '합의금 35억'?…개인정보 줄줄이 털려도 회사에 소송 어려운 이유 [이슈+]",
+   "title": "합의금 '35억' 줬다고?…'개인정보 유출 소송' 어려운 이유 [이슈+]",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-29 20:00",
@@ -43261,40 +43294,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 16:55",
    "url": "https://zdnet.co.kr/view/?no=20261223165033"
-  },
-  {
-   "id": "b256cce577a9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한화솔루션 - 주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:55",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000695"
-  },
-  {
-   "id": "125a1bd81f38",
-   "cat": "일반",
-   "tags": [],
-   "title": "'눈 감고' 스케이트보드 탄 로봇…점프 묘기까지 성공",
-   "desc": "앞을 보지 않고도 스케이트보드를 타고 점프 묘기까지 선보이는 휴머노이드 로봇이 등장했습니다. 독일 인공지능연구센터와 다름슈타트공대 연구진은 휴머노이드 로봇에 스케이트보드를 타는 기술을 적용했습니다. 이 로봇은 카메라…",
-   "src": "전자신문",
-   "date": "2026-12-23 16:55",
-   "url": "https://www.etnews.com/20261222000418"
-  },
-  {
-   "id": "490521e55410",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아 서버, 수출통제 피해 '고장 난 폐기물 위장 중국 밀수' - 생생비즈플러스",
-   "desc": "엔비디아 서버, 수출통제 피해 '고장 난 폐기물 위장 중국 밀수' 생생비즈플러스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 16:55",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQmFWX2FJYXA1b3M0eEszX0hLX3hHNmpFbFV4cnZPV3VYRjZMbHpidjVXSU5Dd0tsMTZDc1FmRnpHZzgteFRPZTh0djh3OXo2NUNFSngzV1M4Nk5odzd5V1o4REZRYUVNR3dkVw?oc=5"
   }
  ]
 }
