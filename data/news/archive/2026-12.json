@@ -1,7 +1,53 @@
 {
  "month": "2026-12",
- "count": 18808,
+ "count": 18823,
  "items": [
+  {
+   "id": "4c46ef8c6d53",
+   "cat": "업무",
+   "tags": [],
+   "title": "브이파이브 게임즈, ‘드로이얀M’ 내년 1월 7일 출시",
+   "desc": "브이파이브 게임즈가 모바일 다중접속역할수행게임(MMORPG) ‘드로이얀M’을 다음달 7일 출시한다고 29일 밝혔다.드로이얀M은 엠게임이 2002년 4월 서비스를 시작한 PC 온라인게임 ‘드로이얀 온라인’의 지식재산권…",
+   "src": "디일렉",
+   "date": "2026-12-29 15:14",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67519"
+  },
+  {
+   "id": "8c741f7dc8b0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)미래엔에듀파트너 - 증권발행결과(자율공시) (제3자배정 유상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 15:08",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229600476"
+  },
+  {
+   "id": "d37daf92b5bf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한전산업 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 15:03",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800459"
+  },
+  {
+   "id": "379a65194f66",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "[딥테크 스케일업, KST가 뛴다] 케미폴리오, 버려진 캐슈넛 껍데기의 재발견…글로벌 재생연료 시장 공략",
+   "desc": "캐슈넛 가공 과정에서 버려지던 껍데기가 화석연료를 대체할 새로운 에너지원으로 주목받고 있다. 국내 스타트업이 껍데기에서 추출한 오일(CNSL)을 활용한 재생연료 생산 기술을 독자 개발하고 상업화를 앞두고 있다. 저부…",
+   "src": "전자신문",
+   "date": "2026-12-29 15:00",
+   "url": "https://www.etnews.com/20261228000387"
+  },
   {
    "id": "27dfa1748c94",
    "cat": "IT",
@@ -49,6 +95,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900452"
   },
   {
+   "id": "32e9f1a05866",
+   "cat": "경제",
+   "tags": [],
+   "title": "연봉 5000만원이면 얼마나 아끼나…정부의 '유리지갑' 보호책",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 14:52",
+   "url": "https://www.hankyung.com/article/2026122985467"
+  },
+  {
    "id": "50b68d3e495c",
    "cat": "공시",
    "tags": [
@@ -85,6 +141,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900420"
   },
   {
+   "id": "4b4b49d62912",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"月 기름값 1만원 들었는데\"…'오토바이 천국'의 놀라운 변신",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 14:46",
+   "url": "https://www.hankyung.com/article/202612297967i"
+  },
+  {
+   "id": "385b2d57cc35",
+   "cat": "일반",
+   "tags": [],
+   "title": "與 “AI 해킹에 정부 대응 안일…NSC급 사이버보안 컨트롤타워 구축해야”",
+   "desc": "인공지능(AI) 해킹 피해가 금융·제조 등 전 산업으로 확산하는 가운데 정부의 사이버보안 대응이 여전히 사후 조치에 머물고 있다는 질타가 국회에서 쏟아졌다. 부처별로 분산된 사이버보안 기능을 총괄할 국가안전보장회의(…",
+   "src": "전자신문",
+   "date": "2026-12-29 14:45",
+   "url": "https://www.etnews.com/20261229000351"
+  },
+  {
    "id": "ecff5a0ebd77",
    "cat": "공시",
    "tags": [
@@ -97,6 +173,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900446"
   },
   {
+   "id": "17066951b227",
+   "cat": "일반",
+   "tags": [],
+   "title": "[단독] 팔도, 위탁 콜센터 침해로 고객 225명 개인정보 유출 대상에",
+   "desc": "팔도가 고객 상담을 위탁한 업체에서 개인정보 유출 사고가 발생해 팔도 고객 225명이 유출 대상에 포함된 것으로 파악됐다. 팔도는 29일 피해 고객들에게 개별적으로 안내 문자를 보내고 관련 내용을 공지할 예정이다.…",
+   "src": "전자신문",
+   "date": "2026-12-29 14:44",
+   "url": "https://www.etnews.com/20261229000350"
+  },
+  {
    "id": "a0047ec65cdd",
    "cat": "공시",
    "tags": [
@@ -107,6 +193,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 14:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800442"
+  },
+  {
+   "id": "b52ce32831a7",
+   "cat": "경제",
+   "tags": [],
+   "title": "실업급여 곳간에 '빨간불'…직장인도 사장님도 부담 늘어난다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 14:42",
+   "url": "https://www.hankyung.com/article/2026122985177"
   },
   {
    "id": "e439b357a408",
@@ -211,6 +307,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800403"
   },
   {
+   "id": "774cace37cf5",
+   "cat": "일반",
+   "tags": [],
+   "title": "李, 월급쟁이 '유리지갑' 지킨다…연봉 5000만원 年 19만원 감세",
+   "desc": "청와대와 정부가 직장인들의 세 부담을 줄이기 위해 내년부터 소득세 과세표준 구간을 최대 7% 상향하고 식대 비과세 한도도 월 20만원에서 25만원으로 늘린다. 물가 상승에 따른 이른바 '스텔스 증세'를 완화하고 직장…",
+   "src": "전자신문",
+   "date": "2026-12-29 14:36",
+   "url": "https://www.etnews.com/20261229000345"
+  },
+  {
    "id": "b6c1df006751",
    "cat": "IT",
    "tags": [],
@@ -229,6 +335,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 14:33",
    "url": "https://zdnet.co.kr/view/?no=20261229143325"
+  },
+  {
+   "id": "2406c62ce4f2",
+   "cat": "경제",
+   "tags": [],
+   "title": "美 세탁·건조기 20만 대 조사했더니…LG전자, 신뢰성 평가 4개 부문 1위",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 14:33",
+   "url": "https://www.hankyung.com/article/202612298496i"
   },
   {
    "id": "67001b94f46b",
@@ -307,6 +423,30 @@
    "src": "DART 공시",
    "date": "2026-12-29 14:27",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800399"
+  },
+  {
+   "id": "1f774d0635a7",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'로봇 입고 계단 오른다고?'…삼성이 키운 스타트업 일냈다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 14:27",
+   "url": "https://www.hankyung.com/article/202612298477i"
+  },
+  {
+   "id": "5a7dc9f86da9",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "Samsung Display partners with Everysight to bring its direct-emission OLED microdisplays to AR glasses",
+   "desc": "Samsung Display announced that it has signed an MOU with Everysight, a developer of AR glasses and optics, to jointly de…",
+   "src": "OLED-Info",
+   "date": "2026-12-29 14:24",
+   "url": "https://www.oled-info.com/samsung-display-partners-everysight-bring-its-direct-emission-oled"
   },
   {
    "id": "c505fc909692",
@@ -421,6 +561,26 @@
    "src": "DART 공시",
    "date": "2026-12-29 14:16",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800377"
+  },
+  {
+   "id": "43d08bffc9d1",
+   "cat": "일반",
+   "tags": [],
+   "title": "국내 스마트폰 10대 중 9대는 AI폰…글로벌 평균 두 배",
+   "desc": "올해 3분기 국내에서 판매된 스마트폰 10대 중 9대가 생성형 인공지능(AI) 기능을 지원하는 것으로 나타났다. 글로벌 평균의 두 배를 웃도는 수치다. 29일 시장조사업체 카운터포인트리서치에 따르면 올해 3분기 국내…",
+   "src": "전자신문",
+   "date": "2026-12-29 14:16",
+   "url": "https://www.etnews.com/20261229000329"
+  },
+  {
+   "id": "0b117eff0e4e",
+   "cat": "경제",
+   "tags": [],
+   "title": "사조푸디스트, 전국 40개 매장 식재료·홍보 지원…'선한울림' 프로젝트 마무리",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 14:15",
+   "url": "https://www.hankyung.com/article/202612297405g"
   },
   {
    "id": "711db07dc31d",
