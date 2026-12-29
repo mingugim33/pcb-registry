@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-29 18:25",
+ "updated": "2026-12-29 18:30",
  "count": 4000,
  "items": [
+  {
+   "id": "d84c3492d8ec",
+   "cat": "IT",
+   "tags": [],
+   "title": "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행",
+   "desc": "[지디넷코리아]카카오는 29일부터 인공지능(AI) 에이전트 ‘하츠(Hearts)’의 비공개 베타 테스트(CBT)를 순차적으로 진행한다고 밝혔다.AI 에이전트 하츠는 카카오톡 서비스 위에 AI 레이어를 구축하고 카카오…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 18:28",
+   "url": "https://zdnet.co.kr/view/?no=20261229182654"
+  },
+  {
+   "id": "3c518051778a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "반도체 수출통제법, 트럼프 서명 거부…무서명 발효 수순 - 사이언스모니터",
+   "desc": "반도체 수출통제법, 트럼프 서명 거부…무서명 발효 수순 사이언스모니터",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 18:26",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPczRsVEJEcjZGclZXam90US1iSnNRUWJpeUsycTIwYlRNcE9kRFpZU250ZU1QOTVNNUxsMHkydEI3SXlfc1o4TGJGZG5qREhHMXVSMFVlV2J3R00wWU4tZXZkTVZiZkc2bnpWMGdoR01RT3F2TXVDME1TVk9kRDRDN1BKVlp2Qzd1c0E?oc=5"
+  },
   {
    "id": "c51cb78b39f5",
    "cat": "공시",
@@ -37,6 +59,16 @@
    "url": "https://www.hankyung.com/article/2026122992691"
   },
   {
+   "id": "bed0da2969bd",
+   "cat": "업무",
+   "tags": [],
+   "title": "'안전한 AI' 내세운 앤트로픽, 개인정보 수집 논란에 기능 삭제",
+   "desc": "[지디넷코리아]앤트로픽이 인공지능(AI) 서비스 '클로드'의 데스크톱 애플리케이션(앱)을 통해 이용자 기기 정보를 수집한 사실이 알려지면서 개인정보 침해 논란에 휩싸였다.회사는 계정 부정 이용을 방지하기 위한 테스트…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 18:21",
+   "url": "https://zdnet.co.kr/view/?no=20261229151835"
+  },
+  {
    "id": "26e685eecd13",
    "cat": "업무",
    "tags": [],
@@ -67,6 +99,16 @@
    "url": "https://www.hankyung.com/article/2026122992721"
   },
   {
+   "id": "61c6f0b76003",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI에 묻기 전 내 생각부터…수행평가 땐 활용범위 구분",
+   "desc": "[지디넷코리아]학교 수업에서 생성형 인공지능(AI)을 활용할 때 학생이 자신의 생각을 먼저 기록하도록 하고 수행평가에서는 학생이 직접 해야 할 과제를 AI가 대신하지 않도록 활용 범위를 구분하는 지침이 마련됐다.과학…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 18:20",
+   "url": "https://zdnet.co.kr/view/?no=20261229182020"
+  },
+  {
    "id": "934e8c6d2556",
    "cat": "국제",
    "tags": [],
@@ -87,6 +129,26 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDVnduQVlQSGM1aTNUOTNLcTlUWTFvMGVLRl96T3FYZVF3blZQYUxXREViZG50RVFnZld6aDZpNTFxcUhvZkMzeTZ1Um9DQ1dEd1pab255VDRFOVlLeTNqNkpUOVgybFBy?oc=5"
   },
   {
+   "id": "e3c169036889",
+   "cat": "IT",
+   "tags": [],
+   "title": "인터엠, 산업기술진흥유공 대통령표창 수상",
+   "desc": "[지디넷코리아]산업용 방송·음향 전문기업 인터엠(대표 조남용)이 10일 서울 용산구 피스앤파크컨벤션에서 열린 '2026 신기술실용화 촉진대회'에서 산업기술진흥유공 신기술실용화진흥 부문 대통령표창을 받았다.인터엠은 외…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 18:13",
+   "url": "https://zdnet.co.kr/view/?no=20261228190945"
+  },
+  {
+   "id": "4788ec64bd78",
+   "cat": "IT",
+   "tags": [],
+   "title": "휴네시온, 아이원넷 CDS에 PQC 적용…N2SF 시장 공략 박차",
+   "desc": "[지디넷코리아]정보보안 전문기업 휴네시온이 국가 망 보안체계(N2SF)의 핵심 솔루션인 'i-oneNet CDS'에 양자내성암호(PQC) 모듈을 적용해 제품군을 확대했다고 28일 밝혔다.AI와 양자컴퓨터의 발전으로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 18:13",
+   "url": "https://zdnet.co.kr/view/?no=20261229173418"
+  },
+  {
    "id": "218ef518657d",
    "cat": "공시",
    "tags": [
@@ -97,6 +159,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 18:11",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229801068"
+  },
+  {
+   "id": "2d3f46448a28",
+   "cat": "IT",
+   "tags": [],
+   "title": "중기부, 흩어진 기업 지원 한곳에…조직 대개편 확정",
+   "desc": "[지디넷코리아]중소벤처기업부가 부처 내 흩어진 기업 성장 지원 기능을 일원화할 '기업성장정책실'과 신성장 분야 혁신기업 육성을 전담할 '신성장기업정책관'을 신설하는 직제 일부개정령안을 확정했다. 중기부 출범 이후 9…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 18:11",
+   "url": "https://zdnet.co.kr/view/?no=20261229173103"
   },
   {
    "id": "a99a96139536",
@@ -3350,6 +3422,18 @@
    "src": "DART 공시",
    "date": "2026-12-29 15:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229600502"
+  },
+  {
+   "id": "387b95cb2493",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 '반도체 수출규제' 발효 앞둬…K-반도체 영향 미미할 듯 - 데일리한국",
+   "desc": "美 '반도체 수출규제' 발효 앞둬…K-반도체 영향 미미할 듯 데일리한국",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 15:21",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12R1U2RWpNXzB2LXJneHNKQktkSEV3bGFlaURQVk9vYk5HLWJWY3M2RFhTajNzQjd0UFliaFZtLUc5dU9QVUhuT2ZqT2pGQ3NYeHM5MmF6Yk9lV2p3MlhrYlBwWG50a3M0SkZXS1pvc9IBc0FVX3lxTE1ZM0RzRlYzOExZd25lakVJQWxON3pVWWVRQ3lOX2s5OVVUSFFydlpiY21OYklCaFNDdmVvV05WTG4wSGwzajJXbDJjcndyeDJkZGloQnRnQXRCd1Rzdkg5NEZ4bUE1TmRLLVdmRDF3bG04UWc?oc=5"
   },
   {
    "id": "b27d6b4e8ee6",
@@ -8387,6 +8471,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-29 01:36",
    "url": "https://www.hankyung.com/article/202612297048i"
+  },
+  {
+   "id": "a95a369ce574",
+   "cat": "국제",
+   "tags": [],
+   "title": "중국 수출금지 - 미주한국일보",
+   "desc": "중국 수출금지 미주한국일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 01:24",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XejBrVENqY2cxOXNqYjdPQVloUExGaTVZeFFaUzlmUm5DSW1CSTNGcnM2eEozUFptTVExSmttcnRuc09qZUtiYzBvMVdwLWd4bUI1Vy1R?oc=5"
   },
   {
    "id": "47c6934b5e4c",
@@ -43217,106 +43311,6 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:24",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800588"
-  },
-  {
-   "id": "7a63ac2b61f8",
-   "cat": "업무",
-   "tags": [],
-   "title": "포스코, 중소기업 공장에 AI 입힌다…1조원 금융지원도 마련",
-   "desc": "[지디넷코리아]포스코가 중소기업의 인공지능(AI) 도입 문턱을 낮추고 자금 조달을 도와 철강 공급망의 경쟁력 강화에 나선다.포스코는 올해 중소 제조기업의 생산 현장에 AI 기술을 접목하는 'AI 트랙'을 스마트공장…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 16:23",
-   "url": "https://zdnet.co.kr/view/?no=20261223162332"
-  },
-  {
-   "id": "9d2b7be93eab",
-   "cat": "증권",
-   "tags": [],
-   "title": "AI 해킹이 되살린 '아날로그 종목'…제록스 2배·코닥 43% 뛰었다",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 16:23",
-   "url": "https://www.hankyung.com/article/202612238421i"
-  },
-  {
-   "id": "dbbd865ef4ca",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)메타랩스 - [기재정정]주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:22",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000562"
-  },
-  {
-   "id": "db4c222cc8b6",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)한화에어로스페이스 - 주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:22",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000583"
-  },
-  {
-   "id": "949a25626185",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "韓美 통상 수장, 관세합의 이행 점검…美 301조 조사 대응 공조 - 페로타임즈",
-   "desc": "韓美 통상 수장, 관세합의 이행 점검…美 301조 조사 대응 공조 페로타임즈",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 16:22",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pWDBvbzZaSlRuck1MaGF4a0l3ODJnRmphRUU5bDc5eDFFbE1aN3lZZ21LQnR5aXdxTHVtMGxjM3JCNTQtWXNwSU5xVERBZjNrNXFmSzBlN2liWkV0QThmV3VodjdlOUdsdzM4Sw?oc=5"
-  },
-  {
-   "id": "012caad476d3",
-   "cat": "일반",
-   "tags": [],
-   "title": "피클, '기기 지문' 변조하며 플랫폼 우회 접속 논란…이용자 계정 잠금 우려",
-   "desc": "인공지능(AI) 에이전트 '피클'이 국내 플랫폼의 접근 제한을 피하기 위해 접속 기기를 식별하는 '기기 지문'까지 변조했다는 의혹이 제기됐다. 플랫폼은 정상 접속과 해킹 시도를 구분하기 어려워지고, 이용자는 AI에…",
-   "src": "전자신문",
-   "date": "2026-12-23 16:20",
-   "url": "https://www.etnews.com/20261223000391"
-  },
-  {
-   "id": "09c87afc2b74",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)두산에너빌리티 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:19",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800550"
-  },
-  {
-   "id": "bcbb52f34cc9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)남광토건 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:18",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800564"
-  },
-  {
-   "id": "69cf48135e58",
-   "cat": "증권",
-   "tags": [],
-   "title": "증권사 실적 전망, 20년 중 18년 틀렸다…개미가 믿어야 할 숫자는",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 16:17",
-   "url": "https://www.hankyung.com/article/202612238436i"
   }
  ]
 }
