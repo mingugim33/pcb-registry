@@ -1,7 +1,67 @@
 {
  "month": "2026-12",
- "count": 19244,
+ "count": 19251,
  "items": [
+  {
+   "id": "1c3c016d9c4a",
+   "cat": "IT",
+   "tags": [],
+   "title": "개보위 올 신설 '고래상' 왕중왕은 '법개정팀 6인'",
+   "desc": "[지디넷코리아]개인정보보호위원회(개인정보위)가 28일 ‘개인정보 고래상’ 왕중왕전을 개최했다. 올 한 해 개인정보 보호 정책 발전과 위원회 업무혁신에 기여한 직원을 대상으로 금고래상과 은고래상 수상자를 각각 선정했다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 22:22",
+   "url": "https://zdnet.co.kr/view/?no=20261229222205"
+  },
+  {
+   "id": "d58d428f483c",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"스트레스 때문에\" 먹이로 비둘기 유인 60대…날개·꽁지깃 잘랐다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 22:18",
+   "url": "https://www.hankyung.com/article/2026122995137"
+  },
+  {
+   "id": "b5f75b3346c9",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 효연, '순백의 드레스로 우아하게~' (MBC 방송연예대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-29 22:17",
+   "url": "https://www.hankyung.com/article/202612299512H"
+  },
+  {
+   "id": "900ce37d14a0",
+   "cat": "IT",
+   "tags": [],
+   "title": "센스톤, OT 보안 국제표준 인증 획득...\"국내 보안솔루션 최초\"",
+   "desc": "[지디넷코리아]OT보안 전문기업 센스톤(대표 유창훈)은 글로벌 인증기관 DNV로부터 산업제어시스템 보안 국제표준 'IEC 62443'의 제품 개발 프로세스(4-1)와 제품 보안(4-2) 인증을 국내 보안솔루션 기업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 22:10",
+   "url": "https://zdnet.co.kr/view/?no=20261229221027"
+  },
+  {
+   "id": "81c0a4ebe549",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 강승윤-박지원-이지혜-이윤석, '복면가왕' 사랑해 주세요 (MBC 방송연예대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-29 22:10",
+   "url": "https://www.hankyung.com/article/202612299511H"
+  },
+  {
+   "id": "010740a849c5",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 제로베이스원 김태래, '팬들 반하게 만드는 멋짐'",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-29 22:06",
+   "url": "https://www.hankyung.com/article/202612299499H"
+  },
   {
    "id": "6c3b02182ce0",
    "cat": "사회",
@@ -5469,6 +5529,19 @@
    "src": "한국경제 증권",
    "date": "2026-12-29 13:40",
    "url": "https://www.hankyung.com/article/2026122983116"
+  },
+  {
+   "id": "6edf83766fc7",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제 강화 우려에 장비주 약세…담보비율 하락에 따른 반대매매 대응은? - 서울경제",
+   "desc": "美 반도체 수출통제 강화 우려에 장비주 약세…담보비율 하락에 따른 반대매매 대응은? 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 13:40",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hVUxmNVByMjhWMVp4dW50c2lmWmRCNzNPY2c4RElWYXNaUFRNX1lmY3NXNmdRY2VqeC1PYkgyay1RTVhoQkdudVR4YkdoUWZMSUFz0gFTQVVfeXFMTWFVTGY1UHIyOFYxWnh1bnRzaWZaZEI3M09jZzhESVZhc1pQVE1fWWZjc1c2Z1FjZWp4LU9iSDJrLVFNWGhCR251VHhiR2hRZkxJQXM?oc=5"
   },
   {
    "id": "4b7393ce916d",
