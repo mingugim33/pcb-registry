@@ -1,7 +1,47 @@
 {
- "updated": "2026-12-29 21:15",
+ "updated": "2026-12-29 21:30",
  "count": 4000,
  "items": [
+  {
+   "id": "619982eb0abc",
+   "cat": "IT",
+   "tags": [],
+   "title": "올해 한국인이 많이 쓴 앱, 챗GPT가 10위…월평균 2,395만 명",
+   "desc": "[지디넷코리아]챗GPT가 올해 한국인이 가장 많이 사용한 앱 10위에 새로 들어왔다. 앱과 결제 데이터 분석 솔루션 와이즈앱 리테일은 12월 29일 2026년 한국인이 가장 많이, 오래, 자주 사용한 앱을 조사한 결…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 21:23",
+   "url": "https://zdnet.co.kr/view/?no=20261229212329"
+  },
+  {
+   "id": "11b99506a07c",
+   "cat": "IT",
+   "tags": [],
+   "title": "[카드뉴스] 네덜란드가 스마트안경을 못 팔게 했어요",
+   "desc": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 네덜란드에서 메타의 카메라 안경을 팔 수 없게 됐다는 소식, 들으셨나요? 지난 10월 소비자 단체가 소송을 냈고, 12월 26일 법원이 판매를 멈추라고 명령하면서 가…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 21:21",
+   "url": "https://zdnet.co.kr/view/?no=20261229094311"
+  },
+  {
+   "id": "88732364abe0",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"AI 반도체 병목 없애\"...'DFC' 담은 GPU·NPU 통합 칩 'GPNPU' 첫 시연",
+   "desc": "[지디넷코리아]하이퍼비주얼에이아이(HyperVisualAI, 대표 정삼윤) 등 국내 반도체 설계 3사는 국내 최초로 GPU와 NPU를 하나로 묶은 AI 반도체 설계 기술 'GPNPU'를 시험용 보드에 올려 시연하는데…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 21:10",
+   "url": "https://zdnet.co.kr/view/?no=20261229211049"
+  },
+  {
+   "id": "268974ced4dd",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"95세 카스트로 생포까지 검토\"…美 '쿠바 공습' 막전막후",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 21:06",
+   "url": "https://www.hankyung.com/article/202612299485i"
+  },
   {
    "id": "ba950c7d4ec3",
    "cat": "업무",
@@ -14,6 +54,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 21:01",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iRkNpczY0V3d3Ylh0NHZVY29sZEtIZm5yLXNWQWVKNXRyX3RXM0xwYXJic2pVbWNSdXpVTno1bHluZDR0MVdhcXBRZ2U2UTlHY1VQcmxkMXhZemM1TGdxUmw5OUgyZw?oc=5"
+  },
+  {
+   "id": "62f9f92be862",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"요즘 누가 '부어라 마셔라' 송년회 해요\"…연말 뜻밖에 '법카' 긁는 곳 [트렌드+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 21:00",
+   "url": "https://www.hankyung.com/article/202612298356g"
+  },
+  {
+   "id": "0f1d2f942cd7",
+   "cat": "업무",
+   "tags": [],
+   "title": "中반도체 더 막는다더니…美,中 D램1위 블랙리스트서 뺀 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 20:58",
+   "url": "https://www.hankyung.com/article/202612299456i"
   },
   {
    "id": "669cf2db1858",
@@ -4727,6 +4787,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 14:27",
    "url": "https://www.hankyung.com/article/202612298477i"
+  },
+  {
+   "id": "ab478f4c43e8",
+   "cat": "국제",
+   "tags": [],
+   "title": "中 공장 예외 길 열려…美 칩 규제, 삼성·SK에 독인가 약인가 - 소셜밸류",
+   "desc": "中 공장 예외 길 열려…美 칩 규제, 삼성·SK에 독인가 약인가 소셜밸류",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 14:26",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aSUNBWVEzU1ZwTk1LWG15LUg4cUVXb29sa000cWxtaGpaY2xRVEwyV3dCakJycVZjNnZFcG9vRkpGa21PYlJhV1JUelNWU2tDS0RxQlJjWHdSSzN2aVpTUWZ6OA?oc=5"
   },
   {
    "id": "5a7dc9f86da9",
@@ -43219,81 +43289,6 @@
    "src": "DART 공시",
    "date": "2026-12-23 16:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800738"
-  },
-  {
-   "id": "344aa8ac4f3c",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"크리스마스 애인 생긴다면…\" 솔로들이 그리는 데이트는?",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-23 16:58",
-   "url": "https://www.hankyung.com/article/202612238597g"
-  },
-  {
-   "id": "be4d8cbac7a8",
-   "cat": "경제",
-   "tags": [],
-   "title": "전력이 곧 국력…中, 30년 만에 전력시장 판 바꾼다 [차이나 워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 16:58",
-   "url": "https://www.hankyung.com/article/202612237783i"
-  },
-  {
-   "id": "288248699691",
-   "cat": "업무",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "중국, 미 반도체 수출통제법에 반발…희토류 반격 거론 - 매일경제 마켓",
-   "desc": "중국, 미 반도체 수출통제법에 반발…희토류 반격 거론 매일경제 마켓",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 16:58",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0akp0THdLNFAtM2RyeGd1bVhzVkJIWFlKeFlaUjFoRE81endZd0xINjZNaXMxV05LTEJKa29HXzJMYUZzT2oxdmwyZWkwWFE5bVE?oc=5"
-  },
-  {
-   "id": "0015aaabe9f6",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 중앙지법 판사들 \"초유의 대법원장 탄핵·직무정지 깊은 유감\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 16:57",
-   "url": "https://www.hankyung.com/article/2026122386127"
-  },
-  {
-   "id": "efa807d4360f",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)사람인 - [기재정정]타법인주식및출자증권취득결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:56",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223900725"
-  },
-  {
-   "id": "56240c8c5217",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"표를 얻을지는 모르지만\"…이창용, 공공기관 이전에 쓴소리",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 16:56",
-   "url": "https://www.hankyung.com/article/202612238569H"
-  },
-  {
-   "id": "1f01ebc1d383",
-   "cat": "IT",
-   "tags": [],
-   "title": "루드다이나믹스, 약국용 휴머노이드 '약매니저봇' 시연…2028년 판매",
-   "desc": "[지디넷코리아]루드다이나믹스가 내년 이족보행 휴머노이드 로봇의 완전자율보행 기술을 완성하고 2028년부터 약국에 제품을 판매한다.루드다이나믹스는 23일 인천 옵티마대학약국에서 '약매니저봇' 시연회를 열었다. 현장에서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 16:55",
-   "url": "https://zdnet.co.kr/view/?no=20261223165033"
   }
  ]
 }
