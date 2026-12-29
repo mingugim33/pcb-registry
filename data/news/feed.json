@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-29 13:15",
+ "updated": "2026-12-29 13:30",
  "count": 4000,
  "items": [
+  {
+   "id": "ecfdaddbe51e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에스오에스랩 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900283"
+  },
+  {
+   "id": "4c1b65a4f2e9",
+   "cat": "IT",
+   "tags": [],
+   "title": "엔백스, AI 한국어 교육 앱 '두말' 공개…중남미·아시아 시장 공략",
+   "desc": "[지디넷코리아]AI 에듀테크 기업 엔백스가 한국어 교육과 한국 문화 체험을 결합한 인공지능(AI) 기반 교육 앱 '두말(DO:MAL)'을 공개했다.멕시코를 비롯한 중남미와 아시아·태평양(APAC) 시장을 중심으로 해…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 13:25",
+   "url": "https://zdnet.co.kr/view/?no=20261229132522"
+  },
+  {
+   "id": "67a335f39c7a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피엔티 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900262"
+  },
+  {
+   "id": "c5ff3406d039",
+   "cat": "IT",
+   "tags": [],
+   "title": "문체부, 제3기 2030 청년자문단 모집…내년 1월 8일까지 접수",
+   "desc": "[지디넷코리아]문화체육관광부가 문화예술과 콘텐츠, 관광, 체육 정책에 청년세대의 의견을 반영하기 위한 '제3기 문체부 2030 청년자문단' 단원을 모집한다.문체부는 29일부터 내년 1월 8일까지 제3기 2030 청년…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 13:19",
+   "url": "https://zdnet.co.kr/view/?no=20261229131902"
+  },
+  {
+   "id": "1ceb2818913e",
+   "cat": "IT",
+   "tags": [],
+   "title": "‘마약제로 대한민국’을 위한 당신의 선택…문체부, 첫 인터렉티브 영화 공개",
+   "desc": "[지디넷코리아]관객의 선택에 따라 이야기와 결말이 달라지는 인터랙티브 영화가 정부의 마약 근절 캠페인에 활용된다. 기존 공익광고처럼 일방적으로 경고 메시지를 전달하는 대신 관객이 직접 마약의 유혹과 선택의 결과를 경…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 13:16",
+   "url": "https://zdnet.co.kr/view/?no=20261229131604"
+  },
+  {
+   "id": "348e17402eb8",
+   "cat": "IT",
+   "tags": [],
+   "title": "KAIST, 자율주행 AI로 엔비디아 국제대회 혁신상 수상",
+   "desc": "[지디넷코리아]금동석 KAIST 조천식모빌리티대학원 교수의 자동차 지능 및 전동화 연구실(AXE) 연구팀이 자율주행 AI 연구로 엔비디아 국제대회 혁신상을 수상했다.이들은 엔비디아 자율주행 연구그룹 등이 주최한 ‘알…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 13:13",
+   "url": "https://zdnet.co.kr/view/?no=20261229131353"
+  },
   {
    "id": "9162606af2b2",
    "cat": "업무",
@@ -21,6 +85,26 @@
    "src": "한국경제 증권",
    "date": "2026-12-29 13:08",
    "url": "https://www.hankyung.com/article/202612237937i"
+  },
+  {
+   "id": "d0cb3ee35e6b",
+   "cat": "IT",
+   "tags": [],
+   "title": "카카오, '테크 부트캠프' 5기 교육 시작…152명 참여",
+   "desc": "[지디넷코리아]카카오는 실무형 개발 인재 양성 교육 프로그램 '카카오테크 부트캠프' 5기 교육에 들어갔다고 29일 밝혔다.이번 기수에는 152명이 참여한다. 과정은 ▲풀스택 ▲인공지능(AI) 실무 개발 ▲클라우드 네…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 13:08",
+   "url": "https://zdnet.co.kr/view/?no=20261229103307"
+  },
+  {
+   "id": "b1108a28a0f4",
+   "cat": "IT",
+   "tags": [],
+   "title": "오뚜기도 콜센터 업체 해킹 피해…고객 개인정보 1621건 유출",
+   "desc": "[지디넷코리아]오뚜기와 오뚜기라면의 고객 개인정보 1621건이 외부 콜센터 솔루션 업체 서버 해킹으로 유출됐다. 동원F&B 고객 정보가 유출된 매트릭스클라우드에서 발생한 사고다.오뚜기는 지난 25일 오전 11시 36…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 13:08",
+   "url": "https://zdnet.co.kr/view/?no=20261229112605"
   },
   {
    "id": "76a4c22d0f95",
@@ -476,7 +560,7 @@
    "id": "63571b94f168",
    "cat": "IT",
    "tags": [],
-   "title": "\"뚜레주르 케이크는 시가\"…판매처별 지나친 가격 차 논란",
+   "title": "\"뚜레주르 케이크는 시가\"…판매처별 가격 편차 논란",
    "desc": "[지디넷코리아]CJ푸드빌이 운영하는 뚜레쥬르의 크리스마스 시즌 케이크가 판매처에 따라 최대 두 배까지 가격 차이를 보여 논란이 됐다. 최종 판매가 결정권은 각 가맹점이 쥐고 있지만, 어디에서 구매하느냐에 따라 가격…",
    "src": "ZDNet Korea",
    "date": "2026-12-29 11:17",
@@ -43212,100 +43296,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 09:37",
    "url": "https://zdnet.co.kr/view/?no=20261223093034"
-  },
-  {
-   "id": "42bf83025baf",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)카카오엔터테인먼트 - 타법인주식및출자증권처분결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 09:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000074"
-  },
-  {
-   "id": "ccb3433237f1",
-   "cat": "증권",
-   "tags": [],
-   "title": "최악으로 가는 美·中 갈등 … '공급망 전쟁'에 떠오르는 수혜주는",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 09:37",
-   "url": "https://www.hankyung.com/article/202612236969i"
-  },
-  {
-   "id": "2d94ef85527a",
-   "cat": "경제",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "[밤 사이 해외뉴스 영상] 내년 상장한다던 오픈AI, 실적이 발목 잡나…IPO 앞두고 '이중고'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 09:36",
-   "url": "https://www.hankyung.com/article/202612237059i"
-  },
-  {
-   "id": "cb5f22bc501d",
-   "cat": "일반",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "대전 오픈이노베이션 협업 본격화…기업 현장 과제·스타트업 기술 만났다",
-   "desc": "지역 창업기업이 보유한 혁신기술과 기업·공공기관의 현장 수요를 연결하는 오픈이노베이션의 장이 대전에서 열렸다. 대전창조경제혁신센터(대표 박대희)는 최근 대전스타트업파크 본부에서 '2026 드림벤처스타 대전특화형 오픈…",
-   "src": "전자신문",
-   "date": "2026-12-23 09:36",
-   "url": "https://www.etnews.com/20261223000097"
-  },
-  {
-   "id": "7443014b0ccc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제법 의회 통과…동맹국 장비 수출·유지보수까지 규제 - 대한데일리",
-   "desc": "美 반도체 수출통제법 의회 통과…동맹국 장비 수출·유지보수까지 규제 대한데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 09:35",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiV2VHOVgzOV8yX2xnejVJZ0RfVl8wYmtCSFROSGxZcnM1QkxIWmhzWDlpVVBVODNkMkh0Y01hRGgzQUIyelI0VzNwZXhyM21ERFhweHptNEpna3RRVm16RGU0LUZER3JOeUxZ?oc=5"
-  },
-  {
-   "id": "0ce604359632",
-   "cat": "IT",
-   "tags": [],
-   "title": "지투지바이오, 메타바이오메드 공개매수 미달 종료…“글로벌 파트너십 집중”",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-23 09:35",
-   "url": "https://www.hankyung.com/article/202612237085i"
-  },
-  {
-   "id": "2659e7f828aa",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)카카오엔터테인먼트 - 회사분할결정",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 09:34",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000066"
-  },
-  {
-   "id": "e3614d29dc0a",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "[특징주] 美, 대중국 반도체 수출통제 강화…유니온머티리얼 등 희토류株 급등 - Chosunbiz",
-   "desc": "[특징주] 美, 대중국 반도체 수출통제 강화…유니온머티리얼 등 희토류株 급등 Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 09:33",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGxWTUxwOXQtZlZwNFRzRzVsTkR2TTFxalR2b2Via0V1Ujd3RjhEUFg1T2JTb2pzVGR5RW5SWGZIVktNTTNqZWpNbWVUWVlSMXBPVTJlQTRRQjF5WDJiN0pzVkxMQkd0RG9TeVhLeXFjbGhuSG1GY0FVZkdaU3dQRDEyOTN1UXNS0gGcAUFVX3lxTE56cjFjR1hqaGNhNzFoams2Y2FUMlJGVjgzRDlEMXFLMFpJT0NUUGxMM3hPSVp5clU3a0FuQ0xpekZrUG0xWEVUM1lrOWZpaURJQmpLR3gzUkw0Ti02SjBxdUgtRXl1RWVkOGZKaG5jeDhnUDJCV01KZWtYQVJMMTdDZ0NMWldNR1pFdENsQVY2OWRlRUdDVHkyd2xrWQ?oc=5"
   }
  ]
 }
