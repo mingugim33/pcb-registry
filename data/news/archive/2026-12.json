@@ -1,7 +1,83 @@
 {
  "month": "2026-12",
- "count": 19325,
+ "count": 19340,
  "items": [
+  {
+   "id": "b242cb5e3f42",
+   "cat": "업무",
+   "tags": [],
+   "title": "카카오, AI비서 '하츠'에 AI 전화 기능 도입한다",
+   "desc": "카카오가 내년 상반기 인공지능(AI) 비서 '하츠'에 AI 전화 기능을 도입한다. 또 웹브라우저를 직접 조작해 이용자의 요청을 처리하는 기능도 추가할 계획이다. 29일 카카오 관계자는 \"내년 상반기 중 하츠에 브라우…",
+   "src": "디일렉",
+   "date": "2026-12-30 08:18",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67592"
+  },
+  {
+   "id": "6423062b4683",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출규제에도…中, 하룻밤 새 미국산 대두 70만t 쓸어담았다 - 한국경제",
+   "desc": "美 반도체 수출규제에도…中, 하룻밤 새 미국산 대두 70만t 쓸어담았다 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 08:17",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVMTQzTUNQbXRKVk1UdzhrT2pkOC1uNThyUEYwblZPNXlGbFVHVFo5VG1XcThVZTMycVhxYVJwdF9VQWo0SENkVVItVHE5QVRpa0ZvanZyUDB6Zw?oc=5"
+  },
+  {
+   "id": "d87f594aced1",
+   "cat": "국제",
+   "tags": [],
+   "title": "[밤 사이 해외 뉴스] 쿠바 공습에 英·캐나다도 등 돌렸다…고립되는 트럼프",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 07:59",
+   "url": "https://www.hankyung.com/article/202612309806i"
+  },
+  {
+   "id": "e055ba063c05",
+   "cat": "사회",
+   "tags": [],
+   "title": "한서희 \"필로폰 투약 후회…딸 변하는 모습 보는 母 슬펐다\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 07:59",
+   "url": "https://www.hankyung.com/article/2026123097717"
+  },
+  {
+   "id": "4f1e08867abe",
+   "cat": "국제",
+   "tags": [],
+   "title": "전지현·차태현 '엽기적인 그녀' 25년 만에 日재개봉",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 07:49",
+   "url": "https://www.hankyung.com/article/202612309795i"
+  },
+  {
+   "id": "7a6af7c90311",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)일성건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 07:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800014"
+  },
+  {
+   "id": "ae88d4eaa937",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美가 지원하려던 니켈 광산, 中에 넘어가나…라이프존메탈스 주가 급락",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 07:46",
+   "url": "https://www.hankyung.com/article/202612309778i"
+  },
   {
    "id": "0e03a67d8a15",
    "cat": "공시",
@@ -13,6 +89,26 @@
    "src": "DART 공시",
    "date": "2026-12-30 07:44",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800012"
+  },
+  {
+   "id": "82f2dc26291c",
+   "cat": "경제",
+   "tags": [],
+   "title": "테슬라 1277만원인데 평생 공짜…BYD의 파격 승부수 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 07:42",
+   "url": "https://www.hankyung.com/article/202612299533i"
+  },
+  {
+   "id": "569fd802de31",
+   "cat": "국제",
+   "tags": [],
+   "title": "일 잘하는 중국인인 줄 알았는데…알고 보니 북한 공작원? [도쿄나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 07:42",
+   "url": "https://www.hankyung.com/article/202612309775i"
   },
   {
    "id": "88af11110526",
@@ -39,6 +135,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800002"
   },
   {
+   "id": "ea316453bd0f",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"취임 선서하자마자 탄핵\"…쿠바 공습에 트럼프 '세 번째 탄핵론'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 07:38",
+   "url": "https://www.hankyung.com/article/202612309760H"
+  },
+  {
    "id": "aeb3f86d9a6e",
    "cat": "공시",
    "tags": [
@@ -49,6 +155,26 @@
    "src": "DART 공시",
    "date": "2026-12-30 07:37",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800003"
+  },
+  {
+   "id": "148a48efc831",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 손발 묶기 힘든 민주당…남은 승부수는 '전쟁 돈줄'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 07:37",
+   "url": "https://www.hankyung.com/article/202612309759i"
+  },
+  {
+   "id": "ef5ad5532b9d",
+   "cat": "국제",
+   "tags": [],
+   "title": "구글도 뚫렸다…'제미나이 4' 코드 유출에 FBI 수사 착수",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 07:24",
+   "url": "https://www.hankyung.com/article/2026123097197"
   },
   {
    "id": "84febc6f7330",
@@ -89,6 +215,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-30 07:00",
    "url": "https://www.hankyung.com/article/202612252200i"
+  },
+  {
+   "id": "6aeadbcb611c",
+   "cat": "경제",
+   "tags": [],
+   "title": "통신사에 이메일 한 통 보냈다가…70만원 받아낸 사연",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 07:00",
+   "url": "https://www.hankyung.com/article/202612299084i"
   },
   {
    "id": "f81736711c61",
@@ -311,6 +447,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 01:46",
    "url": "https://zdnet.co.kr/view/?no=20261230014656"
+  },
+  {
+   "id": "c7b4ff965258",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국·캐나다 무역 협상 타결 임박, 자동차 관세율 15%로 인하 전망 - 다나와 자동차",
+   "desc": "미국·캐나다 무역 협상 타결 임박, 자동차 관세율 15%로 인하 전망 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 01:39",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrYkNQcXpCeXJIWWFXOUUzT19WR3A4RnZhRWY3WngyWkp0VTluVVhYelJydkFaMTZiTkpCcDFMSy1VX3NCWlktZndJSUpnenFrM3pmcjNxcjdMRFZQNHM5YWw4NkxjZVlFUDhjWDVRaGZuU1k0Nzd2RFdUMA?oc=5"
   },
   {
    "id": "0e14c43dbed2",
@@ -3401,6 +3549,18 @@
    "src": "전자신문",
    "date": "2026-12-29 16:47",
    "url": "https://www.etnews.com/20261229000424"
+  },
+  {
+   "id": "2db6e5756726",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 수출통제 비판 직후 ‘블랙리스트’서 CXMT 삭제 - 서울경제",
+   "desc": "트럼프, 수출통제 비판 직후 ‘블랙리스트’서 CXMT 삭제 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 16:47",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vMXBycFZ5d2hGeklvTUQ1RVp3UmFSeVA2RHhtQjFOckxUYmN3Y2VVUTFPc29aMDlKS0w0LWlxVnZBNmdWZzBaWGV3dDRid3Y5a3fSAVNBVV95cUxPYVNaSzlkSFpoSTB6Wi1Ocm5saG5qeGh0aDQtdGlhZ09WOVNXeWJuTDA0NF90Q0prd3luSW9TNDA0Tk5pN3lTRDBFOVhOTUpqNUZVSQ?oc=5"
   },
   {
    "id": "75895f04536a",
