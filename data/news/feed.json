@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 01:30",
+ "updated": "2026-12-30 01:45",
  "count": 4000,
  "items": [
   {
@@ -8764,6 +8764,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-29 08:26",
    "url": "https://www.hankyung.com/article/202612286242i"
+  },
+  {
+   "id": "601397a8f0f9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 대중국 반도체 수출규제 부각…코스피 2%↓ - 대한경제",
+   "desc": "美 대중국 반도체 수출규제 부각…코스피 2%↓ 대한경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 08:25",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IT1NEY2FKN2tDMmdxb3dfNTlXU191bjNHN2dwUDFnTmdFd0ZnTE9JTzNvMFdZNE5ITTFGaUNXUVRvNmlWNmwxSkctcjFfc1c0T2RoMHNZNnpHZGxZcW5uM0Z5dEJNUHFBd3BKY0tad3ZMcXZh?oc=5"
   },
   {
    "id": "db4284093967",
@@ -43236,18 +43248,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-23 17:32",
    "url": "https://www.hankyung.com/article/2026122387531"
-  },
-  {
-   "id": "87fe3a34afe2",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)HJ중공업 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 17:31",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800827"
   }
  ]
 }
