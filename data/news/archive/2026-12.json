@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 18562,
+ "count": 18579,
  "items": [
+  {
+   "id": "ed09fbf93ac0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한진중공업홀딩스 - 단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 10:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800127"
+  },
+  {
+   "id": "b2560af981e6",
+   "cat": "증권",
+   "tags": [],
+   "title": "한화생명, 3년 만에 배당 재개할까…증권가 전망은 엇갈려 [종목+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 10:01",
+   "url": "https://www.hankyung.com/article/2026122976876"
+  },
+  {
+   "id": "76867393ae0b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에프에스티 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 10:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000080"
+  },
   {
    "id": "37451b74df7c",
    "cat": "IT",
@@ -11,6 +45,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261229080546"
+  },
+  {
+   "id": "1870ea135204",
+   "cat": "증권",
+   "tags": [],
+   "title": "웹툰 주인공이 답장하자 영업이익 두 배…'덕심' 파는 AI 수혜주",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 10:00",
+   "url": "https://www.hankyung.com/article/202612286032i"
+  },
+  {
+   "id": "9e209717a10d",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"소비 줄어도 결제 회사는 돈 번다\" 나이스정보통신 주가 1만원 넘을까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 10:00",
+   "url": "https://www.hankyung.com/article/202612286441i"
   },
   {
    "id": "3d71167fb478",
@@ -53,6 +107,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261229090540"
   },
   {
+   "id": "bb48f948a184",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'AI 해킹' 공포 먹고 웃었다…한 달 새 147% 급등한 종목",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 09:58",
+   "url": "https://www.hankyung.com/article/202612297752i"
+  },
+  {
    "id": "871c628d699d",
    "cat": "공시",
    "tags": [
@@ -73,6 +139,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 09:53",
    "url": "https://zdnet.co.kr/view/?no=20261229094108"
+  },
+  {
+   "id": "bf76b67430c4",
+   "cat": "업무",
+   "tags": [],
+   "title": "국민성장펀드, 첫해 34조7000억원 지원 확정…연간 목표 초과",
+   "desc": "국민성장펀드가 출범 첫해 반도체·인공지능(AI)·이차전지·바이오 등 첨단전략산업에 총 34조7000억원 규모 금융지원을 확정하며 연간 목표(30조원)를 넘어섰다. 전체 승인 사업의 절반 이상이 중소·중견기업 몫이다.…",
+   "src": "전자신문",
+   "date": "2026-12-29 09:52",
+   "url": "https://www.etnews.com/20261229000148"
   },
   {
    "id": "768830dcc2a5",
@@ -97,6 +173,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000053"
   },
   {
+   "id": "64fe64530aa3",
+   "cat": "일반",
+   "tags": [],
+   "title": "美 은행들, AI 해킹에 IT 예산 재배분…“보안투자 최우선”",
+   "desc": "글로벌 은행들이 인공지능(AI) 해킹 위협에 대응하기 위해 정보기술(IT) 투자 우선순위를 재조정하고 있다. 미국 주요 은행 최고경영자(CEO)들은 다른 IT 사업을 미루더라도 사이버보안 투자를 우선하겠다는 방침을…",
+   "src": "전자신문",
+   "date": "2026-12-29 09:48",
+   "url": "https://www.etnews.com/20261229000141"
+  },
+  {
    "id": "5bf81f68053e",
    "cat": "IT",
    "tags": [],
@@ -105,6 +191,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 09:47",
    "url": "https://zdnet.co.kr/view/?no=20261229094418"
+  },
+  {
+   "id": "9b88b2a89b7b",
+   "cat": "일반",
+   "tags": [],
+   "title": "한화시스템, 자율 전투 AI 개발 착수…유·무인 복합체계 이끈다",
+   "desc": "한화시스템이 미래 유·무인 복합전투체계의 핵심인 군집 자율 임무수행 기술 개발에 나선다. 한화시스템은 국방기술진흥연구소가 기획한 'LLM 기반 자율전투체계 AI 에이전트 기술개발' 핵심기술 과제 협약을 29일 체결했…",
+   "src": "전자신문",
+   "date": "2026-12-29 09:46",
+   "url": "https://www.etnews.com/20261229000136"
+  },
+  {
+   "id": "bcc89283e9c3",
+   "cat": "일반",
+   "tags": [],
+   "title": "팔로워 240만 인플루언서, 크리스마스이브에 피살…몇 달 전부터 스토킹 호소",
+   "desc": "인스타그램에서 240만명이 넘는 팔로워를 거느린 유명 인플루언서가 크리스마스이브에 피살돼 현지 사회가 충격에 빠졌다. 25일(현지시간) 남아공 매체 데일리매버릭에 따르면 인플루언서 스바흘레 음피사네(33)는 전날 오…",
+   "src": "전자신문",
+   "date": "2026-12-29 09:45",
+   "url": "https://www.etnews.com/20261228000413"
   },
   {
    "id": "b12060b0ee4d",
@@ -159,6 +265,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 09:39",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900112"
+  },
+  {
+   "id": "20512dee5a57",
+   "cat": "증권",
+   "tags": [],
+   "title": "올해 코스닥 신규상장 65곳…2014년 이후 최소",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 09:39",
+   "url": "https://www.hankyung.com/article/2026122976266"
   },
   {
    "id": "c804c9176711",
@@ -299,6 +415,16 @@
    "url": "https://www.hankyung.com/article/202612297619i"
   },
   {
+   "id": "b87537db2343",
+   "cat": "증권",
+   "tags": [],
+   "title": "[개장시황] 배당락에도 코스피 1% 반등…SK하이닉스, 美 반도체주 상승에 3%↑",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 09:32",
+   "url": "https://www.hankyung.com/article/202612297532i"
+  },
+  {
    "id": "3b76902ad95c",
    "cat": "업무",
    "tags": [],
@@ -381,6 +507,16 @@
    "url": "https://www.hankyung.com/article/202612297579i"
   },
   {
+   "id": "fdc49901cee6",
+   "cat": "증권",
+   "tags": [],
+   "title": "CES 앞두고 뭉칫돈…로봇주 쓸어담은 '여의도 큰손'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 09:22",
+   "url": "https://www.hankyung.com/article/202612297552i"
+  },
+  {
    "id": "b970e5e197ae",
    "cat": "업무",
    "tags": [
@@ -425,6 +561,18 @@
    "url": "https://www.hankyung.com/article/202612297469g"
   },
   {
+   "id": "47c7112016a4",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "어제 상한가 찍더니 또 '10% 급등'…들썩이는 '이 종목'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 09:18",
+   "url": "https://www.hankyung.com/article/2026122975536"
+  },
+  {
    "id": "581e407f0de8",
    "cat": "업무",
    "tags": [],
@@ -446,6 +594,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 09:14",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wb1MzbXJEdnRpM2h2NFhIOUtJVWdSY2ZEYkVlbTFXWWZoeU1VM1lqSm9NSENqYjlQNmdNVnl2Y01IY1MzWlRsMDB1UkptNTJhdG9jc2ZCcEw0bDNfUVlnX2dycDVudXc40gFuQVVfeXFMT1hEMTJmblE5SWJmS2ZrbFFRWXhYZ3JOWXdwSFU4ZTZrZXdFU3dYR3ZzZ1haV1ZDNXFpaElmTTg1NUhOR2FiNjEtSTItZGFka2dzUzA4U1ByOHFnZGM1RGhTaC03UllqeGNRdzZoU3c?oc=5"
+  },
+  {
+   "id": "51af77af18f5",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 쿠바 공습에 뉴욕증시 '출렁'…직격탄 맞은 종목은?",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 09:14",
+   "url": "https://www.hankyung.com/article/202612297501i"
+  },
+  {
+   "id": "82315b26cdcc",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 배당락에도 반등…외국인 매수에 SK닉스 3%대↑",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-29 09:14",
+   "url": "https://www.hankyung.com/article/2026122975406"
   },
   {
    "id": "3c45a1038885",
@@ -638,6 +806,20 @@
    "src": "한국경제 사회",
    "date": "2026-12-29 09:06",
    "url": "https://www.hankyung.com/article/2026122974527"
+  },
+  {
+   "id": "6a5e6dc372f7",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주",
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "[특징주] 中 희토류 수출 통제 우려에 LS에코에너지·유니온머티리얼 등 급등 - 이투데이",
+   "desc": "[특징주] 中 희토류 수출 통제 우려에 LS에코에너지·유니온머티리얼 등 급등 이투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 09:06",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FRFl0X0YxRFVMT0Zqc3ZsTnRoX19faWRIWmVRaHhKYjBVQ1lETFlrcDJLaGk4NVFHNElOVm9DV1hZcEM4U292Y2x5TzFDcVc1YXVwWQ?oc=5"
   },
   {
    "id": "7bfa3c10e06d",
