@@ -1,7 +1,17 @@
 {
  "month": "2026-12",
- "count": 19012,
+ "count": 19017,
  "items": [
+  {
+   "id": "0c744446064a",
+   "cat": "업무",
+   "tags": [],
+   "title": "지슨, 공모 유증 2000억원 몰려...청약 경쟁률 66.7대 1",
+   "desc": "지슨의 소액공모 유상증자 청약 경쟁률이 66.70대 1을 기록했다. 청약금액은 당초 모집액의 66배를 웃돌았다29일 지슨에 따르면 지난 28일 SK증권을 통해 진행한 일반공모 청약에는 총 661건이 접수됐다. 청약…",
+   "src": "디일렉",
+   "date": "2026-12-29 17:20",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67575"
+  },
   {
    "id": "77f74132a8c0",
    "cat": "공시",
@@ -13,6 +23,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 17:14",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000687"
+  },
+  {
+   "id": "0d2b6e6f4f9a",
+   "cat": "IT",
+   "tags": [],
+   "title": "클라비, 국가유산청 원형기록 통합DB 클라우드 사업 수주",
+   "desc": "[지디넷코리아]클라비가 국가유산청의 원형기록 통합 데이터베이스(DB) 클라우드 사업을 수주하며 공공 클라우드 사업 영역을 확대한다.클라비는 국가유산청의 '2027년 국가유산 원형기록 통합DB 민간 클라우드 사업'을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 17:13",
+   "url": "https://zdnet.co.kr/view/?no=20261229171331"
   },
   {
    "id": "a9930b52e4c5",
@@ -69,6 +89,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 17:04",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800923"
+  },
+  {
+   "id": "6388b8cac0d3",
+   "cat": "IT",
+   "tags": [],
+   "title": "프리윌린 ‘매쓰플랫’, 4년 연속 홀론아이큐 ‘동아시아 에듀테크 150’ 선정",
+   "desc": "[지디넷코리아]프리윌린이 운영하는 AI 수학 문제은행 서비스 '매쓰플랫'이 글로벌 교육시장 조사기관 홀론아이큐의 '2026 동아시아 에듀테크 150'에 선정됐다. 2023년 처음 이름을 올린 뒤 올해까지 4년 연속…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 17:04",
+   "url": "https://zdnet.co.kr/view/?no=20261229170422"
   },
   {
    "id": "649593639156",
@@ -155,6 +185,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 17:00",
    "url": "https://www.hankyung.com/article/202612297337i"
+  },
+  {
+   "id": "dab719a8e7c9",
+   "cat": "IT",
+   "tags": [],
+   "title": "피씨엔, 창립 25주년...\"토탈 AI서비스 컴퍼니로 새 도약\"",
+   "desc": "[지디넷코리아]1999년 설립 이후 2001년 법인으로 전환한 피씨엔(PCN, 대표 송광헌)이 창립 25주년을 맞았다. 이를 기념해 29일 서울 서초구 더 리버사이드 호텔 콘서트홀에서 ‘PCN 25주년 비전선포식’을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 17:00",
+   "url": "https://zdnet.co.kr/view/?no=20261229163034"
   },
   {
    "id": "d3868229e48a",
@@ -1536,6 +1576,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 15:35",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xQ0dPX2hoZXp1dE9sOVk3OUkwVDhMWkc0TU5FUXBPbk0wUm95MFdhNm9VSWxIUnNGZHd4aHhNMVZsMnROUW5FcEwtWXRiUUdJdzhFZU1JNEZzMnpJTGFnV3Q0cm9VcmVjWlVIWUprTGTSAXRBVV95cUxQbUZKTHNTdnkzc3E1bV9vUjdERGE2Q2NBNTI5bzVSM1pGWGdxQkhlYWtkUWVBbXVDZ3c4QXptVXZLWWpoRFoxSXFPOVhlSFZrMHUzb0FLaU8xRUJLQjBwYnhWMUJOcmYtM09ndjh4aGhkVkdEQg?oc=5"
+  },
+  {
+   "id": "669bb2470cab",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 고성능 보행 로봇 수출 통제 시행 - 뉴스투온",
+   "desc": "중국, 고성능 보행 로봇 수출 통제 시행 뉴스투온",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 15:35",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UYU9Td2tHTTVCc19WR1NHbThFSnVDdGhOcFp3czB3enZESmNRYTktcUdvMkVjOTdjcUJHa0xsRGJwMEZHd0lOaDhtLWJ2d2pDRE53RlYtS2o5dFNuRmQycGRWYlBMVWJvZW1FVw?oc=5"
   },
   {
    "id": "27fe0425296a",
