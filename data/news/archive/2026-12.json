@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 19174,
+ "count": 19192,
  "items": [
+  {
+   "id": "d9ac0824aa98",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이비온 - 최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 18:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229901101"
+  },
   {
    "id": "d84c3492d8ec",
    "cat": "IT",
@@ -11,6 +23,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 18:28",
    "url": "https://zdnet.co.kr/view/?no=20261229182654"
+  },
+  {
+   "id": "cc2a68d7c3c4",
+   "cat": "사회",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "'신생아 학대' 정황에 경찰 신고했더니…현직 경찰관이 부모였다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 18:28",
+   "url": "https://www.hankyung.com/article/2026122993557"
   },
   {
    "id": "3c518051778a",
@@ -109,6 +133,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261229182020"
   },
   {
+   "id": "2d1d2b12663e",
+   "cat": "일반",
+   "tags": [],
+   "title": "AI 해킹에 재평가받는 보안산업…“글로벌 도약 골든타임”",
+   "desc": "인공지능(AI) 해킹 위협이 전 산업으로 확산하면서 국내 정보보안 산업이 재평가받고 있다. 보안 수요 확대에 따른 성장 기대감에 주요 보안기업의 몸값이 올해 들어 최대 6배 가까이 뛰었다. 세계적으로 사이버보안에 대…",
+   "src": "전자신문",
+   "date": "2026-12-29 18:20",
+   "url": "https://www.etnews.com/20261229000457"
+  },
+  {
    "id": "934e8c6d2556",
    "cat": "국제",
    "tags": [],
@@ -171,6 +205,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261229173103"
   },
   {
+   "id": "8166f7a8f4e6",
+   "cat": "사회",
+   "tags": [],
+   "title": "쓰레기 난장판 된 무인 문구점…초등생 행동에 점주 '감동'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 18:11",
+   "url": "https://www.hankyung.com/article/2026122993347"
+  },
+  {
    "id": "a99a96139536",
    "cat": "공시",
    "tags": [
@@ -227,6 +271,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 18:03",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000754"
+  },
+  {
+   "id": "fc795eb59051",
+   "cat": "사회",
+   "tags": [],
+   "title": "“휴머노이드의 봄 왔는데”…故 박재흥 교수의 연구 여정 돌아본 로봇학계",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 18:03",
+   "url": "https://www.hankyung.com/article/202612299300i"
   },
   {
    "id": "3c6ef80f950a",
@@ -515,6 +569,26 @@
    "url": "https://www.hankyung.com/article/2026122992041"
   },
   {
+   "id": "09c958e0d747",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 김중현 前 대우증권 이사 별세 外",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:51",
+   "url": "https://www.hankyung.com/article/2026122993031"
+  },
+  {
+   "id": "713969f3eb6f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 공정거래위원회 ; 한국언론진흥재단 ; 금융투자협회 등",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:50",
+   "url": "https://www.hankyung.com/article/2026122992951"
+  },
+  {
    "id": "4ec4d311e3f1",
    "cat": "경제",
    "tags": [],
@@ -523,6 +597,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 17:49",
    "url": "https://www.hankyung.com/article/2026122992071"
+  },
+  {
+   "id": "e11d6e59ad05",
+   "cat": "사회",
+   "tags": [],
+   "title": "전문경영인학회장에 남은영 동국대 교수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:49",
+   "url": "https://www.hankyung.com/article/2026122992061"
+  },
+  {
+   "id": "6183bf5e67e3",
+   "cat": "사회",
+   "tags": [],
+   "title": "서울시, 한양도성 세계유산 등재 철회 검토",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:48",
+   "url": "https://www.hankyung.com/article/2026122992591"
   },
   {
    "id": "9c50959ab92b",
@@ -561,6 +655,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000746"
   },
   {
+   "id": "c188b79dda3c",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 무안공항 참사 2주기…여전히 조사는 진행중",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:46",
+   "url": "https://www.hankyung.com/article/2026122992571"
+  },
+  {
    "id": "11b8265babb7",
    "cat": "공시",
    "tags": [
@@ -581,6 +685,26 @@
    "src": "전자신문",
    "date": "2026-12-29 17:45",
    "url": "https://www.etnews.com/20261229000440"
+  },
+  {
+   "id": "5ef011ab61ec",
+   "cat": "사회",
+   "tags": [],
+   "title": "조희대 탄핵심판 첫 변론기일…헌재, 국회에 소추사유 보완 요구",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:45",
+   "url": "https://www.hankyung.com/article/2026122992611"
+  },
+  {
+   "id": "d7fc1e55a66f",
+   "cat": "사회",
+   "tags": [],
+   "title": "동시다발로 뚫린 의료계…의협·미소몰·메디스태프도 해킹",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:45",
+   "url": "https://www.hankyung.com/article/2026122992631"
   },
   {
    "id": "b9e555956ab0",
@@ -625,6 +749,26 @@
    "src": "한국경제 연예",
    "date": "2026-12-29 17:44",
    "url": "https://www.hankyung.com/article/202612299066H"
+  },
+  {
+   "id": "99d23954d9b9",
+   "cat": "사회",
+   "tags": [],
+   "title": "조석래 담당의 '과실치사 → 살인'…검찰 자문의 감정결과로 변경됐다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:44",
+   "url": "https://www.hankyung.com/article/2026122992621"
+  },
+  {
+   "id": "ab55f0123e36",
+   "cat": "사회",
+   "tags": [],
+   "title": "홈플러스 '1.5조 단기사채 사기'…김병주 MBK 회장 무혐의",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:44",
+   "url": "https://www.hankyung.com/article/2026122992581"
   },
   {
    "id": "fe7b073f92df",
@@ -691,6 +835,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 17:41",
    "url": "https://www.hankyung.com/article/2026122991611"
+  },
+  {
+   "id": "aadf6d5fd2d3",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"와! 부산 돔구장, 도쿄돔 뺨친다\"…전재수 \"해양수도 마지막 퍼즐\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:41",
+   "url": "https://www.hankyung.com/article/2026122991057"
+  },
+  {
+   "id": "e1405bea8ad4",
+   "cat": "사회",
+   "tags": [],
+   "title": "성심당 본점서 직원 손가락 절단 사고…성형기 가동 중단",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:41",
+   "url": "https://www.hankyung.com/article/202612299031H"
   },
   {
    "id": "97d91e04d81c",
@@ -1009,6 +1173,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-29 17:30",
    "url": "https://www.hankyung.com/article/2026122991461"
+  },
+  {
+   "id": "a27c29b155ef",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"30만원 주고 이틀 걸리던 일이 5분 만에\"…방송사 PD '날벼락'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 17:30",
+   "url": "https://www.hankyung.com/article/2026122991231"
   },
   {
    "id": "0fd416639424",
@@ -8438,6 +8612,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 03:28",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xa1l2LTVDRW1WMEJlUVVvSFVhc1gxLWZRdDFDRWlpaFNpZmtBcHJNMmpKTEhEUFAxSml3QWhNY2xkaXI5c1lzdGlsZWdCeVVVY2JHUXBzSzhUZjRDclljdzgweGFfa2hlQ0lxdHFfUV8?oc=5"
+  },
+  {
+   "id": "30cc957140cf",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"서명 안 한다\"…그래도 새해 첫날 법 되는 반도체 수출통제법 - 시애틀코리안데일리",
+   "desc": "트럼프 \"서명 안 한다\"…그래도 새해 첫날 법 되는 반도체 수출통제법 시애틀코리안데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 03:28",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5ZGE4RTAyTGVMemZsenhLZkYwRXpXakRzVkZtMTktaXVFUERJUjRhSjNicWN4UXFQV3RuX1VGdGZMa1VKRjItTWloNTRCODkzejBaanZVQVo4R2Nic1VibkExQmRqR2ZFdnByeC1zcw?oc=5"
   },
   {
    "id": "4ff612095a06",
