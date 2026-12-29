@@ -1,7 +1,187 @@
 {
- "updated": "2026-12-29 09:45",
+ "updated": "2026-12-29 10:00",
  "count": 4000,
  "items": [
+  {
+   "id": "37451b74df7c",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG 생활가전, 북미·유럽서 '최고평가' 연달아 획득",
+   "desc": "[지디넷코리아]LG전자가 세탁·주방가전이 북미와 유럽 등 주요 시장에서 소비자 매체와 전문가들로부터 호평을 받았다고 29일 밝혔다.영국 라이프스타일 매체이자 소비자 제품 평가기관 '굿하우스키핑'은 LG 드럼 세탁기(…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 10:00",
+   "url": "https://zdnet.co.kr/view/?no=20261229080546"
+  },
+  {
+   "id": "3d71167fb478",
+   "cat": "IT",
+   "tags": [],
+   "title": "조식부터 야외 분식까지…농심, 상하이 힐튼에 ‘신라면 공간’ 마련",
+   "desc": "[지디넷코리아]농심이 중국 상하이 호텔에 신라면을 맛보고 즐길 수 있는 공간을 마련했다. 호텔 조식 코너뿐 아니라 외부 고객도 이용할 수 있는 야외 분식 공간을 운영해 현지 소비자와의 접점을 넓힌다.농심은 지난 24…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:59",
+   "url": "https://zdnet.co.kr/view/?no=20261229095423"
+  },
+  {
+   "id": "8359ed12b3ab",
+   "cat": "IT",
+   "tags": [],
+   "title": "쿠팡, 아이쇼스피드 '발룬' 국내 정식 출시",
+   "desc": "[지디넷코리아]쿠팡은 지난 26일 아이쇼스피드가 설립한 신발·의류 브랜드 '발룬'을 국내에 정식으로 선보이고 배송을 시작했다고 29일 밝혔다.앞서 쿠팡은 지난 14일 국내 온라인 유통채널 가운데 처음으로 해당 제품의…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:59",
+   "url": "https://zdnet.co.kr/view/?no=20261229093355"
+  },
+  {
+   "id": "a49c77ed9568",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"할인해도 지갑 안 열었다\"…英 최대 연말 쇼핑 행사도 시들",
+   "desc": "[지디넷코리아]영국의 대표적인 연말 할인 행사인 '박싱데이'에도 소비자들의 발길이 줄어든 것으로 나타났다. 가계의 경제적 부담이 지속되는 데다 온·오프라인 할인 행사 기간이 길어지면서 특정 날짜에 집중됐던 쇼핑 수요…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:58",
+   "url": "https://zdnet.co.kr/view/?no=20261229094056"
+  },
+  {
+   "id": "49e9460a16cf",
+   "cat": "IT",
+   "tags": [],
+   "title": "'8만원 혈액 검사'로 폐암 잡는다…DNA 분석 없이 정확도 93%",
+   "desc": "[지디넷코리아]60달러(약 8만원)짜리 간단한 혈액 검사로 혈액 속에 남아 있는 종양의 화학적 흔적을 포착해 폐암을 높은 정확도로 진단하는 기술이 개발됐다.과학매체 사이언스데일리는 이스라엘 텔아비브대학교 연구진이 D…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:58",
+   "url": "https://zdnet.co.kr/view/?no=20261229090540"
+  },
+  {
+   "id": "871c628d699d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)크린앤사이언스 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 09:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000073"
+  },
+  {
+   "id": "ab63e3d9ff69",
+   "cat": "IT",
+   "tags": [],
+   "title": "시몬스, ‘인스케이프 양양 바이 파르나스’ 전 객실에 매트리스 공급",
+   "desc": "[지디넷코리아]시몬스가 강원 양양에 새로 문을 연 ‘인스케이프 양양 바이 파르나스’의 모든 객실에 매트리스를 공급했다고 29일 밝혔다.인스케이프 양양 바이 파르나스는 파르나스호텔앤리조트가 운영하는 호텔로 지난 18일…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:53",
+   "url": "https://zdnet.co.kr/view/?no=20261229094108"
+  },
+  {
+   "id": "768830dcc2a5",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 모방 게임 막으려…인디 개발사, 스팀보다 로블록스에 먼저 출시",
+   "desc": "[지디넷코리아]인디게임 개발사가 스팀 출시를 앞두고 로블록스에 신작을 먼저 선보였다. 최근 인공지능(AI) 기반 미출시 게임 모방 사례가 잇따르자 내놓은 대응책이다.29일(현지시간) 게임 전문 매체 덱세르토에 따르면…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:50",
+   "url": "https://zdnet.co.kr/view/?no=20261229093938"
+  },
+  {
+   "id": "3e61804e9dc0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에스넷 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 09:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000053"
+  },
+  {
+   "id": "5bf81f68053e",
+   "cat": "IT",
+   "tags": [],
+   "title": "이 대통령, 한준호 행안부 장관 임명장 수여…AI 행정 혁신 과제",
+   "desc": "[지디넷코리아]이재명 대통령이 인공지능(AI) 기반 행정 혁신을 이끌 한준호 행정안전부 장관에게 임명장을 수여했다. 후보자로 지명한 지 35일, 임명안을 재가한 지 14일 만이다.이 대통령은 28일 청와대에서 한 장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:47",
+   "url": "https://zdnet.co.kr/view/?no=20261229094418"
+  },
+  {
+   "id": "b12060b0ee4d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 주가지수 선물 보합세…쿠바 공습·AI 반도체 수출 규제 부담 - Investing.com 한국어",
+   "desc": "미국 주가지수 선물 보합세…쿠바 공습·AI 반도체 수출 규제 부담 Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 09:42",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNYnBQNzhCT09XWE16LVlLN1N3bWpWN216WDZYSTBnRGctMWlIUi1lUGQtMFNQX3B2clBFamhtNnBfMUZNT3AyXzdCbHlKQTYxYzZvdThXU0RSU0lvVU03M0ZIbUEtRlRBS0lyeTJjbFc?oc=5"
+  },
+  {
+   "id": "ca54c21ba316",
+   "cat": "IT",
+   "tags": [],
+   "title": "코드는 AI가 짜고, 데이터센터는 사람이 짓는다",
+   "desc": "[지디넷코리아]인공지능(AI) 도입이 확산하면서 기술 기업들의 신입 채용은 줄어든 반면, 경력직 수요는 유지되고 데이터센터 건설과 보안 대응 분야의 인력 수요는 늘었다는 분석이 나왔다.28일(현지시간) 월스트리트저널…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:41",
+   "url": "https://zdnet.co.kr/view/?no=20261229093150"
+  },
+  {
+   "id": "f0045eb0f719",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"3만원 이하 선물 골라줘\"…신세계V, AI 쇼핑 구매전환율 검색의 2배",
+   "desc": "[지디넷코리아]신세계인터내셔날의 온라인 플랫폼 신세계V에서 AI와 대화하며 상품을 고른 고객의 구매전환율이 일반 검색 이용 때보다 두 배 높은 것으로 나타났다. 회사는 내년 쿠폰과 재고 정보까지 연결해 구매 결정을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:40",
+   "url": "https://zdnet.co.kr/view/?no=20261229092740"
+  },
+  {
+   "id": "ae5dde7a5653",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 조희대 측 \"재판관 기피신청 계획 없어…공정한 재판 기대\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:39",
+   "url": "https://www.hankyung.com/article/2026122977007"
+  },
+  {
+   "id": "e5738f60d788",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서전기전 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 09:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900112"
+  },
+  {
+   "id": "c804c9176711",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "삼성전자, CES서 C랩 전시관 운영...\"글로벌 진출 지원\"",
+   "desc": "[지디넷코리아]삼성전자가 새해 1월 미국에서 열리는 CES 2027에서 C랩 전시관을 열고 스타트업의 글로벌 시장 진출을 지원한다고 29일 밝혔다. 삼성전자 C랩은 임직원 아이디어를 사업화하는 'C랩 인사이드'와,…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:38",
+   "url": "https://zdnet.co.kr/view/?no=20261229085508"
+  },
+  {
+   "id": "7435c2e6ee4c",
+   "cat": "사회",
+   "tags": [],
+   "title": "강서구, 붉은 양의 해 맞아 '2027년 해맞이 행사' 개최 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:38",
+   "url": "https://www.hankyung.com/article/202612297657i"
+  },
   {
    "id": "8ec35e983344",
    "cat": "연예",
@@ -11,6 +191,28 @@
    "src": "한국경제 연예",
    "date": "2026-12-29 09:37",
    "url": "https://www.hankyung.com/article/202612297654H"
+  },
+  {
+   "id": "f6722da0fe0b",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼성SDS, CES 2027서 로봇 오케스트레이션 플랫폼 브랜드 첫 공개",
+   "desc": "[지디넷코리아]삼성SDS가 세계 최대 IT·가전 전시회 'CES 2027'에서 서로 다른 종류의 로봇을 통합 관리하는 로봇 오케스트레이션 플랫폼의 신규 브랜드를 공개한다.기업 인공지능 전환(AX)을 넘어 제조 현장…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:37",
+   "url": "https://zdnet.co.kr/view/?no=20261229093633"
+  },
+  {
+   "id": "7a4ab5c5aab9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)포스코DX - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 09:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800110"
   },
   {
    "id": "116fdc868ec7",
@@ -27,6 +229,36 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZXNxTHdNd0JNMzBYQTBQVnVsYWFkdTI4QjBwSzZjbk5iQ2V1UzdqNjhCcEp3dmI2UEd5TzVHSWZ2YVdoakVyQVl4bXlPRGdDNmc?oc=5"
   },
   {
+   "id": "38701c113100",
+   "cat": "국제",
+   "tags": [],
+   "title": "美, 中 CXMT 블랙리스트서 제외…삼성·SK 추격 속도내나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 09:34",
+   "url": "https://www.hankyung.com/article/202612297635i"
+  },
+  {
+   "id": "3a7f27442501",
+   "cat": "사회",
+   "tags": [],
+   "title": "구로구, 고척동서 '한마음경로당' 개소식 열어 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:34",
+   "url": "https://www.hankyung.com/article/202612297632i"
+  },
+  {
+   "id": "0ec31dc02705",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"서울대 붙어도 안 갈래요\"…10년 만에 최대, 무슨 일?",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:34",
+   "url": "https://www.hankyung.com/article/2026122976177"
+  },
+  {
    "id": "ae2500c469fe",
    "cat": "연예",
    "tags": [],
@@ -37,6 +269,36 @@
    "url": "https://www.hankyung.com/article/202612297476H"
   },
   {
+   "id": "b05afb75d42b",
+   "cat": "IT",
+   "tags": [],
+   "title": "21년 이상 폐차도 평균 107만원…\"오래될수록 가격차 줄어\"",
+   "desc": "[지디넷코리아]해가 바뀌면 차의 나이도 한 살 늘지만, 차령이 1년 많을 때 폐차 가격은 15년까지는 약 3.4% 낮고 16년 이상 된 차는 약 1% 낮은 것으로 조사됐다. 20년이 넘은 차의 폐차 가격도 평균 10…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:32",
+   "url": "https://zdnet.co.kr/view/?no=20261229093258"
+  },
+  {
+   "id": "bdde3e1d76a5",
+   "cat": "IT",
+   "tags": [],
+   "title": "‘포켓몬 포코피아’, 日 스위치2 연간 다운로드 매출 1위…‘젤다 시간의 오카리나’ 3위",
+   "desc": "[지디넷코리아]닌텐도가 공개한 2026년 일본 '닌텐도 스위치2' 다운로드 매출 순위에서 '포켓몬 포코피아'가 1위에 올랐다고 일본 게임 전문 매체 게임비즈가 28일 보도했다.보도에 따르면 닌텐도는 올해 1월 1일부…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:32",
+   "url": "https://zdnet.co.kr/view/?no=20261229093222"
+  },
+  {
+   "id": "41b0c95dba30",
+   "cat": "국제",
+   "tags": [],
+   "title": "4분기 매출 목표 밑도는 오픈AI…광고 확대·자체 칩 판매 검토",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 09:32",
+   "url": "https://www.hankyung.com/article/202612297619i"
+  },
+  {
    "id": "3b76902ad95c",
    "cat": "업무",
    "tags": [],
@@ -45,6 +307,26 @@
    "src": "한국경제 연예",
    "date": "2026-12-29 09:30",
    "url": "https://www.hankyung.com/article/202612297602H"
+  },
+  {
+   "id": "60aaa8228f7a",
+   "cat": "IT",
+   "tags": [],
+   "title": "EU가 1조원 보태도 수익성 걱정…伊 AI 기가팩토리 좌초 위기",
+   "desc": "[지디넷코리아]이탈리아 통신사 텔레콤이탈리아(TIM)가 수익성 우려로 대규모 투자를 망설이면서 이탈리아의 초대형 인공지능(AI) 연산 시설 'AI 기가팩토리' 유치에 빨간불이 켜졌다.28일(현지시간) 로이터통신에 따…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-29 09:30",
+   "url": "https://zdnet.co.kr/view/?no=20261229092136"
+  },
+  {
+   "id": "24ce840db09b",
+   "cat": "사회",
+   "tags": [],
+   "title": "관악구, '안심동행 밝은홈 지원사업' 등 성료…\"어르신 낙상 예방 방지 인프라 구축\" [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:30",
+   "url": "https://www.hankyung.com/article/202612297596i"
   },
   {
    "id": "2d6eec0e727f",
@@ -89,6 +371,16 @@
    "url": "https://www.etnews.com/20261229000090"
   },
   {
+   "id": "f949936ebadd",
+   "cat": "사회",
+   "tags": [],
+   "title": "구로구, CES 2027 참가…관내 회사 5곳 해외시장 진출 지원 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:24",
+   "url": "https://www.hankyung.com/article/202612297579i"
+  },
+  {
    "id": "b970e5e197ae",
    "cat": "업무",
    "tags": [
@@ -101,6 +393,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 09:20",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXFFVkh4aGtONWdCTTh6bHdWUGlHN200bG1rT2pvMl9Gek51RlhPaHB4c3kwSm10U0lTZ1pELVJXYTJZbVBKQzRBdENLdEVoTS0zSjVGQ1VaeWwxSU5zUHNVRG9XbHkxLUI5Zkdtd082YmotR1RURloyRlhuelVKWVBvZjl4cEpy0gGcAUFVX3lxTE1IZU1xcnBZdkNEalhRQTZEeTc1MjVLaG9aZ3JaVUFPNDdFNmwxS3hnRmtnaTJ6emJVenRvMGZpX2ZRV2s3NXRzazRIYUhSZFFkU2xqX3l1LVlzM2d2TzA5bFhMOXpwNkdWWVNWZWl2UWJNYlBFaEkzaXJVY3hubFl4ckRYT2dyVndPd2JwYk9oVHZKdkxuNGZVODdmaA?oc=5"
+  },
+  {
+   "id": "0ec168681f09",
+   "cat": "사회",
+   "tags": [],
+   "title": "양천구, 붉은 양의 해 맞아 '용왕산 해맞이 축제' 개최 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:20",
+   "url": "https://www.hankyung.com/article/202612297543i"
   },
   {
    "id": "b5541ab34cc9",
@@ -154,6 +456,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 09:13",
    "url": "https://zdnet.co.kr/view/?no=20261229091308"
+  },
+  {
+   "id": "94aa5d1b6826",
+   "cat": "사회",
+   "tags": [],
+   "title": "동작구, 두 달간 취약계층 218가구 청소·방역 서비스 지원 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:13",
+   "url": "https://www.hankyung.com/article/202612297529i"
   },
   {
    "id": "6c7ac9c8fe53",
@@ -241,6 +553,36 @@
    "url": "https://zdnet.co.kr/view/?no=20261229091002"
   },
   {
+   "id": "4735fd86f3db",
+   "cat": "국제",
+   "tags": [],
+   "title": "내년 대만 침공설까지 도는데…中 '로봇 군대' 기술력에 깜짝",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 09:09",
+   "url": "https://www.hankyung.com/article/202612297502i"
+  },
+  {
+   "id": "238825f5993a",
+   "cat": "국제",
+   "tags": [],
+   "title": "'로봇에 일자리 뺏길 판'…런던 택시기사들의 기막힌 생존법",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 09:09",
+   "url": "https://www.hankyung.com/article/202612297522i"
+  },
+  {
+   "id": "a4ce7454b5f5",
+   "cat": "사회",
+   "tags": [],
+   "title": "마곡에 'AI 제설 로봇' 등장…강서구 \"제설 '사각지대' 해소 기대\" [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:09",
+   "url": "https://www.hankyung.com/article/202612297523i"
+  },
+  {
    "id": "471cffc03870",
    "cat": "업무",
    "tags": [],
@@ -261,6 +603,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261229085806"
   },
   {
+   "id": "84da801a8142",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "2년간 베일에 싸여있던 단체…빌 게이츠가 13조 기부한 배경",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 09:08",
+   "url": "https://www.hankyung.com/article/202612297463H"
+  },
+  {
    "id": "62e2735f8e18",
    "cat": "국제",
    "tags": [
@@ -272,6 +626,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 09:07",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lanBCVTRLVXhjSDdFRlRYb1FHQkgxM0czczdaUm1reHY0SGVSMTFqV0tFY2R5RkEta1RwUDJSMHRjRlFNckNnZ3lBeTFabGNsWWd4c21nbklhVzhuSVNYUlRtanhDREZNaVVIb9IBcEFVX3lxTFBLdkJnTmVhMW9yOHBOU0ZYenpxOTI4RVdwcGREc2U2TkVMZTdJTzM3ZEthOFdXeldTd1ktMEI2MWhjcWU5eFJycjFFcWlQT1o4X3RScWpDX1FHc193VDFsVE9UeS1Vc194a3dybDdXNW8?oc=5"
+  },
+  {
+   "id": "fd8ff0506898",
+   "cat": "사회",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "젠슨 황이 팬이라던 화사, 30분 공연에 4억?…대만이 '들썩'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 09:06",
+   "url": "https://www.hankyung.com/article/2026122974527"
   },
   {
    "id": "7bfa3c10e06d",
@@ -332,6 +698,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 08:59",
    "url": "https://zdnet.co.kr/view/?no=20261229085953"
+  },
+  {
+   "id": "f97bba79195d",
+   "cat": "사회",
+   "tags": [],
+   "title": "콘서트 끝나고 병원 간 악뮤…환아 위한 깜짝 공연·1억 기부",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 08:58",
+   "url": "https://www.hankyung.com/article/202612297428H"
   },
   {
    "id": "b903a3fda095",
@@ -479,7 +855,7 @@
    "id": "4eeff9225904",
    "cat": "국제",
    "tags": [],
-   "title": "美 쿠바 공습에 막힌 하늘길, 결항 지연 잇따라...여행자보험 보상도 불투명",
+   "title": "美 쿠바 공습에 막힌 하늘길, 결항 지연 잇따라…여행자보험 보상도 불투명",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-29 08:43",
@@ -522,7 +898,7 @@
    "id": "d6f5b3562b60",
    "cat": "국제",
    "tags": [],
-   "title": "日 20대 절반 \"한국 좋아요\"…중국은 5% 그쳐",
+   "title": "日 20대 절반 \"한국 좋아요\"…중국엔 싸늘한 반응",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-29 08:38",
@@ -688,7 +1064,7 @@
    "id": "0643dcc1fc3b",
    "cat": "사회",
    "tags": [],
-   "title": "딸 이름 앞세워 3100만원 투자 사기…장윤정 모친 결국 대법원행",
+   "title": "딸 앞세워 3100만원 투자 사기…장윤정 모친 결국 대법원행",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-29 08:22",
@@ -2216,6 +2592,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 19:12",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoVUdIVG1PenpNOXhVYi1LdWZuaDFPNXozUEhUbGtINlRWSkRTSXN2NGpIVHByWDAzX3hJbVZuVWpIeFBnbGdIY3U1cE13TmNYVU1rdDZnVHc0TmpuUkxuUE5adXJ1UnU3S3BLZVNlNXVadUstVUhn?oc=5"
+  },
+  {
+   "id": "b5fd8dcf959e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "칩 수출통제 법안 우려에 미국 반도체주 하락 - TradingView",
+   "desc": "칩 수출통제 법안 우려에 미국 반도체주 하락 TradingView",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 19:12",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VeDJxQkwzRzRMM0VEOHZpTDh4WXBsMG8zS0EwSlNaSjhLUWljYUNiWHhoLVVLN1k1T1VTMUpMSWxscW94S09kdFBNVVpJajZnaDF3bEhRZXFEZ0lFM0ljb0hCd3U2V2VEVGJNcFlxWlFZZ0FQQ0RR?oc=5"
   },
   {
    "id": "995b5bcbee7d",
@@ -3914,6 +4302,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-28 17:26",
    "url": "https://www.hankyung.com/article/2026122864671"
+  },
+  {
+   "id": "1d102dc07266",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "다가오는 대(對)중국 반도체 수출통제법…악재 마주한 삼전닉스 동반 하락 - m.ajuabc.co.kr",
+   "desc": "다가오는 대(對)중국 반도체 수출통제법…악재 마주한 삼전닉스 동반 하락 m.ajuabc.co.kr",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-28 17:26",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CMmlNenVmcDkyS2I0VUZhT0xXQWFZVXlsVlh2N0d2MGJPU0h4eGVkamZvVk9ZVmpRTkQ5eGp6dnhxTndlOU45Q1VvaVd2R0JwYlBNS1RkeVVlQ1gxYUlScW1VT1FyNVFTQmE1LUdOYw?oc=5"
   },
   {
    "id": "ba45b7e6005d",
@@ -42988,448 +43388,6 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-23 07:14",
    "url": "https://www.hankyung.com/article/2026122366237"
-  },
-  {
-   "id": "e13603d149e5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "뉴욕증시, 수출통제 우려 반도체주 매도에 하락 마감…나스닥 1.1%↓ - 증권일보",
-   "desc": "뉴욕증시, 수출통제 우려 반도체주 매도에 하락 마감…나스닥 1.1%↓ 증권일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 07:04",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmNjkteUdfcFdncU5NeEpIRU05dDRMbnNTQmRITzRnYTB6NmtzUzhjU0U0cXE3enFxd2VMY0hxbTdQR3Fxbkl0cEFnR25sZ2N4aGJSNEJYbGtHTmtSdkJYVw?oc=5"
-  },
-  {
-   "id": "b9d1fa8a443c",
-   "cat": "국제",
-   "tags": [],
-   "title": "'우리가 몰랐던 AI가 따로 있었다?'…빅테크의 복잡한 속내",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 07:00",
-   "url": "https://www.hankyung.com/article/202612236542i"
-  },
-  {
-   "id": "d4b5f918b6c4",
-   "cat": "증권",
-   "tags": [],
-   "title": "'AI 투자'가 바꾸는 산업지도…다음 수혜 산업 분석해보니",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 07:00",
-   "url": "https://www.hankyung.com/article/202612225692i"
-  },
-  {
-   "id": "02c080f74597",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성·SK하이닉스도 긴장…반도체 가스조절기가 뭐길래",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 07:00",
-   "url": "https://www.hankyung.com/article/202612225850i"
-  },
-  {
-   "id": "e3c82512c8d4",
-   "cat": "경제",
-   "tags": [],
-   "title": "상품 설명 60만개 뜯어고쳤다…까다로운 '손님' 등장에 술렁",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 07:00",
-   "url": "https://www.hankyung.com/article/2026122261771"
-  },
-  {
-   "id": "97d8ff2efca9",
-   "cat": "사회",
-   "tags": [],
-   "title": "세계로 향하는 K, 커져가는 지식재산 리스크 [지식재산의 광장]",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 07:00",
-   "url": "https://www.hankyung.com/article/202612212114i"
-  },
-  {
-   "id": "b671fa567c99",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "세계 장비시장 35% 차지한 中…美 수출통제에 韓 반도체 장비업계 긴장 [biz-플러스] - 서울경제",
-   "desc": "세계 장비시장 35% 차지한 中…美 수출통제에 韓 반도체 장비업계 긴장 [biz-플러스] 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rWWw4YUM2ZW1feVVBR1dHWE8tNEFqRlk4SDhuUHU0akJ6d3pxakJTV0tRNGFDelFkRmxwWTY4Z20ySHlmdnY0Q1JrRUJXVm1kdXR30gFTQVVfeXFMTmtZbDhhQzZlbV95VUFHV0dYTy00QWpGWThIOG5QdTRqQnp3enFqQlNXS1E0YUN6UWRGbHBZNjhnbTJIeWZ2djRDUmtFQldWbWR1dHc?oc=5"
-  },
-  {
-   "id": "8b6621c884d3",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "세계 장비시장 35% 차지한 中…美 수출통제에 韓 반도체 장비업계 긴장 [biz-플러스] - 서울경제",
-   "desc": "세계 장비시장 35% 차지한 中…美 수출통제에 韓 반도체 장비업계 긴장 [biz-플러스] 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xYXN3blVKZ0REOFhFODRjZDVVNjU5M0VaQ0l2X2Q1Q1RFVk1oaFZzcVBvOEVJZkYyalIzZHk4SDNWXzZabkpOV1R4bExkZGJLZXfSAVNBVV95cUxOa1lsOGFDNmVtX3lVQUdXR1hPLTRBakZZOEg4blB1NGpCend6cWpCU1dLUTRhQ3pRZEZscFk2OGdtMkh5ZnZ2NENSa0VCV1ZtZHV0dw?oc=5"
-  },
-  {
-   "id": "99fa1e08e7c0",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "엔비디아 신용 등급 하락·AI 칩 수출 통제 강화에 뉴욕 증시 동반 하락 마감 - YTN",
-   "desc": "엔비디아 신용 등급 하락·AI 칩 수출 통제 강화에 뉴욕 증시 동반 하락 마감 YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:59",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51cEY0cFdLazFjYmdaTkpEOFp0Q01JWUpULV9pXzJvQmtIUHcyTjZrdUJsRnlkVFpDSkVZS0N0MlJYTkF1TERUX21oSXNIYWV5bUNGbWVGYUYwQTBqSUE?oc=5"
-  },
-  {
-   "id": "111221911499",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제 강화에 휘청…엔비디아 4.6%↓[뉴욕마감] - 머니투데이",
-   "desc": "美 반도체 수출통제 강화에 휘청…엔비디아 4.6%↓[뉴욕마감] 머니투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:56",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pemxYd2M0c284Nk9VNXFURkk0b0F1NElzcmhoWDdwOVhCY0FGUVJLX2o4cklCTmhjaU9YdTNDNGdVcThFRnJZNEVBUDN2UUxaWktiMDNvZTJlbXFod3hfR1UwYUllVnlS0gFuQVVfeXFMTlBfQUxqWnZoY0FqYldMbWdEVjlySl84QWxkR0ozZ2liSUNqMm51aEZmRXVHNWpacE1zMmF3V0MzSzJYelNubmdhNEJnTmdzRkJCWmdQbGZWbWNsUDZqYmpZQ2x6QWdrMm9wa1p2NFE?oc=5"
-  },
-  {
-   "id": "a4f6dafa3eda",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美의회, 대중 반도체 수출 통제 초당적 가결 후폭풍 [마켓 브리핑] - SBS Biz",
-   "desc": "美의회, 대중 반도체 수출 통제 초당적 가결 후폭풍 [마켓 브리핑] SBS Biz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:56",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oQnU4amI0anZXdGlqbWdISHNwVDd6dTJWLTlVN2RsWTl6cnFwSFJuVjhHR1dHbC0zWmc1cnRUM29aTHIyQzJ0NktYOXRQUmRLUU5r?oc=5"
-  },
-  {
-   "id": "fdd8625b0257",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "반도체 수출통제·엔비디아 강등에 나스닥 1.08%↓[뉴욕마감] - MTN 머니투데이방송",
-   "desc": "반도체 수출통제·엔비디아 강등에 나스닥 1.08%↓[뉴욕마감] MTN 머니투데이방송",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:54",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lc3NaNHREOUM2SkFXVV9fSHIyaE9FSzhwREM0U050ZWUxUVRtazRZX0R6VEtJSnBvUGlWcjZqRk9RZFRxRmRTVW5BMFFjRkdZLW1wOFZoeWxIMHNEd0tN?oc=5"
-  },
-  {
-   "id": "145ee63108e0",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 - 조선일보",
-   "desc": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락 조선일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:52",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOei1OeFVBWjM1bUw4aVdQQXBKc3p5RGJVd3o5d001dlUwLWFFN25JMmVOaVBQaTNkN215UXdiSlVpWTZ0ajdoXzBRejlhcy1fTExSS3dxUDd4TE9TazBiUTlsWkFvdnhSejh5bHptcWlId2NVR2VxQzNjcUFtaFRLQ0NkZ3ZwRGZf?oc=5"
-  },
-  {
-   "id": "05909a8149c7",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "美 대중 수출통제 후폭풍…반도체 넘어 AI 데이터센터株 급락 - SBS Biz",
-   "desc": "美 대중 수출통제 후폭풍…반도체 넘어 AI 데이터센터株 급락 SBS Biz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:48",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51cUdYUHB2WHUteUtKemNGam1Kc1VramFUcWQ0NW1ucW9MZUs5enpKX2FWNFZsZXZOUUQ5WTZvaDBPaEpFTXN4cEJ4bXJoRHdnVGJz0gFYQVVfeXFMTXFTX01FZTFkX1BfMlo5b0F2RF9STzZuNFQ0RWhHV3lPbThXVzFKcHNFSDIzcUNLTWJVZDMtSmNxcjFTMHlBTHlxZTBERTFBeWJyeUxEMndEeg?oc=5"
-  },
-  {
-   "id": "cb3558522541",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출 규제에 꺾인 기술주 랠리… 나스닥 1.1% 하락 - IT조선",
-   "desc": "美 반도체 수출 규제에 꺾인 기술주 랠리… 나스닥 1.1% 하락 IT조선",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:46",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAybDBwZ2llOElIUXpMd1lOUVQ5V3VEX1VHbTM2NkVrZWJiUTNmbW5qaUxkNjRFajJSSlRmMDk0VjBQelptMVRGZDZHUjlwQUVKQ1MzWnJpV1V5aktfN3dhR2ZPX2pONmI5dXJVQjJpaWvSAXRBVV95cUxOU1gtOGhXLUN4eC1XUTNjRXBtOHltMjFtbzhDbjFldnZmc3U2UXg2SGtNUF9BV2JDTzd4Qi1fOVVVZi0wZnlhN0Z1anRJZE5DZV9ZSHdIVndOSEdvOE96cnVsZlFfWjF2TTQ4OHotbEV6NkxjSQ?oc=5"
-  },
-  {
-   "id": "310c8dd1308c",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "반도체지수, 美 수출통제법 통과에 4.6% 급락 [데일리국제금융] - 서울경제",
-   "desc": "반도체지수, 美 수출통제법 통과에 4.6% 급락 [데일리국제금융] 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:44",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52TktvWlE0RzVvaXQ3Z3U2MWtQbEZvLThFclpPUHg1QlJfem0ybGFfOGxoR05XVldtM1Y3X041YlRCUC1wSGplTnUxbHZWbEMzblFF0gFTQVVfeXFMTnZOS29aUTRHNW9pdDdndTYxa1BsRm8tOEVyWk9QeDVCUl96bTJsYV84bGhHTldWV20zVjdfTjViVEJQLXBIamVOdTFsdlZsQzNuUUU?oc=5"
-  },
-  {
-   "id": "dcc139ad1103",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "반도체지수, 美 수출통제법 통과에 4.6% 급락 [데일리국제금융] - 서울경제",
-   "desc": "반도체지수, 美 수출통제법 통과에 4.6% 급락 [데일리국제금융] 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:44",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CVW5qeGhKem9NRndUMk1UZjMzQkNXMzljZnFwOWNvNEFicnpiWXBpM3NlY0UtRmNmeUh1Ym1Ua0x3akVGaFpPWjVHYTV3TS1fWHfSAVNBVV95cUxOdk5Lb1pRNEc1b2l0N2d1NjFrUGxGby04RXJaT1B4NUJSX3ptMmxhXzhsaEdOV1ZXbTNWN19ONWJUQlAtcEhqZU51MWx2VmxDM25RRQ?oc=5"
-  },
-  {
-   "id": "c80ef2f3901a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 칩수출통제법·엔비디아 강등…반도체주 '이중 충격' - 일간투데이",
-   "desc": "美 칩수출통제법·엔비디아 강등…반도체주 '이중 충격' 일간투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:43",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PbVBMbVJ3YXBXZTFQX0RXNmFvOV84b0phTllCZXdfNDZDSk9jcTBJandUem1haDB4VlN3ZDJFRjFwakVGRzM5TGNjcW1iOWR4UEdpWTZTU2tsNGNPNnV2YzZKb0FKcG42b284?oc=5"
-  },
-  {
-   "id": "5f1b32a10cbc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "뉴욕증시, 수출통제 우려 반도체주 매도에 하락 마감…나스닥 1.1%↓ - 뉴시스",
-   "desc": "뉴욕증시, 수출통제 우려 반도체주 매도에 하락 마감…나스닥 1.1%↓ 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:43",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rN1I2dEVrczE0V0t1MmxOMlpOY2pucVNtbEdGQXpjMVczOU9RTnlqNG9RcmVaY1R2OTY1S2tUVVRORUtlUjBjanZVNUV1dE85YVY4VUZWSUhoZlNfVW9SddIBeEFVX3lxTE9oNUNfQkFTWk5hUlNPa0VDcnY3UHZQRlhORWpjek1xUlhqaTJMdDFJZUwwLXlNMTBmS1I5Tk1obHhOeTlBTEE0Uk83azNWRjk1b0s2NFFib25nWkUyQ2JteGxrWXI1WkU1a0R5cG1KcF9hbzBwYjZnMQ?oc=5"
-  },
-  {
-   "id": "335f86b5ce67",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 수출통제 불똥, AI 데이터센터 관련주 강타 - 연합뉴스",
-   "desc": "美 수출통제 불똥, AI 데이터센터 관련주 강타 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:37",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lUHFrdnVjUUJHTlNlajJNQl9xdmY3Qy05Y3dNbUVzcXBlNDNGQl82bDlYeUNjN0pvVmdTSHVZRjdiZlNsY3lRcVVTT2EyWHFLQlhlblBEV3dPaU3SAWBBVV95cUxOZURoamxxN1NmOHYtZjRwc2J1aTB2Y0FTMlAtYkRkNWdpR1ZLRkJ4Z1ZJNklaZWRvYWNqRFVPaG5JYW1aS1h0cVpJVWZBcXU1UHg2TVBuZ0IycjZSLVBzYkM?oc=5"
-  },
-  {
-   "id": "3618ec164df3",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 수출통제 불똥, AI 데이터센터 관련주 강타 - 매일경제 마켓",
-   "desc": "美 수출통제 불똥, AI 데이터센터 관련주 강타 매일경제 마켓",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:37",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5naXBmN09rVmFWc0ptUlZkbzJDb1VRS1NfZEJSMXNOaXpScnhjZjRYbDZ2Yl9seG0tVk1iczIwZHlxZGppVnVKTXdaVkFHaWRqTWc?oc=5"
-  },
-  {
-   "id": "112089a0b6f8",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 수출통제 불똥, AI 데이터센터 관련주 강타 - 연합뉴스",
-   "desc": "美 수출통제 불똥, AI 데이터센터 관련주 강타 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:37",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lRGhqbHE3U2Y4di1mNHBzYnVpMHZjQVMyUC1iRGQ1Z2lHVktGQnhnVkk2SVplZG9hY2pEVU9obklhbVpLWHRxWklVZkFxdTVQeDZNUG5nQjJyNlItUHNiQ9IBYEFVX3lxTE5lRGhqbHE3U2Y4di1mNHBzYnVpMHZjQVMyUC1iRGQ1Z2lHVktGQnhnVkk2SVplZG9hY2pEVU9obklhbVpLWHRxWklVZkFxdTVQeDZNUG5nQjJyNlItUHNiQw?oc=5"
-  },
-  {
-   "id": "03041b0b9aac",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ - 연합뉴스",
-   "desc": "뉴욕증시, 나흘 랠리 마감…美반도체 수출규제에 나스닥 1.1%↓ 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:35",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbG9wNmYtUzliTHVmTHRKWm5FUkJraFRnMTFXTVpmOUp1VkVtVDA0N0E2ekhmSUhicmNyQ0FheG9hUDg3a20zRzJDZGUteUhCU2MwdDZlUW1oTk3SAWBBVV95cUxOelVEbUdOX3RMVFc0VkpSZXZWeXFfdWMtbE8xM3V0SWdJYXp1Ykc0NlluWWt5NHJDN3FQOU9EVzNSTzVXVjJidGdQcENWcC03TUZlenMzUUgyU2lycTNVbmI?oc=5"
-  },
-  {
-   "id": "2ab4b7db4269",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"조희대 탄핵 반대\" 밤새 들끓은 대학가…9개 대학 규탄 결의",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 06:35",
-   "url": "https://www.hankyung.com/article/2026122365997"
-  },
-  {
-   "id": "45c6c065d684",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "뉴욕증시, AI 반도체 수출규제에 하락…엔비디아 4.6%↓·신용등급 강등 - 디지털데일리",
-   "desc": "뉴욕증시, AI 반도체 수출규제에 하락…엔비디아 4.6%↓·신용등급 강등 디지털데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:34",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VMEFvWDlPOUtZZXZId0ZISXEzOWhvUG5Eb1Rzc01rRWZxenFCdlN1al9IN2Nyd0djampIeV9zbElZMURvQ1NpLUVxam95V05SRGhYdnZoRmlMNGQ2RzNtTDVxcEM?oc=5"
-  },
-  {
-   "id": "9b50d77d30f5",
-   "cat": "증권",
-   "tags": [],
-   "title": "'공포에 던지지 마라'…코스피 7500 전망한 전문가의 조언 [2027 증시를 묻다]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 06:30",
-   "url": "https://www.hankyung.com/article/2026121506776"
-  },
-  {
-   "id": "d6de54a38f03",
-   "cat": "증권",
-   "tags": [],
-   "title": "코스피 잔치에 소외됐는데…증권가서 나온 '역발상 매수론' [종목+]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-23 06:30",
-   "url": "https://www.hankyung.com/article/2026122257106"
-  },
-  {
-   "id": "7a3579fdf619",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[글로벌 핫이슈] 미국의 중국행 AI칩 수출통제에 글로벌 무역체제 일파만파 우려 - 포커스온경제",
-   "desc": "[글로벌 핫이슈] 미국의 중국행 AI칩 수출통제에 글로벌 무역체제 일파만파 우려 포커스온경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:21",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RdVJpN1VZRmx4cUZ0eEM2ZzBsNHRPU3VIRFIxVHVoWmV1eEo3dDdDUmpqa05sdWJ0YmtSOXgwbTdTM3hQYlBIVDYyMVQwNVBKeURSOGwwUnFkZnBpNFVJ?oc=5"
-  },
-  {
-   "id": "7d4273c3476b",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "美 반도체지수 4.6% 급락…대중 수출 규제·엔비디아 신용등급 강등 - 뉴스1",
-   "desc": "美 반도체지수 4.6% 급락…대중 수출 규제·엔비디아 신용등급 강등 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:21",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1cExDbTg4US1ZUGNmSGlTMlJ2cHprdXN4bHFkXzd0U1VITkFfNllaVGVlVTNYbUJ1WlJJUlZaTHB2ZXhxZ3ZrbHBVdk12TUhZcXpycmlaRWFRX3dJeE9sRzBUTVVNOUE?oc=5"
-  },
-  {
-   "id": "3e365f35f455",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "블룸버그 \"美 반도체 수출 통제 법안, 미중 무역 휴전 무너뜨릴 가능성\" - 머니투데이",
-   "desc": "블룸버그 \"美 반도체 수출 통제 법안, 미중 무역 휴전 무너뜨릴 가능성\" 머니투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:20",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WQ2t2M2RrUU5hMjB3N1F3N1ltYWJPVVVxQk1ubVd0cEowTE85NTAtOWFfbmc0SkV4SE1JakU3ekNBb0dNNGJ4WnRfTTJZZnBCRjVBLXFmVmlya1BiTUViZ1ZfTndsT19V0gFuQVVfeXFMTUNNWWhOYWxlNnpZNFNyX1RuaVZPU2E2bVZxMVhnWXlwSnBmUTRZc295c2JqSmxnZE5kaVRDdlhQaERTNWxaTmhySjIwRFd0XzFaZFVKQlRPaXQ4U0ZBbXhkTllvV2NCSEdPc3YyWUE?oc=5"
-  },
-  {
-   "id": "c47fa3c19090",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 반도체 수출통제 대폭 강화 법안에 '침묵' - 전남일보|진일보",
-   "desc": "트럼프, 반도체 수출통제 대폭 강화 법안에 '침묵' 전남일보|진일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:15",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Fb0xGMUtIdi1STVB2dEJaTWRORmZ5V0pOUE9mN0FXaGtqUDhaOHVlclM4SG4zY1hGdHZZc0pCcDZaNmlrV1lQTUJySnNZNE9Sb1dkejRQb3VwX3JZMDdtX2RERVEweDRHbW1iZlZzNA?oc=5"
-  },
-  {
-   "id": "4f0634b79bf1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "EU, ‘유제품 보복 관세’ 中 WTO에 제소… “11.7% 부과는 규칙 위반” - 글로벌이코노믹",
-   "desc": "EU, ‘유제품 보복 관세’ 中 WTO에 제소… “11.7% 부과는 규칙 위반” 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:15",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbE9nRkNUV1RGQTlCb2g0dW5FUjA3eFMxbENNaTBrc3JGWWpNVktGRHdQQTRzenJORmJRcjR5ZTVDdmdUWm5EVkx6bzlILXl0RlItQlgtb0RLZXBmQTVxU0w5ckZKLUNTMlNZN3R1VGxRNC1qMk1BQTItQnBFNV9fXzNR?oc=5"
-  },
-  {
-   "id": "a883c602bcf4",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제에 中·동맹국 동시 반발…中 보복 예고·EU \"주권 침해\" - 뉴스핌",
-   "desc": "美 반도체 수출통제에 中·동맹국 동시 반발…中 보복 예고·EU \"주권 침해\" 뉴스핌",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:08",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZVXFiQVRNVVZXRlQxS2Fla216eDhSS0huaTRUQlFmV0tLTlpRS3ZLVUZiUUdlYXFGT0g1YUdxMERKRl9hcUd3VzBoaGkzaUVTUXlkWld2d1FfRS15?oc=5"
-  },
-  {
-   "id": "32779c6e1f06",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[속보]美증시, 반도체 수출통제법에 휘청…엔비디아 4.6%↓ - 이데일리",
-   "desc": "[속보]美증시, 반도체 수출통제법에 휘청…엔비디아 4.6%↓ 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:08",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVY0bGNKc1ZfN2o0LWJ0NDhZaUZYMnJEVjAyM1VkNFdMY1YweGtycERzb2tZQ3JoQVduRzlYME8tLTQyYmhHQ2ZUU1FFZUhzYVBMVG1Ra0owS3JrX3BBYVhCNVRmOGdPbHdwMVpBNVNRMjQzTVQwRkxMaFowVDZWWg?oc=5"
-  },
-  {
-   "id": "3f01534f7e7b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "뉴욕증시, 美 반도체 수출 규제 여파에 하락…나스닥 1.08%↓ - 블루밍비트",
-   "desc": "뉴욕증시, 美 반도체 수출 규제 여파에 하락…나스닥 1.08%↓ 블루밍비트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:03",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45SUNuSVFKUGZ2eXpINEtLelZUNVdwclJia2Q3WDFXay1DXzZocE45dkp5RFFKT2FyLU11elRTMmp4dWM1Q1ZBZW5LNDVwTmhK?oc=5"
-  },
-  {
-   "id": "ad291407e052",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 의회, AI 칩 수출통제법 만장일치 통과…EU·중국 “주권 침해” 반발 - 제민일보",
-   "desc": "미 의회, AI 칩 수출통제법 만장일치 통과…EU·중국 “주권 침해” 반발 제민일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:01",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NOXJOdUJReU8xRmdUTWVjRERLLUh0N1ZQdjVhalRBVkhWNjB1c3JfSWxwM1RDVVJvZE1WSXRyZEtlNWhpbGFVNk90RDAxd0xHeGdPdGRkYmZwUGd4V0FsNC1qZk1pXzQ?oc=5"
-  },
-  {
-   "id": "456303e52f6f",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[글로벌 핫이슈] 미국의 중국행 AI칩 수출통제에 글로벌 무역체제 일파만파 우려 - 포커스온경제",
-   "desc": "[글로벌 핫이슈] 미국의 중국행 AI칩 수출통제에 글로벌 무역체제 일파만파 우려 포커스온경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 06:01",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9od0NYN09MT0tLT2FCTmNybHdENVRydTlvNmxwQzh2WGZpR21PNzJQVGd3eXhROFlYMHRESS13T244Q01UaVRrSG9wUUhpNE1PVkhTVnhnSXAxSHFGTXpKMA?oc=5"
-  },
-  {
-   "id": "10f40327fe21",
-   "cat": "IT",
-   "tags": [],
-   "title": "블랙앵거스 반값…이마트, 24일부터 연말 할인전",
-   "desc": "[지디넷코리아]이마트가 크리스마스와 연말 모임 수요를 겨냥해 고기와 생선회, 델리 먹거리를 할인한다. 케이크와 선물용 완구에도 가격 할인과 구매금액별 혜택을 마련했다.이마트는 오는 24일부터 30일까지 창립 33주년…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 06:00",
-   "url": "https://zdnet.co.kr/view/?no=20261222170108"
   }
  ]
 }
