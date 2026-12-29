@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-29 20:00",
+ "updated": "2026-12-29 20:15",
  "count": 4000,
  "items": [
+  {
+   "id": "8cf070a9a498",
+   "cat": "IT",
+   "tags": [],
+   "title": "미국선 '합의금 35억'?…개인정보 줄줄이 털려도 회사에 소송 어려운 이유 [이슈+]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-29 20:00",
+   "url": "https://www.hankyung.com/article/202612298975g"
+  },
+  {
+   "id": "0f8645cd0325",
+   "cat": "사회",
+   "tags": [],
+   "title": "상속인 한 명만 반대해도…창업주 지분 75% 의결권이 멈춘다 [조웅규의 상속인사이트]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 20:00",
+   "url": "https://www.hankyung.com/article/202612285659i"
+  },
   {
    "id": "b2d284252a84",
    "cat": "IT",
@@ -11,6 +31,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 19:59",
    "url": "https://zdnet.co.kr/view/?no=20261229195954"
+  },
+  {
+   "id": "be61713124e3",
+   "cat": "경제",
+   "tags": [],
+   "title": "세종 이전 공무원 매달 20만원 지원…수도권 통근버스도 운영",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 19:55",
+   "url": "https://www.hankyung.com/article/2026122994357"
+  },
+  {
+   "id": "ac4818929bec",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"천만명이 봤다\" 산타복 입은 카리나, 세계 가장 아름다운 얼굴 2위 등극",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 19:52",
+   "url": "https://www.hankyung.com/article/2026122994337"
   },
   {
    "id": "e64d493348a7",
@@ -37,6 +77,18 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPYjdNblJSNl9RVl9iUlMwMUVielZIS0RzTkZvWjItZUk4Nm9ybjNqM2NGUEFRbWZNVDc2bHRCRmZlbm1wQ0NUTUtKSzNKRWpxOURrZkJSUElqUlBJdlJjLVJWeDdVaTE50gFuQVVfeXFMUHdsVHV4ay1nTTQ5OWs4aWFxRFJ2V09XUTQxNzFJVXduV2lZSG8zcHE2SVdVcE96UmZWV1ctVUk0MVZkN0lEZ0tjQ1pLU2ROcjVqSTRRSGxVZ09GaDRjdEdqQzJCdzBRSVVkMzFmMmc?oc=5"
   },
   {
+   "id": "90b364677c45",
+   "cat": "사회",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "끊이지 않는 실업급여 부정 수급…혈세 2억8000만원 줄줄 샜다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 19:34",
+   "url": "https://www.hankyung.com/article/2026122994127"
+  },
+  {
    "id": "985110083267",
    "cat": "IT",
    "tags": [],
@@ -47,6 +99,26 @@
    "url": "https://www.hankyung.com/article/2026122994087"
   },
   {
+   "id": "aae38a33e95b",
+   "cat": "사회",
+   "tags": [],
+   "title": "국회 찾은 고교생들 \"후생가외\" 일침…대법원장 탄핵 규탄",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 19:20",
+   "url": "https://www.hankyung.com/article/202612299402H"
+  },
+  {
+   "id": "48fd102cf0d6",
+   "cat": "경제",
+   "tags": [],
+   "title": "은행 해킹도 무섭지만…재테크 맡긴 AI 에이전트도 위험하다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 19:12",
+   "url": "https://www.hankyung.com/article/202612299392i"
+  },
+  {
    "id": "2344d5481751",
    "cat": "국제",
    "tags": [],
@@ -55,6 +127,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-29 19:02",
    "url": "https://www.hankyung.com/article/202612299052i"
+  },
+  {
+   "id": "0ed175887fa1",
+   "cat": "사회",
+   "tags": [],
+   "title": "AI로 하루 만에 만들었는데…13일 만에 1만명 몰린 사이트 [이슈+]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-29 19:00",
+   "url": "https://www.hankyung.com/article/202612298320H"
   },
   {
    "id": "2cb21d1cb1d6",
@@ -408,7 +490,7 @@
    "id": "dbeaefdd5cc5",
    "cat": "경제",
    "tags": [],
-   "title": "\"정부는 손 떼라\" 한국 압박하더니…30년 만에 돌변한 IMF",
+   "title": "한국에 혹독한 요구하더니 '돌변'…30년 만에 판 뒤집혔다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-29 18:10",
@@ -452,7 +534,7 @@
    "id": "c36b5dd6eb95",
    "cat": "경제",
    "tags": [],
-   "title": "\"1.5억 반납해도 괜찮아\"…주택연금 해지 '역대 최대'",
+   "title": "1억5000만원씩 토해내면서도…주택연금 해지하는 이유",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-29 18:06",
@@ -844,7 +926,7 @@
    "id": "6183bf5e67e3",
    "cat": "사회",
    "tags": [],
-   "title": "서울시, 한양도성 세계유산 등재 철회 검토",
+   "title": "'한양도성 세계유산' 주민 반대로 제동",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-29 17:48",
@@ -922,7 +1004,7 @@
    "id": "5ef011ab61ec",
    "cat": "사회",
    "tags": [],
-   "title": "조희대 탄핵심판 첫 변론기일…헌재, 국회에 소추사유 보완 요구",
+   "title": "曺 탄핵심판 첫날부터 양측 격돌…헌재, 국회에 \"소추사유 보완하라\"",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-29 17:45",
@@ -932,7 +1014,7 @@
    "id": "d7fc1e55a66f",
    "cat": "사회",
    "tags": [],
-   "title": "동시다발로 뚫린 의료계…의협·미소몰·메디스태프도 해킹",
+   "title": "의협·미소몰·메디스태프…동시다발로 뚫린 의료계",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-29 17:45",
@@ -986,7 +1068,7 @@
    "id": "99d23954d9b9",
    "cat": "사회",
    "tags": [],
-   "title": "조석래 담당의 '과실치사 → 살인'…검찰 자문의 감정결과로 변경됐다",
+   "title": "조석래 사망 '과실치사 → 살인'…검찰 자문의사 감정결과로 변경",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-29 17:44",
@@ -1124,9 +1206,11 @@
   },
   {
    "id": "0f295fdef1cf",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성전기 'AI서버 호황'…영업익 2조 시대 열었다",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "마이크론도 손잡았다…사상 초유 '2조 잭팟' 터진 한국 회사",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-29 17:38",
@@ -1568,7 +1652,7 @@
    "id": "c227492be2c2",
    "cat": "경제",
    "tags": [],
-   "title": "\"생산적 금융, 수도권 쏠림 과제\"",
+   "title": "김수진 센터장 \"생산적 금융, 첫해 목표 40% 달성\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-29 17:26",
@@ -8196,6 +8280,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 08:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GVkFaSURMZnppeWoxRGlLeFg5Qmp3ZTNKOXVnS3RqVzFHV0hVejVvdDQ5alg3S1Rad0Iyd0w1YTZsRVZYaHBVTUI3YjlyT1dkdG5lQmtDWUxZNFdFZzJMVXZtcHFnelpuYmc?oc=5"
+  },
+  {
+   "id": "9f50680ec4ce",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[IB토마토]한국타이어, 관세 돌파구 찾았지만…3053억 풋옵션 코앞 - 뉴스토마토",
+   "desc": "[IB토마토]한국타이어, 관세 돌파구 찾았지만…3053억 풋옵션 코앞 뉴스토마토",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 08:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hTDNibU9Vb04zWFE4cm9oRWxnMEtKVDYwc19lZzByM013bnpVbUc2YlZHRERSYkxtYzN6ZWNEVVExNFZBeWpvVUowZ2xXaldrQ2dsRGxoQnRCMkRuNzlnRA?oc=5"
   },
   {
    "id": "3ab0e28887c2",
@@ -43197,102 +43293,6 @@
    "src": "디일렉",
    "date": "2026-12-23 16:51",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67337"
-  },
-  {
-   "id": "482136557266",
-   "cat": "국제",
-   "tags": [],
-   "title": "명문대 '하이패스'였는데…AI 부정행위 의혹에 대회 '발칵'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 16:51",
-   "url": "https://www.hankyung.com/article/2026122385087"
-  },
-  {
-   "id": "1524e95e1e8b",
-   "cat": "IT",
-   "tags": [],
-   "title": "대학생 1인 개발 게임 '포지택스', 스팀 판매량 70만장 돌파",
-   "desc": "[지디넷코리아]국내 대학생이 혼자 개발한 인디게임 '포지택스'가 글로벌 PC 게임 유통 플랫폼 스팀에서 누적 판매량 70만장을 돌파했다. 개발자는 이용자 의견을 반영해 후반부 콘텐츠를 확대할 계획이다.그레이브야드 데…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 16:50",
-   "url": "https://zdnet.co.kr/view/?no=20261223164617"
-  },
-  {
-   "id": "2dc7008d6c72",
-   "cat": "경제",
-   "tags": [],
-   "title": "한화시스템, 레이저 대공무기 '천광' 추가 양산 계약…1653억원 규모",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 16:50",
-   "url": "https://www.hankyung.com/article/202612238536i"
-  },
-  {
-   "id": "c0c52d1b29a3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)SIMPAC - [기재정정]주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:49",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000687"
-  },
-  {
-   "id": "ffeee491b1fb",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)아인스팩씨엔에스 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:49",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000665"
-  },
-  {
-   "id": "edbcc14762ee",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)SK증권 - 주요사항보고서(자기주식처분결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 16:48",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000667"
-  },
-  {
-   "id": "e09312625962",
-   "cat": "경제",
-   "tags": [],
-   "title": "오래 쓸수록 더 믿음이 가는 'LG 인덕션'…10명중 7명 \"또 산다\"",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 16:48",
-   "url": "https://www.hankyung.com/article/2026122370971"
-  },
-  {
-   "id": "26f6eed0fb74",
-   "cat": "사회",
-   "tags": [],
-   "title": "한국교육시설안전원, 보수 시급한 학교, 데이터로 찾아 지원…위험 미리 읽어 안전 지킨다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 16:48",
-   "url": "https://www.hankyung.com/article/2026122371001"
-  },
-  {
-   "id": "9e752c84c239",
-   "cat": "IT",
-   "tags": [],
-   "title": "LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-23 16:47",
-   "url": "https://www.hankyung.com/article/202612238557i"
   }
  ]
 }
