@@ -1,7 +1,121 @@
 {
  "month": "2026-12",
- "count": 18978,
+ "count": 19012,
  "items": [
+  {
+   "id": "77f74132a8c0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)텔콘RF제약 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000687"
+  },
+  {
+   "id": "a9930b52e4c5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)계룡건설산업 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800904"
+  },
+  {
+   "id": "563e2eacaec2",
+   "cat": "업무",
+   "tags": [],
+   "title": "창원기전, 경영권 프리미엄 82% 얹어 엘티씨 2000억원에 인수",
+   "desc": "SK하이닉스 전력 인프라 구축업체 창원기전이 반도체·디스플레이 소재업체 엘티씨를 2000억원에 인수한다. 시가총액 4200억원 수준인 엘티씨의 지분 26.07%를 인수하면서 82%에 달하는 경영권 프리미엄을 지불한다…",
+   "src": "디일렉",
+   "date": "2026-12-29 17:09",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67576"
+  },
+  {
+   "id": "0e01ea4cdcda",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "SFA반도체, 834억원 투입해 생산능력 확대",
+   "desc": "SFA반도체가 고객 요구에 따라 일부 제품 생산능력을 기존 7배 수준으로 확대한다. 투자 규모는 지난해 본사 증설 투자액의 약 6.4배에 달한다.29일 SFA반도체는 생산능력 확대를 위한 시설투자를 결정했다고 공시했…",
+   "src": "디일렉",
+   "date": "2026-12-29 17:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67565"
+  },
+  {
+   "id": "1125c6873a32",
+   "cat": "업무",
+   "tags": [],
+   "title": "수산아이앤티, 암호화 통신에 PQC 적용...단계적 전환 지원",
+   "desc": "수산아이앤티가 유해사이트 차단 솔루션 'eWalker SWG'와 보안 소켓 계층(SSL) 가시성 솔루션 'ePrism SSL VA'에 국제 표준 기반 하이브리드 양자내성 키 교환 기술을 적용했다고 29일 밝혔다.이…",
+   "src": "디일렉",
+   "date": "2026-12-29 17:04",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67573"
+  },
+  {
+   "id": "454eceabf4c0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대우건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800923"
+  },
+  {
+   "id": "649593639156",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)서한 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900910"
+  },
+  {
+   "id": "c45aad134d04",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바 공습에 너도나도 \"국제법 위반\"…美 처벌 가능할까",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-29 17:01",
+   "url": "https://www.hankyung.com/article/202612298902i"
+  },
+  {
+   "id": "3614806cb226",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)금양그린파워 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900893"
+  },
+  {
+   "id": "5cec0fdf4c16",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)졸스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 17:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900916"
+  },
   {
    "id": "4e06f79fbc89",
    "cat": "IT",
@@ -11,6 +125,58 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 17:00",
    "url": "https://zdnet.co.kr/view/?no=20261229100812"
+  },
+  {
+   "id": "212ed690d136",
+   "cat": "일반",
+   "tags": [],
+   "title": "해킹 공포에 뒤집힌 IT 시총…삼성·LG·현대 IT서비스 3사, 네카오 추월",
+   "desc": "삼성SDS와 LG CNS, 현대오토에버 등 국내 IT서비스 3사의 합산 시가총액이 네이버와 카카오를 넘어섰다. 지난해 말까지만 해도 두 플랫폼 기업의 절반에도 못 미쳤지만 1년 만에 7조원 이상 앞질렀다. 잇따른 해…",
+   "src": "전자신문",
+   "date": "2026-12-29 17:00",
+   "url": "https://www.etnews.com/20261229000322"
+  },
+  {
+   "id": "33a0d2b8190a",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"매달 100만원에 취업까지\"…삼성 '파격 지원'에 1만명 취업",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 17:00",
+   "url": "https://www.hankyung.com/article/202612298422g"
+  },
+  {
+   "id": "2d6794431345",
+   "cat": "경제",
+   "tags": [],
+   "title": "코어위브 인수전 변수로 떠오른 MS의 계약 해지권 [김주완의 글로벌 머니 X파일]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 17:00",
+   "url": "https://www.hankyung.com/article/202612297337i"
+  },
+  {
+   "id": "d3868229e48a",
+   "cat": "경제",
+   "tags": [],
+   "title": "한화에어로, 독자 발사체에 페리지 메탄엔진 탑재…2029년 우주수송 목표",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 16:59",
+   "url": "https://www.hankyung.com/article/202612299009i"
+  },
+  {
+   "id": "692c9d5dfc0d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아리바이오홀딩스 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000670"
   },
   {
    "id": "085cf30bc6ff",
@@ -33,6 +199,78 @@
    "url": "https://zdnet.co.kr/view/?no=20261229164713"
   },
   {
+   "id": "ace03df41adc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)고영 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000684"
+  },
+  {
+   "id": "298a6c35bcfe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국피아이엠 - 권리락 (무상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900907"
+  },
+  {
+   "id": "02245bba0efc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)KCC건설 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900873"
+  },
+  {
+   "id": "ba49086d559b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)넥스틴 - 권리락 (무상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900911"
+  },
+  {
+   "id": "4a0ccd18ca1c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800891"
+  },
+  {
+   "id": "4fb3224ba748",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)매일홀딩스 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000677"
+  },
+  {
    "id": "14e3d07da88a",
    "cat": "IT",
    "tags": [],
@@ -41,6 +279,19 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 16:53",
    "url": "https://zdnet.co.kr/view/?no=20261229164929"
+  },
+  {
+   "id": "818d8b2827f5",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)한국첨단소재 - 합병등종료보고서 (자산양수도)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000669"
   },
   {
    "id": "48dfee8eb110",
@@ -61,6 +312,67 @@
    "src": "디일렉",
    "date": "2026-12-29 16:52",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67560"
+  },
+  {
+   "id": "4e94a121ce50",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)앤디포스 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000651"
+  },
+  {
+   "id": "913aaec9213b",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)한국첨단소재 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900843"
+  },
+  {
+   "id": "400ebcfef3aa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱글로벌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800839"
+  },
+  {
+   "id": "e23f6988c6f2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)그린플러스 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000664"
+  },
+  {
+   "id": "37c0602758e5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)원 - 최대주주변경을수반하는주식양수도계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 16:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900832"
   },
   {
    "id": "1a4a355612fe",
@@ -93,6 +405,16 @@
    "src": "DART 공시",
    "date": "2026-12-29 16:46",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000622"
+  },
+  {
+   "id": "823fcfd003ed",
+   "cat": "경제",
+   "tags": [],
+   "title": "연봉 8500만원 직장인 세금 55만원 던다…'스텔스 증세' 수술",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 16:45",
+   "url": "https://www.hankyung.com/article/2026122989567"
   },
   {
    "id": "ffdca2151cd9",
@@ -394,6 +716,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900796"
   },
   {
+   "id": "7ffd75049ca4",
+   "cat": "경제",
+   "tags": [],
+   "title": "편의점서도 '로켓페이' 쓴다…쿠팡, 오프라인 결제 진출",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 16:28",
+   "url": "https://www.hankyung.com/article/202612298795g"
+  },
+  {
+   "id": "1657a5dee64a",
+   "cat": "경제",
+   "tags": [],
+   "title": "현대家 결혼 후 방송 떠났던 노현정…20년 만에 '깜짝 행보'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 16:28",
+   "url": "https://www.hankyung.com/article/202612298893H"
+  },
+  {
    "id": "9706811b3930",
    "cat": "공시",
    "tags": [
@@ -496,6 +838,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-29 16:20",
    "url": "https://zdnet.co.kr/view/?no=20261229160659"
+  },
+  {
+   "id": "4817b3f52081",
+   "cat": "경제",
+   "tags": [],
+   "title": "오뚜기 사위 김재우가 움직였다…한 달 새 '1만주' 매입",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 16:20",
+   "url": "https://www.hankyung.com/article/202612298450g"
   },
   {
    "id": "ea0f2f5179ea",
@@ -656,6 +1008,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-29 16:09",
    "url": "https://www.hankyung.com/article/2026122988527"
+  },
+  {
+   "id": "5455d4cfd164",
+   "cat": "경제",
+   "tags": [],
+   "title": "신한금융 '신한 슈퍼SOL' 이용자수 1300만명 넘겼다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-29 16:08",
+   "url": "https://www.hankyung.com/article/202612298758i"
   },
   {
    "id": "23a601526c01",
@@ -952,6 +1314,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 15:55",
    "url": "https://www.hankyung.com/article/2026122976651"
+  },
+  {
+   "id": "4b0ce90c2727",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "체육공단, 에콜리안 제천 조기 이관 협약",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-29 15:55",
+   "url": "https://www.hankyung.com/article/202612298793i"
   },
   {
    "id": "d6d22130e54b",
@@ -1692,6 +2064,18 @@
    "src": "DART 공시",
    "date": "2026-12-29 14:50",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000388"
+  },
+  {
+   "id": "0a3df0a358cb",
+   "cat": "일반",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "문체부 한중 FTA 후속 협력 위한 TF 시동…콘텐츠·관광 성장동력 찾는다",
+   "desc": "문화체육관광부가 한중 자유무역협정(FTA) 서비스·투자 후속 협상 타결을 계기로 콘텐츠·관광업계의 중국 진출 확대에 나선다. 영화에 한정됐던 공동제작 대상을 드라마와 애니메이션, 예능, 다큐멘터리로 넓히고 중국 23…",
+   "src": "전자신문",
+   "date": "2026-12-29 14:50",
+   "url": "https://www.etnews.com/20261229000356"
   },
   {
    "id": "b95ad104b8cf",
