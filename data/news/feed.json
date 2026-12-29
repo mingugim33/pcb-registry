@@ -1,7 +1,115 @@
 {
- "updated": "2026-12-29 13:30",
+ "updated": "2026-12-29 13:45",
  "count": 4000,
  "items": [
+  {
+   "id": "111d27c01e15",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000266"
+  },
+  {
+   "id": "dbb08e80340f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000258"
+  },
+  {
+   "id": "4b7393ce916d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)버넥트 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900272"
+  },
+  {
+   "id": "2e6f4eba85c5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)알체라 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900295"
+  },
+  {
+   "id": "4ec412fb95ef",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨앤투스 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900299"
+  },
+  {
+   "id": "4e18c1cbb9c5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HL D&I - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229800277"
+  },
+  {
+   "id": "a66de9adb732",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코위버 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000249"
+  },
+  {
+   "id": "4a4df5ac0e91",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)다보링크 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229000250"
+  },
+  {
+   "id": "78fc5a35b0d2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)오이솔루션 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-29 13:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261229900274"
+  },
   {
    "id": "ecfdaddbe51e",
    "cat": "공시",
@@ -240,7 +348,7 @@
    "id": "bf797248a348",
    "cat": "IT",
    "tags": [],
-   "title": "PC에 깐 클로드, 컴퓨터 고유번호부터 회사 보안체계까지 들여다봤다",
+   "title": "컴퓨터 속까지 들여다본 클로드…논란 일자 결국 기능 삭제",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-29 12:11",
@@ -43200,102 +43308,6 @@
    "src": "한국경제 국제",
    "date": "2026-12-23 09:45",
    "url": "https://www.hankyung.com/article/202612237115i"
-  },
-  {
-   "id": "06c5faf1bbcc",
-   "cat": "IT",
-   "tags": [],
-   "title": "SKT·싱텔, 6G 시대 '업링크' 주목…로봇·자율주행 제어 핵심",
-   "desc": "[지디넷코리아]SK텔레콤과 싱가포르 최대 통신사 싱텔이 로봇과 자율주행 시대를 맞아 6세대 이동통신(6G) 핵심 과제로 '업링크' 성능 향상을 꼽았다.SK텔레콤은 싱텔과 지난 2년간 협력 성과를 담은 6G 공동 백서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 09:44",
-   "url": "https://zdnet.co.kr/view/?no=20261223094210"
-  },
-  {
-   "id": "b1747fdfc0db",
-   "cat": "IT",
-   "tags": [],
-   "title": "코오롱, 피지컬 AI 방산에 도전장…본에이아이와 맞손",
-   "desc": "[지디넷코리아]코오롱그룹이 첨단 복합소재 기술에 피지컬 인공지능(AI)을 접목해 무인항공기와 무인차량, 무인선박 등 글로벌 무인체계 시장 공략에 나선다.코오롱스페이스웍스는 지난 22일 AI 방산 기업 본에이아이와 인…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 09:44",
-   "url": "https://zdnet.co.kr/view/?no=20261223094430"
-  },
-  {
-   "id": "60c20496716b",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"언제 다 정리하지\"...아이 사진 찍다 AI앱 만든 아빠",
-   "desc": "[지디넷코리아]“아이가 처음 나간 수영 대회에서 찍은 수십 장의 사진들을 보며 기쁨보다 ‘이걸 언제 다 정리하지’라는 막막함이 먼저 들었다.”최종배 트레멘더스랩스 대표가 사진 정리 앱을 개발한 계기다. 스마트폰으로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 09:44",
-   "url": "https://zdnet.co.kr/view/?no=20261223094404"
-  },
-  {
-   "id": "1769fa42794d",
-   "cat": "IT",
-   "tags": [],
-   "title": "SAP, AI 대체 우려 속 피그먼트 인수 추진…7년 만에 최대 M&A",
-   "desc": "[지디넷코리아]SAP가 7년 만에 최대 규모의 인수합병(M&A)을 추진한다. 인공지능(AI) 에이전트가 서비스형 소프트웨어(SaaS)를 대체할 수 있다는 이른바 '사스포칼립스' 우려에 대응하려는 행보로 풀이된다.23…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 09:43",
-   "url": "https://zdnet.co.kr/view/?no=20261223090520"
-  },
-  {
-   "id": "c9e61f1c0662",
-   "cat": "IT",
-   "tags": [],
-   "title": "美 빅테크 내년 1조 달러 투자…AI 자본 조달 시험대",
-   "desc": "[지디넷코리아]미국 빅테크 기업들의 내년 1조 달러(약 1340조원) 규모 설비투자 실행 여부가 인공지능(AI) 산업의 자본 조달 가능성을 가르는 분수령이 될 전망이다.월스트리트저널(WSJ)은 22일(현지시간) 내년…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 09:43",
-   "url": "https://zdnet.co.kr/view/?no=20261223094059"
-  },
-  {
-   "id": "9a96d902e92a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미국 관세 18%로 인하… 인도네시아 제품 1,819개 관세 면제 유지 - IDNFinancials",
-   "desc": "미국 관세 18%로 인하… 인도네시아 제품 1,819개 관세 면제 유지 IDNFinancials",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 09:40",
-   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQTFlvMndpVE40Sm9OTTRhMF9LYktmYnpxVGNrNmxOVzNIVEVsQ3BGQks1c2VWZGpBTVlzX2hXYTM1WUtsSzBTMnJhZldUendONG9tM3ZhQmZPa0hVYmhOU25TcmcyZWtlM0duSVdVMjQ2TTNmWkRyNFpWWmJZY0FId1BDZ2c1bHlaOGlfcUxnN1JESGQ4STNweXJ3UjRYd0xvaGROYm1oMHdXRllKc2hVVjZLRHRNN256UzQzVDF0NUhyQzhSTG1pVF9OYWhDVUZfaTV2VXBIN0h2Z2E3Z212R1llSVIyTVpRa1h5Sk14WFU5VW5uQU9rcENQU012Nk1PdVFUVEs0RnJlX3MyQlFKR1pINzlHQkpoaFN3VEw0Q2d0Yl9LaFFHajRzREpVclI3WDlGQkdCSWVOcWFneVdjWVBwWFAzSFpBa3JkaWpqLXFWd2cwcEtkdmVLczFySG85enRXQ0ZXOC0?oc=5"
-  },
-  {
-   "id": "fb1e07c1c411",
-   "cat": "IT",
-   "tags": [],
-   "title": "‘인스타카트 인수’ 도어대시, 법무부 심층 반독점 심사 받는다",
-   "desc": "[지디넷코리아]도어대시의 170억 달러(약 22조 7749억원) 규모 인스타카트 인수 거래가 미국 법무부의 심층 반독점 심사를 받게 됐다. 이번 조사로 규제 당국의 심사 절차가 수개월 추가 소요될 수 있다.22일(현…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 09:39",
-   "url": "https://zdnet.co.kr/view/?no=20261223093356"
-  },
-  {
-   "id": "0fca229aa981",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 의회 AI칩 수출통제에 中·日·유럽 강력 반발...韓 반도체 새우등 터지나 - 생생비즈플러스",
-   "desc": "美 의회 AI칩 수출통제에 中·日·유럽 강력 반발...韓 반도체 새우등 터지나 생생비즈플러스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 09:37",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12N29KNkFmSUtYeDQ3bDMzYTZteXF4OHZOUXd3cVdqaV95WXRLcnd6TUh2cWExV2JqY3pxaUswcTdHTFVJbU0yVl9KeTM5czU1TkVKS2JGZzJWOUVXOFVoQkV0SFZ4SDBfWDBjSQ?oc=5"
-  },
-  {
-   "id": "516a226ccf6b",
-   "cat": "업무",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "하이퍼엑셀, 정부 중남미 사절단 동행…\"멕시코 AI인프라 시장 공략\"",
-   "desc": "[지디넷코리아]인공지능(AI) 반도체 스타트업 하이퍼엑셀이 정부 주관 '중남미 AI·디지털정부 민관협력사절단'에 참여해 멕시코 정부, 관계기관과 AI 인프라 협력 방안을 논의했다고 23일 밝혔다. 북미 시장에 이어…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 09:37",
-   "url": "https://zdnet.co.kr/view/?no=20261223093034"
   }
  ]
 }
