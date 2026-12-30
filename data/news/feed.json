@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 02:00",
+ "updated": "2026-12-31 02:15",
  "count": 4000,
  "items": [
+  {
+   "id": "c8d1af0a4e02",
+   "cat": "업무",
+   "tags": [],
+   "title": "Omdia: LG Display's share of the smartphone OLED market passes 20% for the first time in 2026",
+   "desc": "LG Display 's share of the global smartphone OLED panel market reaches 20.2% in 2026 by revenue, according to Omdia. Thi…",
+   "src": "OLED-Info",
+   "date": "2026-12-31 00:55",
+   "url": "https://www.oled-info.com/omdia-lg-displays-share-smartphone-oled-market-passes-20-first-time-2026"
+  },
   {
    "id": "41a969a262ff",
    "cat": "경제",
@@ -479,6 +489,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-30 20:45",
    "url": "https://www.hankyung.com/article/2026123021467"
+  },
+  {
+   "id": "f8b0d4e89a5c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 관세에 글로벌 車산업 휘청, 스텔란티스 3조 7000억 손실 전망 - 다나와 자동차",
+   "desc": "트럼프 관세에 글로벌 車산업 휘청, 스텔란티스 3조 7000억 손실 전망 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 20:40",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KR0hUQlpPS2V2TE12YkRQbW9HWE9CUF92aWVLczZlaTgzazNhOFlFM18wLWtrRHRyRlVObGh6VVgtRnRBUlloZHVyLUJsWFBBTkI0Z2htY3Nrb282MmpV?oc=5"
   },
   {
    "id": "1149be12b591",
@@ -1216,7 +1238,7 @@
    "id": "a24d9b265c2a",
    "cat": "IT",
    "tags": [],
-   "title": "[단독] 큐로셀, CAR-T 치료제, '림카토' 첫 상업 투여",
+   "title": "[단독] 큐로셀, CAR-T 치료제 '림카토' 첫 상업 투여",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-30 18:01",
@@ -43053,28 +43075,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 16:40",
    "url": "https://zdnet.co.kr/view/?no=20261224163746"
-  },
-  {
-   "id": "1f7b833bea39",
-   "cat": "업무",
-   "tags": [],
-   "title": "이녹스리튬, 고순도 수산화리튬 공급…고객사 삼성SDI 유력",
-   "desc": "이녹스리튬이 국내 주요 배터리 기업에 고순도 수산화리튬 양산품을 공급한다. 고객사명은 공개하지 않았지만 삼성SDI가 유력하다.이녹스리튬은 고객사로부터 최종 품질 승인을 획득하고 양산 공급을 시작했다고 24일 밝혔다.…",
-   "src": "디일렉",
-   "date": "2026-12-24 16:39",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67363"
-  },
-  {
-   "id": "0be09dc0bff3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)삼천당제약 - 주요사항보고서(신주인수권부사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 16:39",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000530"
   }
  ]
 }
