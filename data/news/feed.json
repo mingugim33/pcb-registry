@@ -1,7 +1,65 @@
 {
- "updated": "2026-12-30 11:00",
+ "updated": "2026-12-30 11:15",
  "count": 4000,
  "items": [
+  {
+   "id": "abca65d88d00",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)플래티어 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 11:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900185"
+  },
+  {
+   "id": "32476cff6f17",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)플래티어 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 11:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900179"
+  },
+  {
+   "id": "94ddcd63e102",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한익스프레스 - [기재정정]최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 11:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800206"
+  },
+  {
+   "id": "65685f9d80ee",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제넥신 - 투자판단관련주요경영사항 ('GX-I7' 관련 기술료 청구)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 11:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900198"
+  },
+  {
+   "id": "f859d7524c41",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 추가 금리 인상 전망에 '킹달러'…달러 가치 11년 만에 최대폭 상승",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 11:01",
+   "url": "https://www.hankyung.com/article/202612300571i"
+  },
   {
    "id": "047386adbb04",
    "cat": "IT",
@@ -47,6 +105,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261230105349"
   },
   {
+   "id": "1300d24e2800",
+   "cat": "업무",
+   "tags": [],
+   "title": "흔들리는 '엔비디아 천하'…구글, 내년 AI 반도체 생산량 따라잡는다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 10:52",
+   "url": "https://www.hankyung.com/article/202612300520i"
+  },
+  {
    "id": "64c9b99c326e",
    "cat": "공시",
    "tags": [
@@ -57,6 +125,36 @@
    "src": "DART 공시",
    "date": "2026-12-30 10:50",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800178"
+  },
+  {
+   "id": "ae71ab2e6c4d",
+   "cat": "국제",
+   "tags": [],
+   "title": "月 1억원 넘는 트럼프 SNS 선공개 서비스…美 법원 “위헌 소지”",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 10:50",
+   "url": "https://www.hankyung.com/article/202612300464i"
+  },
+  {
+   "id": "c48273b0f090",
+   "cat": "국제",
+   "tags": [],
+   "title": "명품 가격 치솟자 '짝퉁' 시장 급성장…Z세대 3명 중 1명 구매",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 10:48",
+   "url": "https://www.hankyung.com/article/202612300382i"
+  },
+  {
+   "id": "c2e1b4b28876",
+   "cat": "국제",
+   "tags": [],
+   "title": "'60% 세금폭탄이 웬 말'…K배터리 기업 날벼락 맞나",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 10:48",
+   "url": "https://www.hankyung.com/article/202612300580i"
   },
   {
    "id": "9a3dc17580cb",
@@ -125,6 +223,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261230094631"
   },
   {
+   "id": "81232b83a559",
+   "cat": "일반",
+   "tags": [],
+   "title": "“태어나서 18세까지 1인당 4300만원”…저출산에 파격 지원책 꺼낸 대만",
+   "desc": "저출산과 고령화로 인구 감소 위기에 직면한 대만이 내년부터 아동·청소년에게 매달 약 20만원의 성장수당을 지급하는 파격적인 출산·양육 지원책을 추진한다. 출생 직후부터 18세까지 수당을 빠짐없이 받으면 1인당 지원금…",
+   "src": "전자신문",
+   "date": "2026-12-30 10:43",
+   "url": "https://www.etnews.com/20261230000185"
+  },
+  {
+   "id": "fc500481dd63",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "“AI 여파, 철강값 4년 만에 최고”..관세에도 한국산 철강 수요 68% 급증! - 데일리카",
+   "desc": "“AI 여파, 철강값 4년 만에 최고”..관세에도 한국산 철강 수요 68% 급증! 데일리카",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 10:43",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82Q2cyZGFPeWZIN2lPdC1WaDNqcWVNRHNqVUx2RVhpc3ZEUmc4Zm4yR3Faem1pa3VRMjB4OXVsOEdjcmI0SWtxVkpwRkNJeXN5bGtPeVFnNFFybzZmaEpSOTA3NDBDYnNOUTZ0ZS1oc2RiSDlFMnc?oc=5"
+  },
+  {
    "id": "28a507aaafd6",
    "cat": "IT",
    "tags": [],
@@ -133,6 +253,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 10:41",
    "url": "https://zdnet.co.kr/view/?no=20261230102949"
+  },
+  {
+   "id": "f71e9491cd21",
+   "cat": "일반",
+   "tags": [],
+   "title": "크리스마스에 670억 복권 당첨됐는데 1등 주인공 안나타나…“내년 6월 사라진다”",
+   "desc": "유럽의 대표 복권인 유로밀리언스에서 670억원에 이르는 거액의 1등 당첨자가 나왔지만, 당사자가 아직 모습을 드러내지 않아 화제가 되고 있다. 29일(현지시간) 데일리메일은 크리스마스 당일 열린 유로밀리언스 추첨에서…",
+   "src": "전자신문",
+   "date": "2026-12-30 10:40",
+   "url": "https://www.etnews.com/20261230000180"
   },
   {
    "id": "e574d7b8b88f",
@@ -219,6 +349,18 @@
    "url": "https://zdnet.co.kr/view/?no=20261230103550"
   },
   {
+   "id": "383ba13befec",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 대중 반도체 통제법 새해 첫날 자동 발효…복잡해진 한·중·일 '공급망 셈법'",
+   "desc": "미국 연방의회를 통과한 대(對)중국 반도체 수출통제 강화법이 새해 첫날(현지시간) 발효 예정이다. 한·중·일 3국의 공급망 셈법이 극도로 복잡해졌다. 도널드 트럼프 미국 대통령은 지난 27일 “법안이 해롭지만 진행은…",
+   "src": "전자신문",
+   "date": "2026-12-30 10:34",
+   "url": "https://www.etnews.com/20261230000173"
+  },
+  {
    "id": "bc3b5ce7f643",
    "cat": "IT",
    "tags": [],
@@ -227,6 +369,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 10:32",
    "url": "https://zdnet.co.kr/view/?no=20261230102758"
+  },
+  {
+   "id": "318b9f35ce61",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바 때렸다가 혼쭐 나나…美 괴롭힐 뜻밖의 복병",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 10:31",
+   "url": "https://www.hankyung.com/article/202612300497i"
   },
   {
    "id": "ea5703b8b089",
@@ -325,6 +477,18 @@
    "src": "DART 공시",
    "date": "2026-12-30 10:25",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800133"
+  },
+  {
+   "id": "49b7bb060d94",
+   "cat": "국제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "머스크·올트먼·저커버그, 같은 날 의회 선다…첫 동반 증언",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 10:25",
+   "url": "https://www.hankyung.com/article/202612300439i"
   },
   {
    "id": "78a31bc44777",
@@ -467,6 +631,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800105"
   },
   {
+   "id": "d2a3f1f7304c",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 10:10",
+   "url": "https://www.hankyung.com/article/202612298560i"
+  },
+  {
    "id": "8d0d80b98857",
    "cat": "공시",
    "tags": [
@@ -523,6 +697,16 @@
    "url": "https://www.hankyung.com/article/202612300226i"
   },
   {
+   "id": "16fae343e5fe",
+   "cat": "국제",
+   "tags": [],
+   "title": "개미들은 반토막 났는데…월가는 4조원 넘게 챙겼다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 10:04",
+   "url": "https://www.hankyung.com/article/202612300343i"
+  },
+  {
    "id": "ba014161bcf4",
    "cat": "IT",
    "tags": [],
@@ -573,6 +757,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 10:00",
    "url": "https://zdnet.co.kr/view/?no=20261230091844"
+  },
+  {
+   "id": "4698018d8297",
+   "cat": "경제",
+   "tags": [],
+   "title": "'믿을 건 쿠팡뿐, 제발 우리 동네로 와 달라\"…러브콜 폭주",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 10:00",
+   "url": "https://www.hankyung.com/article/202612300041i"
   },
   {
    "id": "9a5c037a1644",
@@ -1696,7 +1890,7 @@
    "id": "1c657f3f4618",
    "cat": "경제",
    "tags": [],
-   "title": "[속보] 11월 생산 0.6% 증가·소매판매 1.8% 감소…투자 1.3%↓",
+   "title": "11월 생산 0.6% 증가·소매판매 1.8% 감소…투자 1.3%↓",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-30 08:03",
@@ -2209,6 +2403,16 @@
    "src": "디일렉",
    "date": "2026-12-30 03:18",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67583"
+  },
+  {
+   "id": "1c122e406c63",
+   "cat": "국제",
+   "tags": [],
+   "title": "유럽연합, 무역 전쟁 방지 위해 중국에 하이브리드차 자발적 수출 제한 요청 - 다나와 자동차",
+   "desc": "유럽연합, 무역 전쟁 방지 위해 중국에 하이브리드차 자발적 수출 제한 요청 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 03:11",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNaVktUW1mSEV4QXpQRjBUUHJ3T1JTdzlIZ3lPb1owMTd4N0F0RGhsRGEwN1F5QWpxUlQ2RFc5SW0ta0Z5clRya2FSbEZoNkNHdEtRXzd0a24teU9Lcm9kR2pWZ0R3SFF3MWpYR3FkRTctMUxfVG1jRGxSbEFnUTdvV090SEFnU2kwWTQ1YUI0NTVJRGgwRWlaWUJlbkdaTXdDWmY0T1NGd0FOb3VfNEF4M2ZSR21yc0JjOURkZGNCdE4tTTc2REVBcjZncldhTGhnT2dRUE4yOEdSZjBldllQcWI2WGpMcmN6NGI5eHFLWlZVSHVBaUg1YjV5bmRDMDFkLXJXRGgxWk1vanJacHJmQ0Znd296YkpIeVEtbFIzM1ZDdHo2VC1scUp5LVFSRWNsS3JfZnBvNVhBT2M?oc=5"
   },
   {
    "id": "c450a1867b0a",
@@ -43025,214 +43229,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 00:30",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DN0t4elFBd2hHWno2bW05Sm1yRjdPWkJRS01GMU41VGEtQWh6MGN4cUxXNWNBNlJNV1piS09Sb1J0Wkp1YkZXd3ZERXJPT1NGNGxFdnQyU293blhlY3Z3MUdjVmQ5aHZpYzU5RTROd0w?oc=5"
-  },
-  {
-   "id": "6decdb2f98dc",
-   "cat": "경제",
-   "tags": [],
-   "title": "트럼프의 새벽 2시 경고[박신영의 개장전 요것만]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 00:25",
-   "url": "https://www.hankyung.com/article/202612249250i"
-  },
-  {
-   "id": "f511ce519d7f",
-   "cat": "업무",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "\"中, 美 반도체 수출통제 강화에 희토류 전면 금수·역외 통제 보복 검토\" - 파이낸셜뉴스",
-   "desc": "\"中, 美 반도체 수출통제 강화에 희토류 전면 금수·역외 통제 보복 검토\" 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 00:19",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nSWNBTTR4X2xzTWFTalA0cjRzOXEtUDYxSjlSN2tMbjFyNVBDV3VQR2djajNqb2FiUkU1UnlvUXg1N3RJOWtQOEhHYnhNdlJRaUJFSnFWMWpHUQ?oc=5"
-  },
-  {
-   "id": "863a224d30c3",
-   "cat": "IT",
-   "tags": [],
-   "title": "삼성-오우라 스마트링 특허분쟁, 1차결론 발표 1월로 연기",
-   "desc": "[지디넷코리아]삼성전자와 오우라의 미국 국제무역위원회(ITC) 스마트링 특허침해조사 사건(337-TA-1468) 1차 결론 발표일이 새해 1월로 연기됐다. 최종결론 발표일도 5월로 밀렸다.24일 업계에 따르면 미국…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-24 00:15",
-   "url": "https://zdnet.co.kr/view/?no=20261224000445"
-  },
-  {
-   "id": "214218baeeab",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법에 \"대규모 무역전쟁 우려\"…거부권 행사 여부는 유보 - 파이낸셜뉴스",
-   "desc": "트럼프, 대중 반도체 수출통제법에 \"대규모 무역전쟁 우려\"…거부권 행사 여부는 유보 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 00:08",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WUE95c3NOM2pJeGgtR0VuWWVGRHp0cjA1d0hNWUw1eDMyWXV4aVZBRFN5M0JkMFJpUWUwOEZ1NnF6WjN1MWlxT3F5bHNPRGtrOWUtanlKdUVRZw?oc=5"
-  },
-  {
-   "id": "03a1c3d26f5c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "PIIE 최다 조회 분석은 인도 성장률 추정 오류…트럼프 관세·중국 무역도 관심 - 토큰포스트",
-   "desc": "PIIE 최다 조회 분석은 인도 성장률 추정 오류…트럼프 관세·중국 무역도 관심 토큰포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 00:07",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1faDduZWNwRk1iakRzQ2M2SVNaREdWTEtUMEFBdG1NY18zV0FnWlFiQkpjSl9ZaHNmWXpPMXhPUEdQNWVkeTUtSmFIYWV0eFJGcmNpVEV5RdIBXEFVX3lxTFAxcWZ2VUpMWWhNU0NfamE5MldvTDQ4V01kUFRydWdrUnluSlltTWFVWVozM3dyRksxdFR1T1N3NGEwdTdaMjlWTkkzQkNiR3dMVUJTY3d2eFdpMEdq?oc=5"
-  },
-  {
-   "id": "6e1f3a7482fe",
-   "cat": "경제",
-   "tags": [],
-   "title": "닛산, 도요타와 엔진 제휴 논의…日 자동차 업계 재편될까",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 23:59",
-   "url": "https://www.hankyung.com/article/202612239239i"
-  },
-  {
-   "id": "fa8b5523bc84",
-   "cat": "업무",
-   "tags": [
-    "신소재"
-   ],
-   "title": "[올댓차이나] 中, 美 반도체 규제에 희토류 수출제한 확대 '보복' 검토…전면 금수도 거론 - 뉴시스",
-   "desc": "[올댓차이나] 中, 美 반도체 규제에 희토류 수출제한 확대 '보복' 검토…전면 금수도 거론 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 23:54",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lYlZBZnBGcEdXMWFvTmlrWEN1d3hVdDNBOWh4TVMtS1kzY2ZHNC1IZmhlZXBNN1kxQ01INTZUdEt6VUZKUklpUVE3ZFZISkMwc01mc0V0MGxMOENyWXJsOdIBeEFVX3lxTE51MTJZTlRUVktGdGRnelZGTHJ0UGMwZ3VwRk1fWml3STA2eEVmTGZzOEs0U0ZnNXdZb0VlU3QyMGtTTGZIOVFhcFo2b2hzQ1BfQTBwcmg4cWhURnpRTTY3ZjJEUXhxU3YtOEo3VF9QNG9QVjNKMWMxWg?oc=5"
-  },
-  {
-   "id": "c9808b4c6adb",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 반도체 수출 통제법에 \"대규모 무역전쟁 우려\" (종합) - 뉴시스",
-   "desc": "트럼프, 반도체 수출 통제법에 \"대규모 무역전쟁 우려\" (종합) 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 23:54",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrZmJiZ1MyTlJaNU9JMG5IdjNJQ1VId0x1bmlKbnpod0JXcHhSZ2NVdU1XQ1doMmtyTFhwUTl2UXpwdEZ0eVVjRVNadjBDbG91SWNaV2ViSEtrdm56QmYyTtIBeEFVX3lxTE5aclpkazZEaVBMVkUzR25PNjA1VzZ2ZElBR202X3ktalR5bV95aWlLRld6ejh5dGQ5MUg1MkQxQXNNUzRGTl9MRmVVb2FoX000Q0t1NEVoQmJ6VzJkYU5ocFVFNU43ZWh3SVJiOE51dXVIaDJlWGpYRA?oc=5"
-  },
-  {
-   "id": "cde979bfbd3d",
-   "cat": "업무",
-   "tags": [
-    "신소재"
-   ],
-   "title": "[올댓차이나] 中, 美 반도체 규제에 희토류 수출제한 확대 '보복' 검토…전면 금수도 거론 - 뉴시스",
-   "desc": "[올댓차이나] 中, 美 반도체 규제에 희토류 수출제한 확대 '보복' 검토…전면 금수도 거론 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 23:54",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51MTJZTlRUVktGdGRnelZGTHJ0UGMwZ3VwRk1fWml3STA2eEVmTGZzOEs0U0ZnNXdZb0VlU3QyMGtTTGZIOVFhcFo2b2hzQ1BfQTBwcmg4cWhURnpRTTY3ZjJEUXhxU3YtOEo3VF9QNG9QVjNKMWMxWtIBeEFVX3lxTE51MTJZTlRUVktGdGRnelZGTHJ0UGMwZ3VwRk1fWml3STA2eEVmTGZzOEs0U0ZnNXdZb0VlU3QyMGtTTGZIOVFhcFo2b2hzQ1BfQTBwcmg4cWhURnpRTTY3ZjJEUXhxU3YtOEo3VF9QNG9QVjNKMWMxWg?oc=5"
-  },
-  {
-   "id": "680e869c836f",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 국회로 행진하는 대학생들",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 23:50",
-   "url": "https://www.hankyung.com/article/202612239229i"
-  },
-  {
-   "id": "ae0ec5129dcd",
-   "cat": "사회",
-   "tags": [],
-   "title": "국회 앞 대학생들 외침…\"권력 오만 맞서는 게 우리 세대 민주화\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 23:46",
-   "url": "https://www.hankyung.com/article/202612239214i"
-  },
-  {
-   "id": "743099680627",
-   "cat": "경제",
-   "tags": [],
-   "title": "AI와 소비로 질주한 美 경제…3년 만에 최고의 분기 '4.3% 성장'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 23:46",
-   "url": "https://www.hankyung.com/article/202612239223i"
-  },
-  {
-   "id": "6b1d67324c79",
-   "cat": "IT",
-   "tags": [],
-   "title": "[방은주의 쿼바디스] 韓 872개 보안기업 총 매출 7.7조...美 팔로알토보다 적어",
-   "desc": "[지디넷코리아]과기정통부가 23일 '2025년 정보보호산업 실태조사'를 발표했다. 2026년 12월말에 2025년치 통계라니, 다소 뜨악했다. 과기정통부는 이 자료를 공개하면서 \"정보보호산업의 발전 방향을 모색하기…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 23:45",
-   "url": "https://zdnet.co.kr/view/?no=20261223234504"
-  },
-  {
-   "id": "fc5c02eeb29b",
-   "cat": "사회",
-   "tags": [],
-   "title": "與, 曺 탄핵 규탄 대학생 집회에…\"대화의 시간 기다리겠다\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 23:44",
-   "url": "https://www.hankyung.com/article/2026122392257"
-  },
-  {
-   "id": "0054622a54dd",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"김병주 기소 권고 존중하라\"…이례적으로 검찰총장 대행까지 나섰다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 23:39",
-   "url": "https://www.hankyung.com/article/202612239224g"
-  },
-  {
-   "id": "b7ced0ff74d8",
-   "cat": "경제",
-   "tags": [],
-   "title": "기름값 떨어져도 안잡히는 美물가…AI발 인플레 경고 늘어",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 23:20",
-   "url": "https://www.hankyung.com/article/202612239203i"
-  },
-  {
-   "id": "b564de7fff29",
-   "cat": "국제",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "중국, ‘희토류 수출 통제’ 확대 검토…미 ‘칩 통제법’에 보복 - 한겨레",
-   "desc": "중국, ‘희토류 수출 통제’ 확대 검토…미 ‘칩 통제법’에 보복 한겨레",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 23:13",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdUdpVjhDcE1zQ0Z0WEVoLVBYTEF4Ym9CazJEX0lYZTVoZEZxTWdTcXpiR0ZrN0t2OF85dzAxMnVMR1VCRzZ6dk5VVEhYLWZlX09qelRYVjNxZXVVSDA3TzRLaWsxQjl2cndGYlBWdGVaS2J2RXA4ajNBaWhyTml5dVVB?oc=5"
-  },
-  {
-   "id": "bdfbfa6229c6",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] 국회 앞 탄핵규탄 대학생집회 종료…별다른 충돌 없어",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 23:05",
-   "url": "https://www.hankyung.com/article/2026122392087"
-  },
-  {
-   "id": "86270b1c7cfb",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발 우려\" - 라디오코리아",
-   "desc": "트럼프 \"대중 반도체 수출 통제법, 무역전쟁 촉발 우려\" 라디오코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 22:59",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3aG1nd0c4bXM3ZEtTb2g5Tm9XOGQ5ZXIyYy1PdFBOcUdpci1EWWRxTDluVWRQdGV1WHBqVGx4bjVmdmEtTjVoX0NIV1pVT3pJdk83bUxwcjZyNS1lMXB5RVJxelk?oc=5"
   }
  ]
 }
