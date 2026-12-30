@@ -1,7 +1,89 @@
 {
- "updated": "2026-12-30 10:00",
+ "updated": "2026-12-30 10:15",
  "count": 4000,
  "items": [
+  {
+   "id": "a739ef165114",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대우건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800125"
+  },
+  {
+   "id": "d7eabe89c7ba",
+   "cat": "업무",
+   "tags": [],
+   "title": "구글 제미나이 코드 털렸다…AI 핵심 기술도 해커 표적",
+   "desc": "구글의 인공지능(AI) 프런티어 모델 중 하나인 제미나이 4 카본에서 코드 유출 사고가 발생했다. AI 모델의 핵심 기술 자산이 공격자의 손에 들어갈 수 있다는 우려가 커지고 있다. 독점 모델의 코드 유출 사고는 사…",
+   "src": "디일렉",
+   "date": "2026-12-30 10:11",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67595"
+  },
+  {
+   "id": "562acf55732d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한신공영 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800105"
+  },
+  {
+   "id": "8d0d80b98857",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한익스프레스 - 최대주주등소유주식변동신고서(최대주주변경시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800132"
+  },
+  {
+   "id": "e13765bb019b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한익스프레스 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800083"
+  },
+  {
+   "id": "1994a5d9b472",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)지엔씨에너지 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900114"
+  },
+  {
+   "id": "b34e78eea560",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)큐렉소 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900112"
+  },
   {
    "id": "7c6c26f3456e",
    "cat": "IT",
@@ -21,6 +103,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 09:59",
    "url": "https://zdnet.co.kr/view/?no=20261230095130"
+  },
+  {
+   "id": "cdcf005fab24",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[美 쿠바 공습] 영국, 트럼프 직접 규탄 자제…관세·안보 보복 우려 - 뉴시스",
+   "desc": "[美 쿠바 공습] 영국, 트럼프 직접 규탄 자제…관세·안보 보복 우려 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 09:58",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aSkRxY01JZlJuZE9sYjFETFJoMGdPaFluRnlRaE9hUDZ3SWVwTllYVzRnNWlucDBwZ2dRTTZLeGdKUTZCR2VxQm9NZ0VEdFJHX2hzWVAzRUtJd1BrV3lnYdIBeEFVX3lxTE9odGI3cFdZX2gtZV9CMEh6dnVtbU4yY3lMS1Naay1QNmdrUUR5b1dBZUpTRm1TeUZnZ2VYUVJCX3MzTjRpRzMzN0NYNXNHTHBZNHpiS0dFdHJLUFdyYUxHekYydC0zaVlzcDhQT2NhQXhWQ25YeTA2bg?oc=5"
   },
   {
    "id": "cf53a20685cc",
@@ -173,6 +267,26 @@
    "url": "https://www.hankyung.com/article/202612300136g"
   },
   {
+   "id": "0cee81958f17",
+   "cat": "IT",
+   "tags": [],
+   "title": "정답 맞혔는데도 '탈락'이라니…취준생들 '희비' 갈린 이유",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 09:44",
+   "url": "https://www.hankyung.com/article/202612300153g"
+  },
+  {
+   "id": "f365e83e5f4b",
+   "cat": "국제",
+   "tags": [],
+   "title": "'최우방' 영국도 美 쿠바 공격에 반기…LNG선도 뱃길 돌렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 09:40",
+   "url": "https://www.hankyung.com/article/202612300214i"
+  },
+  {
    "id": "e4e4a032365a",
    "cat": "IT",
    "tags": [],
@@ -267,6 +381,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000099"
   },
   {
+   "id": "5cebab8e413a",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 증시 약세에…코스피, 1% 하락 출발",
+   "desc": "미국 증시가 약보합세를 보이며 코스피가 1% 하락해 장을 시작했다. 30일 한국거래소에 따르면 이날 코스피는 전 거래일 대비 1.49% 하락한 5160.62에 거래를 시작했다.코스닥은 전장 대비 0.39% 내린 75…",
+   "src": "전자신문",
+   "date": "2026-12-30 09:25",
+   "url": "https://www.etnews.com/20261230000084"
+  },
+  {
    "id": "14e4f4b6cc96",
    "cat": "공시",
    "tags": [
@@ -277,6 +403,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 09:21",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800073"
+  },
+  {
+   "id": "e21b424a74ee",
+   "cat": "국제",
+   "tags": [],
+   "title": "“멍청한 인간들, 우리는 저능아\"…속내 들켜버린 메타 AI 수장",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 09:21",
+   "url": "https://www.hankyung.com/article/202612300132i"
   },
   {
    "id": "91db9386630e",
@@ -319,6 +455,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261230085720"
   },
   {
+   "id": "b9f6472e6405",
+   "cat": "국제",
+   "tags": [],
+   "title": "日기업 CEO 10명 중 7명 \"내년 경기 확장\"…임금 인상·설비투자에 기대",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 09:15",
+   "url": "https://www.hankyung.com/article/202612300062i"
+  },
+  {
    "id": "85d38c580f5d",
    "cat": "IT",
    "tags": [],
@@ -351,6 +497,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261230083420"
   },
   {
+   "id": "a64100a75990",
+   "cat": "IT",
+   "tags": [],
+   "title": "프레스티지바이오파마, 항암제 바이오시밀러 美 허가 신청",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 09:11",
+   "url": "https://www.hankyung.com/article/202612300081i"
+  },
+  {
+   "id": "cab782fc2719",
+   "cat": "IT",
+   "tags": [],
+   "title": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 09:10",
+   "url": "https://www.hankyung.com/article/202612300056i"
+  },
+  {
    "id": "1e23c6029e98",
    "cat": "업무",
    "tags": [
@@ -361,6 +527,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 09:09",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRXgtTVJxcDBRcC1uVkwtWENjQ05YbUNXR2dwYW9lVHJPRmFJRlRvMHpVU3EwN1JudmcwalpQdjBvSzI0bzJjZmtMVmNGQ19ULXp5dg?oc=5"
+  },
+  {
+   "id": "631d78c3c535",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"엔비디아 대신 이걸로\"…큰손들 움직임 심상치 않다는데",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 09:08",
+   "url": "https://www.hankyung.com/article/202612309992H"
   },
   {
    "id": "394aa8e5866b",
@@ -43066,183 +43242,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-23 19:29",
    "url": "https://zdnet.co.kr/view/?no=20261223192816"
-  },
-  {
-   "id": "5589bb7c5703",
-   "cat": "IT",
-   "tags": [],
-   "title": "메디홀로· 팀로보틱스· 바이어스· 네스트…\"DGIST 딥테크 창업 산실\"",
-   "desc": "[지디넷코리아]DGIST의 딥테크 창업기업 4개가 관심을 끌었다.기술력과 사업화 가능성도 확인됐다.이들 4개 기업은 팁스에 선정된 연구원 창업기업 메디홀로와 팀로보틱스, 학생창업기업 바이어스와 프리팁스에 선정된 학생…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 19:29",
-   "url": "https://zdnet.co.kr/view/?no=20261223192917"
-  },
-  {
-   "id": "2eef4ffa0bcd",
-   "cat": "업무",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "\"中, 美 반도체 수출 통제에 희토류 수출 제한 검토\" - 연합뉴스TV",
-   "desc": "\"中, 美 반도체 수출 통제에 희토류 수출 제한 검토\" 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 19:27",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5veFNWa3dYTFFSSmZadGwya1lJNTRKOU9TTG5vZXNHYnU5dk85dGdHb08tT1ZLNUVnRzkxb2NBVVBrYjFFVUxlbXRRdFZaOEc1Y05GLVBJb1Bib3laODZKS3UxX0FQWjQ?oc=5"
-  },
-  {
-   "id": "1616e7e8b1f7",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\" - 연합뉴스",
-   "desc": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역전쟁 촉발할 것\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 19:25",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RdjNCdlI3ajhUdjBETWFJUWpCMEx4cWlweGZFdWM4Y3JYUVFfQnJHUC1GVERfYndoeTVKRDhESXFzREFwbjJHTEtKRFh5ZV8yUVBrVk82ampzSnfSAWBBVV95cUxNMjZ3SXBHN2FZdHBENWo2d2JJR1BmYWVtVGRnU1JDZzdSZzdjTFFFLXA5eS05WFdIb3laT3BUcWFuRkpqYWxpVm1IMWlOeHE0eVhOUVJIRkRIU2gyRW5GUU8?oc=5"
-  },
-  {
-   "id": "59ed38d00597",
-   "cat": "경제",
-   "tags": [],
-   "title": "IPTV '점유율 3분의 1' 제한 규제 폐지",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 19:25",
-   "url": "https://www.hankyung.com/article/2026122390341"
-  },
-  {
-   "id": "ee49acb6d23c",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"학생총회 가도 출석 인정\"…성균관대 교수의 특별한 공지",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 19:19",
-   "url": "https://www.hankyung.com/article/2026122390237"
-  },
-  {
-   "id": "56e3b6a3ee1e",
-   "cat": "IT",
-   "tags": [],
-   "title": "사람인 코메이트, 연세대 외국인 유학생에 취업 노하우 전수",
-   "desc": "[지디넷코리아]사람인이 운영하는 외국인 채용 플랫폼 코메이트(KoMate)가 외국인 유학생 국내 취업 역량 강화를 위한 현장 지원에 나섰다.코메이트는 외국인 유학생을 대상으로 원데이 취업 클래스를 진행했다고 23일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 19:17",
-   "url": "https://zdnet.co.kr/view/?no=20261223173527"
-  },
-  {
-   "id": "00b6f0f3a807",
-   "cat": "IT",
-   "tags": [],
-   "title": "한 해 동안 사랑받은 제품 다 모였다…에이블리, 연말 어워즈 개최",
-   "desc": "[지디넷코리아]에이블리는 연말을 맞아 오는 31일까지 결산 기획전 '2026 에이블리 어워즈'를 시행한다고 23일 밝혔다.이번 기획전은 거래 규모와 판매 실적, 구매 후기 등 이용자 데이터 및 트렌드 관련 지표를 토…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 19:16",
-   "url": "https://zdnet.co.kr/view/?no=20261223164056"
-  },
-  {
-   "id": "533ec1838b56",
-   "cat": "업무",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" - 연합뉴스",
-   "desc": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 19:14",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNXNFMHpUaUlzdzhyQXl5UXQwdG5IWEpheE9GZkFvMV8zVWx6LW11ZUxwbUczUUswTUNNRXEzNkk2a2lTc3FHVlgtc3puM2h5WHdrUzVfUGstdEk?oc=5"
-  },
-  {
-   "id": "a2fb181198c6",
-   "cat": "업무",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" - 연합뉴스",
-   "desc": "\"中, 美 반도체 규제 강화에 '희토류 수출통제' 보복 검토\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 19:14",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNXNFMHpUaUlzdzhyQXl5UXQwdG5IWEpheE9GZkFvMV8zVWx6LW11ZUxwbUczUUswTUNNRXEzNkk2a2lTc3FHVlgtc3puM2h5WHdrUzVfUGstdEnSAWBBVV95cUxPX0lnVEREOGNIVFJ4ejVVUnBwWDVpMlFmelNEX3UxRVdaa1htYUUzQ0tBME84ZXZLX0J2bm1FZEpXUkhpd21RTG1WREVaVmg1MDNEdkQzY01McURna1k2UlE?oc=5"
-  },
-  {
-   "id": "a50b9cd14207",
-   "cat": "IT",
-   "tags": [],
-   "title": "방미심위, 세종 이전 반발…\"법적으로 공공기관 아니다\"",
-   "desc": "[지디넷코리아]방송미디어통신심의위원회가 정부의 세종시 이전 결정에 반발하며 지방 이전 대상에서 제외해 달라고 요청했다.방미심위는 23일 정부가 발표한 ‘제2차 공공기관 지방이전 계획’과 관련해 “현행 법률상 지방 이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 19:13",
-   "url": "https://zdnet.co.kr/view/?no=20261223191339"
-  },
-  {
-   "id": "956102c19a17",
-   "cat": "사회",
-   "tags": [],
-   "title": "[속보] '曺탄핵규탄' 대학생 총궐기대회 개회…\"현재 4100명 참여\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 19:12",
-   "url": "https://www.hankyung.com/article/2026122390257"
-  },
-  {
-   "id": "b032a5c1e638",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "ASML, 중국 사업 수출통제 위기…장비 유지보수까지 규제 우려 - 제민일보",
-   "desc": "ASML, 중국 사업 수출통제 위기…장비 유지보수까지 규제 우려 제민일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 19:09",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtdHpEdC12a0hSbWtHRjdrTllZcUxhcFZadlMxclNBWEJpWXAzb0hhYmhSZ1ZXN3NfeVVMM2F3TW1wZWFFZVFfaHhmakJ0SHh4NjJEbWdET1hvUWZjS1F5VkdXYW14SlE?oc=5"
-  },
-  {
-   "id": "679f69b0f27a",
-   "cat": "IT",
-   "tags": [],
-   "title": "노인 울린 ‘전광훈 알뜰폰’…월 100만원 연금 영업 제동",
-   "desc": "[지디넷코리아]방송미디어통신위원회가 이른바 ‘전광훈 알뜰폰’으로 불리는 퍼스트모바일 운영사 더피엔엘에 과징금 7920만원을 부과했다. 광화문 집회에서 홍보한 월 100만원의 연금 지급 조건에서 알뜰폰 가입을 제외하도…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 19:07",
-   "url": "https://zdnet.co.kr/view/?no=20261223190739"
-  },
-  {
-   "id": "7ae5c8c8f412",
-   "cat": "국제",
-   "tags": [],
-   "title": "'월 72만원' 줘도 떠난다…청년 사라진 관광 명소의 '눈물'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 19:05",
-   "url": "https://www.hankyung.com/article/2026122389997"
-  },
-  {
-   "id": "fce08c069267",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, AI칩 수출통제법에 \"강경하되 中 존중해야…무역전쟁 우려\" - 뉴스1",
-   "desc": "트럼프, AI칩 수출통제법에 \"강경하되 中 존중해야…무역전쟁 우려\" 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 19:02",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aWkhJdWM5c00zQlk1aG1nNm1aZFBlS25hbzRzMEhaUVFmOUdJOVNaSnpXQWZfamd4ZjQyOVFzd0xtOW1iVFBTY3kxUlJEUHNjRzJTWUYtZGE?oc=5"
-  },
-  {
-   "id": "b74ff08cc194",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "대중 반도체 수출 통제법에 트럼프 \"두고보자\"…거부권 행사 어려울 듯 - 매일신문",
-   "desc": "대중 반도체 수출 통제법에 트럼프 \"두고보자\"…거부권 행사 어려울 듯 매일신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-23 19:01",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUZkx4V2xQNUV6bTBwREE2Y0IwbWVDOXVWYXpJYWxFSC04d3B0bUd6WXZUdEZqb3otTFhDdUd5THN6WHROcm1YM0N4bnNVSmJxMFNjODRDYjZvdGtyVVBCZi13?oc=5"
   }
  ]
 }

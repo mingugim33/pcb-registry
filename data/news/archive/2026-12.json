@@ -1,7 +1,89 @@
 {
  "month": "2026-12",
- "count": 19438,
+ "count": 19454,
  "items": [
+  {
+   "id": "a739ef165114",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대우건설 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800125"
+  },
+  {
+   "id": "d7eabe89c7ba",
+   "cat": "업무",
+   "tags": [],
+   "title": "구글 제미나이 코드 털렸다…AI 핵심 기술도 해커 표적",
+   "desc": "구글의 인공지능(AI) 프런티어 모델 중 하나인 제미나이 4 카본에서 코드 유출 사고가 발생했다. AI 모델의 핵심 기술 자산이 공격자의 손에 들어갈 수 있다는 우려가 커지고 있다. 독점 모델의 코드 유출 사고는 사…",
+   "src": "디일렉",
+   "date": "2026-12-30 10:11",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67595"
+  },
+  {
+   "id": "562acf55732d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한신공영 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800105"
+  },
+  {
+   "id": "8d0d80b98857",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한익스프레스 - 최대주주등소유주식변동신고서(최대주주변경시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800132"
+  },
+  {
+   "id": "e13765bb019b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한익스프레스 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800083"
+  },
+  {
+   "id": "1994a5d9b472",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)지엔씨에너지 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900114"
+  },
+  {
+   "id": "b34e78eea560",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)큐렉소 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 10:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900112"
+  },
   {
    "id": "7c6c26f3456e",
    "cat": "IT",
@@ -21,6 +103,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 09:59",
    "url": "https://zdnet.co.kr/view/?no=20261230095130"
+  },
+  {
+   "id": "cdcf005fab24",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[美 쿠바 공습] 영국, 트럼프 직접 규탄 자제…관세·안보 보복 우려 - 뉴시스",
+   "desc": "[美 쿠바 공습] 영국, 트럼프 직접 규탄 자제…관세·안보 보복 우려 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 09:58",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aSkRxY01JZlJuZE9sYjFETFJoMGdPaFluRnlRaE9hUDZ3SWVwTllYVzRnNWlucDBwZ2dRTTZLeGdKUTZCR2VxQm9NZ0VEdFJHX2hzWVAzRUtJd1BrV3lnYdIBeEFVX3lxTE9odGI3cFdZX2gtZV9CMEh6dnVtbU4yY3lMS1Naay1QNmdrUUR5b1dBZUpTRm1TeUZnZ2VYUVJCX3MzTjRpRzMzN0NYNXNHTHBZNHpiS0dFdHJLUFdyYUxHekYydC0zaVlzcDhQT2NhQXhWQ25YeTA2bg?oc=5"
   },
   {
    "id": "cf53a20685cc",
@@ -173,6 +267,26 @@
    "url": "https://www.hankyung.com/article/202612300136g"
   },
   {
+   "id": "0cee81958f17",
+   "cat": "IT",
+   "tags": [],
+   "title": "정답 맞혔는데도 '탈락'이라니…취준생들 '희비' 갈린 이유",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 09:44",
+   "url": "https://www.hankyung.com/article/202612300153g"
+  },
+  {
+   "id": "f365e83e5f4b",
+   "cat": "국제",
+   "tags": [],
+   "title": "'최우방' 영국도 美 쿠바 공격에 반기…LNG선도 뱃길 돌렸다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 09:40",
+   "url": "https://www.hankyung.com/article/202612300214i"
+  },
+  {
    "id": "e4e4a032365a",
    "cat": "IT",
    "tags": [],
@@ -267,6 +381,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000099"
   },
   {
+   "id": "5cebab8e413a",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 증시 약세에…코스피, 1% 하락 출발",
+   "desc": "미국 증시가 약보합세를 보이며 코스피가 1% 하락해 장을 시작했다. 30일 한국거래소에 따르면 이날 코스피는 전 거래일 대비 1.49% 하락한 5160.62에 거래를 시작했다.코스닥은 전장 대비 0.39% 내린 75…",
+   "src": "전자신문",
+   "date": "2026-12-30 09:25",
+   "url": "https://www.etnews.com/20261230000084"
+  },
+  {
    "id": "14e4f4b6cc96",
    "cat": "공시",
    "tags": [
@@ -277,6 +403,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 09:21",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800073"
+  },
+  {
+   "id": "e21b424a74ee",
+   "cat": "국제",
+   "tags": [],
+   "title": "“멍청한 인간들, 우리는 저능아\"…속내 들켜버린 메타 AI 수장",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 09:21",
+   "url": "https://www.hankyung.com/article/202612300132i"
   },
   {
    "id": "91db9386630e",
@@ -319,6 +455,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261230085720"
   },
   {
+   "id": "b9f6472e6405",
+   "cat": "국제",
+   "tags": [],
+   "title": "日기업 CEO 10명 중 7명 \"내년 경기 확장\"…임금 인상·설비투자에 기대",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 09:15",
+   "url": "https://www.hankyung.com/article/202612300062i"
+  },
+  {
    "id": "85d38c580f5d",
    "cat": "IT",
    "tags": [],
@@ -351,6 +497,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261230083420"
   },
   {
+   "id": "a64100a75990",
+   "cat": "IT",
+   "tags": [],
+   "title": "프레스티지바이오파마, 항암제 바이오시밀러 美 허가 신청",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 09:11",
+   "url": "https://www.hankyung.com/article/202612300081i"
+  },
+  {
+   "id": "cab782fc2719",
+   "cat": "IT",
+   "tags": [],
+   "title": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 09:10",
+   "url": "https://www.hankyung.com/article/202612300056i"
+  },
+  {
    "id": "1e23c6029e98",
    "cat": "업무",
    "tags": [
@@ -361,6 +527,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 09:09",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRXgtTVJxcDBRcC1uVkwtWENjQ05YbUNXR2dwYW9lVHJPRmFJRlRvMHpVU3EwN1JudmcwalpQdjBvSzI0bzJjZmtMVmNGQ19ULXp5dg?oc=5"
+  },
+  {
+   "id": "631d78c3c535",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"엔비디아 대신 이걸로\"…큰손들 움직임 심상치 않다는데",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 09:08",
+   "url": "https://www.hankyung.com/article/202612309992H"
   },
   {
    "id": "394aa8e5866b",
