@@ -1,7 +1,139 @@
 {
  "month": "2026-12",
- "count": 19707,
+ "count": 19730,
  "items": [
+  {
+   "id": "9f05fa087ddf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HL홀딩스 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800628"
+  },
+  {
+   "id": "fb439256153e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)가비아 - 타법인주식및출자증권처분결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900657"
+  },
+  {
+   "id": "79c2badf9e99",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)위닉스 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:29",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000615"
+  },
+  {
+   "id": "49023d91b88e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)SFA넥셀 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900508"
+  },
+  {
+   "id": "d2a4eb121d90",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)한국첨단솔루션 - 증권발행결과(자율공시) (제3자배정 유상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900606"
+  },
+  {
+   "id": "d9ea8753ee89",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)HL D&I - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:21",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800567"
+  },
+  {
+   "id": "6a2670209559",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)대우건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:19",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800554"
+  },
+  {
+   "id": "03ed233c89ff",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)폰드그룹 - 최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900572"
+  },
+  {
+   "id": "53d66d79df62",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)크래프톤 - [기재정정]타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800598"
+  },
+  {
+   "id": "bbe88a944dec",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)썸에이지 - 주요사항보고서(타법인주식및출자증권양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000625"
+  },
+  {
+   "id": "80e2a6f3a7ff",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)금양그린파워 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900570"
+  },
   {
    "id": "f77e2d00a608",
    "cat": "업무",
@@ -13,6 +145,72 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 15:10",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43UnpPa0RLY3g0ZEhRbWpuZjk5c2tjaldhWlFFSDBlU0hRcHpjdmVxc2RWWGxpZVVyVUFrX3d2YzRqYUl5SVFZeXRYaHBIUy01N2tiNGxSSjZWQ2paUXc?oc=5"
+  },
+  {
+   "id": "b747c664b4de",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑셀세라퓨틱스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900540"
+  },
+  {
+   "id": "54d24310acab",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남해화학 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800569"
+  },
+  {
+   "id": "65fad0afcb01",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)쎄니트 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900530"
+  },
+  {
+   "id": "0daf7eeb30bc",
+   "cat": "경제",
+   "tags": [],
+   "title": "걸그룹 뮤비 기술로…현대차그룹, 자율주행 평가 10분의 1로 단축",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 15:08",
+   "url": "https://www.hankyung.com/article/202612301279i"
+  },
+  {
+   "id": "a6e24c84811a",
+   "cat": "일반",
+   "tags": [],
+   "title": "은행 특별출연보증 재보증 0%…중기부·서울신보 충돌",
+   "desc": "중소벤처기업부가 소상공인 정책금융을 뒷받침하는 재보증 제도를 개편하면서 서울신용보증재단과 갈등을 빚고 있다. 내년부터 은행 특별출연보증에 대한 재보증이 중단되면서 지역신용보증재단의 손실 부담이 커지기 때문이다. 은행…",
+   "src": "전자신문",
+   "date": "2026-12-30 15:00",
+   "url": "https://www.etnews.com/20261230000264"
+  },
+  {
+   "id": "9adba102347a",
+   "cat": "일반",
+   "tags": [],
+   "title": "은행 AI 경쟁, '전력'이 갈랐다",
+   "desc": "은행권 인공지능(AI) 데이터센터 경쟁에서 전력 확보 여부가 은행 간 속도를 가르고 있다. 우리은행은 80메가와트(㎿)를 확보했지만 신한은행은 전력 심사를 넘지 못했다. 정부가 수도권 심사 기준까지 높이면서 후발 은…",
+   "src": "전자신문",
+   "date": "2026-12-30 15:00",
+   "url": "https://www.etnews.com/20261230000225"
   },
   {
    "id": "3dad65f9e21b",
@@ -99,6 +297,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900521"
   },
   {
+   "id": "77e8a78d5569",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"아무리 비싸도 외식은 포기 못 해\"…'반줄 김밥'이 뜬다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 14:51",
+   "url": "https://www.hankyung.com/article/2026123012037"
+  },
+  {
    "id": "5d6548fa5c7f",
    "cat": "공시",
    "tags": [
@@ -147,6 +355,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900483"
   },
   {
+   "id": "6977f2f71f8e",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"할인 끝났는데 더 싸졌다고?\"…화장품 '타임특가'의 배신",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 14:47",
+   "url": "https://www.hankyung.com/article/202612301149g"
+  },
+  {
+   "id": "94bc40b0dade",
+   "cat": "국제",
+   "tags": [],
+   "title": "한 달에 13번 정전…참다못해 지붕에서 전기 캐는 나라들",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 14:47",
+   "url": "https://www.hankyung.com/article/202612301222i"
+  },
+  {
    "id": "fd965fd57275",
    "cat": "업무",
    "tags": [
@@ -171,6 +399,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900465"
   },
   {
+   "id": "42d7d14a170e",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼전닉스 잘 나간다더니…\"D램 창고에 쌓일 판\" 섬뜩한 전망 [테크로그]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 14:43",
+   "url": "https://www.hankyung.com/article/202612300252g"
+  },
+  {
    "id": "b7cd079a24ef",
    "cat": "공시",
    "tags": [
@@ -181,6 +419,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 14:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900480"
+  },
+  {
+   "id": "c29aa2bddc97",
+   "cat": "일반",
+   "tags": [],
+   "title": "출석 조작한 中 대학생에…“장기기증 등록해야 시험 볼 기회 주겠다?”",
+   "desc": "중국의 한 대학 교수가 출석 규정을 어긴 학생들에게 시험 응시 자격을 주는 조건으로 장기기증 희망자 등록을 요구해 논란이 일고 있다. 29일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)에 따르면 저장공상대 경영대…",
+   "src": "전자신문",
+   "date": "2026-12-30 14:40",
+   "url": "https://www.etnews.com/20261229000357"
   },
   {
    "id": "bb7064909cb3",
@@ -237,6 +485,18 @@
    "src": "DART 공시",
    "date": "2026-12-30 14:35",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900460"
+  },
+  {
+   "id": "c539c349e8f4",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "AI 인프라 호황의 역설…美 코젠트, 1년 새 주가 87% 폭락",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 14:33",
+   "url": "https://www.hankyung.com/article/202612300758i"
   },
   {
    "id": "db82ccb57614",
