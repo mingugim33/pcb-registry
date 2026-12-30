@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 01:00",
+ "updated": "2026-12-31 01:15",
  "count": 4000,
  "items": [
+  {
+   "id": "41a969a262ff",
+   "cat": "경제",
+   "tags": [],
+   "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 00:37",
+   "url": "https://www.hankyung.com/article/202612312332i"
+  },
   {
    "id": "12cf550e1b11",
    "cat": "증권",
@@ -11,6 +21,16 @@
    "src": "한국경제 증권",
    "date": "2026-12-31 00:02",
    "url": "https://www.hankyung.com/article/202612302321i"
+  },
+  {
+   "id": "a8cf844d8281",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 우월한 비율 뽐내는 '골때녀' (SBS 연예대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-30 23:59",
+   "url": "https://www.hankyung.com/article/202612302318H"
   },
   {
    "id": "3d9f0071295d",
@@ -43053,28 +43073,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-24 16:39",
    "url": "https://www.hankyung.com/article/202612241142i"
-  },
-  {
-   "id": "200059e84aca",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)피엔티 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 16:36",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900725"
-  },
-  {
-   "id": "fa306d68d129",
-   "cat": "국제",
-   "tags": [],
-   "title": "전력난에 美 떠나는 AI 데이터센터…메타·MS, 캐나다行",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-24 16:36",
-   "url": "https://www.hankyung.com/article/202612241145i"
   }
  ]
 }
