@@ -1,7 +1,171 @@
 {
  "month": "2026-12",
- "count": 19990,
+ "count": 20015,
  "items": [
+  {
+   "id": "f7f1f9a82860",
+   "cat": "IT",
+   "tags": [],
+   "title": "방미통위, 윤석열 정부 YTN 최대주주 변경 결정 취소",
+   "desc": "[지디넷코리아]윤석열 정부 시절 방송통신위원회가 YTN의 최대 주주 자격을 유진이엔티로 인정한 결정이 무효가 됐다.방송미디어통신위원회는 30일 전체회의를 열어 'YTN 최다액출자자 변경승인처분 취소에 관한 건'을 논…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 18:29",
+   "url": "https://zdnet.co.kr/view/?no=20261230182948"
+  },
+  {
+   "id": "50640c5696e0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)SKAI - [기재정정]주요사항보고서(유형자산양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001051"
+  },
+  {
+   "id": "a27fa6bfb2bc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)케이엠제약 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:22",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901548"
+  },
+  {
+   "id": "bcf5c4bb6b4e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)바른손이앤에이 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901368"
+  },
+  {
+   "id": "6c978d551612",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이스크림에듀 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:18",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901540"
+  },
+  {
+   "id": "f283f903c8dd",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)핀텔 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901499"
+  },
+  {
+   "id": "277da0c9a82a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)앱튼 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901533"
+  },
+  {
+   "id": "cadee4ec38ad",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)모아라이프플러스 - 주권매매거래정지기간변경 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901495"
+  },
+  {
+   "id": "46f692ae0df1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230801536"
+  },
+  {
+   "id": "559a0fdde863",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)뉴인텍 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901397"
+  },
+  {
+   "id": "2be823dcfca4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)신라에스지 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901385"
+  },
+  {
+   "id": "a25c5cd8fbf1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)유라클 - 투자판단관련주요경영사항 ([국책과제 선정]AI 기반 다종 이동체 수직 통합 자율 플랫폼 개발 (모듈-시스템-SW통합))",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901509"
+  },
+  {
+   "id": "96e071914e14",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하이드로리튬 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 18:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901459"
+  },
+  {
+   "id": "c0c598d1cfac",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"방 안 뺀다\" 버티는 네타냐후…신임은 호텔 신세",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 18:03",
+   "url": "https://www.hankyung.com/article/2026123019637"
+  },
   {
    "id": "404257d4452d",
    "cat": "공시",
@@ -15,6 +179,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001041"
   },
   {
+   "id": "40884551c3c1",
+   "cat": "국제",
+   "tags": [],
+   "title": "핵전쟁 직전까지 갔었다…美-쿠바, 120년 질긴 악연",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 17:52",
+   "url": "https://www.hankyung.com/article/2026123019181"
+  },
+  {
    "id": "db25a8e0c4d4",
    "cat": "공시",
    "tags": [
@@ -25,6 +199,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:51",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901347"
+  },
+  {
+   "id": "2397f056673f",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바까지 뻗친 美 '돈로주의'…中 대만 침공·러 팽창 부추길 수도",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 17:50",
+   "url": "https://www.hankyung.com/article/2026123019161"
   },
   {
    "id": "ec4f3da21b72",
@@ -107,6 +291,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230801396"
   },
   {
+   "id": "5a5d9c1a136a",
+   "cat": "국제",
+   "tags": [],
+   "title": "코로나 때보다 안 나간다…일본인 2명 중 1명 집콕",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 17:42",
+   "url": "https://www.hankyung.com/article/2026123015507"
+  },
+  {
    "id": "d8c9e3f9fc34",
    "cat": "IT",
    "tags": [],
@@ -145,6 +339,36 @@
    "src": "한국경제 증권",
    "date": "2026-12-30 17:39",
    "url": "https://www.hankyung.com/article/2026123018631"
+  },
+  {
+   "id": "f49618d34884",
+   "cat": "일반",
+   "tags": [],
+   "title": "“의지 부족 아니었다”…술에 빠져 사는 사람들, 뇌부터 일반인과 달랐다",
+   "desc": "술을 조절하거나 중단하기 어려워 반복적으로 음주하는 알코올사용장애(AUD) 환자의 뇌에서 단백질 합성과 에너지 대사 등에 관여하는 생물학적 변화가 관찰됐다는 연구 결과가 발표됐다. 30일 연합뉴스에 따르면 스웨덴 카…",
+   "src": "전자신문",
+   "date": "2026-12-30 17:39",
+   "url": "https://www.etnews.com/20261230000446"
+  },
+  {
+   "id": "0712ceff6d48",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼성·SK 中공장 장비 반입 허가 해 넘길 듯",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:39",
+   "url": "https://www.hankyung.com/article/2026123018601"
+  },
+  {
+   "id": "f3f10bb69a37",
+   "cat": "경제",
+   "tags": [],
+   "title": "CES서 성과급 투쟁한다는 삼성전자 DX부문 노조",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:39",
+   "url": "https://www.hankyung.com/article/2026123018611"
   },
   {
    "id": "e3679c7d59f3",
@@ -267,6 +491,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-30 17:34",
    "url": "https://www.hankyung.com/article/2026123018501"
+  },
+  {
+   "id": "a51e63a3b017",
+   "cat": "업무",
+   "tags": [],
+   "title": "“AI·반도체에 미련, 이번엔 다를 줄 알았다”…코스피 헛 짚은 증권사의 자책",
+   "desc": "올해 인공지능(AI)과 반도체 호황에 대한 낙관론을 고수했던 신영증권이 연말을 맞아 자신들의 시장 전망과 투자 판단을 되돌아보는 반성문을 내놨다. 반도체 업황의 폭발적인 성장에 가려 금리와 시장 과열 등 위험 요인을…",
+   "src": "전자신문",
+   "date": "2026-12-30 17:34",
+   "url": "https://www.etnews.com/20261230000444"
   },
   {
    "id": "06901fc2ef78",
@@ -451,6 +685,36 @@
    "url": "https://www.hankyung.com/article/2026123018321"
   },
   {
+   "id": "77fbaf5b5dae",
+   "cat": "국제",
+   "tags": [],
+   "title": "고물가에…세금 깎고 현금 뿌리는 선진국",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 17:28",
+   "url": "https://www.hankyung.com/article/2026123018211"
+  },
+  {
+   "id": "c455d4698e36",
+   "cat": "국제",
+   "tags": [],
+   "title": "호주, 고금리發 부동산 PF 쇼크…4.3조원 투자 국민연금도 불똥",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 17:28",
+   "url": "https://www.hankyung.com/article/2026123018231"
+  },
+  {
+   "id": "d71f50386c37",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 \"쿠바 대표단과 매일 협상…美증시, 역사적 투자 기회\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 17:27",
+   "url": "https://www.hankyung.com/article/2026123018221"
+  },
+  {
    "id": "5cf21493dd60",
    "cat": "공시",
    "tags": [
@@ -461,6 +725,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:26",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901239"
+  },
+  {
+   "id": "a93b711fd15a",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"인간은 저능아…AI 기업이 사회 장악\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 17:26",
+   "url": "https://www.hankyung.com/article/2026123018251"
   },
   {
    "id": "14622324f7ee",
