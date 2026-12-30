@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "count": 20037,
+ "count": 20065,
  "items": [
   {
    "id": "ebb8d8954c86",
@@ -45,6 +45,16 @@
    "url": "https://www.hankyung.com/article/2026123018981"
   },
   {
+   "id": "3a9499f1bce9",
+   "cat": "경제",
+   "tags": [],
+   "title": "'커피믹스 아버지' 김재명 동서 명예회장 별세…향년 104세",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 18:31",
+   "url": "https://www.hankyung.com/article/2026123020447"
+  },
+  {
    "id": "55af5484ca10",
    "cat": "사회",
    "tags": [],
@@ -53,6 +63,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-30 18:30",
    "url": "https://www.hankyung.com/article/2026123018961"
+  },
+  {
+   "id": "21a7793bbd8f",
+   "cat": "IT",
+   "tags": [],
+   "title": "방미통위, 티빙에 연계정보 관리 개선 명령",
+   "desc": "[지디넷코리아]방송미디어통신위원회는 30일 전체회의를 열고 연계정보(CI) 안전조치 의무를 위반한 티빙에 과태료 1125만원을 부과하고 업무 처리 절차를 개선하도록 의결했다.올해 티빙에서 연계정보 1323만5452건…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 18:30",
+   "url": "https://zdnet.co.kr/view/?no=20261230160546"
   },
   {
    "id": "f7f1f9a82860",
@@ -117,6 +137,46 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001051"
   },
   {
+   "id": "b03e8ca3a3a6",
+   "cat": "경제",
+   "tags": [],
+   "title": "커피믹스로 세계인 입맛 잡은 '커피왕'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 18:26",
+   "url": "https://www.hankyung.com/article/2026123019191"
+  },
+  {
+   "id": "9c860b87c185",
+   "cat": "경제",
+   "tags": [],
+   "title": "휠라 인수해 한국 첫 '글로벌 패션기업' 일궈",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 18:25",
+   "url": "https://www.hankyung.com/article/2026123019211"
+  },
+  {
+   "id": "10cbb601234a",
+   "cat": "경제",
+   "tags": [],
+   "title": "유튜브 '100만 뷰'…김정관 산업부 장관의 소통법",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 18:24",
+   "url": "https://www.hankyung.com/article/2026123019231"
+  },
+  {
+   "id": "fee5e2c2053f",
+   "cat": "경제",
+   "tags": [],
+   "title": "에쓰오일, 16년째 문화예술 나눔공연",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 18:24",
+   "url": "https://www.hankyung.com/article/2026123019241"
+  },
+  {
    "id": "665c8ea3c0f5",
    "cat": "사회",
    "tags": [],
@@ -137,6 +197,38 @@
    "src": "DART 공시",
    "date": "2026-12-30 18:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901548"
+  },
+  {
+   "id": "bff9d46ec194",
+   "cat": "증권",
+   "tags": [],
+   "title": "거래 뜸한 11종목, 내년 30분 단위 단일가매매",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 18:22",
+   "url": "https://www.hankyung.com/article/2026123020516"
+  },
+  {
+   "id": "50a12e56d223",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "ETF 순자산 413조원…하루 거래대금은 코스피의 72%",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 18:22",
+   "url": "https://www.hankyung.com/article/2026123020496"
+  },
+  {
+   "id": "b6fbc1f304dc",
+   "cat": "증권",
+   "tags": [],
+   "title": "구천피 찍고 오천피 밀린 코스피…병오년 22.9% 올라 G20 1위",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 18:21",
+   "url": "https://www.hankyung.com/article/2026123020486"
   },
   {
    "id": "d7cb36b7299f",
@@ -275,6 +367,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901385"
   },
   {
+   "id": "de97b8219a28",
+   "cat": "증권",
+   "tags": [],
+   "title": "[포토] 환호와 탄식이 교차한 2026…'개미의 꿈'은 계속된다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 18:12",
+   "url": "https://www.hankyung.com/article/2026123020241"
+  },
+  {
    "id": "7c3dc986259e",
    "cat": "사회",
    "tags": [],
@@ -319,6 +421,86 @@
    "url": "https://www.hankyung.com/article/2026123019637"
   },
   {
+   "id": "77eee93ba6db",
+   "cat": "IT",
+   "tags": [],
+   "title": "만성질환 진료비 1년새 2.8조원 늘었다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 18:02",
+   "url": "https://www.hankyung.com/article/2026123019601"
+  },
+  {
+   "id": "a24d9b265c2a",
+   "cat": "IT",
+   "tags": [],
+   "title": "[단독] 큐로셀, CAR-T 치료제, '림카토' 첫 상업 투여",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 18:01",
+   "url": "https://www.hankyung.com/article/2026123019591"
+  },
+  {
+   "id": "c845091c8268",
+   "cat": "IT",
+   "tags": [],
+   "title": "25~34세 여성 5명 중 1명 '우울 증상'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 18:01",
+   "url": "https://www.hankyung.com/article/2026123019581"
+  },
+  {
+   "id": "70207b2ce1f5",
+   "cat": "IT",
+   "tags": [],
+   "title": "중증환자 병원 도착시간, 10년새 50% 가까이 늘어",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 18:00",
+   "url": "https://www.hankyung.com/article/2026123019561"
+  },
+  {
+   "id": "58f6b6c2b7b7",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 보스턴다이내믹스, 1조 유상증자 추진",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 18:00",
+   "url": "https://www.hankyung.com/article/2026123019101"
+  },
+  {
+   "id": "3eec9e4584dd",
+   "cat": "경제",
+   "tags": [],
+   "title": "올해도 힘들었는데 내년은 더하다…한국 기업들 '초긴장'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:59",
+   "url": "https://www.hankyung.com/article/2026123019091"
+  },
+  {
+   "id": "509fa567b28f",
+   "cat": "경제",
+   "tags": [],
+   "title": "하이브리드카 놓친 '美 빅3'…韓·日에 안방서 첫 역전 당해",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:58",
+   "url": "https://www.hankyung.com/article/2026123019061"
+  },
+  {
+   "id": "71cb3990fd82",
+   "cat": "경제",
+   "tags": [],
+   "title": "'AI 직원'에 사번까지 준 동원",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:58",
+   "url": "https://www.hankyung.com/article/2026123019071"
+  },
+  {
    "id": "43f67b0e2ca2",
    "cat": "사회",
    "tags": [],
@@ -327,6 +509,36 @@
    "src": "한국경제 사회",
    "date": "2026-12-30 17:57",
    "url": "https://www.hankyung.com/article/2026123018791"
+  },
+  {
+   "id": "44704b27d48f",
+   "cat": "경제",
+   "tags": [],
+   "title": "포스코 차기 회장 33명 도전장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:57",
+   "url": "https://www.hankyung.com/article/2026123019131"
+  },
+  {
+   "id": "54192139e4f9",
+   "cat": "경제",
+   "tags": [],
+   "title": "HL그룹 회장 장·차녀 전무 승진",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:57",
+   "url": "https://www.hankyung.com/article/2026123019121"
+  },
+  {
+   "id": "794f025174d9",
+   "cat": "경제",
+   "tags": [],
+   "title": "삼성SDI, 북미 두 번째 단독 생산거점 마련",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:57",
+   "url": "https://www.hankyung.com/article/2026123019051"
   },
   {
    "id": "2cc2843b74ea",
@@ -347,6 +559,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-30 17:56",
    "url": "https://www.hankyung.com/article/2026123018801"
+  },
+  {
+   "id": "df24c413dc8c",
+   "cat": "경제",
+   "tags": [],
+   "title": "HD현대重 노사, 업계 첫 '산업전환 특별협약'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:56",
+   "url": "https://www.hankyung.com/article/2026123019081"
+  },
+  {
+   "id": "840dac3eb339",
+   "cat": "경제",
+   "tags": [],
+   "title": "정부는 쿠팡 옥죄는데…\"땅값 69억 내줄게\" 지방서 러브콜",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:56",
+   "url": "https://www.hankyung.com/article/2026123018821"
   },
   {
    "id": "6e4edfe5c925",
@@ -393,6 +625,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901347"
   },
   {
+   "id": "3ac79cae7b26",
+   "cat": "경제",
+   "tags": [],
+   "title": "美는 빅딜로 판 키우는데…韓은 시작부터 '독과점 잣대'로 제동",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:51",
+   "url": "https://www.hankyung.com/article/2026123019031"
+  },
+  {
+   "id": "c20d44eca2fe",
+   "cat": "경제",
+   "tags": [],
+   "title": "혁신 싹부터 자른 공정위…20조 빅딜 무산",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:51",
+   "url": "https://www.hankyung.com/article/2026123019311"
+  },
+  {
    "id": "2397f056673f",
    "cat": "국제",
    "tags": [],
@@ -425,6 +677,26 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:48",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901240"
+  },
+  {
+   "id": "71ebadbac19f",
+   "cat": "경제",
+   "tags": [],
+   "title": "'살 빼고 싶으면 한국서 사세요'…애타게 기다리던 소식 떴다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:48",
+   "url": "https://www.hankyung.com/article/2026123019351"
+  },
+  {
+   "id": "d5330af33e17",
+   "cat": "경제",
+   "tags": [],
+   "title": "조원태 \"아시아나 인수, 항공 생태계 복원 위한 결단…돌아가도 같은 결정\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:45",
+   "url": "https://www.hankyung.com/article/202612301922i"
   },
   {
    "id": "ebdf0443c7ea",
@@ -7805,6 +8077,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 06:00",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfbTF5TGZZbXVIUy1adTE2S3lzVVZHWlpRa0ZXdmdjYU9XSU5aTWdFM0xuR1VEVmhuN1dyMDVVWnd0WFZRbFhLYkJWR3VpcUU1aG1QRnZOcGNtTVRFOHhrbVpvRdIBZ0FVX3lxTFB3WU9VNjQ5c2s1T0Fkc0RMLXFDX05MSHJVdWxHMVhpQmN0QXVsdnJIRlYydGF0RVZDRGt5Q014UnpSaHJzVFZ6UmYyU0IteEUxaTJYNU0zOWdUWjNvQWc3eDNLcHo2bWc?oc=5"
+  },
+  {
+   "id": "9e17c4d57d4e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 2027년 철스크랩 수출 관세 40% 유지 - IndexBox",
+   "desc": "중국, 2027년 철스크랩 수출 관세 40% 유지 IndexBox",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 05:12",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0pBMDlJa1hkNW43ZHIydDZmZ0Z6OWlpSlRKbl8xY3JUN0MzOXFmdkg4QzVLNTFVRVRhTG45c3B4WF9iTk9VSlZtUmtPY1E5RFdsbHlhRDBUNkJObzB2aEl6bmlZSzdTUm5mX0RXRk90cDRGVFMwOXBDX0V4WXVGNnNmaGpRZEY5MGVocG9nVk9EZw?oc=5"
   },
   {
    "id": "a334508b9a99",
