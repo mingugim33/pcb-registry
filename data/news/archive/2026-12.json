@@ -1,7 +1,55 @@
 {
  "month": "2026-12",
- "count": 19952,
+ "count": 19990,
  "items": [
+  {
+   "id": "404257d4452d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)이화전기공업 - [기재정정]주요사항보고서(회사분할결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001041"
+  },
+  {
+   "id": "db25a8e0c4d4",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)형지I&C - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901347"
+  },
+  {
+   "id": "ec4f3da21b72",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)골드앤에스 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901312"
+  },
+  {
+   "id": "7a9cb9780fd0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)세진티에스 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901240"
+  },
   {
    "id": "9b011a9e18fe",
    "cat": "공시",
@@ -13,6 +61,26 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:43",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001010"
+  },
+  {
+   "id": "0513b334f809",
+   "cat": "증권",
+   "tags": [],
+   "title": "여의도 큰손들이 사들인 바이오주 [한경 프리미엄9 TODAY]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:43",
+   "url": "https://www.hankyung.com/article/2026123019391"
+  },
+  {
+   "id": "fdc6e3712ac5",
+   "cat": "증권",
+   "tags": [],
+   "title": "의료 AI주, 건보 지원 기대에 후끈…\"내년 새로운 승부처로 부상할 것\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:43",
+   "url": "https://www.hankyung.com/article/2026123018671"
   },
   {
    "id": "ba6a4abe59d6",
@@ -39,6 +107,96 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230801396"
   },
   {
+   "id": "d8c9e3f9fc34",
+   "cat": "IT",
+   "tags": [],
+   "title": "민·관 9.3조원 투입…한국판 앤트로픽 육성",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 17:41",
+   "url": "https://www.hankyung.com/article/2026123018541"
+  },
+  {
+   "id": "5b6098266cba",
+   "cat": "IT",
+   "tags": [],
+   "title": "中에 팔리는 위메이드…속빈강정 되나, 제2 전성기 맞나",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 17:40",
+   "url": "https://www.hankyung.com/article/2026123018561"
+  },
+  {
+   "id": "62665060760a",
+   "cat": "IT",
+   "tags": [],
+   "title": "구글, 성탄절 해킹으로 '제미나이4' 코드 유출",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 17:40",
+   "url": "https://www.hankyung.com/article/2026123018551"
+  },
+  {
+   "id": "d3e103e5e17f",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:39",
+   "url": "https://www.hankyung.com/article/2026123018631"
+  },
+  {
+   "id": "e3679c7d59f3",
+   "cat": "경제",
+   "tags": [],
+   "title": "'압도적 1위간 결합'이 문제라는 공정위",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:38",
+   "url": "https://www.hankyung.com/article/2026123019021"
+  },
+  {
+   "id": "7796df375741",
+   "cat": "증권",
+   "tags": [],
+   "title": "양자컴주 상승 동력 이젠 기대 아닌 '매출'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:38",
+   "url": "https://www.hankyung.com/article/2026123018691"
+  },
+  {
+   "id": "3222bfaf3719",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버 미래도 막았다…투자사는 1.6兆 평가손실",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 17:37",
+   "url": "https://www.hankyung.com/article/2026123019011"
+  },
+  {
+   "id": "b1098d80c578",
+   "cat": "경제",
+   "tags": [],
+   "title": "IMF 서슬에, 시중은행 13곳 간판 내려…4대 금융지주 체제로",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:37",
+   "url": "https://www.hankyung.com/article/2026123018721"
+  },
+  {
+   "id": "b5564bd579ab",
+   "cat": "증권",
+   "tags": [],
+   "title": "1억 넣으면 329만원 챙긴다…발빠른 부자들 꽂힌 '이곳'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:37",
+   "url": "https://www.hankyung.com/article/2026123018651"
+  },
+  {
    "id": "d3b495664e30",
    "cat": "사회",
    "tags": [],
@@ -47,6 +205,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-30 17:36",
    "url": "https://www.hankyung.com/article/202612301816H"
+  },
+  {
+   "id": "b0a7319c9014",
+   "cat": "경제",
+   "tags": [],
+   "title": "국내은행 인수한 외국자본…수조원 차익에 '먹튀 논란'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:35",
+   "url": "https://www.hankyung.com/article/2026123018711"
+  },
+  {
+   "id": "afa99375a7bc",
+   "cat": "증권",
+   "tags": [],
+   "title": "수익률·보수 한눈에…'모두의펀드' 1월 1일 출시",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:35",
+   "url": "https://www.hankyung.com/article/2026123018681"
   },
   {
    "id": "3a33030f5311",
@@ -71,6 +249,76 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901231"
   },
   {
+   "id": "44e1902985c2",
+   "cat": "경제",
+   "tags": [],
+   "title": "외화난에 해외점포도 줄폐점…이젠 'K금융' 도전장",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:34",
+   "url": "https://www.hankyung.com/article/2026123018751"
+  },
+  {
+   "id": "20acb4d9e5f5",
+   "cat": "경제",
+   "tags": [],
+   "title": "'대기업 부도' 트라우마…은행들 30년간 주담대만 늘렸다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:34",
+   "url": "https://www.hankyung.com/article/2026123018501"
+  },
+  {
+   "id": "06901fc2ef78",
+   "cat": "IT",
+   "tags": [],
+   "title": "2030년 '세계 최고 AI민주정부' 목표…행안부,민원·행정업무 전반 AI 도입",
+   "desc": "[지디넷코리아]정부가 2030년까지 국민이 신청하지 않아도 인공지능(AI)이 필요한 복지 혜택을 찾아 제공하고 공무원의 반복적인 행정업무를 대신 수행하는 AI민주정부 구현에 나선다.기존 디지털플랫폼정부에서 축적한 데…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 17:32",
+   "url": "https://zdnet.co.kr/view/?no=20261230173005"
+  },
+  {
+   "id": "85b5e28e4225",
+   "cat": "경제",
+   "tags": [],
+   "title": "민영화된 은행…부실 줄었지만 '관치금융'은 여전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:32",
+   "url": "https://www.hankyung.com/article/2026123018481"
+  },
+  {
+   "id": "4f840f6de150",
+   "cat": "경제",
+   "tags": [],
+   "title": "흩어져있던 금융감독기구, 위기 이후 통폐합 빨라져",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:32",
+   "url": "https://www.hankyung.com/article/2026123018491"
+  },
+  {
+   "id": "665877abdf01",
+   "cat": "경제",
+   "tags": [],
+   "title": "코트라 부서장들 \"부산 이전하면 투자 기회 경쟁국으로 간다\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:32",
+   "url": "https://www.hankyung.com/article/202612301777i"
+  },
+  {
+   "id": "f82076f156d1",
+   "cat": "증권",
+   "tags": [],
+   "title": "'1만피' 꿈꾸다 5000피로 마무리…올해 승자는 'AI·보안' 패자는 '방산·바이오'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:32",
+   "url": "https://www.hankyung.com/article/202612301127i"
+  },
+  {
    "id": "0b83495d7900",
    "cat": "업무",
    "tags": [],
@@ -79,6 +327,36 @@
    "src": "전자신문",
    "date": "2026-12-30 17:31",
    "url": "https://www.etnews.com/20261230000303"
+  },
+  {
+   "id": "530a54369e58",
+   "cat": "경제",
+   "tags": [],
+   "title": "4대 금융지주 '생산적 금융' 첫해 119조 공급",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:31",
+   "url": "https://www.hankyung.com/article/2026123018291"
+  },
+  {
+   "id": "4763798b3942",
+   "cat": "증권",
+   "tags": [],
+   "title": "ETF 하락률 1~7위가 하이닉스 단종레",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:31",
+   "url": "https://www.hankyung.com/article/2026123018431"
+  },
+  {
+   "id": "b8bd0e450023",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼전, 분기에 100兆 벌 줄 몰랐다\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:31",
+   "url": "https://www.hankyung.com/article/2026123018441"
   },
   {
    "id": "651dadb77dfd",
@@ -103,6 +381,56 @@
    "url": "https://www.hankyung.com/article/2026123018381"
   },
   {
+   "id": "13577500235a",
+   "cat": "경제",
+   "tags": [],
+   "title": "금융도 'AI 비서' 시대 열린다…사람 대신 카드결제·계좌이체",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:30",
+   "url": "https://www.hankyung.com/article/2026123018271"
+  },
+  {
+   "id": "ef8b19f4b397",
+   "cat": "경제",
+   "tags": [],
+   "title": "보험설계사 판매수수료 최대 7년간 나눠 준다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:29",
+   "url": "https://www.hankyung.com/article/2026123018311"
+  },
+  {
+   "id": "674edeea9599",
+   "cat": "경제",
+   "tags": [],
+   "title": "철강·석화 구조조정 딜레마…줄이자니 시장 놓치고, 버티자니 적자",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:29",
+   "url": "https://www.hankyung.com/article/2026123018401"
+  },
+  {
+   "id": "b347043dcccf",
+   "cat": "경제",
+   "tags": [],
+   "title": "살벌한 물가에 주식 계좌도 박살…\"車도 가방도 다 못 사요\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:29",
+   "url": "https://www.hankyung.com/article/2026123018391"
+  },
+  {
+   "id": "9c10f262044d",
+   "cat": "경제",
+   "tags": [],
+   "title": "신협, 햇빛소득마을에 상호금융업계 첫 대출",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:29",
+   "url": "https://www.hankyung.com/article/2026123018281"
+  },
+  {
    "id": "c7cbe081ea47",
    "cat": "업무",
    "tags": [],
@@ -111,6 +439,16 @@
    "src": "전자신문",
    "date": "2026-12-30 17:28",
    "url": "https://www.etnews.com/20261230000441"
+  },
+  {
+   "id": "3ec01f24f89b",
+   "cat": "경제",
+   "tags": [],
+   "title": "'軍적금' 꼬박꼬박 낸 장병에…금융위, 신용평가 가점 추진",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:28",
+   "url": "https://www.hankyung.com/article/2026123018321"
   },
   {
    "id": "5cf21493dd60",
@@ -137,6 +475,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001011"
   },
   {
+   "id": "5ab05607c762",
+   "cat": "경제",
+   "tags": [],
+   "title": "2026년 마지막 밤을 팝니다…유통가 '카운트다운' 쟁탈전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:25",
+   "url": "https://www.hankyung.com/article/2026123017941"
+  },
+  {
    "id": "dfb4e79b3d24",
    "cat": "공시",
    "tags": [
@@ -159,6 +507,46 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:24",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001008"
+  },
+  {
+   "id": "6e5e567c02cc",
+   "cat": "경제",
+   "tags": [],
+   "title": "일시금 대신 할부로 받겠다…석탄발전사 18조 손실 해법",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:24",
+   "url": "https://www.hankyung.com/article/202612301801i"
+  },
+  {
+   "id": "54148951d8a6",
+   "cat": "경제",
+   "tags": [],
+   "title": "입학식 아직 멀었는데…책가방 판매 불티",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:24",
+   "url": "https://www.hankyung.com/article/2026123017991"
+  },
+  {
+   "id": "edabb9c4f069",
+   "cat": "경제",
+   "tags": [],
+   "title": "세계적인 셀럽도 못 지나치는 올리브영",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 17:24",
+   "url": "https://www.hankyung.com/article/2026123017971"
+  },
+  {
+   "id": "de463443b7da",
+   "cat": "증권",
+   "tags": [],
+   "title": "'요즈마 투자' 알파타우, 이스라엘서 '알파다트' 췌장암 치료용 판매 허가",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 17:24",
+   "url": "https://www.hankyung.com/article/2026123018136"
   },
   {
    "id": "0126d3449f64",
