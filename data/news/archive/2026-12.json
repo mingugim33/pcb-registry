@@ -1,7 +1,79 @@
 {
  "month": "2026-12",
- "count": 19730,
+ "count": 19740,
  "items": [
+  {
+   "id": "a0d8b1a9863f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화갤러리아 - [기재정정]타법인주식및출자증권처분결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:44",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800656"
+  },
+  {
+   "id": "a4f754dc2cbc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)우성머티리얼스 - [기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000662"
+  },
+  {
+   "id": "1af94529e47c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)위메이드 - [기재정정]최대주주변경을수반하는주식양수도계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900651"
+  },
+  {
+   "id": "36552600d989",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)나인테크 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900661"
+  },
+  {
+   "id": "76f5df3a4b39",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)상상인 - [기재정정]타법인주식및출자증권처분결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:39",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900700"
+  },
+  {
+   "id": "ba5e2794787b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)CJ대한통운 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000696"
+  },
   {
    "id": "9f05fa087ddf",
    "cat": "공시",
@@ -25,6 +97,18 @@
    "src": "DART 공시",
    "date": "2026-12-30 15:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900657"
+  },
+  {
+   "id": "f7cfa8f511d5",
+   "cat": "국제",
+   "tags": [
+    "신소재"
+   ],
+   "title": "미중 기술패권 경쟁, 희토류로 확산… 美·日 관련주 들썩 - 뉴시스",
+   "desc": "미중 기술패권 경쟁, 희토류로 확산… 美·日 관련주 들썩 뉴시스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 15:30",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15WmVmbDFabDA3SG5nWDBtdUFId3poZF9nZjZ6bk9KVjM4R3lpV1JSbUtVWjR4YTNHSld0R3lfZkkxcXJFQVJtOHd5WmhiZHVDSkFvOWNQYi00RFdmdm5mbdIBeEFVX3lxTE05YkpteGVULVhZQlVodFZVeGV3Q25TNXM3cC1xb3E3bUlRQkNWMVE3LVFhdDRaajRNeGJna2NVWTduTC1Hb0NzS05yZHVyUjNJQ3FZRWhxeFhaMU5mM00yM0lWdzNOMEFjYVdGcHczSzdkRTJfanRTUw?oc=5"
   },
   {
    "id": "79c2badf9e99",
@@ -51,6 +135,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900508"
   },
   {
+   "id": "3207aaae169b",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"AI로 신원 사칭·범행 자동화\"…경찰대, 내년 해킹·스토킹 증가 경고",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 15:26",
+   "url": "https://www.hankyung.com/article/2026123013547"
+  },
+  {
    "id": "d2a4eb121d90",
    "cat": "공시",
    "tags": [
@@ -73,6 +167,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 15:21",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800567"
+  },
+  {
+   "id": "a03c9ee5948e",
+   "cat": "일반",
+   "tags": [],
+   "title": "[AI 신뢰성 혁신 사업] 〈1〉신뢰할 수 있는 AI 기반 기본사회 열자",
+   "desc": "〈편집자주〉 인공지능(AI)이 단순히 이용자의 질문에 답하는 단계를 넘어 스스로 계획을 세우고 다양한 도구를 활용해 업무를 수행하는 '에이전틱 AI'로 진화하고 있다. AI에 위임하는 권한과 자율성이 커질수록 안전성…",
+   "src": "전자신문",
+   "date": "2026-12-30 15:21",
+   "url": "https://www.etnews.com/20261230000363"
   },
   {
    "id": "6a2670209559",
@@ -329,6 +433,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 14:49",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800518"
+  },
+  {
+   "id": "8542173ab525",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"가오가 상할 것 같다\"…경북대 총회 달군 24학번 '상여자'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 14:49",
+   "url": "https://www.hankyung.com/article/202612301188H"
   },
   {
    "id": "b2d547d49c54",
