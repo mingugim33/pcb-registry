@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-30 13:00",
+ "updated": "2026-12-30 13:15",
  "count": 4000,
  "items": [
+  {
+   "id": "d7efe6dd7cf7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)DL - [기재정정]타법인주식및출자증권처분결정 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 13:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800312"
+  },
+  {
+   "id": "dac383db89de",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 로봇개 수출 통제 본격화…국내 로봇기업 영향은 - 이코리아",
+   "desc": "中, 로봇개 수출 통제 본격화…국내 로봇기업 영향은 이코리아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 13:01",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wS2kydk0yOTR2R3h2UWZjY3dCdTluV05aV1ZSSG5yVU5BQnd4bzBHQjNjTVlVc2lGUXRCb2xhU1lfYlVMNnlpMTNTR1dkZHJsRmdDS2ZFOExpSG41Q2tneFVMWUQtU21LRUhwV2RSUQ?oc=5"
+  },
   {
    "id": "3684d0b05019",
    "cat": "업무",
@@ -11,6 +35,18 @@
    "src": "OLED-Info",
    "date": "2026-12-30 13:00",
    "url": "https://www.oled-info.com/oled-library-keeps-growing-oled-info-pro-customers-now-have-access-over-280"
+  },
+  {
+   "id": "4b57ffd59c6b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 2027년부터 936개 품목 수입 관세 인하 - IDNFinancials",
+   "desc": "중국, 2027년부터 936개 품목 수입 관세 인하 IDNFinancials",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 13:00",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUG01eGw5ODhPSnFIQ3lsZGJCd3dnQ2lIcWZoYUl0WUx3eGdMOXpuMEszU3JZMnJ5Mi1VWmdWTU85Y2p0X3B2ZGhaRDhCS0M5T2piMzdUdnRVWGJkQXRBUUpOSzc0MzluT0Jlc2tidnhlYThUUWF4UVExdTF1NmtMMExhYVY3b1Q0eTB0M01jRGpoOF90ZnVkcnM3VnZUblNmbGd2T0h2QUVidGFsRnBMaDNIYlJOenotQkxuLWljNnpCRUxWMGQxUTQ4SzlIMjlSOVcwblBxSXNnYkQtcndiM3BHYjJxMWdEaERTUnhQa3hYeTZteEZoc0V0OEdrUFZxLUVGamFORk4zamJmNWx4SA?oc=5"
   },
   {
    "id": "0ab4aa2d499c",
@@ -51,6 +87,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 12:54",
    "url": "https://zdnet.co.kr/view/?no=20261230094858"
+  },
+  {
+   "id": "b03711a843f7",
+   "cat": "국제",
+   "tags": [],
+   "title": "고물가에 성난 유권자…세계 주요국 번지는 감세·현금 지원 경쟁",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 12:54",
+   "url": "https://www.hankyung.com/article/202612300932i"
+  },
+  {
+   "id": "37a04e4e6f63",
+   "cat": "국제",
+   "tags": [],
+   "title": "총선 앞두고 감세 나선 이탈리아…세계 주요국 '돈 풀기' 경쟁",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 12:52",
+   "url": "https://www.hankyung.com/article/202612300895i"
   },
   {
    "id": "eb406e090454",
@@ -129,6 +185,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 12:31",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000359"
+  },
+  {
+   "id": "5c55be5d4ef6",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"5년 내 인력 감축\" 섬뜩한 전망…AI 직격탄 맞는 '직업'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 12:25",
+   "url": "https://www.hankyung.com/article/202612300907i"
   },
   {
    "id": "d87da77558e9",
@@ -293,6 +359,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-30 12:00",
    "url": "https://www.hankyung.com/article/202612309789i"
+  },
+  {
+   "id": "642726f4e763",
+   "cat": "일반",
+   "tags": [],
+   "title": "공정위, 네이버·두나무 20조 빅딜 불허…13개월 만에 좌초",
+   "desc": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 불허했다. 국내 간편결제와 디지털자산거래소 1위 사업자 간 결합이 시장 경쟁을 제한할 우려가 크다는 판단이다. 결제·투자·디지털자산 거래를 아우르는 통합 금융 플랫…",
+   "src": "전자신문",
+   "date": "2026-12-30 12:00",
+   "url": "https://www.etnews.com/20261230000218"
   },
   {
    "id": "1558debbb441",
@@ -43083,86 +43159,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 07:40",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0d1U4RllmYUlOX3RPeDNyZ1huMHhZbHFURTliMEtqMHdLRy16Mm85eEZreVQ3ODBXOF9HR1drbXVNZnJCVGhxemUydXhCcG40QXc?oc=5"
-  },
-  {
-   "id": "cf7fa1422865",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)SK스퀘어 - 투자판단관련주요경영사항 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 07:38",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800004"
-  },
-  {
-   "id": "dd2b1d0b753d",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)SK하이닉스 - 투자판단관련주요경영사항",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 07:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800001"
-  },
-  {
-   "id": "11aa01899943",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미중 무역 휴전 6개월 연장…내년 7월 10일까지 관세 인상 유예 - 라디오코리아",
-   "desc": "미중 무역 휴전 6개월 연장…내년 7월 10일까지 관세 인상 유예 라디오코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:36",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3U0wzS0hyc3BpVVR1QkNtWEg3OE92cVM1VjRhZE9TdHFKXzFjLWpOVjVQSmtHcHNMU2RlaURQYTUwRnVJendPLWVFTmdzaUdMT1NrSDgtV0ZmX3ptbVl2OWtjWVY?oc=5"
-  },
-  {
-   "id": "da663be2f9a9",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)강원랜드 - [기재정정]신규시설투자등(자율공시)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 07:32",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800002"
-  },
-  {
-   "id": "2d33ac4f13b9",
-   "cat": "경제",
-   "tags": [],
-   "title": "'꽃무늬 대란' 벌어졌다…요즘 여성들 푹 빠진 '핫템' 뭐길래 [장서우의 하입:hype]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 07:30",
-   "url": "https://www.hankyung.com/article/202612238766i"
-  },
-  {
-   "id": "6bd884ead577",
-   "cat": "사회",
-   "tags": [],
-   "title": "'대학생 간식 선결제' 요구 몰리자…댓글창 닫은 아이유",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-24 07:28",
-   "url": "https://www.hankyung.com/article/202612249407H"
-  },
-  {
-   "id": "92259b27afd0",
-   "cat": "국제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) - 연합뉴스",
-   "desc": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합) 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wejVXbFhYdjdjbDZzMkxoRU9EMTNHZWs0TkxqUVlGcnk2SHMxS3Q5YjNzS1I5emx3SDdWSHdjb0E0a0VTbmtuanNxellnOERYaTBGNnIyeWI5SjRPN3Y0d9IBYEFVX3lxTE0wejVXbFhYdjdjbDZzMkxoRU9EMTNHZWs0TkxqUVlGcnk2SHMxS3Q5YjNzS1I5emx3SDdWSHdjb0E0a0VTbmtuanNxellnOERYaTBGNnIyeWI5SjRPN3Y0dw?oc=5"
   }
  ]
 }
