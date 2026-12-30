@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-30 09:00",
+ "updated": "2026-12-30 09:15",
  "count": 4000,
  "items": [
+  {
+   "id": "1e23c6029e98",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 용산 업체 마인드SJ 수출통제 명단 추가…AI 반도체 우회 위험 - AI 매터스",
+   "desc": "美, 용산 업체 마인드SJ 수출통제 명단 추가…AI 반도체 우회 위험 AI 매터스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 09:09",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRXgtTVJxcDBRcC1uVkwtWENjQ05YbUNXR2dwYW9lVHJPRmFJRlRvMHpVU3EwN1JudmcwalpQdjBvSzI0bzJjZmtMVmNGQ19ULXp5dg?oc=5"
+  },
+  {
+   "id": "21a52b77d581",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)더블유게임즈 - [기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 09:03",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000025"
+  },
   {
    "id": "4de7f6a9457f",
    "cat": "IT",
@@ -53,6 +77,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261230083010"
   },
   {
+   "id": "1e476111761a",
+   "cat": "국제",
+   "tags": [],
+   "title": "윤동주가 중국 조선족 시인?…서경덕 \"강하게 항의해야\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 08:48",
+   "url": "https://www.hankyung.com/article/2026123098957"
+  },
+  {
    "id": "e44a1106c1e6",
    "cat": "IT",
    "tags": [],
@@ -61,6 +95,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 08:46",
    "url": "https://zdnet.co.kr/view/?no=20261230084100"
+  },
+  {
+   "id": "b288c278a748",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"인간은 너무 멍청해\"…29세 메타 AI 수장 발언에 '발칵'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 08:46",
+   "url": "https://www.hankyung.com/article/202612309920H"
   },
   {
    "id": "9096d09efcd0",
@@ -81,6 +125,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 08:35",
    "url": "https://zdnet.co.kr/view/?no=20261230082853"
+  },
+  {
+   "id": "36cc883db173",
+   "cat": "일반",
+   "tags": [],
+   "title": "임신테스트기로 GTA 6 즐겼다…초소형 게임기의 정체",
+   "desc": "한 유튜버가 디지털 임신테스트기로 인기 게임 'GTA 6'를 즐기는 이색 실험에 도전했습니다. 유튜버 모프는 임신테스트기의 기존 화면을 가로 160픽셀·세로 80픽셀의 초소형 컬러 화면으로 교체했습니다. 게임은 엑스…",
+   "src": "전자신문",
+   "date": "2026-12-30 08:35",
+   "url": "https://www.etnews.com/20261229000448"
   },
   {
    "id": "98ee92164056",
@@ -207,6 +261,28 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVMTQzTUNQbXRKVk1UdzhrT2pkOC1uNThyUEYwblZPNXlGbFVHVFo5VG1XcThVZTMycVhxYVJwdF9VQWo0SENkVVItVHE5QVRpa0ZvanZyUDB6Zw?oc=5"
   },
   {
+   "id": "2a6d8812dac3",
+   "cat": "일반",
+   "tags": [],
+   "title": "GIST-獨항공우주연구소, 차세대 배터리 '리튬-황 전지' 짧은 수명 개선할 길 찾았다",
+   "desc": "광주과학기술원(GIST· 총장 임기철)은 박지현 환경·에너지공학과 박사와 이재영 교수팀이 독일항공우주연구소(DLR) 연구팀과 공동으로 리튬-황 전지의 반복 충·방전에 따른 용량 저하를 줄이는 촉매층을 개발했다고 30…",
+   "src": "전자신문",
+   "date": "2026-12-30 08:17",
+   "url": "https://www.etnews.com/20261230000043"
+  },
+  {
+   "id": "204749471a26",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출규제에도…中, 하룻밤 새 미국산 대두 70만t 쓸어담았다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 08:17",
+   "url": "https://www.hankyung.com/article/202612309878i"
+  },
+  {
    "id": "02168d86504f",
    "cat": "증권",
    "tags": [],
@@ -227,6 +303,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261230081004"
   },
   {
+   "id": "d74df0075341",
+   "cat": "국제",
+   "tags": [],
+   "title": "기대감으로 오르던 양자컴퓨터株…이제는 매출도 뛴다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 08:10",
+   "url": "https://www.hankyung.com/article/202612309805i"
+  },
+  {
    "id": "5129c2bd821a",
    "cat": "증권",
    "tags": [],
@@ -235,6 +321,28 @@
    "src": "한국경제 증권",
    "date": "2026-12-30 08:05",
    "url": "https://www.hankyung.com/article/2026123098486"
+  },
+  {
+   "id": "5825959cca31",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[밤 사이 해외뉴스 영상] 알리바바·텐센트 40% 폭락…中 증시, 코로나 이후 최악의 한 해",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 08:05",
+   "url": "https://www.hankyung.com/article/202612309817i"
+  },
+  {
+   "id": "ee34a5166f08",
+   "cat": "국제",
+   "tags": [],
+   "title": "월 1.3억원 내면 트럼프 글 먼저 본다…미국 법원 \"위헌 소지\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 08:05",
+   "url": "https://www.hankyung.com/article/202612309779H"
   },
   {
    "id": "1c657f3f4618",
@@ -398,7 +506,7 @@
    "id": "569fd802de31",
    "cat": "국제",
    "tags": [],
-   "title": "일 잘하는 중국인인 줄 알았는데…알고 보니 북한 공작원? [도쿄나우]",
+   "title": "日기업 간부까지 꿰찬 北공작원...얼굴도 이름도 경력도 가짜",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-30 07:42",
@@ -553,6 +661,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 06:40",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GdFJ4MzhpdFRSVkM3RkJuTUhxanRNTnB5YndWUWNzblV3RHhzVmg4NXg3bENHN0pneWNzRnJhWjFnTVlfZUxPS1pXZjZza0laZ01qOVJhRVN0cWlSNHRTdmNxRmNreXdUQUE?oc=5"
+  },
+  {
+   "id": "a77faa1b28c1",
+   "cat": "일반",
+   "tags": [],
+   "title": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
+   "desc": "구글의 인공지능(AI) 모델 '제미나이'의 코드 일부가 성탄절 연휴 기간 해킹으로 유출돼 미 연방수사국(FBI)이 수사에 나섰다. 이는 미국의 주요 거대 기술기업의 최첨단 AI 모델 코드가 탈취당한 사실이 공개된 첫…",
+   "src": "전자신문",
+   "date": "2026-12-30 06:31",
+   "url": "https://www.etnews.com/20261230000041"
   },
   {
    "id": "18512b7ea406",
@@ -3722,6 +3840,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 16:53",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mYkpmQ0dfcGtsZzFUNUdIdVhiNzlORWZKam9tNl9UaEwwTjNCTzVQMUpNU0pLcnJtcktjMWdMb2pKSUtmeEdQUU1SXzRFd3BjeHZCVE55YnphcmNnWEVVelhvaWZ6MXoxbDVKZtIBb0FVX3lxTFBjbmJaMnpvSTk1bXFFYko5MVk0bUo1RVZrVEV3QjBUWFVpd3kzT2htaktILWFxTVVJd0lpYjJ0T20zc0t6TUhXVlhxYm5LYno0NjUyak80eU5MazhLdU04MWxRbEhBRVBXYzJGTXVYaw?oc=5"
+  },
+  {
+   "id": "f11cef4a187b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "﻿중국, 새해부터 936개 품목 수입관세 인하…한국 기업에 기회 열리나 - 서울일보",
+   "desc": "﻿중국, 새해부터 936개 품목 수입관세 인하…한국 기업에 기회 열리나 서울일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 16:53",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vMG5WWWF5anNaTWg0bGdzODVMRGNJRHlHaklWWG9LRmRxdjRLZmdITk1yWDlUc29CWjdYUXJMaFNlYzRxRHVkbXpoSy1yOHJMbmZnTk5YRmRlTWhhOGpnSTVaT2l1Z3Y4U1U40gFvQVVfeXFMUGNuYloyem9JOTVtcUViSjkxWTRtSjVFVmtURXdCMFRYVWl3eTNPaG1qS0gtYXFNVUl3SWliMnRPbTNzS3pNSFdWWHFibktiejQ2NTJqTzR5TkxrOEt1TTgxbFFsSEFFUFdjMkZNdVhr?oc=5"
   },
   {
    "id": "48dfee8eb110",
@@ -43120,128 +43250,6 @@
    "src": "DART 공시",
    "date": "2026-12-23 18:06",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223800897"
-  },
-  {
-   "id": "06ac1bc2b906",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI기본법 계도기간 종료 눈앞...코딧, 기업 맞춤형 '규제 체크 서비스' 출시",
-   "desc": "[지디넷코리아]AI 기반 법·규제·정책 분석 플랫폼 기업 코딧(CODIT, 대표 정지은)이 AI기본법 과태료 계도기간 종료를 앞두고 기업들의 규제 대응을 지원하기 위해 자사의 대화형 AI 에이전트 ‘챗코딧(ChatC…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-23 18:06",
-   "url": "https://zdnet.co.kr/view/?no=20261223180619"
-  },
-  {
-   "id": "f3827c3885de",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"과천에서 영천으로 가라니\"…마사회 노조 강력 반발",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 18:06",
-   "url": "https://www.hankyung.com/article/2026122389027"
-  },
-  {
-   "id": "0bffaba2ad3e",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 연말 연휴 앞두고 붐비는 인천공항",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-23 18:06",
-   "url": "https://www.hankyung.com/article/2026122388251"
-  },
-  {
-   "id": "414fec05cf2d",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"목표 달성하면 돈방석\"…주성엔지니어링 50만주 푼다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 18:05",
-   "url": "https://www.hankyung.com/article/202612238924i"
-  },
-  {
-   "id": "fd6ac2ef4929",
-   "cat": "업무",
-   "tags": [],
-   "title": "인간 뇌처럼 기억·연산 동시에…피지컬AI가 깨운 '꿈의 반도체'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-23 18:04",
-   "url": "https://www.hankyung.com/article/2026122387881"
-  },
-  {
-   "id": "ac336597a01f",
-   "cat": "국제",
-   "tags": [],
-   "title": "대출 부실·해킹 이중고…美 지역은행 줄파산",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 18:04",
-   "url": "https://www.hankyung.com/article/2026122388281"
-  },
-  {
-   "id": "b762b993e807",
-   "cat": "국제",
-   "tags": [],
-   "title": "[포토] 트럼프·아이젠코트 첫 회담",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 18:03",
-   "url": "https://www.hankyung.com/article/2026122388311"
-  },
-  {
-   "id": "2ee054e69122",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)육일씨엔에쓰 - [기재정정]주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-23 18:02",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261223000774"
-  },
-  {
-   "id": "0d9612e351e0",
-   "cat": "업무",
-   "tags": [],
-   "title": "'반도체보다 더 무섭다'…중국, 30년 만에 싹 뜯어고친다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 18:02",
-   "url": "https://www.hankyung.com/article/2026122388261"
-  },
-  {
-   "id": "200dc61ced60",
-   "cat": "국제",
-   "tags": [],
-   "title": "스페이스X 새역사, 로켓 2개 동시 캐치",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-23 18:02",
-   "url": "https://www.hankyung.com/article/2026122388291"
-  },
-  {
-   "id": "cfb8b5896766",
-   "cat": "IT",
-   "tags": [],
-   "title": "메스 대신 칩 든 의사들, 살아있는 뇌세포로 컴퓨터 돌린다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-23 18:01",
-   "url": "https://www.hankyung.com/article/2026122387911"
-  },
-  {
-   "id": "80904892555d",
-   "cat": "경제",
-   "tags": [],
-   "title": "'비만약 무섭다'…폐업 공포에 떨던 헬스장 사장님 '대반전'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-23 18:01",
-   "url": "https://www.hankyung.com/article/2026122388271"
   }
  ]
 }
