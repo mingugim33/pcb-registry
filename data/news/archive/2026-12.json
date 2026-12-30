@@ -1,7 +1,85 @@
 {
  "month": "2026-12",
- "count": 19929,
+ "count": 19952,
  "items": [
+  {
+   "id": "9b011a9e18fe",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에코글로우 - 주요사항보고서(유형자산양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001010"
+  },
+  {
+   "id": "ba6a4abe59d6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에프지코리아 - [기재정정]유상증자결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001030"
+  },
+  {
+   "id": "5791cde73561",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)다스코 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230801396"
+  },
+  {
+   "id": "d3b495664e30",
+   "cat": "사회",
+   "tags": [],
+   "title": "김어준, 청소년 집회 배경 의심…민주당 시의원 \"돈이겠죠\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:36",
+   "url": "https://www.hankyung.com/article/202612301816H"
+  },
+  {
+   "id": "3a33030f5311",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 우송대 '조희대 탄핵 규탄' 학생총회 소집 4시간30분 만에 개회",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:34",
+   "url": "https://www.hankyung.com/article/2026123019007"
+  },
+  {
+   "id": "5cd670abf4b3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)티케이지애강 - 주권매매거래정지해제 (상장폐지 사유 해소)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:34",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901231"
+  },
+  {
+   "id": "0b83495d7900",
+   "cat": "업무",
+   "tags": [],
+   "title": "테크엘, 156억원에 디지티 경영권 인수 추진…AI 가전 부품 공략",
+   "desc": "테크엘이 글로벌 인공지능(AI) 가전 부품 시장을 공략하기 위해 가전용 디스플레이 및 핵심 부품 전문 업체인 디지티를 인수한다. 기존 반도체 패키징 사업에 가전 부품 분야를 결합해 기업 외형을 키우는 동시에, 신규…",
+   "src": "전자신문",
+   "date": "2026-12-30 17:31",
+   "url": "https://www.etnews.com/20261230000303"
+  },
   {
    "id": "651dadb77dfd",
    "cat": "공시",
@@ -13,6 +91,26 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230801356"
+  },
+  {
+   "id": "cbd5db31ecc8",
+   "cat": "사회",
+   "tags": [],
+   "title": "기업 채용 4년째 '뒷걸음'…상용직 3분의 1 사라졌다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:30",
+   "url": "https://www.hankyung.com/article/2026123018381"
+  },
+  {
+   "id": "c7cbe081ea47",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, ASML서 9.3조 규모 DUV 노광장비 도입…올해만 21조 베팅",
+   "desc": "SK하이닉스가 인공지능(AI) 확산에 따른 중장기 메모리 반도체 수요에 대응하기 위해 9조원대 규모의 노광장비 확보에 나선다. 올해 3월 극자외선(EUV) 장비 계약에 이어 심자외선(DUV) 장비까지 대규모 장기 공…",
+   "src": "전자신문",
+   "date": "2026-12-30 17:28",
+   "url": "https://www.etnews.com/20261230000441"
   },
   {
    "id": "5cf21493dd60",
@@ -61,6 +159,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:24",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001008"
+  },
+  {
+   "id": "0126d3449f64",
+   "cat": "사회",
+   "tags": [],
+   "title": "뷰티·패션·캐릭터…'K컬처 최전선' 서울콘",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:23",
+   "url": "https://www.hankyung.com/article/2026123017421"
   },
   {
    "id": "ee9a157d0ea0",
@@ -135,6 +243,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000928"
   },
   {
+   "id": "036f9a1e2f12",
+   "cat": "사회",
+   "tags": [],
+   "title": "고흥 드론쇼·여수 불꽃놀이…전국 해맞이 명소 '카운트다운'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:21",
+   "url": "https://www.hankyung.com/article/2026123017451"
+  },
+  {
+   "id": "6b0646e029f1",
+   "cat": "사회",
+   "tags": [],
+   "title": "23조 들여 호남 교통망 재편…첨단산업 인프라 조성",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:21",
+   "url": "https://www.hankyung.com/article/2026123017391"
+  },
+  {
    "id": "40f3ab4672f0",
    "cat": "공시",
    "tags": [
@@ -157,6 +285,36 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230001002"
+  },
+  {
+   "id": "83345f6052b4",
+   "cat": "사회",
+   "tags": [],
+   "title": "화성, 택지지구 유휴부지에 1만 가구 공급",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:20",
+   "url": "https://www.hankyung.com/article/2026123017401"
+  },
+  {
+   "id": "d17a0e2876a0",
+   "cat": "사회",
+   "tags": [],
+   "title": "당진~청주 고속도로 '인주~염치 구간' 개통",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:20",
+   "url": "https://www.hankyung.com/article/2026123017411"
+  },
+  {
+   "id": "baedf25db3a2",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 120년 삼천포초교 '마지막 졸업식'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:19",
+   "url": "https://www.hankyung.com/article/2026123017381"
   },
   {
    "id": "69b6a9c2e4ef",
@@ -217,6 +375,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:14",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901110"
+  },
+  {
+   "id": "fa29e636fe2e",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 한국기업평가",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 17:14",
+   "url": "https://www.hankyung.com/article/2026123017746"
   },
   {
    "id": "13e237d64d6f",
@@ -439,6 +607,16 @@
    "url": "https://www.hankyung.com/article/202612300038i"
   },
   {
+   "id": "93baad35280e",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성·SK 中 반도체 공장 美 장비 허가 31일 만료…'연말 막판 승인' 재연되나",
+   "desc": "삼성전자와 SK하이닉스 중국 반도체 공장에 적용된 미국산 제조장비 반입 연간 허가가 31일 만료된다. 미국 상무부 산업안보국(BIS)의 2027년분 연간 허가 심사가 막바지에 접어든 가운데, 30일(현지시간) 오전까…",
+   "src": "전자신문",
+   "date": "2026-12-30 17:00",
+   "url": "https://www.etnews.com/20261230000306"
+  },
+  {
    "id": "4b7879332c62",
    "cat": "업무",
    "tags": [],
@@ -659,6 +837,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000931"
   },
   {
+   "id": "82f38553efd8",
+   "cat": "사회",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "한진그룹 모태 '정석기업' 지분 4차 경매도 유찰…최저가 206억 '폭락'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 16:53",
+   "url": "https://www.hankyung.com/article/202612301637i"
+  },
+  {
    "id": "25312df3b01b",
    "cat": "공시",
    "tags": [
@@ -853,6 +1043,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-30 16:47",
    "url": "https://www.hankyung.com/article/2026123004451"
+  },
+  {
+   "id": "c9b6bd10c104",
+   "cat": "사회",
+   "tags": [],
+   "title": "한국농수산식품유통공사, 노사 상생 공로로 국무총리상…공무직 차별 줄여 노조 통합",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 16:47",
+   "url": "https://www.hankyung.com/article/2026123004311"
   },
   {
    "id": "207125ef49b0",
@@ -1131,6 +1331,16 @@
    "src": "한국경제 IT·과학",
    "date": "2026-12-30 16:40",
    "url": "https://www.hankyung.com/article/202612301628i"
+  },
+  {
+   "id": "c26f6800a332",
+   "cat": "사회",
+   "tags": [],
+   "title": "담배 많이 피우는데 뱃살까지…한국 40대 남성 '건강 최악'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 16:40",
+   "url": "https://www.hankyung.com/article/202612301602i"
   },
   {
    "id": "70d4d680d70e",
@@ -1652,6 +1862,16 @@
    "src": "전자신문",
    "date": "2026-12-30 16:00",
    "url": "https://www.etnews.com/20261230000369"
+  },
+  {
+   "id": "a2f8bb653c1d",
+   "cat": "업무",
+   "tags": [],
+   "title": "K-AI 네트워크 기술력 입증…사업화·수출 기반 다진다",
+   "desc": "인공지능(AI) 시대를 뒷받침할 차세대 네트워크 기술이 연구개발(R&D) 단계를 넘어 실제 산업현장에서 성과를 낸다. 조선소부터 철도, 물류센터까지 국내 기술로 개발한 AI 네트워크가 피지컬AI 등과 결합하며 사업화…",
+   "src": "전자신문",
+   "date": "2026-12-30 16:00",
+   "url": "https://www.etnews.com/20261230000294"
   },
   {
    "id": "258eb68b42e2",
@@ -2550,6 +2770,18 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ncWdrZDNxVW4zVjlKaVpRWWtld3VlQkI5d3ktYVFMbE52QjBUZjFBUy1fRUV3bEhOVmYxM0FTUHpOSW13WmpleVd1dUdKVUx3bWxCWWhZa1hiNmVZcGdBTUVxVQ?oc=5"
   },
   {
+   "id": "a10d32423b84",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략 - 에너지경제신문",
+   "desc": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lRlRFZllDX2hUcWJaMnUtZV9YWlA0MnpuUXhsWG04Um5qd2pWNy1PaVZmenFIUEs5YlI4YWsxOU94R3VCcVc4Qmo1a0I1SXI5RWpSRHV4M2xrWGM?oc=5"
+  },
+  {
    "id": "4f92ab683f82",
    "cat": "공시",
    "tags": [
@@ -2670,6 +2902,18 @@
    "src": "전자신문",
    "date": "2026-12-30 14:32",
    "url": "https://www.etnews.com/20261230000324"
+  },
+  {
+   "id": "939bee39c7df",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 수출통제 새해벽두부터 시작⋯반도체 넘어 韓 산업계 영향권 - 아이뉴스24",
+   "desc": "美 수출통제 새해벽두부터 시작⋯반도체 넘어 韓 산업계 영향권 아이뉴스24",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 14:32",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rS2owWHNES3p5ZUhiNWR3SXBVN1BpSHdDZlZSTDlEU3c0YWFPM3dBU1hvdlJKUDlDOXZjSy1FU1dZNUtHeHJfRVFaUQ?oc=5"
   },
   {
    "id": "39c064281c5f",
