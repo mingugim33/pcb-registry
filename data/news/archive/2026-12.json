@@ -1,7 +1,211 @@
 {
  "month": "2026-12",
- "count": 19862,
+ "count": 19885,
  "items": [
+  {
+   "id": "cf71b90ad57d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아리바이오홀딩스 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000986"
+  },
+  {
+   "id": "18fed7363763",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)해성에어로보틱스 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:15",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901233"
+  },
+  {
+   "id": "9844ad2aa445",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에스트래픽 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901110"
+  },
+  {
+   "id": "effd934d0c21",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)케이피항공산업 - 권리락 (무상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:11",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901235"
+  },
+  {
+   "id": "3854299a41be",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아리바이오홀딩스 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000963"
+  },
+  {
+   "id": "f70f9065bae1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)남화토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901108"
+  },
+  {
+   "id": "9b2d88993e90",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)토마토시스템 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901118"
+  },
+  {
+   "id": "afe12ff2366b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)에넥스 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:09",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000964"
+  },
+  {
+   "id": "8a9eb21c582d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)풍원정밀 - [기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000975"
+  },
+  {
+   "id": "300a095a3393",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)중앙일보 - [기재정정]주요사항보고서(채권은행등의관리절차개시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:06",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000971"
+  },
+  {
+   "id": "d1ca2d1bd43c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)에넥스 - 주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000952"
+  },
+  {
+   "id": "0b2d037dd3a8",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "한화오션 거제사업장, 생산중단 후 2일 만에 작업 재개",
+   "desc": "한화오션은 지난 25일 발생한 중대재해로 생산중단된 거제사업장의 정상화가 30일 이뤄졌다고 공시를 통해 밝혔다.앞서 한화오션은 28일 거제사업장의 생산을 중단하고 작업 현장의 위험성 평가와 현장 근로자 대상 특별 안…",
+   "src": "디일렉",
+   "date": "2026-12-30 17:04",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67629"
+  },
+  {
+   "id": "a3e2c68ff71d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엠투엔 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901123"
+  },
+  {
+   "id": "25044900b536",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)쎄노텍 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901116"
+  },
+  {
+   "id": "d0114ba2392e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한전기술 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:04",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230801157"
+  },
+  {
+   "id": "15fdee65657f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)셀피글로벌 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 17:03",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000921"
+  },
+  {
+   "id": "f4c8b8f3cc28",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "최원근 더블유씨피 대표, 주가 급락에 자금부담 가중",
+   "desc": "리튬이온 배터리 분리막 전문기업 더블유씨피(WCP)가 자금난을 겪는 가운데, 최원근 대표도 잠재적인 거액의 재무 부담을 안게 됐다. 시세로 약 17억5000만원인 일본 모회사 신주를 2032년 5월까지 약 277억원…",
+   "src": "디일렉",
+   "date": "2026-12-30 17:02",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67621"
+  },
   {
    "id": "5a3e56396767",
    "cat": "공시",
@@ -13,6 +217,26 @@
    "src": "DART 공시",
    "date": "2026-12-30 17:00",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230801130"
+  },
+  {
+   "id": "603c0278b9a8",
+   "cat": "일반",
+   "tags": [],
+   "title": "약값 낮추는 美, 혁신신약 우대하는 中…K바이오 기술수출 시험대",
+   "desc": "미국이 새해부터 정부와 제약사가 협상한 약값을 적용하는 의약품을 두 배 이상 늘린다. 중국은 혁신신약을 개발한 제약사에 출시 후 약값을 올릴 기회까지 준다. 국내 바이오기업은 세계 최대 의약품 시장인 미국에서 수익성…",
+   "src": "전자신문",
+   "date": "2026-12-30 17:00",
+   "url": "https://www.etnews.com/20261230000281"
+  },
+  {
+   "id": "4b7879332c62",
+   "cat": "업무",
+   "tags": [],
+   "title": "HL그룹, 정기 임원인사 51명으로 확대",
+   "desc": "HL그룹이 최근 3년간 가장 큰 규모의 임원인사를 단행했다. 지난해와 달리 사장 승진자는 없었다. 전무 이하 직급의 승진 규모를 확대했다.HL그룹은 30일 수석부사장 1명, 부사장 2명, 전무 14명, 상무 15명…",
+   "src": "디일렉",
+   "date": "2026-12-30 16:59",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67627"
   },
   {
    "id": "568a350a090e",
@@ -297,6 +521,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901090"
   },
   {
+   "id": "35a202ef9d6a",
+   "cat": "일반",
+   "tags": [],
+   "title": "베트남도 휴머노이드 만들었다…넘어져도 스스로 '벌떡'",
+   "desc": "베트남에서 넘어져도 스스로 일어나는 소형 휴머노이드 로봇이 공개됐습니다. 베트남 로봇 기업 빈모션이 개발한 '미니모션'은 울퉁불퉁한 지면을 달리고 외부 충격으로 넘어져도 스스로 일어날 수 있습니다. 연구진들은 미니모…",
+   "src": "전자신문",
+   "date": "2026-12-30 16:50",
+   "url": "https://www.etnews.com/20261229000465"
+  },
+  {
    "id": "c5c1fd24435f",
    "cat": "공시",
    "tags": [
@@ -403,6 +637,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230901084"
   },
   {
+   "id": "12e6385fecf1",
+   "cat": "IT",
+   "tags": [],
+   "title": "치매 신약 2파전에…진단용 방사성의약품 시장도 커진다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 16:44",
+   "url": "https://www.hankyung.com/article/202612301659i"
+  },
+  {
    "id": "03093f4a6e66",
    "cat": "공시",
    "tags": [
@@ -457,6 +701,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 16:40",
    "url": "https://zdnet.co.kr/view/?no=20261230163853"
+  },
+  {
+   "id": "a4d25ca3ff4b",
+   "cat": "IT",
+   "tags": [],
+   "title": "서울대병원, 세계 첫 단일공 로봇 폐이식 수술 성공",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 16:40",
+   "url": "https://www.hankyung.com/article/202612301628i"
   },
   {
    "id": "70d4d680d70e",
@@ -3618,6 +3872,19 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 11:00",
    "url": "https://zdnet.co.kr/view/?no=20261230085424"
+  },
+  {
+   "id": "e50783d82d56",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "美 수출통제 영향에… 트렌드포스 “내년 1분기 D램 가격 급등세 둔화” - IT비즈뉴스",
+   "desc": "美 수출통제 영향에… 트렌드포스 “내년 1분기 D램 가격 급등세 둔화” IT비즈뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 11:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yMXRQbGRFNnZKZ3dlUVpaNGE4YTlUUExWUE1rNjh6NmZmUjE5SXdxY2NvVVhRc2gzV2thdWpTUUtuajgtWF9iem1LTkJPdnFEd3dyUEllYWtiaFkxdEQ3aURRb2xZS1E4ejFWSA?oc=5"
   },
   {
    "id": "c9f8086b971b",
