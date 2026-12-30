@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-30 21:00",
+ "updated": "2026-12-30 21:15",
  "count": 4000,
  "items": [
+  {
+   "id": "ab9c27d2614e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中 자동차 수출, 무역장벽에 제동…EU 쿼터·브라질 관세 인상 부담 - 아주경제",
+   "desc": "中 자동차 수출, 무역장벽에 제동…EU 쿼터·브라질 관세 인상 부담 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 21:09",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ycVNsa2VjM3drQmRJVTZmUlBIVGJTTVBtUHF5bU8zZ0Z2Y21BZDR4VjdEZHBtRm9yZVkwRF9VUGozOEFEMlB5T1ZxTU54YVdvV0dUUXNkcTNxUQ?oc=5"
+  },
   {
    "id": "bada540736c9",
    "cat": "업무",
@@ -11,6 +23,16 @@
    "src": "OLED-Info",
    "date": "2026-12-30 21:00",
    "url": "https://www.oled-info.com/samsung-display-funded-researchers-develop-mirror-capping-layer-improves-rgb"
+  },
+  {
+   "id": "e50753bd6836",
+   "cat": "경제",
+   "tags": [],
+   "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 20:54",
+   "url": "https://www.hankyung.com/article/202612302184i"
   },
   {
    "id": "426680e06974",
@@ -33,6 +55,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-30 20:45",
    "url": "https://www.hankyung.com/article/2026123021467"
+  },
+  {
+   "id": "61fc140fe391",
+   "cat": "경제",
+   "tags": [],
+   "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 20:21",
+   "url": "https://www.hankyung.com/article/202612302147i"
   },
   {
    "id": "a6706b2c8cb1",
@@ -110,7 +142,7 @@
    "id": "1cbe0d3ae604",
    "cat": "경제",
    "tags": [],
-   "title": "\"메로나에 이걸 뺐다고?\"…세계로 뻗어가는 K아이스크림의 비밀 [권용훈의 트렌드워치]",
+   "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-30 20:00",
@@ -43089,40 +43121,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-24 16:12",
    "url": "https://www.hankyung.com/article/202612241088i"
-  },
-  {
-   "id": "440fc10436c4",
-   "cat": "증권",
-   "tags": [],
-   "title": "끝없는 보안주 열풍…코스닥 새내기 엔키화이트햇 시총 1조 돌파",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 16:12",
-   "url": "https://www.hankyung.com/article/202612241082i"
-  },
-  {
-   "id": "a949061c1f83",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)에이직랜드 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 16:11",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900614"
-  },
-  {
-   "id": "59163664f86b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미중 관세휴전 6개월 연장에도…트럼프 “반도체 수출통제법, 무역전쟁 불러” - 서울경제",
-   "desc": "미중 관세휴전 6개월 연장에도…트럼프 “반도체 수출통제법, 무역전쟁 불러” 서울경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 16:11",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TZC1uTUdiRVJrNDhhMnJ4LUxpdk5YZC1jQVNpWmZVYkNzdnQ5aC1HOFc5c3YyX1RvTWJwUncta29HYXlVT01DSkxXaGpCV3hJcVHSAVNBVV95cUxOM0JVdUg1Vi1HdnNDeVFUQlRVaHFqLXI4Mi1zLWEyakUwY2VNVHYzaDVaYkE3bzhpV0xtZE0tbm9hZEVBa1ZKSkVwQkFLWkxNOHU3SQ?oc=5"
   }
  ]
 }
