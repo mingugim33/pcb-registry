@@ -1,7 +1,241 @@
 {
  "month": "2026-12",
- "count": 19677,
+ "count": 19704,
  "items": [
+  {
+   "id": "3dad65f9e21b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한창 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000603"
+  },
+  {
+   "id": "f187ed81aa64",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)삼목에스폼 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000598"
+  },
+  {
+   "id": "2ea77e8304a9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)야스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900512"
+  },
+  {
+   "id": "1904aab6e2ba",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한창 - [기재정정]주요사항보고서(전환사채권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000591"
+  },
+  {
+   "id": "d00f405e8b58",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에프엔에스테크 - [기재정정]주요사항보고서(유형자산양도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000562"
+  },
+  {
+   "id": "4a21b496e96c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔바이오니아 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900525"
+  },
+  {
+   "id": "728990a93ecc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔바이오니아 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900521"
+  },
+  {
+   "id": "5d6548fa5c7f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)한창 - [기재정정]주요사항보고서(유상증자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000582"
+  },
+  {
+   "id": "724960a20ef5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코스모화학 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800518"
+  },
+  {
+   "id": "b2d547d49c54",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)예스티 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900454"
+  },
+  {
+   "id": "a56889783f42",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에프알텍 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:47",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900483"
+  },
+  {
+   "id": "fd965fd57275",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략 - 에너지경제신문",
+   "desc": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략 에너지경제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 14:44",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ncWdrZDNxVW4zVjlKaVpRWWtld3VlQkI5d3ktYVFMbE52QjBUZjFBUy1fRUV3bEhOVmYxM0FTUHpOSW13WmpleVd1dUdKVUx3bWxCWWhZa1hiNmVZcGdBTUVxVQ?oc=5"
+  },
+  {
+   "id": "4f92ab683f82",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)썸에이지 - 최대주주변경",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:43",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900465"
+  },
+  {
+   "id": "b7cd079a24ef",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)케이피항공산업 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900480"
+  },
+  {
+   "id": "bb7064909cb3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한국전자홀딩스 - [기재정정]신규시설투자등 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800471"
+  },
+  {
+   "id": "c84a4c36f138",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비씨엔씨 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900442"
+  },
+  {
+   "id": "c1ca8924ee93",
+   "cat": "사회",
+   "tags": [],
+   "title": "여성보다 6배 많은 남성 고독사…70대 이상 급증",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 14:37",
+   "url": "https://www.hankyung.com/article/2026123011757"
+  },
+  {
+   "id": "467887caa67c",
+   "cat": "사회",
+   "tags": [],
+   "title": "'민사사건 국선변호인' 기본 보수, 19년 만에 오른다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 14:36",
+   "url": "https://www.hankyung.com/article/202612301039i"
+  },
+  {
+   "id": "7c3a23c4c15b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)케이피항공산업 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900460"
+  },
+  {
+   "id": "db82ccb57614",
+   "cat": "일반",
+   "tags": [],
+   "title": "석화 사업재편 '연내 매듭' 해 넘긴다…울산은 샤힌 가동 보고 결정",
+   "desc": "정부가 올해 안에 매듭지으라고 촉구한 석유화학 사업재편 논의가 해를 넘기게 됐다. 여수·대산·울산의 남은 기업이 모두 추진계획안을 냈지만 여수와 대산은 세부 협의가 끝나지 않았고, 울산은 에쓰오일 샤힌 설비의 가동…",
+   "src": "전자신문",
+   "date": "2026-12-30 14:32",
+   "url": "https://www.etnews.com/20261230000324"
+  },
   {
    "id": "39c064281c5f",
    "cat": "공시",
@@ -13,6 +247,26 @@
    "src": "DART 공시",
    "date": "2026-12-30 14:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800470"
+  },
+  {
+   "id": "c8158a5dd59c",
+   "cat": "일반",
+   "tags": [],
+   "title": "전국 지방행정 시스템 20년 만에 대수술…AI·클라우드 입힌다",
+   "desc": "정부가 인공지능(AI)과 클라우드 기술을 활용해 전국 지방정부의 행정 업무와 주민 민원서비스를 전면 개편한다. 공무원이 AI로 행정 업무를 처리하고 주민은 방문 없이 민원을 신청하는 등 지방행정 전반을 AI 기반으로…",
+   "src": "전자신문",
+   "date": "2026-12-30 14:30",
+   "url": "https://www.etnews.com/20261230000322"
+  },
+  {
+   "id": "96a6baa13f2a",
+   "cat": "일반",
+   "tags": [],
+   "title": "국무총리실 산하 '사이버안보처' 신설 유력…기능 조정 관건",
+   "desc": "정부가 이재명 대통령이 주문한 '사이버보안 차르' 실무 역할을 담당하는 '사이버안보처(가칭)'를 국무총리실 산하에 두는 방향으로 가닥을 잡았다. 공공과 민간에 분산된 사이버보안 기능을 총괄·조정할 범정부 컨트롤타워로…",
+   "src": "전자신문",
+   "date": "2026-12-30 14:29",
+   "url": "https://www.etnews.com/20261230000320"
   },
   {
    "id": "7cf40ff3438b",
@@ -61,6 +315,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800449"
   },
   {
+   "id": "62a94c32c7ec",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오후시황] 반도체 약세에 코스피 1.7%↓…바이오·2차전지는 '훨훨'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 14:27",
+   "url": "https://www.hankyung.com/article/202612301102i"
+  },
+  {
    "id": "2884f8a66e05",
    "cat": "공시",
    "tags": [
@@ -107,6 +373,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 14:20",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900416"
+  },
+  {
+   "id": "a689d5a6e30c",
+   "cat": "IT",
+   "tags": [],
+   "title": "공정위 불허에 \"깊은 유감\"…결제에 코인까지 품는 '이해진 승부수' 막혔다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 14:20",
+   "url": "https://www.hankyung.com/article/202612301093g"
   },
   {
    "id": "70f4222510fd",
@@ -189,6 +465,16 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlLUpyVGwzNWcteUxqblRHY1hoeHNmZUFYUTRjem9LQ3BrMHdyTUU3b3UwTHFfTUFDQW9TcTVfYm9aRFhtTzFfX1lB?oc=5"
   },
   {
+   "id": "c9bc8b7b0e82",
+   "cat": "증권",
+   "tags": [],
+   "title": "올해 증시 마지막날에도…큰손들은 삼전닉스 '팔자'",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 14:05",
+   "url": "https://www.hankyung.com/article/202612301032i"
+  },
+  {
    "id": "cd1eed51aab8",
    "cat": "경제",
    "tags": [],
@@ -231,6 +517,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 14:02",
    "url": "https://zdnet.co.kr/view/?no=20261230135614"
+  },
+  {
+   "id": "71c51bf68b92",
+   "cat": "IT",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "앱클론, CAR-T 치료제 임상 2상 성공에 이틀째 강세…국산 2호 기대",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 14:01",
+   "url": "https://www.hankyung.com/article/202612301078i"
   },
   {
    "id": "e3c1d95febb8",
@@ -397,6 +695,16 @@
    "src": "전자신문",
    "date": "2026-12-30 13:47",
    "url": "https://www.etnews.com/20261230000269"
+  },
+  {
+   "id": "ba2a75ed3d98",
+   "cat": "IT",
+   "tags": [],
+   "title": "'검색도 생략' AI가 알아서 쇼핑하니까…온라인 자사몰 뜬다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-30 13:47",
+   "url": "https://www.hankyung.com/article/202612300832g"
   },
   {
    "id": "c5f8af7fd3de",
