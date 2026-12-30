@@ -1,7 +1,41 @@
 {
  "month": "2026-12",
- "count": 20191,
+ "count": 20197,
  "items": [
+  {
+   "id": "1897c9634832",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국, 법으로 막고 허가는 미뤄…삼성전자·SK하이닉스 연말 시험대 - 파이낸셜포스트",
+   "desc": "미국, 법으로 막고 허가는 미뤄…삼성전자·SK하이닉스 연말 시험대 파이낸셜포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 07:38",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OQ1pCSWV4YUgzRnQybzlHR2NsZDdWR1NmbUFxSFlWVDh4OVFQbDFwVHlfM3RRMllORnhxaVV2SFUtVVNhaE1ZMWxpWUlYTEVkS3h5Y2RGMWVoMkNYWlpNazhtMXhDLThQTm1iN3JsQ3lMNFNk?oc=5"
+  },
+  {
+   "id": "4815e88df903",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)노바텍 - 주요사항보고서(자기주식처분결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 07:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000001"
+  },
+  {
+   "id": "435eb4522487",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)SKAI - [기재정정]주요사항보고서(자본으로인정되는채무증권발행결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 07:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000002"
+  },
   {
    "id": "c8453882e9e2",
    "cat": "업무",
@@ -13,6 +47,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 07:21",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1LTUN6NTlwejBuZWFHWVFrRWlUaUFwV3AwVXBZdTREZFBIUFlybU4wTmdzTTE0eWVkdWt0MmV3RGlSeVdjV3lxVkpzZw?oc=5"
+  },
+  {
+   "id": "d8a158341720",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "美 공습에 주가 75% 폭등…'쿠바 개방'에 베팅하는 투자자들",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 07:21",
+   "url": "https://www.hankyung.com/article/202612312498i"
   },
   {
    "id": "275bd1127663",
@@ -67,6 +113,26 @@
    "src": "한국경제 사회",
    "date": "2026-12-31 07:00",
    "url": "https://www.hankyung.com/article/2026123018761"
+  },
+  {
+   "id": "ab9e28d9607f",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] 美에 AI칩 자료 제출 거부 땐…韓 GPU 구매 막힐 수도 [김주완의 AX 인사이드]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 07:00",
+   "url": "https://www.hankyung.com/article/202612301433i"
+  },
+  {
+   "id": "35033b885fb9",
+   "cat": "국제",
+   "tags": [],
+   "title": "美 공습에…쿠바 대통령 \"제국 앞에 무릎 꿇지 않겠다\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 06:56",
+   "url": "https://www.hankyung.com/article/2026123124447"
   },
   {
    "id": "fc120902f5e7",
