@@ -1,7 +1,107 @@
 {
- "updated": "2026-12-30 11:45",
+ "updated": "2026-12-30 12:00",
  "count": 4000,
  "items": [
+  {
+   "id": "12948be9c460",
+   "cat": "IT",
+   "tags": [],
+   "title": "공정위, 네이버파이낸셜·두나무 기업결합 불허…\"시장 1위 사업자로 독과점 우려\"",
+   "desc": "[지디넷코리아]공정거래위원회가 네이버파이낸셜과 두나무 기업결합을 불허했다. 국내 간편결제와 가상자산 거래소 시장 1위 사업자가 결합할 경우 기존 시장에서 독점적 지위가 강화된다는 우려에서다.공정위는 네이버파이낸셜이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261230110307"
+  },
+  {
+   "id": "1558debbb441",
+   "cat": "업무",
+   "tags": [],
+   "title": "소닉월 보안 게이트웨이 취약점 악용 확인…미 CISA, 정부기관에 조치 통보",
+   "desc": "미국 사이버안보국(CISA)이 소닉월의 기업용 보안 게이트웨이에서 인증 우회 취약점을 노린 공격이 확인됐다며 연방정부기관에 3일 이내 취약점 조치와 침해 여부 확인을 요구했다. 소닉월은 이달 18일 해당 취약점과 보…",
+   "src": "디일렉",
+   "date": "2026-12-30 11:57",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67606"
+  },
+  {
+   "id": "3af272828b2d",
+   "cat": "IT",
+   "tags": [],
+   "title": "래블업, 디퓨전 언어 모델 '미르' 공개…코드 생성 속도 3.4배 향상",
+   "desc": "[지디넷코리아]래블업이 처음부터 직접 학습한 디퓨전 언어 모델 '미르(mir)'를 공개했다. 여러 토큰을 동시에 생성·검증하는 방식으로 추론 속도를 높여 그래픽처리장치(GPU) 자원의 활용 효율을 개선한다는 구상이다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 11:57",
+   "url": "https://zdnet.co.kr/view/?no=20261230114958"
+  },
+  {
+   "id": "bfc5b01f0955",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다",
+   "desc": "[지디넷코리아]인공지능(AI) 비서가 온라인 쇼핑몰에서 상품을 고르고 결제할 때 누구를 대신해 거래하는지, 이용자가 결제까지 허락했는지 확인하는 기술 표준을 한국정보통신기술협회(TTA)가 마련한다.TTA는 2027년…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 11:52",
+   "url": "https://zdnet.co.kr/view/?no=20261230115219"
+  },
+  {
+   "id": "134f0c78b3b9",
+   "cat": "IT",
+   "tags": [],
+   "title": "[지디넷 선정 2026년 10대 보안] 1위 미토스 공개...사이버 팬데믹 원년",
+   "desc": "[지디넷코리아]2026년은 인공지능(AI)이 해커의 손에서 '가장 날카로운 창'으로 자리 잡으며 사이버 안보의 공식 자체가 바뀐 한 해로 평가된다. 올 4월 미국 앤트로픽이 내놓은 고성능 범용AI '미토스'는 AI는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 11:49",
+   "url": "https://zdnet.co.kr/view/?no=20261230092008"
+  },
+  {
+   "id": "9503df7f3639",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"의료용 침대도 구입할 수 있었습니다”…LGU+에 온 감사편지",
+   "desc": "[지디넷코리아]“후원금으로 그동안 부담이 컸던 의료비를 마련하고, 일상생활과 치료에 꼭 필요한 의료용 침대도 구입할 수 있었습니다.”교통약자 택시를 몰며 거동이 불편한 이웃의 발이 돼 온 A씨가 이달 LG유플러스 임…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 11:48",
+   "url": "https://zdnet.co.kr/view/?no=20261230114831"
+  },
+  {
+   "id": "18a25c75929e",
+   "cat": "IT",
+   "tags": [],
+   "title": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축",
+   "desc": "[지디넷코리아]엘리스그룹이 부산 명지녹산 국가산업단지에 국내 첫 산업단지 엣지 인공지능(AI) 데이터센터를 구축했다. 그래픽처리장치(GPU)와 국산 신경망처리장치(NPU)를 함께 활용해 지역 제조기업의 AI 전환(A…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 11:44",
+   "url": "https://zdnet.co.kr/view/?no=20261230111214"
+  },
+  {
+   "id": "6f5339a8f896",
+   "cat": "IT",
+   "tags": [],
+   "title": "스튜디오드래곤, 올해 24주간 드라마 화제성 1위",
+   "desc": "[지디넷코리아]올해 국내 TV와 OTT 드라마 화제성 순위에서 스튜디오드래곤이 제작에 참여한 작품이 한 해의 절반 가까이 1위를 차지했다.콘텐츠 경쟁력 분석 플랫폼 펀덱스가 12월 넷째 주까지 53주간 집계한 TV·…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 11:43",
+   "url": "https://zdnet.co.kr/view/?no=20261230114338"
+  },
+  {
+   "id": "03ed87876cbc",
+   "cat": "IT",
+   "tags": [],
+   "title": "HD현대중공업, AI 전환 속 고용 안정 추진…노조와 특별 협약",
+   "desc": "[지디넷코리아]HD현대중공업 노사가 인공지능(AI) 전환 등 산업환경 변화에 대응하고, 기술 혁신과 고용 안정을 위해 힘을 모으기로 했다.HD현대중공업은 30일 울산 본사에서 이같은 내용을 포함한 ‘산업전환 특별협약…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 11:39",
+   "url": "https://zdnet.co.kr/view/?no=20261230113432"
+  },
+  {
+   "id": "c15155837fa4",
+   "cat": "증권",
+   "tags": [],
+   "title": "'배터리 공룡' 中에 제동 걸리자…K배터리株 일제히 반등",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 11:37",
+   "url": "https://www.hankyung.com/article/202612300695i"
+  },
   {
    "id": "066a39d56364",
    "cat": "공시",
@@ -25,6 +125,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 11:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900236"
+  },
+  {
+   "id": "ccefb32a0788",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 기후에너지환경부",
+   "desc": "[지디넷코리아]◇고위공무원단 전보 ▲순환경제정책관 김고응 ▲자연보전정책관 이채은 ▲국립기후과학원장 최민지 ▲국립환경과학원 첨단기반연구부장 이대균◇과장급 전보 ▲환경순환경제정책과장 장이재 ▲자연생태정책과장 고대현 ▲태…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 11:32",
+   "url": "https://zdnet.co.kr/view/?no=20261230113250"
   },
   {
    "id": "a967641e44fb",
@@ -61,6 +171,28 @@
    "url": "https://zdnet.co.kr/view/?no=20261230105822"
   },
   {
+   "id": "11996ad32bef",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[오전시황] 올 마지막장 삼전·닉스 3%대 약세…코스닥은 1%대 상승",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 11:25",
+   "url": "https://www.hankyung.com/article/202612300688i"
+  },
+  {
+   "id": "68b2d1a2372e",
+   "cat": "증권",
+   "tags": [],
+   "title": "“삼성전자 분기 영업익 100조원 상상도 못해”…올해도 비망록 낸 신영증권",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 11:23",
+   "url": "https://www.hankyung.com/article/202612300726i"
+  },
+  {
    "id": "7f72a1605ebe",
    "cat": "IT",
    "tags": [],
@@ -93,6 +225,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 11:18",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900196"
+  },
+  {
+   "id": "f23335af80f3",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"삼성전자가 이럴 줄 상상도 못 했다\"…증권가 '이례적 고백' [분석+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 11:18",
+   "url": "https://www.hankyung.com/article/2026123007056"
   },
   {
    "id": "6563142502bb",
@@ -245,6 +387,16 @@
    "url": "https://www.hankyung.com/article/202612300379i"
   },
   {
+   "id": "82e36b724aaa",
+   "cat": "연예",
+   "tags": [],
+   "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-30 11:02",
+   "url": "https://www.hankyung.com/article/2026123005387"
+  },
+  {
    "id": "f859d7524c41",
    "cat": "국제",
    "tags": [],
@@ -263,6 +415,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 11:01",
    "url": "https://zdnet.co.kr/view/?no=20261230110107"
+  },
+  {
+   "id": "d2fa90322d3d",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"패밀리팜 인수한 바이오포트, 내년 매출 50억 추가될 것\"-유안타",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 11:01",
+   "url": "https://www.hankyung.com/article/2026123006626"
   },
   {
    "id": "047386adbb04",
@@ -524,7 +686,7 @@
    "id": "327d8c6dad24",
    "cat": "증권",
    "tags": [],
-   "title": "'여의도 큰손들', 이번엔 바이오로…보로노이·셀트리온·씨어스에 98억원 몰려",
+   "title": "'이번엔 여기다'…여의도 큰손들 대거 사들인 바이오주는?",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-30 10:37",
@@ -43026,192 +43188,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 06:21",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xQXJGTUc0TmhzdnhTblZiRzNTZjFJVVc1WUJmOVpTUElEUklwMk1hcVE3dTl5UWNhV29sc0RmNHRoaWNaMHQyUF92X3RGWThlMUxPZ2VULW5HSk1pMlRxMEJHLTRWZw?oc=5"
-  },
-  {
-   "id": "0c0595ee1dbd",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 반도체 수출 통제법에 “대규모 무역전쟁 우려”…거부권 시사 - KBS 뉴스",
-   "desc": "트럼프, 반도체 수출 통제법에 “대규모 무역전쟁 우려”…거부권 시사 KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:21",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZnpmcV9aQld4bzVjV18ycldYZmJTNnZBendkaHpydUwyUzZRNlRldUFVR3RYYnpZYmxrSHpaOTg1UllMWnRBem1Ya0hGeEFMZnFaNzZQSWZSZFU?oc=5"
-  },
-  {
-   "id": "5d9e96486b92",
-   "cat": "국제",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "트럼프 \"수출 통제법 시행시 대규모 무역전쟁\"…中, 희토류 카드 '만지작' · 달라지는 점은? - 서플 뉴스",
-   "desc": "트럼프 \"수출 통제법 시행시 대규모 무역전쟁\"…中, 희토류 카드 '만지작' · 달라지는 점은? 서플 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:20",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NV2FrdFVjWFlxME5VYjZjb3VvNzNSTTI5akxmQl9lTGR0dUhjMGJVbmhkUjJRakdNYThJNkVhdXNBUzdsRkVUV2Q5RWthcFdBTUxTMGc5Z1ZFMFps?oc=5"
-  },
-  {
-   "id": "ee8fa697187c",
-   "cat": "업무",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "中, 美 반도체 규제 강화에 희토류 수출통제 확대 '보복' 검토…전면 금수도 거론 - 뉴시안",
-   "desc": "中, 美 반도체 규제 강화에 희토류 수출통제 확대 '보복' 검토…전면 금수도 거론 뉴시안",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:15",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nSFlfS183d2IyalBLcVA4aDZsSmJ0bF9DMy00dnA0cTFIZ2dHLVJpX0NFWWxBNWRvTVhmUU5hdGx3cW95WVo5WXBsek1RZEZBOS1zVkRnbEYxR1pnWU5Db25abnR1WFdrQlRyVA?oc=5"
-  },
-  {
-   "id": "3d1efe48b898",
-   "cat": "업무",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "미중 무역 휴전 6개월 연장…관세·희토류 통제 유예 이어간다 - 디지털데일리",
-   "desc": "미중 무역 휴전 6개월 연장…관세·희토류 통제 유예 이어간다 디지털데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:09",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GS2xKcE1QWDZ0N1o0S2NvTzdKSmdqbk42OEhEMEtmTHpLcThiNWswVHlMLUpoMlI5TU1WeFB0YVlCR1JzSEoxajNEd2d1OW5BTk5obVBoNGpEdDJwbjk2dVNwY3A?oc=5"
-  },
-  {
-   "id": "45d859de99b4",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.14% 상승",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 06:09",
-   "url": "https://www.hankyung.com/article/2026122493467"
-  },
-  {
-   "id": "0472324fc783",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "백악관 무역고문 \"트럼프 최대유산은 관세…한중일 맞설 수단\" - 뉴시스",
-   "desc": "백악관 무역고문 \"트럼프 최대유산은 관세…한중일 맞설 수단\" 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:05",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NRkVnWE9TaUFXRWxOell5V2N6X1RvX1ROQU5UQkNQaFI4R3ZCcDNjakFLRzJNRy0yeEU4STh4eUU2aUs0SnowLUMzZ1J6SkJta3YtM1VsVF9oc05RbUxRZNIBeEFVX3lxTE9ocDVSM3lSWkJOdGFzME15cFhMajNRZkI5RXRqa0daMkNvMW85UGFOemJtY3BEZ1Jfa0xpeEJmSXZ3Y0prbnNGWmM0NHNIOEhBX1pCWDljRUI2d3ZqR2I4Y2FyV0wtQ2VFU3VrYXR4bDNzM3NzbGF1Zg?oc=5"
-  },
-  {
-   "id": "b4fdf4133e60",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역 전쟁 촉발할 것\" - YTN",
-   "desc": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역 전쟁 촉발할 것\" YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:03",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0T01ETXZkQ1psTlVSLVRCQjE0NU1adXFydFY3RUd6RUxSR1c0bTV4b0Y4QWhCYThtUnowSkMwNDB5Y2pONjJSMmVsZjlqZXh4cTlMQzRSUnpucXpvS3c?oc=5"
-  },
-  {
-   "id": "c50f40d21b3c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역 전쟁 촉발할 것\" - YTN",
-   "desc": "트럼프 \"대중 반도체 수출 통제법, 대규모 무역 전쟁 촉발할 것\" YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:03",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CM1NXUFd2WkRCaDF6eHZ4RnJkY2R5ZUpjV0wyekNncmVmYXMwUlBHTWt2NEQ3bnJKSkhJUDV3NEpYV0o0OU4wYXlWcVhTYWdIN0hDMjhzS3FnWnVIb29wRHV3em01eWZLY3BaWUVIQQ?oc=5"
-  },
-  {
-   "id": "989aa5fcc959",
-   "cat": "국제",
-   "tags": [
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "트럼프 수출 통제법 시행시 대규모 무역전쟁…中, 희토류 카드 '만지작' - SBS Biz",
-   "desc": "트럼프 수출 통제법 시행시 대규모 무역전쟁…中, 희토류 카드 '만지작' SBS Biz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:01",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmSEdQaHRPb0F5b1djRml6REpKRFRBRU9QQW1fTG9jZV9abXpScjEyNEViSWlKeHo4ZnN3TnZraVhEdDc4SXdUc3psN3pVOThNT0Q00gFYQVVfeXFMTkZOQnJ1Vm9aSXlWbnp3d0twMjdJVmZ1UXlRZUhSYlZmdVA4REIxSHJvTlpRWUZDaDBqUmFadTFNM3FEWEJmOGVOUDVfbjVaX0pLcUNSdHhBQQ?oc=5"
-  },
-  {
-   "id": "3b133fc989ae",
-   "cat": "일반",
-   "tags": [],
-   "title": "한국인들, 후쿠오카 가면 찾는데…“폐암 걸린다” 일본인도 말리는 그 식당",
-   "desc": "일본 후쿠오카의 유명 생선구이 전문점이 조리 과정에서 산업용 규사를 사용했다는 의혹에 휩싸였다. 화로에 깔린 모래의 정체를 두고 일본 현지 누리꾼들이 안전성 문제를 제기하면서 한국인 관광객 사이에서도 우려가 확산하고…",
-   "src": "전자신문",
-   "date": "2026-12-24 06:00",
-   "url": "https://www.etnews.com/20261223000490"
-  },
-  {
-   "id": "47bf15b53f8d",
-   "cat": "일반",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "로봇 400대가 함께 배운다…24시간 설거지하는 '훈련시설'",
-   "desc": "수백 대의 휴머노이드 로봇이 한곳에 모여 설거지를 배우는 시설이 공개됐습니다. 미국 로봇 스타트업 피규어 AI는 지난 22일(현지시간) 로봇들이 실제 환경에서 작업 데이터를 공유하며 학습하는 연구시설 '더 루프'를…",
-   "src": "전자신문",
-   "date": "2026-12-24 06:00",
-   "url": "https://www.etnews.com/20261223000385"
-  },
-  {
-   "id": "05f1b8edc5bb",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "군사력+관세, 양손에 쥔 칼...더 거칠어진 트럼프, 후폭풍은 미국 향했다 - 머니투데이",
-   "desc": "군사력+관세, 양손에 쥔 칼...더 거칠어진 트럼프, 후폭풍은 미국 향했다 머니투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVWDdVRGpMOWZfRnBBeHJhemtfSjQzMExjSngzZ3Vwd3RLT2VoWXFfZkdLN3gyMjA0LTcwOENBX2tINWJ2VTZNOFgtT0dMWGF1UmVxRmhUSW1XVTFFM3RDUDRHSldIWmUx0gFuQVVfeXFMUFlXazB5NkFwYnp3c2M5cHJHYUl5RUtPS0F4RjRSWmlscFQ2NDUwSXJqQ2F2djZkMS1GbWlYcTFFWWFZVnlCV0hLWExxZGtBOEQzdHVBd21aNkRhZENkcnhPb0Ywd09UUHdfZENjYkE?oc=5"
-  },
-  {
-   "id": "4cc22ab6cc6f",
-   "cat": "경제",
-   "tags": [],
-   "title": "420만원만 더 주면 1억 갚겠다더니…그날부터 73번이나 뜯겼다 [판결문 속의 세상]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 06:00",
-   "url": "https://www.hankyung.com/article/202612201185i"
-  },
-  {
-   "id": "6185b20ac3fc",
-   "cat": "업무",
-   "tags": [],
-   "title": "\"갤레기 써요?\" 놀림받았는데…아이폰 쓰는 20대 '깜짝 고백' [뒤집힌 폰심①]",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-24 06:00",
-   "url": "https://www.hankyung.com/article/202612238249g"
-  },
-  {
-   "id": "20dbc60a2c62",
-   "cat": "경제",
-   "tags": [],
-   "title": "외국인 덕에 '돈벼락' 맞더니…'땅은 안 사요' 놀라운 반전",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 06:00",
-   "url": "https://www.hankyung.com/article/2026122386911"
-  },
-  {
-   "id": "a785ae66de01",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"잠깐 시간 좀 주세요\"…한국 온 외국인 VIP들 '뜻밖의 요청' [권용훈의 트렌드워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 06:00",
-   "url": "https://www.hankyung.com/article/202612239180i"
   }
  ]
 }
