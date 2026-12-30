@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 00:00",
+ "updated": "2026-12-31 00:15",
  "count": 4000,
  "items": [
+  {
+   "id": "3d9f0071295d",
+   "cat": "경제",
+   "tags": [],
+   "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 23:52",
+   "url": "https://www.hankyung.com/article/202612302293i"
+  },
   {
    "id": "da5a88abf332",
    "cat": "연예",
@@ -51,6 +61,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-30 23:19",
    "url": "https://www.hankyung.com/article/202612302303H"
+  },
+  {
+   "id": "7fab13a16b2a",
+   "cat": "사회",
+   "tags": [],
+   "title": "완주에도 '얼굴 없는 천사' 19년째 찾아왔다…쌀 600㎏ 기부",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 23:16",
+   "url": "https://www.hankyung.com/article/2026123022997"
   },
   {
    "id": "541ac79eb175",
@@ -43057,30 +43077,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 16:33",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKaVVqYzVRVGxmWWFJMXVOVlhKdHlfdllMcGttbHZHWUsxY1daOTdISl9EZEdKMDNMUHJ5cGI5Q3ZiRFV1ejdGS09wcm5ETWdpN09QR0Q3andvYk9NUmJJN1BpcEhRNEs5VzhNTDdxQTDSAXRBVV95cUxPVndadVJrUXhUMWZ2dzJVN3RKYllaQ2o4cHhfR0NCNnhQX0pUTHNDWjlueUNpOUt4NFFud3pQS1UyX09SY2xsY1lFbFlPTXRsLTVKZFVXZ1JnNDdFNlk5R3lHd2d4emN2UTI3a1huV1IzcV8yNw?oc=5"
-  },
-  {
-   "id": "065c427c983a",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)에스프리즘 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 16:33",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900598"
-  },
-  {
-   "id": "58444fd59396",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 16:33",
-   "url": "https://www.hankyung.com/article/202612240605i"
   }
  ]
 }
