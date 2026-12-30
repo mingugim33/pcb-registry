@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 08:01",
+ "updated": "2026-12-31 08:15",
  "count": 4000,
  "items": [
   {
@@ -11,6 +11,26 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 08:00",
    "url": "https://zdnet.co.kr/view/?no=20261230230529"
+  },
+  {
+   "id": "2fe45708cda2",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"지방 이전 반대\"…한은 등 6개 기관 6000명 오늘 광화문 집결",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 07:59",
+   "url": "https://www.hankyung.com/article/2026123125207"
+  },
+  {
+   "id": "90494075163f",
+   "cat": "사회",
+   "tags": [],
+   "title": "'고딩엄빠'서 24채 건물주로 인생 역전…서장훈도 '울컥'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 07:49",
+   "url": "https://www.hankyung.com/article/202612312515H"
   },
   {
    "id": "1897c9634832",
@@ -45,6 +65,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 07:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000002"
+  },
+  {
+   "id": "08d139e3ce7d",
+   "cat": "증권",
+   "tags": [],
+   "title": "긴축 우려에 사흘째 하락…다우 5만선 붕괴 [뉴욕증시 브리핑]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 07:23",
+   "url": "https://www.hankyung.com/article/2026123124706"
   },
   {
    "id": "c8453882e9e2",
@@ -135,6 +165,16 @@
    "url": "https://www.hankyung.com/article/202612301433i"
   },
   {
+   "id": "d12a1afe8998",
+   "cat": "증권",
+   "tags": [],
+   "title": "전쟁·Fed 변화·AI 사이클…세계 증시 3대 변수 분석〔골드만삭스〕",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 07:00",
+   "url": "https://www.hankyung.com/article/202612252290i"
+  },
+  {
    "id": "35033b885fb9",
    "cat": "국제",
    "tags": [],
@@ -178,7 +218,7 @@
    "id": "bc40a598ad4f",
    "cat": "증권",
    "tags": [],
-   "title": "건보 등재 추진에 주가 날개 단 의료 AI주…실제로 돈 벌까 [종목+]",
+   "title": "정부 발표 앞두고 '들썩'…하루 만에 30% 불기등 쐈다 [종목+]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-31 06:30",
@@ -297,7 +337,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "'얼마 날린 거야?' 1년 새 85% 폭락…개미들 비명",
+   "title": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-31 06:00",
@@ -43020,52 +43060,6 @@
    "src": "DART 공시",
    "date": "2026-12-24 17:10",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900859"
-  },
-  {
-   "id": "f592caa5d9f3",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)제일엠앤에스 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:08",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000561"
-  },
-  {
-   "id": "ee2cdeca5783",
-   "cat": "업무",
-   "tags": [],
-   "title": "BOE reportedly wins Apple's approval to supply OLED panels for the 2027 iPad Air, but not from its 8.6-Gen line",
-   "desc": "Earlier this month we reported that BOE started producing 11-inch OLED panels for Apple's 2027 iPad Air before it receiv…",
-   "src": "OLED-Info",
-   "date": "2026-12-24 17:07",
-   "url": "https://www.oled-info.com/boe-reportedly-wins-apples-approval-supply-oled-panels-2027-ipad-air-not-its-86"
-  },
-  {
-   "id": "690871b98b78",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국 전문가 “반도체 수출통제 시행하면 휴전 깨고 반격” - 경향신문",
-   "desc": "중국 전문가 “반도체 수출통제 시행하면 휴전 깨고 반격” 경향신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 17:07",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0NXMVNWQWJCSzJmTERjUWFVMmY5SEZmang2TFAyY1pzaVRSd1VNampYSDRPLUlyNW1LakwyejIzMmZaSTJTOFVEQXVaWk1rYW8tU1Z6b3MwOS1sY2NuQUdmX3RiYnJOM21yb0tSVHU3UWRTcXp4Mk8yMGRsVEx5UENlR1AyWktneW91aV9CcUdZOUJNVzVFTzhzTWxOVnFTNDZKZ09tNFJGQQ?oc=5"
-  },
-  {
-   "id": "34d619e7aafa",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)태영건설 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:07",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800800"
   }
  ]
 }
