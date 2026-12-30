@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 08:29",
+ "updated": "2026-12-31 08:45",
  "count": 4000,
  "items": [
   {
@@ -21,6 +21,56 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 08:27",
    "url": "https://zdnet.co.kr/view/?no=20261231082611"
+  },
+  {
+   "id": "bb2c561a68e9",
+   "cat": "경제",
+   "tags": [],
+   "title": "증시 살리면 인센티브…中, 국유기업 평가 기준까지 바꾼다 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 08:16",
+   "url": "https://www.hankyung.com/article/202612301567i"
+  },
+  {
+   "id": "56f2f4f80f7b",
+   "cat": "국제",
+   "tags": [],
+   "title": "코로나 뒤 휘청이던 모더나…암 백신으로 주가 700% 껑충",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 08:14",
+   "url": "https://www.hankyung.com/article/202612312598i"
+  },
+  {
+   "id": "4e5ebf2c866f",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"한국 남자와 결혼했는데 1년째 생이별\"…日 여성의 한숨 [도쿄나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 08:11",
+   "url": "https://www.hankyung.com/article/202612312586i"
+  },
+  {
+   "id": "422465f98a6a",
+   "cat": "국제",
+   "tags": [],
+   "title": "[밤 사이 해외뉴스 영상] “인간은 멍청해”…메타 AI 책임자, 인간 대체론에 저커버그와 엇박자",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 08:04",
+   "url": "https://www.hankyung.com/article/202612312523i"
+  },
+  {
+   "id": "bc9cdc013fa7",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 12월 소비자물가 상승률 2.9%…넉 달 만에 반등",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 08:02",
+   "url": "https://www.hankyung.com/article/2026123125797"
   },
   {
    "id": "e74b17197d86",
@@ -53,6 +103,16 @@
    "url": "https://www.hankyung.com/article/2026123125207"
   },
   {
+   "id": "18afbc3828da",
+   "cat": "국제",
+   "tags": [],
+   "title": "[밤 사이 해외뉴스] 美 빅테크 5곳, 내년 1조2000억달러 투자…S&P500 나머지 기업 합쳐도 못 미쳐",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 07:57",
+   "url": "https://www.hankyung.com/article/202612312525i"
+  },
+  {
    "id": "90494075163f",
    "cat": "사회",
    "tags": [],
@@ -61,6 +121,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-31 07:49",
    "url": "https://www.hankyung.com/article/202612312515H"
+  },
+  {
+   "id": "919f6d915f73",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"인스타 안 하는 게 멋있어\"…日 2030 푹 빠진 뜻밖의 취미 [도쿄나우]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 07:47",
+   "url": "https://www.hankyung.com/article/202612312517i"
   },
   {
    "id": "1897c9634832",
@@ -97,6 +167,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000002"
   },
   {
+   "id": "19501f67d54d",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "\"사악하다\" 맹비난하더니…머스크가 몰래 탐낸 AI?",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 07:32",
+   "url": "https://www.hankyung.com/article/202612312506H"
+  },
+  {
    "id": "08d139e3ce7d",
    "cat": "증권",
    "tags": [],
@@ -124,7 +206,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "美 공습에 주가 75% 폭등…'쿠바 개방'에 베팅하는 투자자들",
+   "title": "美 공습에 주가 75% 폭등…돈 냄새 맡고 베팅",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-31 07:21",
@@ -394,6 +476,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-31 06:00",
    "url": "https://www.hankyung.com/article/2026123019331"
+  },
+  {
+   "id": "b66de59c16b5",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "새해 첫 증시 변수는…美 반도체 수출통제·中 배터리 환급 폐지 [코주부] - 서울경제",
+   "desc": "새해 첫 증시 변수는…美 반도체 수출통제·中 배터리 환급 폐지 [코주부] 서울경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0NlpHQ05PX1NJS25XcTQ3dGZ2MDdCWGhZUnA3LUxJV2VqYnVOWWhPMlc2TUlPRHZjakFIRlFacUdPS0t6ZzRQT3gwLUlZWXRTeHNV0gFTQVVfeXFMUHQ2WkdDTk9fU0lLbldxNDd0ZnYwN0JYaFlScDctTElXZWpidU5ZaE8yVzZNSU9EdmNqQUhGUVpxR09LS3pnNFBPeDAtSVlZdFN4c1U?oc=5"
   },
   {
    "id": "9148103db09c",
@@ -42962,100 +43056,6 @@
    "src": "디일렉",
    "date": "2026-12-24 17:24",
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67382"
-  },
-  {
-   "id": "7df386647b5e",
-   "cat": "IT",
-   "tags": [],
-   "title": "미트박스, AI 영업사원 서비스 확대…대화로 축산물 주문·결제",
-   "desc": "[지디넷코리아]축산물 유통 플랫폼 미트박스가 인공지능(AI)을 활용해 식당과 정육점 등 사업자 고객의 상품 구매 편의성을 높인다.미트박스글로벌은 AI 기반 영업사원 서비스 ‘AI.M(에임)’을 전체 회원 대상으로 제…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-24 17:24",
-   "url": "https://zdnet.co.kr/view/?no=20261224170554"
-  },
-  {
-   "id": "b28167262dfd",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)아이윈 - 전환사채(해외전환사채포함)발행후만기전사채취득",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:23",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900889"
-  },
-  {
-   "id": "8ea68cba8fb0",
-   "cat": "연예",
-   "tags": [],
-   "title": "모디세이, 팬사랑 담아 2026년 마무리…'겨울이라는 이름으로' 30일 발매",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-24 17:23",
-   "url": "https://www.hankyung.com/article/202612241273H"
-  },
-  {
-   "id": "7e6fb4eeff6d",
-   "cat": "국제",
-   "tags": [],
-   "title": "SNS로 공지한 무역휴전 6개월 연장…'지렛대' 포기 못한 美中 [이상은의 워싱턴나우]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-24 17:22",
-   "url": "https://www.hankyung.com/article/202612241254i"
-  },
-  {
-   "id": "506a95837930",
-   "cat": "사회",
-   "tags": [],
-   "title": "'10만원이 뭐라고'…남에게 시비 걸고 생중계한 20대 '실형'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-24 17:22",
-   "url": "https://www.hankyung.com/article/2026122412747"
-  },
-  {
-   "id": "2a8ea34b365f",
-   "cat": "국제",
-   "tags": [],
-   "title": "SNS로 공지한 무역휴전 6개월 연장…'지렛대' 포기 못한 美中 [이상은의 워싱턴나우] - 한국경제",
-   "desc": "SNS로 공지한 무역휴전 6개월 연장…'지렛대' 포기 못한 美中 [이상은의 워싱턴나우] 한국경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 17:22",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01QmdoQW11VWp5NGJaMElHbWpfaE5IdmR6SnVCY2NHSzZQUUVWckNtdF9jeDhBMVhvcE05eHFTVXBOdk5HUGNtRHJSR0xYak5heTNHV1l1NWxKUQ?oc=5"
-  },
-  {
-   "id": "82cc2924e10a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[기획-무역 FOCUS] 美 18% 관세 압박에 맞서는 태국…수출 방어전 돌입 - 국제통상신문",
-   "desc": "[기획-무역 FOCUS] 美 18% 관세 압박에 맞서는 태국…수출 방어전 돌입 국제통상신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 17:21",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLSTQ3QWoxNzcwREZTQUpkSlZDMThCYmlkc1cwR3RCU1FDMjdCX1VETFdUd01OUG1wdURYcXdxaGlIWVpwZlpXa2d1OF90OVgza09kZVk1dzFna3lxMUlLMHJMd0hnanA4?oc=5"
-  },
-  {
-   "id": "c1517f1e4e6d",
-   "cat": "경제",
-   "tags": [],
-   "title": "'패딩 명가' 몽클레르도 안 팔린다…겨울 장사 꼬인 패션업계",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:15",
-   "url": "https://www.hankyung.com/article/2026122411207"
-  },
-  {
-   "id": "09ea1490fd79",
-   "cat": "경제",
-   "tags": [],
-   "title": "KB금융, AI플랫폼·디지털자산 조직 신설…7개 사업부문 중심 재편",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:13",
-   "url": "https://www.hankyung.com/article/202612241253i"
   }
  ]
 }
