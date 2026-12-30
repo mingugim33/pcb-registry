@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-30 20:00",
+ "updated": "2026-12-30 20:15",
  "count": 4000,
  "items": [
+  {
+   "id": "f1e3455af1f1",
+   "cat": "업무",
+   "tags": [],
+   "title": "삼성SDI, 스텔란티스 합작 종료...美 공장 ESS 확대",
+   "desc": "삼성SDI가 미국 배터리 공장 두 곳을 모두 단독으로 운영한다. 올해 제너럴모터스(GM), 스텔란티스와 맺은 합작 관계를 모두 끝내기로 했다. 전기차용으로 계획했던 두 공장에서는 에너지저장장치(ESS)용 배터리 생산…",
+   "src": "디일렉",
+   "date": "2026-12-30 20:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67632"
+  },
+  {
+   "id": "02b233f527f4",
+   "cat": "업무",
+   "tags": [],
+   "title": "HD현대중공업, 노사 간 산업 전환 협약 체결",
+   "desc": "HD현대중공업은 30일 울산 본사에서 산업 전환 특별 협약을 체결했다고 밝혔다.협약은 인공지능(AI), 로봇 등 첨단 기술 도입에 따른 산업 환경 변화에 선제적으로 대응하기 위해 마련됐다. 노사 양측은 산업 전환을…",
+   "src": "디일렉",
+   "date": "2026-12-30 20:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67633"
+  },
+  {
+   "id": "38ba2ea8e5b5",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "엘앤에프, 새만금 이어 인도네시아서 전구체 확보",
+   "desc": "엘앤에프가 인도네시아에 전구체 조달 거점을 확보한다. LS와 추진하는 전구체 국산화 사업과 별개로 미국 고객사에 공급할 원재료 조달처를 확대한다.엘앤에프는 인도네시아 전구체 생산법인 화능신소재의 지분 40%를 598…",
+   "src": "디일렉",
+   "date": "2026-12-30 20:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67634"
+  },
+  {
+   "id": "41b4aeb7f45a",
+   "cat": "업무",
+   "tags": [],
+   "title": "프리뉴, 군 교육용 상용 드론 납품 완료",
+   "desc": "드론 전문 기업 프리뉴는 지난 28일 교육용 상용 드론 구매·제조 사업의 계약 물량 3792대를 전량 납품했다고 30일 밝혔다. 군의 '50만 드론 전사 양성' 정책의 일환으로 교육용 드론을 대규모로 도입하는 사업이…",
+   "src": "디일렉",
+   "date": "2026-12-30 20:05",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67635"
+  },
   {
    "id": "f4903137671f",
    "cat": "사회",
@@ -590,7 +632,7 @@
    "id": "70207b2ce1f5",
    "cat": "IT",
    "tags": [],
-   "title": "중증환자 병원 도착시간, 10년새 50% 가까이 늘어",
+   "title": "중증환자 병원 도착시간 갈수록 늦어져",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-30 18:00",
@@ -4388,6 +4430,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 14:15",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ub0J0VTF0SGNhbjRleFlVOXFON2VIeWFpSldyWkF2cmpBZURUbC1CQzgtWXNleDd4ZmxKbWd5ZzllZlJzYU1Ca2c1Tmh3clZ0RTRKSmRn?oc=5"
+  },
+  {
+   "id": "6196b0c48a9a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 15% 제안, 1월 25일 공청회…베트남 공장은 35% 될 수도 - 뉴스N연합",
+   "desc": "미국 관세 15% 제안, 1월 25일 공청회…베트남 공장은 35% 될 수도 뉴스N연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 14:13",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jRm9HQXpLQzVYV1dMS2oxN2NsT0NyWWp3eDFlWU82VHkyVllhdFltcEpNN2tRVnJSRzZWdFBYMjFoX0ZZUFNKa1l3?oc=5"
   },
   {
    "id": "1dba62404c8c",
@@ -43083,64 +43137,6 @@
    "src": "DART 공시",
    "date": "2026-12-24 16:03",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800608"
-  },
-  {
-   "id": "5b4e104a594e",
-   "cat": "업무",
-   "tags": [
-    "신소재"
-   ],
-   "title": "삼성, 엑시노스 2700 칩 배치 바꿔 열 잡았다",
-   "desc": "삼성전자가 2세대 2나노(nm) 공정을 적용한 차세대 모바일 애플리케이션프로세서(AP) '엑시노스 2700'의 세부 사양을 공개했다. AP와 D램의 배치 구조를 변경해 방열 성능을 개선하고 인공지능(AI) 연산 성능…",
-   "src": "디일렉",
-   "date": "2026-12-24 16:02",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67394"
-  },
-  {
-   "id": "25eeb9852418",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)녹십자홀딩스 - 자기주식처분결과보고서",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 16:01",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000475"
-  },
-  {
-   "id": "b2e22ce1a77f",
-   "cat": "업무",
-   "tags": [],
-   "title": "'OLED 기술 중국 유출' LG디스플레이 전 직원 징역 8년",
-   "desc": "[지디넷코리아]LG디스플레이의 대형 유기발광다이오드(OLED) 기술을 중국 경쟁사에 유출한 혐의로 기소된 LG디스플레이 전직 직원 3명 형량이 2심에서 늘었다. 뉴스1 등에 따르면 서울고등법원 형사9-1부(고법판사…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-24 15:54",
-   "url": "https://zdnet.co.kr/view/?no=20261224154957"
-  },
-  {
-   "id": "9a4b47cf1615",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)SK디스커버리 - [기재정정]타법인주식및출자증권취득결정 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 15:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800527"
-  },
-  {
-   "id": "db5ee2454558",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)SBI인베스트먼트 - 주권매매거래정지 (주식의 병합, 분할 등 전자등록 변경, 말소)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 15:54",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900576"
   }
  ]
 }
