@@ -1,7 +1,111 @@
 {
  "month": "2026-12",
- "count": 19595,
+ "count": 19605,
  "items": [
+  {
+   "id": "3684d0b05019",
+   "cat": "업무",
+   "tags": [],
+   "title": "The OLED Library keeps growing, OLED-Info Pro customers now have access to over 280 documents",
+   "desc": "The OLED industry moves fast, and keeping track of every new presentation, datasheet and company report can be a challen…",
+   "src": "OLED-Info",
+   "date": "2026-12-30 13:00",
+   "url": "https://www.oled-info.com/oled-library-keeps-growing-oled-info-pro-customers-now-have-access-over-280"
+  },
+  {
+   "id": "0ab4aa2d499c",
+   "cat": "IT",
+   "tags": [],
+   "title": "네오위즈 피망, 이용자 5만6926명 개인정보 유출",
+   "desc": "[지디넷코리아]네오위즈가 운영하는 게임 포털 '피망'에서 외부 무단 접근으로 이용자 5만 6926명의 개인정보가 유출됐다.30일 네오위즈에 따르면 유출된 개인정보는 회원번호와 연계정보(CI), 중복가입확인정보(DI)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:59",
+   "url": "https://zdnet.co.kr/view/?no=20261230110318"
+  },
+  {
+   "id": "9c42e978b448",
+   "cat": "IT",
+   "tags": [],
+   "title": "남부발전, AI 특화 데이터 관리 체계 마련…데이터 중심 AX 본격화",
+   "desc": "[지디넷코리아]남부발전이 인공지능(AI) 특화 데이터 관리 체계를 마련하고 AI 활용 중심 인공지능 전환(AX)에 본격 나섰다.한국남부발전(사장 김준동)은 기존의 데이터 표준화와 품질관리 중심에서 나아가 AI 활용에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:55",
+   "url": "https://zdnet.co.kr/view/?no=20261230125552"
+  },
+  {
+   "id": "bcc183806174",
+   "cat": "IT",
+   "tags": [],
+   "title": "덱스터 '플래시백 계림', 한국관광공사 마이스 협약관광지 선정",
+   "desc": "[지디넷코리아]덱스터스튜디오가 신라 문화유산을 소재로 한 미디어아트 전시를 기반으로 해외 단체 관광객 유치에 나선다. 해외 여행사 및 관광 분야 파트너와 협력을 확대할 계획이다.덱스터스튜디오(공동대표 김욱·강종익)는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:55",
+   "url": "https://zdnet.co.kr/view/?no=20261230125243"
+  },
+  {
+   "id": "2c7237f4be54",
+   "cat": "IT",
+   "tags": [],
+   "title": "댓츠잇소프트, 새해 첫날 전국 7개 지자체 스탬프투어 동시 개시",
+   "desc": "[지디넷코리아]댓츠잇소프트가 새해 첫날부터 전국 7개 지방자치단체에서 모바일 스탬프투어를 동시에 운영한다. 관광객은 하나의 앱으로 지역 관광지를 방문하고 인증한 뒤 기념품을 신청할 수 있다.댓츠잇소프트는 내년 1월…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:54",
+   "url": "https://zdnet.co.kr/view/?no=20261230094858"
+  },
+  {
+   "id": "eb406e090454",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "선익시스템, UNIST서 태양전지 증착장비 수주",
+   "desc": "선익시스템이 울산과학기술원(UNIST)에 페로브스카이트 태양전지 연구용 증착장비를 공급한다. 선익시스템은 UNIST로부터 태양전지 시료 제작 전 공정을 하나의 시스템에서 수행할 수 있는 연구용 증착장비를 수주했다고…",
+   "src": "디일렉",
+   "date": "2026-12-30 12:50",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67604"
+  },
+  {
+   "id": "5c03e3e64bb3",
+   "cat": "IT",
+   "tags": [],
+   "title": "2857억원 시도·새올, 오픈소스 등 대체 기술 도입 제약 우려…'안정성 vs 선택권'",
+   "desc": "[지디넷코리아]2857억원 규모의 차세대 지방행정공통시스템(시도새올) 구축사업에서 일부 발주 조건이 공공기관의 기술 선택권을 제한할 수 있다는 우려가 나온다.행정서비스의 안정성을 확보하기 위해 기술 구현 방식까지 지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:47",
+   "url": "https://zdnet.co.kr/view/?no=20261230115209"
+  },
+  {
+   "id": "8847ac7af5ff",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버·두나무, 기업결합 불허에 \"깊은 유감…글로벌 시장 도전 제한\"",
+   "desc": "[지디넷코리아]네이버와 네이버파이낸셜, 두나무가 공정거래위원회 기업결합 불허 결정에 유감을 표했다. 글로벌 디지털자산 시장 선점 경쟁이 치열해지는 가운데 국내 기업이 역량을 결집해 글로벌 시장에 진출할 기회가 제한됐…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:46",
+   "url": "https://zdnet.co.kr/view/?no=20261230124425"
+  },
+  {
+   "id": "8addb2f2c126",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "웨스턴 디지털, 중국 메모리 공세·미국 수출 규제에도 AI 투자로 반등할까? - Benzinga",
+   "desc": "웨스턴 디지털, 중국 메모리 공세·미국 수출 규제에도 AI 투자로 반등할까? Benzinga",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 12:45",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRVJhSkxac1RfOUc5M2o2blRPTDZBUHNlR1VELURtWWJMQWtqaXloeHJJUEhSWGpFQjdNZWFxMXdWWWxxQXlMSmdURWRnd2g2NkNrY19jT3AyMngtYmpTMkxmSVJDQUVmNFBWNm5LcGR5XzFkR0hoSWU3ZW1ZakZRTFF0R2tlZjFzaV84U3hrd0M1TDA4eG8tTEdzNHFZNW5rS2pGdm5KR0ZNODlHZFlRWUhSc2ViVkRDbUtEdDBLbEg1a2tiWjNEUmhiVE13cGpHUHhLVEkyR0NQbzNGSGRhWWVvR3hRcUlJTUt3QUJGT2RubEpxMHdNVFZfWVFONVVMT2NnSDBWUXJLMWpuclNCUFp0clNWZVdCbk9aa0x0VnduaEh1c3poWk1CMWlqSG9IM1Npd0x6VDdacnVEbFhzOHZmVEdTZnhKakpDXw?oc=5"
+  },
+  {
+   "id": "c174173638fc",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 한국전기안전공사",
+   "desc": "[지디넷코리아]◇1(가)급 승진 전보 ▲인사노무처장 박중윤 ▲AI디지털처장 정용욱 ▲감사실장 조성현◇1(가)급 전보 ▲홍보실장 서영환 ▲경영지원처장 박지영 ▲법령기준처장 박찬영 ▲전기안전인재개발원장 황광수 ▲서울본부…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:42",
+   "url": "https://zdnet.co.kr/view/?no=20261230124239"
+  },
   {
    "id": "0d97a2baaa4c",
    "cat": "공시",

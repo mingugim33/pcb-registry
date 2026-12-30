@@ -1,7 +1,111 @@
 {
- "updated": "2026-12-30 12:45",
+ "updated": "2026-12-30 13:00",
  "count": 4000,
  "items": [
+  {
+   "id": "3684d0b05019",
+   "cat": "업무",
+   "tags": [],
+   "title": "The OLED Library keeps growing, OLED-Info Pro customers now have access to over 280 documents",
+   "desc": "The OLED industry moves fast, and keeping track of every new presentation, datasheet and company report can be a challen…",
+   "src": "OLED-Info",
+   "date": "2026-12-30 13:00",
+   "url": "https://www.oled-info.com/oled-library-keeps-growing-oled-info-pro-customers-now-have-access-over-280"
+  },
+  {
+   "id": "0ab4aa2d499c",
+   "cat": "IT",
+   "tags": [],
+   "title": "네오위즈 피망, 이용자 5만6926명 개인정보 유출",
+   "desc": "[지디넷코리아]네오위즈가 운영하는 게임 포털 '피망'에서 외부 무단 접근으로 이용자 5만 6926명의 개인정보가 유출됐다.30일 네오위즈에 따르면 유출된 개인정보는 회원번호와 연계정보(CI), 중복가입확인정보(DI)…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:59",
+   "url": "https://zdnet.co.kr/view/?no=20261230110318"
+  },
+  {
+   "id": "9c42e978b448",
+   "cat": "IT",
+   "tags": [],
+   "title": "남부발전, AI 특화 데이터 관리 체계 마련…데이터 중심 AX 본격화",
+   "desc": "[지디넷코리아]남부발전이 인공지능(AI) 특화 데이터 관리 체계를 마련하고 AI 활용 중심 인공지능 전환(AX)에 본격 나섰다.한국남부발전(사장 김준동)은 기존의 데이터 표준화와 품질관리 중심에서 나아가 AI 활용에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:55",
+   "url": "https://zdnet.co.kr/view/?no=20261230125552"
+  },
+  {
+   "id": "bcc183806174",
+   "cat": "IT",
+   "tags": [],
+   "title": "덱스터 '플래시백 계림', 한국관광공사 마이스 협약관광지 선정",
+   "desc": "[지디넷코리아]덱스터스튜디오가 신라 문화유산을 소재로 한 미디어아트 전시를 기반으로 해외 단체 관광객 유치에 나선다. 해외 여행사 및 관광 분야 파트너와 협력을 확대할 계획이다.덱스터스튜디오(공동대표 김욱·강종익)는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:55",
+   "url": "https://zdnet.co.kr/view/?no=20261230125243"
+  },
+  {
+   "id": "2c7237f4be54",
+   "cat": "IT",
+   "tags": [],
+   "title": "댓츠잇소프트, 새해 첫날 전국 7개 지자체 스탬프투어 동시 개시",
+   "desc": "[지디넷코리아]댓츠잇소프트가 새해 첫날부터 전국 7개 지방자치단체에서 모바일 스탬프투어를 동시에 운영한다. 관광객은 하나의 앱으로 지역 관광지를 방문하고 인증한 뒤 기념품을 신청할 수 있다.댓츠잇소프트는 내년 1월…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:54",
+   "url": "https://zdnet.co.kr/view/?no=20261230094858"
+  },
+  {
+   "id": "eb406e090454",
+   "cat": "업무",
+   "tags": [
+    "신소재"
+   ],
+   "title": "선익시스템, UNIST서 태양전지 증착장비 수주",
+   "desc": "선익시스템이 울산과학기술원(UNIST)에 페로브스카이트 태양전지 연구용 증착장비를 공급한다. 선익시스템은 UNIST로부터 태양전지 시료 제작 전 공정을 하나의 시스템에서 수행할 수 있는 연구용 증착장비를 수주했다고…",
+   "src": "디일렉",
+   "date": "2026-12-30 12:50",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67604"
+  },
+  {
+   "id": "5c03e3e64bb3",
+   "cat": "IT",
+   "tags": [],
+   "title": "2857억원 시도·새올, 오픈소스 등 대체 기술 도입 제약 우려…'안정성 vs 선택권'",
+   "desc": "[지디넷코리아]2857억원 규모의 차세대 지방행정공통시스템(시도새올) 구축사업에서 일부 발주 조건이 공공기관의 기술 선택권을 제한할 수 있다는 우려가 나온다.행정서비스의 안정성을 확보하기 위해 기술 구현 방식까지 지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:47",
+   "url": "https://zdnet.co.kr/view/?no=20261230115209"
+  },
+  {
+   "id": "8847ac7af5ff",
+   "cat": "IT",
+   "tags": [],
+   "title": "네이버·두나무, 기업결합 불허에 \"깊은 유감…글로벌 시장 도전 제한\"",
+   "desc": "[지디넷코리아]네이버와 네이버파이낸셜, 두나무가 공정거래위원회 기업결합 불허 결정에 유감을 표했다. 글로벌 디지털자산 시장 선점 경쟁이 치열해지는 가운데 국내 기업이 역량을 결집해 글로벌 시장에 진출할 기회가 제한됐…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:46",
+   "url": "https://zdnet.co.kr/view/?no=20261230124425"
+  },
+  {
+   "id": "8addb2f2c126",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "웨스턴 디지털, 중국 메모리 공세·미국 수출 규제에도 AI 투자로 반등할까? - Benzinga",
+   "desc": "웨스턴 디지털, 중국 메모리 공세·미국 수출 규제에도 AI 투자로 반등할까? Benzinga",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 12:45",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRVJhSkxac1RfOUc5M2o2blRPTDZBUHNlR1VELURtWWJMQWtqaXloeHJJUEhSWGpFQjdNZWFxMXdWWWxxQXlMSmdURWRnd2g2NkNrY19jT3AyMngtYmpTMkxmSVJDQUVmNFBWNm5LcGR5XzFkR0hoSWU3ZW1ZakZRTFF0R2tlZjFzaV84U3hrd0M1TDA4eG8tTEdzNHFZNW5rS2pGdm5KR0ZNODlHZFlRWUhSc2ViVkRDbUtEdDBLbEg1a2tiWjNEUmhiVE13cGpHUHhLVEkyR0NQbzNGSGRhWWVvR3hRcUlJTUt3QUJGT2RubEpxMHdNVFZfWVFONVVMT2NnSDBWUXJLMWpuclNCUFp0clNWZVdCbk9aa0x0VnduaEh1c3poWk1CMWlqSG9IM1Npd0x6VDdacnVEbFhzOHZmVEdTZnhKakpDXw?oc=5"
+  },
+  {
+   "id": "c174173638fc",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사] 한국전기안전공사",
+   "desc": "[지디넷코리아]◇1(가)급 승진 전보 ▲인사노무처장 박중윤 ▲AI디지털처장 정용욱 ▲감사실장 조성현◇1(가)급 전보 ▲홍보실장 서영환 ▲경영지원처장 박지영 ▲법령기준처장 박찬영 ▲전기안전인재개발원장 황광수 ▲서울본부…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 12:42",
+   "url": "https://zdnet.co.kr/view/?no=20261230124239"
+  },
   {
    "id": "0d97a2baaa4c",
    "cat": "공시",
@@ -224,7 +328,7 @@
    "id": "134f0c78b3b9",
    "cat": "IT",
    "tags": [],
-   "title": "[지디넷 선정 2026년 10대 보안] 1위 미토스 공개...사이버 팬데믹 원년",
+   "title": "[지디넷 선정 보안 10대 뉴스] 1위 미토스 공개...사이버 팬데믹 원년",
    "desc": "[지디넷코리아]2026년은 인공지능(AI)이 해커의 손에서 '가장 날카로운 창'으로 자리 잡으며 사이버 안보의 공식 자체가 바뀐 한 해로 평가된다. 올 4월 미국 앤트로픽이 내놓은 고성능 범용AI '미토스'는 AI는…",
    "src": "ZDNet Korea",
    "date": "2026-12-30 11:49",
@@ -404,7 +508,7 @@
    "id": "68b2d1a2372e",
    "cat": "증권",
    "tags": [],
-   "title": "“삼성전자 분기 영업익 100조원 상상도 못해”…올해도 비망록 낸 신영증권",
+   "title": "\"100조 버는 삼성전자는 상상도 못했다\"…'2026년 나의 실수' 보고서",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-30 11:23",
@@ -43059,118 +43163,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 07:25",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wejVXbFhYdjdjbDZzMkxoRU9EMTNHZWs0TkxqUVlGcnk2SHMxS3Q5YjNzS1I5emx3SDdWSHdjb0E0a0VTbmtuanNxellnOERYaTBGNnIyeWI5SjRPN3Y0d9IBYEFVX3lxTE0wejVXbFhYdjdjbDZzMkxoRU9EMTNHZWs0TkxqUVlGcnk2SHMxS3Q5YjNzS1I5emx3SDdWSHdjb0E0a0VTbmtuanNxellnOERYaTBGNnIyeWI5SjRPN3Y0dw?oc=5"
-  },
-  {
-   "id": "a124fca8ea05",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"미·중 무역휴전 연장으로 추가 관세 갈등 피할 것\" - 아주경제",
-   "desc": "트럼프 \"미·중 무역휴전 연장으로 추가 관세 갈등 피할 것\" 아주경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:23",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lcW9uNnExZ0lhTzZLWTVqdzhwd1RCcUt0bzZHTDNWbThrSHl3cXZFS18xUDl4ME0zTm1aRmhCNHVTeGtLWEVFZFlRRG5BVmJHMEUyS0g2RVhPZw?oc=5"
-  },
-  {
-   "id": "129c38f4de1f",
-   "cat": "사회",
-   "tags": [],
-   "title": "'내란 가담' 김명수 前합참의장 오늘 1심 선고…징역 15년 구형",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-24 07:21",
-   "url": "https://www.hankyung.com/article/2026122494157"
-  },
-  {
-   "id": "732ad2b9f2e5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[투자 체크 포인트] PCE 3.4% 3년래 최고...반도체 수출통제법 향방 - 파이낸셜포스트",
-   "desc": "[투자 체크 포인트] PCE 3.4% 3년래 최고...반도체 수출통제법 향방 파이낸셜포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:20",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xZnBrRkJwLWdhemRoamdpYnNYNG5PaEZHZUx4WHZEdTFFWEpYTk1HV3ZEVTFIak9KR01RZjFyelNhb2VPSUZkNlNUd0lqQm1UUGRqS3k0ZFE3eWtlOWk5cjhCdlpvMEU5VXZCZ3pFWmUxT3Ez?oc=5"
-  },
-  {
-   "id": "e74636ffb0a7",
-   "cat": "국제",
-   "tags": [],
-   "title": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"(종합) - 연합뉴스",
-   "desc": "美 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"(종합) 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:19",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwUzVhWGpYRmk4NXpVcVdjU1pfa1dDWmNLNVhJZVR1ZVA3RkxEd0pPWHI2aWhBbVNpR3U4NktiVXg0YThZb2YtZk5OQkM1di1QcmhiVXFvdGtyQkxGZFZhNdIBYEFVX3lxTFBwUzVhWGpYRmk4NXpVcVdjU1pfa1dDWmNLNVhJZVR1ZVA3RkxEd0pPWHI2aWhBbVNpR3U4NktiVXg0YThZb2YtZk5OQkM1di1QcmhiVXFvdGtyQkxGZFZhNQ?oc=5"
-  },
-  {
-   "id": "f10fd6e8a25f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미중 무역휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 - KBS 뉴스",
-   "desc": "미중 무역휴전 6개월 연장…트럼프, 반도체 수출통제법 거부권 시사 KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:18",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MSW1hU0hjYldrbDBvYzR1YVlWbUF1aHFPRldoWUlmSVMtaFQ0akVzcmJvSHBuN3QxZWloWjNqN2R0d0VUenF1MUpiWDZwZWVGODBGZndoOVc4UEU?oc=5"
-  },
-  {
-   "id": "bddf99a3b8cf",
-   "cat": "국제",
-   "tags": [
-    "거래량·특징주",
-    "신소재",
-    "통상·관세"
-   ],
-   "title": "[미국 특징주] 美 희토류주 23일 장중 급등락…中 수출통제 확대 검토에 '들썩' - 뉴스핌",
-   "desc": "[미국 특징주] 美 희토류주 23일 장중 급등락…中 수출통제 확대 검토에 '들썩' 뉴스핌",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:17",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TUDlUZmlhMnJja2ZrSU00MGdnU1RKTnpvU2s5RGV4Y241ZldfWW5tZHB2eUxyWE5BUVZIUl9VSGlNYllVcGtmVEU3RmFTdElrRkppc3I3V19hc2hw?oc=5"
-  },
-  {
-   "id": "7faa6c5a3b86",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단” - 이투데이",
-   "desc": "백악관 무역고문 “관세는 트럼프 최대 유산⋯한국 등 보호주의 맞설 수단” 이투데이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:16",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZcF9TZkpQRHczR2o3clNmeEpPS3U1Q203OVpNZjUxR0ExWDR5RDZxSldUWl92WmZSSjl2NFlyeDUzUnlESzZDR3JXczFGM3hoTExkbg?oc=5"
-  },
-  {
-   "id": "d630bf1bad26",
-   "cat": "증권",
-   "tags": [],
-   "title": "미·중 무역 휴전 연장에 반도체주 반등…나스닥 1.14%↑ [뉴욕증시 브리핑]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 07:15",
-   "url": "https://www.hankyung.com/article/2026122494136"
-  },
-  {
-   "id": "5ae792408c46",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"SK이노베이션, 인천석화 지분 매각 거래구조 및 시점 긍정적\"-IBK",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 07:12",
-   "url": "https://www.hankyung.com/article/2026122494106"
-  },
-  {
-   "id": "6195817d11fd",
-   "cat": "사회",
-   "tags": [],
-   "title": "에일리가 이혼 후 밝힌 심경…\"시작도, 마지막도 루머\"",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-24 07:11",
-   "url": "https://www.hankyung.com/article/2026122493887"
   }
  ]
 }
