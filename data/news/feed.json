@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-30 12:00",
+ "updated": "2026-12-30 12:15",
  "count": 4000,
  "items": [
+  {
+   "id": "89d7a8712e99",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)위드텍 - 단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 12:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900277"
+  },
   {
    "id": "12948be9c460",
    "cat": "IT",
@@ -11,6 +23,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 12:00",
    "url": "https://zdnet.co.kr/view/?no=20261230110307"
+  },
+  {
+   "id": "b172f04c2b42",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "미래기술지주, 누적 투자기업 143개사…공공기술 사업화 저변 넓혔다",
+   "desc": "공공 연구성과를 시장 가치로 전환하는 딥테크 창업 생태계가 진화하고 있다. 유망 기술을 발굴해 초기 자본을 공급하는 데 그치지 않고 후속투자 유치와 기업공개(IPO), 투자금 회수로 이어지는 성장 체계가 구체화하고…",
+   "src": "전자신문",
+   "date": "2026-12-30 12:00",
+   "url": "https://www.etnews.com/20261230000128"
   },
   {
    "id": "1558debbb441",
@@ -289,6 +313,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261230110236"
   },
   {
+   "id": "60138f923508",
+   "cat": "국제",
+   "tags": [],
+   "title": "가계대출 금리가 연 62.6%…브라질 덮친 고금리의 저주",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 11:14",
+   "url": "https://www.hankyung.com/article/202612300568i"
+  },
+  {
    "id": "abca65d88d00",
    "cat": "공시",
    "tags": [
@@ -400,7 +434,7 @@
    "id": "f859d7524c41",
    "cat": "국제",
    "tags": [],
-   "title": "美 추가 금리 인상 전망에 '킹달러'…달러 가치 11년 만에 최대폭 상승",
+   "title": "美 추가 금리 인상 전망에 '킹달러'…11년 만에 최대폭 상승",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-30 11:01",
@@ -472,9 +506,9 @@
   },
   {
    "id": "1300d24e2800",
-   "cat": "업무",
+   "cat": "국제",
    "tags": [],
-   "title": "흔들리는 '엔비디아 천하'…구글, 내년 AI 반도체 생산량 따라잡는다",
+   "title": "엔비디아 눈치 보던 큰손들 '돌변'…독주 위협할 적수 등장",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-30 10:52",
@@ -496,7 +530,7 @@
    "id": "ae71ab2e6c4d",
    "cat": "국제",
    "tags": [],
-   "title": "月 1억원 넘는 트럼프 SNS 선공개 서비스…美 법원 “위헌 소지”",
+   "title": "'트럼프 SNS 먼저 보고 떼돈 번다'…초단타 전쟁 제동 걸리나",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-30 10:50",
@@ -506,7 +540,7 @@
    "id": "c48273b0f090",
    "cat": "국제",
    "tags": [],
-   "title": "명품 가격 치솟자 '짝퉁' 시장 급성장…Z세대 3명 중 1명 구매",
+   "title": "\"명품 너무 비싸\" 요즘 '짝퉁 구매' 폭증하더니…'깜짝 결과'",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-30 10:48",
@@ -8724,6 +8758,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-29 13:51",
    "url": "https://www.hankyung.com/article/2026122983217"
+  },
+  {
+   "id": "77c0a6118feb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "돈나무 언니 캐시 우드, 대중국 반도체 수출 통제 강화에 엔비디아 비중 절반 축소 - 더구루",
+   "desc": "돈나무 언니 캐시 우드, 대중국 반도체 수출 통제 강화에 엔비디아 비중 절반 축소 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 13:51",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRSzdOa2tGbFJpX2dPVVpEbWhRUUpQaTJkUzFfVnU1dkN6aUljNDFaWnBHcTVLdmQ2SmFhZEdLMFkwb21sTW1yTzVhVGVuUEhTcXYxX291dlZtVHVjNkRkNDFRTQ?oc=5"
   },
   {
    "id": "e765b9b09a85",
@@ -43140,54 +43186,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-24 06:22",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oakRmejFOUkJ4WDI0OXB3ODI2OTcyVTFwb19fZWNMNEx1R3dDRW5CZE11T25pZktXdnJDY1dMMnNhMjBnZTZYVDlkNG82R1FRQjNyRWlKWGc4a19iRUVfTUd0alJsejIxVldmQTIzY1FQVHFE?oc=5"
-  },
-  {
-   "id": "9c4cd6939d01",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"반도체 수출 통제법, 무역전쟁 촉발할 것\" - SBS 뉴스",
-   "desc": "트럼프 \"반도체 수출 통제법, 무역전쟁 촉발할 것\" SBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:22",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaE9wSnhhVzRKb1VJdlNleDFwcnVPUUhBekp1Z0hnZVU1Zi12dkJuSV8zOHRJVzZfUHM0NXV3MV9WMFV0TGdEYU12Nzk5WkJ1SWRhVVFQX01MYXpRWEdwRUNoczVmNXY0SEMtdEZNcGRSanFCTVRoNWRteGdWZWNfbDlXcGRidl800gFmQVVfeXFMTzJzLThRUUxIZmxvdHlxOXlPVnN1emZiYjVITDZBSUIwYUxJOXRaVmFNYXdFMXhlMVpNUTFxRll2Y2N0RF9vV0NPX3Q2VVp2RzBUY1dWQmtxMXBvcWR6Q21ycTVQZHJB?oc=5"
-  },
-  {
-   "id": "93c2088176f1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞설 美 유일한 방어수단\" - 조세일보",
-   "desc": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞설 美 유일한 방어수단\" 조세일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:22",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oOGxjNlBMcDR2blI2TF8xMGhKaHNEcDNna0pYZHdIT2xqV1dUOEFWYUVzSjhMbWdlYTRJWkdva0ViOTRFbnNMMkdyVHlDN3kxSEhkWlhzbHo1eGdrcHdkelZBYm5WOEtyYng5Yzk1UQ?oc=5"
-  },
-  {
-   "id": "407450f0ba9b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞설 美 유일한 방어수단\" - 조세일보",
-   "desc": "백악관 무역고문 \"관세, 한중일 등 보호주의 맞설 美 유일한 방어수단\" 조세일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:22",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xcG5SOGExZVZmcWZxWGsxcVlocDV4NkdIVk5aLUVreFNZN240bzFOSmpaUksxcmg2a29wcmhHcHpYMmtOQVlXMnJqNG1Ya0JYRVF4R0N4bHRmeTRCTlM0?oc=5"
-  },
-  {
-   "id": "24ad96b79647",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 반도체 수출 통제법에 “대규모 무역전쟁 우려”…거부권 시사 - KBS 뉴스",
-   "desc": "트럼프, 반도체 수출 통제법에 “대규모 무역전쟁 우려”…거부권 시사 KBS 뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 06:21",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xQXJGTUc0TmhzdnhTblZiRzNTZjFJVVc1WUJmOVpTUElEUklwMk1hcVE3dTl5UWNhV29sc0RmNHRoaWNaMHQyUF92X3RGWThlMUxPZ2VULW5HSk1pMlRxMEJHLTRWZw?oc=5"
   }
  ]
 }
