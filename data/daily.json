@@ -1,98 +1,98 @@
 {
- "date": "2026-12-30",
- "updated": "2026-12-30 06:55",
+ "date": "2026-12-31",
+ "updated": "2026-12-31 07:20",
  "weather": [
   {
    "place": "기흥",
-   "today": "맑다가 오후부터 흐려짐, -4~6°C(수원 기준), 강수 없음",
-   "tomorrow": "오후부터 눈·비(수도권 적설 1~5cm), 전국 아침 -4~5°C·낮 2~11°C",
-   "dust": "보통(수도권 예보)"
+   "today": "흐리고 오후부터 곳곳 비 또는 눈, 저녁부터 기온 급강하",
+   "tomorrow": "맑고 강추위(서울 기준 -12~-7°C), 체감 -20°C 안팎",
+   "dust": "정보 없음"
   },
   {
    "place": "천안",
-   "today": "대체로 맑다가 차차 흐림, -4~6°C(대전·세종·홍성 기준), 강수 없음, 빙판길 주의",
-   "tomorrow": "오전부터 눈·비(충남 적설 1~5cm), -3~7°C(대전·충남 범위), 강풍",
-   "dust": "보통(충청권 예보)"
+   "today": "흐리고 오후부터 비 또는 눈, 저녁에 눈으로 바뀌며 기온 급강하",
+   "tomorrow": "강추위, 충청권 많은 눈 예보(빙판길·교통 주의)",
+   "dust": "정보 없음"
   },
   {
    "place": "아산",
-   "today": "대체로 맑다가 차차 흐림, -4~6°C(충남 기준), 강수 없음, 빙판길 주의",
-   "tomorrow": "오전부터 눈·비(충남 적설 1~5cm), -3~7°C(대전·충남 범위), 1일 충남 서해안 많은 눈",
-   "dust": "보통(충청권 예보)"
+   "today": "흐리고 오후부터 비 또는 눈, 저녁에 눈으로 바뀌며 기온 급강하",
+   "tomorrow": "강추위, 충남 서해안 중심 많은 눈 예보(해돋이 관측 어려움)",
+   "dust": "정보 없음"
   }
  ],
  "markets": [
   {
    "name": "원/달러",
-   "value": "1,330.3원",
-   "change": "-0.41%",
-   "asof": "12/29 15:30"
+   "value": "1,333.0원",
+   "change": "+0.20%",
+   "asof": "12/30 15:30 매매기준율"
   },
   {
    "name": "원/100엔",
-   "value": "820.43원",
-   "change": "-0.37%",
-   "asof": "12/29 하나은행 고시(오전)"
+   "value": "820.41원",
+   "change": "+0.39%",
+   "asof": "12/30 15:30 매매기준율"
   },
   {
    "name": "원/위안",
-   "value": "199.77원",
-   "change": "-0.38%",
-   "asof": "12/29 하나은행 고시(오전)"
+   "value": "200.05원",
+   "change": "+0.37%",
+   "asof": "12/30 15:30 매매기준율"
   },
   {
    "name": "코스피",
-   "value": "5,238.44",
-   "change": "+1.93%",
-   "asof": "12/29 종가"
+   "value": "5,177.80",
+   "change": "-1.16%",
+   "asof": "12/30 종가(올해 폐장)"
   },
   {
    "name": "코스닥",
-   "value": "761.80",
-   "change": "+3.27%",
-   "asof": "12/29 종가"
+   "value": "779.11",
+   "change": "+2.27%",
+   "asof": "12/30 종가(올해 폐장)"
   },
   {
    "name": "나스닥",
-   "value": "24,936.30",
-   "change": "-0.61%",
-   "asof": "12/29 종가(미국)"
+   "value": "24,729.82",
+   "change": "-0.83%",
+   "asof": "12/30 종가(미국)"
   },
   {
    "name": "구리(LME)",
-   "value": "11,996달러/톤",
-   "change": "-0.46%",
-   "asof": "12/29 런던 장중(SP Angel)"
+   "value": "12,029달러/톤",
+   "change": "+0.9%",
+   "asof": "12/30 런던 장중(로이터)"
   },
   {
    "name": "주석(LME)",
-   "value": "39,775달러/톤",
-   "change": "-3.10%",
-   "asof": "12/29 런던 장중(SP Angel), 수출통제법 여파 급락"
+   "value": "40,050달러/톤",
+   "change": "-3.5%",
+   "asof": "12/29 LME 공식 현물"
   },
   {
    "name": "금(현물)",
-   "value": "3,540.74달러/온스",
-   "change": "-1.5%",
-   "asof": "12/30 04:28 KST"
+   "value": "3,558.38달러/온스",
+   "change": "+0.23%",
+   "asof": "12/30 오전(미국 동부)"
+  },
+  {
+   "name": "은(현물)",
+   "value": "41.90달러/온스",
+   "change": "+0.72%",
+   "asof": "12/30 오전(미국 동부)"
   },
   {
    "name": "WTI",
-   "value": "78.93달러/배럴",
-   "change": "-1.20%",
-   "asof": "12/29 마감"
+   "value": "76.36달러/배럴",
+   "change": "-3.3%",
+   "asof": "12/30 마감"
   },
   {
    "name": "SCFI",
    "value": "3,881.2",
    "change": "+1.79%",
    "asof": "12/25 발표(5주 연속 상승)"
-  },
-  {
-   "name": "KCCI(부산발 운임)",
-   "value": "4,585",
-   "change": "+1.7%",
-   "asof": "12/28 해양진흥공사 발표"
   },
   {
    "name": "TV 패널(전 사이즈)",
@@ -109,31 +109,31 @@
  ],
  "indexHistory": {
   "note": "코스피·코스닥 장기 추이(단위 pt). latest=최근 종가, changes=최근 종가의 기간별 등락률, yearEnd=연도별 마지막 거래일 종가(올해는 최근 종가), monthly=최근 12개월 월평균, highLow=2016년 이후 최고·최저 종가. 그날 시세는 markets를 보세요.",
-  "asof": "2026-12-29",
+  "asof": "2026-12-30",
   "latest": {
-   "kospi": 5238.44,
-   "kosdaq": 761.8
+   "kospi": 5177.8,
+   "kosdaq": 779.11
   },
   "changes": {
    "1년": {
-    "base": "2025-12-29",
-    "kospi": "+24.1%",
-    "kosdaq": "-18.3%"
+    "base": "2025-12-30",
+    "kospi": "+22.9%",
+    "kosdaq": "-15.8%"
    },
    "3년": {
     "base": "2023-12-28",
-    "kospi": "+97.3%",
-    "kosdaq": "-12.1%"
+    "kospi": "+95.0%",
+    "kosdaq": "-10.1%"
    },
    "5년": {
-    "base": "2021-12-29",
-    "kospi": "+75.0%",
-    "kosdaq": "-25.9%"
+    "base": "2021-12-30",
+    "kospi": "+73.9%",
+    "kosdaq": "-24.6%"
    },
    "10년": {
     "base": "2016-12-29",
-    "kospi": "+158.5%",
-    "kosdaq": "+20.6%"
+    "kospi": "+155.5%",
+    "kosdaq": "+23.4%"
    }
   },
   "yearEnd": [
@@ -199,9 +199,9 @@
    },
    {
     "year": "2026",
-    "date": "2026-12-29",
-    "kospi": 5238.44,
-    "kosdaq": 761.8
+    "date": "2026-12-30",
+    "kospi": 5177.8,
+    "kosdaq": 779.11
    }
   ],
   "monthly": [
@@ -262,8 +262,8 @@
    },
    {
     "month": "2026-12 (진행 중)",
-    "kospi": 5222.12,
-    "kosdaq": 735.72
+    "kospi": 5220.11,
+    "kosdaq": 737.69
    }
   ],
   "highLow": {
@@ -547,118 +547,119 @@
    "name": "쇼와의 날"
   }
  ],
- "alerts": [
-  {
-   "place": "호르무즈 해협",
-   "text": "유조선 피격 잇따라(이란은 기뢰 충돌 주장), 중동 경유 해상운송·유가 변동 위험",
-   "date": "12/29",
-   "url": "https://www.fnnews.com/news/202612300629178706"
-  }
- ],
+ "alerts": [],
  "news": [
   {
    "cat": "경제",
-   "title": "코스피 1.93% 반등, 5,238로 마감",
-   "summary": "29일 코스피가 개인 매수세에 힘입어 5,238.44로 올라 5,200선을 되찾았다. 삼성전자와 SK하이닉스도 각각 1%, 2%대 반등했다.",
-   "src": "블록미디어",
-   "date": "12/29",
-   "url": "https://www.blockmedia.co.kr/archives/1184621"
+   "title": "코스피 5,177.80으로 올해 폐장",
+   "summary": "마지막 거래일 코스피는 1.16% 내렸고 코스닥은 2.27% 올라 779.11로 마감했다. 개인이 1조1천억원 넘게 순매수했으며, 증시는 1월 4일 다시 열린다.",
+   "src": "파이낸셜뉴스",
+   "date": "12/30",
+   "url": "https://www.fnnews.com/news/202612301554195321"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "삼성전자·SK하이닉스 폐장일 3%대 약세",
+   "summary": "미국 반도체주 약세 여파로 두 종목이 장 초반 3%대 하락했다. 대중 칩 수출통제법과 AI 투자 우려가 반영됐다.",
+   "src": "뉴스핌",
+   "date": "12/30",
+   "url": "https://www.newspim.com/news/view/20261230000256"
   },
   {
    "cat": "통상·규제",
-   "title": "CSIS \"美 칩 통제 효과, 中 광물 의존 해소가 관건\"",
-   "summary": "미국의 대중 반도체 수출통제법이 1월 1일 발효를 앞둔 가운데, CSIS는 중국이 희토류 자석 등 핵심 광물 생산의 90% 이상을 쥐고 있어 비축·가격 지원이 필요하다고 진단했다.",
-   "src": "토큰포스트",
+   "title": "美 칩 수출통제법 1월 시행…中 '단계적 보복' 전망",
+   "summary": "중국 정부 자문가들은 새 미국 반도체 규제가 1월 시행되면 중국이 우선 작은 규모의 대응부터 할 것으로 내다봤다. 희토류 수출 제한 등 큰 카드는 남겨둘 것이라는 분석이다.",
+   "src": "Quartz",
    "date": "12/30",
-   "url": "https://www.tokenpost.kr/news/economy/462004"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "외국인, 삼성전자·SK하이닉스 7천억 순매도",
-   "summary": "코스피 반등에도 외국인은 29일 두 종목을 약 7,027억원어치 팔아 전날 순매수에서 돌아섰다.",
-   "src": "녹색경제신문",
-   "date": "12/29",
-   "url": "https://greened.kr/news/articleView.html?idxno=358981"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "美 국방부, 中 CXMT 군사기업 명단서 제외",
-   "summary": "미 국방부가 중국 최대 D램 업체 CXMT를 1260H 명단에서 뺐다. 항소법원 판결에 따른 조치로, 조달 제한 등 다른 규제는 유지된다.",
-   "src": "디지털데일리",
-   "date": "12/29",
-   "url": "https://www.ddaily.co.kr/page/view/2026122910224727607"
+   "url": "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
   },
   {
    "cat": "경제",
-   "title": "12월 수출 87.9% 증가 전망",
-   "summary": "로이터 전문가 조사에서 12월 수출이 전년 대비 87.9% 늘 것으로 예상됐다. 1~20일 반도체 수출은 같은 기간 역대 최대였고 확정치는 1월 1일 발표된다.",
-   "src": "토큰포스트",
-   "date": "12/29",
-   "url": "https://www.tokenpost.kr/news/economy/461873"
+   "title": "美 증시 3일째 하락, 연준 의사록에 금리 인상 우려",
+   "summary": "12월 FOMC 의사록에서 2027년 추가 인상 가능성이 확인되며 나스닥이 0.83% 내렸다. AI·반도체주 약세도 부담이 됐다.",
+   "src": "Yahoo Finance",
+   "date": "12/30",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
   },
   {
-   "cat": "국제",
-   "title": "호르무즈 선박 공격에도 유가 하락",
-   "summary": "29일 WTI는 1.2% 내린 78.93달러, 브렌트유는 89.37달러로 마감했다. 이란의 강경 태도와 해협 인근 선박 공격이 이어졌지만 공급 회복 기대가 컸다.",
-   "src": "파이낸셜뉴스",
-   "date": "12/30",
-   "url": "https://www.fnnews.com/news/202612300629178706"
+   "cat": "디스플레이·반도체",
+   "title": "내년 디스플레이 시장 0.1% 성장 그쳐",
+   "summary": "디스플레이산업협회는 2027년 세계 시장을 1,296억 달러로 거의 정체될 것으로 봤다. 모니터·노트북용과 차량용 OLED는 30% 안팎 성장이 예상된다.",
+   "src": "이투데이",
+   "date": "12/28",
+   "url": "https://www.etoday.co.kr/news/view/2665641"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "TSMC 1.6% 상승, 대만 증시 연말 강세",
+   "summary": "대만 가권지수는 0.78% 오른 39,075.91로 마감했고 TSMC는 2,175대만달러를 기록했다. 거래대금은 올해 두 번째로 적었다.",
+   "src": "Taipei Times",
+   "date": "12/31",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870357"
+  },
+  {
+   "cat": "디스플레이·반도체",
+   "title": "DDR5 현물가 12월 들어 16% 하락",
+   "summary": "DDR5 2Gx8 현물 가격이 12월 초 대비 16% 떨어지며 D램 매도 압력이 커졌다. 낸드 웨이퍼 현물가도 주간 1.5% 하락했다.",
+   "src": "TrendForce",
+   "date": "12/23",
+   "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
   },
   {
    "cat": "산업·IT",
-   "title": "LME 주석 5%대 급락, 반도체 수요 우려",
-   "summary": "미 수출통제법 발효를 앞두고 AI 서버·첨단 패키징용 땜납 수요 우려와 달러 강세가 겹치며 LME 주석이 29일 크게 떨어졌다. 상하이 주석도 이틀간 톤당 2만위안 넘게 하락했다.",
-   "src": "SMM",
-   "date": "12/29",
-   "url": "https://news.metal.com/newscontent/BFVGN37SWW4UNMNAZJKOT5MXMFE4FNS777UUX2Q-smm-tin-midday-review-chip-act-and-strong-us-dollar-deliver-double-blow-shfe-tin-falls-over-20000-yuan-in-two-days"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "中, 모니터용 OLED 진입 추진",
-   "summary": "TCL CSOT와 BOE가 모니터 OLED 시장을 노리고 있으나, 2분기 매출 점유율은 삼성디스플레이 70.7%, LG디스플레이 29.3%다. CSOT는 2027년 4분기 양산을 목표로 한다.",
-   "src": "파이낸셜뉴스",
-   "date": "12/29",
-   "url": "https://www.fnnews.com/news/202612291810155923"
-  },
-  {
-   "cat": "디스플레이·반도체",
-   "title": "OLED 모니터 대만이 1·2위, 삼성·LG 반격",
-   "summary": "완제품 OLED 모니터 시장에서 대만 업체가 점유율 1·2위를 차지한 가운데, 삼성전자와 LG전자는 내년 하이엔드 신제품으로 공략한다.",
-   "src": "MTN",
-   "date": "12/29",
-   "url": "https://news.mtn.co.kr/video/2026122916195538302"
-  },
-  {
-   "cat": "경제",
-   "title": "뉴욕증시 하락, 나스닥 0.61%↓",
-   "summary": "29일 기술주 약세로 나스닥은 24,936.3, S&P500은 0.34% 하락했다. 미 10년물 금리는 장중 5%대를 유지했다.",
-   "src": "블록미디어",
+   "title": "4대 그룹 AI 총력전, 삼성 美 냉각업체 인수",
+   "summary": "삼성전자는 약 19조원에 미국 냉각 기업 인수를 결정해 사상 최대 M&A를 추진한다. 현대차는 새만금 AI 데이터센터 투자를 10조원으로 늘렸다.",
+   "src": "아시아투데이",
    "date": "12/30",
-   "url": "https://www.blockmedia.co.kr/archives/1184893"
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011934"
   },
   {
    "cat": "경제",
-   "title": "원/달러 1,330.3원, 5.5원 하락",
-   "summary": "29일 원/달러 환율은 오후 3시30분 기준 1,330.3원으로 전 거래일보다 5.5원 내렸다.",
-   "src": "파이낸셜뉴스",
-   "date": "12/29",
-   "url": "https://www.fnnews.com/news/202612291537363894"
+   "title": "국제유가 3% 급락, 美 원유재고 급증",
+   "summary": "WTI는 3.3% 내린 배럴당 76.36달러에 마감했다. 미국 원유재고가 약 500만 배럴 늘어 8월 초 이후 최대 증가폭을 보였다.",
+   "src": "Rigzone(블룸버그)",
+   "date": "12/30",
+   "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/"
+  },
+  {
+   "cat": "경제",
+   "title": "원/달러 1,333원, 엔·위안도 소폭 상승",
+   "summary": "30일 매매기준율은 달러당 1,333.0원으로 전 거래일보다 2.7원 올랐다. 100엔당 820.41원, 위안당 200.05원이었다.",
+   "src": "철강금속신문",
+   "date": "12/30",
+   "url": "https://www.snmnews.com/news/articleView.html?idxno=579391"
+  },
+  {
+   "cat": "국제",
+   "title": "알루미늄 1년반 만에 최저, 구리는 반등",
+   "summary": "중동 제련소 재가동으로 LME 알루미늄이 2025년 6월 이후 최저치까지 밀렸다. 구리는 0.9% 오른 톤당 12,029달러, 주석은 2% 하락했다.",
+   "src": "Business Recorder(로이터)",
+   "date": "12/30",
+   "url": "https://www.brecorder.com/news/40456031/aluminium-carves-out-fresh-lows-after-middle-east-smelter-returns"
   },
   {
    "cat": "물류",
-   "title": "부산발 컨테이너 운임 KCCI 1.7% 상승",
-   "summary": "KCCI가 4,585로 올라 북미·유럽 항로 중심 상승이 이어졌다. 해진공은 내년 신조선 인도 증가로 공급과잉이 심해질 것으로 봤다.",
-   "src": "데일리안",
-   "date": "12/29",
-   "url": "https://www.dailian.co.kr/news/view/1733293"
+   "title": "SCFI 5주 연속 상승, 3,881선",
+   "summary": "상하이컨테이너운임지수가 전주보다 1.79% 오른 3,881.20을 기록했다. 중국 CCFI도 3.8% 뛰었다.",
+   "src": "FreightCurrent",
+   "date": "12/25",
+   "url": "https://freightcurrent.com/posts/scfi-climbs-fifth-week-3881-points-ccfi-jumps-dec25"
+  },
+  {
+   "cat": "물류",
+   "title": "해운운임 연중 최고에도 내년 공급과잉 경고",
+   "summary": "SCFI가 연중 최고 수준까지 올랐지만 내년 선복량 증가가 수요를 웃돌 전망이다. 일부 기관은 내년 운임이 올해 3분기 평균보다 30%가량 낮을 것으로 봤다.",
+   "src": "머니투데이",
+   "date": "12/22",
+   "url": "https://www.mt.co.kr/article/2026122214264414503"
   },
   {
    "cat": "사회",
-   "title": "31일 전국 눈·비, 새해 첫날 한파",
-   "summary": "31일 오후 수도권·충청권에 1~5cm 눈이 예상되고, 1월 1일은 낮에도 영하권이며 충남 서해안에 3~8cm 눈이 올 전망이다.",
-   "src": "공감신문",
+   "title": "새해 첫날 영하 12도 한파, 충청·호남 대설",
+   "summary": "31일 오후부터 전국에 비나 눈이 내린 뒤 기온이 급격히 떨어진다. 1일 서울 아침 -12도, 충청권과 전라권에는 많은 눈이 예보됐다.",
+   "src": "아시아투데이",
    "date": "12/30",
-   "url": "https://www.gokorea.kr/news/articleView.html?idxno=890913"
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011939"
   }
  ]
 }
