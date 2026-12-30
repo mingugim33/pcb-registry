@@ -1,7 +1,37 @@
 {
  "month": "2026-12",
- "count": 19612,
+ "count": 19618,
  "items": [
+  {
+   "id": "6ac6e90646f5",
+   "cat": "업무",
+   "tags": [],
+   "title": "해킹 당한 시트릭스, 전 고객사에 인증정보 교체 요구 '파장'",
+   "desc": "시트릭스(Citrix)가 자사 클라우드 서비스 침해 사고 이후 전체 고객사에 인증 정보 전면 교체를 요구해 파장이 일고 있다.시트릭스는 해커가 지난 24일(현지 시각) 자사의 기업용 모바일 기기 관리 서비스인 '시트…",
+   "src": "디일렉",
+   "date": "2026-12-30 13:21",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67610"
+  },
+  {
+   "id": "ab13c66e076d",
+   "cat": "업무",
+   "tags": [],
+   "title": "보스턴다이나믹스, 美 물류 로봇 특허 3건 공개…상업화 속도",
+   "desc": "[지디넷코리아]현대차그룹의 보스턴다이나믹스가 작업 효율과 안전성을 높인 물류 로봇 특허 3건을 미국에서 공개했다. 다음달 CES 2027에서도 물류 솔루션을 공개하면서 상업화에 박차를 가하는 모습이다.30일 미국 특…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 13:14",
+   "url": "https://zdnet.co.kr/view/?no=20261230120306"
+  },
+  {
+   "id": "4bed856e4cd2",
+   "cat": "업무",
+   "tags": [],
+   "title": "BNK금융, 국산 AI 반도체 서버 도입… 퓨리오사AI ‘레니게이드’ 적용",
+   "desc": "[지디넷코리아]BNK금융그룹이 국내 금융지주 및 은행권 가운데 처음으로 국산 인공지능(AI) 반도체를 장착한 서버를 구축하고 실무 적용을 확대한다고 30일 밝혔다.이번에 채택된 칩은 국내 AI 반도체 설계 기업 퓨리…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 13:08",
+   "url": "https://zdnet.co.kr/view/?no=20261230130831"
+  },
   {
    "id": "d7efe6dd7cf7",
    "cat": "공시",
@@ -15,6 +45,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800312"
   },
   {
+   "id": "f058ddacf9a4",
+   "cat": "IT",
+   "tags": [],
+   "title": "넷마블 엠엔비, '쿵야레스토랑즈' 로블록스 게임 제작 공모전 마무리",
+   "desc": "[지디넷코리아]넷마블 콘텐츠 마케팅 자회사 엠엔비가 로블록스를 활용해 쿵야 레스토랑즈 지식재산(IP) 확장에 나선다. 게임 제작 공모전을 통해 신규 콘텐츠를 발굴하고 차세대 창작자와 협력을 추진한다.넷마블(대표 김병…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 13:03",
+   "url": "https://zdnet.co.kr/view/?no=20261230125820"
+  },
+  {
    "id": "dac383db89de",
    "cat": "국제",
    "tags": [
@@ -25,6 +65,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 13:01",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wS2kydk0yOTR2R3h2UWZjY3dCdTluV05aV1ZSSG5yVU5BQnd4bzBHQjNjTVlVc2lGUXRCb2xhU1lfYlVMNnlpMTNTR1dkZHJsRmdDS2ZFOExpSG41Q2tneFVMWUQtU21LRUhwV2RSUQ?oc=5"
+  },
+  {
+   "id": "fa163466de81",
+   "cat": "IT",
+   "tags": [],
+   "title": "사진·영상 동시 제작 시대... 캐논 \"EOS R6 시리즈로 대응\"",
+   "desc": "[지디넷코리아]과거 카메라 성능 경쟁이 고화소와 연사 속도 등 사진 촬영 기능 강화에 집중됐다면, 최근에는 사진과 영상 제작을 병행하는 수요가 늘면서 두 분야를 함께 소화하는 성능이 중요해졌다.결혼식 사진작가가 예식…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 13:01",
+   "url": "https://zdnet.co.kr/view/?no=20261229234156"
   },
   {
    "id": "3684d0b05019",
@@ -47,6 +97,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-30 13:00",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUG01eGw5ODhPSnFIQ3lsZGJCd3dnQ2lIcWZoYUl0WUx3eGdMOXpuMEszU3JZMnJ5Mi1VWmdWTU85Y2p0X3B2ZGhaRDhCS0M5T2piMzdUdnRVWGJkQXRBUUpOSzc0MzluT0Jlc2tidnhlYThUUWF4UVExdTF1NmtMMExhYVY3b1Q0eTB0M01jRGpoOF90ZnVkcnM3VnZUblNmbGd2T0h2QUVidGFsRnBMaDNIYlJOenotQkxuLWljNnpCRUxWMGQxUTQ4SzlIMjlSOVcwblBxSXNnYkQtcndiM3BHYjJxMWdEaERTUnhQa3hYeTZteEZoc0V0OEdrUFZxLUVGamFORk4zamJmNWx4SA?oc=5"
+  },
+  {
+   "id": "657a1d08fa33",
+   "cat": "IT",
+   "tags": [],
+   "title": "수원시, 내년부터 시립박물관 3곳 관람료 무료화",
+   "desc": "[지디넷코리아]수원시가 내년부터 시립박물관 3곳의 관람료를 전면 무료화한다. 시민과 관광객의 문화시설 이용 부담을 줄이고 지역 역사·문화유산에 대한 접근성을 높이기 위한 조치다.수원시는 2027년 1월 1일부터 수원…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 13:00",
+   "url": "https://zdnet.co.kr/view/?no=20261230130010"
   },
   {
    "id": "0ab4aa2d499c",
