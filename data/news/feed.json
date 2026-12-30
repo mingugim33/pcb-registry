@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-30 15:00",
+ "updated": "2026-12-30 15:15",
  "count": 4000,
  "items": [
+  {
+   "id": "f77e2d00a608",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략 - 기후에너지데이터뱅크",
+   "desc": "對中 반도체 수출통제 강화… OCI, 원료 脫中 공급망으로 공략 기후에너지데이터뱅크",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 15:10",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43UnpPa0RLY3g0ZEhRbWpuZjk5c2tjaldhWlFFSDBlU0hRcHpjdmVxc2RWWGxpZVVyVUFrX3d2YzRqYUl5SVFZeXRYaHBIUy01N2tiNGxSSjZWQ2paUXc?oc=5"
+  },
   {
    "id": "3dad65f9e21b",
    "cat": "공시",
@@ -451,6 +463,18 @@
    "src": "DART 공시",
    "date": "2026-12-30 14:09",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800384"
+  },
+  {
+   "id": "f588d2e28570",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 15% 제안, 1월 25일 공청회…베트남 공장은 35% 될 수도 - 한국공공정책신문",
+   "desc": "미국 관세 15% 제안, 1월 25일 공청회…베트남 공장은 35% 될 수도 한국공공정책신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 14:09",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE82cGdVbXBMSG9hTEs3SDRpT3Q0alk2ZFEwckhacUtJY3hKeFJHSzhCWjZINGIweXZPSWctZmJEbk5Jd2V3?oc=5"
   },
   {
    "id": "272fa7d8dbd6",
@@ -4183,6 +4207,18 @@
    "src": "한국경제 사회",
    "date": "2026-12-30 06:00",
    "url": "https://www.hankyung.com/article/202612241197i"
+  },
+  {
+   "id": "8dc483985f38",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도 - 국민기자뉴스",
+   "desc": "美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도 국민기자뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 06:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfbTF5TGZZbXVIUy1adTE2S3lzVVZHWlpRa0ZXdmdjYU9XSU5aTWdFM0xuR1VEVmhuN1dyMDVVWnd0WFZRbFhLYkJWR3VpcUU1aG1QRnZOcGNtTVRFOHhrbVpvRdIBZ0FVX3lxTFB3WU9VNjQ5c2s1T0Fkc0RMLXFDX05MSHJVdWxHMVhpQmN0QXVsdnJIRlYydGF0RVZDRGt5Q014UnpSaHJzVFZ6UmYyU0IteEUxaTJYNU0zOWdUWjNvQWc3eDNLcHo2bWc?oc=5"
   },
   {
    "id": "a334508b9a99",
@@ -43119,36 +43155,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 09:16",
    "url": "https://www.hankyung.com/article/202612249824i"
-  },
-  {
-   "id": "8683a66ae500",
-   "cat": "증권",
-   "tags": [],
-   "title": "HK1789-AA-001643-46839087",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 09:16",
-   "url": "https://www.hankyung.com/article/2026122498171"
-  },
-  {
-   "id": "950e8ecbb760",
-   "cat": "IT",
-   "tags": [],
-   "title": "정년연장, 청년 일자리와 한 묶음으로 가야 한다",
-   "desc": "[지디넷코리아]정년연장 논의가 본궤도에 올랐다. 여당 정년연장특별위원회는 2029년 61세를 시작으로 2037년까지 2년마다 한 살씩 정년을 올려 65세로 맞추는 법안을 냈다. 정부는 경제부총리를 단장으로 '정년연장…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-24 09:15",
-   "url": "https://zdnet.co.kr/view/?no=20261224091233"
-  },
-  {
-   "id": "37a09cdc8080",
-   "cat": "증권",
-   "tags": [],
-   "title": "\"AI 비서가 다 해준다\"…씨티가 꼽은 내년 유망주는?",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 09:14",
-   "url": "https://www.hankyung.com/article/202612249690i"
   }
  ]
 }
