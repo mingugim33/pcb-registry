@@ -1,7 +1,27 @@
 {
  "month": "2026-12",
- "count": 20123,
+ "count": 20128,
  "items": [
+  {
+   "id": "8a5b4f27e57d",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] '동상이몽' 부부들의 우아한 외출 (SBS 연예대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-30 22:58",
+   "url": "https://www.hankyung.com/article/202612302274H"
+  },
+  {
+   "id": "6d4b71a035dc",
+   "cat": "IT",
+   "tags": [],
+   "title": "포스코DX-더존비즈온, 피지컬 AI·ERP 결합해 제조 AX 박차",
+   "desc": "[지디넷코리아]포스코DX와 더존비즈온이 피지컬 인공지능(AI)과 에이전틱 AI 기술을 전사적자원관리(ERP) 시스템에 결합해 제조기업 AI 전환(AX) 지원에 나선다. 생산 현장과 경영관리 시스템을 연결하고 반복적인…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 22:40",
+   "url": "https://zdnet.co.kr/view/?no=20261230224019"
+  },
   {
    "id": "eb3370a08599",
    "cat": "연예",
@@ -21,6 +41,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-30 22:38",
    "url": "https://www.hankyung.com/article/202612302254H"
+  },
+  {
+   "id": "651f1907925f",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"영국 내년 65세 이상이 미성년 웃돌 수도…인구 증가 21세기 최소\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 22:37",
+   "url": "https://www.hankyung.com/article/2026123022647"
   },
   {
    "id": "5ff5ac278eb8",
@@ -63,6 +93,16 @@
    "url": "https://www.hankyung.com/article/202612302225H"
   },
   {
+   "id": "baaf103a997b",
+   "cat": "사회",
+   "tags": [],
+   "title": "전·현직 교사들, 조희대 파면 촉구…\"삼권분립 작동시키는 일\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 22:12",
+   "url": "https://www.hankyung.com/article/2026123022447"
+  },
+  {
    "id": "2b7f63ddf243",
    "cat": "IT",
    "tags": [
@@ -73,6 +113,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-30 22:09",
    "url": "https://zdnet.co.kr/view/?no=20261230215858"
+  },
+  {
+   "id": "95eb48cb4187",
+   "cat": "사회",
+   "tags": [],
+   "title": "배우 공형진 법인, 건보료 1015만원 체납…고액·상습 명단 올라",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 22:02",
+   "url": "https://www.hankyung.com/article/2026123022117"
   },
   {
    "id": "54984a8c3905",
