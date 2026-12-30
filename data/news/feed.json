@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-30 23:45",
+ "updated": "2026-12-31 00:00",
  "count": 4000,
  "items": [
+  {
+   "id": "da5a88abf332",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 우아한 자태 뽐내는 '골때녀' (SBS 연예대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-30 23:45",
+   "url": "https://www.hankyung.com/article/202612302317H"
+  },
   {
    "id": "094a8ce500ea",
    "cat": "연예",
@@ -11,6 +21,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-30 23:43",
    "url": "https://www.hankyung.com/article/202612302306H"
+  },
+  {
+   "id": "9d0663c68248",
+   "cat": "국제",
+   "tags": [],
+   "title": "佛 마약 거물, 사법부 실수로 풀려났다가 '잠적'…전자발찌도 먹통",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-30 23:30",
+   "url": "https://www.hankyung.com/article/2026123023077"
   },
   {
    "id": "2e688fc0031b",
@@ -310,7 +330,7 @@
    "id": "25b35d89dcf8",
    "cat": "국제",
    "tags": [],
-   "title": "비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다",
+   "title": "살만 빠지는 줄 알았는데…위고비 맞았더니 '반전 효과'",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-30 21:27",
@@ -643,6 +663,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-30 19:16",
    "url": "https://www.hankyung.com/article/2026123020657"
+  },
+  {
+   "id": "1e67050fe769",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 추가 관세 맞불… 캐나다, 200억 달러 규모 대미 보복 관세 발동 - 다나와 자동차",
+   "desc": "미국 추가 관세 맞불… 캐나다, 200억 달러 규모 대미 보복 관세 발동 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 19:15",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdlVObmU1UHVwU2VGZjJ3TWFEWkFXeGs4X0E2bWxJeEVSRDEtM0dLTzZJWDVVYXhjVWVnVXl6REdnVEtWQzM0Mi1HVFRjVm9pTjdxZkFfNmlfR2xyeVVCUzVydnRTVW5JRmk5V0ZVWFhoZXNHTUdDUmlBODNJeXhOU0VFaUpFTlEySzMxZkM0dGpCRVZLc2pleTlNeUJiLWVwUzVuV01XRFVIam92RnVKNmNxWjQ1eHRpYWFQVVBTSXJuZERNZTYxVnhVZy05dDBrajJGN05LYw?oc=5"
   },
   {
    "id": "f4e7a588ef9f",
@@ -43049,40 +43081,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 16:33",
    "url": "https://www.hankyung.com/article/202612240605i"
-  },
-  {
-   "id": "9e3970768e6d",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"연말 기분 내려다간 외식비가\"…피자·치킨 반값에 '홈파티'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 16:33",
-   "url": "https://www.hankyung.com/article/202612241051g"
-  },
-  {
-   "id": "4691cdd0a02d",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)엑셀세라퓨틱스 - [기재정정]주요사항보고서(유상증자결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 16:32",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000480"
-  },
-  {
-   "id": "0504f72dd592",
-   "cat": "업무",
-   "tags": [
-    "공시"
-   ],
-   "title": "LIG D&A, 차세대 해양정보함 정보 수집 체계 개발",
-   "desc": "LIG 디펜스&에어로스페이스(D&A)는 방위사업청과 해양정보함-Ⅲ(AGX-Ⅲ) 정보 수집 체계 3종 개발 계약을 체결했다고 24일 공시를 통해 밝혔다. 계약 금액은 2179억원이다. 지난해 매출의 5.06%다. 계약…",
-   "src": "디일렉",
-   "date": "2026-12-24 16:31",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67400"
   }
  ]
 }
