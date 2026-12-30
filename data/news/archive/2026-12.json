@@ -1,7 +1,123 @@
 {
  "month": "2026-12",
- "count": 19656,
+ "count": 19675,
  "items": [
+  {
+   "id": "39c064281c5f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)미원홀딩스 - [기재정정]신규시설투자등 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800470"
+  },
+  {
+   "id": "7cf40ff3438b",
+   "cat": "사회",
+   "tags": [],
+   "title": "'AI 대전환' 열쇠는 사유의 힘…정부, 무너진 인문학 기반 되살린다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 14:28",
+   "url": "https://www.hankyung.com/article/202612300745i"
+  },
+  {
+   "id": "5903dc4cd3a3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KEC - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:28",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800424"
+  },
+  {
+   "id": "d41f734c2836",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)미원에스씨 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800449"
+  },
+  {
+   "id": "2884f8a66e05",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)금화피에스시 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:26",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900426"
+  },
+  {
+   "id": "31cf26c093a1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)솔리스 - 증권발행실적보고서(합병등)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000535"
+  },
+  {
+   "id": "e94dd5abd891",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)미디어젠 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:23",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900444"
+  },
+  {
+   "id": "d0828f48d7ee",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)썸에이지 - 증권발행결과(자율공시) (제3자배정 유상증자)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 14:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900416"
+  },
+  {
+   "id": "70f4222510fd",
+   "cat": "경제",
+   "tags": [],
+   "title": "파라타항공 기내식 1위는 고기비빔밥…탑승률은 삿포로 최고",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 14:18",
+   "url": "https://www.hankyung.com/article/202612300632g"
+  },
+  {
+   "id": "1797c0a12aa7",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "블랙리스트 풀고 콩 사고…미·중 ‘수출통제법’ 시행 앞두고 확전 관리 - 중앙일보",
+   "desc": "블랙리스트 풀고 콩 사고…미·중 ‘수출통제법’ 시행 앞두고 확전 관리 중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 14:15",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ub0J0VTF0SGNhbjRleFlVOXFON2VIeWFpSldyWkF2cmpBZURUbC1CQzgtWXNleDd4ZmxKbWd5ZzllZlJzYU1Ca2c1Tmh3clZ0RTRKSmRn?oc=5"
+  },
   {
    "id": "bc30e735575a",
    "cat": "업무",
@@ -39,6 +155,40 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800384"
   },
   {
+   "id": "272fa7d8dbd6",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 15% 제안, 1월 25일 공청회…베트남 공장은 35% 될 수도 - 얼리어답터뉴스",
+   "desc": "미국 관세 15% 제안, 1월 25일 공청회…베트남 공장은 35% 될 수도 얼리어답터뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 14:07",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlLUpyVGwzNWcteUxqblRHY1hoeHNmZUFYUTRjem9LQ3BrMHdyTUU3b3UwTHFfTUFDQW9TcTVfYm9aRFhtTzFfX1lB?oc=5"
+  },
+  {
+   "id": "cd1eed51aab8",
+   "cat": "경제",
+   "tags": [],
+   "title": "평범한 월급쟁이 '매출 4조' 일궜다…윤윤수 명예회장 별세",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 14:04",
+   "url": "https://www.hankyung.com/article/202612301009g"
+  },
+  {
+   "id": "dc1ca5b485b1",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "노타, 삼성과 AI 공급계약…엑시노스 2700 공급 가능성",
+   "desc": "[지디넷코리아]노타가 삼성전자와 인공지능(AI) 소프트웨어 공급계약을 새로 체결하면서 차세대 모바일 반도체 '엑시노스 2700'에도 기술 협력을 이어갈 가능성이 제기된다.30일 금융감독원 전자공시시스템에 따르면 노타…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 14:03",
+   "url": "https://zdnet.co.kr/view/?no=20261230134153"
+  },
+  {
    "id": "33197b968345",
    "cat": "공시",
    "tags": [
@@ -49,6 +199,16 @@
    "src": "DART 공시",
    "date": "2026-12-30 14:02",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800395"
+  },
+  {
+   "id": "ecdaa67fafca",
+   "cat": "IT",
+   "tags": [],
+   "title": "두나무, 네이버파이낸셜 주식교환 계획 삭제…\"재협의 예정\"",
+   "desc": "[지디넷코리아]두나무가 공정거래위원회 기업결합 불허 결정에 따라 네이버파이낸셜과의 주식교환 조건과 일정을 모두 삭제했다. 두 회사는 향후 시장 상황 등을 고려해 기존 주식교환 계약 방향을 재협의할 방침이다.두나무는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 14:02",
+   "url": "https://zdnet.co.kr/view/?no=20261230135614"
   },
   {
    "id": "e3c1d95febb8",
@@ -105,6 +265,28 @@
    "src": "DART 공시",
    "date": "2026-12-30 13:57",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800363"
+  },
+  {
+   "id": "ce9e8ddd2801",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "일품에스피, 파키스탄 고리코스메틱스와 손잡고 할랄시장 공략",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 13:57",
+   "url": "https://www.hankyung.com/article/202612301051i"
+  },
+  {
+   "id": "a5b1fcd45ad7",
+   "cat": "사회",
+   "tags": [],
+   "title": "홍익대생 \"선배다워야 선배 대접\"…총회서 김어준 공개 비판",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 13:57",
+   "url": "https://www.hankyung.com/article/202612300946H"
   },
   {
    "id": "a7c17a14c84a",
@@ -233,6 +415,26 @@
    "src": "전자신문",
    "date": "2026-12-30 13:39",
    "url": "https://www.etnews.com/20261230000261"
+  },
+  {
+   "id": "c4c9c796fc91",
+   "cat": "사회",
+   "tags": [],
+   "title": "리벨리온 일찍 알아본 서울대기술지주, 올해만 두 번 더 '베팅'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-30 13:39",
+   "url": "https://www.hankyung.com/article/202612301007i"
+  },
+  {
+   "id": "e9ad5e217f0c",
+   "cat": "경제",
+   "tags": [],
+   "title": "갤Z폴드8 '107만원'·다이슨 청소기 '0원 구독'…하이마트 새해 첫 세일",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-30 13:36",
+   "url": "https://www.hankyung.com/article/202612301003i"
   },
   {
    "id": "041ccacbc9c1",
@@ -3369,6 +3571,18 @@
    "src": "DART 공시",
    "date": "2026-12-30 07:39",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800002"
+  },
+  {
+   "id": "ff639198018e",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "카니 캐나다 총리, 미 무역 협상 재개 조건으로 위압적 태도 중단 요구 - 다나와 자동차",
+   "desc": "카니 캐나다 총리, 미 무역 협상 재개 조건으로 위압적 태도 중단 요구 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 07:39",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTUFETFpiVkpYb08yUE40Wi1fWmp0YzZaVXdJUkt6am1ZUDlkN2ozR19SY3NIb2FGU0w4bmhjUi1rbWgybXJxUFQtNWUwS0VCZHdMRWlSQ0ZLdktGZ29ObDVtVnQ0S00yZHRxLVdIQkxfMHhBZzRJMXFfOTY2bXBDY090ZklXcFF0VkJqcmtxc2tjMGFwMXhMVzc5OEdnZkZKZmxLb2pQWTdFenZBZlF4NWxKMWZ2Q1NDbS03TG1YamkxR2MyZTJRT1N4X0ZnUGptakRYRWJqYw?oc=5"
   },
   {
    "id": "ea316453bd0f",
