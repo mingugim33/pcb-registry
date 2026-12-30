@@ -1,7 +1,293 @@
 {
  "month": "2026-12",
- "count": 19740,
+ "count": 19770,
  "items": [
+  {
+   "id": "0ea9e9f51999",
+   "cat": "IT",
+   "tags": [],
+   "title": "세계 최상위 AI 개발 나선다…정부 4조6450억원 출자",
+   "desc": "[지디넷코리아]정부가 새해 4조6450억원을 출자해 미국과 중국의 최상위 인공지능(AI) 모델에 맞설 프론티어 AI 기업을 출범시킨다. 민간이 경영권을 갖고 정부가 대규모 투자에 따른 위험을 분담하는 방식이다. 민간…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-30 16:00",
+   "url": "https://zdnet.co.kr/view/?no=20261230120531"
+  },
+  {
+   "id": "bbcd96437548",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한미반도체 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 16:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800811"
+  },
+  {
+   "id": "258eb68b42e2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에코프로에이치엔 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900764"
+  },
+  {
+   "id": "35e95b25dff2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)다스코 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800807"
+  },
+  {
+   "id": "980fcc86d640",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)썸에이지 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900728"
+  },
+  {
+   "id": "dcdcc941723b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)퀀텀레일 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900692"
+  },
+  {
+   "id": "4376b6bf3c0e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비트맥스 - [기재정정]주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000689"
+  },
+  {
+   "id": "c870edff1d7c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아이엘 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900725"
+  },
+  {
+   "id": "5b1ccc83b2de",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)동원개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900681"
+  },
+  {
+   "id": "c7ba4b3de0ee",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)아스트 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900677"
+  },
+  {
+   "id": "a5c2c6126f72",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)비트맥스 - [기재정정]주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:56",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000673"
+  },
+  {
+   "id": "9131e942c7a7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)넥사다이내믹스 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900633"
+  },
+  {
+   "id": "7a7d7aab778d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코위버 - 자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000743"
+  },
+  {
+   "id": "6b1dc405539b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)썸에이지 - 유상증자결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900632"
+  },
+  {
+   "id": "7072c44132f1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)S-Oil - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800737"
+  },
+  {
+   "id": "d9574e076814",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프리시젼바이오 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900744"
+  },
+  {
+   "id": "7734f60cf751",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)웰크론한텍 - 타법인주식및출자증권취득결정",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900738"
+  },
+  {
+   "id": "9934d045a5c7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)HB솔루션 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900722"
+  },
+  {
+   "id": "5d4a7aaec41f",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)POSCO홀딩스 - 자기주식취득결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000730"
+  },
+  {
+   "id": "1ec233ad4945",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한화머시너리앤서비스홀딩스 - [기재정정]타법인주식및출자증권처분결정 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800721"
+  },
+  {
+   "id": "0e56bb3ef9c5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)예스티 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900726"
+  },
+  {
+   "id": "10ae38175ea0",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔지켐생명과학 - [기재정정]자기주식처분결과보고서",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000724"
+  },
+  {
+   "id": "d42fbca4db70",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)예스티 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:49",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900716"
+  },
+  {
+   "id": "7c7423e533eb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)한신공영 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 15:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800658"
+  },
   {
    "id": "a0d8b1a9863f",
    "cat": "공시",
@@ -13,6 +299,18 @@
    "src": "DART 공시",
    "date": "2026-12-30 15:44",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230800656"
+  },
+  {
+   "id": "69d5bda3c967",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 관세도 못 막았다…美 자동차 빅3, 한일車에 첫 역전 눈앞 - 머니투데이",
+   "desc": "트럼프 관세도 못 막았다…美 자동차 빅3, 한일車에 첫 역전 눈앞 머니투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 15:44",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0WFRqdS02T2lZbURRX2NRNHpES3VoS1FWMU96Rm1sTDEzRHpEWDBNQjZZaTJnOWk0QzQyWDE2d2JJRmRMeGVVdjRySXBJLVFTTDBNcUhZYjFuV1hZdjhyQTNYVDRPNTRZcks1UNIBckFVX3lxTE9MZU1qMzlpemFhRDFNaDBNT0hQTmpOMTFnUElIUEU5T1NscmxZRVZYSlFEQTJ1OEVQZmtZOUxWcVNOdFVvRTRkM1VSdWlfQmd6M1B4SEVHbGpVVjZOdTkyTEI0dDk5a3M0d3VJMlZrQkZnQQ?oc=5"
   },
   {
    "id": "a4f754dc2cbc",
@@ -63,6 +361,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900700"
   },
   {
+   "id": "f5dc2bf5f676",
+   "cat": "증권",
+   "tags": [],
+   "title": "코스피, 마지막 거래일 5170선 마감…코스닥은 2%대 상승",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 15:39",
+   "url": "https://www.hankyung.com/article/2026123014066"
+  },
+  {
    "id": "ba5e2794787b",
    "cat": "공시",
    "tags": [
@@ -73,6 +381,26 @@
    "src": "DART 공시",
    "date": "2026-12-30 15:38",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000696"
+  },
+  {
+   "id": "a2646a4c09b2",
+   "cat": "증권",
+   "tags": [],
+   "title": "[속보] '9000' 찍었던 코스피, 5177.8로 올해 거래 마감",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 15:34",
+   "url": "https://www.hankyung.com/article/2026123014256"
+  },
+  {
+   "id": "7da077cb42f7",
+   "cat": "증권",
+   "tags": [],
+   "title": "증권사 각자대표 전성시대…DB증권, 창립 후 첫 투톱 체제로",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 15:32",
+   "url": "https://www.hankyung.com/article/202612301342i"
   },
   {
    "id": "9f05fa087ddf",
@@ -227,6 +555,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000625"
   },
   {
+   "id": "c16535b2157c",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"퇴직연금으로 뭘 살까\"…펀드·ETF 한눈에 비교하는 방법",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 15:14",
+   "url": "https://www.hankyung.com/article/202612301346i"
+  },
+  {
    "id": "80e2a6f3a7ff",
    "cat": "공시",
    "tags": [
@@ -295,6 +633,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-30 15:08",
    "url": "https://www.hankyung.com/article/202612301279i"
+  },
+  {
+   "id": "b801cf02c47a",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "의료 AI 종목들 '불기둥'…뷰노, 건보 정식 등재 기대에 상한가",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-30 15:07",
+   "url": "https://www.hankyung.com/article/202612301165i"
   },
   {
    "id": "a6e24c84811a",
