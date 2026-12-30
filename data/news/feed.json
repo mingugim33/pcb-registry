@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-30 12:30",
+ "updated": "2026-12-30 12:45",
  "count": 4000,
  "items": [
+  {
+   "id": "0d97a2baaa4c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)두나무 - [기재정정]주요사항보고서(감자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 12:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000362"
+  },
+  {
+   "id": "9963d0cb5e63",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)두나무 - [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-30 12:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230000359"
+  },
   {
    "id": "d87da77558e9",
    "cat": "사회",
@@ -11,6 +35,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-30 12:20",
    "url": "https://www.hankyung.com/article/202612300809i"
+  },
+  {
+   "id": "54f3d0ad0dde",
+   "cat": "일반",
+   "tags": [],
+   "title": "北 김정은 “무조건 배척 대상은 韓”에…靑 “북미대화 노력 지속”",
+   "desc": "청와대가 '적대적 두 국가' 기조와 도널드 트럼프 미국 대통령과의 관계 개선 의지 등이 담긴 김정은 북한 국무위원장의 시정연설에 대해 북미대화를 위한 '페이스메이커'로서의 노력과 한반도 평화를 강조했다. 청와대 관계…",
+   "src": "전자신문",
+   "date": "2026-12-30 12:17",
+   "url": "https://www.etnews.com/20261230000224"
   },
   {
    "id": "131f3e7bceba",
@@ -43137,40 +43171,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-24 07:11",
    "url": "https://www.hankyung.com/article/2026122493887"
-  },
-  {
-   "id": "97e0a94dff80",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 반도체 수출 통제법에 \"대규모 무역전쟁 우려\" - 이코노믹포스트",
-   "desc": "트럼프, 반도체 수출 통제법에 \"대규모 무역전쟁 우려\" 이코노믹포스트",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:07",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhS0FpMTFXdEV5ZzQyeTBTQnVuaC05LXoxdGk2THhiRjZnWjNJOU1CNFhrRzltNWVUZTdVUVZXQi1mQjZZbnFpRy16V2Y?oc=5"
-  },
-  {
-   "id": "184b7a45607a",
-   "cat": "국제",
-   "tags": [],
-   "title": "미중 무역휴전 6개월 연장…내년 7월 10일까지 - MTN 머니투데이방송",
-   "desc": "미중 무역휴전 6개월 연장…내년 7월 10일까지 MTN 머니투데이방송",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:07",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HTWpzUzVvcHNlOUFZUjlBalVtSjRTZUszNWVDMjJ1Z0xucVBuSkxFS0ZabEgwcXN6ZVZxUk5rZFV3T3NQOF9yenluaXp4UXFRdWVXNHlpdzZyY2VkSVRV?oc=5"
-  },
-  {
-   "id": "ea07f618478c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의 - 아이뉴스24",
-   "desc": "美만이 아니다…42개국 협의체도 첨단 메모리·후공정 수출통제 논의 아이뉴스24",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 07:00",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QalBIblJaM0pWZDhoT3BsaGEyMWZldmlDNktPeTRxTE1RZXBETnlscG5vYlNPazhEbTVxR0Z0N2FxaXFTYnpRQm9CeUk?oc=5"
   }
  ]
 }
