@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-31 03:15",
+ "updated": "2026-12-31 03:30",
  "count": 4000,
  "items": [
+  {
+   "id": "455ec55f250d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "BESS 관세 조사 의견 마감 연장…미국 저장장치 시장은 이미 수입 셀 이탈 중 - 뉴스N연합",
+   "desc": "BESS 관세 조사 의견 마감 연장…미국 저장장치 시장은 이미 수입 셀 이탈 중 뉴스N연합",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 03:11",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9sWmtOSjhBVDJPZU42cDNMNXRORFp2ZEFhR1lzY2lmTGRUaVEzQndRak1pYVlRU1dRWXNjaXJqRkJXR0g3RFB4X3R3?oc=5"
+  },
   {
    "id": "dc47bd648ca5",
    "cat": "업무",
@@ -1718,7 +1730,7 @@
    "id": "3222bfaf3719",
    "cat": "IT",
    "tags": [],
-   "title": "네이버 미래도 막았다…투자사는 1.6兆 평가손실",
+   "title": "네이버 미래도 막았다…투자사는 1.6조원 평가손실",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2026-12-30 17:37",
@@ -1728,7 +1740,7 @@
    "id": "b1098d80c578",
    "cat": "경제",
    "tags": [],
-   "title": "IMF 서슬에, 시중은행 13곳 간판 내려…4대 금융지주 체제로",
+   "title": "IMF 서슬에 시중은행 13곳 간판 내려…4대 금융지주 체제로",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-30 17:37",
@@ -43065,18 +43077,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-24 16:41",
    "url": "https://www.hankyung.com/article/202612241125i"
-  },
-  {
-   "id": "02d14a4343d5",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)DL이앤씨 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 16:40",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800691"
   }
  ]
 }
