@@ -1,7 +1,119 @@
 {
- "updated": "2026-12-31 22:00",
+ "updated": "2026-12-31 22:30",
  "count": 4000,
  "items": [
+  {
+   "id": "fc983d598086",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 허남준, '여심 사로잡는 상남자 눈빛' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:23",
+   "url": "https://www.hankyung.com/article/202612314385H"
+  },
+  {
+   "id": "fdffc4c4645a",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 정은채, '아이처럼 해맑은 미소' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:22",
+   "url": "https://www.hankyung.com/article/202612314384H"
+  },
+  {
+   "id": "4bdc4ec313ed",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 안보현, '감탄을 부르는 멋짐' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:20",
+   "url": "https://www.hankyung.com/article/202612314382H"
+  },
+  {
+   "id": "345ee7fa3b52",
+   "cat": "IT",
+   "tags": [],
+   "title": "퍼플렉시티 韓 공략 이끈 모리타 준, APAC 대표 사임",
+   "desc": "[지디넷코리아]글로벌 인공지능(AI) 검색 기업 퍼플렉시티의 아시아태평양(APAC) 시장 공략을 이끌어온 모리타 준 대표가 2년여 만에 회사를 떠난다.모리타 대표는 31일 지디넷코리아에 이날부로 퍼플렉시티에서의 업무…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 22:19",
+   "url": "https://zdnet.co.kr/view/?no=20261231201414"
+  },
+  {
+   "id": "bf4b1800d658",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 유연석, '멋진 미소에 시선강탈' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:19",
+   "url": "https://www.hankyung.com/article/202612314380H"
+  },
+  {
+   "id": "cd29543febd4",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 김지원, '눈부신 예쁨 뽐내는 계수정' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:17",
+   "url": "https://www.hankyung.com/article/202612314377H"
+  },
+  {
+   "id": "cb307d26aaf4",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 장나라, '세월을 잊은 동안 미모' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:15",
+   "url": "https://www.hankyung.com/article/202612314374H"
+  },
+  {
+   "id": "8a11ce32d348",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 최대훈-소지섭-윤경호, '새해 복 많이 받으세양' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:13",
+   "url": "https://www.hankyung.com/article/202612314372H"
+  },
+  {
+   "id": "781854bbeb21",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "푸두 로보틱스, 약 1억 5000만 달러 신규 투자 유치…투자 후 기업가치 20억 달러 돌파",
+   "desc": "[지디넷코리아] 선전, 중국, 2026년 12월 31일 /PRNewswire/ -- 상업용 로봇 분야의 글로벌 선도 기업 푸두 로보틱스(Pudu Robotics)가 신규 투자 라운드에서 약 1억 5000만 달러를 확…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 22:10",
+   "url": "https://zdnet.co.kr/view/?no=20261231221003"
+  },
+  {
+   "id": "a6805e59b744",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 전소영, '눈 뗄 수 없는 예쁨' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:09",
+   "url": "https://www.hankyung.com/article/202612314371H"
+  },
+  {
+   "id": "3e7386968699",
+   "cat": "연예",
+   "tags": [],
+   "title": "[포토+] 신동엽-전소영-표지훈, '오늘의 MC입니다~' (SBS 연기대상)",
+   "desc": "",
+   "src": "한국경제 연예",
+   "date": "2026-12-31 22:07",
+   "url": "https://www.hankyung.com/article/202612314365H"
+  },
   {
    "id": "3ee5b78d1a7e",
    "cat": "업무",
@@ -43026,138 +43138,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 01:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQMVhJV1JibUVhaFRXUll5WFRuTlVKYll0Ynl4VXZuR0ExeDZkaERKUXpKYkxibk9vc1pfWDZaWUxzclpRWlVxcGVSNUdic0wycTliSU1kZGlRVlNVaF9xZXJubTN4Vzc0dkE?oc=5"
-  },
-  {
-   "id": "f4919d3e86f4",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "유럽연합 관세 폭탄에도 중국차 침투 지속… 하이브리드 우회 및 현지 생산 가속화 - 다나와 자동차",
-   "desc": "유럽연합 관세 폭탄에도 중국차 침투 지속… 하이브리드 우회 및 현지 생산 가속화 다나와 자동차",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 00:01",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3ViTURka2w5ZVdJWEp6UHNQNTZMUHFfMzZUekJQcVV2S2RiVGhCMU51OXpvcVd2TnpUVWlrWlZ6NnBNOW9DY3pySWFRSElGdXNWS0VEWWozZk9vd3RzTW5vVHBLYl9ndVE4aFpkX2trR1VBUGRwNlRIVzIzMXhDbEJGSXJXTmJ2NmFvMHVBNF9NZUM2U0V0M3JLYWhiSFVSNmxGcXRpT1cxT3B1OGV0WEZsUFVoU2pldHZr?oc=5"
-  },
-  {
-   "id": "9f690eef81b1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 트럼프 반도체 수출통제법 서명 예고에 \"단호히 반격\" 총공세…무역휴전 연장 하루 만에 찬물 - 파이낸셜뉴스",
-   "desc": "中, 트럼프 반도체 수출통제법 서명 예고에 \"단호히 반격\" 총공세…무역휴전 연장 하루 만에 찬물 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:57",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TREx0SEU1N3djVm85cTRNdVdpWXVyX2EzcTFmLWctZlFaVG1PUkZKMG03bU40UVhWMmxSZUVJdmZHTzlKUHYwWTZTVG4xQmt0RjZCd1QtYVljQQ?oc=5"
-  },
-  {
-   "id": "f00c67c463d5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 트럼프 '반도체 수출통제법' 예고에 \"단호히 맞대응\" 거듭 경고 - 한국일보",
-   "desc": "中, 트럼프 '반도체 수출통제법' 예고에 \"단호히 맞대응\" 거듭 경고 한국일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:54",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMngyYV9kTUkzbXhsTlJFVmhCUklPakE4SHQwb1huc1ktVnlrdUJEbmIxT2d5M1Y5RXEzazZFanE4VGNlM2FoT1d6ZFVtMmhnZ3dnd19oUHRZSXlfRnVXWHkzZkJVem9RTDRsMDV3?oc=5"
-  },
-  {
-   "id": "d966e477483d",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 트럼프 '반도체 수출통제법' 예고에 \"단호히 맞대응\" 거듭 경고 - 한국일보",
-   "desc": "中, 트럼프 '반도체 수출통제법' 예고에 \"단호히 맞대응\" 거듭 경고 한국일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:54",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Gay04RnRZamZPU0R2MXAxblZGSWRyNkp4TUxvamV4Ni1KZFRjelh6WlJMS3RTY0Q5TUh2bmpxVVlYT3BHSzUxV0d4eDZzQlR4X1BzMjg1WUdYSzNlYkFIWThiZWxTTkZTeVhuRXpfSjEwbmfSAXNBVV95cUxORmstOEZ0WWpmT1NEdjFwMW5WRklkcjZKeE1Mb2pleDYtSmRUY3pYelpSTEt0U2NEOU1Idm5qcVVZWE9wR0s1MVdHeHg2c0JUeF9QczI4NVlHWEszZWJBSFk4YmVsU05GU3lYbkV6X0oxMG5n?oc=5"
-  },
-  {
-   "id": "0bade75c13da",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 트럼프 '반도체 수출통제법' 예고에 \"단호히 맞대응\" 거듭 경고 - 한국일보",
-   "desc": "中, 트럼프 '반도체 수출통제법' 예고에 \"단호히 맞대응\" 거듭 경고 한국일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:54",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwMngyYV9kTUkzbXhsTlJFVmhCUklPakE4SHQwb1huc1ktVnlrdUJEbmIxT2d5M1Y5RXEzazZFanE4VGNlM2FoT1d6ZFVtMmhnZ3dnd19oUHRZSXlfRnVXWHkzZkJVem9RTDRsMDV30gFzQVVfeXFMTkZrLThGdFlqZk9TRHYxcDFuVkZJZHI2SnhNTG9qZXg2LUpkVGN6WHpaUkxLdFNjRDlNSHZuanFVWVhPcEdLNTFXR3h4NnNCVHhfUHMyODVZR1hLM2ViQUhZOGJlbFNORlN5WG5Fel9KMTBuZw?oc=5"
-  },
-  {
-   "id": "f59c4f047059",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "한국, EU 반덤핑 조사 대상국 3위…외교부 수입규제 대응 지원 - ACN아시아콘텐츠뉴스",
-   "desc": "한국, EU 반덤핑 조사 대상국 3위…외교부 수입규제 대응 지원 ACN아시아콘텐츠뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:52",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIRzFrU3BuUkFYNXBUX1ZPbThNR3lTSUtrN1dRaXk2QmVLWVpPSzFFejVWWnlSUkZEdldkSTBTbFI3RkpHb29GWnV2LThmSUpSeWN5RHJaWnRkY0FKTm53UURBNDRfZ0E5?oc=5"
-  },
-  {
-   "id": "36cef80ade0e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고 - YTN",
-   "desc": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고 YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:35",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LdmdvZUM1TXdwUFlWRE5EZDJvb3ZSUDRKa0dHa3JwT3ZiSVpXekF6aEhlMzVGWnpacklFYXdac1FKZkdUS25YUFZyM3hJU0pYbGFNR1NfcTlRdWRGYXc?oc=5"
-  },
-  {
-   "id": "a7aa40ed30da",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고 - YTN",
-   "desc": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고 YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:35",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2VjRfc3g5Y1otWkVvOWFIZ1NlNndGSHJRWlFlOU5MVUJ3RC1Rc1JySXBDM3JnSldlSTZ0MnoxLUZNd3VhNm16YVoxY28xd284TU8ta1dJQ3pOc3VackNic0VBU1p3bDFLN2V0bHdtRF93a3VRWUE?oc=5"
-  },
-  {
-   "id": "581f743485fb",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 美 수출통제 현대화법에 \"반드시 단호히 반격 - AMEET MEDIA",
-   "desc": "中, 美 수출통제 현대화법에 \"반드시 단호히 반격 AMEET MEDIA",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:34",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwWFpFanl0UzZzMW1VUC03VHFfRTBIRkNYZnZQT05IWDkxTU5BM3NqMW56MTdYNG9faHVDaE83VTMwUGg4QmFCQmlYcG9sejdMZkx0X1BiRUtkbWt2NnQxOEkwd2U0c2dGakZRYkR6QU1RQTB0OVNF?oc=5"
-  },
-  {
-   "id": "6e11dcf88c1a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[사설]‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야 - 동아일보",
-   "desc": "[사설]‘美 반도체, 中 로봇’ 수출 통제… 韓 생존 위한 틈새 전략 찾아야 동아일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:30",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YeDJtWi1sZmZZRkRzY3pldHAtVXpNeHozb0xZNmNoNWdBUUF1X1otOEdXeVpPMUdTZWl1V1RGZ01rWEtjNVJ5VXE5Qm9OdWc0R0RWdFVVY2ZuS0ZZQkZuaWpMYmZxWk9BdkdfVzgzU2JuU1I4MWfSAWZBVV95cUxPcm1TVmcxaDBXdGYwRExtMnl6MEgtdmItVnBzMHF0Y1BuV291ME94V2pZNlI3N0FtT3JXZGtXRThCZDZjajRIR0NIMy1BaXZweVA3Q3IxTVdBU2lXbHJkYXhwemV1SWc?oc=5"
-  },
-  {
-   "id": "67cfd585b2ae",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 트럼프 반도체 수출통제 법안 서명 예고에 \"강력 대응\" 경고(종합) - 뉴시스",
-   "desc": "中, 트럼프 반도체 수출통제 법안 서명 예고에 \"강력 대응\" 경고(종합) 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 23:05",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpMVZ5TExISGJnSl83UHRnV1pCQ2hHRWVfMVhpaW5sLUJVUHFHbjBqck4tOWdmZGdscnB5b2ZQc1gyRkFHV05Ra2NSVUNZR2pYZFdfRnlPVFg4UXFHcExya9IBeEFVX3lxTE1jUDk1WjFadW90WEtIbmQxcTRXbWp3cDRyVkRRU29zT1dzSEt2TW5JcDFxSWhoY1h3Zks2c2NmMHdqRF9NeUpNYU1BWEpCTUVvczdlSEtzcEgyMVExWjB4Wlg4YkdqYmxHZlB0ZndPRm40UWo3NlRZWQ?oc=5"
   }
  ]
 }
