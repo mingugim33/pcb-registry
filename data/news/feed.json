@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-31 09:00",
+ "updated": "2026-12-31 09:15",
  "count": 4000,
  "items": [
+  {
+   "id": "3eb7d40107d8",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+   "desc": "SK하이닉스가 네덜란드 반도체 노광장비업체 ASML로부터 9조3135억원 규모의 심자외선(DUV) 노광장비를 도입한다. 중장기 메모리 반도체 수요에 대응하기 위해 향후 2년간 장비를 순차적으로 반입한다.SK하이닉스는…",
+   "src": "디일렉",
+   "date": "2026-12-31 09:14",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67630"
+  },
+  {
+   "id": "007233a55d52",
+   "cat": "공시",
+   "tags": [
+    "신소재",
+    "공시"
+   ],
+   "title": "(코스닥)나래나노텍 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 09:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900030"
+  },
+  {
+   "id": "9eaab155bf39",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제닉스로보틱스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 09:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900023"
+  },
+  {
+   "id": "8c90d18d1b1f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 서울시, 강설 대응 1단계 발령…'대중교통 이용' 당부",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 09:06",
+   "url": "https://www.hankyung.com/article/2026123127367"
+  },
   {
    "id": "8777c2245106",
    "cat": "IT",
@@ -21,6 +66,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 08:59",
    "url": "https://zdnet.co.kr/view/?no=20261231085903"
+  },
+  {
+   "id": "8ed4b396ea7d",
+   "cat": "업무",
+   "tags": [],
+   "title": "블룸버그 \"中, 美 반도체통제법에 단계적 보복\" - 연합뉴스",
+   "desc": "블룸버그 \"中, 美 반도체통제법에 단계적 보복\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 08:57",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmX0l1NC1Ca0VWa1pKR0QwRm92VlRpVXRuWFExWGlQQkxxZnV2NFhqMkl0T0lWSGRJcjc4ci1NZi1QcnYtWlZEWjdoUm9zTWNzMElVQkY2QWNCMGvSAWBBVV95cUxOVV9vclc2N1BONEhTZnV0U3Q5WFBFSUZpXy1lX29JMEdZTEJ6b2tCUERYek5aVmd0SEhwR2h6V3R0Y2VOQjVoeTN6VzFsR190a2RZbHpfUjBZdzBtYWhZTUE?oc=5"
+  },
+  {
+   "id": "0b2439e64f45",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "CXMT, ‘오락가락’ 美 규제 속 D램 점유율 10% 육박…수출 통제 강화는 변수 [中 반도체 봉쇄 강화하는 미국] - 헤럴드경제",
+   "desc": "CXMT, ‘오락가락’ 美 규제 속 D램 점유율 10% 육박…수출 통제 강화는 변수 [中 반도체 봉쇄 강화하는 미국] 헤럴드경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 08:56",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZSTlBZTNwSElJNFVDd09DRFF2dkl6TGd6SjVFNklFRGNtdXRZQmw4OXJEdFRJQ25FS1JjdDBpTXhUOWlQSGhtRkNMXzRNR1gzdTJ3Wld3?oc=5"
   },
   {
    "id": "e3a28876ab97",
@@ -73,6 +140,19 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 08:45",
    "url": "https://zdnet.co.kr/view/?no=20261231083255"
+  },
+  {
+   "id": "09ff90a00009",
+   "cat": "업무",
+   "tags": [
+    "신소재",
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제법 새해 첫날 발효..\"中 희토류 전면 금수 가능성은 낮아\" - 알파경제",
+   "desc": "美 반도체 수출통제법 새해 첫날 발효..\"中 희토류 전면 금수 가능성은 낮아\" 알파경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 08:45",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04Umh0QUg4SnktOWJvNU90bHhZOG0yX1UzdmhFTkwyT3Y1cnZWVzVhLTNFTXRjY3ZfQXFDeU1OQTZ2UWc5cC1fSFBkUHFKeDd3UldXaUxpdTVUSnFwV2ZTb2N4MUZpRVJ1N0Z3S1p3?oc=5"
   },
   {
    "id": "73e4c3a678e8",
@@ -42980,78 +43060,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-24 17:38",
    "url": "https://www.hankyung.com/article/2026122413401"
-  },
-  {
-   "id": "e97e2e97851d",
-   "cat": "경제",
-   "tags": [],
-   "title": "새도약기금, 대부업 연체채권 1조원어치 더 산다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:38",
-   "url": "https://www.hankyung.com/article/2026122413371"
-  },
-  {
-   "id": "059a9ca78011",
-   "cat": "경제",
-   "tags": [],
-   "title": "금감원 예산 내년 첫 5500억 돌파",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:38",
-   "url": "https://www.hankyung.com/article/2026122413421"
-  },
-  {
-   "id": "bd9e374f056a",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)동부건설 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:37",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800881"
-  },
-  {
-   "id": "2b5edee5bd31",
-   "cat": "증권",
-   "tags": [],
-   "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 17:37",
-   "url": "https://www.hankyung.com/article/2026122413121"
-  },
-  {
-   "id": "ea562c60b44e",
-   "cat": "경제",
-   "tags": [],
-   "title": "줄 사람 많으면 알뜰하게, 특별한 사람엔 통 크게",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:37",
-   "url": "https://www.hankyung.com/article/2026122413311"
-  },
-  {
-   "id": "c4dfc42a3fef",
-   "cat": "경제",
-   "tags": [],
-   "title": "'센스있는 선물 없을까'…SNS서 안목 빌린다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:37",
-   "url": "https://www.hankyung.com/article/2026122413301"
-  },
-  {
-   "id": "53894cd7263d",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"외계인 만나러 간다\"…싱가포르 버스 45대 들이받아",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-24 17:36",
-   "url": "https://www.hankyung.com/article/202612240938H"
   }
  ]
 }
