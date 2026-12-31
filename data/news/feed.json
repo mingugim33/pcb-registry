@@ -1,7 +1,27 @@
 {
- "updated": "2027-01-01 08:28",
+ "updated": "2027-01-01 08:30",
  "count": 4000,
  "items": [
+  {
+   "id": "cdba6315b301",
+   "cat": "IT",
+   "tags": [],
+   "title": "새해 구직자 희망연봉 4560만원...마지노선은 4220만원",
+   "desc": "[지디넷코리아]올해(2027년) 입사 시 희망하는 세전 연봉은 평균 약 4560만원으로 추정됐다. 지난해 조사(4300만원)보다 약 260만원 높은 수준이다. 구직자들은 기업 선택 시 연봉(62%)을 가장 중요하게…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 08:30",
+   "url": "https://zdnet.co.kr/view/?no=20270101001829"
+  },
+  {
+   "id": "314af1415041",
+   "cat": "IT",
+   "tags": [],
+   "title": "이재명 \"모두의 AI 국민과 키워가며 인공지능 주권 확립”",
+   "desc": "[지디넷코리아]이재명 대통령이 인공지능(AI) 기술 발전에 따른 양극화에 선제적으로 대응하고 지난해 출시한 ‘모두의 AI’를 통해 인공지능 주권을 확립하겠다는 뜻을 밝혔다.이 대통령은 1일 신년사를 통해 “인공지능이…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 08:25",
+   "url": "https://zdnet.co.kr/view/?no=20270101082515"
+  },
   {
    "id": "921d9fe24d06",
    "cat": "업무",
@@ -13,6 +33,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 08:24",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZZ3hkb2hwNzJMODFOeC1MZE0wX1hyZUhuek5MT2o5dU16a0tyNjI5emUwY1dxQW0wT09iSE9jUlJua1VtNlJfY2xZMDA2a3owNHJIR1l4Yw?oc=5"
+  },
+  {
+   "id": "55e78c84b35d",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI가 대신 일하는 시대…내 실력은 '안녕'할까",
+   "desc": "[지디넷코리아]인공지능(AI)을 활용해 업무를 빠르게 처리하더라도 개인 업무 역량까지 함께 향상되지는 않는다는 연구 결과가 나왔다.앤트로픽이 최근 공개한 연구 보고서에 따르면 AI를 활용해 새로운 기술을 습득한 이용…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 08:22",
+   "url": "https://zdnet.co.kr/view/?no=20261231121549"
   },
   {
    "id": "d88f798b3d3a",
@@ -43102,38 +43132,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 12:32",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1LW9adnFzOV9DN2lFd1Q5UVNtdnNvWmNod1lmTXg4NnJvR3lFZV9DS0FCVlBUWEQwNG1ZVWZ0a3JNOEg0WDdBbEFHMHhmSGFPdjdsLXp4U2treHViakg1c0Nfbw?oc=5"
-  },
-  {
-   "id": "1c822c626a3f",
-   "cat": "증권",
-   "tags": [],
-   "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-26 12:30",
-   "url": "https://www.hankyung.com/article/202612240831i"
-  },
-  {
-   "id": "df11fc82caae",
-   "cat": "업무",
-   "tags": [],
-   "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”",
-   "desc": "삼성전자가 자체 애플리케이션(앱) 장터 '갤럭시 스토어'에 인공지능(AI) 기반 앱 요약 기능을 도입한다. 이용자가 앱의 주요 기능과 특징을 한눈에 파악할 수 있도록 지원하는 서비스다. 26일 샘모바일 등 외신에 따…",
-   "src": "전자신문",
-   "date": "2026-12-26 12:28",
-   "url": "https://www.etnews.com/20261226000021"
-  },
-  {
-   "id": "570888750cc9",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"반도체 수출통제법안에 서명할 것\"…미중 갈등 재점화 - JTBC",
-   "desc": "트럼프 \"반도체 수출통제법안에 서명할 것\"…미중 갈등 재점화 JTBC",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 12:21",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43VFFMb2NmazZNQ05ETElCNTg4T3UwSDVJWU83MTJpdkZGR2pTek9qcjNzSDVIR3hxVXJNUTAwUGxwNkFRbEFBaFJyeVVITDVMcXc?oc=5"
   }
  ]
 }
