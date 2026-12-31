@@ -1,7 +1,27 @@
 {
- "updated": "2027-01-01 07:00",
+ "updated": "2027-01-01 07:15",
  "count": 4000,
  "items": [
+  {
+   "id": "054b29d2bf74",
+   "cat": "경제",
+   "tags": [],
+   "title": "'삼전닉스'는 62조원 뿌린다는데…우리 회사도 보너스 주나요? [이광식의 칩코노미]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 07:00",
+   "url": "https://www.hankyung.com/article/202612314112i"
+  },
+  {
+   "id": "483fc0741162",
+   "cat": "경제",
+   "tags": [],
+   "title": "'다이렉트결혼준비' 이 정도일 줄은…몸값 3800억 대박 났다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 07:00",
+   "url": "https://www.hankyung.com/article/2026123139811"
+  },
   {
    "id": "b460b0758e8e",
    "cat": "일반",
@@ -43115,28 +43135,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 10:43",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxcU04UmFuN0FFVjRHNlVCYjFCYUxvUjFBY1FOejJYNXd3RnU1dUZPalhxZ2lxSml0N1ZaTDJpdHRVQXZkUHJOdG9KUjBXY1otNEp2TUhjc3VwUGNzaXItUUNQOVFqR0VncUFleFduZXYxdU9YM2hfUjBUN1Y?oc=5"
-  },
-  {
-   "id": "914918b04abd",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\" - 이데일리TV",
-   "desc": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\" 이데일리TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 10:43",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzbkl3NzZLRnUwY1NGNXdrVHNHUFZiSDY4RURmek96NEV6b2VMcEZidGlrdW9kN1ZhbEllNWNQaWxXZUJNUkExdmRQZFNMMm1rQUZNU1JiRG53SEhvUGxJazRKQmV4SHlrYXQwUXFtUzhCMzVvT1U0QUx3?oc=5"
-  },
-  {
-   "id": "4f294685b913",
-   "cat": "IT",
-   "tags": [],
-   "title": "만지면 응답하는 스마트반지 나왔다…\"화면 없이 조작\"",
-   "desc": "[지디넷코리아]화면을 보지 않고도 손가락 감각만으로 디지털 기기를 조작할 수 있는 스마트 반지가 등장했다.미국 시카고대 연구진이 만져서 명령을 내리면 전기 자극으로 답해주는 스마트 반지 ‘링아이오(RingIO)’를…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-26 10:36",
-   "url": "https://zdnet.co.kr/view/?no=20261225164053"
   }
  ]
 }
