@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-31 22:30",
+ "updated": "2026-12-31 23:00",
  "count": 4000,
  "items": [
+  {
+   "id": "c02dab9a26d4",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[속보] 트럼프 구리 15% 기습 관세…시세·광산주 폭등 - OBC 뉴스",
+   "desc": "[속보] 트럼프 구리 15% 기습 관세…시세·광산주 폭등 OBC 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 22:52",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNC1zSlY2U1VjamxTWWhFMW1mVHFvZjRwcmdSTUtmT1hVUnpwQ0tIaDc4cGN5cFFPMkg2MXp6SnJUdGdPVkYwX2RjQUVFbU5mZGJGOURiSml3dGliM0E1WlBUOWp1cnpySkE?oc=5"
+  },
+  {
+   "id": "f01d418b0c4e",
+   "cat": "일반",
+   "tags": [],
+   "title": "“내 딸 머리 쓰다듬어서”…70대 노인 바닥에 내동댕이친 40대 싱가포르 아빠",
+   "desc": "싱가포르에서 자신의 딸 머리를 쓰다듬은 70대 노인을 바닥에 넘어뜨린 40대 남성이 형사재판에 넘겨졌다. 피해 노인은 허리 골절상을 입었다. 사건이 알려지자 현지에서는 남성의 대응이 과도했는지를 두고 논쟁이 벌어졌다…",
+   "src": "전자신문",
+   "date": "2026-12-31 22:30",
+   "url": "https://www.etnews.com/20261231000161"
+  },
   {
    "id": "fc983d598086",
    "cat": "연예",
@@ -115,6 +138,26 @@
    "url": "https://www.hankyung.com/article/202612314365H"
   },
   {
+   "id": "52b8593b55cf",
+   "cat": "국제",
+   "tags": [],
+   "title": "홍콩 지하철역 3시간 폐쇄한 이유…'폭발물 의심' 日 유학생 체포",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 22:06",
+   "url": "https://www.hankyung.com/article/2026123143307"
+  },
+  {
+   "id": "85315ac8a5d9",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"올해는 나쁜 해였어요\"…새해 소망 물었더니 '깜짝'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 21:46",
+   "url": "https://www.hankyung.com/article/2026123143507"
+  },
+  {
    "id": "3ee5b78d1a7e",
    "cat": "업무",
    "tags": [
@@ -162,7 +205,7 @@
    "id": "e6b03daa0ac5",
    "cat": "경제",
    "tags": [],
-   "title": "연봉 1억인 직원들 성과급 얼마길래…삼성SDS 노조 '부글'",
+   "title": "연봉 1억 직원 성과급 얼마길래…삼성SDS 노조 '부글'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-31 21:06",
@@ -172,7 +215,7 @@
    "id": "07392cd57c2d",
    "cat": "경제",
    "tags": [],
-   "title": "회식 대신 집에서 한잔하더니…편의점 맥주 냉장고의 반전",
+   "title": "회식 대신 집에서 한잔하더니…한국인들 푹 빠진 '이 맥주'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-31 21:00",
@@ -256,7 +299,7 @@
    "id": "7280e008a878",
    "cat": "증권",
    "tags": [],
-   "title": "\"7천피 회복 가능…저평가 된 빅테크 담아볼만\"",
+   "title": "다시 '7천피' 간다는데…투자 고수들의 전망은 달랐다",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-31 20:31",
@@ -301,6 +344,19 @@
    "src": "한국경제 국제",
    "date": "2026-12-31 20:17",
    "url": "https://www.hankyung.com/article/2026123143007"
+  },
+  {
+   "id": "def3a5be3ba5",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[美특징주]트럼프, 정제 구리에 15% 관세 부과…개장전 구리株 급등 - 이데일리",
+   "desc": "[美특징주]트럼프, 정제 구리에 15% 관세 부과…개장전 구리株 급등 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 20:12",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONmFuM25yWjQ3Z3dPX3RWbFIyakdDUVhLZXItcVVfU3FzZVQ3TmVrODZ2U1VjMlo0X2U0dEJtVkdtbjhNd1pWTVI4YTM2a2JFQlM5aGp5ZE1qUTBVRjZFWlZJVjhIN09JNVJQRks1Nm5NRzh4Ni1lSmlBQjk1VmYwLQ?oc=5"
   },
   {
    "id": "0ffef025c38c",
@@ -356,7 +412,7 @@
    "id": "4d93e5811b45",
    "cat": "국제",
    "tags": [],
-   "title": "\"90세 여성에게 요금 1500배\"…우버 탔다가 3300만원 결제",
+   "title": "우버 탔다가 3300만원 결제…90세 여성 노린 운전기사 수법",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-31 19:55",
@@ -709,7 +765,7 @@
    "id": "a67343dc81fb",
    "cat": "국제",
    "tags": [],
-   "title": "맥주 한 잔 마셨는데 884만원이라니…日여행 갔다가 '날벼락'",
+   "title": "맥주 한 잔 마셨을 뿐인데 '884만원'…도쿄서 벌어진 악몽",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2026-12-31 17:53",
@@ -1868,7 +1924,7 @@
    "id": "d6144479a3bd",
    "cat": "경제",
    "tags": [],
-   "title": "삼양 회장이 아들과 불닭 먹었더니…전 세계서 반응 터졌다",
+   "title": "삼양 회장, 아들과 불닭면 먹었더니…전세계서 반응 터졌다",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-31 16:27",
@@ -43080,64 +43136,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 04:57",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTdlJmSHR4MjNIWjZFckZiZG03dUo3RnAzU0dpSGxfblhsd1JZTmdPZWpyaHFJMUVOc3NubzNhODlnS2VlNWI4QmdFMDNXM0ZqSFNuNzJ0eHc5R1o2eUNSa0RB?oc=5"
-  },
-  {
-   "id": "e8912a63d21a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위협 - VOA 한국어 홈페이지",
-   "desc": "트럼프 “‘대중 반도체 수출통제법’ 서명할 것” … 중국은 '보복' 위협 VOA 한국어 홈페이지",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 04:07",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4UVVmUWRScFY3LTNMX29pc3pWU0RhWnByZU0zbkoxMzNiVWVpY0JubDNGVTFsX3FSMlhidElzR3pTeDViaHJyNUdOb2M3ejlIZzBjYzlsMk0xYmtZNVc3dkg2dXRhc2dm0gFrQVVfeXFMT0huOXhZUWFsdjJ5WlNRVkFpbDBoY2JIRy1OcF84Y3pKQlREY1R5VTYxSENCclBIb3ZCVEpKYlhjMHFZZldHSUFZdFV2aDdnYXhUTE5obzNLamtaQ1FZZWxHeTFIY0JjUkpXbVU?oc=5"
-  },
-  {
-   "id": "49a9ab877960",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 법원, PS5 관세 환급 소송 기각 - 게임와이",
-   "desc": "美 법원, PS5 관세 환급 소송 기각 게임와이",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 02:09",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiYmJiOThqVnBRM2FlbHkzT21uVnV0QUw3M2RmQUJEOG5XakpfS3VSaEVCMWZzUXlSYnh3VXM0R1FzRW5yVHdsU0RPUFd5N0x0b24xXzlqUWxYYUVVZlNqX3hzOGVTcEnSAWtBVV95cUxNaVlFdHg5NnU0ZHR5LTQ2a0dTUTk5WTk2RWhoUGdUTldqa29EN0xlMmR3Z1dBbEpCNWYtYkprZG1CTHdNYTVHUzRjaTBhclMzMHAxal9YUkxfOVYteDRldFlHTTVtUUdoSmsxcw?oc=5"
-  },
-  {
-   "id": "286ad90e956d",
-   "cat": "업무",
-   "tags": [],
-   "title": "네이버클라우드 해킹…민간·금융·공공 전체 고객 임시 인증키 무효화",
-   "desc": "네이버클라우드의 공공기관용 클라우드 서비스가 해킹돼 일부 고객사 관리자의 개인정보가 유출됐다. 네이버클라우드는 민간·금융·공공 클라우드 전체 고객을 대상으로 긴급 보안 조치를 시행했다.25일 네이버클라우드에 따르면…",
-   "src": "디일렉",
-   "date": "2026-12-26 01:39",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67409"
-  },
-  {
-   "id": "7415108edae7",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 AI 반도체 수출 규제법 서명 임박… 중국 \"단호한 대응 조치\" 경고 - CEO Economy",
-   "desc": "트럼프 AI 반도체 수출 규제법 서명 임박… 중국 \"단호한 대응 조치\" 경고 CEO Economy",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 01:06",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZGJFZTdEZDAweTFqd0Z6eGVmbGJTTUh1ZVFnU3dRbXA3cjg0ZVczenJhMWFCV0RkRk4zQS13cVc2b1VaMTlnUzVqb3VSNzZmWi1UTWhraXlwcFNWbUJYOVpYWHV5eGJpU0IzRTZaVWZjSGRhR3dReWhrakpMb0lhZlJSU1ZIcUh2eVJhdDhFeEZiNDVkY29HempqaVJTUkVjVHAtekJxcFBxSXhr?oc=5"
-  },
-  {
-   "id": "52086dd6195b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中, 美 반도체 수출통제법 반발… “단호히 반격” 경고 - 천지일보",
-   "desc": "中, 美 반도체 수출통제법 반발… “단호히 반격” 경고 천지일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 01:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQMVhJV1JibUVhaFRXUll5WFRuTlVKYll0Ynl4VXZuR0ExeDZkaERKUXpKYkxibk9vc1pfWDZaWUxzclpRWlVxcGVSNUdic0wycTliSU1kZGlRVlNVaF9xZXJubTN4Vzc0dkE?oc=5"
   }
  ]
 }
