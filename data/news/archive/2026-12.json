@@ -1,7 +1,83 @@
 {
  "month": "2026-12",
- "count": 20733,
+ "count": 20752,
  "items": [
+  {
+   "id": "92b81d90a120",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)티와이홀딩스 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 18:01",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800801"
+  },
+  {
+   "id": "f063fc5a9443",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)태영건설 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 17:58",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800793"
+  },
+  {
+   "id": "a67343dc81fb",
+   "cat": "국제",
+   "tags": [],
+   "title": "日 여행 갔다가 맥주 한 잔 마셨는데…카드에 찍힌 '884만원'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 17:53",
+   "url": "https://www.hankyung.com/article/2026123141117"
+  },
+  {
+   "id": "806c9b9f78dc",
+   "cat": "IT",
+   "tags": [],
+   "title": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
+   "desc": "[지디넷코리아]과학기술정보통신부는 인공지능(AI) 연구개발을 지원하기 위해 새해 1월31일까지 첨단 GPU 3072장 규모의 산학연 과제를 공모한다고 밝혔다.정부는 새해 산학연에 첨단 GPU 1만장을 배분할 계획이다…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 17:51",
+   "url": "https://zdnet.co.kr/view/?no=20261231175124"
+  },
+  {
+   "id": "7d827a69628b",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 반도체 수출통제법, 1월 1일인가 2일인가…엇갈린 발효 시점 보도 - 아주경제",
+   "desc": "美 반도체 수출통제법, 1월 1일인가 2일인가…엇갈린 발효 시점 보도 아주경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 17:49",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ydVdCUTlPODNBU3VPbHh1d2NPTklqbXNTU1lDLVRneHVpYVp0cVN3ZG5zXzh3Wm1ST1MxZzF2eWk3bDIzTW52VjVPQzJlQ2Etal9tVkNHRzRNUQ?oc=5"
+  },
+  {
+   "id": "292f302f9c4e",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"이길여 총장이 靑에 항의\" 가짜뉴스…경찰, 계정 10여개 특정",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 17:43",
+   "url": "https://www.hankyung.com/article/2026123141107"
+  },
+  {
+   "id": "70830eaef4a1",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"화폐 발행 거부해 한은 보복 이전\"…경찰, 유튜버 내사",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 17:37",
+   "url": "https://www.hankyung.com/article/202612314137i"
+  },
   {
    "id": "531f6a08fb65",
    "cat": "국제",
@@ -11,6 +87,26 @@
    "src": "한국경제 국제",
    "date": "2026-12-31 17:33",
    "url": "https://www.hankyung.com/article/202612314132i"
+  },
+  {
+   "id": "d51dbc02f9bb",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 특검, '서강대교 회군' 조성현 대령에 징역 7년 구형",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 17:32",
+   "url": "https://www.hankyung.com/article/2026123141407"
+  },
+  {
+   "id": "a3fdf9a2da2e",
+   "cat": "사회",
+   "tags": [],
+   "title": "누구는 월 302만원, 누구는 158만원…같은 청년인데 왜?",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 17:28",
+   "url": "https://www.hankyung.com/article/2026123140791"
   },
   {
    "id": "cac67e9c6f69",
@@ -51,6 +147,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 17:22",
    "url": "https://zdnet.co.kr/view/?no=20261231164533"
+  },
+  {
+   "id": "02abdf0b4c71",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"잘 쓴 자소서 이제 못 믿는다\"…달라지는 SKY 입시 풍경",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 17:21",
+   "url": "https://www.hankyung.com/article/2026123140401"
   },
   {
    "id": "e6f11dab43ee",
@@ -107,6 +213,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-31 17:11",
    "url": "https://www.hankyung.com/article/2026123140751"
+  },
+  {
+   "id": "6d8d67790912",
+   "cat": "사회",
+   "tags": [],
+   "title": "화장실 손씻기 100명 중 6명만 제대로 비누 썼다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 17:07",
+   "url": "https://www.hankyung.com/article/2026123141077"
   },
   {
    "id": "32962a880eeb",
@@ -245,6 +361,16 @@
    "url": "https://www.hankyung.com/article/2026123139731"
   },
   {
+   "id": "bb0062180018",
+   "cat": "사회",
+   "tags": [],
+   "title": "부산 북항에 '5만석 돔구장'…사계절 내내 'K컬처 심장'이 뛴다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:57",
+   "url": "https://www.hankyung.com/article/2026123140321"
+  },
+  {
    "id": "b8aa93be1c3d",
    "cat": "공시",
    "tags": [
@@ -255,6 +381,26 @@
    "src": "DART 공시",
    "date": "2026-12-31 16:56",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800744"
+  },
+  {
+   "id": "7cf39e544f70",
+   "cat": "사회",
+   "tags": [],
+   "title": "돔구장 탈락에…수원·아산 \"아쉽다\" 대구 \"TK 홀대\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:56",
+   "url": "https://www.hankyung.com/article/2026123140331"
+  },
+  {
+   "id": "f5f20dc2aff3",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 행복의 '양' 가득 채우는 새해 되세요",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:56",
+   "url": "https://www.hankyung.com/article/2026123140371"
   },
   {
    "id": "422154c8d734",
@@ -301,6 +447,16 @@
    "url": "https://www.hankyung.com/article/2026123140351"
   },
   {
+   "id": "e41142ff523a",
+   "cat": "사회",
+   "tags": [],
+   "title": "'조희대 탄핵 규탄' 대학생들 \"1월 8일 2차 총궐기\" 예고",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:55",
+   "url": "https://www.hankyung.com/article/2026123140341"
+  },
+  {
    "id": "9322bb730d94",
    "cat": "경제",
    "tags": [],
@@ -329,6 +485,26 @@
    "src": "한국경제 경제",
    "date": "2026-12-31 16:52",
    "url": "https://www.hankyung.com/article/2026123140201"
+  },
+  {
+   "id": "6a316aa8ea06",
+   "cat": "사회",
+   "tags": [],
+   "title": "연세대 편입시험 챗GPT에 풀게 했다가…20대 男 경찰 수사",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:52",
+   "url": "https://www.hankyung.com/article/2026123138637"
+  },
+  {
+   "id": "93f03eeeed7a",
+   "cat": "사회",
+   "tags": [],
+   "title": "아이 낳으면 최대 2000만원",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:52",
+   "url": "https://www.hankyung.com/article/2026123140191"
   },
   {
    "id": "5f32e2d0ff8a",
@@ -371,6 +547,16 @@
    "url": "https://www.hankyung.com/article/2026123140151"
   },
   {
+   "id": "e6d8cf468b04",
+   "cat": "사회",
+   "tags": [],
+   "title": "[부고] 윤홍로 前 문화재위원 별세",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:50",
+   "url": "https://www.hankyung.com/article/2026123140301"
+  },
+  {
    "id": "8033c840b154",
    "cat": "국제",
    "tags": [],
@@ -379,6 +565,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-31 16:49",
    "url": "https://www.hankyung.com/article/2026123140141"
+  },
+  {
+   "id": "d667ecc0a99a",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 한경미디어그룹 ; 외교부 ; 국방부 등",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:49",
+   "url": "https://www.hankyung.com/article/2026123140261"
   },
   {
    "id": "231adf8e6fdb",
