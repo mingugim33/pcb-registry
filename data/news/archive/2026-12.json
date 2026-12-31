@@ -1,7 +1,137 @@
 {
  "month": "2026-12",
- "count": 20385,
+ "count": 20415,
  "items": [
+  {
+   "id": "b5e290092973",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)힘스 - [기재정정]주요사항보고서(유형자산양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 12:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000227"
+  },
+  {
+   "id": "1946258c1719",
+   "cat": "IT",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "정부, 외국인 투자자 위한 한국 데이터센터 가이드북 발간",
+   "desc": "[지디넷코리아]과학기술정보통신부와 산업통상부는 대한무역투자진흥공사(KOTRA), 한국데이터센터연합회(KDCC)와 함께 ‘2026 한국 데이터센터 투자 가이드북’을 발간했다고 31일 밝혔다.가이드북은 국내 데이터센터…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:19",
+   "url": "https://zdnet.co.kr/view/?no=20261231121942"
+  },
+  {
+   "id": "7ccd2bb114ef",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI에 새해 일출 시각 묻고 KTX 예매하는 어르신들",
+   "desc": "[지디넷코리아]과학기술정보통신부는 31일 서울 강북구 한국복지정보통신협의회에서 어르신 20여명을 대상으로 ‘모두의 AI’ 활용 교육을 진행했다.지난 15일 출시된 모두의 AI는 국산 AI 모델을 기반으로 전화와 문자…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:15",
+   "url": "https://zdnet.co.kr/view/?no=20261231121510"
+  },
+  {
+   "id": "4b988ff62d24",
+   "cat": "IT",
+   "tags": [],
+   "title": "망고부스트, 국민성장펀드 외국계 첫 투자 대상 선정…200억원 간접투자",
+   "desc": "[지디넷코리아]망고부스트가 외국계 기업 최초로 국민성장펀드 투자 대상에 선정됐다. 국내에 자체 AI 데이터센터를 구축하고 기업용 AI 인프라 사업을 확대해 내년 매출 1천억원을 달성한다는 목표다.31일 망고부스트코리…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:13",
+   "url": "https://zdnet.co.kr/view/?no=20261231121320"
+  },
+  {
+   "id": "97f6bfe774cb",
+   "cat": "IT",
+   "tags": [],
+   "title": "美 캘리포니아, 16세 미만 SNS 맞춤 추천·자동재생 금지",
+   "desc": "[지디넷코리아]미국 캘리포니아주에서 새해 1월1일부터 16세 미만 청소년을 대상으로 한 SNS 개인 맞춤형 콘텐츠 추천과 동영상 자동재생이 금지된다. 구글과 메타, 틱톡이 법 시행을 막기 위해 제기한 가처분 신청이…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:12",
+   "url": "https://zdnet.co.kr/view/?no=20261231121231"
+  },
+  {
+   "id": "b45157ccf8ff",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)위드텍 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 12:12",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900254"
+  },
+  {
+   "id": "807d544237e0",
+   "cat": "IT",
+   "tags": [],
+   "title": "자인원 임직원, 재난지역 지도 제작부터 독거노인 도시락 배달까지",
+   "desc": "[지디넷코리아]인적자원관리(HR) 솔루션 기업 자인원이 임직원들이 연말을 맞아 재난지역 구호 활동을 돕기 위한 지도를 만들고 홀로 사는 어르신들에게 도시락을 전달했다.자인원은 지난 14일부터 19일까지 6일간 열린…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:11",
+   "url": "https://zdnet.co.kr/view/?no=20261231121113"
+  },
+  {
+   "id": "b9d4ce90989d",
+   "cat": "IT",
+   "tags": [],
+   "title": "김병주 불기소 논란 확산…정치권 해명 요구에 피해자 항고까지",
+   "desc": "[지디넷코리아]홈플러스 전자단기사채(전단채) 사기 의혹과 관련해 김병주 MBK파트너스 회장이 불기소 처분을 받자 정치권에서 공소청 판단에 대한 비판이 이어졌다. 전단채 피해자들도 불기소 결정에 불복해 항고했다.전은수…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:11",
+   "url": "https://zdnet.co.kr/view/?no=20261231121102"
+  },
+  {
+   "id": "5a8541c66a35",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'중국산 전기차 100% 추가 관세 철회 효과' 지리차, 캐나다 시장 본격 진출 - 다나와 자동차",
+   "desc": "'중국산 전기차 100% 추가 관세 철회 효과' 지리차, 캐나다 시장 본격 진출 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:11",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlNV9EOUh3S2s3c1laZDlqalpIdWk4LVlUblBoamxzdlhLbVE0OHp0VlUtTmw2OElIUjZDak5Yc0pjMEoxMVRMYmxfbU8?oc=5"
+  },
+  {
+   "id": "3b224a05ed78",
+   "cat": "IT",
+   "tags": [],
+   "title": "구글 인앱결제 수수료 인하에 게임사 반발…\"과거 피해부터 배상해야\"",
+   "desc": "[지디넷코리아]구글이 국내 인앱결제 수수료 정책을 개편하는 가운데 국내 게임업계에서 수수료 인하 폭이 제한적이라는 비판이 제기됐다. 결제 방식에 대한 선택권을 확대하더라도 기존 수수료 구조가 상당 부분 유지되는 만큼…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:05",
+   "url": "https://zdnet.co.kr/view/?no=20261231105132"
+  },
+  {
+   "id": "995f97bb254d",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)육일씨엔에쓰 - [기재정정]주요사항보고서(자기전환사채매도결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 12:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000216"
+  },
+  {
+   "id": "62257430d41b",
+   "cat": "IT",
+   "tags": [],
+   "title": "잘나가던 AI도 2주 만에 점유율 반토막…짧아진 AI 전성기",
+   "desc": "[지디넷코리아]인공지능(AI) 신모델 출시 경쟁이 치열해지면서 인기 모델이 불과 2주 만에 사용량 점유율 절반을 잃는 사례가 잇따르고 있다.글로벌 AI 모델 중개 플랫폼 오픈라우터가 이달 공개한 '2026년 AI 현…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:04",
+   "url": "https://zdnet.co.kr/view/?no=20261231115727"
+  },
   {
    "id": "fdd3ab38c2f5",
    "cat": "업무",
@@ -15,6 +145,46 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPS3JVbU9aSzhtdkdtcUxnZ1lvTE9oUkFMb05WR3hYc3NNLS05NWJIbkxBWWJkQzdEYzRVcXdEeEsxaUhFWDEzWkx0WTZMejZwOHpaSDdqYTVFbDIydDE3R2tOa2k5Q3pLQWc?oc=5"
   },
   {
+   "id": "bed98e21db91",
+   "cat": "IT",
+   "tags": [],
+   "title": "조현준 효성 회장 \"AI, 악착같이 질문하고 파고들어야\"",
+   "desc": "[지디넷코리아]조현준 효성그룹 회장이 임직원들에게 인공지능(AI) 잠재력을 최대한 끌어내기 위해 집요하게 질문하고 스스로 해법을 찾아내는 역량을 갖춰야 한다고 주문했다.조 회장은 31일 영상으로 발표한 2027년 신…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:03",
+   "url": "https://zdnet.co.kr/view/?no=20261231120355"
+  },
+  {
+   "id": "21d48bf57c66",
+   "cat": "업무",
+   "tags": [],
+   "title": "기아, 미국서 텔루라이드·쏘울 9만 2940대 리콜",
+   "desc": "[지디넷코리아]기아가 디지털 계기판 소프트웨어(SW) 결함으로 미국에서 판매한 텔루라이드와 쏘울 등 9만 2940대를 리콜한다.30일(현지시간) 로이터통신에 따르면 미국 도로교통안전국(NHTSA)은 기아가 차량 속도…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:01",
+   "url": "https://zdnet.co.kr/view/?no=20261231114026"
+  },
+  {
+   "id": "747c452ed790",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"새해엔 이런 인재가 뽑힌다\"...AI 활용 능력 갖춘 실전형 인재 주목",
+   "desc": "[지디넷코리아]새해 채용시장에서는 AI를 실제 업무에 활용할 수 있는 실전형 인재가 주목받을 전망이다. 잡코리아·사람인 등 HR 기업 조사에 따르면, AI 개발 역량을 갖춘 전문가뿐 아니라 콘텐츠 제작과 기획, 사업…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:00",
+   "url": "https://zdnet.co.kr/view/?no=20261230130226"
+  },
+  {
+   "id": "f9cd3dbd12bd",
+   "cat": "사회",
+   "tags": [],
+   "title": "“무사고라더니 이상하게 뒷문 색깔이 다르네”…중고차 샀다가 '깜짝'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 12:00",
+   "url": "https://www.hankyung.com/article/202612312946i"
+  },
+  {
    "id": "909e4b655a7a",
    "cat": "IT",
    "tags": [],
@@ -23,6 +193,30 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 11:59",
    "url": "https://zdnet.co.kr/view/?no=20261231115958"
+  },
+  {
+   "id": "c39d5291f93c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)티로보틱스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 11:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900234"
+  },
+  {
+   "id": "409176eaa9dd",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)예스24 - [기재정정]신규시설투자등(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 11:55",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900233"
   },
   {
    "id": "c2f143b013e3",
@@ -43,6 +237,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 11:52",
    "url": "https://zdnet.co.kr/view/?no=20261231114024"
+  },
+  {
+   "id": "f89674948bbf",
+   "cat": "국제",
+   "tags": [],
+   "title": "철근공·식당 종업원이 美의회로…민주당 '블루칼라 돌풍'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 11:52",
+   "url": "https://www.hankyung.com/article/202612313208i"
   },
   {
    "id": "1796eae3aa87",
@@ -75,6 +279,16 @@
    "url": "https://zdnet.co.kr/view/?no=20261231114113"
   },
   {
+   "id": "ca345317a77c",
+   "cat": "사회",
+   "tags": [],
+   "title": "한국소비자원 신임 원장에 윤영미 소비자와함께 상임대표",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 11:42",
+   "url": "https://www.hankyung.com/article/202612313317i"
+  },
+  {
    "id": "4a47e5d88441",
    "cat": "업무",
    "tags": [
@@ -85,6 +299,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 11:41",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOHpCbTVqZGdPV2tDQmUtRlZkRS02M2pCXzhwVlVCZ2M2YjVPU1ZfRG1rMWNFSWsyN0ZhVWJaQ3dDTHhFN0Y0cDlZVVpqNUdPUy1JZjNGbXM1V1FfZnRMeUp5Z1otWVlsRFIyWkpIZVptcUpEQ3lRMkZnQThqWkpscnpKTDh0NF8tRnF0a0F3TUpXdnczUHUtRjNsTnAtVm5DdHlCcDI4QVEyVm1IdzZ3bzk5NXZubWVZdDhoemV3a3JyMmU1dXlCMXFqZ2RYVTIxVFdBZTMwQkxJZW4tb1BlQi1sd29aWGpxVnp5M0R0MUZOQVJQbW5NRVFXTktQWUVFQkxKWk8zVngyMjVmb0lVQ1V2eHQwTVo2WjhwSDM1NEl1T2hlSzdlVUptd0kySmRkVHN1Wg?oc=5"
+  },
+  {
+   "id": "f104aefbad0b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)제일바이오 - 주요사항보고서(감자결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 11:38",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000193"
   },
   {
    "id": "30e71a3a5805",
@@ -121,6 +347,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000184"
   },
   {
+   "id": "bc2a2452f719",
+   "cat": "경제",
+   "tags": [],
+   "title": "한국서 인기 없는 줄 알았는데…4000만원대 차의 '반격'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 11:27",
+   "url": "https://www.hankyung.com/article/202612313187g"
+  },
+  {
    "id": "5bd11b055610",
    "cat": "IT",
    "tags": [],
@@ -129,6 +365,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 11:26",
    "url": "https://zdnet.co.kr/view/?no=20261231102044"
+  },
+  {
+   "id": "0d3dcfe89b06",
+   "cat": "경제",
+   "tags": [],
+   "title": "회장님 앞에서 불닭 먹고 승진 요청…외국인들 열광한 이유",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 11:26",
+   "url": "https://www.hankyung.com/article/202612313272g"
   },
   {
    "id": "abacce8a0765",
@@ -149,6 +395,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 11:22",
    "url": "https://zdnet.co.kr/view/?no=20261231101118"
+  },
+  {
+   "id": "e8fde51140e7",
+   "cat": "경제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "개미들 88조 쓸어담을 때…외국인 232조 '역대급 매도' [분석+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 11:21",
+   "url": "https://www.hankyung.com/article/2026123125276"
   },
   {
    "id": "cdc603afee19",
@@ -317,6 +575,16 @@
    "url": "https://www.etnews.com/20261230000414"
   },
   {
+   "id": "fc9c36a44009",
+   "cat": "경제",
+   "tags": [],
+   "title": "50억 쓸어담고 사라졌다…160만개 팔린 '의문의 핫템' 뭐길래 [2026 트렌드워치③]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 11:00",
+   "url": "https://www.hankyung.com/article/202612299529i"
+  },
+  {
    "id": "7c41cfc07cac",
    "cat": "IT",
    "tags": [],
@@ -337,6 +605,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 10:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900126"
+  },
+  {
+   "id": "513b907b12b6",
+   "cat": "업무",
+   "tags": [],
+   "title": "간첩에 위장기업·밀수까지…대만 반도체 기술 노리는 中",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 10:57",
+   "url": "https://www.hankyung.com/article/202612312849i"
   },
   {
    "id": "3f79d9f2d2ec",
@@ -363,6 +641,16 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mbDF3dG5fWWg3RnAzRXliV3J6MmJqNXpGXzg2Y2dpWHJoVVNwdElNTWx6UGs0MXlGUFRVb2MtMGRLbEtSaEplRUczczVnVHRiUk1nMU92UGUyMU13bHhjRA?oc=5"
   },
   {
+   "id": "cb69713f43c7",
+   "cat": "경제",
+   "tags": [],
+   "title": "김철주 생보협회장 “장수 위험 보장할 새 연금상품 도입 추진”",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 10:52",
+   "url": "https://www.hankyung.com/article/202612313122i"
+  },
+  {
    "id": "d1b6ae3ae9e1",
    "cat": "국제",
    "tags": [],
@@ -371,6 +659,16 @@
    "src": "한국경제 국제",
    "date": "2026-12-31 10:51",
    "url": "https://www.hankyung.com/article/202612313014i"
+  },
+  {
+   "id": "8ba8da371236",
+   "cat": "경제",
+   "tags": [],
+   "title": "박종복 은행연합회장 \"중동부 유럽·아세안 새 시장 개척해야\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 10:50",
+   "url": "https://www.hankyung.com/article/202612313143i"
   },
   {
    "id": "ad87c538dcfc",
@@ -393,6 +691,26 @@
    "src": "DART 공시",
    "date": "2026-12-31 10:46",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800102"
+  },
+  {
+   "id": "11e3e302d7c0",
+   "cat": "경제",
+   "tags": [],
+   "title": "이동철 여신협회장 \"AI 에이전트 결제 공동기준 마련할 것\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 10:46",
+   "url": "https://www.hankyung.com/article/202612313028i"
+  },
+  {
+   "id": "df47896da381",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"이제 '아아' 안 마셔요\"…2030 돌변하더니 대박 난 음료 [트렌드+]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 10:46",
+   "url": "https://www.hankyung.com/article/202612312526g"
   },
   {
    "id": "92186acebf94",
