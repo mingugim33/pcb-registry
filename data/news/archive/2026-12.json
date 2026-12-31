@@ -1,7 +1,29 @@
 {
  "month": "2026-12",
- "count": 20781,
+ "count": 20789,
  "items": [
+  {
+   "id": "9d7e26ef11eb",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 19:07",
+   "url": "https://www.hankyung.com/article/202612314221i"
+  },
+  {
+   "id": "fbdfb01940b0",
+   "cat": "사회",
+   "tags": [],
+   "title": "경찰청, 경무관 38명 승진 내정…40%는 수사 전문가",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 18:56",
+   "url": "https://www.hankyung.com/article/202612314173i"
+  },
   {
    "id": "51b5ee30f501",
    "cat": "공시",
@@ -13,6 +35,36 @@
    "src": "DART 공시",
    "date": "2026-12-31 18:55",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800805"
+  },
+  {
+   "id": "4cf267d78df8",
+   "cat": "경제",
+   "tags": [],
+   "title": "주유소 휘발유 가격, L당 20원 떨어지나",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 18:50",
+   "url": "https://www.hankyung.com/article/2026123142161"
+  },
+  {
+   "id": "c4243c3957bd",
+   "cat": "경제",
+   "tags": [],
+   "title": "석유 최고가격제 10개월만에 해제",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 18:48",
+   "url": "https://www.hankyung.com/article/2026123142151"
+  },
+  {
+   "id": "358af24dd947",
+   "cat": "일반",
+   "tags": [],
+   "title": "'옷 입고' 남녀 같이, 수영장은 되고 냉탕은 안돼?…젊은층 핫플 '혼성 사우나', 결국 영업중단",
+   "desc": "퇴근 후 술자리 대신 사우나를 찾고, 주말에는 친구들과 운동을 마친 뒤 냉탕과 온탕을 오가는 문화가 젊은 세대를 중심으로 확산하고 있다. 중장년층의 전유물로 여겨졌던 목욕·사우나 문화가 새로운 여가 트렌드로 자리 잡…",
+   "src": "전자신문",
+   "date": "2026-12-31 18:40",
+   "url": "https://www.etnews.com/20261231000145"
   },
   {
    "id": "8d13d02fe526",
@@ -37,6 +89,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 18:24",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTlYTzlfZ096SUZlQkJRY0t2Mk1UYVRiTVQzZDBCSHMyTFRHMGl6TW5JSHV3dGJSTmhmQTNHWGlpc0Vrd3QwZFN2S3E4TDBuOWc4bW9uYm9LZDRLV2FIb0VTRVNWMnNUWk9tX3pJLVdldXdPZ0JpNE82SVlUUFNpb3JtXzlPeXl3UnlTYl8yOVUwVWFYaVliVktHenhOWGJLZXg0eDA1ZTN3dkg0YkVr?oc=5"
+  },
+  {
+   "id": "34351a7c99aa",
+   "cat": "사회",
+   "tags": [],
+   "title": "40대 男, 10대 전 연인 살해한 이유가…'새 남친이랑 비교해서'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 18:14",
+   "url": "https://www.hankyung.com/article/2026123141827"
+  },
+  {
+   "id": "9c63e9636051",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"연봉 4000만원 못 받아도 괜찮아\"…구직자들 속내 알고 보니",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 18:13",
+   "url": "https://www.hankyung.com/article/2026123141837"
   },
   {
    "id": "e729c54f07e7",
@@ -91,6 +163,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 18:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900802"
+  },
+  {
+   "id": "c18057d14ea4",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"중국인과 연애하지마\"…美 외교관 여자친구 정체에 발칵",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 18:04",
+   "url": "https://www.hankyung.com/article/2026123139457"
   },
   {
    "id": "92b81d90a120",
