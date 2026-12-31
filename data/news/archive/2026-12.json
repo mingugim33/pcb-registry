@@ -1,7 +1,19 @@
 {
  "month": "2026-12",
- "count": 20369,
+ "count": 20373,
  "items": [
+  {
+   "id": "987c30e6da23",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)NH농우바이오 - [기재정정]주요사항보고서(영업양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 11:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000184"
+  },
   {
    "id": "5bd11b055610",
    "cat": "IT",
@@ -121,6 +133,18 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800155"
   },
   {
+   "id": "93a4b77e2038",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "“머스크의 AI '그록', 1년 넘게 '클로드'에 배웠다”… 스페이스X 주가 '출렁'",
+   "desc": "일론 머스크가 이끄는 스페이스X의 엔지니어들이 경쟁사 앤트로픽의 인공지능(AI) 챗봇 '클로드'를 몰래 활용해 자체 AI 챗봇 '그록'을 학습시킨 사실이 알려지면서 주가가 하락했다. 30일(현지시간) 뉴욕증시에서 스…",
+   "src": "전자신문",
+   "date": "2026-12-31 11:10",
+   "url": "https://www.etnews.com/20261231000061"
+  },
+  {
    "id": "6dafc2425c8c",
    "cat": "IT",
    "tags": [],
@@ -153,6 +177,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 11:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900118"
+  },
+  {
+   "id": "7f323b796d43",
+   "cat": "일반",
+   "tags": [],
+   "title": "국힘, 올해 마지막 최고위도 장외서 대여 공세…“조희대 탄핵 배후는 李대통령”",
+   "desc": "국민의힘이 31일 청와대 앞에서 올해 마지막 최고위원회의를 열고 조희대 대법원장 탄핵소추와 관련해 이재명 대통령의 입장 표명을 촉구했다. 특히 탄핵 반대 집회에 참여한 청소년에 대한 교육 당국의 사찰 의혹을 제기하며…",
+   "src": "전자신문",
+   "date": "2026-12-31 11:07",
+   "url": "https://www.etnews.com/20261231000066"
   },
   {
    "id": "9d8c083e4a36",
@@ -16569,6 +16603,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-29 14:33",
    "url": "https://www.hankyung.com/article/202612298496i"
+  },
+  {
+   "id": "d1438fbcb8ba",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국은 캐나다산 자동차 및 자동차 부품에 대한 수입 관세를 두 배로 인상할 수 있습니다. - Vietnam.vn",
+   "desc": "미국은 캐나다산 자동차 및 자동차 부품에 대한 수입 관세를 두 배로 인상할 수 있습니다. Vietnam.vn",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 14:31",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHpIY09XVFJUbFJUdllVZ3dKaDVpdE4zODNRRS1mRUdkSV9EOHpveFVZZWN4emNlZW1jTVFQNE8tMkZ0Y0pqdEM0cnJreUMwN0pqRlU3am9uRzN1NkpuaE9Qc3VYalRJVUJiSW1jY05YZkRSdmZvRlN0N2lLNUxSYVRBbnNYbV9BZXRzUGJIV2RsYjdB?oc=5"
   },
   {
    "id": "67001b94f46b",
