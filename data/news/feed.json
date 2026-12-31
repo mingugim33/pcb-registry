@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31 14:15",
+ "updated": "2026-12-31 14:30",
  "count": 4000,
  "items": [
+  {
+   "id": "5fe4cdab7910",
+   "cat": "IT",
+   "tags": [],
+   "title": "통신 넘어 AI로…SKT의 한 해 발자취",
+   "desc": "[지디넷코리아]SK텔레콤이 올해 보안 체계를 강화하고 고객 접점을 넓히는 등 신뢰 회복을 위한 노력을 이어가는 한편, 인공지능(AI) 사업을 구체화했다. SK텔레콤은 지난 29일 뉴스룸을 통해 올해 주요 경영 활동을…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:29",
+   "url": "https://zdnet.co.kr/view/?no=20261231123136"
+  },
   {
    "id": "916d4757c32d",
    "cat": "공시",
@@ -122,6 +132,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:04",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000323"
+  },
+  {
+   "id": "a7dc29ff2336",
+   "cat": "IT",
+   "tags": [],
+   "title": "[인사]한국원자력통제기술원",
+   "desc": "[지디넷코리아]<실장급>▲ 핵비확산센터 안전조치실장 이승민▲경영기획부 기획예산실장 임호진",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:04",
+   "url": "https://zdnet.co.kr/view/?no=20261231140448"
   },
   {
    "id": "88f0616a65da",
@@ -43064,30 +43084,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-25 07:45",
    "url": "https://zdnet.co.kr/view/?no=20261225072141"
-  },
-  {
-   "id": "e92569c11dde",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[글로벌 핫이슈] 트럼프, 대중국 반도체수출통제법 서명 선회-미중간 갈등 재격화 우려 - 포커스온경제",
-   "desc": "[글로벌 핫이슈] 트럼프, 대중국 반도체수출통제법 서명 선회-미중간 갈등 재격화 우려 포커스온경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 07:45",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1MEItdHdwNVpfYk82U0hxaHlKV2xwYjg1RlVIVF83c1kzekRoMUktd1MzcDVZUXQ2cjBVd3RJZ1NQNEpOTi1KUy1TRnRDeE96R3ZyeVZoeUFxaEJkcnJB?oc=5"
-  },
-  {
-   "id": "06a53d1f82c5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[글로벌 핫이슈] 트럼프, 대중국 반도체수출통제법 서명 선회-미중간 갈등 재격화 우려 - 포커스온경제",
-   "desc": "[글로벌 핫이슈] 트럼프, 대중국 반도체수출통제법 서명 선회-미중간 갈등 재격화 우려 포커스온경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 07:45",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sSmpEX0lLUzFjN0ljc1RidU04dDgxWHJYOWRCVUVqNmEwWlNWakllZWtVUF9IdkNSTEVmbWRLVTkzV0U3M1FrYjV0UkduVDZ1M3lhblc5SGU5SUtvVTVaMg?oc=5"
   }
  ]
 }
