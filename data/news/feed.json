@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-31 10:01",
+ "updated": "2026-12-31 10:15",
  "count": 4000,
  "items": [
+  {
+   "id": "e0125e02c703",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)프레스티지바이오로직스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 10:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900066"
+  },
   {
    "id": "3bedd1aca822",
    "cat": "IT",
@@ -13,6 +25,26 @@
    "url": "https://zdnet.co.kr/view/?no=20261230232405"
   },
   {
+   "id": "91e6b249df88",
+   "cat": "업무",
+   "tags": [],
+   "title": "Samsung, MSI, Asus, Gigabyte and others announce new OLED monitors ahead of CES 2027",
+   "desc": "CES 2027 opens in Las Vegas on January 6, but monitor makers have already started to announce their new OLED monitors. S…",
+   "src": "OLED-Info",
+   "date": "2026-12-31 10:00",
+   "url": "https://www.oled-info.com/samsung-msi-asus-gigabyte-and-others-announce-new-oled-monitors-ahead-ces-2027"
+  },
+  {
+   "id": "e401093e168e",
+   "cat": "업무",
+   "tags": [],
+   "title": "LG전자, CES서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+   "desc": "LG전자가 'CES 2027'에서 인공지능(AI) 기반 통합 전장 솔루션 'LG 온스파이어'를 공개한다고 31일 밝혔다. 개별 전장 부품 공급을 넘어 AI를 중심으로 다양한 차량 기능과 서비스를 통합하는 사업을 강화…",
+   "src": "전자신문",
+   "date": "2026-12-31 10:00",
+   "url": "https://www.etnews.com/20261231000002"
+  },
+  {
    "id": "6712d091500e",
    "cat": "IT",
    "tags": [],
@@ -21,6 +53,42 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 09:58",
    "url": "https://zdnet.co.kr/view/?no=20261231090934"
+  },
+  {
+   "id": "4b5a6721a66c",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)두산퓨얼셀 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 09:53",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800059"
+  },
+  {
+   "id": "f8a31b71742e",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)두산퓨얼셀 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 09:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800057"
+  },
+  {
+   "id": "e9284f975e37",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)포스코DX - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 09:52",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800053"
   },
   {
    "id": "ea8c4c291cc6",
@@ -34,6 +102,50 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 09:50",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qb2gyWExqSk9iQWw3WGJzU2V6cDZPbzFwY2tyZDZqUTdQSFF5MWpkTW01RzNETm96ZmNhc0s2T25Md1ZIZ2hsd1hjdlBlZVUzaXpMU3ItRG9zMnJqcXJMbtIBeEFVX3lxTFBYTzFRdHU5WHpXZFVldHhZSEVuTnZ1cHFaY1k0YktUaU5mMUpNTlBFYTZVNWJrbjcxOV9xN0lhSnpYejNMeTVZbk5yR0wzTjA3WWZwVHViYWxndUhiUTdGMjhCdFdsbWtfMFBqV1JXWmFhUnE4MEJZTA?oc=5"
+  },
+  {
+   "id": "0d03a7d2a68a",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)두산퓨얼셀 - 단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 09:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800052"
+  },
+  {
+   "id": "d9ac15ed3b8e",
+   "cat": "일반",
+   "tags": [],
+   "title": "새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표",
+   "desc": "한국지능정보사회진흥원(NIA)은 '2027년 12대 AI·디지털 트렌드' 보고서를 발간했다고 31일 밝혔다. 올해는 지난해 발표한 트렌드가 실제로 어떻게 전개되고 있는지 살펴보는 진단 과정을 새롭게 도입했다. 202…",
+   "src": "전자신문",
+   "date": "2026-12-31 09:49",
+   "url": "https://www.etnews.com/20261231000024"
+  },
+  {
+   "id": "b570dbbc8c84",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바 공습에도…美 원유 재고 급증에 국제유가 3% 하락",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 09:48",
+   "url": "https://www.hankyung.com/article/202612312619i"
+  },
+  {
+   "id": "61e15a3b4a3b",
+   "cat": "일반",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "방탄소년단이 붉게 물들인 싱가포르",
+   "desc": "방탄소년단(BTS)의 음악과 붉은 조명으로 싱가포르를 꾸민 한 달간의 도시 축제가 31일 막을 내린다. 싱가포르 관광청과 협업한 'BTS THE CITY ARIRANG - SINGAPORE'는 지난 1일 개막해 31…",
+   "src": "전자신문",
+   "date": "2026-12-31 09:47",
+   "url": "https://www.etnews.com/20261231000022"
   },
   {
    "id": "9cd5a428abfe",
@@ -88,6 +200,16 @@
    "url": "https://www.hankyung.com/article/202612312862i"
   },
   {
+   "id": "e59ca297b6da",
+   "cat": "일반",
+   "tags": [],
+   "title": "올해 SW기술자 일 평균임금 43만5345원…전년 比 4.9% 상승",
+   "desc": "한국인공지능·소프트웨어산업협회(KOSA)는 '2026년 소프트웨어(SW)기술자 임금실태조사' 결과를 바탕으로 SW기술자 평균임금을 공표하고, 일평균임금이 43만5345원으로 전년(41만4762원) 대비 4.96% 상…",
+   "src": "전자신문",
+   "date": "2026-12-31 09:34",
+   "url": "https://www.etnews.com/20261231000016"
+  },
+  {
    "id": "b2369dfb85f4",
    "cat": "일반",
    "tags": [],
@@ -106,6 +228,16 @@
    "src": "전자신문",
    "date": "2026-12-31 09:30",
    "url": "https://www.etnews.com/20261230000341"
+  },
+  {
+   "id": "638324bd9122",
+   "cat": "일반",
+   "tags": [],
+   "title": "구글, 31일 韓 인앱결제 수수료 개편…업계 “정부 시정명령 취지 온전히 못 담아”",
+   "desc": "구글이 해가 바뀌기 직전인 31일부터 한국에서 새로운 인앱결제 수수료 정책을 시행한다. 지난 10월 방송미디어통신위원회의 과징금 부과 및 시정명령 의결 이후 내놓은 후속 조치지만, 국내 게임업계는 결제방식 선택권만…",
+   "src": "전자신문",
+   "date": "2026-12-31 09:30",
+   "url": "https://www.etnews.com/20261231000014"
   },
   {
    "id": "de033651e4cf",
@@ -217,6 +349,26 @@
    "url": "https://www.hankyung.com/article/202612312735i"
   },
   {
+   "id": "f3b9d7ef947b",
+   "cat": "증권",
+   "tags": [],
+   "title": "내년 1월 66개사 2억7692만주 의무보유 해제",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 09:11",
+   "url": "https://www.hankyung.com/article/2026123127636"
+  },
+  {
+   "id": "5260cfc647a6",
+   "cat": "증권",
+   "tags": [],
+   "title": "'이번 겨울 별로 안 춥더니…' 뜻밖의 '수익률 대박' 터졌다 [종목+]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 09:08",
+   "url": "https://www.hankyung.com/article/2026123126266"
+  },
+  {
    "id": "8c90d18d1b1f",
    "cat": "사회",
    "tags": [],
@@ -245,6 +397,16 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 09:03",
    "url": "https://zdnet.co.kr/view/?no=20261231084818"
+  },
+  {
+   "id": "9ed5f4a007da",
+   "cat": "증권",
+   "tags": [],
+   "title": "초고수들, 2026년 증시 마지막날 삼전닉스 샀다",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 09:01",
+   "url": "https://www.hankyung.com/article/202612312671i"
   },
   {
    "id": "8777c2245106",
@@ -1199,6 +1361,18 @@
    "src": "한국경제 연예",
    "date": "2026-12-30 23:43",
    "url": "https://www.hankyung.com/article/202612302306H"
+  },
+  {
+   "id": "1d18bb275635",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "메르세데스 벤츠, 미국에 40억 달러 관세 방어 투자… 글로벌 제조사들 미국행 가속 - 다나와 자동차",
+   "desc": "메르세데스 벤츠, 미국에 40억 달러 관세 방어 투자… 글로벌 제조사들 미국행 가속 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 23:36",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pSDZ0YUhiTHI0Y3FrV0JlT21ISFYtZFF1Y1dGakJmeWxvc1NQRkZnZTNFdkJYTU9fWXFmM1dzLWRSRGhLOGEzNXpKTG92bU1ITHluR3dObnFfNUdWSWc?oc=5"
   },
   {
    "id": "9d0663c68248",
@@ -5248,6 +5422,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261230900716"
   },
   {
+   "id": "43a725c009d0",
+   "cat": "일반",
+   "tags": [],
+   "title": "[AI·NET 임팩트 2026]정부 주도 실증 지원 다변화 필요…수요기반 사업화 전략 병행해야",
+   "desc": "인공지능(AI) 네트워크 산업 활성화를 위해선 정부 주도의 연구개발(R&D)·실증 지원과 함께 기업들의 수요 맞춤형 솔루션·서비스 개발이 필요하다는 목소리가 나왔다. 네트워크에 AI 접목이 활발히 시도되는 상황에서…",
+   "src": "전자신문",
+   "date": "2026-12-30 15:49",
+   "url": "https://www.etnews.com/20261230000378"
+  },
+  {
    "id": "7c7423e533eb",
    "cat": "공시",
    "tags": [
@@ -5676,6 +5860,16 @@
    "src": "전자신문",
    "date": "2026-12-30 15:00",
    "url": "https://www.etnews.com/20261230000225"
+  },
+  {
+   "id": "e7ace6a36b52",
+   "cat": "일반",
+   "tags": [],
+   "title": "[AI·NET 임팩트 2026] “통신망이 로봇 두뇌”…산업현장 피지컬 AI 적용 앞당겼다",
+   "desc": "한국지능정보사회진흥원(NIA)이 올해 수행한 인공지능(AI) 네트워크 실증사업을 통해 피지컬 AI의 산업현장 적용 가능성을 확인했다. 로봇의 AI 연산을 통신망이 나눠 맡는 기술을 조선소·석유화학·제철소에서 성공적으…",
+   "src": "전자신문",
+   "date": "2026-12-30 15:00",
+   "url": "https://www.etnews.com/20261230000344"
   },
   {
    "id": "3dad65f9e21b",
@@ -42866,199 +43060,6 @@
    "src": "DART 공시",
    "date": "2026-12-24 17:58",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000664"
-  },
-  {
-   "id": "4d25b4794406",
-   "cat": "경제",
-   "tags": [],
-   "title": "앱 접속하자 의원·의사 목록 한눈에…진료 1분, 약국 처방까지 1시간",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:58",
-   "url": "https://www.hankyung.com/article/2026122413481"
-  },
-  {
-   "id": "b297f398ee34",
-   "cat": "증권",
-   "tags": [],
-   "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-24 17:57",
-   "url": "https://www.hankyung.com/article/2026122413461"
-  },
-  {
-   "id": "0b7fbdb611fe",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)현대건설 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:56",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800912"
-  },
-  {
-   "id": "1d5514a49f34",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)바이오비쥬 - 합병등종료보고서 (자산양수도)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:56",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000663"
-  },
-  {
-   "id": "97a444983a36",
-   "cat": "사회",
-   "tags": [],
-   "title": "[포토] 꼬마 천사들, 평화와 사랑을 노래하다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-24 17:55",
-   "url": "https://www.hankyung.com/article/2026122413511"
-  },
-  {
-   "id": "003ab821d2a7",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)MSDI - [기재정정]주요사항보고서(전환사채권발행결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:53",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000646"
-  },
-  {
-   "id": "d98d997fb2bc",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)센트럴팜 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:53",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000660"
-  },
-  {
-   "id": "f7a894ffaa40",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"최첨단 칩 빼곤 팔자\" 中 달래는 트럼프 - 한국경제",
-   "desc": "\"최첨단 칩 빼곤 팔자\" 中 달래는 트럼프 한국경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 17:52",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qN09rSC1pY0N5RHd4dHhMTF9sei10M0c1c0plQzF4YThRWUx1TmdESzRBZnBKYVhWM3FWMVBMUXVCV21KckFEY1VQbHN6cjlISjFJQzdGcXoyUQ?oc=5"
-  },
-  {
-   "id": "263d779c7059",
-   "cat": "사회",
-   "tags": [],
-   "title": "서울시, 보신각 타종인사 발표",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-24 17:52",
-   "url": "https://www.hankyung.com/article/2026122414071"
-  },
-  {
-   "id": "488e33a90808",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"최첨단 칩 빼곤 팔자\" 中 달래는 트럼프",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-24 17:52",
-   "url": "https://www.hankyung.com/article/2026122413651"
-  },
-  {
-   "id": "50ece6995daa",
-   "cat": "경제",
-   "tags": [],
-   "title": "韓 과학기술 이끌 17人…'국가과학자' 14년만에 부활",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:51",
-   "url": "https://www.hankyung.com/article/2026122413961"
-  },
-  {
-   "id": "bf55bf3f8d3b",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(코스닥)금양그린파워 - 주요사항보고서 (풋백옵션등계약체결결정)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:50",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000659"
-  },
-  {
-   "id": "5f0a7ef3bf8d",
-   "cat": "사회",
-   "tags": [],
-   "title": "[인사] 행정안전부 ; 법무부 ; 금융위원회 등",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-24 17:50",
-   "url": "https://www.hankyung.com/article/2026122414031"
-  },
-  {
-   "id": "ff4f8308ceca",
-   "cat": "경제",
-   "tags": [],
-   "title": "SK그룹, 이웃사랑 성금 400억 기탁",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:50",
-   "url": "https://www.hankyung.com/article/2026122414081"
-  },
-  {
-   "id": "5f919ea21105",
-   "cat": "국제",
-   "tags": [],
-   "title": "美·中 무역휴전 6개월 연장",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-24 17:50",
-   "url": "https://www.hankyung.com/article/2026122413521"
-  },
-  {
-   "id": "ccb0a5e8f06b",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"정말 무책임한 모습이었다\"…고경표, 음주운전 혐의로 약식기소",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-24 17:49",
-   "url": "https://www.hankyung.com/article/2026122413387"
-  },
-  {
-   "id": "8adfc838a4f5",
-   "cat": "공시",
-   "tags": [
-    "신소재",
-    "공시"
-   ],
-   "title": "(코스닥)CNT85 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:48",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224900918"
-  },
-  {
-   "id": "7c1a6912855d",
-   "cat": "스포츠",
-   "tags": [],
-   "title": "신진서·김은지 9단 최우수기사상",
-   "desc": "",
-   "src": "한국경제 스포츠",
-   "date": "2026-12-24 17:48",
-   "url": "https://www.hankyung.com/article/2026122413931"
   }
  ]
 }
