@@ -1,7 +1,104 @@
 {
  "month": "2026-12",
- "count": 20423,
+ "count": 20435,
  "items": [
+  {
+   "id": "e02d74eb976b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하이즈항공 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 13:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900289"
+  },
+  {
+   "id": "14ff85e8beb9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하이즈항공 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 13:14",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900288"
+  },
+  {
+   "id": "530bf56e6e19",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하이즈항공 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 13:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900284"
+  },
+  {
+   "id": "418879c43998",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)하이즈항공 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 13:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900280"
+  },
+  {
+   "id": "75376a4a2a43",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성바이오로직스 - [기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 13:10",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000242"
+  },
+  {
+   "id": "a8837e363a46",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "’대중국 수출통제법 코 앞’ 미 반도체 향방은…30일 주가 일제히 하락 - 연합뉴스TV",
+   "desc": "’대중국 수출통제법 코 앞’ 미 반도체 향방은…30일 주가 일제히 하락 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 13:07",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WZXVVVFJETTJzNmJIOHRleG5IQmxLaFA1WTh6bzZYYzFVVVR3N0t4ZU9pelp3ejRMcmlCUVlaNjlDcE94VThSWFBlSlVDOExaeVBEbl9jNnNZcXZ1S1hEN0FiX01IQk0?oc=5"
+  },
+  {
+   "id": "58a464b20bc2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)에이피알 - 합병등종료보고서 (자산양수도)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 13:07",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000246"
+  },
+  {
+   "id": "c8893e43ace9",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "미국, 정제 구리 수입에 15% 관세 부과…가격 급등 - Investing.com 한국어",
+   "desc": "미국, 정제 구리 수입에 15% 관세 부과…가격 급등 Investing.com 한국어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:59",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TckcxWXJYR2s4T0xOOUkzczE2N3dHNVVCNmNUMWRpREJsM3lJOFg3V1BnQlZjWk90UTVROVlFQmNWRl9MSG1TemR1X1ZOanBrTzc5emxJRnBDTUxtbzBDVk12WjhaLXNhUlE?oc=5"
+  },
   {
    "id": "f6367e02a583",
    "cat": "IT",
@@ -81,6 +178,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 12:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000227"
+  },
+  {
+   "id": "6f6aa0683b06",
+   "cat": "경제",
+   "tags": [],
+   "title": "대학 나와도 취업할 곳이 없다…중국서 2억명 넘어선 '이들' [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 12:26",
+   "url": "https://www.hankyung.com/article/202612313385i"
   },
   {
    "id": "1946258c1719",
@@ -877,6 +984,18 @@
    "src": "한국경제 증권",
    "date": "2026-12-31 10:39",
    "url": "https://www.hankyung.com/article/202612312917i"
+  },
+  {
+   "id": "51eb7f63e798",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "K-타이어, 현지생산·고부가 제품…관세장벽 넘는다 - 데일리한국",
+   "desc": "K-타이어, 현지생산·고부가 제품…관세장벽 넘는다 데일리한국",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 10:38",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SmRfZDh6ci16UmVCakFZeTNFVS10aUE2RHZNQTBjQ28tZUpOQkdLdzRFeXlQUGFDTXpadnJTeVRIUXljMW1FZ0prX1N3M2tzYmFPNGU3cDUydURxbDMwNVZOTktrVnk2bkY2M0l1b9IBc0FVX3lxTE5aZXZMeVVaT1RpQk5PYjBYNzZTQ0R0QjZJYlFXaV9LdjJ4d3poaS1Qa3Y4UEhNalNCM0dVZC1qaWtlUGFaZzhpRnhpcHQyVldyRVhhVHZiQmhjV1hvR2dWNTdzYm9uSGM2LVREUElaZDdIbU0?oc=5"
   },
   {
    "id": "7962017fb09a",
@@ -2391,6 +2510,16 @@
    "url": "https://www.hankyung.com/article/202612252290i"
   },
   {
+   "id": "287f17b76bb1",
+   "cat": "업무",
+   "tags": [],
+   "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나 - 주간동아",
+   "desc": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나 주간동아",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 07:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1POUoyUUJndlV3U3NkTzdiaWR6VF82aDRPUnNXZjJXR3JXWXY5YzM3LTFDa1Vwa2Fpbm52R01yOG00cVQ1ekRnaW42U2ViNTctM1NuNTlSc3RaZW9NbmJaVnZlMC0?oc=5"
+  },
+  {
    "id": "35033b885fb9",
    "cat": "국제",
    "tags": [],
@@ -3394,6 +3523,19 @@
    "src": "한국경제 국제",
    "date": "2026-12-30 19:53",
    "url": "https://www.hankyung.com/article/2026123021277"
+  },
+  {
+   "id": "3850da688f75",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "미국의 정제 구리 15% 관세 부과에 구리 가격 하루 만에 8% 급등 - TradingKey",
+   "desc": "미국의 정제 구리 15% 관세 부과에 구리 가격 하루 만에 8% 급등 TradingKey",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-30 19:47",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVDcycG9jcnZoS0JhZWppLTJDc0plOUppNGhGWFNEcjUtWHhiTFdJcTktc3p5aGNpa1VaVGE2dlZvV1Y1NVlGbWZUZktGOTFyQlhHQnk3Ql96cFcyRzZNWXRJRFZtZjlaUVg3d29DajJZRUpMTGxoMTFOenVKWDdpSFpzclU4S29DclhuSEJhWktKcjd3c09kVzJyeDVIdm5hZVQxTGQxNjFyQjlXckRWc0JJOG9NSnRmc2wtU0xOU18?oc=5"
   },
   {
    "id": "f4903137671f",
