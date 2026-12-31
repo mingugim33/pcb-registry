@@ -1,7 +1,101 @@
 {
- "updated": "2026-12-31 10:15",
+ "updated": "2026-12-31 10:30",
  "count": 4000,
  "items": [
+  {
+   "id": "cf304ee803d1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)두산로보틱스 - [기재정정]투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 10:30",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800078"
+  },
+  {
+   "id": "d3d33882b9d3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)남광토건 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 10:27",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800075"
+  },
+  {
+   "id": "27c6976db361",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT '이음큐브'서도 KTX 예매된다…환승 열차도 한번에",
+   "desc": "[지디넷코리아]KT의 ‘모두의 AI’ 서비스인 이음큐브에서도 KTX 승차권 예매가 가능해졌다. 원하는 시간대에 직통 열차가 없거나 매진됐을 때 환승 열차까지 찾아 예매할 수 있다.KT는 컨소시엄이 운영하는 이음큐브에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 10:24",
+   "url": "https://zdnet.co.kr/view/?no=20261231102458"
+  },
+  {
+   "id": "df0ba3b69c61",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 미국의 AI 반도체 수출 규제에 단계적 보복 검토…美·中 무역갈등 재점화 가능성 - 더구루",
+   "desc": "中, 미국의 AI 반도체 수출 규제에 단계적 보복 검토…美·中 무역갈등 재점화 가능성 더구루",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 10:24",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81LUNiWUtuNTRKVm92ajFDck5ESHNWT09XSWZkd21yMXJJODhsR19rMnRqMndmbW0wV1dLMzlzMUJfOEtDSGVZSWdvT3VONEhMZkpaYW1XWU9XU21HV19EM3lvWQ?oc=5"
+  },
+  {
+   "id": "54bd5573e923",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)우원개발 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 10:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900085"
+  },
+  {
+   "id": "0c9ec85698f3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)우원개발 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 10:24",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900081"
+  },
+  {
+   "id": "28102014f7d6",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)실 - 특수관계인의유상증자참여",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 10:20",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000076"
+  },
+  {
+   "id": "35971b157c08",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)피엔티엠에스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 10:16",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900067"
+  },
   {
    "id": "e0125e02c703",
    "cat": "공시",
@@ -13,6 +107,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 10:07",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900066"
+  },
+  {
+   "id": "5f69079cb8ba",
+   "cat": "IT",
+   "tags": [],
+   "title": "한국표준과학연구원 신임원장에 박연규…기계연구원은 '불발'",
+   "desc": "[지디넷코리아]한국표준과학연구원 원장에 박연규 현 부원장이 선임됐다. 한국기계연구원장 선임은 불발됐다.국가과학기술연구회는 지난 30일 임시이사회를 열고, 한국표준과학연구원 신임 원장으로 박연규 현 표준연 부원장을 선…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 10:02",
+   "url": "https://zdnet.co.kr/view/?no=20261231100209"
   },
   {
    "id": "3bedd1aca822",
@@ -43,6 +147,26 @@
    "src": "전자신문",
    "date": "2026-12-31 10:00",
    "url": "https://www.etnews.com/20261231000002"
+  },
+  {
+   "id": "e2f67a3a00d4",
+   "cat": "IT",
+   "tags": [],
+   "title": "LG전자, CES서 AI 전장 솔루션 'LG 온스파이어' 공개",
+   "desc": "[지디넷코리아]LG전자가 새해 1월 첫째주 미국에서 열리는 CES 2027에서 통합 전장 솔루션 'LG 온스파이어'(LG Onspire)를 공개한다고 31일 밝혔다. 인공지능(AI) 중심 자동차(AIDV) 시대를 겨…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 10:00",
+   "url": "https://zdnet.co.kr/view/?no=20261231082520"
+  },
+  {
+   "id": "7e1ab90957d1",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"K바이오 기술수출 늘었지만…내년 중국과 경쟁 더 치열\"",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 10:00",
+   "url": "https://www.hankyung.com/article/202612301415i"
   },
   {
    "id": "6712d091500e",
@@ -148,6 +272,16 @@
    "url": "https://www.etnews.com/20261231000022"
   },
   {
+   "id": "9f2dda8a663c",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"중국산 로봇이 인간 일자리 대체할 것\"…MS AI 수장의 경고",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 09:44",
+   "url": "https://www.hankyung.com/article/2026123128607"
+  },
+  {
    "id": "9cd5a428abfe",
    "cat": "업무",
    "tags": [
@@ -158,6 +292,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 09:42",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQTWlZOVZBYTFiLXM2Wkh6Y2FIcU1fU1NoWDVDeTlpcjFxNU1mYUVIZVZLWFNla3U3Z3JQdDJaaGwteWJOdngwWDJYMkQxMk01TmlpMlY1eVUwdmhadXRfWWwydW85S1lFMEJhUA?oc=5"
+  },
+  {
+   "id": "4cf37b4fddfd",
+   "cat": "사회",
+   "tags": [],
+   "title": "관악구 청년 사랑방 '신림동쓰리룸'…올해 이용객 4만명 돌파 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 09:41",
+   "url": "https://www.hankyung.com/article/202612312884i"
   },
   {
    "id": "b640119afbcf",
@@ -188,6 +332,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-31 09:38",
    "url": "https://www.hankyung.com/article/202612312770i"
+  },
+  {
+   "id": "525204a0a6e7",
+   "cat": "사회",
+   "tags": [],
+   "title": "송파구 석촌호수 '더 스피어', 눈 덮인 유럽 거리로 변신 [구청 브리프]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 09:36",
+   "url": "https://www.hankyung.com/article/202612312859i"
   },
   {
    "id": "1b3807753348",
@@ -16290,6 +16444,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-29 13:51",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRSzdOa2tGbFJpX2dPVVpEbWhRUUpQaTJkUzFfVnU1dkN6aUljNDFaWnBHcTVLdmQ2SmFhZEdLMFkwb21sTW1yTzVhVGVuUEhTcXYxX291dlZtVHVjNkRkNDFRTQ?oc=5"
+  },
+  {
+   "id": "53ac382eac0e",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "중국 수출 제한 검토에 USA 레어 어스 5거래일간 30% 급등 - 데이터투자",
+   "desc": "중국 수출 제한 검토에 USA 레어 어스 5거래일간 30% 급등 데이터투자",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-29 13:51",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96QXFHNDByVjFVU2QtQWhQWXFvSk5VYjgtRVc5NjdKcGNaSnkwb0NzdFlNeXplcEZFYWNHOEFFajdiakdEYndpM1h2cmdBMEl5ZUJyNml3alZydXhHV2xzRmthOER6YmNpN2ZOajM5N0xtdUU?oc=5"
   },
   {
    "id": "e765b9b09a85",
@@ -42894,172 +43060,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-24 18:05",
    "url": "https://zdnet.co.kr/view/?no=20261224180536"
-  },
-  {
-   "id": "2d619b4bb493",
-   "cat": "국제",
-   "tags": [],
-   "title": "[포토] 유엔 첫 女수장…강대국 갈등에 '임시직'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-24 18:05",
-   "url": "https://www.hankyung.com/article/2026122413581"
-  },
-  {
-   "id": "73fb9cf0c911",
-   "cat": "국제",
-   "tags": [],
-   "title": "중동 종전 뒤 원유 쏟아진다…월가 \"내년 말 유가 75달러\"",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-24 18:03",
-   "url": "https://www.hankyung.com/article/2026122413631"
-  },
-  {
-   "id": "d1f8b887add3",
-   "cat": "업무",
-   "tags": [
-    "신소재"
-   ],
-   "title": "미중, 무역휴전 6개월 연장…'반도체-희토류' 전면전시 붕괴 가능성도 - 뉴시스",
-   "desc": "미중, 무역휴전 6개월 연장…'반도체-희토류' 전면전시 붕괴 가능성도 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 18:01",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IOS1OZEJCbU44SmpEQzZaSDR1YkF4SF9uNlQ1M1FoZmpRVGpEZGwxYnMyc3pzYXZMQ0hVOHNKQ2N2c0pGLV9hNUo4Z0U2ZS1yeXhnb1pfVmJwQmU2bjAtVtIBeEFVX3lxTE1odFVHUUpJcUloSmo1R1FaX1RQOVBWZnR4TjJwb2R3em5hdE5IMGk2Wlc5NU1wVUZqZlZ3VzN2V05WLUdDaXlkNHdCZnFYX2R1U2Nud2UwN3IwWDBDaFNLeEJiVnZZNEg0TklfN3FMcnZJM1JxNUVwSA?oc=5"
-  },
-  {
-   "id": "add8bc9a8384",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)HDC - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 18:01",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800940"
-  },
-  {
-   "id": "2db438623660",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)일성건설 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 18:01",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800929"
-  },
-  {
-   "id": "1108230a43bc",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"1000만원 갚기도 버거워\"…개인사업자 연체율 '역대 최고'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 18:01",
-   "url": "https://www.hankyung.com/article/2026122414211"
-  },
-  {
-   "id": "797413614e4e",
-   "cat": "IT",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "정부, 14차 석유최고가격 동결…1리터당 휘발유 1724원, 경유 1713원",
-   "desc": "[지디넷코리아]산업통상부는 25일 0시부터 적용될 14차 석유 최고가격을 기존 13차 최고가격으로 동결한다고 밝혔다. 14차 최고가격은 1리터당 휘발유 1724원, 경유 1713원, 등유 1320원이다.산업부 관계자…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-24 18:00",
-   "url": "https://zdnet.co.kr/view/?no=20261224160819"
-  },
-  {
-   "id": "ad2d431cafb2",
-   "cat": "경제",
-   "tags": [],
-   "title": "3분기 정유사 '최고가격 손실보전' 1조원 확정",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 18:00",
-   "url": "https://www.hankyung.com/article/2026122414301"
-  },
-  {
-   "id": "692a5ac35db1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미·중 '관세 휴전' 6개월 더 간다…글로벌 통상 일단 숨통 - 매일경제 마켓",
-   "desc": "미·중 '관세 휴전' 6개월 더 간다…글로벌 통상 일단 숨통 매일경제 마켓",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-24 18:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5haF91VkpCNVNZc1RXMm14NGlWNER1bWh6T3pfTGhDZEdnTWg3V25NRzljcjVZMXZYV1hoZnB2N0FGQUNFUVA2NGI1NURBZmNBbWc?oc=5"
-  },
-  {
-   "id": "c042ddea307c",
-   "cat": "일반",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "정부, 14차 석유 최고가격 동결…정유사 3분기 손실보전금 1조78억원",
-   "desc": "정부가 14차 석유 최고가격을 기존과 같은 수준으로 동결했다. 국제유가와 석유제품 가격이 안정세를 보이는 가운데 최고가격제의 단계적 정상화도 검토한다. 산업통상부는 오는 25일 0시부터 적용되는 14차 석유 최고가격…",
-   "src": "전자신문",
-   "date": "2026-12-24 18:00",
-   "url": "https://www.etnews.com/20261224000189"
-  },
-  {
-   "id": "20cb374161be",
-   "cat": "업무",
-   "tags": [],
-   "title": "AI가 설계한 반도체 배치도 94.5%, 내구성 시험서 사람에 뒤처져",
-   "desc": "[지디넷코리아]AI 에이전트가 설계한 반도체 회로 배치도가 기본 검사를 통과했지만, 숨겨 둔 내구성 시험에서는 대부분 사람 전문가의 설계보다 약한 항목이 드러났다. 중국 칭화대학교와 스위스 취리히연방공과대학교 연구진…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-24 17:59",
-   "url": "https://zdnet.co.kr/view/?no=20261224175942"
-  },
-  {
-   "id": "2044b7c23bea",
-   "cat": "IT",
-   "tags": [],
-   "title": "암 치료받으려 비행기까지 탔는데…제주도민에 새해 '희소식'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-24 17:59",
-   "url": "https://www.hankyung.com/article/2026122413471"
-  },
-  {
-   "id": "785db5982292",
-   "cat": "경제",
-   "tags": [],
-   "title": "배달비에 주문 포기·변경 68%…수수료 상한제에 매출 감소 우려도",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-24 17:59",
-   "url": "https://www.hankyung.com/article/202612241432i"
-  },
-  {
-   "id": "63eff0930b6a",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)IPARK현대산업개발 - [기재정정]단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:58",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224800922"
-  },
-  {
-   "id": "e50054cbcc5c",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)대동모빌리티 - 주요사항보고서(회생절차개시신청)",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-24 17:58",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261224000664"
   }
  ]
 }
