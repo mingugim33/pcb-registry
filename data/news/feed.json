@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 00:45",
+ "updated": "2027-01-01 01:00",
  "count": 4000,
  "items": [
   {
@@ -64,6 +64,18 @@
    "src": "한국경제 연예",
    "date": "2027-01-01 00:08",
    "url": "https://www.hankyung.com/article/202612314446H"
+  },
+  {
+   "id": "4bc0d2e1020d",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "트럼프, 이란 재공습 검토에 유가 6% 급등…뉴욕증시 하락세 [월가 업&다운]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-01 00:01",
+   "url": "https://www.hankyung.com/article/202701014463i"
   },
   {
    "id": "d000edc5e2fd",
@@ -5028,6 +5040,18 @@
    "src": "한국경제 경제",
    "date": "2026-12-31 12:00",
    "url": "https://www.hankyung.com/article/202612312946i"
+  },
+  {
+   "id": "0fdcec1626b1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[분석] 美 반도체 수출통제법 1월 발효 ··· K반도체 시험대 - 데이터솜",
+   "desc": "[분석] 美 반도체 수출통제법 1월 발효 ··· K반도체 시험대 데이터솜",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KVWFRb2NLZHZxdFVlbjF1b0VENTVUVXZIUS1TaDc0NVE2aWs2SWdzTFJVU0RWVk0zajdaUWtwbURUY0ROR1RpOUVfYUpqUFgtbHdIX2tlZUtFUUVEOE1xSDA4UGRlbVhrUlRhNNIBcEFVX3lxTE5uMmpScjg3MGEwTlEtekxnVEhQdWp0Qm5BcjhYcEVQZlgtM3hhdkRfeWgyYl84dFpxUkZ2RUtTWXJOMUtLeE9LVEtGUVJod0JnTGpnX2M0MmFsOTBZT01QeFJ6ZU5COGhmNzZDemQxekE?oc=5"
   },
   {
    "id": "909e4b655a7a",
@@ -43087,30 +43111,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-26 08:30",
    "url": "https://www.hankyung.com/article/202612241116i"
-  },
-  {
-   "id": "36454b202913",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미·중 무역 휴전 연장 하루 만에 반도체 수출 통제 재충돌 - Dosya Haber",
-   "desc": "미·중 무역 휴전 연장 하루 만에 반도체 수출 통제 재충돌 Dosya Haber",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 08:18",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRVmEzbUZFcndSZk54dXJJNXFYRW0wcXFwSngybWtTRXB6N2N5U2kxd2FwNjhtdnVqVFFaNHZqUXROVGluTlJqdGdOYXR6SEM5T2NYbko1SUxDck9KV0s2dTBQMTg?oc=5"
-  },
-  {
-   "id": "fb7f8fbe83b0",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "\"美 반도체수출 통제법, 中과 AI 기술 격차 더 벌릴 것\" - 노컷뉴스",
-   "desc": "\"美 반도체수출 통제법, 中과 AI 기술 격차 더 벌릴 것\" 노컷뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 08:10",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tZUUzYlZmaGp4TFZhNVRsb2JXclJtSTFDc3hvWmRNX3pRd0F1UnNuU0JVbEN1LWlEa1V5Wk1veGUzeGxraVMzNE5Sd20xN0dpWEE?oc=5"
   }
  ]
 }
