@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-31 20:30",
+ "updated": "2026-12-31 21:00",
  "count": 4000,
  "items": [
+  {
+   "id": "d8f9ec76e750",
+   "cat": "업무",
+   "tags": [],
+   "title": "프리뉴 멀리콥터 드론, 조달청 혁신 제품 지정",
+   "desc": "프리뉴는 자사의 멀티콥터 드론 'PQ650'이 조달청 혁신 제품으로 지정됐다고 31일 밝혔다. 기술 혁신과 공공 분야 활용 가능성을 인정받았다. 혁신 제품 지정 제도는 기존 공공 조달 시장에서 구매 실적, 인증 요건…",
+   "src": "디일렉",
+   "date": "2026-12-31 20:59",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67645"
+  },
+  {
+   "id": "f9c825d8426c",
+   "cat": "업무",
+   "tags": [
+    "공시"
+   ],
+   "title": "에코프로비엠, SK온 양극재 공급계약 1.6조원으로 축소",
+   "desc": "에코프로비엠이 SK온용 양극재 공급계약 금액을 당초 10조원에서 1조원대로 낮췄다. 북미 전기차 시장의 성장 둔화와 고객사의 생산계획 조정 등이 영향을 미쳤다.에코프로비엠은 지난 30일 전자공시를 통해 하이니켈 니켈…",
+   "src": "디일렉",
+   "date": "2026-12-31 20:48",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67642"
+  },
+  {
+   "id": "adb1417c7dba",
+   "cat": "업무",
+   "tags": [],
+   "title": "코웨이, 18년 연속 대한민국 100대 브랜드 선정",
+   "desc": "코웨이는 브랜드 가치 평가 기업 브랜드스탁이 발표한 2026년 대한민국 100대 브랜드에 선정됐다고 31일 밝혔다. 대한민국 100대 브랜드는 브랜드 가치 평가 모델 'BSTI(BrandStock Top Index)…",
+   "src": "디일렉",
+   "date": "2026-12-31 20:48",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67643"
+  },
+  {
+   "id": "2ae8c3ecd884",
+   "cat": "업무",
+   "tags": [],
+   "title": "한화에어로스페이스, K9A2 자주포 개발 완료",
+   "desc": "한화에어로스페이스는 방위사업청에서 추진 중인 K9A2 자주포 사업에서 전투용 적합 판정을 획득했다고 31일 밝혔다. K9A2 자주포는 2023년 12월 체계 개발에 착수해 2024년 7월 설계를 마쳤다. 지난해 6월…",
+   "src": "디일렉",
+   "date": "2026-12-31 20:48",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67644"
+  },
+  {
+   "id": "7280e008a878",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"7천피 회복 가능…저평가 된 빅테크 담아볼만\"",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 20:31",
+   "url": "https://www.hankyung.com/article/2026123139631"
+  },
+  {
+   "id": "ea069bc6ec5e",
+   "cat": "일반",
+   "tags": [],
+   "title": "'2800만뷰' 알바생 '이순채' 첫 광고는…본사 이삭토스트 감사 편지",
+   "desc": "토스트를 만드는 영상으로 화제를 모은 이삭토스트 아르바이트생 '이순채'가 첫 유료 광고를 받았다. 광고주는 자신이 4년째 근무 중인 이삭토스트 본사다. 개인 유튜브 채널에서 시작된 인기가 브랜드 매출 증가로 이어진…",
+   "src": "전자신문",
+   "date": "2026-12-31 20:25",
+   "url": "https://www.etnews.com/20261231000164"
+  },
+  {
+   "id": "842133f9e182",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 시진핑 \"中경제, 압박속에서도 성장…강한 활력·회복력 보여\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 20:24",
+   "url": "https://www.hankyung.com/article/2026123143077"
+  },
   {
    "id": "883efda75c2a",
    "cat": "사회",
@@ -11,6 +83,46 @@
    "src": "한국경제 사회",
    "date": "2026-12-31 20:20",
    "url": "https://www.hankyung.com/article/2026123142997"
+  },
+  {
+   "id": "c559490b0a8b",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 시진핑 \"더 많은 대만 동포, 조국 통일 동참하길\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 20:17",
+   "url": "https://www.hankyung.com/article/2026123143007"
+  },
+  {
+   "id": "0ffef025c38c",
+   "cat": "국제",
+   "tags": [],
+   "title": "'고작 740만원 벌었다'…제미나이도 제친 AI의 반전",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 20:02",
+   "url": "https://www.hankyung.com/article/2026123142737"
+  },
+  {
+   "id": "47dd1c1cccee",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"세차장 가는데 차 두고 가라니\"…AI 비서에 물었다가 '황당' [AI비서 실력고사⑥]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 20:00",
+   "url": "https://www.hankyung.com/article/202612313294g"
+  },
+  {
+   "id": "7db80ee5da2a",
+   "cat": "경제",
+   "tags": [],
+   "title": "요즘 다들 밥값 아낀다더니…나흘 만에 200억 대박 난 곳 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 20:00",
+   "url": "https://www.hankyung.com/article/202612309933i"
   },
   {
    "id": "fe71dafc1e73",
@@ -33,6 +145,16 @@
    "url": "https://www.hankyung.com/article/2026123142727"
   },
   {
+   "id": "4d93e5811b45",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"90세 여성에게 요금 1500배\"…우버 탔다가 3300만원 결제",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 19:55",
+   "url": "https://www.hankyung.com/article/2026123142707"
+  },
+  {
    "id": "6b5da125902a",
    "cat": "일반",
    "tags": [],
@@ -51,6 +173,16 @@
    "src": "전자신문",
    "date": "2026-12-31 19:51",
    "url": "https://www.etnews.com/20261231000156"
+  },
+  {
+   "id": "4acd0b61c697",
+   "cat": "IT",
+   "tags": [],
+   "title": "워라밸도 월급도 아니었다…직장인 사로잡은 '최고의 복지'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 19:51",
+   "url": "https://www.hankyung.com/article/2026123142657"
   },
   {
    "id": "853c1b1f155f",
@@ -661,7 +793,7 @@
    "id": "1e67177a607f",
    "cat": "경제",
    "tags": [],
-   "title": "'진짜 사람이 만들었습니다'…돈 주고 '인간 인증서' 뗀다",
+   "title": "세상을 바꾸겠다던 AI 천재들마저…인류에 닥칠 '재앙' 경고",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-31 17:08",
@@ -1184,7 +1316,7 @@
    "id": "12dfeb061fe9",
    "cat": "증권",
    "tags": [],
-   "title": "손실 본 퇴직연금, 리밸런싱으로 수익률 올려볼까",
+   "title": "노후자금 불리려 뛰어들었다가…직장인들 깊어지는 '속앓이'",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-31 16:41",
@@ -2981,8 +3113,8 @@
     "거래량·특징주",
     "통상·관세"
    ],
-   "title": "미국 구리 관세 확정에 가격 급등…중국 구리 관련주 강세 - Investing.com 한국어",
-   "desc": "미국 구리 관세 확정에 가격 급등…중국 구리 관련주 강세 Investing.com 한국어",
+   "title": "미국 구리 관세 결정에 가격 급등…글로벌 구리주 동반 상승 - Investing.com 한국어",
+   "desc": "미국 구리 관세 결정에 가격 급등…글로벌 구리주 동반 상승 Investing.com 한국어",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 14:32",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNRHRjQjFhUkxSOHBGMGkwZ0ZvVDI1Y3BBTjc1Ny1CYkpiR3NMZzFxbkdkbmRRdTRQVktMcmp0cEVkeHZvRlFldVI3WjM5a29MbDFjZVRHVlJmU3BBUWwtWHN3aGN0ZEhtUERCNlFNVnA?oc=5"
@@ -43024,142 +43156,6 @@
    "src": "한국경제 연예",
    "date": "2026-12-25 21:54",
    "url": "https://www.hankyung.com/article/202612252622H"
-  },
-  {
-   "id": "e417d94902b9",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토+] A2O 라이트, '깜찍함 가득~' (SBS 가요대전)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-25 21:53",
-   "url": "https://www.hankyung.com/article/202612252620H"
-  },
-  {
-   "id": "0289a342db1f",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토+] A2O 소울, '등장만으로 무대 가득~' (SBS 가요대전)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-25 21:51",
-   "url": "https://www.hankyung.com/article/202612252618H"
-  },
-  {
-   "id": "279e5c8a2c6b",
-   "cat": "IT",
-   "tags": [],
-   "title": "일하랬더니 키스만 44번…AI의 기상천외한 '돌발 행동'",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-25 21:51",
-   "url": "https://www.hankyung.com/article/2026122526127"
-  },
-  {
-   "id": "838427a38ba1",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토+] 튜이드, '러블리~' (SBS 가요대전)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-25 21:50",
-   "url": "https://www.hankyung.com/article/202612252617H"
-  },
-  {
-   "id": "e7990f1723e5",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토+] 알파드라이브원, '부드러운 눈빛~' (SBS 가요대전)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-25 21:48",
-   "url": "https://www.hankyung.com/article/202612252615H"
-  },
-  {
-   "id": "d81a5048abaf",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中 관영매체 “美 반도체 수출통제, 기술혁신의 디딤돌 될 것” - 매일일보",
-   "desc": "中 관영매체 “美 반도체 수출통제, 기술혁신의 디딤돌 될 것” 매일일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 21:43",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByS19SS2dTdGd1YkhiM0tpSjB6eWFib0FfUmZpSTVXcUlrb3FldmN5Y2tFLW40Mm1MUVJ2d2xvcmxBY1V6clJqenQ3OFBJSlpmYWNPSXhTNkl0VE9GMU91U0NScHQ?oc=5"
-  },
-  {
-   "id": "5039250679cc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대…-증권플러스 - 증권플러스",
-   "desc": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대…-증권플러스 증권플러스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 21:43",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vdG1fUFp4WVlMaGZPWW1LUGRyQ1h5Tmp3VnppYlNXLS05SmtoYWhRLVhWRXNzclFySXdfT2JsNWhUOWVYWXlSTk1sbGYwMDRuUC1xNE1Maw?oc=5"
-  },
-  {
-   "id": "698a214b4aa8",
-   "cat": "업무",
-   "tags": [],
-   "title": "유연석도 조심히 접는다?…20대 '아이폰 사랑' 돌변한 이유 [뒤집힌 폰심②]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-25 21:38",
-   "url": "https://www.hankyung.com/article/202612240658g"
-  },
-  {
-   "id": "b2241e043835",
-   "cat": "사회",
-   "tags": [],
-   "title": "284만명 중 8천명 추렸다…국가고시 AI 커닝 색출",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-25 21:38",
-   "url": "https://www.hankyung.com/article/2026122524527"
-  },
-  {
-   "id": "72ab2024f55d",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"성탄절 선물 받았다\"…비번 경찰이 살린 버스기사 생명",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-25 21:28",
-   "url": "https://www.hankyung.com/article/2026122526107"
-  },
-  {
-   "id": "11f0d59d4934",
-   "cat": "일반",
-   "tags": [],
-   "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
-   "desc": "국민연금이 국내주식 투자 허용범위를 축소한다. 올해 상반기 증시 상승에 대응하기 위해 한시적으로 확대했던 전략적 자산배분(SAA) 허용범위를 조정하면서 국내주식 투자 상한이 기존 28.8%에서 26.8%로 낮아진다.…",
-   "src": "전자신문",
-   "date": "2026-12-25 21:26",
-   "url": "https://www.etnews.com/20261225000155"
-  },
-  {
-   "id": "6e7d40847d21",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "中 \"반도체 수출통제 강화 땐 공급망 대혼란…전적으로 美 책임\"(종합) - 뉴스1",
-   "desc": "中 \"반도체 수출통제 강화 땐 공급망 대혼란…전적으로 美 책임\"(종합) 뉴스1",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 21:19",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56MzNZU1FxT3hmdGZQR0FhR3NnWEQxNS1BSktOaXlkN19zTC1YODhhR3BBNjBmaUxfVGlDcjBFb1Exb0VwUmJmNnZpSkVRZ25ZU2F1RDNBVVpHaWtsRVE?oc=5"
-  },
-  {
-   "id": "f26cdfcd5da1",
-   "cat": "경제",
-   "tags": [],
-   "title": "5년 전 3만원이면 샀는데…크리스마스 케이크값에 '깜짝'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-25 21:17",
-   "url": "https://www.hankyung.com/article/2026122525987"
   }
  ]
 }
