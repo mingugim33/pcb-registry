@@ -1,7 +1,39 @@
 {
  "month": "2026-12",
- "count": 20419,
+ "count": 20423,
  "items": [
+  {
+   "id": "f6367e02a583",
+   "cat": "IT",
+   "tags": [],
+   "title": "한화에어로, 사격 자동화한 K9A2 개발…다음은 무인 자주포",
+   "desc": "[지디넷코리아]한화에어로스페이스가 사격 전 과정을 자동화해 기존보다 운용 인력을 40% 줄인 K9 자주포 성능개량형 'K9A2' 개발을 마쳤다.한화에어로스페이스는 K9A2가 군 전투용 적합 판정을 받았다고 31일 밝…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:52",
+   "url": "https://zdnet.co.kr/view/?no=20261231125229"
+  },
+  {
+   "id": "b9b0a2b84cad",
+   "cat": "IT",
+   "tags": [],
+   "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손",
+   "desc": "[지디넷코리아]배달앱을 직접 실행하지 않고 인공지능(AI)과 대화하는 것만으로 음식을 주문할 수 있게 된다. 요기요가 개인용 AI 에이전트와 주문·결제 시스템을 연결해 외부 플랫폼에서도 배달 서비스를 이용할 수 있는…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:50",
+   "url": "https://zdnet.co.kr/view/?no=20261231124101"
+  },
+  {
+   "id": "2139520bb6e3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도 - 연합뉴스",
+   "desc": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:46",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rNDBELUpXa1Jhano5NUlJaThBOEdTbHdnTk9QdWZtMDZVQ3BtZ2FFWlV0ZURYc045R3Q2UDFuSmlYSDJCVWluanlsQnBaS2pud09yQjllWmtTWm_SAWBBVV95cUxNTmNxU3NlWXpBUENqWllQWlB0S0lvTkgwekRtVklYYWl6dTB4QVotRlZLLWVFcFY4Rkl6QzI3WjZYWDMyclBhNTlBeFhBV0JyY1hOTzVLZm13ME9ibGl2XzI?oc=5"
+  },
   {
    "id": "60b72b6d30a5",
    "cat": "공시",
@@ -25,6 +57,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 12:38",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WOFFDMnRSWGotbDdEREd0a0tuUUkxRUhtQkp1MC1GR0FnUks3UDBHU1lBdUtXNEdYX2dVeVJNN1ZKVGphc2NBdjR1WURaRHpDVHlTYVJORzF2S0VXc01pMFVpS2RkWTd4bTdWNGhB?oc=5"
+  },
+  {
+   "id": "de2bb7c61172",
+   "cat": "IT",
+   "tags": [
+    "공시"
+   ],
+   "title": "모바일 신분증부터 정부 혜택까지…정부24 '내 지갑' 60종 서비스 통합",
+   "desc": "[지디넷코리아]정부가 모바일 신분증부터 전자증명서, 공공시설 예약, 생활혜택까지 여러 기관에 흩어진 공공서비스 60종을 정부24 앱에서 통합 제공한다.국민이 필요한 서비스를 일일이 찾아다니지 않고 스마트폰에서 한곳에…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 12:35",
+   "url": "https://zdnet.co.kr/view/?no=20261231123455"
   },
   {
    "id": "b5e290092973",
