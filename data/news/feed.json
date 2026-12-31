@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-01 04:15",
+ "updated": "2027-01-01 04:30",
  "count": 4000,
  "items": [
+  {
+   "id": "f8854c0f87e8",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등 - 블록미디어",
+   "desc": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등 블록미디어",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 04:22",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlNW9vWmRzdmlWWkFjUTdFWGwtUTBTWU9mb1o0eXBocS1Rc2Q4Nkprb1pmZDFiZVhiQ1pjcTdYLUdxNll2ZDhGRllOb0tPc0EyRnYwYXhUV20?oc=5"
+  },
   {
    "id": "3284dc16874f",
    "cat": "업무",
@@ -43120,16 +43133,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-26 09:31",
    "url": "https://www.hankyung.com/article/2026122629237"
-  },
-  {
-   "id": "e46213c7f983",
-   "cat": "업무",
-   "tags": [],
-   "title": "호남 반도체 클러스터 내년 첫 삽…'제2의 반도체 생산거점' 도약",
-   "desc": "호남권 반도체 클러스터 조성사업이 내년부터 본격적인 실행 단계에 들어간다. 정부가 2027년 7월 호남권 반도체 국가산업단지를 지정하고 전력·용수 등 핵심 기반시설 공사에 착수하기로 하면서 수도권에 이어 호남을 대한…",
-   "src": "전자신문",
-   "date": "2026-12-26 09:30",
-   "url": "https://www.etnews.com/20261223000012"
   }
  ]
 }
