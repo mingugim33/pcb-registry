@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 23:45",
+ "updated": "2027-01-01 00:00",
  "count": 4000,
  "items": [
   {
@@ -21,6 +21,16 @@
    "src": "한국경제 연예",
    "date": "2026-12-31 23:01",
    "url": "https://www.hankyung.com/article/202612314412H"
+  },
+  {
+   "id": "1d2462fb92b3",
+   "cat": "경제",
+   "tags": [],
+   "title": "중국서 밀린 테슬라, 한·일서 날았다…3년 만에 180만대 회복 전망",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 22:59",
+   "url": "https://www.hankyung.com/article/202612314393i"
   },
   {
    "id": "6fd4eae573f5",
@@ -374,6 +384,19 @@
    "url": "https://www.hankyung.com/article/2026123143177"
   },
   {
+   "id": "b0bb0659adb5",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "트럼프, 정제 구리 15% 관세…뉴욕값 장중 18% 급등 - AMEET MEDIA",
+   "desc": "트럼프, 정제 구리 15% 관세…뉴욕값 장중 18% 급등 AMEET MEDIA",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 20:51",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QmtsX3EzV3lpTUkxNHkwYlJyVGVZcjE4YVNaaUU4aU16ZW5PMVl5SUZ0cWUxWkQtYll4M2JMeWZxWFdMSkM5S011TUNROGRBaDNPb1A3OVB6S0dGVElmM0ViMTBJZHhuQVBoZm43WERPMzRxcjRF?oc=5"
+  },
+  {
    "id": "e03d9bfbd83e",
    "cat": "국제",
    "tags": [],
@@ -687,7 +710,7 @@
    "id": "4cf267d78df8",
    "cat": "경제",
    "tags": [],
-   "title": "주유소 휘발유 가격, L당 20원 떨어지나",
+   "title": "휘발유 가격, L당 20원 내리나…10개월 만에 달라지는 것",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-31 18:50",
@@ -43098,28 +43121,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-26 07:37",
    "url": "https://www.hankyung.com/article/2026122628227"
-  },
-  {
-   "id": "3bea3cc469f1",
-   "cat": "사회",
-   "tags": [],
-   "title": "카리나 사진 확대해 봤다가…결혼 1년 차 남편이 들은 '한마디'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-26 07:09",
-   "url": "https://www.hankyung.com/article/2026122628037"
-  },
-  {
-   "id": "a8a86bd1d25c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것 - SBS Biz",
-   "desc": "美 반도체 수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것 SBS Biz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 07:06",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53U3dmTDVxVWxwc1B5dU8waE9LbHJBNjdvM3lyYjJia0o0V083MzN3dUhBZmtadHJiNTV1c0JpUTRLaG9RbndrUTZpS3F5aUpSaEdv0gFYQVVfeXFMTWdxSHZqcndoUFNDWE43T1BoS0hYUjBVek43YXk3NnA2LWpua0FkUlhKZnNwTDNGQTFkYUYyNlpBODcxM0Y5OVhIbi1LRHEtS1puTEx3WWw4Mw?oc=5"
   }
  ]
 }
