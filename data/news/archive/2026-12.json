@@ -1,7 +1,31 @@
 {
  "month": "2026-12",
- "count": 20415,
+ "count": 20419,
  "items": [
+  {
+   "id": "60b72b6d30a5",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엠엑스로보틱스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 12:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900263"
+  },
+  {
+   "id": "d7e41e199bae",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, '대만 무기 신속 이전' 포큐파인법 서명...반도체 수출통제법은 자동 발효 - 이슈밸리",
+   "desc": "트럼프, '대만 무기 신속 이전' 포큐파인법 서명...반도체 수출통제법은 자동 발효 이슈밸리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:38",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WOFFDMnRSWGotbDdEREd0a0tuUUkxRUhtQkp1MC1GR0FnUks3UDBHU1lBdUtXNEdYX2dVeVJNN1ZKVGphc2NBdjR1WURaRHpDVHlTYVJORzF2S0VXc01pMFVpS2RkWTd4bTdWNGhB?oc=5"
+  },
   {
    "id": "b5e290092973",
    "cat": "공시",
@@ -247,6 +271,18 @@
    "src": "한국경제 국제",
    "date": "2026-12-31 11:52",
    "url": "https://www.hankyung.com/article/202612313208i"
+  },
+  {
+   "id": "090a6984cdbd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 미국 정련 구리 수입품에 15%·30% 관세 부과 - Securities.io",
+   "desc": "트럼프, 미국 정련 구리 수입품에 15%·30% 관세 부과 Securities.io",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 11:51",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVVaSEJoRE53N2Q4RWNSSVVHMTFnOElqQmd3U3VyaV9TcTduQTRTU3VuNjdSd3ZGT0xMMEt6aF9KTVRyXzgyaE5RczBCVGdTSXUzTmY3dWpnSnMxZEFXVEJGSGxXX3dxc3RSQUJkS09VbTNLRTJkQzdzc0F0djlIVWZVcnNxTVZBd21pYzNrejY?oc=5"
   },
   {
    "id": "1796eae3aa87",
@@ -1981,6 +2017,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 08:27",
    "url": "https://zdnet.co.kr/view/?no=20261231082611"
+  },
+  {
+   "id": "c23a6688ef1c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "스텔란티스 캐나다 공장 폐쇄 검토, 미국 관세 여파 - 다나와 자동차",
+   "desc": "스텔란티스 캐나다 공장 폐쇄 검토, 미국 관세 여파 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 08:23",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tQkRIWTZvbHpwLV9ud0owSkJsc1VhcXQ2OHdYX2x3UzIwclpMS0x4NnUwQjE0c0tTdmFNdUM2ZkxKVGh6Ul82N296am82X3plUWYzekZna094RDRM?oc=5"
   },
   {
    "id": "514522d0e5bf",
