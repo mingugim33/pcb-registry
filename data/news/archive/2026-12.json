@@ -1,7 +1,141 @@
 {
  "month": "2026-12",
- "count": 20631,
+ "count": 20660,
  "items": [
+  {
+   "id": "9975a83e2280",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)씨엔플러스 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 16:45",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900722"
+  },
+  {
+   "id": "8b80fce1e9e2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성바이오로직스 - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 16:41",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800735"
+  },
+  {
+   "id": "7fd14909602b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)코난테크놀로지 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 16:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900730"
+  },
+  {
+   "id": "709c8c20f3cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이화공영 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 16:40",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900734"
+  },
+  {
+   "id": "1f689a01349c",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 경찰, '靑 학생총회 저지 요청 공문' 허위 글 게시자 내사 착수",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:37",
+   "url": "https://www.hankyung.com/article/2026123139777"
+  },
+  {
+   "id": "f13c13b38c1c",
+   "cat": "IT",
+   "tags": [],
+   "title": "해커 표적된 AI 모델…구글 이어 앤트로픽도 공격 받아",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 16:32",
+   "url": "https://www.hankyung.com/article/2026123139391"
+  },
+  {
+   "id": "0edb37d4bd1b",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)나인앤컴퍼니 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 16:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900723"
+  },
+  {
+   "id": "e47e193e24cf",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI에 뚫릴라…美정부, 취약 인터넷 암호 첫 공개",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 16:31",
+   "url": "https://www.hankyung.com/article/2026123139371"
+  },
+  {
+   "id": "52afe9930ed7",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔시스 - [기재정정]단일판매ㆍ공급계약해지",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 16:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900725"
+  },
+  {
+   "id": "8e24801503dc",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엔시스 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 16:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900717"
+  },
+  {
+   "id": "ad5bf28f2846",
+   "cat": "IT",
+   "tags": [],
+   "title": "SW기술자 日평균임금 43만원…전년 대비 4.96% 올랐다",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 16:30",
+   "url": "https://www.hankyung.com/article/2026123139381"
+  },
+  {
+   "id": "769cc70df5f0",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"수능 끝났으니 주식·전월세 배운다\"…확 바뀐 고3 교실 풍경",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:28",
+   "url": "https://www.hankyung.com/article/202612312929i"
+  },
   {
    "id": "0f9287a48255",
    "cat": "업무",
@@ -27,6 +161,28 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900704"
   },
   {
+   "id": "f04bb96fa505",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 중국산 자동차 미국 진입 금지법 서명…정제구리 관세 15%도 - 스페셜타임스",
+   "desc": "트럼프, 중국산 자동차 미국 진입 금지법 서명…정제구리 관세 15%도 스페셜타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 16:26",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wcFNYcVNIbHBNVU1BQ0pGYmhvUTFwOE1MeXRKVHBqcFI4UVQ3WWVJNmlwVHJBeUE0bGFOQ3RBcmdpM3REMUJ6cWVhcmp4Z3ljMS1fNFIzWks2ZEN6QXgwMXowMFRHX3R3aFBieUtkem9RZTQ?oc=5"
+  },
+  {
+   "id": "6235fbf30f64",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 지방 이전 반대한다",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:25",
+   "url": "https://www.hankyung.com/article/202612313902i"
+  },
+  {
    "id": "d6767663396a",
    "cat": "공시",
    "tags": [
@@ -49,6 +205,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 16:23",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900686"
+  },
+  {
+   "id": "316f14dc26a4",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 눈 내리는 광화문광장",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:23",
+   "url": "https://www.hankyung.com/article/202612313904i"
   },
   {
    "id": "e0f1f73fd78f",
@@ -85,6 +251,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 16:19",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000545"
+  },
+  {
+   "id": "d7232e70fd41",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 눈 내리는 도심",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:19",
+   "url": "https://www.hankyung.com/article/202612313887i"
   },
   {
    "id": "22b4f293b515",
@@ -153,6 +329,38 @@
    "src": "DART 공시",
    "date": "2026-12-31 16:18",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000528"
+  },
+  {
+   "id": "4ccac6525b90",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도(종합) - 매일경제 마켓",
+   "desc": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도(종합) 매일경제 마켓",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 16:18",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hU0pTdDJkWWEzVGhXYVJvVmgtem8tSWUwbTItUDR5RGdFMktoTThZeWFGa1ZMMTFKRDNDdUViTmNuMl9zaUlNLWpfZExZenY4ZXc?oc=5"
+  },
+  {
+   "id": "47e031129fe8",
+   "cat": "사회",
+   "tags": [],
+   "title": "尹 부부 영치금 26억 모이더니…법무부, 결국 제도 손질",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:17",
+   "url": "https://www.hankyung.com/article/202612313763H"
+  },
+  {
+   "id": "2dca9c6aaa3e",
+   "cat": "스포츠",
+   "tags": [],
+   "title": "'LIV 파산' 요동친 세계 골프…KLPGA 달군 '솔림대전'",
+   "desc": "",
+   "src": "한국경제 스포츠",
+   "date": "2026-12-31 16:16",
+   "url": "https://www.hankyung.com/article/202612313748i"
   },
   {
    "id": "de4815852133",
@@ -237,6 +445,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000512"
   },
   {
+   "id": "364cbe81df25",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 경기 광주 목재품 제조공장 화재 확산…대응 1단계 발령",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:08",
+   "url": "https://www.hankyung.com/article/2026123138687"
+  },
+  {
    "id": "28d54d9157b3",
    "cat": "공시",
    "tags": [
@@ -319,6 +537,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000499"
   },
   {
+   "id": "4c7f638a640a",
+   "cat": "사회",
+   "tags": [],
+   "title": "[인사] 우리투자증권",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 16:03",
+   "url": "https://www.hankyung.com/article/2026123138456"
+  },
+  {
+   "id": "c3b8859b292f",
+   "cat": "국제",
+   "tags": [],
+   "title": "음주운전 조장행위도 처벌…1인 사업자에 육아수당 150만원",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 16:02",
+   "url": "https://www.hankyung.com/article/2026123127711"
+  },
+  {
    "id": "df27e2e4b16e",
    "cat": "공시",
    "tags": [
@@ -339,6 +577,28 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 16:00",
    "url": "https://zdnet.co.kr/view/?no=20261231154651"
+  },
+  {
+   "id": "6ba213d7df63",
+   "cat": "IT",
+   "tags": [],
+   "title": "'오너경영 시동' 휴온스…지주사 휴온스글로벌, 윤성태 단독대표 체제 전환",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 15:59",
+   "url": "https://www.hankyung.com/article/202612313836i"
+  },
+  {
+   "id": "807c75fae467",
+   "cat": "국제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'단백질' 열풍에 몸값 폭등했다…가격 70% 뛴 '원료' 뭐길래",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:57",
+   "url": "https://www.hankyung.com/article/202612313823i"
   },
   {
    "id": "a90e7dac26e7",
@@ -369,6 +629,36 @@
    "src": "한국경제 경제",
    "date": "2026-12-31 15:54",
    "url": "https://www.hankyung.com/article/2026123127781"
+  },
+  {
+   "id": "3d6548ea489a",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 총학 대표자들 \"정치권에 경고…대학생 눈 못 가려\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 15:54",
+   "url": "https://www.hankyung.com/article/2026123138317"
+  },
+  {
+   "id": "7d67481d4f5f",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 총학 대표자들 \"시간끌기·말장난 일관 말고 실효적 응답하라\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 15:53",
+   "url": "https://www.hankyung.com/article/2026123138287"
+  },
+  {
+   "id": "302f08c1921a",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"인적 드문 바닷가에 식당 차린 이유는…\" 돈스파이크의 고백",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 15:52",
+   "url": "https://www.hankyung.com/article/2026123137737"
   },
   {
    "id": "fd4920e35ce9",
@@ -475,6 +765,16 @@
    "url": "https://www.hankyung.com/article/202612313712i"
   },
   {
+   "id": "bd0dcf1987b1",
+   "cat": "IT",
+   "tags": [],
+   "title": "KT '이음큐브', KTX 승차권 예매·결제까지…생활형 AI 서비스 확대",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 15:46",
+   "url": "https://www.hankyung.com/article/202612313802i"
+  },
+  {
    "id": "66b8c20889e8",
    "cat": "공시",
    "tags": [
@@ -537,6 +837,16 @@
    "src": "한국경제 경제",
    "date": "2026-12-31 15:38",
    "url": "https://www.hankyung.com/article/202612313786i"
+  },
+  {
+   "id": "adb6e4a0c09d",
+   "cat": "사회",
+   "tags": [],
+   "title": "[속보] 총학 공동행동 \"민주당 변화 없으면 1월8일 2차 총궐기\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2026-12-31 15:37",
+   "url": "https://www.hankyung.com/article/2026123137857"
   },
   {
    "id": "24039250f860",
