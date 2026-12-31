@@ -1,7 +1,55 @@
 {
- "updated": "2026-12-31 15:00",
+ "updated": "2026-12-31 15:15",
  "count": 4000,
  "items": [
+  {
+   "id": "309326c97798",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)3S - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900536"
+  },
+  {
+   "id": "6a33a3d35ee1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)삼보산업 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000414"
+  },
+  {
+   "id": "d3e7114cf41d",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 15:03",
+   "url": "https://www.hankyung.com/article/202612313684i"
+  },
+  {
+   "id": "2d8bd05669fa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KTcs - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800512"
+  },
   {
    "id": "25b4c40d8fda",
    "cat": "공시",
@@ -124,6 +172,26 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qUUVDVDhWc3BWZ2VrNklfMDRzLXJvd3RlS3RWQ0dtX1pBendIWlYyQW5iVnRKQ1gwWXNYU2I1eHIwRXA1clhaVjA4cw?oc=5"
   },
   {
+   "id": "1226dcc3a95e",
+   "cat": "경제",
+   "tags": [],
+   "title": "이미경 CJ 부회장, 美 버라이어티 '영향력 있는 경영진 121인' 선정",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:43",
+   "url": "https://www.hankyung.com/article/202612313587g"
+  },
+  {
+   "id": "193713374d46",
+   "cat": "증권",
+   "tags": [],
+   "title": "새해 주도주 찾으려면 1월 수익률 '2등 업종'에 주목하라",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 14:42",
+   "url": "https://www.hankyung.com/article/202612313624i"
+  },
+  {
    "id": "e748c9f94ec3",
    "cat": "IT",
    "tags": [],
@@ -191,6 +259,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000367"
+  },
+  {
+   "id": "cfee0d5aa491",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"한국오면 1000억 쏩니다\"…반도체 '슈퍼乙' 모시기 경쟁",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:32",
+   "url": "https://www.hankyung.com/article/202612313604i"
   },
   {
    "id": "344e902695df",
@@ -315,6 +393,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000334"
   },
   {
+   "id": "d32e4ed9c907",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] '샘플링' 관행 깼다…삼성전기 X레이로 AI 부품 전수검사",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:25",
+   "url": "https://www.hankyung.com/article/202612313591i"
+  },
+  {
    "id": "a131fec8a9d3",
    "cat": "공시",
    "tags": [
@@ -373,6 +461,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:16",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000319"
+  },
+  {
+   "id": "50663cb0b763",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:14",
+   "url": "https://www.hankyung.com/article/202612313542i"
   },
   {
    "id": "916d4757c32d",
@@ -470,6 +568,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 14:06",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pdDU5VnhCTjhWRFJpLUhCZC1RdkpBeFNqNzh6ZzFWVjNIVmJnN1pGLXlyTWJ4TElnSTFzNEVJRzlqSVhfa2xneXh6X3V2S0JNU2xoOUZBY3V3MzZmNVpMcEtZay1mcFV20gFuQVVfeXFMUFdRZ2M4UTBfNnRRZUFRZmhrZHdzQkZldXJPYk52Uk9vOFpLcDF5SFFmUi1QZE1mb3hnVEhhQmFGYWRmLVJXNXR4NGVCOGZ5SmthME5tYmtJbVRkcVNTWHlpUDRRZDdPSndCTUNha3c?oc=5"
+  },
+  {
+   "id": "c76106a0e41b",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"취약계층 대출 챙겨라\"…금융권 포용책임자 신설 바람",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:05",
+   "url": "https://www.hankyung.com/article/202612313379i"
   },
   {
    "id": "ed14fc8e210f",
@@ -1567,7 +1675,7 @@
    "id": "0d3dcfe89b06",
    "cat": "경제",
    "tags": [],
-   "title": "회장님 앞에서 불닭 먹고 승진 요청…외국인들 열광한 이유",
+   "title": "회장님 앞에서 불닭 먹고 승진 요청…외국인들 열광한 이유 [영상]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-31 11:26",
@@ -1775,7 +1883,7 @@
    "id": "fc9c36a44009",
    "cat": "경제",
    "tags": [],
-   "title": "50억 쓸어담고 사라졌다…160만개 팔린 '의문의 핫템' 뭐길래 [2026 트렌드워치③]",
+   "title": "5000원 패딩 조끼도, 컵라면도…고민할 틈도 없이 '품절' [2026 트렌드워치③]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2026-12-31 11:00",
@@ -42997,114 +43105,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-25 09:01",
    "url": "https://www.hankyung.com/article/202612241217i"
-  },
-  {
-   "id": "e872fd6ed14d",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성·LG, CES서 차세대 AI 가전·TV 뽐낸다",
-   "desc": "[지디넷코리아]삼성전자와 LG전자가 새해 1월 6~9일(현지시간) 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 CES 2027에서 차세대 인공지능(AI) 가전과 디스플레이 신제품을 공개한다. 25일 업계…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-25 09:00",
-   "url": "https://zdnet.co.kr/view/?no=20261224170002"
-  },
-  {
-   "id": "afc0ceec5c8b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법 서명키로 - 천지일보",
-   "desc": "트럼프, 대중 반도체 수출통제법 서명키로 천지일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9McXdYcGN0aEYyN0ZFemRvcnJjdnhpUWhDaU1UOERoWU5ocDFOR2xjaTJaOTlEMWZWUExKREkwTVlKME5mZ09vbWxUc3JreGMxMXNpZ0FCbUkwV1IxTHFzNWg5NnlYZUJRd2c?oc=5"
-  },
-  {
-   "id": "ae673a91281a",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"예약 놓쳤어도\"…크리스마스 연휴 가볼 만한 유통가 명소 [정지은의 유통킥]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-25 09:00",
-   "url": "https://www.hankyung.com/article/202612249563i"
-  },
-  {
-   "id": "45bf6aa5b512",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대적국 첨단 반도체 수출통제법안 서명한다 - 파이낸셜뉴스",
-   "desc": "트럼프, 대적국 첨단 반도체 수출통제법안 서명한다 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdGxKa1l1SWIydHpLdmdVOEJBRnRBazM0TEV0RE9SdmI2enRVVHhPajdxV1pKX3J3Vk1hQk5nZW5vVXlKSVZWXzFscEVuMC0tc051ZExfMVllUQ?oc=5"
-  },
-  {
-   "id": "664e52bd175f",
-   "cat": "증권",
-   "tags": [],
-   "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-25 09:00",
-   "url": "https://www.hankyung.com/article/2026122497156"
-  },
-  {
-   "id": "a09e827a145f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국, 트럼프 반도체 수출통제법 서명 예고에 강력 반발 ···보복과 협상의 시간 오나 - 경향신문",
-   "desc": "중국, 트럼프 반도체 수출통제법 서명 예고에 강력 반발 ···보복과 협상의 시간 오나 경향신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:59",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PUmNfNkpHMld2TDFBand6VENrVGZBSjd0NHJFeWk3dTZBWDR6Wko5U2xGd1VXTWlNNWpwSlF2XzFZY2NCQXI3UWZGVGdhamFFUmkxMGFCallkQdIBX0FVX3lxTE9MVlg0cHY2YmlQRUR1STlqV1luY09UQVM1SmkwT1FpeVRDZ0E2V1J2TkVDM21taWdobDdYclducFBaUXQ3WlhqZ0xKU1U1N29DZTQ2djR2VS05dUpPSk80?oc=5"
-  },
-  {
-   "id": "db8d15d3c66d",
-   "cat": "업무",
-   "tags": [],
-   "title": "해킹 쇼크 딛고 새해 'AI 금융' 원년맞는다",
-   "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-25 08:58",
-   "url": "https://zdnet.co.kr/view/?no=20261221101825"
-  },
-  {
-   "id": "7703e3e6a329",
-   "cat": "사회",
-   "tags": [],
-   "title": "[부고] 박성재(로폼 AI센터장)씨 모친상",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-25 08:54",
-   "url": "https://www.hankyung.com/article/202612251860i"
-  },
-  {
-   "id": "68b36a080720",
-   "cat": "IT",
-   "tags": [],
-   "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다",
-   "desc": "[지디넷코리아]인공지능(AI) 에이전트가 소프트웨어(SW) 시장을 잠식할 것이라는 우려와 달리 글로벌 SW 산업의 성장세는 오히려 빨라진 것으로 나타났다. AI 확산이 일부 SW 제품 수요를 위협하는 동시에 새로운…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-25 08:53",
-   "url": "https://zdnet.co.kr/view/?no=20261224173233"
-  },
-  {
-   "id": "7beac179c07c",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중국 수출통제법안에 거부권 행사 안하고 서명할 것\" - 연합뉴스TV",
-   "desc": "트럼프 \"대중국 수출통제법안에 거부권 행사 안하고 서명할 것\" 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:53",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxNVUxQktTVzhCTmRZaG15U1NMSVFiTzR2WGYtT1REZnZLWlZwQkg2SGEyMnBlaGFxMVRwbXp2dkNuUUppWGp5eWxwN0loSEFjNkwtZG4tUWFSUmtwT1JCdkpVQ0tqc0U?oc=5"
   }
  ]
 }

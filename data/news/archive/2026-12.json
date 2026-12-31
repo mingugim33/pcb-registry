@@ -1,7 +1,55 @@
 {
  "month": "2026-12",
- "count": 20530,
+ "count": 20540,
  "items": [
+  {
+   "id": "309326c97798",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)3S - [기재정정]단일판매ㆍ공급계약체결(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:13",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900536"
+  },
+  {
+   "id": "6a33a3d35ee1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)삼보산업 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:05",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000414"
+  },
+  {
+   "id": "d3e7114cf41d",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 15:03",
+   "url": "https://www.hankyung.com/article/202612313684i"
+  },
+  {
+   "id": "2d8bd05669fa",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)KTcs - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:02",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800512"
+  },
   {
    "id": "25b4c40d8fda",
    "cat": "공시",
@@ -124,6 +172,26 @@
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qUUVDVDhWc3BWZ2VrNklfMDRzLXJvd3RlS3RWQ0dtX1pBendIWlYyQW5iVnRKQ1gwWXNYU2I1eHIwRXA1clhaVjA4cw?oc=5"
   },
   {
+   "id": "1226dcc3a95e",
+   "cat": "경제",
+   "tags": [],
+   "title": "이미경 CJ 부회장, 美 버라이어티 '영향력 있는 경영진 121인' 선정",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:43",
+   "url": "https://www.hankyung.com/article/202612313587g"
+  },
+  {
+   "id": "193713374d46",
+   "cat": "증권",
+   "tags": [],
+   "title": "새해 주도주 찾으려면 1월 수익률 '2등 업종'에 주목하라",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2026-12-31 14:42",
+   "url": "https://www.hankyung.com/article/202612313624i"
+  },
+  {
    "id": "e748c9f94ec3",
    "cat": "IT",
    "tags": [],
@@ -191,6 +259,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:32",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000367"
+  },
+  {
+   "id": "cfee0d5aa491",
+   "cat": "업무",
+   "tags": [],
+   "title": "\"한국오면 1000억 쏩니다\"…반도체 '슈퍼乙' 모시기 경쟁",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:32",
+   "url": "https://www.hankyung.com/article/202612313604i"
   },
   {
    "id": "344e902695df",
@@ -315,6 +393,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000334"
   },
   {
+   "id": "d32e4ed9c907",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] '샘플링' 관행 깼다…삼성전기 X레이로 AI 부품 전수검사",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:25",
+   "url": "https://www.hankyung.com/article/202612313591i"
+  },
+  {
    "id": "a131fec8a9d3",
    "cat": "공시",
    "tags": [
@@ -373,6 +461,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:16",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000319"
+  },
+  {
+   "id": "50663cb0b763",
+   "cat": "업무",
+   "tags": [],
+   "title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:14",
+   "url": "https://www.hankyung.com/article/202612313542i"
   },
   {
    "id": "916d4757c32d",
@@ -470,6 +568,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 14:06",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pdDU5VnhCTjhWRFJpLUhCZC1RdkpBeFNqNzh6ZzFWVjNIVmJnN1pGLXlyTWJ4TElnSTFzNEVJRzlqSVhfa2xneXh6X3V2S0JNU2xoOUZBY3V3MzZmNVpMcEtZay1mcFV20gFuQVVfeXFMUFdRZ2M4UTBfNnRRZUFRZmhrZHdzQkZldXJPYk52Uk9vOFpLcDF5SFFmUi1QZE1mb3hnVEhhQmFGYWRmLVJXNXR4NGVCOGZ5SmthME5tYmtJbVRkcVNTWHlpUDRRZDdPSndCTUNha3c?oc=5"
+  },
+  {
+   "id": "c76106a0e41b",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"취약계층 대출 챙겨라\"…금융권 포용책임자 신설 바람",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2026-12-31 14:05",
+   "url": "https://www.hankyung.com/article/202612313379i"
   },
   {
    "id": "ed14fc8e210f",
