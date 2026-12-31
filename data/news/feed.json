@@ -1,7 +1,103 @@
 {
- "updated": "2026-12-31 14:45",
+ "updated": "2026-12-31 15:00",
  "count": 4000,
  "items": [
+  {
+   "id": "25b4c40d8fda",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼부토건 - 유상증자또는주식관련사채등의발행결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800485"
+  },
+  {
+   "id": "b91e961594cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)메타케어 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000394"
+  },
+  {
+   "id": "46417bd85cbf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이치브이엠 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900509"
+  },
+  {
+   "id": "35cd5170f1eb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)크로넥스 - 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231600483"
+  },
+  {
+   "id": "7a116a29e609",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동아지질 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800479"
+  },
+  {
+   "id": "cd7a1a623fca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)무림P&P - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800466"
+  },
+  {
+   "id": "80dede26b787",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이니텍 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900454"
+  },
+  {
+   "id": "d5e41f768824",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 중국차 미국 판매 금지법 서명…정제구리에는 15% 관세 - 연합뉴스TV",
+   "desc": "트럼프, 중국차 미국 판매 금지법 서명…정제구리에는 15% 관세 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 14:47",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JWFB2R3JZWS1mMy1NU2k5RGtUWVRqbHAwWGY4WlkzcXB0blhDT2dMV3pad0ZaYmVqTGpVakh3azM0ZV92LXpJUHFpci1oMUNwbDJxR3VrMElzRDNRQXJpV185X01tNGM?oc=5"
+  },
   {
    "id": "b5b210e9a128",
    "cat": "업무",
@@ -9,11 +105,33 @@
     "거래량·특징주",
     "통상·관세"
    ],
-   "title": "트럼프, 내년부터 수입 정제구리에 15% 관세 부과…국제 구리값 15% 급등 - 아주경제",
-   "desc": "트럼프, 내년부터 수입 정제구리에 15% 관세 부과…국제 구리값 15% 급등 아주경제",
+   "title": "트럼프, 내년부터 수입 정제구리에 15% 관세 부과…국제 구리값 9% 급등 - 아주경제",
+   "desc": "트럼프, 내년부터 수입 정제구리에 15% 관세 부과…국제 구리값 9% 급등 아주경제",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 14:43",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1UmxfbDdSLWVXdThseWN3eHZqWnIxbS14SlZySkltTjlyM3lxNU5WSXV2WVNuVmhLZU15Zko4cGJvemFnR0ItMGdTSWpTSVozX253OXBReGw3QQ?oc=5"
+  },
+  {
+   "id": "08506e496230",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 캐나다산 돼지고기·수산물 관세 2년 더 면제 - 재경일보",
+   "desc": "중국, 캐나다산 돼지고기·수산물 관세 2년 더 면제 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 14:43",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qUUVDVDhWc3BWZ2VrNklfMDRzLXJvd3RlS3RWQ0dtX1pBendIWlYyQW5iVnRKQ1gwWXNYU2I1eHIwRXA1clhaVjA4cw?oc=5"
+  },
+  {
+   "id": "e748c9f94ec3",
+   "cat": "IT",
+   "tags": [],
+   "title": "'SK하이닉스 협력사' BKM, CNS시스템즈 특허분쟁 법원으로",
+   "desc": "[지디넷코리아]SK하이닉스의 특수배관 협력사 BKM(비케이엠)이 특허법원에 CNS시스템즈(씨앤에스시스템즈)의 특허침해를 재차 주장했다. 앞서 특허심판원은 CNS시스템즈가 BKM의 특허를 침해하지 않았다고 판단한 바…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:40",
+   "url": "https://zdnet.co.kr/view/?no=20261231142400"
   },
   {
    "id": "1c67859312f7",
@@ -38,6 +156,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000360"
+  },
+  {
+   "id": "3974eb648c9e",
+   "cat": "IT",
+   "tags": [],
+   "title": "채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창",
+   "desc": "[지디넷코리아]채승언 대보정보통신 대표가 하이패스 보급과 교통사고 예방 기술 개발 등 국내 지능형교통체계(ITS) 발전에 기여한 공로로 정부 표창을 받았다.대보정보통신은 채승언 대표가 부총리 겸 재정경제부 장관 표창…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:34",
+   "url": "https://zdnet.co.kr/view/?no=20261231143411"
   },
   {
    "id": "5568de55cf61",
@@ -75,6 +203,58 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:31",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900424"
+  },
+  {
+   "id": "78d40a1a69aa",
+   "cat": "IT",
+   "tags": [],
+   "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열",
+   "desc": "[지디넷코리아]메타가 인공지능(AI) 경쟁에서 이기기 위해 책 수백만 권을 사들여 데이터를 확보한 사실이 뒤늦게 알려졌다. 오픈AI와 앤트로픽, 구글도 데이터 확보에 적극적으로 나서고 있다. AI 기업 간 경쟁이 갈…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:31",
+   "url": "https://zdnet.co.kr/view/?no=20261231141357"
+  },
+  {
+   "id": "6bd5995d92af",
+   "cat": "IT",
+   "tags": [
+    "공시"
+   ],
+   "title": "CJ대한통운 평택 사업장서 근로자 사망...산재 여부 조사",
+   "desc": "[지디넷코리아]CJ대한통운 평택 야적장에서 근로자 1명이 심정지 상태로 발견돼 병원으로 이송됐으나 사망하는 사고가 발생했다.30일 CJ제일제당 공시에 따르면 자회사 CJ대한통운은 이날 경기도 평택시 포승읍 포승공단로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:31",
+   "url": "https://zdnet.co.kr/view/?no=20261231140035"
+  },
+  {
+   "id": "8011ac4bb61b",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼양맨 유튜브 영상, 공개 13일 만 조회수 200만 돌파",
+   "desc": "[지디넷코리아]김정수 삼양식품 회장이 직접 불닭볶음면을 맛보는 유튜브 영상이 해외 시청자 관심을 끌며 조회수 200만을 기록했다.삼양식품 지주사인 삼양라운드스퀘어는 김 회장과 전병우 COO가 출연한 자체 유튜브 채널…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:31",
+   "url": "https://zdnet.co.kr/view/?no=20261231132902"
+  },
+  {
+   "id": "91521034cef7",
+   "cat": "IT",
+   "tags": [],
+   "title": "아이티센, K-에듀파인 협상 결렬에 KERIS 상대 가처분 신청",
+   "desc": "[지디넷코리아]아이티센이 2170억원 규모 K-에듀파인 구축 사업 기술협상 결렬에 반발해 한국교육학술정보원(KERIS)을 상대로 법적 대응에 나섰다.31일 IT서비스 업계에 따르면 아이티센은 지난 29일 KERIS와…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:30",
+   "url": "https://zdnet.co.kr/view/?no=20261231142844"
+  },
+  {
+   "id": "e78da7d37fd9",
+   "cat": "IT",
+   "tags": [],
+   "title": "새해 어떤 게임 즐길까…2027년 국산 기대작 8선",
+   "desc": "[지디넷코리아]국내 주요 게임사가 2027년 정미년 새해 다양한 장르의 신작을 선보인다.카카오게임즈가 새해 1월 MMORPG '오딘Q: 발키리스콜'(이하 오딘Q)을 출시한다. 넥슨과 엔씨, 크래프톤, 넷마블 등도 신…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:30",
+   "url": "https://zdnet.co.kr/view/?no=20261231132710"
   },
   {
    "id": "5fe4cdab7910",
@@ -984,6 +1164,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 12:35",
    "url": "https://zdnet.co.kr/view/?no=20261231123455"
+  },
+  {
+   "id": "e5e50191831a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 장벽 뚫은 중국산 전기차 플랫폼 - 다나와 자동차",
+   "desc": "미국 관세 장벽 뚫은 중국산 전기차 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:33",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jMmJBUlNGWkUyelhiWE9MT0p3dnZLVUlPazF6ZEkwU0RkWEVXSnNyTVl0REJsN00yb1NXaS1rWGpzVkZSYUJMRlBjdEtrVXZRMTc3dzJtdzJ5QkJwdVE?oc=5"
   },
   {
    "id": "b5e290092973",
@@ -42913,194 +43105,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 08:53",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxNVUxQktTVzhCTmRZaG15U1NMSVFiTzR2WGYtT1REZnZLWlZwQkg2SGEyMnBlaGFxMVRwbXp2dkNuUUppWGp5eWxwN0loSEFjNkwtZG4tUWFSUmtwT1JCdkpVQ0tqc0U?oc=5"
-  },
-  {
-   "id": "1631de39d795",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출통제법 서명할것\"…중국 \"단호히 대응\" - 파이낸셜뉴스",
-   "desc": "트럼프 \"대중 반도체 수출통제법 서명할것\"…중국 \"단호히 대응\" 파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:53",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hMndNYkZVZWQzb2dIZl9YVGtwRkpIb3R2SndzZW1zYUtxZUVpVHhxeG5fS0hFSnlCeWFraklhS3BPM1czRllHQ0M0ei1BUFRPSVNsV2loa1lWQQ?oc=5"
-  },
-  {
-   "id": "6b779b465b57",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출통제법 서명할것\"…중국 \"단호히 대응\" - 부산파이낸셜뉴스",
-   "desc": "트럼프 \"대중 반도체 수출통제법 서명할것\"…중국 \"단호히 대응\" 부산파이낸셜뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:53",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PV3RLQ2NpNTlLU0s5WUJyMGdLdnRtRXBqVi1uNDMzSjVtRTNDdUhuTW0xYW1hdXpiUXZOS1JnemlhUWFaQm5ibDdEOWdXSmRqYjNBYnJZZEpiZTZ3?oc=5"
-  },
-  {
-   "id": "3557245a746c",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중국 수출통제법안에 거부권 행사 안하고 서명할 것\" - 연합뉴스 한민족센터",
-   "desc": "트럼프 \"대중국 수출통제법안에 거부권 행사 안하고 서명할 것\" 연합뉴스 한민족센터",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:53",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VeHV2XzhMU1lGbHJnQTRuRWNvVFM3Q0IzNDNmVW9aamxPV3hieU05cGIwSFZBRmg2WThfSURJWUdSa19CeW1rTnYtd29EdnZlRUF3ZjlFRWYxX3laQkFxb3ltdlVuZTRXcVRlUmtmZ3ZYRGp0?oc=5"
-  },
-  {
-   "id": "2be247301457",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중국 수출통제법안에 거부권 행사 안하고 서명할 것\" - 연합뉴스",
-   "desc": "트럼프 \"대중국 수출통제법안에 거부권 행사 안하고 서명할 것\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:53",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmdlZCZkoxVDlvNlk1Y0FaY3Q0OTBnX0h6S1dtb3BDUk5SV3lDZ0lMUzFNc2UwTGF0ZVF3aDZaOWxMclUyb3ljbUwwNnNOVVBkV1hOaVdrTDJjaFHSAWBBVV95cUxPOU9wX29KQTlSeUlDYTUxVXVrdmFNUm9MVUdfdjZHZEJzcy1XYXZSSURUZlJNNXRVcFNTazFqR0hpMHRiSDRZUkJYMWpOSjNuajJERW04Vy1yeVMwdnRWdXo?oc=5"
-  },
-  {
-   "id": "4a7a40c62d5e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법 서명키로…中 대응 예고 - 아주경제",
-   "desc": "트럼프, 대중 반도체 수출통제법 서명키로…中 대응 예고 아주경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:52",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZkphVWZSMzNVbU42NWRYcEhLSFliNzhzTzcwXzNnZExBUkcwOEtVekx6MlJBdFZyRndMbmJYN2p6QXJLQjVlX0tFWUViZVU1VFdWRWZPYnNwZw?oc=5"
-  },
-  {
-   "id": "5c92cf051347",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법 서명키로…中 대응 예고 - m.ajuabc.co.kr",
-   "desc": "트럼프, 대중 반도체 수출통제법 서명키로…中 대응 예고 m.ajuabc.co.kr",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:52",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kMHJLS2FtREh0MFJERlE1UGxsclAyM01Vb0JzY2RVVWZmQXBPOTFXaFFUWXhzTDF3dGRYSnlOWXg1RlBCc3hVdzRHRVRwcG5nMU51MGQxa1k1dmFQVXhqMXRwdmpYZEF3RlhrMEQ0MA?oc=5"
-  },
-  {
-   "id": "80377a38a23d",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"친구 데리고 데이트 나간다\"...달라지는 연애 풍속도",
-   "desc": "[지디넷코리아]새해에는 친구와 함께 데이트하고 연애 상대에 대한 조언을 구하는 문화가 확산될 전망이다. 글로벌 데이팅 앱 틴더가 공개한 조사에 따르면 연애 과정에 친구가 깊숙이 관여하는 경향이 확인됐다.최근 틴더가…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-25 08:51",
-   "url": "https://zdnet.co.kr/view/?no=20261224181817"
-  },
-  {
-   "id": "78d0dcceb6f3",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[김대호 진단] 휴전 하룻만에...트럼프 반도체 수출통제법 서명 - 글로벌이코노믹",
-   "desc": "[김대호 진단] 휴전 하룻만에...트럼프 반도체 수출통제법 서명 글로벌이코노믹",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:46",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNak9VYV9GZzFHZ3VXR0JUT0VRdEpPbDRVaFhIeldTT3JuS2Z2Y0I0WDlwM2dvR2dSNFVwMVhabV9nRkNQX3Q2WUVYakNMT2F2SnJUWDZnX2hxYWh5bzBtemZsM0JSQUh6WmlheGFDb2pkSmdqSzNlc3JBTjY0ZlowamFxREg?oc=5"
-  },
-  {
-   "id": "077053bd3cf5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “대중 반도체 수출통제법 서명할 것…세부사항 대통령에 달려” - 아시아경제",
-   "desc": "트럼프 “대중 반도체 수출통제법 서명할 것…세부사항 대통령에 달려” 아시아경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:46",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY3oyTWVNdklBQzNRS0lBNDVUcXUwV0R1aVY4QkhGOUJxREx3RHZhd04za3hHTlFad2JOSWV4czhyNm5COTFBY19LVVNtMGp4LUJtTUZabEh1S2w4cGFQWGdQTnRIakEzRHJmUUJaeFhTa1RRd2Zqd0FuTU12SVFWcDNR?oc=5"
-  },
-  {
-   "id": "fa7b20f8a0d4",
-   "cat": "IT",
-   "tags": [],
-   "title": "홀로 남은 아기 코끼리 울자…가족 모두 돌아왔다",
-   "desc": "[지디넷코리아]어미를 잃고 홀로 남겨진 생후 4개월 된 아기 코끼리가 가족의 보살핌을 받는 모습이 관찰됐다. 자신의 새끼를 잃은 이모 코끼리가 조카 코끼리에게 대신 젖을 먹이는가 하면, 무리에서 뒤처진 아기 코끼리가…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-25 08:45",
-   "url": "https://zdnet.co.kr/view/?no=20261224184017"
-  },
-  {
-   "id": "2f30f3f6805a",
-   "cat": "IT",
-   "tags": [],
-   "title": "평일엔 전기차, 주말엔 하이브리드...새해 PHEV 뭐 살까",
-   "desc": "[지디넷코리아]새해 국내 자동차 시장에서 플러그인하이브리드(PHEV) 차량을 둘러싼 경쟁이 한층 치열해질 전망이다. 그동안 고가 수입차 중심이었던 시장에 3000만원대 중국산 차량부터 4000만원대 국산 스포츠유틸리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-25 08:39",
-   "url": "https://zdnet.co.kr/view/?no=20261224133937"
-  },
-  {
-   "id": "e613367b1d05",
-   "cat": "사회",
-   "tags": [],
-   "title": "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-25 08:36",
-   "url": "https://www.hankyung.com/article/2026122518407"
-  },
-  {
-   "id": "e59f9fc0fe2d",
-   "cat": "업무",
-   "tags": [],
-   "title": "美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-25 08:30",
-   "url": "https://www.hankyung.com/article/202612241526i"
-  },
-  {
-   "id": "72e3a52f142e",
-   "cat": "경제",
-   "tags": [],
-   "title": "랍스터 한 접시에 인생 바뀐 남자…1700억 사업 일궜다 [권용훈의 직업불만족(族)]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-25 08:30",
-   "url": "https://www.hankyung.com/article/202612152091i"
-  },
-  {
-   "id": "d836f031e111",
-   "cat": "증권",
-   "tags": [],
-   "title": "美 저소득층 장바구니에 달렸다…한숨 돌린 월마트·크로거",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-25 08:30",
-   "url": "https://www.hankyung.com/article/202612241236i"
-  },
-  {
-   "id": "8d96b5eb5f06",
-   "cat": "증권",
-   "tags": [],
-   "title": "성탄절 '디에이치 반포124' 공개한 현대건설, 내년 주가는?",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-25 08:30",
-   "url": "https://www.hankyung.com/article/202612240972i"
-  },
-  {
-   "id": "2030004da0c8",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “반도체 수출통제법 서명할 것”…中 “단호히 대응” - 동아일보",
-   "desc": "트럼프 “반도체 수출통제법 서명할 것”…中 “단호히 대응” 동아일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 08:29",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDZnZ4SXg2VmtHYkoxb2UteU5KMklMVm5JSlFRS05BNk5uUlBlQlhfRXZkNHhOZ2lWM2VYUWtuTjAwc2VnWXRuT1gwYlMxZ25kdnA3MDhweHVOZVlzT1h3c2pQeEZyTDBSUWJJNldXa2xDckHSAWZBVV95cUxNbUpMVGFqc3N2NENlSWgzQzZOTGNZSmdxbUJSYXdWQzA5R2xyLVdYajhEakp1UWZFMDZjWTBtQjhmb1FJaEhBaG1xYmhwZXQ3elRQX01KcmhDUnVxZXhPVl9RZ2pxTnc?oc=5"
   }
  ]
 }

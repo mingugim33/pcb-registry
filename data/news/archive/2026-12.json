@@ -1,7 +1,103 @@
 {
  "month": "2026-12",
- "count": 20513,
+ "count": 20530,
  "items": [
+  {
+   "id": "25b4c40d8fda",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼부토건 - 유상증자또는주식관련사채등의발행결과(자율공시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:00",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800485"
+  },
+  {
+   "id": "b91e961594cb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)메타케어 - 주요사항보고서(자기전환사채만기전취득결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:59",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000394"
+  },
+  {
+   "id": "46417bd85cbf",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)에이치브이엠 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900509"
+  },
+  {
+   "id": "35cd5170f1eb",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)크로넥스 - 전환사채(해외전환사채포함)발행후만기전사채취득",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:57",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231600483"
+  },
+  {
+   "id": "7a116a29e609",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)동아지질 - 투자판단관련주요경영사항",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:54",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800479"
+  },
+  {
+   "id": "cd7a1a623fca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)무림P&P - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800466"
+  },
+  {
+   "id": "80dede26b787",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)이니텍 - [기재정정]최대주주변경을수반하는주식담보제공계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 14:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900454"
+  },
+  {
+   "id": "d5e41f768824",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 중국차 미국 판매 금지법 서명…정제구리에는 15% 관세 - 연합뉴스TV",
+   "desc": "트럼프, 중국차 미국 판매 금지법 서명…정제구리에는 15% 관세 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 14:47",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JWFB2R3JZWS1mMy1NU2k5RGtUWVRqbHAwWGY4WlkzcXB0blhDT2dMV3pad0ZaYmVqTGpVakh3azM0ZV92LXpJUHFpci1oMUNwbDJxR3VrMElzRDNRQXJpV185X01tNGM?oc=5"
+  },
   {
    "id": "b5b210e9a128",
    "cat": "업무",
@@ -14,6 +110,28 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 14:43",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1UmxfbDdSLWVXdThseWN3eHZqWnIxbS14SlZySkltTjlyM3lxNU5WSXV2WVNuVmhLZU15Zko4cGJvemFnR0ItMGdTSWpTSVozX253OXBReGw3QQ?oc=5"
+  },
+  {
+   "id": "08506e496230",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 캐나다산 돼지고기·수산물 관세 2년 더 면제 - 재경일보",
+   "desc": "중국, 캐나다산 돼지고기·수산물 관세 2년 더 면제 재경일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 14:43",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qUUVDVDhWc3BWZ2VrNklfMDRzLXJvd3RlS3RWQ0dtX1pBendIWlYyQW5iVnRKQ1gwWXNYU2I1eHIwRXA1clhaVjA4cw?oc=5"
+  },
+  {
+   "id": "e748c9f94ec3",
+   "cat": "IT",
+   "tags": [],
+   "title": "'SK하이닉스 협력사' BKM, CNS시스템즈 특허분쟁 법원으로",
+   "desc": "[지디넷코리아]SK하이닉스의 특수배관 협력사 BKM(비케이엠)이 특허법원에 CNS시스템즈(씨앤에스시스템즈)의 특허침해를 재차 주장했다. 앞서 특허심판원은 CNS시스템즈가 BKM의 특허를 침해하지 않았다고 판단한 바…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:40",
+   "url": "https://zdnet.co.kr/view/?no=20261231142400"
   },
   {
    "id": "1c67859312f7",
@@ -38,6 +156,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000360"
+  },
+  {
+   "id": "3974eb648c9e",
+   "cat": "IT",
+   "tags": [],
+   "title": "채승언 대보정보통신 대표, 지능형교통체계 확산 공로로 부총리 표창",
+   "desc": "[지디넷코리아]채승언 대보정보통신 대표가 하이패스 보급과 교통사고 예방 기술 개발 등 국내 지능형교통체계(ITS) 발전에 기여한 공로로 정부 표창을 받았다.대보정보통신은 채승언 대표가 부총리 겸 재정경제부 장관 표창…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:34",
+   "url": "https://zdnet.co.kr/view/?no=20261231143411"
   },
   {
    "id": "5568de55cf61",
@@ -75,6 +203,58 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:31",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900424"
+  },
+  {
+   "id": "78d40a1a69aa",
+   "cat": "IT",
+   "tags": [],
+   "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열",
+   "desc": "[지디넷코리아]메타가 인공지능(AI) 경쟁에서 이기기 위해 책 수백만 권을 사들여 데이터를 확보한 사실이 뒤늦게 알려졌다. 오픈AI와 앤트로픽, 구글도 데이터 확보에 적극적으로 나서고 있다. AI 기업 간 경쟁이 갈…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:31",
+   "url": "https://zdnet.co.kr/view/?no=20261231141357"
+  },
+  {
+   "id": "6bd5995d92af",
+   "cat": "IT",
+   "tags": [
+    "공시"
+   ],
+   "title": "CJ대한통운 평택 사업장서 근로자 사망...산재 여부 조사",
+   "desc": "[지디넷코리아]CJ대한통운 평택 야적장에서 근로자 1명이 심정지 상태로 발견돼 병원으로 이송됐으나 사망하는 사고가 발생했다.30일 CJ제일제당 공시에 따르면 자회사 CJ대한통운은 이날 경기도 평택시 포승읍 포승공단로…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:31",
+   "url": "https://zdnet.co.kr/view/?no=20261231140035"
+  },
+  {
+   "id": "8011ac4bb61b",
+   "cat": "IT",
+   "tags": [],
+   "title": "삼양맨 유튜브 영상, 공개 13일 만 조회수 200만 돌파",
+   "desc": "[지디넷코리아]김정수 삼양식품 회장이 직접 불닭볶음면을 맛보는 유튜브 영상이 해외 시청자 관심을 끌며 조회수 200만을 기록했다.삼양식품 지주사인 삼양라운드스퀘어는 김 회장과 전병우 COO가 출연한 자체 유튜브 채널…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:31",
+   "url": "https://zdnet.co.kr/view/?no=20261231132902"
+  },
+  {
+   "id": "91521034cef7",
+   "cat": "IT",
+   "tags": [],
+   "title": "아이티센, K-에듀파인 협상 결렬에 KERIS 상대 가처분 신청",
+   "desc": "[지디넷코리아]아이티센이 2170억원 규모 K-에듀파인 구축 사업 기술협상 결렬에 반발해 한국교육학술정보원(KERIS)을 상대로 법적 대응에 나섰다.31일 IT서비스 업계에 따르면 아이티센은 지난 29일 KERIS와…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:30",
+   "url": "https://zdnet.co.kr/view/?no=20261231142844"
+  },
+  {
+   "id": "e78da7d37fd9",
+   "cat": "IT",
+   "tags": [],
+   "title": "새해 어떤 게임 즐길까…2027년 국산 기대작 8선",
+   "desc": "[지디넷코리아]국내 주요 게임사가 2027년 정미년 새해 다양한 장르의 신작을 선보인다.카카오게임즈가 새해 1월 MMORPG '오딘Q: 발키리스콜'(이하 오딘Q)을 출시한다. 넥슨과 엔씨, 크래프톤, 넷마블 등도 신…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 14:30",
+   "url": "https://zdnet.co.kr/view/?no=20261231132710"
   },
   {
    "id": "5fe4cdab7910",
@@ -984,6 +1164,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 12:35",
    "url": "https://zdnet.co.kr/view/?no=20261231123455"
+  },
+  {
+   "id": "e5e50191831a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 관세 장벽 뚫은 중국산 전기차 플랫폼 - 다나와 자동차",
+   "desc": "미국 관세 장벽 뚫은 중국산 전기차 플랫폼 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:33",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jMmJBUlNGWkUyelhiWE9MT0p3dnZLVUlPazF6ZEkwU0RkWEVXSnNyTVl0REJsN00yb1NXaS1rWGpzVkZSYUJMRlBjdEtrVXZRMTc3dzJtdzJ5QkJwdVE?oc=5"
   },
   {
    "id": "b5e290092973",
