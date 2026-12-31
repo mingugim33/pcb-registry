@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-31 15:45",
+ "updated": "2026-12-31 16:00",
  "count": 4000,
  "items": [
+  {
+   "id": "fd4920e35ce9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑사이엔씨 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900622"
+  },
+  {
+   "id": "64a73b5fe155",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800648"
+  },
+  {
+   "id": "490e97bc1c50",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성물산 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800631"
+  },
+  {
+   "id": "5e1005d7b8f2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱글로벌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800627"
+  },
+  {
+   "id": "55e43bddc6b1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성물산 - [기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800639"
+  },
+  {
+   "id": "a9282ce98c52",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 캐나다산 돼지고기·해삼 등 25% 추가 관세 2년 유예 - 뉴스1",
+   "desc": "中, 캐나다산 돼지고기·해삼 등 25% 추가 관세 2년 유예 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 15:48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHMG4xaWhXdjdSNHdUZm1JSmtUY2dlX3l3WFZ0WnRTcVZxdi1nN0VoNm1hQ2RsZENZNTN2YkZrSl9DWlkzMWNLY1E4Z05ZYVM5YkNodzNvN0s4MUl2V3c?oc=5"
+  },
+  {
+   "id": "8f0075fdcfc3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)엔지브이아이 - 주권매매거래정지해제 (상장폐지에 따른 정리매매 개시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231600634"
+  },
   {
    "id": "66b8c20889e8",
    "cat": "공시",
@@ -25,6 +109,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 15:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900588"
+  },
+  {
+   "id": "f5745297f391",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"새해 1분기 D램 가격 상승...낸드는 하락\"",
+   "desc": "[지디넷코리아]새해 1분기 D램 가격은 상승세를 이어가고 낸드플래시 가격은 하락할 것이라고 시장조사업체 시그마인텔이 최근 전망했다. D램은 서버용 제품 계약가격 상승과 생산능력 재편 등으로 가격이 상승하고 있다. 낸…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 15:41",
+   "url": "https://zdnet.co.kr/view/?no=20261231153338"
   },
   {
    "id": "24039250f860",
@@ -75,6 +169,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000478"
   },
   {
+   "id": "abded8176366",
+   "cat": "IT",
+   "tags": [],
+   "title": "이관중 서울대 교수, 제40대 한국항공우주학회장에",
+   "desc": "[지디넷코리아]이관중 서울대 항공우주공학과 교수가 한국항공우주학회 제40대 회장에 선임돼 새해 1일부터 업무를 본격 시작한다.이 신임 회장은 1992년 서울대학교 항공공학과를 졸업했다. 동 대학교 항공우주공학과에서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 15:35",
+   "url": "https://zdnet.co.kr/view/?no=20261231153526"
+  },
+  {
    "id": "d9b749ec4470",
    "cat": "공시",
    "tags": [
@@ -121,6 +225,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 15:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800562"
+  },
+  {
+   "id": "a67845320d05",
+   "cat": "IT",
+   "tags": [],
+   "title": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+   "desc": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임 소재를 정하는 일이 주요 과제로 떠오를 전망이다.한국지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 15:30",
+   "url": "https://zdnet.co.kr/view/?no=20261231153009"
   },
   {
    "id": "aa0aaf7cb009",
@@ -42988,116 +43102,6 @@
    "src": "전자신문",
    "date": "2026-12-25 10:59",
    "url": "https://www.etnews.com/20261225000033"
-  },
-  {
-   "id": "86f0e4d9a8eb",
-   "cat": "일반",
-   "tags": [],
-   "title": "에이티즈, 2027년 5월 '日 도쿄돔' 첫 입성",
-   "desc": "그룹 에이티즈(ATEEZ)가 일본 도쿄돔 무대에 처음 오른다. 에이티즈는 지난 24일 월드투어 'ZERO TO ALL'의 일본 추가 공연을 2027년 5월 도쿄돔에서 연다고 알렸다. 당초 같은 해 2월 도쿄 요요기…",
-   "src": "전자신문",
-   "date": "2026-12-25 10:58",
-   "url": "https://www.etnews.com/20261225000032"
-  },
-  {
-   "id": "7d2821572687",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"서명은 하겠지만…\" 트럼프, 칩통제법 규제 여지 남겼다",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-25 10:56",
-   "url": "https://www.hankyung.com/article/2026122519717"
-  },
-  {
-   "id": "e8b40e4ae65d",
-   "cat": "사회",
-   "tags": [],
-   "title": "'뇌물 챙기고 이사 선출·채용 압력' 지역 농협 조합장 징역 5년 확정",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-25 10:40",
-   "url": "https://www.hankyung.com/article/202612251901i"
-  },
-  {
-   "id": "cbccee39497a",
-   "cat": "일반",
-   "tags": [
-    "신생·주목"
-   ],
-   "title": "“아마존 CEO, 오픈AI 비판 영화 '아티피셜' 배급포기 지시”",
-   "desc": "샘 올트먼 오픈AI 최고경영자(CEO)를 신랄하게 묘사한 영화 '아티피셜'을 두고 제작사 아마존이 이례적으로 배급을 포기하게 된 데는 최고경영자(CEO)의 지시가 있었던 것으로 드러났다. 24일(현지시간) 미국 일간…",
-   "src": "전자신문",
-   "date": "2026-12-25 10:40",
-   "url": "https://www.etnews.com/20261225000026"
-  },
-  {
-   "id": "1ad0f9e1b025",
-   "cat": "업무",
-   "tags": [],
-   "title": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-25 10:35",
-   "url": "https://www.hankyung.com/article/2026122519507"
-  },
-  {
-   "id": "6f6935351eb6",
-   "cat": "일반",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격",
-   "desc": "앤트로픽이 나스닥100 지수 편입 직후의 급락을 딛고 상장 이후 최고가를 기록하며 스페이스X의 시가총액을 바짝 뒤쫓았다. 앤트로픽은 24일(현지시간) 뉴욕증시에서 전 거래일보다 2.7% 오른 157.05달러 마감해…",
-   "src": "전자신문",
-   "date": "2026-12-25 10:34",
-   "url": "https://www.etnews.com/20261225000025"
-  },
-  {
-   "id": "243700e711d1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 성탄절에도 관세 강조…\"수입 무연탄에 100%\" - 마켓인",
-   "desc": "트럼프, 성탄절에도 관세 강조…\"수입 무연탄에 100%\" 마켓인",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:34",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BRWdjZk8zd29tOG9KU0JYV1A3enpnZ01LQ3BBUE5hbWFMOUZvNmQ5eW1kazlWdWNwcjE4U3hFLUxOQ0FzajNYYXZSVHlZS2tNaE42TjdOOGpxNTAwS2w2RkVOd29hT1dCb0tLWkFZWUh6Wmc?oc=5"
-  },
-  {
-   "id": "629505331a69",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 거부권 시사 하루 만에 입장 바꿔 “대중 반도체 수출통제법 서명할 것” - 위키트리",
-   "desc": "트럼프, 거부권 시사 하루 만에 입장 바꿔 “대중 반도체 수출통제법 서명할 것” 위키트리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:33",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NNF9XSTZBX2RLTUNUZy00YjBLdEoxbEJlX3NGRU9Fbi15eUlSMl9sQ2k2cUU3ekZ1YTRvcDVkdFdha0R5QzhjTmxTMVVyRElwaExZQzln?oc=5"
-  },
-  {
-   "id": "8ba2da562f38",
-   "cat": "일반",
-   "tags": [],
-   "title": "오픈AI, 첫 AI 기기 출시 채비…서울서도 마케팅 인력 채용",
-   "desc": "오픈AI가 첫 인공지능(AI) 기기 출시를 앞두고 오프라인 판매망 구축을 이끌 인력과 한국 시장을 맡을 하드웨어 마케팅 담당자 채용에 나섰다. 24일(현지시간) 미국 경제매체 비즈니스 인사이더(BI)에 따르면 오픈A…",
-   "src": "전자신문",
-   "date": "2026-12-25 10:30",
-   "url": "https://www.etnews.com/20261225000023"
-  },
-  {
-   "id": "a2a9b412690b",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 성탄절에도 관세 강조…\"수입 무연탄에 100%\" - 이데일리",
-   "desc": "트럼프, 성탄절에도 관세 강조…\"수입 무연탄에 100%\" 이데일리",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:29",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVFFVVVKSW1tRm82MXByUVl1UTVXZmVlYzRtd09KWUhwU1Q4T3Rkai1qT3l1OEJ5Y1lFNXhnLWE4Vjd5Y08xbFBsbWFrUUVhRjdTYWZkS0pJUWFNOE0yWDVGVUdJa1l1S2JKS0Q5Rk12eExMN05vV1hka21ZdzRTXw?oc=5"
   }
  ]
 }

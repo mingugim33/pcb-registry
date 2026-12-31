@@ -1,7 +1,91 @@
 {
  "month": "2026-12",
- "count": 20581,
+ "count": 20591,
  "items": [
+  {
+   "id": "fd4920e35ce9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)엑사이엔씨 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900622"
+  },
+  {
+   "id": "64a73b5fe155",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱 - [기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:51",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800648"
+  },
+  {
+   "id": "490e97bc1c50",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성물산 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800631"
+  },
+  {
+   "id": "5e1005d7b8f2",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)코오롱글로벌 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800627"
+  },
+  {
+   "id": "55e43bddc6b1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성물산 - [기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:50",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800639"
+  },
+  {
+   "id": "a9282ce98c52",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "中, 캐나다산 돼지고기·해삼 등 25% 추가 관세 2년 유예 - 뉴스1",
+   "desc": "中, 캐나다산 돼지고기·해삼 등 25% 추가 관세 2년 유예 뉴스1",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 15:48",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHMG4xaWhXdjdSNHdUZm1JSmtUY2dlX3l3WFZ0WnRTcVZxdi1nN0VoNm1hQ2RsZENZNTN2YkZrSl9DWlkzMWNLY1E4Z05ZYVM5YkNodzNvN0s4MUl2V3c?oc=5"
+  },
+  {
+   "id": "8f0075fdcfc3",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코넥스)엔지브이아이 - 주권매매거래정지해제 (상장폐지에 따른 정리매매 개시)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:48",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231600634"
+  },
   {
    "id": "66b8c20889e8",
    "cat": "공시",
@@ -25,6 +109,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 15:42",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900588"
+  },
+  {
+   "id": "f5745297f391",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"새해 1분기 D램 가격 상승...낸드는 하락\"",
+   "desc": "[지디넷코리아]새해 1분기 D램 가격은 상승세를 이어가고 낸드플래시 가격은 하락할 것이라고 시장조사업체 시그마인텔이 최근 전망했다. D램은 서버용 제품 계약가격 상승과 생산능력 재편 등으로 가격이 상승하고 있다. 낸…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 15:41",
+   "url": "https://zdnet.co.kr/view/?no=20261231153338"
   },
   {
    "id": "24039250f860",
@@ -75,6 +169,16 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000478"
   },
   {
+   "id": "abded8176366",
+   "cat": "IT",
+   "tags": [],
+   "title": "이관중 서울대 교수, 제40대 한국항공우주학회장에",
+   "desc": "[지디넷코리아]이관중 서울대 항공우주공학과 교수가 한국항공우주학회 제40대 회장에 선임돼 새해 1일부터 업무를 본격 시작한다.이 신임 회장은 1992년 서울대학교 항공공학과를 졸업했다. 동 대학교 항공우주공학과에서…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 15:35",
+   "url": "https://zdnet.co.kr/view/?no=20261231153526"
+  },
+  {
    "id": "d9b749ec4470",
    "cat": "공시",
    "tags": [
@@ -121,6 +225,16 @@
    "src": "DART 공시",
    "date": "2026-12-31 15:30",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800562"
+  },
+  {
+   "id": "a67845320d05",
+   "cat": "IT",
+   "tags": [],
+   "title": "NIA, 내년 12대 AI·디지털 트렌드 제시…AI 에이전트가 일과 일상 바꾼다",
+   "desc": "[지디넷코리아]내년에는 인공지능(AI) 에이전트가 기업과 공공기관 업무부터 소비자 거래, 연구개발까지 맡는 일이 늘면서 사람의 승인과 검토가 필요한 범위와 책임 소재를 정하는 일이 주요 과제로 떠오를 전망이다.한국지…",
+   "src": "ZDNet Korea",
+   "date": "2026-12-31 15:30",
+   "url": "https://zdnet.co.kr/view/?no=20261231153009"
   },
   {
    "id": "aa0aaf7cb009",
