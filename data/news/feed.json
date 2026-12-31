@@ -1,7 +1,115 @@
 {
- "updated": "2026-12-31 15:30",
+ "updated": "2026-12-31 15:45",
  "count": 4000,
  "items": [
+  {
+   "id": "66b8c20889e8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)탑머티리얼 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900598"
+  },
+  {
+   "id": "81b318bd7025",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)탑머티리얼 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900588"
+  },
+  {
+   "id": "24039250f860",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)BGF - [기재정정]신규시설투자등 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800603"
+  },
+  {
+   "id": "52a87d2483f8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성제약 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800579"
+  },
+  {
+   "id": "60078fb6fbb1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)아세아제지 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800590"
+  },
+  {
+   "id": "80824ad36eca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에스케이에코플랜트 - [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000478"
+  },
+  {
+   "id": "d9b749ec4470",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)BGF리테일 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800594"
+  },
+  {
+   "id": "9c1ead5477e9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제이에스링크 - [기재정정]주요사항보고서(전환사채매수선택권행사자지정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000476"
+  },
+  {
+   "id": "64f65e1a96ef",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK - [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000462"
+  },
   {
    "id": "b0a17cf9d966",
    "cat": "공시",
@@ -51,6 +159,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900570"
   },
   {
+   "id": "3c7e825df220",
+   "cat": "IT",
+   "tags": [],
+   "title": "셀트리온, 자가면역질환 바이오시밀러 '스테키마' 자동주사제 국내 허가",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 15:25",
+   "url": "https://www.hankyung.com/article/202612313750i"
+  },
+  {
+   "id": "7cac49d2f756",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 투자에 美 , 2%대 성장 유지",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:25",
+   "url": "https://www.hankyung.com/article/2026123127861"
+  },
+  {
    "id": "b74b387bb0cd",
    "cat": "사회",
    "tags": [],
@@ -59,6 +187,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-31 15:24",
    "url": "https://www.hankyung.com/article/202612313658H"
+  },
+  {
+   "id": "4944c7833b3d",
+   "cat": "국제",
+   "tags": [],
+   "title": "내수 위축 中, 수출도 둔화 예상",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:24",
+   "url": "https://www.hankyung.com/article/2026123127841"
   },
   {
    "id": "547b23e0cc08",
@@ -71,6 +209,26 @@
    "src": "DART 공시",
    "date": "2026-12-31 15:23",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900534"
+  },
+  {
+   "id": "6513aa139261",
+   "cat": "국제",
+   "tags": [],
+   "title": "日, 재정 확대에 완만한 성장…엔저 우려는 여전",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:23",
+   "url": "https://www.hankyung.com/article/2026123127831"
+  },
+  {
+   "id": "a2dbf862ab6d",
+   "cat": "국제",
+   "tags": [],
+   "title": "고물가·고금리 이중고 EU, 나랏빚도 불어날듯",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:23",
+   "url": "https://www.hankyung.com/article/2026123127851"
   },
   {
    "id": "071d4c84109f",
@@ -95,6 +253,36 @@
    "src": "DART 공시",
    "date": "2026-12-31 15:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900572"
+  },
+  {
+   "id": "834d0d7a03ab",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 수익성 시험대…빚 청구서 돌아올 땐 '도미노 부실' 위험",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:22",
+   "url": "https://www.hankyung.com/article/2026123127931"
+  },
+  {
+   "id": "0a4ad1ecfe43",
+   "cat": "국제",
+   "tags": [],
+   "title": "전쟁 수습 매달리는 美…그새 대만 압박하는 中",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:22",
+   "url": "https://www.hankyung.com/article/2026123127921"
+  },
+  {
+   "id": "5a1b3f870611",
+   "cat": "국제",
+   "tags": [],
+   "title": "'수명 연장' 임상 시작…바이오 패러다임 바뀐다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:22",
+   "url": "https://www.hankyung.com/article/2026123127911"
   },
   {
    "id": "600e9976b181",
@@ -171,7 +359,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "삼전닉스·ETF 거래 폭증에…코스피, 사상 최초 거래대금 '1경' 기록했다",
+   "title": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2026-12-31 15:03",
@@ -252,6 +440,18 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000394"
+  },
+  {
+   "id": "111551ae21d2",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "카카오 손잡은 동네 맛집 12곳…온라인 매출 3.7배 '껑충'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 14:59",
+   "url": "https://www.hankyung.com/article/202612313679i"
   },
   {
    "id": "46417bd85cbf",
@@ -413,6 +613,18 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000360"
+  },
+  {
+   "id": "347a356c7c35",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 구리 관세 신설·中 배터리 혜택 폐지…1월 1일 바뀌는 주요국 통상 - 이데일리",
+   "desc": "美 구리 관세 신설·中 배터리 혜택 폐지…1월 1일 바뀌는 주요국 통상 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 14:36",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGF2UXJXWWJVS3UwbE1uU2Q5MmJNOUJSY1loRFlVWjFFVXc4RkdzOXRWREx2S096aEhaa1BpSURHY0ZWUWcwNXpZcGctaEZZQUN0ekpEcjVsVTFMcms4bzFoV2tfVGc5ZFByeUtLVDctSmVTdjhhTUJLN3B6TXU2Yg?oc=5"
   },
   {
    "id": "3974eb648c9e",
@@ -1473,6 +1685,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 12:35",
    "url": "https://zdnet.co.kr/view/?no=20261231123455"
+  },
+  {
+   "id": "00a5d5decee3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 1월 1일부터 정제 구리에 15% 관세…2028년엔 30%로 인상 - 뉴스핌",
+   "desc": "트럼프, 1월 1일부터 정제 구리에 15% 관세…2028년엔 30%로 인상 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:34",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03ajVvV2tVVWlMV1c5UTVQQXFnYkx3TWxxZ05UTEJUSXR1aVplNUNSVVNiVVJHWG5OYTNGR3EyXzBwRmNqUko5NG1KbGNIenZyU29mZmNQc1dhNGVG?oc=5"
   },
   {
    "id": "e5e50191831a",
@@ -2657,6 +2881,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-31 10:16",
    "url": "https://www.hankyung.com/article/202612312948i"
+  },
+  {
+   "id": "46c3f9ffb04b",
+   "cat": "업무",
+   "tags": [],
+   "title": "중국 정부, 배터리 부품과 원자재 가공 기술 수출 제한 가능성 - 다나와 자동차",
+   "desc": "중국 정부, 배터리 부품과 원자재 가공 기술 수출 제한 가능성 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 10:13",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEdhTHRiWEsxOHJHc3M4R3RHX0loRmhaSEtZX0x5UVc0VkZRbGdWTnh5VjlTc21NWW93WjIwZXptRkhQejFQNWlIbjZjR09qTEYtWVV4YjRia04xcWlXU1hwWmRQNEJQVndFYjRieWt3aF9sNzlMWk9VRnA2c1ZqRGo1OXVjYVc2RThHSk5aLTQ3MUlaYTNmWVlCWVdkamFUU1pscA?oc=5"
   },
   {
    "id": "f006f4cb49cd",
@@ -42864,248 +43098,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-25 10:29",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVFFVVVKSW1tRm82MXByUVl1UTVXZmVlYzRtd09KWUhwU1Q4T3Rkai1qT3l1OEJ5Y1lFNXhnLWE4Vjd5Y08xbFBsbWFrUUVhRjdTYWZkS0pJUWFNOE0yWDVGVUdJa1l1S2JKS0Q5Rk12eExMN05vV1hka21ZdzRTXw?oc=5"
-  },
-  {
-   "id": "c46de1c6f636",
-   "cat": "일반",
-   "tags": [],
-   "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
-   "desc": "네덜란드 법원이 사생활 침해를 이유로 자국 내 메타의 인공지능(AI) 안경 판매를 즉각 중단할 것을 명령했다. AI안경을 악용한 이용자뿐만 아니라 개인정보 보호 장치를 충분히 갖추지 않은 기업에도 책임이 있다고 판단…",
-   "src": "전자신문",
-   "date": "2026-12-25 10:25",
-   "url": "https://www.etnews.com/20261225000022"
-  },
-  {
-   "id": "f3b304c09e93",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "하루 만에 입장 바뀐 트럼프…\"수출통제법에 서명\" - 연합뉴스TV",
-   "desc": "하루 만에 입장 바뀐 트럼프…\"수출통제법에 서명\" 연합뉴스TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:23",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14TG01ci1LampkQTZjQjNpUXc3RDU2MW5nMjk3cnRlVG5teUhWQ09WbUQxcnFFTTdDd1FZVkR6M3JubzZBQUhRQ1RrenpsSXBoUTRaWnM4YUdpMmFyWklsdTJ2Smt6LWs?oc=5"
-  },
-  {
-   "id": "11d203f6d83e",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "하루 만에 입장 바뀐 트럼프…\"수출통제법에 서명\" - 연합뉴스",
-   "desc": "하루 만에 입장 바뀐 트럼프…\"수출통제법에 서명\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:23",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80cDhKQkxLWGo1U3Z2UTNyd2NUM0dhVWtua0NWZXFUb3p1a1ItclRZQVRUdDJYRGVQUk5LTzBQcDNYVkM1aGZzdHozbkdEVU1oQVpKZUlXNlBLaXhKem52N9IBYEFVX3lxTE80cDhKQkxLWGo1U3Z2UTNyd2NUM0dhVWtua0NWZXFUb3p1a1ItclRZQVRUdDJYRGVQUk5LTzBQcDNYVkM1aGZzdHozbkdEVU1oQVpKZUlXNlBLaXhKem52Nw?oc=5"
-  },
-  {
-   "id": "216e6a5a55fd",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "하루 만에 입장 바뀐 트럼프…\"수출통제법에 서명\" - 연합뉴스 한민족센터",
-   "desc": "하루 만에 입장 바뀐 트럼프…\"수출통제법에 서명\" 연합뉴스 한민족센터",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:23",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HNVZfbG5ralM2RG5NOVpWanF4RDhTZ1hXLXc3ZFJhOUFxUXBlWXVPT29jMHc3RkRmdkYzRlJFWXhIakFyUTlNbFVFMWxGSGtDYjNnTVgyRTJqbUQzdDNWNUloajRoeFBSR3R3REJ5dGRIMXoy?oc=5"
-  },
-  {
-   "id": "1f91a7c43e71",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美·中 무역휴전 하루 만에···트럼프 “반도체 수출통제법 서명할 것” - 투데이코리아",
-   "desc": "美·中 무역휴전 하루 만에···트럼프 “반도체 수출통제법 서명할 것” 투데이코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:21",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0MF9CSEtyT045QUVnRHpDUkMweURNZ1hDNWRXMFVwUVFJa3d1SjZkWnptLU5KR3VtR0Y2ZXd2U2xGSVVuM0w5YWU2MDlEZ0NCQXZQWDhwOGJIOV9mYW5uOWZFaVd2QUdCR2tXazNibjg?oc=5"
-  },
-  {
-   "id": "1eaca6f870b4",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"반도체 수출통제법 서명할 것…세부 사항은 대통령 재량\" - IT조선",
-   "desc": "트럼프 \"반도체 수출통제법 서명할 것…세부 사항은 대통령 재량\" IT조선",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:20",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eXlFTGF5N2JxVWlyZDkzeDdOeUdvTy1mOE9LbkwzbDZ6amRfTXRUWllOdVpQa3p1a1hyd2JGczBBNzlGNnpkWTRaWFU4VS1YdWI4aFN1WnEzM2prVEZCck8wWHgtSThGUkpHQ2FTU1_SAXRBVV95cUxOS00zOHh6VUpkSlpUSkpfbzlaN3dvYVc2bFA4dlZLNWQ0N2Z1U0tWMWhOY3l5UHkzcnN0SG8xenFrT1ZmcTNtNnpoMzFLdk1SUEhPVTRWTzl1WkpkLW9XbWhEU242ZHlCS2VIaFZPaDUwbkRaaw?oc=5"
-  },
-  {
-   "id": "27d6de6a3feb",
-   "cat": "사회",
-   "tags": [],
-   "title": "동료 뺨 때리고 스토킹해 해임…불복한 대학 교수의 최후",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-25 10:19",
-   "url": "https://www.hankyung.com/article/2026122519237"
-  },
-  {
-   "id": "3cbd76319154",
-   "cat": "IT",
-   "tags": [],
-   "title": "카카오게임즈, '도깨비의세계' 새해 로드맵 공개…1월 '일상초월' 업데이트 예고",
-   "desc": "[지디넷코리아]카카오게임즈가 서비스하고 슈퍼캣이 개발한 MMORPG '도깨비의세계'가 새해 상반기 대규모 콘텐츠 확장과 플레이 부담 완화에 나선다.카카오게임즈는 지난 24일 공식 유튜브 채널을 통해 온라인 쇼케이스…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-25 10:17",
-   "url": "https://zdnet.co.kr/view/?no=20261224215137"
-  },
-  {
-   "id": "89be1f22b8e5",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법 서명 예고…시행 과정 재량 강조 - 서울경제TV",
-   "desc": "트럼프, 대중 반도체 수출통제법 서명 예고…시행 과정 재량 강조 서울경제TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:14",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82T0Mwc054cGZGLW5wY3VIeC1tazRWU3N6ZTBFTXZkNVV4THFVWXVhQnl6RmNBWDl1N3RRc3NXa1FyNHllNXRJR0l2Nk1qaV9TU0h5RUI4Y29EUThOU0d0S3lleGk?oc=5"
-  },
-  {
-   "id": "af36df3c1735",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "대중 반도체 수출통제법 서명 밝힌 트럼프 : 국제 - 기독일보",
-   "desc": "대중 반도체 수출통제법 서명 밝힌 트럼프 : 국제 기독일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:12",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSGhlNTZzZVgwWk50amtVUEdtYTgwa25jenpsTl9qUmFIblI2VEVqMVNJaUU3OWJuQVlQVXJWOHVBX0I3RC1EM1pmV1pFZk1RVzEwS3dEOA?oc=5"
-  },
-  {
-   "id": "52d009234fdc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "대중 반도체 수출통제법 서명 밝힌 트럼프 - 기독일보",
-   "desc": "대중 반도체 수출통제법 서명 밝힌 트럼프 기독일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:12",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtSGhlNTZzZVgwWk50amtVUEdtYTgwa25jenpsTl9qUmFIblI2VEVqMVNJaUU3OWJuQVlQVXJWOHVBX0I3RC1EM1pmV1pFZk1RVzEwS3dEONIBXEFVX3lxTFBHLVhtR1h3SV9HMV8yQkZEbjFRQXpuN0xSUFVGbUZGN3dIT2hJOWljZUtSUTVCaXg5LUoxcVZDVWFPcmx4UG5kLUlBTVJBLTRaVlRuYm5mSzNmUUh5?oc=5"
-  },
-  {
-   "id": "fcd0b0e00313",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "美증시 연말 상승세…반도체주는 대중 수출규제에 약세 - 서울경제TV",
-   "desc": "美증시 연말 상승세…반도체주는 대중 수출규제에 약세 서울경제TV",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:11",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmOTczYnhjWV8xSkhUdTNIWTZ4dG1uMno3NzYyNHhjXzJKdE4wSUoxUHp1MnE5bE14eVJWVFdCUmo0Qkh5V2Q1ZDdtak9KcTdCajVyR3ZVSHEzbENFTTlvRU9GM0Y?oc=5"
-  },
-  {
-   "id": "a5ad78603e03",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출통제법 서명할 것\"…中 \"단호히 대응\" - www.hidomin.com",
-   "desc": "트럼프 \"대중 반도체 수출통제법 서명할 것\"…中 \"단호히 대응\" www.hidomin.com",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 10:11",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XOEpnY1VfR0RvaDEzNFZBSDVXQTA3WnlONElwU3NOY3dqOUxkU0V6dnpJU0Z4d2JYRmF3NDc4R01qallrQXRaRFBnczdIWTBnUUtXZ21Wek1jSjJNTGdJQ2FHSHBNRVVaY0E?oc=5"
-  },
-  {
-   "id": "96133995ab2b",
-   "cat": "일반",
-   "tags": [],
-   "title": "중앙일보, 새 경영진 구성 완료…이석준·허흥범 대표 선임",
-   "desc": "워크아웃 종료를 앞둔 중앙일보가 새 경영진 구성을 마쳤다. 25일 중앙일보에 따르면 회사는 24일 이사회를 열고 이석준 CJ그룹 미디어경쟁력강화추진단장을 사업부문대표 겸 발행인으로, 허흥범 키다리스튜디오 대표를 경영…",
-   "src": "전자신문",
-   "date": "2026-12-25 10:04",
-   "url": "https://www.etnews.com/20261225000021"
-  },
-  {
-   "id": "a326520bd30a",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"크리스마스 기분만 낼래요\"…불티난 다이소 2000원짜리 제품 [류은혁의 유통기한]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-25 10:00",
-   "url": "https://www.hankyung.com/article/202612241654i"
-  },
-  {
-   "id": "2fc707c1e089",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세 - 자본시장뉴스",
-   "desc": "[뉴욕증시] 산타랠리 출발…수출통제법에 반도체 약세 자본시장뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 09:57",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIUkpmM2FMd0Y5QV9fV09yUTVod0ExV01yMllCWFVISmhGaHJNamg4dDl3OW9Mc01sNjlGZUNBdnhDS09EVEI0YnVuRFp6YzU5bEZNYUxRUUc3cEhoT1pBdUI1WkVGVDhv?oc=5"
-  },
-  {
-   "id": "e9daac8e4240",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 美 대통령 “칩 수출 통제법안, 거부권 행사 안 하고 서명할 것” - 브릿지경제",
-   "desc": "트럼프 美 대통령 “칩 수출 통제법안, 거부권 행사 안 하고 서명할 것” 브릿지경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 09:57",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13Y0JCRktFbVpQZ09HNno2YWE0V1VEZEdkX3hSdE9EQ2hVTm9BQXhtVkZXRXU3TDZ2a1I4ZmtUUktfZmhpazZoaUNjVmpvVUdDNjBiTV9mbw?oc=5"
-  },
-  {
-   "id": "1f66660dd120",
-   "cat": "일반",
-   "tags": [],
-   "title": "“접속만 해도 선물”…게임업계, 크리스마스·연말 이벤트",
-   "desc": "게임업계가 크리스마스와 연말을 맞아 대규모 이벤트에 나섰다. 넥슨, 넷마블, 엔씨(NC), 위메이드 등 주요 게임사의 수십 종의 타이틀에서 겨울 테마 콘텐츠와 접속·출석 보상을 쏟아냈다. 넥슨은 자사 게임 20종에서…",
-   "src": "전자신문",
-   "date": "2026-12-25 09:56",
-   "url": "https://www.etnews.com/20261225000017"
-  },
-  {
-   "id": "3c93642764c6",
-   "cat": "국제",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "유럽 천연가스 가격 이달 25% 급락…4개월 만에 최저",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-25 09:54",
-   "url": "https://www.hankyung.com/article/202612251917i"
-  },
-  {
-   "id": "db87dd8269c1",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출통제법, 대통령 재량권 행사\" - 포쓰저널",
-   "desc": "트럼프 \"대중 반도체 수출통제법, 대통령 재량권 행사\" 포쓰저널",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 09:42",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOTFIzLWMzRXJxTHU4M0podEswcWxKWWhOYUxEcVpVS3VMTW1Ua3BPbk9LWEVYZ0txYjlTR1hYYjVuN0pHSWRuTXpXU0xlUENsR083RmlvTXU5QjNaOEFiaHRBNjI?oc=5"
-  },
-  {
-   "id": "28f3e1b6bb10",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법 서명 방침, 무역 휴전 하루 만에 미중 갈등 재점화? 🔧 - 뉴닉",
-   "desc": "트럼프, 대중 반도체 수출통제법 서명 방침, 무역 휴전 하루 만에 미중 갈등 재점화? 🔧 뉴닉",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-25 09:40",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jWG1Cc0pwZXJwUzYzM2E5YjVQWWQxSlFvd256S1NweFQ0NXBoT1JZOFZsX0Z5MDVMYlo0amFrOTF3QzdSc3NMZ0FwLWJaaFlyd1ZB?oc=5"
   }
  ]
 }

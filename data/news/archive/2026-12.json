@@ -1,7 +1,115 @@
 {
  "month": "2026-12",
- "count": 20560,
+ "count": 20581,
  "items": [
+  {
+   "id": "66b8c20889e8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)탑머티리얼 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900598"
+  },
+  {
+   "id": "81b318bd7025",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)탑머티리얼 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:42",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900588"
+  },
+  {
+   "id": "24039250f860",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)BGF - [기재정정]신규시설투자등 (자회사의 주요경영사항)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800603"
+  },
+  {
+   "id": "52a87d2483f8",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)삼성제약 - [기재정정]단일판매ㆍ공급계약체결",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800579"
+  },
+  {
+   "id": "60078fb6fbb1",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)아세아제지 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:36",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800590"
+  },
+  {
+   "id": "80824ad36eca",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(기타)에스케이에코플랜트 - [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:35",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000478"
+  },
+  {
+   "id": "d9b749ec4470",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)BGF리테일 - [기재정정]신규시설투자등",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:33",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231800594"
+  },
+  {
+   "id": "9c1ead5477e9",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(코스닥)제이에스링크 - [기재정정]주요사항보고서(전환사채매수선택권행사자지정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:32",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000476"
+  },
+  {
+   "id": "64f65e1a96ef",
+   "cat": "공시",
+   "tags": [
+    "공시"
+   ],
+   "title": "(유가)SK - [기재정정]주요사항보고서(주식교환ㆍ이전결정)",
+   "desc": "",
+   "src": "DART 공시",
+   "date": "2026-12-31 15:31",
+   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000462"
+  },
   {
    "id": "b0a17cf9d966",
    "cat": "공시",
@@ -51,6 +159,26 @@
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900570"
   },
   {
+   "id": "3c7e825df220",
+   "cat": "IT",
+   "tags": [],
+   "title": "셀트리온, 자가면역질환 바이오시밀러 '스테키마' 자동주사제 국내 허가",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 15:25",
+   "url": "https://www.hankyung.com/article/202612313750i"
+  },
+  {
+   "id": "7cac49d2f756",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 투자에 美 , 2%대 성장 유지",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:25",
+   "url": "https://www.hankyung.com/article/2026123127861"
+  },
+  {
    "id": "b74b387bb0cd",
    "cat": "사회",
    "tags": [],
@@ -59,6 +187,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-31 15:24",
    "url": "https://www.hankyung.com/article/202612313658H"
+  },
+  {
+   "id": "4944c7833b3d",
+   "cat": "국제",
+   "tags": [],
+   "title": "내수 위축 中, 수출도 둔화 예상",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:24",
+   "url": "https://www.hankyung.com/article/2026123127841"
   },
   {
    "id": "547b23e0cc08",
@@ -71,6 +209,26 @@
    "src": "DART 공시",
    "date": "2026-12-31 15:23",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900534"
+  },
+  {
+   "id": "6513aa139261",
+   "cat": "국제",
+   "tags": [],
+   "title": "日, 재정 확대에 완만한 성장…엔저 우려는 여전",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:23",
+   "url": "https://www.hankyung.com/article/2026123127831"
+  },
+  {
+   "id": "a2dbf862ab6d",
+   "cat": "국제",
+   "tags": [],
+   "title": "고물가·고금리 이중고 EU, 나랏빚도 불어날듯",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:23",
+   "url": "https://www.hankyung.com/article/2026123127851"
   },
   {
    "id": "071d4c84109f",
@@ -95,6 +253,36 @@
    "src": "DART 공시",
    "date": "2026-12-31 15:22",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231900572"
+  },
+  {
+   "id": "834d0d7a03ab",
+   "cat": "국제",
+   "tags": [],
+   "title": "AI 수익성 시험대…빚 청구서 돌아올 땐 '도미노 부실' 위험",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:22",
+   "url": "https://www.hankyung.com/article/2026123127931"
+  },
+  {
+   "id": "0a4ad1ecfe43",
+   "cat": "국제",
+   "tags": [],
+   "title": "전쟁 수습 매달리는 美…그새 대만 압박하는 中",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:22",
+   "url": "https://www.hankyung.com/article/2026123127921"
+  },
+  {
+   "id": "5a1b3f870611",
+   "cat": "국제",
+   "tags": [],
+   "title": "'수명 연장' 임상 시작…바이오 패러다임 바뀐다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2026-12-31 15:22",
+   "url": "https://www.hankyung.com/article/2026123127911"
   },
   {
    "id": "600e9976b181",
@@ -252,6 +440,18 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:59",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000394"
+  },
+  {
+   "id": "111551ae21d2",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "카카오 손잡은 동네 맛집 12곳…온라인 매출 3.7배 '껑충'",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2026-12-31 14:59",
+   "url": "https://www.hankyung.com/article/202612313679i"
   },
   {
    "id": "46417bd85cbf",
@@ -413,6 +613,18 @@
    "src": "DART 공시",
    "date": "2026-12-31 14:36",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261231000360"
+  },
+  {
+   "id": "347a356c7c35",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 구리 관세 신설·中 배터리 혜택 폐지…1월 1일 바뀌는 주요국 통상 - 이데일리",
+   "desc": "美 구리 관세 신설·中 배터리 혜택 폐지…1월 1일 바뀌는 주요국 통상 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 14:36",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGF2UXJXWWJVS3UwbE1uU2Q5MmJNOUJSY1loRFlVWjFFVXc4RkdzOXRWREx2S096aEhaa1BpSURHY0ZWUWcwNXpZcGctaEZZQUN0ekpEcjVsVTFMcms4bzFoV2tfVGc5ZFByeUtLVDctSmVTdjhhTUJLN3B6TXU2Yg?oc=5"
   },
   {
    "id": "3974eb648c9e",
@@ -1473,6 +1685,18 @@
    "src": "ZDNet Korea",
    "date": "2026-12-31 12:35",
    "url": "https://zdnet.co.kr/view/?no=20261231123455"
+  },
+  {
+   "id": "00a5d5decee3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 1월 1일부터 정제 구리에 15% 관세…2028년엔 30%로 인상 - 뉴스핌",
+   "desc": "트럼프, 1월 1일부터 정제 구리에 15% 관세…2028년엔 30%로 인상 뉴스핌",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 12:34",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03ajVvV2tVVWlMV1c5UTVQQXFnYkx3TWxxZ05UTEJUSXR1aVplNUNSVVNiVVJHWG5OYTNGR3EyXzBwRmNqUko5NG1KbGNIenZyU29mZmNQc1dhNGVG?oc=5"
   },
   {
    "id": "e5e50191831a",
@@ -2657,6 +2881,16 @@
    "src": "한국경제 사회",
    "date": "2026-12-31 10:16",
    "url": "https://www.hankyung.com/article/202612312948i"
+  },
+  {
+   "id": "46c3f9ffb04b",
+   "cat": "업무",
+   "tags": [],
+   "title": "중국 정부, 배터리 부품과 원자재 가공 기술 수출 제한 가능성 - 다나와 자동차",
+   "desc": "중국 정부, 배터리 부품과 원자재 가공 기술 수출 제한 가능성 다나와 자동차",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2026-12-31 10:13",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEdhTHRiWEsxOHJHc3M4R3RHX0loRmhaSEtZX0x5UVc0VkZRbGdWTnh5VjlTc21NWW93WjIwZXptRkhQejFQNWlIbjZjR09qTEYtWVV4YjRia04xcWlXU1hwWmRQNEJQVndFYjRieWt3aF9sNzlMWk9VRnA2c1ZqRGo1OXVjYVc2RThHSk5aLTQ3MUlaYTNmWVlCWVdkamFUU1pscA?oc=5"
   },
   {
    "id": "f006f4cb49cd",
