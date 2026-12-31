@@ -1,7 +1,50 @@
 {
  "month": "2027-01",
- "count": 10,
+ "count": 14,
  "items": [
+  {
+   "id": "ec153ce26fcb",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "트럼프, 정제 구리에 15% 관세...글로벌 가격 급등 - 파이낸셜뉴스",
+   "desc": "트럼프, 정제 구리에 15% 관세...글로벌 가격 급등 파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 01:24",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NQ0ZXVzhjdE5XZ2RMaVhDakgtNmIxWmV4VUwxMUZQUG9CX2hUWVpWUXdPUEFpMkRxSHBQdHJlUXRqT1FHaDduNUpjbzh3NHpVYWo0UGNXMGN3dw?oc=5"
+  },
+  {
+   "id": "826b572a95be",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"우렁찬 울음소리\"…정미년 새해 여는 첫 아기 탄생",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 01:19",
+   "url": "https://www.hankyung.com/article/202701014496i"
+  },
+  {
+   "id": "fed6f5d86e85",
+   "cat": "사회",
+   "tags": [],
+   "title": "젬젬이·조이·삐삐…새해 첫날 알린 세 아기 힘찬 울음",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 00:53",
+   "url": "https://www.hankyung.com/article/202701014482i"
+  },
+  {
+   "id": "38f97f7cdffd",
+   "cat": "국제",
+   "tags": [],
+   "title": "김명식 임피리얼대 교수, 英훈장 수훈",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 00:49",
+   "url": "https://www.hankyung.com/article/2026123143411"
+  },
   {
    "id": "d3e1b6bacaee",
    "cat": "경제",

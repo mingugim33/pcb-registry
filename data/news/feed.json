@@ -1,7 +1,50 @@
 {
- "updated": "2027-01-01 01:15",
+ "updated": "2027-01-01 01:30",
  "count": 4000,
  "items": [
+  {
+   "id": "ec153ce26fcb",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "트럼프, 정제 구리에 15% 관세...글로벌 가격 급등 - 파이낸셜뉴스",
+   "desc": "트럼프, 정제 구리에 15% 관세...글로벌 가격 급등 파이낸셜뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 01:24",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NQ0ZXVzhjdE5XZ2RMaVhDakgtNmIxWmV4VUwxMUZQUG9CX2hUWVpWUXdPUEFpMkRxSHBQdHJlUXRqT1FHaDduNUpjbzh3NHpVYWo0UGNXMGN3dw?oc=5"
+  },
+  {
+   "id": "826b572a95be",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"우렁찬 울음소리\"…정미년 새해 여는 첫 아기 탄생",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 01:19",
+   "url": "https://www.hankyung.com/article/202701014496i"
+  },
+  {
+   "id": "fed6f5d86e85",
+   "cat": "사회",
+   "tags": [],
+   "title": "젬젬이·조이·삐삐…새해 첫날 알린 세 아기 힘찬 울음",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 00:53",
+   "url": "https://www.hankyung.com/article/202701014482i"
+  },
+  {
+   "id": "38f97f7cdffd",
+   "cat": "국제",
+   "tags": [],
+   "title": "김명식 임피리얼대 교수, 英훈장 수훈",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 00:49",
+   "url": "https://www.hankyung.com/article/2026123143411"
+  },
   {
    "id": "d3e1b6bacaee",
    "cat": "경제",
@@ -1788,7 +1831,7 @@
    "id": "e6d8cf468b04",
    "cat": "사회",
    "tags": [],
-   "title": "[부고] 윤홍로 前 문화재위원 별세",
+   "title": "[부고] 김일암 씨 별세",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2026-12-31 16:50",
@@ -43067,50 +43110,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-26 08:59",
    "url": "https://www.hankyung.com/article/2026122629007"
-  },
-  {
-   "id": "adb00d5c2cea",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"커피만 팔아선 못 버틴다\"…中 카페 갔다가 화들짝 놀란 까닭 [차이나 워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-26 08:58",
-   "url": "https://www.hankyung.com/article/202612241445i"
-  },
-  {
-   "id": "72df2362f367",
-   "cat": "IT",
-   "tags": [],
-   "title": "국수처럼 생긴 ‘먹는’ 배터리 나왔다",
-   "desc": "[지디넷코리아]중국 연구진이 국수처럼 가늘고 긴 형태의 먹을 수 있는 배터리를 개발해 주목받고 있다.과학매체 인터레스팅엔지니어링은 중국 푸단대학교 연구진이 기존의 부피가 큰 배터리를 대체해 심장박동기나 위 자극기 등…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-26 08:57",
-   "url": "https://zdnet.co.kr/view/?no=20261226071047"
-  },
-  {
-   "id": "69d57ba3bdc1",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "‘美 AI, 中보다 6개월 앞서’…칩수출통제법 통과에 ‘2개월 더’ 벌린다 - 한국AI부동산신문",
-   "desc": "‘美 AI, 中보다 6개월 앞서’…칩수출통제법 통과에 ‘2개월 더’ 벌린다 한국AI부동산신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 08:46",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45WklkN2RWUWJ0YTlhc0VITFJvU1lmSkdjcWMxUXZ5Q1Z4WHlzdUtKQ3FSaXpZQXNKLXNIdWNlenhtNkZRaFp6ZVo1eUM?oc=5"
-  },
-  {
-   "id": "f8bae6f050d7",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "‘美 AI, 中보다 6개월 앞서’…칩수출통제법 통과에 ‘2개월 더’ 벌린다 - 유스연합",
-   "desc": "‘美 AI, 中보다 6개월 앞서’…칩수출통제법 통과에 ‘2개월 더’ 벌린다 유스연합",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 08:46",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rVDQ3QlpLaklNNGhxcmR4UUpVUmowQmJHM3ByTTRRX3JJWEkzSFVIT282Q2xhend3VDF6bEx1NlJqWFFwZDFmdU1fcG1kVm5vX2JN?oc=5"
   }
  ]
 }
