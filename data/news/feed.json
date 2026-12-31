@@ -1,7 +1,30 @@
 {
- "updated": "2027-01-01 05:00",
+ "updated": "2027-01-01 05:15",
  "count": 4000,
  "items": [
+  {
+   "id": "ea086c46a719",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "[美특징주]AMD, 中 반도체 수출규제 부담 지속…주가 2%↓ - 이데일리",
+   "desc": "[美특징주]AMD, 中 반도체 수출규제 부담 지속…주가 2%↓ 이데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 05:08",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcEk4U2NwYk9XQVZVMjh5NmZRV2RHZ2FpZEttN0x3OGR0d0QwakJVRkkwLW8wc0wwbmRrS0ZwWFVWZUI0U2t0cTcxN2c4THpwbV9NcW16M1N6UWp2VkJybnpqX2dDRktFYk15VDVrd2xDM2g0bHQtb2MtWU9IQTE0bQ?oc=5"
+  },
+  {
+   "id": "fd48350bc279",
+   "cat": "일반",
+   "tags": [],
+   "title": "[신년사] 李, “민생 역전” 선언…“양극화 완화에 모든 역량 투입”",
+   "desc": "이재명 대통령이 2027년 새해 국정 운영의 최우선 과제로 양극화 해소를 제시했다. 지난해 거시경제 지표 개선을 바탕으로 재도약의 기틀을 다진 만큼 올해는 경제적 성과를 국민 개개인의 살림살이 개선으로 연결하겠다는…",
+   "src": "전자신문",
+   "date": "2027-01-01 05:00",
+   "url": "https://www.etnews.com/20261231000135"
+  },
   {
    "id": "f8854c0f87e8",
    "cat": "업무",
@@ -1596,8 +1619,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "트럼프, 미루던 구리관세 15% 기습인상 - 한국경제",
-   "desc": "트럼프, 미루던 구리관세 15% 기습인상 한국경제",
+   "title": "새해 15%, 내후년엔 30%…트럼프 기습 관세에 시장 '발칵' - 한국경제",
+   "desc": "새해 15%, 내후년엔 30%…트럼프 기습 관세에 시장 '발칵' 한국경제",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-31 17:11",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ic2VDS1pJb2V3WmV2T1NaZzdwb0ZoeFpDdnRocS1yb0t2N0g0SHFyTENUczVHNEg5eTJtNmsxWkh5dzllUFJJdHlmTW44aG4yV0QxUkJjUnJGQQ?oc=5"
@@ -43111,28 +43134,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-26 09:45",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BV3o5bFo0VjlkSGo1akM5Uzl4X09OQWh6bFVWMzQ2dzQ0ZVZoYk90RlNiRlJWN3FZRlRkbHNIMzEzTGNKTzRRNjJoc1NfVXRUcVNzUEg2SndndWhTMncwWk5YWHQ?oc=5"
-  },
-  {
-   "id": "e449c7b19bf4",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[이슈] 美 AI 수출통제, 클라우드·모델까지 넓힌다…트럼프 \"서명할 것\" 中 \"단호 대응\" - 위런치",
-   "desc": "[이슈] 美 AI 수출통제, 클라우드·모델까지 넓힌다…트럼프 \"서명할 것\" 中 \"단호 대응\" 위런치",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 09:41",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YbEJPSXN6ZThsYnhJeGZCZDNVMHZnY2J2QXFDSEV2WTdZSFZ1bnY4NW1fYlRjZUhUbTNYNTJ0UTlOTjJpTDZXc1ozc0U2QTkyQU9ON1puQWNoY21DYlZrTG1UQmQ?oc=5"
-  },
-  {
-   "id": "7e1409982636",
-   "cat": "업무",
-   "tags": [],
-   "title": "네 면이 다 둥글다…아이폰20 프로 사면 곡면 유리 유출",
-   "desc": "[지디넷코리아]내년 가을 출시될 아이폰20 프로(가칭)에는 위·아래·좌·우 네 면이 모두 둥글게 휘어진 ‘쿼드 커브드 글래스(사면 곡면 유리)’가 적용돼, 하나의 매끄러운 유리 조약돌 같은 파격적인 디자인을 선보일…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-26 09:32",
-   "url": "https://zdnet.co.kr/view/?no=20261226071446"
   }
  ]
 }
