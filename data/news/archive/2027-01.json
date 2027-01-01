@@ -1,7 +1,81 @@
 {
  "month": "2027-01",
- "count": 183,
+ "count": 194,
  "items": [
+  {
+   "id": "30a236494ddb",
+   "cat": "IT",
+   "tags": [],
+   "title": "김성수 SK브로드밴드 사장 \"AI로 일하는 방식·사업 구조 혁신\"",
+   "desc": "[지디넷코리아]김성수 SK브로드밴드 사장이 새해 인공지능(AI)으로 일하는 방식과 사업 구조를 바꾸고 미래 성장동력 발굴에 나서겠다고 밝혔다.김성수 사장은 1일 신년사를 통해 \"창립 30주년의 저력 위에 과감한 혁신…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 11:55",
+   "url": "https://zdnet.co.kr/view/?no=20270101110329"
+  },
+  {
+   "id": "f6e7f21e88ac",
+   "cat": "IT",
+   "tags": [],
+   "title": "정재헌 SKT CEO \"통신·AI 결합이 경쟁력…사업화 확대\"",
+   "desc": "[지디넷코리아]정재헌 SK텔레콤 최고경영자(CEO)가 새해 통신 사업 전반에 인공지능(AI)을 접목하고 AI 사업화를 확대하겠다고 밝혔다.정재헌 CEO는 1일 신년사를 통해 \"고객이 체감할 때까지 상품·서비스부터 마…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 11:55",
+   "url": "https://zdnet.co.kr/view/?no=20270101103823"
+  },
+  {
+   "id": "ea9bbaf2d913",
+   "cat": "IT",
+   "tags": [],
+   "title": "4조원 중기 R&D, 매출로 이어지도록…범부처 지원제도 손질",
+   "desc": "[지디넷코리아]정부가 중소기업 연구개발(R&D)의 사업화 성과 제고를 위해 R&D와 비R&D를 묶어 부처 간 '연계 신속 지원'을 가동한다.중소벤처기업부는 지난달 30일 '제17회 과학기술관계장관회의'에서 관계부처…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 11:54",
+   "url": "https://zdnet.co.kr/view/?no=20270101115230"
+  },
+  {
+   "id": "cd3a106ab758",
+   "cat": "IT",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "AI 풀스택 승부수 던진 SK…최태원 \"성취를 새 성장동력으로\"",
+   "desc": "[지디넷코리아]최태원 SK그룹 회장이 신년사에서 SK그룹 구성원에게 '상득익창(相得益彰)'의 지혜를 당부했다. 상득익창은 '서로 어우러져 각자의 가치가 더욱 빛난다'는 뜻의 사자성어다. 최 회장은 1일 오전 SK그룹…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 11:49",
+   "url": "https://zdnet.co.kr/view/?no=20270101110435"
+  },
+  {
+   "id": "286f51311aed",
+   "cat": "IT",
+   "tags": [],
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임",
+   "desc": "[지디넷코리아]노태문 삼성전자 대표이사 사장이 한국전자정보통신산업진흥회(KEA) 신임 회장직에 올랐다. 1일 KEA에 따르면 노 사장은 용석우 삼성전자 디바이스경험(DX)부문장 보좌역의 뒤를 이어 KEA 신임 회장으…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 11:44",
+   "url": "https://zdnet.co.kr/view/?no=20270101110407"
+  },
+  {
+   "id": "6ee6eae41f0c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 자동차 관세 35%로 인상...\"한국도 흑자국\" 거론 - YTN",
+   "desc": "트럼프, 캐나다 자동차 관세 35%로 인상...\"한국도 흑자국\" 거론 YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 11:34",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMbGl6N0VyQ20yeGdEQ1ZVY3M5cDFKeG9pSlZ5TE9DVTdWZWplVVRnMnhldFUtSHZJQ3ZNd3A4TFlwb0FhdHZjVllPQnVqSWs1dDYwelBQazdTeEFmSnc?oc=5"
+  },
+  {
+   "id": "5fcda2858d33",
+   "cat": "국제",
+   "tags": [],
+   "title": "中서 10여년 만에 메르스 발생…WHO, 확산 가능성 주시",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 11:32",
+   "url": "https://www.hankyung.com/article/202701014910i"
+  },
   {
    "id": "d43f231f1644",
    "cat": "IT",
@@ -23,6 +97,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 11:30",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Lc0xUVjBSX0hMX2RncGktV29JR3NzRXNkLTNiRTlGRGFnTUFuSHZTLXA2RTlJdkVJSTJjRHBCZFFCS2JJZVo3UTFPTHNycXpjRm1KT0NPUzRzZw?oc=5"
+  },
+  {
+   "id": "f0160df5c1d2",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 한국 콕 집어 언급 \"관세를 무기로 막대한 흑자\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 11:30",
+   "url": "https://www.hankyung.com/article/2027010148487"
   },
   {
    "id": "a33c1a2d5d04",
@@ -83,6 +169,18 @@
    "url": "https://www.etnews.com/20270101000063"
   },
   {
+   "id": "4545cf555aca",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 캐나다산 車 관세 35%로 인상…트럼프 \"한국 등 막대한 대미 흑자\" - www.hidomin.com",
+   "desc": "미국, 캐나다산 車 관세 35%로 인상…트럼프 \"한국 등 막대한 대미 흑자\" www.hidomin.com",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 11:12",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GNTl5LTdPOUcxb0Rmc1FsMExXT2JlR24tVUh3Y01UbGtZWFMtVGI1RUNwempCTncySjVCbjFyMVZmT1BkUkFncW80a0ZlR2IxTmlzdEJCTl9NRDZHSWpzWGFTNkRyR2RlSUE?oc=5"
+  },
+  {
    "id": "3bb0f316aeab",
    "cat": "업무",
    "tags": [
@@ -113,6 +211,18 @@
    "src": "한국경제 증권",
    "date": "2027-01-01 11:10",
    "url": "https://www.hankyung.com/article/2027010148677"
+  },
+  {
+   "id": "552af9038c02",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "캐나다 \"美, 자동차 관세 35% 시행하면 주저없이 대응\" - 연합뉴스TV",
+   "desc": "캐나다 \"美, 자동차 관세 35% 시행하면 주저없이 대응\" 연합뉴스TV",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 11:09",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sUU05MU9ieklxNjQ2X2ZvVXk0QnpUVDdUTnkwbkhKV01adEQzYi1RUWpCaUkwTnhLNlhvbTkyMzlNNVN4NTZreUhsMmRBTDNNSFY5Rksta1czdEVuZzE4UDJTLW9ZT3c?oc=5"
   },
   {
    "id": "01caef756ceb",
@@ -960,6 +1070,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 08:55",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yUXp0WDZkUmNkXzZaSTNVcldwN1Z3R2lrSmFua0pLbDZmS01Zc2tsMlRyYk51RzM4WEx1ejZ0MHU3T2VLY2I0OGc2VjV0R3N1RFItNDJiR1BzRG5ERkpVblZHeTRxY0lVU0E?oc=5"
+  },
+  {
+   "id": "e3187ab6dfc8",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 자동차 관세 35%로 인상…\"한국도 막대한 흑자국\" - SBS 뉴스",
+   "desc": "트럼프, 캐나다 자동차 관세 35%로 인상…\"한국도 막대한 흑자국\" SBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 08:55",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAySXFxc2NOSFg5RU15a0JGeUtRdlkwaFRkZ3hqdjV2NDdBY2Y2bFpCMkthYi1QNGVhOE96NkZmY0J5VFkyLWNSQnJkek9uYlVjcUpqNmNnUnhqaFRXV09kRVVoSEpCaklyU0E?oc=5"
   },
   {
    "id": "c343860d3efe",
