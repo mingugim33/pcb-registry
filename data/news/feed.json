@@ -1,7 +1,57 @@
 {
- "updated": "2027-01-01 09:00",
+ "updated": "2027-01-01 09:15",
  "count": 4000,
  "items": [
+  {
+   "id": "04019cf2aa20",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 작년 무역수지 역대 최대…4048억달러 흑자",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 09:07",
+   "url": "https://www.hankyung.com/article/2027010147377"
+  },
+  {
+   "id": "0bb6990b7bc9",
+   "cat": "업무",
+   "tags": [],
+   "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 09:06",
+   "url": "https://www.hankyung.com/article/2027010147367"
+  },
+  {
+   "id": "54591b542f65",
+   "cat": "업무",
+   "tags": [],
+   "title": "[속보] 작년 반도체 수출 5342억달러로 208%↑…역대 최대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 09:05",
+   "url": "https://www.hankyung.com/article/2027010147347"
+  },
+  {
+   "id": "b523ca222226",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 12월 수출 1413억달러로 월 기준 최대…103.5%↑",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 09:01",
+   "url": "https://www.hankyung.com/article/2027010147257"
+  },
+  {
+   "id": "23ce69e5cc7a",
+   "cat": "경제",
+   "tags": [],
+   "title": "[속보] 작년 수출 1조1931억달러로 68% 증가…사상 최대",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 09:01",
+   "url": "https://www.hankyung.com/article/2027010147237"
+  },
   {
    "id": "b5ab01f6a07e",
    "cat": "IT",
@@ -11,6 +61,16 @@
    "src": "ZDNet Korea",
    "date": "2027-01-01 09:00",
    "url": "https://zdnet.co.kr/view/?no=20270101084252"
+  },
+  {
+   "id": "05dab77e6479",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] '서울 하늘' 선점한 스타벅스, 1호점은 경매 넘어가",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 09:00",
+   "url": "https://www.hankyung.com/article/202612241535i"
   },
   {
    "id": "8e431fa5857e",
@@ -23,6 +83,30 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 08:58",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxSi1MVWMzdDRMZm5EQ0RoWmZiOEw3ZlBnQTEwQjhkekFCQUpzSkpiamhLMEpGQjV4M1o1WXhCdkJsSWR5MnVxQnFQTmVVMTJvalFjc25HMExncGdqQmUweXdDWi1YeFg1clhxNEN5NWZRZw?oc=5"
+  },
+  {
+   "id": "e96d43e3a9c9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 車 관세 35%로 올리기로…한국도 흑자국 거론 - 스페셜타임스",
+   "desc": "트럼프, 캐나다 車 관세 35%로 올리기로…한국도 흑자국 거론 스페셜타임스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 08:58",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOSldWN09RX0xhR0VHSEo3WVdTWWxxb0hNc3l2UnY4Qnp5cUVGWERZR0VuUnRmajlMTDhaZjJZYjd3RWRQZUJ6T0FIRDJJU25DSExKMXdFTW5RNmdENjRkNG96VWdGZW9XaTBIRS16dWUwTWM?oc=5"
+  },
+  {
+   "id": "5abf75810c48",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다산 자동차 관세 35%로 인상…한국 등도 거론 - 천지일보",
+   "desc": "트럼프, 캐나다산 자동차 관세 35%로 인상…한국 등도 거론 천지일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 08:55",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yUXp0WDZkUmNkXzZaSTNVcldwN1Z3R2lrSmFua0pLbDZmS01Zc2tsMlRyYk51RzM4WEx1ejZ0MHU3T2VLY2I0OGc2VjV0R3N1RFItNDJiR1BzRG5ERkpVblZHeTRxY0lVU0E?oc=5"
   },
   {
    "id": "af9198f859bc",
@@ -57,6 +141,18 @@
    "src": "ZDNet Korea",
    "date": "2027-01-01 08:48",
    "url": "https://zdnet.co.kr/view/?no=20270101082226"
+  },
+  {
+   "id": "77d9ef8e5e3b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美 새 수출통제법, 韓이 中에 판 장비 수리도 제한 가능 - AMEET MEDIA",
+   "desc": "美 새 수출통제법, 韓이 中에 판 장비 수리도 제한 가능 AMEET MEDIA",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 08:46",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWTWd3Z0w1cjJBVVMwbFRHMEE5UlNYSFJPazExQ2U3cHN6S25wcnJFQjFyVnkyZVEtR1FZR2JBRi01VnlLNGFjdENfb2hyUVJoOFFrYXJveWhLWFJOckwxbkF2T1VnQk1OYlFKZlFrWjVRTUl5WnhN?oc=5"
   },
   {
    "id": "6833fafef9a1",
@@ -307,7 +403,7 @@
    "id": "a014036a8d01",
    "cat": "경제",
    "tags": [],
-   "title": "\"내년에 땅 팔면 1억 더 낸대요\"…60대 퇴직 공무원 '깜짝' [고정삼의 절세GPT]",
+   "title": "\"1억원 양도세로 더 내야할 판\"…60대 퇴직 공무원 '깜짝' [고정삼의 절세GPT]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2027-01-01 08:00",
@@ -399,9 +495,9 @@
   },
   {
    "id": "32d886d49418",
-   "cat": "업무",
+   "cat": "경제",
    "tags": [],
-   "title": "반도체 역대급 '대호황' 이라는데…내 지갑만 얇아진 이유 [박종관의 정책관통]",
+   "title": "삼성전자는 하루 1조씩 버는데…내 지갑만 얇아진 이유 [박종관의 정책관통]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2027-01-01 07:30",
@@ -487,7 +583,7 @@
    "id": "483fc0741162",
    "cat": "경제",
    "tags": [],
-   "title": "'다이렉트결혼준비' 이 정도일 줄은…몸값 3800억 대박 났다",
+   "title": "1년 뒤 들어올 돈까지 보인다…큰손들 베팅한 '황금알' 정체",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2027-01-01 07:00",
@@ -43055,102 +43151,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-26 15:00",
    "url": "https://www.hankyung.com/article/2026122493436"
-  },
-  {
-   "id": "95676f29aaae",
-   "cat": "국제",
-   "tags": [],
-   "title": "새해 미중 'AI 경쟁' 격화 예고…\"칩통제법, 기술 격차 벌릴 것\" - 연합뉴스",
-   "desc": "새해 미중 'AI 경쟁' 격화 예고…\"칩통제법, 기술 격차 벌릴 것\" 연합뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 14:41",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zYXhxR0otSjI5algxa3Rjbnp6LV9uT1pFcm56VXVCbVVLSDJMUGpwTHExMDl2cjN5M3hLMHp6a09Wa2ZPYi1wdzVGV0ZiNTk1WkVScEgxbFhYUlZoaG5uSNIBYEFVX3lxTE8zYXhxR0otSjI5algxa3Rjbnp6LV9uT1pFcm56VXVCbVVLSDJMUGpwTHExMDl2cjN5M3hLMHp6a09Wa2ZPYi1wdzVGV0ZiNTk1WkVScEgxbFhYUlZoaG5uSA?oc=5"
-  },
-  {
-   "id": "25da9cc9b8fa",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-26 14:38",
-   "url": "https://www.hankyung.com/article/202612262983i"
-  },
-  {
-   "id": "79ca6ff2bc1f",
-   "cat": "사회",
-   "tags": [],
-   "title": "9억이나 모았는데 \"연휴가 두렵다\"…50대 직장인의 고백",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-26 14:32",
-   "url": "https://www.hankyung.com/article/2026122630897"
-  },
-  {
-   "id": "a2d5e87a2f04",
-   "cat": "사회",
-   "tags": [],
-   "title": "빨랫줄엔 아이들 잠옷 그대로…세 남매 앗아간 '성탄절 비극'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-26 14:30",
-   "url": "https://www.hankyung.com/article/2026122630867"
-  },
-  {
-   "id": "6714ea8f3926",
-   "cat": "일반",
-   "tags": [],
-   "title": "말 많았던 해리포터 '흑인 스네이프'…원작자 롤링은 극찬",
-   "desc": "드라마로 돌아온 '해리포터'가 캐스팅을 둘러싼 논란 속에 첫선을 보인 가운데 원작자인 조앤 K. 롤링이 흑인 배우가 연기한 세베루스 스네이프 캐릭터에 극찬을 보냈다. 25일(현지시간) HBO 맥스를 통해 드라마 '해…",
-   "src": "전자신문",
-   "date": "2026-12-26 14:21",
-   "url": "https://www.etnews.com/20261226000024"
-  },
-  {
-   "id": "56facde5a810",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제 강화..\"미·중 AI 기술격차 더 벌어질 것\" - 브레이크뉴스",
-   "desc": "美 반도체 수출통제 강화..\"미·중 AI 기술격차 더 벌어질 것\" 브레이크뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 14:19",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBvOVpqMDl6emxlQXRaRkl6RVJ1NkhtM0NrNUxLck1aRjRqUlVXdVl5OUNRZ2FDRnZkSzNVSGktN2VLZw?oc=5"
-  },
-  {
-   "id": "46790acea31c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 반도체 수출통제 강화..\"미·중 AI 기술격차 더 벌어질 것\" - 브레이크뉴스",
-   "desc": "美 반도체 수출통제 강화..\"미·중 AI 기술격차 더 벌어질 것\" 브레이크뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 14:19",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU0tqcGNvRmhsRUdMVHlQcEdvZHk3N2xUeDNMWUloYUVTS1pmaXEweDBydnBqMHBaMFRyaTZIR3ZZRDJCZjFGSg?oc=5"
-  },
-  {
-   "id": "14b254c3ab25",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"이번엔 제대로 했다\"…원작자 롤링도 반한 새 '해리포터'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-26 14:17",
-   "url": "https://www.hankyung.com/article/2026122630837"
-  },
-  {
-   "id": "a8bf3cb82a80",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "3만원에 팔고 8000원에 다시 샀다…폭락장에 돌아온 임원들",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-26 14:07",
-   "url": "https://www.hankyung.com/article/202612241229i"
   }
  ]
 }
