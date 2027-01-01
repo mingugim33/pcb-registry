@@ -1,7 +1,32 @@
 {
  "month": "2027-01",
- "count": 95,
+ "count": 105,
  "items": [
+  {
+   "id": "763246111b0a",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "트럼프 관세·수입금지 발표 유가·금리 급등으로 새해 시작 - 코리아리포트",
+   "desc": "트럼프 관세·수입금지 발표 유가·금리 급등으로 새해 시작 코리아리포트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:17",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwNXpIZzhVd3M4Qy1xMFdnZFY2bnh6STN0WmpURnhCanJ5RVhNTDlibXl0bkY0WTlJNm9MbmM4TWtRal9FOENlaU9MVUREQnVSVzktTkpEcDlZTWR4VVY3eDhrNGhUeHQyVnFlYXpBU3I?oc=5"
+  },
+  {
+   "id": "23cadf73e40a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “캐나다 車 관세 35%로…한국도 막대한 흑자국” - 동아일보",
+   "desc": "트럼프 “캐나다 車 관세 35%로…한국도 막대한 흑자국” 동아일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:16",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03WXpFN2hUXzZqSWhoMmtZOUpMRkFYVlZnZnlENG9mSi1mY3RoaXFMVGZXVXFxcl91SjQyNDNQb05maEVVcUtRR3U5ZE1iZnQ4OGktSmtocTlKQ1ZnZjVsVXp4eEJ3aUdmVXI2Wks1RkF1UlHSAWZBVV95cUxNMl9jMktYWnh1UG84dTlKYkR6bFJHcTFpTWktM2xBODRqNVZiSklsLTNKRlVKNmNFRV9MQmRTVTl1OFdJemtBanE1akMwMW5fOVZqMlY0VERzM21NOE8tcjVTcnNPRXc?oc=5"
+  },
   {
    "id": "2735bd33b36f",
    "cat": "업무",
@@ -15,6 +40,38 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hZkZHMnU4ZlUtM3IyNGotRkYyWVdrVjNxZFdRWF9sdHFGYzAyeVNSTDBzWU1TUktqdDNISG1HdUlGbW5HUXZULUpJanNZM2RheXI0cHN1ZzNSUQ?oc=5"
   },
   {
+   "id": "613cfc55aa44",
+   "cat": "IT",
+   "tags": [],
+   "title": "안랩·구글 등 국내외 11대 기업이 본 2027년 보안 전망",
+   "desc": "[지디넷코리아]인공지능(AI)이 사이버 공격 조력자를 넘어 공격 과정에 직접 참여하는 주체로 진화하고 있다. 공격 대상 탐색, 취약점 분석, 침투 경로 결정, 정보 탈취를 AI 에이전트가 수행하면서 공격 속도와 규모…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 09:15",
+   "url": "https://zdnet.co.kr/view/?no=20261231193136"
+  },
+  {
+   "id": "3f668d7c9afc",
+   "cat": "증권",
+   "tags": [],
+   "title": "'한 달만에 50%' 지금이라도 보안주 올라탈까?… 전문가들의 답변은",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-01 09:10",
+   "url": "https://www.hankyung.com/article/202612313048i"
+  },
+  {
+   "id": "e9c81d75bc47",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감 - 산경투데이",
+   "desc": "뉴욕증시, 중동·관세·고금리 악재에 30년 만에 최악 연말 마감 산경투데이",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:08",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wcUFBNFJDZERyVEQzNjFXai1jZUQwWmtraDAxanpfc0p2OU9nZzJMbkloWE5YNk1JVmRma3NCaDUwZldRSnlHeU5TbG4yQUFlSnpHbjRTY2pSTjlCM0NIbGVFSkQzUUY0WENRUnVRdlrSAXRBVV95cUxQMVM3TDdfdEZEZXZFZ3U5SVIyYm1HMmtucExnbnA2TU03bnRrM3F2N0N3WWFuNDc5UWUxMENXbjBVN1hKaDEweGp3RWpiN2hXdEpPUDk3ZktoUFVoVExiVGhpTmZiVDI0RzlERlpyUHpOb3AyVA?oc=5"
+  },
+  {
    "id": "04019cf2aa20",
    "cat": "경제",
    "tags": [],
@@ -23,6 +80,16 @@
    "src": "한국경제 경제",
    "date": "2027-01-01 09:07",
    "url": "https://www.hankyung.com/article/2027010147377"
+  },
+  {
+   "id": "45a7a751ff01",
+   "cat": "IT",
+   "tags": [],
+   "title": "시진핑 신년사에 힘 실린 AI…중국 기술 자립 과시",
+   "desc": "[지디넷코리아]시진핑 중국 국가주석이 2027년 신년사에서 AI 산업에 대한 자신감을 숨키지 않았다. 자국 기술로 대규모 AI 연산 인프라를 구축하고 독자 AI 모델의 성능을 끌어올린 성과를 강조했다. AI 기술이…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 09:07",
+   "url": "https://zdnet.co.kr/view/?no=20270101090733"
   },
   {
    "id": "0bb6990b7bc9",
@@ -83,6 +150,26 @@
    "src": "한국경제 경제",
    "date": "2027-01-01 09:00",
    "url": "https://www.hankyung.com/article/202612241535i"
+  },
+  {
+   "id": "da7111b6d914",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"30만·40만원 외쳤는데\"…삼전 개미들 새해엔 웃을까 [강경주의 테크X]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-01 09:00",
+   "url": "https://www.hankyung.com/article/2026123134566"
+  },
+  {
+   "id": "02d434338747",
+   "cat": "증권",
+   "tags": [],
+   "title": "CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-01 09:00",
+   "url": "https://www.hankyung.com/article/202612313947i"
   },
   {
    "id": "8e431fa5857e",
@@ -191,6 +278,18 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0SmlLNWJ2UnA4OEppeGhaS1ctS29HNWNLY0xCQ29zcUNIZVQtTi1rYjNob05KQnYxNF84NzhEQ3Bjd0d3TVR5OUdMMmxBcWhLbVNYcDRxeER1emdMYWNGSUFaZC00NTJJTXdibFJZUQ?oc=5"
   },
   {
+   "id": "95198281127f",
+   "cat": "증권",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "트럼프가 망친 마지막 날…\"다리오 황제\" 앤트로픽 6% 폭락 [김현석의 월스트리트나우]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-01 08:42",
+   "url": "https://www.hankyung.com/article/202701014666i"
+  },
+  {
    "id": "0922a309b969",
    "cat": "업무",
    "tags": [
@@ -269,6 +368,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 08:30",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yclYxdzlmTkViV2ZnYjRpYWMwbWgtZnNEdFBsbTVyZF9OcUFDNFdmX3FfMWpmd0dJaVpxN2xabWFSV0wyOGVTa19fN3NKbU9JUzcwUHNPWUhxNTRhUDAxckx6dmFidXA0OHF1WEVJUXc?oc=5"
+  },
+  {
+   "id": "21f22386ec02",
+   "cat": "증권",
+   "tags": [],
+   "title": "같은 값에 주식 팔아도 세금 다르다…올해부터 달라지는 주식 제도",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-01 08:30",
+   "url": "https://www.hankyung.com/article/202612313650i"
   },
   {
    "id": "314af1415041",
