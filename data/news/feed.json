@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 14:00",
+ "updated": "2027-01-01 14:15",
  "count": 4000,
  "items": [
   {
@@ -1190,6 +1190,18 @@
    "src": "전자신문",
    "date": "2027-01-01 09:35",
    "url": "https://www.etnews.com/20270101000037"
+  },
+  {
+   "id": "b822fb9e8c88",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[경제브리핑] 트럼프 대통령, 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법 서명 - THE NEWS",
+   "desc": "[경제브리핑] 트럼프 대통령, 정제 구리 관세 15% 부과 및 중국차 미 판매 금지법 서명 THE NEWS",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:35",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4RUpJZzlydGlWMU9rMGR1VzJMUWwtOXdHRzFpdU9mbzZoYWtQZTRyQ2kzb1B4dFhYNjRIX19BX09IS0hqbFlRMURmU09xb2lVZEVTS0tsY3JONm5MWUdSdVhBOVd3d2lkZjlv0gFvQVVfeXFMTkUtU20wWHJ2bzdWY3hvRzRab004ZmFlQnpxeDlrWEZHemdOcExsNzRDSk91WXRKSzduWjIwN1ZIQkhuRWs1NlFfaGM1Z0FHZmpsOWlWbGtwYTJ6RFpVWC0zSGNYRlhnNndIN2dad2R3?oc=5"
   },
   {
    "id": "d288b0b89906",
@@ -43231,16 +43243,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 09:52",
    "url": "https://zdnet.co.kr/view/?no=20261225112121"
-  },
-  {
-   "id": "f888d80c4ed6",
-   "cat": "일반",
-   "tags": [],
-   "title": "SOOP, 내년 플랫폼 전면 개편…스트리머 지원 강화",
-   "desc": "SOOP이 내년 스트리밍 플랫폼을 전면 개편하고 스트리머와 이용자 지원 규모를 120억원으로 확대한다. 인공지능(AI)과 휴머노이드 로봇을 활용해 스트리머의 방송 제작을 지원하는 등 라이브 스트리밍 본연의 경쟁력을…",
-   "src": "전자신문",
-   "date": "2026-12-27 09:50",
-   "url": "https://www.etnews.com/20261227000022"
   }
  ]
 }
