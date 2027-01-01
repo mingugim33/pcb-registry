@@ -1,7 +1,17 @@
 {
- "updated": "2027-01-01 18:15",
+ "updated": "2027-01-01 18:30",
  "count": 4000,
  "items": [
+  {
+   "id": "17933fee1053",
+   "cat": "IT",
+   "tags": [],
+   "title": "서울대, 유지보수 업체 해킹에 이메일 사용자 목록 유출",
+   "desc": "[지디넷코리아]서울대학교의 구글 이메일 서비스를 유지보수하는 업체가 해킹당해 메일 전체 사용자 목록 파일이 유출됐다. 지난해 11월 중앙도서관 웹사이트 해킹으로 개인정보가 빠져나간 지 한 달여 만이다.1일 서울대에…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 18:06",
+   "url": "https://zdnet.co.kr/view/?no=20270101170547"
+  },
   {
    "id": "92cebc4b2db3",
    "cat": "국제",
@@ -201,6 +211,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 17:25",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44X0ctWUVOZndEaGFiTU1iR19QeWF0LUsyS0FSTVdDbzZadENDS09NVElGOXB3a01BNFdCbWpYLUdVTUYwcW55ZHNFd3BBcnlheDBfNFBUNk9jZjVBNlHSAWNBVV95cUxQUXhudnl5OERsd2FZM3p5SmZWUlBMNEFxdE5fV01mZnVsVXR3X1pYSGNyNldMSlFUclhFdThKbzhXMTZGOEFMWDJTdWNuS3RfWEJCU3Z1dkdSUlhvQzBSZ2ZDVVE?oc=5"
+  },
+  {
+   "id": "dc723e2cca5c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "칼 든 채 '관세인하' 당근 내민 트럼프 … 고민 깊어지는 현대차 - 매일경제",
+   "desc": "칼 든 채 '관세인하' 당근 내민 트럼프 … 고민 깊어지는 현대차 매일경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 17:25",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5akx3ajZqUzJ3MHc5YUU1UUhWY19oazBzZWNhNkNUdkQ3ZDR2aFJ5LU1VZWEtbVYtZ1lIMjBvUDF3WDZQYVR1ZzAwN29mU0d5aFE?oc=5"
   },
   {
    "id": "ebdae810a87e",
@@ -43287,26 +43309,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-27 15:09",
    "url": "https://www.hankyung.com/article/202612273995i"
-  },
-  {
-   "id": "e307930c4239",
-   "cat": "증권",
-   "tags": [],
-   "title": "주식서 번 수익금은 왜 과감하게 투자하게될까?",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-27 15:00",
-   "url": "https://www.hankyung.com/article/202612237818i"
-  },
-  {
-   "id": "7f39190065f0",
-   "cat": "증권",
-   "tags": [],
-   "title": "사상 최대 경상수지 흑자는 강달러의 방파제인가?",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-27 15:00",
-   "url": "https://www.hankyung.com/article/202612238416i"
   }
  ]
 }
