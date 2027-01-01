@@ -1,7 +1,27 @@
 {
  "month": "2027-01",
- "count": 511,
+ "count": 517,
  "items": [
+  {
+   "id": "c51962b8fe31",
+   "cat": "증권",
+   "tags": [],
+   "title": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-02 08:30",
+   "url": "https://www.hankyung.com/article/202612313423i"
+  },
+  {
+   "id": "52a04e4abafd",
+   "cat": "일반",
+   "tags": [],
+   "title": "美 뉴욕·일리노이주 AI 안전법 시행…중대 사고 72시간 내 신고 의무화",
+   "desc": "미국 뉴욕주와 일리노이주가 최첨단 인공지능(AI) 모델 개발사에 중대 안전사고를 72시간 이내에 신고하도록 의무화했다. 사망이나 중상 위험이 임박한 경우에는 24시간 안에 관할 수사기관이나 공공안전기관 등에 알려야…",
+   "src": "전자신문",
+   "date": "2027-01-02 08:24",
+   "url": "https://www.etnews.com/20270102000007"
+  },
   {
    "id": "6f94322c36c3",
    "cat": "업무",
@@ -55,6 +75,16 @@
    "src": "한국경제 사회",
    "date": "2027-01-02 08:00",
    "url": "https://www.hankyung.com/article/202701015053i"
+  },
+  {
+   "id": "2b4b4e743f6a",
+   "cat": "증권",
+   "tags": [],
+   "title": "美 빅테크보다 훨씬 싸다…새해 중국株 눈여겨봐야 하는 이유",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-02 08:00",
+   "url": "https://www.hankyung.com/article/202612313822i"
   },
   {
    "id": "44dea0e678e1",
@@ -191,6 +221,18 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0RUZ5QTM4ZDRxcVVOcEJFcWFVbDQwdFBhTlRubnVCbzU1RUlmUzM5UmRGZTM2Z2daaDFSQnM4TGtpLWdBT2N5cHhoVmNDenAxekZYd2c5MGF6b1XSAWBBVV95cUxPRWN3QjVqYkh0QkRGTnBGY0NhVWFDSFY0dVNZdmhDSDBwWG04QldoUnV2NG9sQVdROFZLN2R0NFJ6a1UtQWxvdmhBbGFKVHBXZWRnTV9BcmNTRkxjaWs5aWU?oc=5"
   },
   {
+   "id": "e816c6bbd866",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국 AI법, 해외 기업에도 적용한다…수출통제·대응 조치 근거 담아 - 디지털데일리",
+   "desc": "중국 AI법, 해외 기업에도 적용한다…수출통제·대응 조치 근거 담아 디지털데일리",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 07:13",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NbEUwWU5LTW5LYXVfcDJJWmNEbENuc3B4QnAxRC1yY1Rma3Bucjc1aFRvN2dfRGs1ZkhseW9DYUxjeTg0ZkVXNk9kR0lrZ04xWXVGNVBNYTRRVmRXVHhWdUt2U2I?oc=5"
+  },
+  {
    "id": "27937dc66981",
    "cat": "증권",
    "tags": [],
@@ -298,6 +340,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-02 06:31",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RckU4bE1KZmc0cVZ6WVNiZy1kNFk4RjZVMFJmSWx6X25wdUo1Z2xDZ2lneTJvaURXb2R3NjYzbHNycnZXenRmdVdMaHBNVW54T1E?oc=5"
+  },
+  {
+   "id": "866ef4daa540",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 대통령, 캐나다산 자동차 관세 35%로 인상 지시...무역 갈등 고조 - VOA 한국어 홈페이지",
+   "desc": "트럼프 대통령, 캐나다산 자동차 관세 35%로 인상 지시...무역 갈등 고조 VOA 한국어 홈페이지",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 06:09",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FczlFejlMYmhqMUZMNG9oT3N3YTJ0b0h6dHFWUzRsdVBQQ1NFQ0lJOVJEY1JHSmhRb0FROWV5VlNqZHZQa2U1OTl3UFVGc2g40gFTQVVfeXFMT1BqcUwwUVZjdm16UGY5SWRJYkwyQlU4VFUwTnF3Q3k0TTVRS2hENkZ4MHFfYldISnFoTXAtalVyWGR2YlBBWU1FeHJlNzVqSEhZVlU?oc=5"
   },
   {
    "id": "d9e94d17304e",
@@ -474,6 +528,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-02 00:21",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LcEJkbDRQclRuVHhyZkZUMzRpY01iYWFmQ3dwQTJEREZlaHp5cV9Vd3RxdzlLeEhUSllwcVJxeFpvUzBBRkd4Z0U3NHlrNVJBWFR3czZ4Z3c3LVRaalZvcE5iN0VFLURMZEE?oc=5"
+  },
+  {
+   "id": "9918b3ef400a",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 미국에 車공장 신·증설하는 기업에 '10% 우대관세' - SBS Biz",
+   "desc": "트럼프, 미국에 車공장 신·증설하는 기업에 '10% 우대관세' SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 00:07",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tVE1yQzFTRjUwSGZxTHlwRkgtaHNJQzd5ZFE1MTRXa1hmR0hpMTJsaXdSc05nVG1BQzUtRjZhWHVmN0lmVUdlZUFXaXhiM3h0eWlF0gFYQVVfeXFMTUZmdmpFYmdNeVNWNTVRb2RmZVVLSHliOXJPV1pIMGZIa2JYY0NuRzdsaGd3aVNDUUlzckxLNDladUVIcVZadUhMM2FSQnBEZnhVbnR6Ul95Tg?oc=5"
   },
   {
    "id": "32ba6b8d0e14",
