@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-01 10:30",
+ "updated": "2027-01-01 10:45",
  "count": 4000,
  "items": [
+  {
+   "id": "b93b6acb0802",
+   "cat": "업무",
+   "tags": [
+    "거래량·특징주",
+    "통상·관세"
+   ],
+   "title": "美 뉴욕증시, 폐장날까지 나흘연속 하락 마감",
+   "desc": "미국 뉴욕증시도 올해 마지막 거래일인 31일(현지시간) 주요 지수가 4거래일 연속 하락해 마감했다. 이란에 대한 미국의 추가 공격 검토 보도에 따라 국제유가가 급등하고, 미국의 신규 구리 관세 우려, 미 국채 금리…",
+   "src": "전자신문",
+   "date": "2027-01-01 10:29",
+   "url": "https://www.etnews.com/20270101000053"
+  },
   {
    "id": "8370ca7293fa",
    "cat": "IT",
@@ -13,6 +26,18 @@
    "url": "https://zdnet.co.kr/view/?no=20270101094531"
   },
   {
+   "id": "24178208c1fd",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 자동차·부품 관세 인상하며 한국도 언급…새해 무역 긴장 고조 - 키즈맘",
+   "desc": "트럼프, 캐나다 자동차·부품 관세 인상하며 한국도 언급…새해 무역 긴장 고조 키즈맘",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 10:28",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XY2J0YnU2UkNYS1UtRHNSSmFLZjNDTDJQVzZ4Z1BxNUdjSXVuUlh1QkhoUDk2ZllybnJLb183Rm5id2lRdmZrckFYT0xFckZ6TjVNSmMwN2lTMzdRR2JnUjZiN2h6aWZt?oc=5"
+  },
+  {
    "id": "1f1f0bdfb5ad",
    "cat": "IT",
    "tags": [],
@@ -21,6 +46,18 @@
    "src": "ZDNet Korea",
    "date": "2027-01-01 10:24",
    "url": "https://zdnet.co.kr/view/?no=20270101101404"
+  },
+  {
+   "id": "367fc190999d",
+   "cat": "일반",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "달러 11년만에 최대 강세…유로·엔 약세 속 원화는 반등",
+   "desc": "미국 달러 가치가 지난해 9.3% 오르며 2015년 이후 가장 큰 폭으로 상승했다. 미국 연방준비제도의 매파적 통화정책과 인공지능(AI) 산업 투자 확대, 안전자산 수요 등이 달러 강세를 견인했다. 31일(현지시간)…",
+   "src": "전자신문",
+   "date": "2027-01-01 10:16",
+   "url": "https://www.etnews.com/20270101000051"
   },
   {
    "id": "e1922670d19b",
@@ -43,6 +80,16 @@
    "src": "ZDNet Korea",
    "date": "2027-01-01 10:10",
    "url": "https://zdnet.co.kr/view/?no=20270101101002"
+  },
+  {
+   "id": "474ebbcc2d22",
+   "cat": "일반",
+   "tags": [],
+   "title": "급여·계좌번호까지 털렸다…새해에도 식품·외식업계 '보안 비상'",
+   "desc": "식품·외식업계의 개인정보 유출 사고가 연말까지 이어지면서 새해에도 보안 문제가 주요 경영 과제로 떠올랐다. 식품기업의 콜센터 위탁업체 해킹에 이어 KFC코리아의 내부 업무시스템에서도 개인정보 유출 사고가 발생했다.…",
+   "src": "전자신문",
+   "date": "2027-01-01 10:09",
+   "url": "https://www.etnews.com/20270101000050"
   },
   {
    "id": "542f8b24a544",
@@ -79,6 +126,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 10:05",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Db0g3NmJzRWg2alBwVUEybmtnZFF1OVlPcFctZXUwRkdMelJac1p5RzV6UWJNR2V4ekc3NWYyVjh5dkpRUFdkNHdVd3Rway1TTEtTbUx0WjhZLS1LV09BaQ?oc=5"
+  },
+  {
+   "id": "4a972f74a3ff",
+   "cat": "일반",
+   "tags": [],
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+   "desc": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다. 인공지능(AI) 가전과 로봇 등 신산업 육성부터 제조 현장의 AI 전환(AX)까지 국내 전자·IT 산업 전반의 경쟁력 강…",
+   "src": "전자신문",
+   "date": "2027-01-01 10:02",
+   "url": "https://www.etnews.com/20270101000046"
   },
   {
    "id": "f1598e70badd",
@@ -121,6 +178,26 @@
    "src": "ZDNet Korea",
    "date": "2027-01-01 10:00",
    "url": "https://zdnet.co.kr/view/?no=20270101084300"
+  },
+  {
+   "id": "75750aeec08e",
+   "cat": "증권",
+   "tags": [],
+   "title": "전력 부족에 '자가 발전' 나선 빅테크…달라지는 전력주 지형도",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-01 10:00",
+   "url": "https://www.hankyung.com/article/202612313653i"
+  },
+  {
+   "id": "0b782332f164",
+   "cat": "증권",
+   "tags": [],
+   "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-01 10:00",
+   "url": "https://www.hankyung.com/article/202612313642i"
   },
   {
    "id": "f73c20486629",
@@ -508,7 +585,7 @@
    "id": "da7111b6d914",
    "cat": "증권",
    "tags": [],
-   "title": "\"30만·40만원 외쳤는데\"…삼전 개미들 새해엔 웃을까 [강경주의 테크X]",
+   "title": "\"본전만 와도 좋겠다\"…삼전 개미들 주목할 '반등 카드' [강경주의 테크X]",
    "desc": "",
    "src": "한국경제 증권",
    "date": "2027-01-01 09:00",
@@ -763,6 +840,16 @@
    "src": "한국경제 증권",
    "date": "2027-01-01 08:30",
    "url": "https://www.hankyung.com/article/202612313650i"
+  },
+  {
+   "id": "4a7873cd5b37",
+   "cat": "일반",
+   "tags": [],
+   "title": "\"더 많은 추억 만들자\"…'완전체' 방탄소년단의 '새해 인사'",
+   "desc": "그룹 방탄소년단(BTS)이 완전체로 함께한 2026년의 고마움을 담아 팬들에게 새해 인사를 건넸다. 방탄소년단은 1일 0시 팀 유튜브 채널에 2027년 새해 인사 영상을 공개했다. 일곱 멤버는 다섯 번째 정규앨범 '…",
+   "src": "전자신문",
+   "date": "2027-01-01 08:27",
+   "url": "https://www.etnews.com/20270101000025"
   },
   {
    "id": "314af1415041",
@@ -43082,90 +43169,6 @@
    "src": "한국경제 연예",
    "date": "2026-12-26 23:38",
    "url": "https://www.hankyung.com/article/202612263332H"
-  },
-  {
-   "id": "f6bb6009fd7d",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토] 송은이-김종국-김숙, '40번째 연예대상입니다~' (KBS 연예대상)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-26 23:37",
-   "url": "https://www.hankyung.com/article/202612263330H"
-  },
-  {
-   "id": "79edaa68453d",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토] 인순이, '언제나 존재감 가득' (KBS 연예대상)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-26 23:35",
-   "url": "https://www.hankyung.com/article/202612263327H"
-  },
-  {
-   "id": "42e797922c44",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토] '사장님 귀는 당나귀 귀' 사랑해 주세요~ (KBS 연예대상)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-26 23:33",
-   "url": "https://www.hankyung.com/article/202612263326H"
-  },
-  {
-   "id": "5c79ba898371",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토] 손태진-신승태-성리, '멋진 슈트핏 뽐내며~' (KBS 연예대상)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-26 23:31",
-   "url": "https://www.hankyung.com/article/202612263324H"
-  },
-  {
-   "id": "3119602af1da",
-   "cat": "증권",
-   "tags": [],
-   "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-26 23:29",
-   "url": "https://www.hankyung.com/article/202612263318i"
-  },
-  {
-   "id": "c022317f4f47",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토] 정범균-김영희, '말자쇼' 사랑해 주셔서 감사합니다 (KBS 연예대상)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-26 23:29",
-   "url": "https://www.hankyung.com/article/202612263311H"
-  },
-  {
-   "id": "938787adf4ac",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "중국 \"미국, 반도체 수출통제법 시행하면 단호히 반격\" - YTN",
-   "desc": "중국 \"미국, 반도체 수출통제법 시행하면 단호히 반격\" YTN",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 23:13",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BWXdaVllXZmoyTVJ2TlY4ZTV2VS1icXNSU212d21EajdVQVdITU9WV2RTZmM0M2phRUIxX3d4bUpUWTJTem5vbUI2eWpaX2F1SkR2TUZCenNvUW96TFE?oc=5"
-  },
-  {
-   "id": "ce3f3d4befab",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美 대중 반도체 수출통제법, AI 기술 격차 2개월 더 벌린다 - Dosya Haber",
-   "desc": "美 대중 반도체 수출통제법, AI 기술 격차 2개월 더 벌린다 Dosya Haber",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 22:54",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhT3FTcXhKdHdlS2tVUUxPZ1JjSzB6RndxdV9LUG1kSFBGRnZPSzNhNlN6OFRJTzJnTktqQTNOSkxuVVVpeDVnNUdnZVFWMDBEOUlrc3F6SEZ3a1JQVVR0emZBeDhMbnM?oc=5"
   }
  ]
 }
