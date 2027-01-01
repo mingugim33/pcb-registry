@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 19:00",
+ "updated": "2027-01-01 19:30",
  "count": 4000,
  "items": [
   {
@@ -31,6 +31,16 @@
    "src": "한국경제 사회",
    "date": "2027-01-01 18:41",
    "url": "https://www.hankyung.com/article/2027010153347"
+  },
+  {
+   "id": "5e83928906a7",
+   "cat": "일반",
+   "tags": [],
+   "title": "“12억 집 사느니 월세 100만원에 100년이 이득”…'자가 포기' 주장에 “이게 맞냐?”",
+   "desc": "12억원짜리 아파트를 사는 대신 매달 100만원의 월세를 내는 것이 더 합리적일까. 한국의 가파른 주택가격과 대출 규제가 맞물리면서 내 집 마련의 경제성을 둘러싼 논쟁이 확산하고 있다. 주택을 반드시 소유해야 한다는…",
+   "src": "전자신문",
+   "date": "2027-01-01 18:35",
+   "url": "https://www.etnews.com/20270101000090"
   },
   {
    "id": "0bab502487c4",
@@ -389,6 +399,18 @@
    "src": "한국경제 국제",
    "date": "2027-01-01 17:44",
    "url": "https://www.hankyung.com/article/202701015294i"
+  },
+  {
+   "id": "f35659e0497c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"미국 내 공장 더 지으면 車 수입관세 10%로 낮춰주겠다\" - 한국경제",
+   "desc": "트럼프 \"미국 내 공장 더 지으면 車 수입관세 10%로 낮춰주겠다\" 한국경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 17:44",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03YVFHUUhVWEx0VFMwelBoN0owenY4elhSOE8yd3FoSV91ZnRMNTZEa3laeXpTYkExRERXRGhqX3BaalJZZGUzanpYRlhzYzFHNklydVNRVE5HUQ?oc=5"
   },
   {
    "id": "9db61714c268",
@@ -43283,26 +43305,6 @@
    "src": "한국경제 사회",
    "date": "2026-12-27 16:56",
    "url": "https://www.hankyung.com/article/2026122741691"
-  },
-  {
-   "id": "999511001017",
-   "cat": "경제",
-   "tags": [],
-   "title": "中 배터리·태양광 공급과잉에 메스…韓 제조업 반격 기회 잡나 [차이나 워치]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 16:55",
-   "url": "https://www.hankyung.com/article/202612273841i"
-  },
-  {
-   "id": "59d12a824915",
-   "cat": "경제",
-   "tags": [],
-   "title": "다 마신 우유팩 어떻게 버리나…1월 1일부터 달라지는 것",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 16:55",
-   "url": "https://www.hankyung.com/article/2026122741671"
   }
  ]
 }
