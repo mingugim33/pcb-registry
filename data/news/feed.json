@@ -1,7 +1,95 @@
 {
- "updated": "2027-01-01 15:15",
+ "updated": "2027-01-01 15:45",
  "count": 4000,
  "items": [
+  {
+   "id": "8c11631f0268",
+   "cat": "업무",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "최태원 SK 회장, 메모리 경쟁력 기반 AI 사업 확장 주문",
+   "desc": "최태원 SK그룹 회장이 신년사에서 메모리 반도체 경쟁력을 기반으로 인공지능(AI) 사업 영역을 넓힐 것을 주문하며 '상득익창(相得益彰)'의 지혜를 강조했다. 상득익창은 서로 어우러져 각자의 가치가 더욱 빛난다는 뜻의…",
+   "src": "디일렉",
+   "date": "2027-01-01 15:39",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67651"
+  },
+  {
+   "id": "f70ee45b8054",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 자동차 관세 35%로 인상 - 블루밍비트",
+   "desc": "트럼프, 캐나다 자동차 관세 35%로 인상 블루밍비트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 15:32",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqemNNellJTk9OY1NTTC1ZOGx1NWVkeGdNaUp6TW9aV2VKR1FNd3QtSnU5ZjEzWXBuakJ6ZUtndVNwbUxNdTlqYnE0WHg2eDBw?oc=5"
+  },
+  {
+   "id": "9b42182626c2",
+   "cat": "경제",
+   "tags": [],
+   "title": "韓 경제 성적표 '세계 2위'라는데…30대에 물었더니 '충격' [신현보의 딥데이터]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 15:30",
+   "url": "https://www.hankyung.com/article/202612313541H"
+  },
+  {
+   "id": "e0ddb262798e",
+   "cat": "IT",
+   "tags": [],
+   "title": "에스파 윈터, 삼성서울병원에 환자행복기금 1억원 기부",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2027-01-01 15:29",
+   "url": "https://www.hankyung.com/article/202701015093i"
+  },
+  {
+   "id": "e4b8d4bea803",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"하루 차이로 170만원 올랐다\"…새해부터 비싸진 테슬라 [프라이스&]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 15:28",
+   "url": "https://www.hankyung.com/article/202701015092i"
+  },
+  {
+   "id": "cc57de8ebc1e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\" - KB Think",
+   "desc": "캐나다 총리 \"美 車관세 부당…시행 땐 주저 없이 조치\" KB Think",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 15:28",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdFFYbkNiUXpVUkx1NWtvZ0ZHQklpSzVObURxaGIxakQwbExKazdQakZIanhWWmpEX3dpNW1Eb09Tb2QxVWRod2dNTEhhd1Y2Uk5TNFNmX2dJQzV6Mnh2WkhfdHc1bG1xZWNoeHlFWlQwZw?oc=5"
+  },
+  {
+   "id": "935b84dcab94",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35% - KB Think",
+   "desc": "트럼프, 캐나다 車관세 25→35%로 인상…부품도 35% KB Think",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 15:21",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwaW44bGFoeXhvM3NEclFUaUcwNDg3Wk1rWkRGRHJ4OFk5dVlUTW9seC1nc1RsY3lNZFB5RHFFLUxteGRmc2VXSUtBeU5ZcDYxNVFfYlBiQUdYZE5lS2JPdUh4YzQ4anRCWWJFV3NyemlVZw?oc=5"
+  },
+  {
+   "id": "0e3332fefacc",
+   "cat": "경제",
+   "tags": [],
+   "title": "한겨울 맨몸으로 7㎞ 달렸다…새해 첫날 2027명 몰린 대전",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 15:18",
+   "url": "https://www.hankyung.com/article/202701015085i"
+  },
   {
    "id": "3c5a7824ba25",
    "cat": "업무",
@@ -13,6 +101,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 15:10",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tMm1ZeXdEcmphdjdRWG5UQjBHei1vSVZzM2dKd2U0eVdLczVHQUduUTJvSW1BemNIVmNJTzBIeUw1MWxGTVZTNWtyUy03aG5PQnhJc2FB?oc=5"
+  },
+  {
+   "id": "7bddc5d5ee86",
+   "cat": "경제",
+   "tags": [],
+   "title": "[단독] AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 15:06",
+   "url": "https://www.hankyung.com/article/202701015017i"
   },
   {
    "id": "8a1aba7d23ba",
@@ -365,7 +463,7 @@
    "id": "803b8e1370b1",
    "cat": "경제",
    "tags": [],
-   "title": "\"1년마다 간판 갈아치웠다\"…잘나가던 먹자골목에 무슨 일? [벼랑 끝 자영업①]",
+   "title": "\"월세 감당 못해\" 결국 문 닫더니…먹자골목 빈자리 채운 정체 [벼랑 끝 자영업①]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2027-01-01 13:00",
@@ -1499,6 +1597,18 @@
    "url": "https://www.hankyung.com/article/2027010146767"
   },
   {
+   "id": "587ff39f6c77",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 한국산 정련 구리에도 15% 관세 발효…전선·케이블 추가 과세 촉각 - www.thecommoditiesnews.com",
+   "desc": "미국, 한국산 정련 구리에도 15% 관세 발효…전선·케이블 추가 과세 촉각 www.thecommoditiesnews.com",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:30",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ObFRsWGwxVi0tSHhKX1dkckJya1pkSEw0RTdlY1dteW1BbzBlVXZXanRGeUx1WnBIZWhITHJxWEFUSFZmNWF2Mmcxcm9heG1GX3EyVkJRM1hObGdHSWV5TDNzOUcyb2NiMVNVb0JuaVp1RWdJZGFv?oc=5"
+  },
+  {
    "id": "ecd1b6ba45fe",
    "cat": "업무",
    "tags": [
@@ -1939,6 +2049,18 @@
    "src": "한국경제 증권",
    "date": "2027-01-01 08:42",
    "url": "https://www.hankyung.com/article/202701014666i"
+  },
+  {
+   "id": "20341b555da1",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 車관세 35%로 인상…\"한국, 막대한 흑자\" - KBC광주방송",
+   "desc": "트럼프, 캐나다 車관세 35%로 인상…\"한국, 막대한 흑자\" KBC광주방송",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 08:41",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYdzhsM2t1b3ROZmxnb1g5ZWttRFBDVDl1VG1rcWpxVTl4NlFFU0NINmE5T2MwTmFaaGkxdUNsUm5qVGdiZzlEejd4V251U1dMRU1rdTlwR09JMUVmZlF2Zg?oc=5"
   },
   {
    "id": "806316892d2a",
@@ -43148,120 +43270,6 @@
    "src": "전자신문",
    "date": "2026-12-27 11:00",
    "url": "https://www.etnews.com/20261227000001"
-  },
-  {
-   "id": "5a1ad720e85a",
-   "cat": "일반",
-   "tags": [],
-   "title": "전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아",
-   "desc": "크리스마스 휴일을 포함해 최근 일주일 사이 국내외에서 8000개에 가까운 인공지능(AI) 해킹 에이전트가 활동한 것으로 나타났다. 해킹 조직의 AI 활용 확대로 에이전트 수는 더욱 가파르게 증가해 전 세계에서 사이버…",
-   "src": "전자신문",
-   "date": "2026-12-27 10:55",
-   "url": "https://www.etnews.com/20261227000054"
-  },
-  {
-   "id": "b463e357589b",
-   "cat": "증권",
-   "tags": [
-    "거래량·특징주"
-   ],
-   "title": "현대차 한 주도 안 샀는데…15% 급등에 개미들 '깜짝' 뭐길래",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-27 10:48",
-   "url": "https://www.hankyung.com/article/202612241272i"
-  },
-  {
-   "id": "c0ab534b9928",
-   "cat": "일반",
-   "tags": [],
-   "title": "中 가전, 내수 부진에도 수출 10.7% 증가…삼성·LG전자와 글로벌 경쟁 격화",
-   "desc": "중국 가전 기업이 내수 시장 침체에 대응해 해외 시장 공략을 강화하고 있다. 올해 중국 가전 소매액은 감소한 반면, 수출액은 두 자릿수 증가율을 기록했다. 중국 주요 가전 기업이 해외 생산 거점까지 확충하면서 삼성전…",
-   "src": "전자신문",
-   "date": "2026-12-27 10:41",
-   "url": "https://www.etnews.com/20261227000048"
-  },
-  {
-   "id": "ef26dcc2d29c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 中 반도체 수출통제법 서명 예고..국내 산업계 공급망 변수로 - 한국정경신문",
-   "desc": "트럼프, 中 반도체 수출통제법 서명 예고..국내 산업계 공급망 변수로 한국정경신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-27 10:39",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rTGlsUHVXTTZQV1YxVk1HNVcySnhTdVZnV0RlN2NDUWtGNFpBV19QaUxEcG9Edk56dV9SbDJPbE1SZnBPSVNsUFNuRDdOckVmYVE?oc=5"
-  },
-  {
-   "id": "caa70b2deb39",
-   "cat": "경제",
-   "tags": [],
-   "title": "생닭 1000원인데 치킨은 2만원? 발끈했다가…'반전이네' [정희원의 한입물가]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 10:38",
-   "url": "https://www.hankyung.com/article/202612273620i"
-  },
-  {
-   "id": "b2a30bc2bcb7",
-   "cat": "IT",
-   "tags": [],
-   "title": "해킹조직 아누비스 \"프랑스 대형 로펌 자료 991GB 탈취\"",
-   "desc": "[지디넷코리아]프랑스 전직 대통령과 전 세계적으로 사용하는 메신저 텔레그램의 창업자를 고객으로 둔 파리의 대형 로펌이 해킹 공격을 받았다. 한 랜섬웨어 조직은 자신들의 범행이라고 자처하면서 탈취했다는 기밀문서 991…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 10:34",
-   "url": "https://zdnet.co.kr/view/?no=20261227101547"
-  },
-  {
-   "id": "12921e91ae2a",
-   "cat": "IT",
-   "tags": [],
-   "title": "비트코인, 다시 5만 달러 아래로…\"3개월 내 저점 경신 가능성\"",
-   "desc": "[지디넷코리아]비트코인 가격이 크리스마스를 기점으로 약 2주 만에 5만 달러 선을 회복했으나 다시 4만 9000달러 선으로 내려왔다. 미국 비트코인 현물 상장지수펀드(ETF)에 자금이 순유입되는 등 투자심리 회복 조…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 10:33",
-   "url": "https://zdnet.co.kr/view/?no=20261227103001"
-  },
-  {
-   "id": "1d4e2896e919",
-   "cat": "일반",
-   "tags": [],
-   "title": "저작권위·보호원 통합 '한국저작권원' 법안 발의…“보호 전문성 반영해야”",
-   "desc": "한국저작권위원회와 한국저작권보호원이 기관 통합을 추진 중인 가운데 문화체육관광위원회에서 두 기관을 합치는 내용의 저작권법 개정안이 발의됐다. 신설되는 '한국저작권원'은 저작권 등록과 교육·홍보, 감정, 침해 대응 업…",
-   "src": "전자신문",
-   "date": "2026-12-27 10:30",
-   "url": "https://www.etnews.com/20261223000441"
-  },
-  {
-   "id": "10f03cf67a1b",
-   "cat": "일반",
-   "tags": [],
-   "title": "5G 식별암호도 양자컴에 취약…이통사, 접속구간에 PQC 도입 검토",
-   "desc": "이동통신 민간표준화기구(3GPP)가 5G 가입자 식별정보를 보호하는 암호 기술에 양자내성암호(PQC)를 도입하는 규격을 마련하도록 권고했다. 현행 암호가 향후 양자컴퓨터 공격에 취약할 수 있다는 우려에서다. 5G 단…",
-   "src": "전자신문",
-   "date": "2026-12-27 10:30",
-   "url": "https://www.etnews.com/20261223000431"
-  },
-  {
-   "id": "5b2485fd7b6c",
-   "cat": "IT",
-   "tags": [],
-   "title": "오리온 협력사 포털 해킹…주민등록번호 등 개인정보 2440건 유출",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-27 10:30",
-   "url": "https://www.hankyung.com/article/2026122737087"
-  },
-  {
-   "id": "f2f2af1822a9",
-   "cat": "IT",
-   "tags": [],
-   "title": "LG전자 \"B2B AI홈 솔루션 글로벌 서비스 확대\"",
-   "desc": "[지디넷코리아]LG전자가 B2B용 인공지능(AI)홈 솔루션 'LG 씽큐 프로' 북미 시장 성과를 바탕으로 서비스를 국내와 유럽으로 확대할 계획이라고 27일 밝혔다.LG전자는 올해 3월 북미 시장에 출시한 씽큐 프로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 10:25",
-   "url": "https://zdnet.co.kr/view/?no=20261227091815"
   }
  ]
 }
