@@ -1,7 +1,17 @@
 {
- "updated": "2027-01-01 18:30",
+ "updated": "2027-01-01 18:45",
  "count": 4000,
  "items": [
+  {
+   "id": "069aca616e8a",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 무당에 사주 보고, 웹툰 주인공과 대화…'캐릭터 챗봇'에 빠진 청년들",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2027-01-01 18:11",
+   "url": "https://www.hankyung.com/article/2027010152301"
+  },
   {
    "id": "17933fee1053",
    "cat": "IT",
@@ -139,6 +149,16 @@
    "url": "https://www.hankyung.com/article/202701015258i"
   },
   {
+   "id": "df08f261720e",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"그래 이 맛이야\"…사서 고생하는 재미에 푹 빠진 사람들",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2027-01-01 17:41",
+   "url": "https://www.hankyung.com/article/2027010152611"
+  },
+  {
    "id": "9df44196d1c2",
    "cat": "국제",
    "tags": [],
@@ -240,7 +260,7 @@
    "id": "3a3e86f7c7d5",
    "cat": "IT",
    "tags": [],
-   "title": "\"뇌 모르게 종양 떼낸다\"…고난도 뇌종양 수술로 후유증 최소화",
+   "title": "20시간 넘던 뇌종양 수술 6시간에…세계가 주목한 한국 명의",
    "desc": "",
    "src": "한국경제 IT·과학",
    "date": "2027-01-01 17:17",
@@ -43289,26 +43309,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-27 15:21",
    "url": "https://zdnet.co.kr/view/?no=20261227152139"
-  },
-  {
-   "id": "f0f04b742f9b",
-   "cat": "경제",
-   "tags": [],
-   "title": "'농슬라' 대동, 법정관리 대신 ARS로 회생하나…'세계 3위' 印 기업·美 PEF 인수전에 참가",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 15:10",
-   "url": "https://www.hankyung.com/article/202612273945i"
-  },
-  {
-   "id": "6d9e4b9a490d",
-   "cat": "경제",
-   "tags": [],
-   "title": "코로나가 일으킨 웹툰 M&A 붐…5년 만에 구조조정 '부메랑'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 15:09",
-   "url": "https://www.hankyung.com/article/202612273995i"
   }
  ]
 }
