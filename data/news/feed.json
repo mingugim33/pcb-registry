@@ -1,7 +1,19 @@
 {
- "updated": "2027-01-01 11:00",
+ "updated": "2027-01-01 11:15",
  "count": 4000,
  "items": [
+  {
+   "id": "01caef756ceb",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "카니 \"미국, 자동차 관세 35% 시행하면 주저없이 대응\" - 연합뉴스",
+   "desc": "카니 \"미국, 자동차 관세 35% 시행하면 주저없이 대응\" 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 11:03",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YN1VhTUdJSDRSSUdsZWtQZTF2bmJUak1VSVJZVnpndHNvdk1lR3Q4Ri1VMGI2VldOVC1TX0M2ZmZVeGxXZTlTbHFDV3V5RUU4Qnl5Vl9ndlB3ak3SAWBBVV95cUxQemVvRjJrVkhKSnA1U1lZbzVYOVJWeE1CZTl5U2RoSHBCOXA3X2dDVlQ2TGVaVm1WcjVna0oyTjduRm0yRXBJQnY4Y3lxQUtCN3c3UWY2NGhsaFVpVzhZakc?oc=5"
+  },
   {
    "id": "38760c6d13a7",
    "cat": "업무",
@@ -1225,6 +1237,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 07:36",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DNFpTY3YwZzIyUkdfOHNTdkZMOGVZeVFBWmRHNHhtYzVFSUJJaGNkLTA5Rnl3Qkl5eUhKNXZiVmhrMGxYRzMwc05XOWlzTFlIbnfSAVNBVV95cUxPMFR3cXNZVHM1ckZqR2J2c25MNzBKa3pyOENPVWU2VXVZTTRrSHhCWEdFWlVWLURWSXdwUHlEY0hycmtfaHVnTHJUUHJyMXJqNERwZw?oc=5"
+  },
+  {
+   "id": "8ae7cb0e1d8b",
+   "cat": "국제",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국, 캐나다 문화·프랑스어 요구 철회…무역협상 재개 물꼬 트이나 - 밴쿠버 중앙일보",
+   "desc": "미국, 캐나다 문화·프랑스어 요구 철회…무역협상 재개 물꼬 트이나 밴쿠버 중앙일보",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 07:34",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXduYWNtdHU4azJSU0lJclpuVDN5RkFvZnRzSF9ZZTVNUHMtbS1NTnU4Q0lOakhnR2U2SUR2VzBnRXVqQU5yeGNtcWxSU2NKZTQ5SmNNOEFlYlN6NWpoaEdpXy1DNmI5SjY1MFNsdzVycmQ2LS1kVjdZM3FYWnJMMUVDZnozdEE2VzFneDVGb0U2dw?oc=5"
   },
   {
    "id": "2db42af22e5c",
@@ -43161,26 +43185,6 @@
    "src": "한국경제 연예",
    "date": "2026-12-27 01:03",
    "url": "https://www.hankyung.com/article/202612273361H"
-  },
-  {
-   "id": "b94f31b1dcd9",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토] 가애란 아나운서, '고운 한복 입고' (KBS 연예대상)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-27 01:02",
-   "url": "https://www.hankyung.com/article/202612273360H"
-  },
-  {
-   "id": "cc7588bd2913",
-   "cat": "연예",
-   "tags": [],
-   "title": "[포토] 폴킴, '부드러운 미소~' (KBS 연예대상)",
-   "desc": "",
-   "src": "한국경제 연예",
-   "date": "2026-12-27 01:01",
-   "url": "https://www.hankyung.com/article/202612273359H"
   }
  ]
 }
