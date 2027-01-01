@@ -1,7 +1,75 @@
 {
- "updated": "2027-01-01 09:45",
+ "updated": "2027-01-01 10:00",
  "count": 4000,
  "items": [
+  {
+   "id": "f1598e70badd",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI 에이전트 '블랙박스' 연다…신정원, 판단 근거 데이터 표준화 착수",
+   "desc": "[지디넷코리아]한국신용정보원(신정원)이 인공지능(AI) 에이전트의 금융거래 과정을 일관되게 기록하고 검증하기 위한 데이터 표준화와 위험등급 분류체계 구축에 착수한다. 최종 결제 결과만 남기던 기존 기록 방식에서 벗어…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 10:00",
+   "url": "https://zdnet.co.kr/view/?no=20270101080344"
+  },
+  {
+   "id": "f73c20486629",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "중국, 필요한 부품은 관세 낮추고 자급 품목은 우대 종료…한국 수출 영향은 - 인터내셔널포커스",
+   "desc": "중국, 필요한 부품은 관세 낮추고 자급 품목은 우대 종료…한국 수출 영향은 인터내셔널포커스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:55",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vbUswcXdGamE1eFNuOTJRWGYyQUJPVjdmV19HdHpaYTNtR3hfSEN1b2JXelFLcXVYOEFJcmFrcDJrRnF5X3JTS0ZOblQxMUNnRjFqTGdB?oc=5"
+  },
+  {
+   "id": "e6b2062cde8e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 車관세 35%로 인상 예고했던 50%보다는 낮아 - 미디어데일",
+   "desc": "트럼프, 캐나다 車관세 35%로 인상 예고했던 50%보다는 낮아 미디어데일",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:54",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82bGdKVDNZQ1oyN09MOGczUWJqWlJVdUZDeVlNYXRIV09UUjZCMXJHeC1ieUtzNzRlVUdXbzV2NDhORFF3aDFWV0tKRTBvVkpNZHI2WDNyQS05UzhJQzVFQ0g3YlZadFFMelZJ?oc=5"
+  },
+  {
+   "id": "f3ebd428aad9",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미국 구리 관세 15%, 가격도 그만큼 오를까요? - 네이버 프리미엄콘텐츠",
+   "desc": "미국 구리 관세 15%, 가격도 그만큼 오를까요? 네이버 프리미엄콘텐츠",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:45",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQmYxaTlWbURyZkljenN5MlhJamNJZ3hXSHIyNkpOVHRpYjctVk4yalVtWFJNSl9DTFZkR0hKMl9ZOUJYakNkYnZiUnlWbERlbFdJcklZZ0JJQklPcmdfRk1RUUkweWxaalhSbGthZFkwdlh5SWMwa2ZVZHpzQ3pJYXBJQjYtYkdlM0t0TU55dXY?oc=5"
+  },
+  {
+   "id": "d7c80d530d42",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "현대차·기아, 중국차 금지 피했지만 관세 두 갈래에 걸렸다 - 파이낸셜포스트",
+   "desc": "현대차·기아, 중국차 금지 피했지만 관세 두 갈래에 걸렸다 파이낸셜포스트",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:45",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92TnhScUZYZXZ0MDVEc3VPSkhyeUxuVWk1Ulp5SHk3eXZ1R1JpVUpjS2NyQVMzWm1CZ1ZPcmluc3dvY3duY2xCVUZvczZJQngyV1M5Ym5IZnB6WUZIR3VRREtoVVFaSk13TnpUM2VSNDIwRy0w?oc=5"
+  },
+  {
+   "id": "75f6710fbe64",
+   "cat": "IT",
+   "tags": [],
+   "title": "프랑스 국회 첫 화면에 \"해킹했다\" 낙서…공공망 연쇄 피격",
+   "desc": "[지디넷코리아]프랑스 검찰이 하원, 지적(地籍) 정보, 신분증 발급, 대학 입시 안내 사이트를 잇달아 공격한 배후로 같은 해커를 의심하고 이들 사건을 하나로 묶어 수사한다. 지적 정보 사이트에서는 데이터 유출이 공식…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 09:40",
+   "url": "https://zdnet.co.kr/view/?no=20270101094029"
+  },
   {
    "id": "ac20a6ea03dd",
    "cat": "업무",
@@ -13,6 +81,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 09:32",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWRRMVZDLVZzNHZZejloTXh4NU1DS0pfSkMtMWZhRk1aUzlpVzZFMFVOUTF2em9vT0trVjEwcGJYV25qM1VMeVlXUE52UXJQZVJnUjI1TzN3RkRuMEdWS0dnVmlITU1Jd1BnNkppemJkOURvQnVrZHBCODNocXFHNQ?oc=5"
+  },
+  {
+   "id": "20e4a4148130",
+   "cat": "사회",
+   "tags": [],
+   "title": "2800만뷰 알바생 '이순채' 첫 유료 광고…알고보니 '감동'",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 09:30",
+   "url": "https://www.hankyung.com/article/2027010146767"
   },
   {
    "id": "ecd1b6ba45fe",
@@ -88,11 +166,23 @@
    "id": "613cfc55aa44",
    "cat": "IT",
    "tags": [],
-   "title": "안랩·구글 등 국내외 11대 기업이 본 2027년 보안 전망",
+   "title": "\"AI방어 오작동\"...국내외 11개 기업이 내다본 2027년 보안",
    "desc": "[지디넷코리아]인공지능(AI)이 사이버 공격 조력자를 넘어 공격 과정에 직접 참여하는 주체로 진화하고 있다. 공격 대상 탐색, 취약점 분석, 침투 경로 결정, 정보 탈취를 AI 에이전트가 수행하면서 공격 속도와 규모…",
    "src": "ZDNet Korea",
    "date": "2027-01-01 09:15",
    "url": "https://zdnet.co.kr/view/?no=20261231193136"
+  },
+  {
+   "id": "445b350c154f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 車 관세 35%로 인상…한국도 거론 - SBS Biz",
+   "desc": "트럼프, 캐나다 車 관세 35%로 인상…한국도 거론 SBS Biz",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 09:12",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GWm5WZGlQN0FLb09MYndJRzNSS0RsREpjWExody1LdnNvTHhrSmh2WU4wQmRVUXJQSHNjNnJ0dnk1WTBGdG80SGw5NGpsSE5KTE4w0gFYQVVfeXFMTWpKazR3LWxUdHlSdjR4bzg2VFpubFMwN3M2MkNiRGlJNWx6SkwxWUNIbV9RdFhRMEVicHJ4U3NlWXQ4U0VLcVBmb0R1aDI1RDRBYW5BdmZuaw?oc=5"
   },
   {
    "id": "3f668d7c9afc",
@@ -305,6 +395,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 08:51",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlOVRmUnlnU29Fb01ueHdPWDZ4ZHVoMTI0QnJGQjFtNUM4aGNSV3NLa182a2g4X1J5Wk5kZ2cwM1hYWF9jQzFqRW9tcTJEN1dSQ3c?oc=5"
+  },
+  {
+   "id": "6856ff056302",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 車 관세 35%로 올리기로…\"한국도 흑자국\" 거론(종합) - 연합뉴스",
+   "desc": "트럼프, 캐나다 車 관세 35%로 올리기로…\"한국도 흑자국\" 거론(종합) 연합뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 08:51",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YUk9YR3FTd3g4d282YldQNFlVR1ZTQ2FWQkw1N3dhU0QwZllKUEhxU2x3TERpclhuczQySWhYSlAzNm5TTVhpMV9XWGJkaXdjWUtpcTRqZ2lqV2RYT3hXR9IBYEFVX3lxTE1YUk9YR3FTd3g4d282YldQNFlVR1ZTQ2FWQkw1N3dhU0QwZllKUEhxU2x3TERpclhuczQySWhYSlAzNm5TTVhpMV9XWGJkaXdjWUtpcTRqZ2lqV2RYT3hXRw?oc=5"
   },
   {
    "id": "de0ad001a581",
@@ -43053,104 +43155,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-26 18:00",
    "url": "https://www.hankyung.com/article/202612262914i"
-  },
-  {
-   "id": "4e2b72490ac7",
-   "cat": "경제",
-   "tags": [],
-   "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-26 18:00",
-   "url": "https://www.hankyung.com/article/202612241208i"
-  },
-  {
-   "id": "e91a1c38364f",
-   "cat": "IT",
-   "tags": [
-    "공시"
-   ],
-   "title": "대한항공, 아시아나IDT 지분 76.22% 승계…최대주주 변경",
-   "desc": "[지디넷코리아]대한항공이 아시아나항공을 흡수합병하면서 IT서비스 기업 아시아나IDT의 최대주주로 올라섰다.26일 금융감독원 전자공시시스템에 따르면 대한항공은 아시아나IDT 보통주 846만주를 보유하고 있다고 지난 2…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-26 17:55",
-   "url": "https://zdnet.co.kr/view/?no=20261226142110"
-  },
-  {
-   "id": "3eea4408bb72",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"좋은 집 안 살면서\"…200억 기부한 장나라, 또 지갑 열었다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-26 17:44",
-   "url": "https://www.hankyung.com/article/2026122631867"
-  },
-  {
-   "id": "a5f12ab7c253",
-   "cat": "사회",
-   "tags": [],
-   "title": "성탄절 연휴 영동고속도로 연쇄 추돌사고…8명 부상",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-26 17:36",
-   "url": "https://www.hankyung.com/article/2026122631837"
-  },
-  {
-   "id": "4c1ad8d0cfb7",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美·캐나다 무역전쟁에 토요타·혼다 '날벼락'... 車 관세 50% 부담해야 - 다나와 자동차",
-   "desc": "美·캐나다 무역전쟁에 토요타·혼다 '날벼락'... 車 관세 50% 부담해야 다나와 자동차",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 17:22",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEdzU2xKc0gwUkZMTHJsbFR0YW9FR24xak5ONmcwVllZTFlJMmdSOWhmY3lxMjNleGNpTXVGdVhKc3ZITUtsWlA4TzFWSVlXbS1fUmJubHdZVndKSk5rLWUyZi1hSF94dU5JSjI3NGZNR1RnT3lncGNrTkdKY2k1TXE5bWMyYVBJOW5iN0doSlBGQkhRU05JRkRGem9pQXZLbksxYXl1VGJyeFdWZlJ3TlZQbU9wVWpKSy11dTJfSEhLQQ?oc=5"
-  },
-  {
-   "id": "790b1998fa20",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "'관세·중국·전동화 삼중고' 북미 자동차 업계 자신감 2년 만에 최저 - 다나와 자동차",
-   "desc": "'관세·중국·전동화 삼중고' 북미 자동차 업계 자신감 2년 만에 최저 다나와 자동차",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 17:21",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZDlvRm9NZmdoVFBpdVdTZFlrSlJmSURnb3VuRXNJWkZieDNaSnBCMExYc3RxaFFsUWF4d1ZnbGl3M2NNcXI0TGhpVUVSUTVaR1doNjdGcWthUENUZ0E?oc=5"
-  },
-  {
-   "id": "117f36833783",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "'중국·관세' 더 버티기 어렵다... 폭스바겐, 5만 명 추가 감원 검토 - 다나와 자동차",
-   "desc": "'중국·관세' 더 버티기 어렵다... 폭스바겐, 5만 명 추가 감원 검토 다나와 자동차",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-26 17:17",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mNXV3T1JnUW40OHZzOUxFMGxYNGVpMGhma3c4VFRrTkhlXzVSQUstejNFS3FYLWhNTmhsY0x6Z2dhczdSY0k4elAxazh5LU5acU5rVkJrZnlnUVRHUTRhRFp3?oc=5"
-  },
-  {
-   "id": "dba2a7636fc3",
-   "cat": "일반",
-   "tags": [],
-   "title": "“슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 역할”",
-   "desc": "미국 서버 제조기업 슈퍼마이크로 컴퓨터(SMCI)가 엔비디아 인공지능(AI) 칩의 대중국 밀반출에서 핵심 역할을 한 것으로 나타났다는 뉴욕타임즈 보도가 나왔다. 뉴욕타임즈는 최근 무역 데이터와 법원 문서 등을 검토해…",
-   "src": "전자신문",
-   "date": "2026-12-26 17:00",
-   "url": "https://www.etnews.com/20261226000047"
-  },
-  {
-   "id": "08b4d8a6aba0",
-   "cat": "증권",
-   "tags": [],
-   "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-26 17:00",
-   "url": "https://www.hankyung.com/article/2026122411216"
   }
  ]
 }
