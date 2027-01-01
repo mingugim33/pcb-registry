@@ -1,7 +1,37 @@
 {
- "updated": "2027-01-01 20:00",
+ "updated": "2027-01-01 20:15",
  "count": 4000,
  "items": [
+  {
+   "id": "556d4f489bb1",
+   "cat": "국제",
+   "tags": [],
+   "title": "레오 14세 교황 \"기술 발전 가속화, 구원 보장 못해\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 19:49",
+   "url": "https://www.hankyung.com/article/2027010153717"
+  },
+  {
+   "id": "3f51217d71b6",
+   "cat": "경제",
+   "tags": [],
+   "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 19:42",
+   "url": "https://www.hankyung.com/article/2027010153657"
+  },
+  {
+   "id": "071aa244a1fb",
+   "cat": "국제",
+   "tags": [],
+   "title": "이란, 사우디 등 5개국 외무장관 초청…내주 테헤란 회의 추진",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 19:42",
+   "url": "https://www.hankyung.com/article/2027010153667"
+  },
   {
    "id": "5a10050d5d85",
    "cat": "IT",
@@ -11,6 +41,88 @@
    "src": "ZDNet Korea",
    "date": "2027-01-01 19:36",
    "url": "https://zdnet.co.kr/view/?no=20270101190229"
+  },
+  {
+   "id": "6de36fbf63ba",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "\"차 관세 10%로\"…트럼프식 ‘당근’ 현대차 언급은 없었다 - JTBC",
+   "desc": "\"차 관세 10%로\"…트럼프식 ‘당근’ 현대차 언급은 없었다 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 19:32",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GUnBmUUVVSkh5ZkVkN0dVbURfOEstNDhaNEtyRHpsbzhqLXVWQ0hrLUNZWktuZlNmaC1aZ3FPNFVpU05vaU1zTGNZUk56OGdyZnBwRg?oc=5"
+  },
+  {
+   "id": "6ca1d680ae0a",
+   "cat": "국제",
+   "tags": [],
+   "title": "뉴스로 본 것보다 나았던 2026년(2026 Was Better Than It Sounded) [이번주 WSJ]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 19:19",
+   "url": "https://www.hankyung.com/article/202701015347i"
+  },
+  {
+   "id": "e7d5b22fffc0",
+   "cat": "국제",
+   "tags": [],
+   "title": "쿠바와 '국제법'이라는 환상(Cuba and the 'International Law' Fantasy) [이번주 WSJ]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 19:18",
+   "url": "https://www.hankyung.com/article/202701015348i"
+  },
+  {
+   "id": "72ac2eaf736d",
+   "cat": "국제",
+   "tags": [],
+   "title": "인구 이동이 바꾸는 미국의 선거 지형(U.S. Migration and Its Electoral Consequences) [이번주 WSJ]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 19:18",
+   "url": "https://www.hankyung.com/article/202701015349i"
+  },
+  {
+   "id": "958f21e5f8a3",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국 안보를 위협하는 직무유기(A Dangerous Dereliction on U.S. Defenses) [이번주 WSJ]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 19:18",
+   "url": "https://www.hankyung.com/article/202701015351i"
+  },
+  {
+   "id": "fcf11e0c2b99",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국 자본주의의 조용한 호황(America's Quiet Capitalist Boom) [이번주 WSJ]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 19:17",
+   "url": "https://www.hankyung.com/article/202701015352i"
+  },
+  {
+   "id": "26ae3823346f",
+   "cat": "국제",
+   "tags": [],
+   "title": "서민을 위한 중앙은행(A Federal Reserve for Main Street) [이번주 WSJ]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-01 19:17",
+   "url": "https://www.hankyung.com/article/202701015353i"
+  },
+  {
+   "id": "e9882c59fbe4",
+   "cat": "경제",
+   "tags": [],
+   "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 19:12",
+   "url": "https://www.hankyung.com/article/202701015332i"
   },
   {
    "id": "e816cd568a89",
@@ -148,7 +260,7 @@
    "id": "78e47b21cbff",
    "cat": "경제",
    "tags": [],
-   "title": "佛, 신분증 온라인 발급 중단…스웨덴 \"약국·편의점서 현금 써라\"",
+   "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2027-01-01 18:00",
@@ -338,9 +450,11 @@
   },
   {
    "id": "305dc10d9cfa",
-   "cat": "사회",
-   "tags": [],
-   "title": "세무사 수석 합격자, 여자친구·가족 AI 계정 빌려 범행",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "'세무냥이'만이 아니었다…관세사 수석 부부도 'AI 커닝' 의혹",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2027-01-01 17:51",
@@ -2318,6 +2432,18 @@
    "src": "한국경제 국제",
    "date": "2027-01-01 10:23",
    "url": "https://www.hankyung.com/article/202701014833i"
+  },
+  {
+   "id": "cdb454c406f3",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다산 자동차 관세 35%로 인상...한국 무역흑자도 거론 - 여성신문",
+   "desc": "트럼프, 캐나다산 자동차 관세 35%로 인상...한국 무역흑자도 거론 여성신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 10:20",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5janNYSFMwNlJ3aEZIaGVmT0lhMXU2Y1lyN00zaHFacmd6bjNSeE91aFV4Ykx5TW85YmsyY0xZTGdPMC1VOU5UMFRUOXVpWWRKOW5mdzBSd3RybWY5SkJZdHN6cV9sNmZINzQ5Um1Ud9IBc0FVX3lxTE15anJwTXBXbVVUS0ZxZmd6Z19ucnhKbzVaNjlxeFc3ZUFRcjQzejN0Um9HUDlmRW9KTGpqSld0SlRMaHp1TkhPeVdYRW1IVTBzRHE3eUdHcDY1Mm0yU1VaVlJkVXc3MGVzb3o0eWc0ck5rU3M?oc=5"
   },
   {
    "id": "2b800ab6bb41",
@@ -43187,126 +43313,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-27 17:02",
    "url": "https://www.hankyung.com/article/2026122741091"
-  },
-  {
-   "id": "e7d94c1c5e0f",
-   "cat": "사회",
-   "tags": [],
-   "title": "'산불' 뛰어든 배우 김민·400억 기부자…'제야의 종' 울린다",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-27 17:01",
-   "url": "https://www.hankyung.com/article/2026122741467"
-  },
-  {
-   "id": "d7ddfb68b8a8",
-   "cat": "경제",
-   "tags": [],
-   "title": "SK하이닉스, HBM4E 8단 조기 양산",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 17:01",
-   "url": "https://www.hankyung.com/article/2026122741891"
-  },
-  {
-   "id": "7badea42f0c3",
-   "cat": "일반",
-   "tags": [],
-   "title": "[기업탐방] H&D테크, 초정밀 금형·사출 기술로 의료기기 시장 도전…중공형 마이크로니들 상용화 추진",
-   "desc": "스마트폰 카메라 렌즈용 초정밀 금형을 제작하며 축적한 기술이 의료기기 개발로 이어지고 있다. 수십 년간 다져온 정밀 가공과 사출 성형 기술을 바탕으로 피부에 액상 약물을 전달하는 비금속 중공형 마이크로니들을 개발한…",
-   "src": "전자신문",
-   "date": "2026-12-27 17:00",
-   "url": "https://www.etnews.com/20261224000009"
-  },
-  {
-   "id": "81640760aca0",
-   "cat": "일반",
-   "tags": [],
-   "title": "[전화성의 기술창업 Targeting] 〈422〉 [AC협회장 주간록132] 막이 내린 뒤 무엇이 남는가",
-   "desc": "뮤지컬 마지막 공연이 끝났다. 관객이 떠나고 배우가 분장을 지우면 무대 철거가 시작된다. 이때 제작사 자산으로 무엇이 남을까. 대본과 악보, 다시 공연할 수 있는 권리, 함께 호흡을 맞춘 제작진 경험이 남는다. 그렇…",
-   "src": "전자신문",
-   "date": "2026-12-27 17:00",
-   "url": "https://www.etnews.com/20261224000007"
-  },
-  {
-   "id": "179cd8bed036",
-   "cat": "업무",
-   "tags": [],
-   "title": "새해 '패널 레벨 패키징(PLP)' 공정 시장 본격 개화…공급망 구축 잰걸음",
-   "desc": "반도체 칩을 웨이퍼 대신 사각 패널에서 패키징해 완성하는 '패널레벨패키징(PLP)' 공정이 새해 본격 확대될 것으로 전망된다. 글로벌 반도체 제조사들이 서둘러 PLP 공정에 뛰어든데다, 자체 인공지능(AI) 칩을 준…",
-   "src": "전자신문",
-   "date": "2026-12-27 17:00",
-   "url": "https://www.etnews.com/20261223000320"
-  },
-  {
-   "id": "4f12a69bd992",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성D, EL-QD 조직 연구소 산하로 재편…대형 디스플레이 드라이브",
-   "desc": "삼성디스플레이가 차세대 디스플레이 핵심 기술인 전계발광 퀀텀닷(EL-QD) 개발 조직을 기존 최고기술책임자(CTO) 직속에서 디스플레이 연구소 소속으로 재편했다. 개발을 책임지던 핵심 인력들의 퇴임과 맞물려 대형 디…",
-   "src": "전자신문",
-   "date": "2026-12-27 17:00",
-   "url": "https://www.etnews.com/20261223000319"
-  },
-  {
-   "id": "e5cd40a6ab58",
-   "cat": "사회",
-   "tags": [],
-   "title": "\"애기 엄마? 아랫집이에요\"…층간소음 걱정하던 엄마 '눈물'",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-27 17:00",
-   "url": "https://www.hankyung.com/article/2026122742017"
-  },
-  {
-   "id": "ee6729270dca",
-   "cat": "경제",
-   "tags": [],
-   "title": "엔비디아 GPU 임대료 떨어져도…AI 기업 연산비 두 배 뛸 수 있다 [김주완의 글로벌머니 X파일]",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 17:00",
-   "url": "https://www.hankyung.com/article/202612263302i"
-  },
-  {
-   "id": "06841974de21",
-   "cat": "경제",
-   "tags": [],
-   "title": "'드디어 1억 넘겼는데…' 고연봉 직장인 '화들짝' 놀란 이유",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 16:59",
-   "url": "https://www.hankyung.com/article/2026122741201"
-  },
-  {
-   "id": "32e8add67f08",
-   "cat": "경제",
-   "tags": [],
-   "title": "'현대냐? 삼성이냐?'…파산 직전 기업을 둘러싼 인수 전쟁",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 16:58",
-   "url": "https://www.hankyung.com/article/2026122741601"
-  },
-  {
-   "id": "cd1a6371fbfe",
-   "cat": "경제",
-   "tags": [],
-   "title": "'부채비율 트라우마'…韓기업 DNA 바꾸다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 16:57",
-   "url": "https://www.hankyung.com/article/2026122741591"
-  },
-  {
-   "id": "40cd57876cd3",
-   "cat": "경제",
-   "tags": [],
-   "title": "직장인 '스텔스 증세' 손본다",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 16:57",
-   "url": "https://www.hankyung.com/article/2026122741861"
   }
  ]
 }
