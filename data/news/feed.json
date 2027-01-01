@@ -1,7 +1,49 @@
 {
- "updated": "2027-01-01 13:45",
+ "updated": "2027-01-01 14:00",
  "count": 4000,
  "items": [
+  {
+   "id": "e4c71a9b260f",
+   "cat": "IT",
+   "tags": [],
+   "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'",
+   "desc": "[지디넷코리아]구글이 '오픈소스' 인공지능(AI) 모델 성능 1위에 올랐다는 순위표가 소셜미디어(SNS)를 중심으로 확산하고 있다. 비공개로 지켜 온 최신 모델의 코드를 해커에게 털렸으니 '오픈당한 소스'가 됐다는…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 14:00",
+   "url": "https://zdnet.co.kr/view/?no=20270101111743"
+  },
+  {
+   "id": "6dc45e4f36fd",
+   "cat": "IT",
+   "tags": [],
+   "title": "르노코리아, 새해 필랑트 최대 330만원 혜택 제공",
+   "desc": "[지디넷코리아]르노코리아가 새해를 맞아 준대형 스포츠유틸리티차(SUV) 필랑트와 중형 SUV 그랑 콜레오스를 대상으로 저금리 할부와 유류비 지원 등 구매 혜택을 제공한다.르노코리아는 1월 한 달간 필랑트 150대와…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 13:57",
+   "url": "https://zdnet.co.kr/view/?no=20270101135715"
+  },
+  {
+   "id": "e24dbf1d179c",
+   "cat": "사회",
+   "tags": [],
+   "title": "동창 스토킹에 AI로 살인 준비까지… 20대 항소심서 감형",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 13:52",
+   "url": "https://www.hankyung.com/article/2027010149977"
+  },
+  {
+   "id": "cf7d7e0cd70c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"자동차 회사, 한국 등에 갔다가 관세 덕분에 돌아와\" - YTN",
+   "desc": "트럼프 \"자동차 회사, 한국 등에 갔다가 관세 덕분에 돌아와\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 13:39",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LaEJCdXc3M2dFSVZEQzJ0Z2xMb1RKNllxbmQwY3phNU9taVB3TmpYRFRfd0h2MTRkQk1raTA0M0I0d3VYdXFjendQOVByTl9IUDVodC1XbDdDa3JQWmc?oc=5"
+  },
   {
    "id": "f16809c1eec9",
    "cat": "업무",
@@ -15,6 +57,30 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84Z29GUzMxVk9DZXJMb2RHenJwMUJCMlBKYnJSS01XZV9UTWJyV3ZrQnB4clMzeVNFT0EzeUxCY3UzSTZ3UmFoVlpRVjE4YjdSeDhlZVl6dU5NUG1GMHhfeTBXNkNqa2c?oc=5"
   },
   {
+   "id": "c8cbee6ddc69",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 승용차·부품 관세 35%로…실효세율은 17.5% 분석 - 공감신문",
+   "desc": "트럼프, 캐나다 승용차·부품 관세 35%로…실효세율은 17.5% 분석 공감신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 13:35",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vT0tGTHdaR0ZLWE9UWjVnTFQ5R3BJQlhJbTlyMlBwRDA2aklrSUloUExPMmR6VnFlY0I2d3RvTjZSWkMzNEx3ZmhlZDA1NDAxREhYZGZ0bnk0Yml2ckVPS0FtVHFpM1N4?oc=5"
+  },
+  {
+   "id": "8339638b4668",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "정용진, 트럼프 신년행사 참석…머스크·루비오도 한자리에",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 13:27",
+   "url": "https://www.hankyung.com/article/2027010149847"
+  },
+  {
    "id": "093cf5d42b6a",
    "cat": "업무",
    "tags": [
@@ -25,6 +91,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 13:24",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRHBWUXNvSEhoandhU0NqcUtKb1BpUkJ2SlN4NUtjQ2huSUh6dFJnWGF4ZENsbGQ5ZmhKZ2tIaVdVVDNENlVVRTVXN2NVU0xsTmMxSFVRN1d5aTJuVVNHY3pqUVJkMFpGTnhPeFBrSmxwUWJPZ1hzU3V4MjltUWplay1R?oc=5"
+  },
+  {
+   "id": "410e07dfefc2",
+   "cat": "사회",
+   "tags": [],
+   "title": "ITZY 류진, 새해 첫날 차량 접촉사고…\"무대인사 불참\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 13:18",
+   "url": "https://www.hankyung.com/article/2027010149757"
   },
   {
    "id": "59088e0a70c9",
@@ -83,6 +159,36 @@
    "url": "https://zdnet.co.kr/view/?no=20270101130204"
   },
   {
+   "id": "803b8e1370b1",
+   "cat": "경제",
+   "tags": [],
+   "title": "10년 버틴 식당마저 폐업…먹자골목 빈자리 꿰찬 '이 가게' [벼랑 끝 자영업①]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 13:00",
+   "url": "https://www.hankyung.com/article/202612301443g"
+  },
+  {
+   "id": "aee4bf98cd35",
+   "cat": "사회",
+   "tags": [],
+   "title": "새해 첫날 서울 도로서 추돌사고 잇따라…4명 부상",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 13:00",
+   "url": "https://www.hankyung.com/article/2027010149607"
+  },
+  {
+   "id": "48adc59e55aa",
+   "cat": "사회",
+   "tags": [],
+   "title": "시급은 올랐는데 월급은 줄었다?…청년들의 씁쓸한 현실 [곽용희의 일자리노트]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 13:00",
+   "url": "https://www.hankyung.com/article/202612313782i"
+  },
+  {
    "id": "414b1bd2dc2f",
    "cat": "IT",
    "tags": [],
@@ -113,6 +219,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 12:53",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EaVlKMlliUGxCSHNIU0NRMHlmbURic29QZFROdWZkYU5PUUZ1Yk1qMmpvS3hidHJwS2JRRV83RE1BNkFQa0k5LWhjMUF4RXBDMzRMeDRn?oc=5"
+  },
+  {
+   "id": "1d59cd7f8fbf",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 인왕산에서 맞이하는 정미년 첫 해돋이",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 12:52",
+   "url": "https://www.hankyung.com/article/202701014956i"
+  },
+  {
+   "id": "be0825a6e776",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 정미년 새해 소망 띄웠다…하나은행 신입행원들의 비행",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 12:51",
+   "url": "https://www.hankyung.com/article/202701014925i"
   },
   {
    "id": "5a7bee852a8f",
@@ -359,6 +485,18 @@
    "url": "https://www.hankyung.com/article/202701014831i"
   },
   {
+   "id": "ae7eb5501b5f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"캐나다 차 관세 35%로\"…포고문에 한국도 콕 집었다 - JTBC",
+   "desc": "트럼프 \"캐나다 차 관세 35%로\"…포고문에 한국도 콕 집었다 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 11:32",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KR1lXd1NZNThvMWRpaUs1OU5yd1cxVW16LUhudkZqLXJ2V3lkenNMZ2Vtb012ZEszc0lVdlZFbmY4b0l1VzBCdTJBOUhlZkFyUUwtUw?oc=5"
+  },
+  {
    "id": "d43f231f1644",
    "cat": "IT",
    "tags": [],
@@ -391,6 +529,18 @@
    "src": "한국경제 국제",
    "date": "2027-01-01 11:30",
    "url": "https://www.hankyung.com/article/2027010148487"
+  },
+  {
+   "id": "b3e1768701ef",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 車관세 35%로 인상 … 한국 콕 집어 \"막대한 흑자\" - 뉴데일리 경제",
+   "desc": "트럼프, 캐나다 車관세 35%로 인상 … 한국 콕 집어 \"막대한 흑자\" 뉴데일리 경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 11:26",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yalV6aGs0Sl9wbEVIX0gteHVaRjE3NUdVRGdNay1hZ3ZiX2tSUWs1MENPejNXYW13YmVrb1p0UWJDRGVKVzlJRWpaUWk2M1ZWNmdDU3lWNlNJdWd1WndoT1dCVnFRaVExZW1ISzd5TFgwT1lRSzZ5TUlKMNIBgAFBVV95cUxNeXJoSDlvaHBfXzJnVzV3N0xCZWNUQ1Zna0hxdmxxV2dSTlV2VkNJVkIweEJCSk1iVGZSS3VISFdqWTBsLVEzUlVQWlRLLU9ucjAwT2lYOVhsT2ExMF83ZjljcVVLR19MSER0OGpiaTQ4MVFFZFh5eDVMSkQ2dkV3WA?oc=5"
   },
   {
    "id": "a33c1a2d5d04",
@@ -43091,152 +43241,6 @@
    "src": "전자신문",
    "date": "2026-12-27 09:50",
    "url": "https://www.etnews.com/20261227000022"
-  },
-  {
-   "id": "c821133bd6da",
-   "cat": "국제",
-   "tags": [],
-   "title": "\"가슴 근육 만들려다 여자 됐다\"…35세 남성의 원정 성형 악몽",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-27 09:50",
-   "url": "https://www.hankyung.com/article/2026122736487"
-  },
-  {
-   "id": "5b1fc4e94846",
-   "cat": "업무",
-   "tags": [],
-   "title": "삼성D, 주사율 최대 '1100Hz' 초고성능 게이밍 QD-OLED 공개",
-   "desc": "[지디넷코리아]삼성디스플레이가 새해 1월 CES에서 차세대 퀀텀닷(QD)-OLED 기술을 대거 공개한다. 1초에 1100번 화면을 갱신하는 초고주사율 제품, 1475만 개의 픽셀이 구동하는 초고해상도 제품 등이 전시…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 09:48",
-   "url": "https://zdnet.co.kr/view/?no=20261227090730"
-  },
-  {
-   "id": "5e15fa126a2c",
-   "cat": "IT",
-   "tags": [],
-   "title": "백화점 설 선물세트 사전예약…소포장 한우부터 해외여행까지",
-   "desc": "[지디넷코리아]백화점업계가 2027년 설 선물세트 사전예약 판매에 나선다. 고물가 속 가격 부담을 낮춘 실속형 상품을 마련하는 동시에 고급 식재료와 해외여행, 스타일 컨설팅 등으로 선물 선택의 폭을 넓혔다.27일 유…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 09:45",
-   "url": "https://zdnet.co.kr/view/?no=20261227091635"
-  },
-  {
-   "id": "d7a45a223308",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"엄마, 산타 진짜 없어\"...뭐라 답했나요",
-   "desc": "[지디넷코리아]크리스마스 시즌이면 많은 가정에서 익숙한 소동이 벌어진다. 다섯 살 아이가 유치원에서 \"친구가 산타는 가짜라고 했다\"며 울상을 짓고 돌아오거나, 산타의 정체를 눈치챈 일곱 살 큰아이가 동생과 사촌들에게…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 09:44",
-   "url": "https://zdnet.co.kr/view/?no=20261227093454"
-  },
-  {
-   "id": "a3da4da9aa0e",
-   "cat": "국제",
-   "tags": [],
-   "title": "10년간 6000만원 모았는데 맞선 5번 퇴짜…中 남성들의 눈물 [차이나 워치]",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-27 09:43",
-   "url": "https://www.hankyung.com/article/202612273638i"
-  },
-  {
-   "id": "a57af9cf55f7",
-   "cat": "업무",
-   "tags": [],
-   "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
-   "desc": "[지디넷코리아]인공지능(AI) 시대에도 한국은 반도체로 먹고살 수 있을까.글로벌 AI 개발 경쟁이 치열해지면서 한국 반도체 산업은 호황을 맞았다. AI 학습과 추론에 필요한 고대역폭메모리(HBM) 수요가 급증하면서…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 09:41",
-   "url": "https://zdnet.co.kr/view/?no=20261224225112"
-  },
-  {
-   "id": "c72d12a84481",
-   "cat": "경제",
-   "tags": [],
-   "title": "한달새 비트코인 180만개 '대이동'",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-27 09:40",
-   "url": "https://www.hankyung.com/article/202612241144i"
-  },
-  {
-   "id": "6d39f2841a7a",
-   "cat": "IT",
-   "tags": [],
-   "title": "컴투스 '제우스', 반짝 흥행 아니었다…새해 글로벌 출격",
-   "desc": "[지디넷코리아]컴투스가 서비스하고 에이버튼이 개발한 MMORPG '제우스: 오만의 신'이 출시 100일을 넘어서도 국내 모바일게임 매출 상위권을 유지하고 있다. 컴투스는 이용자 의견을 반영한 콘텐츠·경제 시스템 조정…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 09:38",
-   "url": "https://zdnet.co.kr/view/?no=20261224193801"
-  },
-  {
-   "id": "7a32a47bedeb",
-   "cat": "IT",
-   "tags": [],
-   "title": "\"연말엔 일하는 척\"...영국 직장인 절반 가짜 근무",
-   "desc": "[지디넷코리아]연말연시 실제 업무보다 바쁜 모습을 연출하는 직장인이 적지 않은 것으로 나타났다. 이를 단순한 근무 태도 문제로 보기보다 온라인 접속 여부에 의존하는 기업의 성과 평가 방식과 조직문화를 함께 돌아봐야…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 09:34",
-   "url": "https://zdnet.co.kr/view/?no=20261227092352"
-  },
-  {
-   "id": "6768d3a91a88",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 - 지디넷코리아",
-   "desc": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각 지디넷코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-27 09:31",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wbnBNU0pMQjdGQzRJMDBOZ3ZFSHMyS1o2ZGswWlNoUloxd1RrUTFROGljNUFodUJmLVNCeDBJOHBLMDlITU9iVDB6eUowOWNobUhBTWpB?oc=5"
-  },
-  {
-   "id": "8ac2a0974311",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
-   "desc": "[지디넷코리아]인공지능(AI) 반도체 시장에서 그래픽처리장치(GPU)를 확보하고 운영하는 방식에 변화가 예고되고 있다. 엔비디아가 차세대 GPU를 판매하는 대신 임대하는 사업 모델을 추진하는 가운데 미국도 첨단 반도…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 09:31",
-   "url": "https://zdnet.co.kr/view/?no=20261226093239"
-  },
-  {
-   "id": "6e98988c691f",
-   "cat": "일반",
-   "tags": [],
-   "title": "전남광주시, 첨단기업 유치 '세제 날개' 달았다…최대 7년 감면",
-   "desc": "전남광주통합특별시는 내년부터 투자진흥지구와 문화산업진흥지구에서 창업하거나 사업장을 새로 설치하는 기업에 최대 7년간 소득세와 법인세 감면 혜택을 제공한다고 27일 밝혔다. 시는 내년 개정세법의 핵심은 특구 내 창업기…",
-   "src": "전자신문",
-   "date": "2026-12-27 09:30",
-   "url": "https://www.etnews.com/20261222000533"
-  },
-  {
-   "id": "e185ac6b8fb3",
-   "cat": "IT",
-   "tags": [],
-   "title": "[써보고서] 미루고 미룬 연말 사진 정리, AI에 맡겨보니",
-   "desc": "[지디넷코리아]스마트폰 사진첩만 들여다봐도 한 해를 어떻게 보냈는지 돌아볼 수 있다. 여행지에서 찍은 풍경부터 맛집에서 음식이 나오자마자 찍은 사진, 언제 다시 볼지 모를 각종 화면 캡처까지. 문제는 찍을 때와 달리…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 09:28",
-   "url": "https://zdnet.co.kr/view/?no=20261226094934"
-  },
-  {
-   "id": "e051b1c2ae33",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터지나 - 뉴데일리 경제",
-   "desc": "트럼프 '칩 수출 통제법' 서명 임박 … 새해 벽두 '미중 무역전쟁' 또 터지나 뉴데일리 경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-27 09:28",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80T0IzLXppb01kMGttTEhLamJwMWRvVlc2cl96TmNIbnA0Z1ZSTUV4VThjVkl1LVhqcmswWXBORVBlOHA2QnVxckJYbENNX0NFTXBZQ0xTSEIyRXE4bktWQ2FaR3pLV29aa25VamNBWmYybHk2YldSUGpTSdIBgAFBVV95cUxPX19vbXhDN25PLU0teUkxUVFRclhKd3BjMHFlUVVpdDZSY3VLSHJTYnZSRkUzVmhXZFlxVE1VQlBzQnMyb0tNa0lVM0MzdklSdjNTcXhReWFQQ2JvUDQ2b0FucXpEakRFdkRaSmdnWjBEbENyRE96NTJwczR0TVYtVw?oc=5"
   }
  ]
 }

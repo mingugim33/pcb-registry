@@ -1,7 +1,49 @@
 {
  "month": "2027-01",
- "count": 225,
+ "count": 239,
  "items": [
+  {
+   "id": "e4c71a9b260f",
+   "cat": "IT",
+   "tags": [],
+   "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'",
+   "desc": "[지디넷코리아]구글이 '오픈소스' 인공지능(AI) 모델 성능 1위에 올랐다는 순위표가 소셜미디어(SNS)를 중심으로 확산하고 있다. 비공개로 지켜 온 최신 모델의 코드를 해커에게 털렸으니 '오픈당한 소스'가 됐다는…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 14:00",
+   "url": "https://zdnet.co.kr/view/?no=20270101111743"
+  },
+  {
+   "id": "6dc45e4f36fd",
+   "cat": "IT",
+   "tags": [],
+   "title": "르노코리아, 새해 필랑트 최대 330만원 혜택 제공",
+   "desc": "[지디넷코리아]르노코리아가 새해를 맞아 준대형 스포츠유틸리티차(SUV) 필랑트와 중형 SUV 그랑 콜레오스를 대상으로 저금리 할부와 유류비 지원 등 구매 혜택을 제공한다.르노코리아는 1월 한 달간 필랑트 150대와…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-01 13:57",
+   "url": "https://zdnet.co.kr/view/?no=20270101135715"
+  },
+  {
+   "id": "e24dbf1d179c",
+   "cat": "사회",
+   "tags": [],
+   "title": "동창 스토킹에 AI로 살인 준비까지… 20대 항소심서 감형",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 13:52",
+   "url": "https://www.hankyung.com/article/2027010149977"
+  },
+  {
+   "id": "cf7d7e0cd70c",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"자동차 회사, 한국 등에 갔다가 관세 덕분에 돌아와\" - YTN",
+   "desc": "트럼프 \"자동차 회사, 한국 등에 갔다가 관세 덕분에 돌아와\" YTN",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 13:39",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LaEJCdXc3M2dFSVZEQzJ0Z2xMb1RKNllxbmQwY3phNU9taVB3TmpYRFRfd0h2MTRkQk1raTA0M0I0d3VYdXFjendQOVByTl9IUDVodC1XbDdDa3JQWmc?oc=5"
+  },
   {
    "id": "f16809c1eec9",
    "cat": "업무",
@@ -15,6 +57,30 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84Z29GUzMxVk9DZXJMb2RHenJwMUJCMlBKYnJSS01XZV9UTWJyV3ZrQnB4clMzeVNFT0EzeUxCY3UzSTZ3UmFoVlpRVjE4YjdSeDhlZVl6dU5NUG1GMHhfeTBXNkNqa2c?oc=5"
   },
   {
+   "id": "c8cbee6ddc69",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 승용차·부품 관세 35%로…실효세율은 17.5% 분석 - 공감신문",
+   "desc": "트럼프, 캐나다 승용차·부품 관세 35%로…실효세율은 17.5% 분석 공감신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 13:35",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vT0tGTHdaR0ZLWE9UWjVnTFQ5R3BJQlhJbTlyMlBwRDA2aklrSUloUExPMmR6VnFlY0I2d3RvTjZSWkMzNEx3ZmhlZDA1NDAxREhYZGZ0bnk0Yml2ckVPS0FtVHFpM1N4?oc=5"
+  },
+  {
+   "id": "8339638b4668",
+   "cat": "경제",
+   "tags": [
+    "신생·주목"
+   ],
+   "title": "정용진, 트럼프 신년행사 참석…머스크·루비오도 한자리에",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 13:27",
+   "url": "https://www.hankyung.com/article/2027010149847"
+  },
+  {
    "id": "093cf5d42b6a",
    "cat": "업무",
    "tags": [
@@ -25,6 +91,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 13:24",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRHBWUXNvSEhoandhU0NqcUtKb1BpUkJ2SlN4NUtjQ2huSUh6dFJnWGF4ZENsbGQ5ZmhKZ2tIaVdVVDNENlVVRTVXN2NVU0xsTmMxSFVRN1d5aTJuVVNHY3pqUVJkMFpGTnhPeFBrSmxwUWJPZ1hzU3V4MjltUWplay1R?oc=5"
+  },
+  {
+   "id": "410e07dfefc2",
+   "cat": "사회",
+   "tags": [],
+   "title": "ITZY 류진, 새해 첫날 차량 접촉사고…\"무대인사 불참\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 13:18",
+   "url": "https://www.hankyung.com/article/2027010149757"
   },
   {
    "id": "59088e0a70c9",
@@ -83,6 +159,36 @@
    "url": "https://zdnet.co.kr/view/?no=20270101130204"
   },
   {
+   "id": "803b8e1370b1",
+   "cat": "경제",
+   "tags": [],
+   "title": "10년 버틴 식당마저 폐업…먹자골목 빈자리 꿰찬 '이 가게' [벼랑 끝 자영업①]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 13:00",
+   "url": "https://www.hankyung.com/article/202612301443g"
+  },
+  {
+   "id": "aee4bf98cd35",
+   "cat": "사회",
+   "tags": [],
+   "title": "새해 첫날 서울 도로서 추돌사고 잇따라…4명 부상",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 13:00",
+   "url": "https://www.hankyung.com/article/2027010149607"
+  },
+  {
+   "id": "48adc59e55aa",
+   "cat": "사회",
+   "tags": [],
+   "title": "시급은 올랐는데 월급은 줄었다?…청년들의 씁쓸한 현실 [곽용희의 일자리노트]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 13:00",
+   "url": "https://www.hankyung.com/article/202612313782i"
+  },
+  {
    "id": "414b1bd2dc2f",
    "cat": "IT",
    "tags": [],
@@ -113,6 +219,26 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 12:53",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EaVlKMlliUGxCSHNIU0NRMHlmbURic29QZFROdWZkYU5PUUZ1Yk1qMmpvS3hidHJwS2JRRV83RE1BNkFQa0k5LWhjMUF4RXBDMzRMeDRn?oc=5"
+  },
+  {
+   "id": "1d59cd7f8fbf",
+   "cat": "사회",
+   "tags": [],
+   "title": "[포토] 인왕산에서 맞이하는 정미년 첫 해돋이",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 12:52",
+   "url": "https://www.hankyung.com/article/202701014956i"
+  },
+  {
+   "id": "be0825a6e776",
+   "cat": "경제",
+   "tags": [],
+   "title": "[포토] 정미년 새해 소망 띄웠다…하나은행 신입행원들의 비행",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-01 12:51",
+   "url": "https://www.hankyung.com/article/202701014925i"
   },
   {
    "id": "5a7bee852a8f",
@@ -359,6 +485,18 @@
    "url": "https://www.hankyung.com/article/202701014831i"
   },
   {
+   "id": "ae7eb5501b5f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 \"캐나다 차 관세 35%로\"…포고문에 한국도 콕 집었다 - JTBC",
+   "desc": "트럼프 \"캐나다 차 관세 35%로\"…포고문에 한국도 콕 집었다 JTBC",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 11:32",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KR1lXd1NZNThvMWRpaUs1OU5yd1cxVW16LUhudkZqLXJ2V3lkenNMZ2Vtb012ZEszc0lVdlZFbmY4b0l1VzBCdTJBOUhlZkFyUUwtUw?oc=5"
+  },
+  {
    "id": "d43f231f1644",
    "cat": "IT",
    "tags": [],
@@ -391,6 +529,18 @@
    "src": "한국경제 국제",
    "date": "2027-01-01 11:30",
    "url": "https://www.hankyung.com/article/2027010148487"
+  },
+  {
+   "id": "b3e1768701ef",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 캐나다 車관세 35%로 인상 … 한국 콕 집어 \"막대한 흑자\" - 뉴데일리 경제",
+   "desc": "트럼프, 캐나다 車관세 35%로 인상 … 한국 콕 집어 \"막대한 흑자\" 뉴데일리 경제",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 11:26",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yalV6aGs0Sl9wbEVIX0gteHVaRjE3NUdVRGdNay1hZ3ZiX2tSUWs1MENPejNXYW13YmVrb1p0UWJDRGVKVzlJRWpaUWk2M1ZWNmdDU3lWNlNJdWd1WndoT1dCVnFRaVExZW1ISzd5TFgwT1lRSzZ5TUlKMNIBgAFBVV95cUxNeXJoSDlvaHBfXzJnVzV3N0xCZWNUQ1Zna0hxdmxxV2dSTlV2VkNJVkIweEJCSk1iVGZSS3VISFdqWTBsLVEzUlVQWlRLLU9ucjAwT2lYOVhsT2ExMF83ZjljcVVLR19MSER0OGpiaTQ4MVFFZFh5eDVMSkQ2dkV3WA?oc=5"
   },
   {
    "id": "a33c1a2d5d04",
