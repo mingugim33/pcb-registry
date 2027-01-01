@@ -1,7 +1,17 @@
 {
- "updated": "2027-01-01 17:07",
+ "updated": "2027-01-01 17:15",
  "count": 4000,
  "items": [
+  {
+   "id": "7c7daa6c358e",
+   "cat": "사회",
+   "tags": [],
+   "title": "김어준 \"대학생들 논리대로면 헌재도 헌정질서 무너뜨린 것\"",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 17:09",
+   "url": "https://www.hankyung.com/article/2027010151387"
+  },
   {
    "id": "74d00ae9ba82",
    "cat": "업무",
@@ -59,6 +69,16 @@
    "src": "한국경제 증권",
    "date": "2027-01-01 16:40",
    "url": "https://www.hankyung.com/article/202701015116i"
+  },
+  {
+   "id": "d98a059c895a",
+   "cat": "사회",
+   "tags": [],
+   "title": "유엔 보고관까지 말렸는데…비, 미얀마 공연 논란에 해명",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-01 16:39",
+   "url": "https://www.hankyung.com/article/2027010151407"
   },
   {
    "id": "e7153eabbcf2",
@@ -43272,26 +43292,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-27 12:52",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hc1J2QVpDT1Q5RElmV2VaUDBMLXh0N3RYTmY1ckF2ZmdzZEFtY3hvN1Y5d1JVU0FVOHNWTUVVSEw4VEZLX2Fwc04zRXgxWkZkYkRnbVk4MllsbHRCOElXUEZGcVc0Qm50OGc?oc=5"
-  },
-  {
-   "id": "03eeafff97e4",
-   "cat": "업무",
-   "tags": [],
-   "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
-   "desc": "SK하이닉스가 7세대 고대역폭메모리(HBM)인 HBM4E 개발을 완료하고 당초 계획보다 일찍 양산에 돌입했다고 밝혔다. 12단보다 8단 제품이 먼저다. 경쟁사인 삼성전자를 의식한 듯 기술적 우위도 구체적으로 강조했다…",
-   "src": "디일렉",
-   "date": "2026-12-27 12:44",
-   "url": "https://www.thelec.kr/news/articleView.html?idxno=67410"
-  },
-  {
-   "id": "72cc1ebcbe67",
-   "cat": "IT",
-   "tags": [],
-   "title": "[고삼석 칼럼] CES 2027을 통해 보는 글로벌 엔터테크 산업 트렌드",
-   "desc": "[지디넷코리아]AI 음악 프로젝트 머무르의 ‘꿈꾸던 어른이 되었나요?’란 곡이 국내 주요 음원 차트에 이어 SBS ‘인기가요’에서 아이돌 그룹을 제치고 1위를 차지하여 화제가 됐다. 생성형 AI를 활용해 제작한 노래…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-27 12:44",
-   "url": "https://zdnet.co.kr/view/?no=20261227123721"
   }
  ]
 }
