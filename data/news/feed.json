@@ -1,7 +1,59 @@
 {
- "updated": "2027-01-02 12:15",
+ "updated": "2027-01-02 12:45",
  "count": 4000,
  "items": [
+  {
+   "id": "fc5fc9d60078",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[SNS 깜짝 브리핑] 수출 1조 달러 돌파… 그런데 美 관세 35% 폭탄이 떨어졌다 (1.2일) - SNS 타임즈",
+   "desc": "[SNS 깜짝 브리핑] 수출 1조 달러 돌파… 그런데 美 관세 35% 폭탄이 떨어졌다 (1.2일) SNS 타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 12:32",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQWZjY0dtWlF3cXZocVFDYU1faDhXUFV2VzctM0k0ZnZFM3NhUG8zenluQnUtRDluWEVfZjdBV0FnOVU1RXFGbFBVbEgyOHNwamx3NkdubDRHblAxczJyTzFqbDQ0MTRqd3B5NVBkdzJ1VG83dlpmT0VqbkVZblFVN0tMb3lHN3d3Q1p5N1BFZ2xVYTFZMTZudVhraTVJY3RZeXNMUUw0M0lLUld4N010RTFSX0FJSDI1UDlubG9NYTlzVjhpN1E?oc=5"
+  },
+  {
+   "id": "315528c1ba30",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이란 원자력청 \"포르도 핵시설 공격 받아\" [현지 매체]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 12:16",
+   "url": "https://www.hankyung.com/article/2027010258807"
+  },
+  {
+   "id": "23200fbf013e",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"어릴 때 보던 해리포터인데\"…3040 지갑 열게 한 마법 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 12:00",
+   "url": "https://www.hankyung.com/article/202612312611i"
+  },
+  {
+   "id": "dc65135d9a85",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK스페셜티·후성 합쳐도 中 한 곳에 밀린다…반도체 가스의 역습",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 12:00",
+   "url": "https://www.hankyung.com/article/202701015384i"
+  },
+  {
+   "id": "0b84dcb5075b",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이란 매체 \"사이드 잘릴리 전 핵협상 대표, 공습에 사망\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 11:48",
+   "url": "https://www.hankyung.com/article/2027010258587"
+  },
   {
    "id": "bd341bb72f03",
    "cat": "경제",
@@ -31,6 +83,38 @@
    "src": "ZDNet Korea",
    "date": "2027-01-02 11:38",
    "url": "https://zdnet.co.kr/view/?no=20270102113753"
+  },
+  {
+   "id": "67fa8a6bb395",
+   "cat": "국제",
+   "tags": [],
+   "title": "공격설에만 7% 뛰었는데 실제 이란 공습까지…국제유가 '비상'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 11:38",
+   "url": "https://www.hankyung.com/article/2027010258417"
+  },
+  {
+   "id": "7e1d32ccd49d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 대중 반도체 수출통제 강화 임박…장비 기술지원도 제한",
+   "desc": "미국이 중국의 첨단 반도체 기술 접근을 차단하기 위한 수출통제 강화 법안 시행을 앞뒀다. 첨단 반도체의 우회 수출을 막는 동시에 동맹국의 반도체 장비 수출과 기술지원까지 제한하는 것이 골자다. 중국이 보복 조치를 예…",
+   "src": "전자신문",
+   "date": "2027-01-02 11:36",
+   "url": "https://www.etnews.com/20270102000029"
+  },
+  {
+   "id": "52491f8367c0",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 트럼프 \"모즈타바·총사령관 사망 가능성 50~70%\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 11:32",
+   "url": "https://www.hankyung.com/article/2027010258467"
   },
   {
    "id": "fc1b799fb038",
@@ -78,7 +162,7 @@
    "id": "8175646f9d14",
    "cat": "국제",
    "tags": [],
-   "title": "'신중론' 말하다 갑자기 참수작전 돌아선 아이젠코트...트럼프 주도한 정황[이상은의 워싱턴나우]",
+   "title": "'신중론' 말하다 갑자기 참수작전 돌아선 아이젠코트…트럼프 주도한 정황 [이상은의 워싱턴나우]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2027-01-02 11:15",
@@ -88,7 +172,7 @@
    "id": "2d632a1b2f1c",
    "cat": "국제",
    "tags": [],
-   "title": "'신중론' 말하더니 갑자기 참수작전? 아이젠코트 속내는[워싱턴나우+]",
+   "title": "'신중론' 말하더니 갑자기 참수작전? 아이젠코트 속내는 [워싱턴나우+]",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2027-01-02 11:13",
@@ -516,7 +600,7 @@
    "id": "9404897fb12c",
    "cat": "국제",
    "tags": [],
-   "title": "트럼프, 새해 첫날 이란 공습 재개…\"역사상 유례없는 대규모 타격\"",
+   "title": "[속보] 美, 새해 첫날 이란 공습 재개…\"역사상 유례없는 대규모 타격\"",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2027-01-02 09:37",
@@ -4579,6 +4663,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 10:51",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QRlB1am52NUI0enMwUXp5TXExZjJoZG5jVkxBb0w2b2lwLVg3Mmd4bWR2NGZKeFY3d1Y5TmcxR1UzcFd3WG1ySG1uaVEyeTRKZGJwQzc4OEtud9IBX0FVX3lxTE1PSnZMc1JhLXV2c3pZVjVCcG1VNmVtMXpkVDVfbTRtVmVfbFc0WHBMb0szYUFVNVlxX2ktUzRBQXZWOVlubF9zak16VlBabF9rVi0zakZHaDNUMmhNTmxJ?oc=5"
+  },
+  {
+   "id": "ca580cef8f27",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “미국에 공장 지으면 자동차 관세 10%”···현대차도 혜택 받을까 - 경향신문",
+   "desc": "트럼프 “미국에 공장 지으면 자동차 관세 10%”···현대차도 혜택 받을까 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 10:51",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QRlB1am52NUI0enMwUXp5TXExZjJoZG5jVkxBb0w2b2lwLVg3Mmd4bWR2NGZKeFY3d1Y5TmcxR1UzcFd3WG1ySG1uaVEyeTRKZGJwQzc4OEtudw?oc=5"
   },
   {
    "id": "f6dabf158aaf",
@@ -43180,108 +43276,6 @@
    "src": "한국경제 증권",
    "date": "2026-12-28 08:27",
    "url": "https://www.hankyung.com/article/202612284749i"
-  },
-  {
-   "id": "6926deba89d8",
-   "cat": "IT",
-   "tags": [],
-   "title": "두산그룹, 이웃사랑 성금 20억원 기부…누적 598억원",
-   "desc": "[지디넷코리아]두산그룹이 28년 연속 이웃사랑 성금을 기탁하며 누적 기부액 600억원을 눈앞에 뒀다.두산그룹은 사회복지공동모금회가 주관하는 '희망 2027 나눔 캠페인'에 성금 20억원을 전달했다고 28일 밝혔다.두…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-28 08:26",
-   "url": "https://zdnet.co.kr/view/?no=20261228082655"
-  },
-  {
-   "id": "222aada2b3fc",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美트럼프 \"대중 반도체 수출통제 법안 서명 않겠다\"…발효는 허용",
-   "desc": "[지디넷코리아]도널드 트럼프 미국 대통령이 상·하원 만장일치로 통과된 대중(對中) 반도체 수출 규제 법안에 서명하지 않겠다고 밝혔다. 다만 거부권을 행사하지는 않아 해당 법안은 새해 1월 발효될 예정이다. 트럼프 대…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-28 08:26",
-   "url": "https://zdnet.co.kr/view/?no=20261228082024"
-  },
-  {
-   "id": "e2c66380883e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "美트럼프 \"대중 반도체 수출통제 법안 서명 않겠다\"…발효는 허용 - 지디넷코리아",
-   "desc": "美트럼프 \"대중 반도체 수출통제 법안 서명 않겠다\"…발효는 허용 지디넷코리아",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 08:26",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JUzE3NEpmX3hrQzBCeTl1MFdaVTJ1cWRVcENBbTJaUEZOVmZYczJ2UUIzTDlhV19HYm5Vb3hpTzgxVkVZd1lDdWZaZElmVzhDRl9UTjJn?oc=5"
-  },
-  {
-   "id": "9dd526f7a997",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법 '서명 없는 발효' 선택… 책임 의회로 돌리나 - 서울뉴스통신",
-   "desc": "트럼프, 대중 반도체 수출통제법 '서명 없는 발효' 선택… 책임 의회로 돌리나 서울뉴스통신",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 08:26",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aSXRBa2R3WmE4eThqSFl4RDlOZ0F6RDJBODExTjZMTlpid1V3ZHdmcWF4dlBDVHY2QkNuUG13TU5TSXBEczJhV2ZoTjlzREdvOG1QVlA4Um8zUEY4VkFGOEpTTC1zZkNDTEVN?oc=5"
-  },
-  {
-   "id": "370185c7f806",
-   "cat": "일반",
-   "tags": [],
-   "title": "“내년 체르노빌급 대재앙 올수도”…'AI 대부' 힌턴, 초지능 위험 경고",
-   "desc": "'인공지능(AI) 대부'로 불리는 노벨 물리학상 수상자 제프리 힌턴 캐나다 토론토대 명예교수가 내년에 AI 분야의 체르노빌 원전 사고가 일어날 가능성을 경고했다. 힌턴 교수는 27일(현지시간) 미국 ABC 방송 인터…",
-   "src": "전자신문",
-   "date": "2026-12-28 08:26",
-   "url": "https://www.etnews.com/20261228000017"
-  },
-  {
-   "id": "00218cfa2c3f",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법 '서명 없는 발효' 선택… 책임 의회로 돌리나 - 서울뉴스통신",
-   "desc": "트럼프, 대중 반도체 수출통제법 '서명 없는 발효' 선택… 책임 의회로 돌리나 서울뉴스통신",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 08:26",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVzNjZzNwV0dtM3pEaElMSkN0NkdWZ3U3YmlJNDN5OFh5NWJ6Sk9VM0g3V1gxMEo0dGxuTEcyRlRBQXRneV9UT0dQeVNFSUNkSzdCOG9iMjhIOVZndTc1NDdmNEZ5b1ZlMEhOUg?oc=5"
-  },
-  {
-   "id": "7cad7df89298",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "삼전·닉스, 프리마켓서 동반↓…美 반도체 수출 규제 불확실성 재부각 - 뉴시스",
-   "desc": "삼전·닉스, 프리마켓서 동반↓…美 반도체 수출 규제 불확실성 재부각 뉴시스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 08:25",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tXzVjYmRqMHhwalFwVkJlcUpzMVZYc1E2TlRWN0dwa3BSS0xRc2Qzb2hxWUZfQ3BwNkVuc1NzTnhERkxUWmJYaGZKcFMzSlo1MS1oX1o4Q19TS3pqTVBGNdIBeEFVX3lxTFBhLUpGTjc1bEtTeDBkdlhiN1RZTWlIdFZmSzVUUGd4aC13QWdYa0xOMlRsckJrbkk2aHNZREljTkp4TzBLQlNxbDlOMDZEYXVmVHJ3bWZkSnBjbUxQMmYxelFuemxzMTZ2UjJvdkJWSjhGamUwampZMw?oc=5"
-  },
-  {
-   "id": "38dea80f2596",
-   "cat": "업무",
-   "tags": [],
-   "title": "美·中 진영으로 갈라지는 식량 공급망…먹거리 물가 상승 압박",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-28 08:24",
-   "url": "https://www.hankyung.com/article/202612284728i"
-  },
-  {
-   "id": "906cf4653639",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"對中 AI칩 수출통제법 서명 안 해\"…거부권 대신 '무서명 발효' - 한국경제",
-   "desc": "트럼프 \"對中 AI칩 수출통제법 서명 안 해\"…거부권 대신 '무서명 발효' 한국경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 08:20",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10S3BFelJ6dHNjNUxLQU01dGxoUWo5dUFQa3NFaGc0dXN4NnYzOTVBRG5zbVFEeDRDOFgxRUdkbDVuS0QtcWlFXzI2OTRvdm96MklUbi1Ub2FEUQ?oc=5"
   }
  ]
 }

@@ -1,7 +1,59 @@
 {
  "month": "2027-01",
- "count": 610,
+ "count": 619,
  "items": [
+  {
+   "id": "fc5fc9d60078",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "[SNS 깜짝 브리핑] 수출 1조 달러 돌파… 그런데 美 관세 35% 폭탄이 떨어졌다 (1.2일) - SNS 타임즈",
+   "desc": "[SNS 깜짝 브리핑] 수출 1조 달러 돌파… 그런데 美 관세 35% 폭탄이 떨어졌다 (1.2일) SNS 타임즈",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 12:32",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQWZjY0dtWlF3cXZocVFDYU1faDhXUFV2VzctM0k0ZnZFM3NhUG8zenluQnUtRDluWEVfZjdBV0FnOVU1RXFGbFBVbEgyOHNwamx3NkdubDRHblAxczJyTzFqbDQ0MTRqd3B5NVBkdzJ1VG83dlpmT0VqbkVZblFVN0tMb3lHN3d3Q1p5N1BFZ2xVYTFZMTZudVhraTVJY3RZeXNMUUw0M0lLUld4N010RTFSX0FJSDI1UDlubG9NYTlzVjhpN1E?oc=5"
+  },
+  {
+   "id": "315528c1ba30",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이란 원자력청 \"포르도 핵시설 공격 받아\" [현지 매체]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 12:16",
+   "url": "https://www.hankyung.com/article/2027010258807"
+  },
+  {
+   "id": "23200fbf013e",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"어릴 때 보던 해리포터인데\"…3040 지갑 열게 한 마법 [권용훈의 트렌드워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 12:00",
+   "url": "https://www.hankyung.com/article/202612312611i"
+  },
+  {
+   "id": "dc65135d9a85",
+   "cat": "업무",
+   "tags": [],
+   "title": "SK스페셜티·후성 합쳐도 中 한 곳에 밀린다…반도체 가스의 역습",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 12:00",
+   "url": "https://www.hankyung.com/article/202701015384i"
+  },
+  {
+   "id": "0b84dcb5075b",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이란 매체 \"사이드 잘릴리 전 핵협상 대표, 공습에 사망\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 11:48",
+   "url": "https://www.hankyung.com/article/2027010258587"
+  },
   {
    "id": "bd341bb72f03",
    "cat": "경제",
@@ -31,6 +83,38 @@
    "src": "ZDNet Korea",
    "date": "2027-01-02 11:38",
    "url": "https://zdnet.co.kr/view/?no=20270102113753"
+  },
+  {
+   "id": "67fa8a6bb395",
+   "cat": "국제",
+   "tags": [],
+   "title": "공격설에만 7% 뛰었는데 실제 이란 공습까지…국제유가 '비상'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 11:38",
+   "url": "https://www.hankyung.com/article/2027010258417"
+  },
+  {
+   "id": "7e1d32ccd49d",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 대중 반도체 수출통제 강화 임박…장비 기술지원도 제한",
+   "desc": "미국이 중국의 첨단 반도체 기술 접근을 차단하기 위한 수출통제 강화 법안 시행을 앞뒀다. 첨단 반도체의 우회 수출을 막는 동시에 동맹국의 반도체 장비 수출과 기술지원까지 제한하는 것이 골자다. 중국이 보복 조치를 예…",
+   "src": "전자신문",
+   "date": "2027-01-02 11:36",
+   "url": "https://www.etnews.com/20270102000029"
+  },
+  {
+   "id": "52491f8367c0",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 트럼프 \"모즈타바·총사령관 사망 가능성 50~70%\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 11:32",
+   "url": "https://www.hankyung.com/article/2027010258467"
   },
   {
    "id": "fc1b799fb038",
@@ -4577,6 +4661,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 10:51",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QRlB1am52NUI0enMwUXp5TXExZjJoZG5jVkxBb0w2b2lwLVg3Mmd4bWR2NGZKeFY3d1Y5TmcxR1UzcFd3WG1ySG1uaVEyeTRKZGJwQzc4OEtud9IBX0FVX3lxTE1PSnZMc1JhLXV2c3pZVjVCcG1VNmVtMXpkVDVfbTRtVmVfbFc0WHBMb0szYUFVNVlxX2ktUzRBQXZWOVlubF9zak16VlBabF9rVi0zakZHaDNUMmhNTmxJ?oc=5"
+  },
+  {
+   "id": "ca580cef8f27",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프 “미국에 공장 지으면 자동차 관세 10%”···현대차도 혜택 받을까 - 경향신문",
+   "desc": "트럼프 “미국에 공장 지으면 자동차 관세 10%”···현대차도 혜택 받을까 경향신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 10:51",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QRlB1am52NUI0enMwUXp5TXExZjJoZG5jVkxBb0w2b2lwLVg3Mmd4bWR2NGZKeFY3d1Y5TmcxR1UzcFd3WG1ySG1uaVEyeTRKZGJwQzc4OEtudw?oc=5"
   },
   {
    "id": "f6dabf158aaf",
