@@ -1,7 +1,67 @@
 {
  "month": "2027-01",
- "count": 533,
+ "count": 546,
  "items": [
+  {
+   "id": "c9efa414f8ba",
+   "cat": "업무",
+   "tags": [],
+   "title": "곽노정 SK하이닉스 사장 \"AI 속도보다 우리 변화가 더 빨라야\"",
+   "desc": "[지디넷코리아]AI가 메모리 반도체 산업 구조를 크게 뒤흔드는 가운데, 곽노정 SK하이닉스 사장이 구성원들에게 발빠른 실행력을 주문했다.1일 SK하이닉스는 공식 뉴스룸을 통해 이 같은 내용을 담은 곽 사장의 신년사를…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-02 09:27",
+   "url": "https://zdnet.co.kr/view/?no=20270102084305"
+  },
+  {
+   "id": "d68c4626c572",
+   "cat": "IT",
+   "tags": [],
+   "title": "[영상] 테슬라 옵티머스 3세대, 축구 잘 하네…원격 조종 없이 실력 과시",
+   "desc": "[지디넷코리아]테슬라가 휴머노이드 로봇 ‘옵티머스’ 3세대 모델이 스스로 축구하는 모습을 공개했다고 인터레스팅엔지니어링 등 외신이 최근 보도했다.테슬라가 공개한 2분 39초 분량 영상에는 옵티머스 로봇들이 훈련 시설…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-02 09:22",
+   "url": "https://zdnet.co.kr/view/?no=20270101174636"
+  },
+  {
+   "id": "da3200f1895f",
+   "cat": "IT",
+   "tags": [],
+   "title": "근육 읽고 AI가 코칭…차세대 운동복 나온다",
+   "desc": "[지디넷코리아]실시간으로 근육의 움직임을 감지하고 개인 맞춤형 인공지능(AI) 모델에 입력해 운동 코칭을 제공하는 웨어러블 운동복이 곧 나올 것으로 보인다.미국 조지아공대 연구진이 근육의 움직임과 활성화 정도를 실시…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-02 09:10",
+   "url": "https://zdnet.co.kr/view/?no=20270101174241"
+  },
+  {
+   "id": "625689430f7d",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이란 군사령부 \"美·이스라엘 공격에 압도적·결정적 대응 개시\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 09:08",
+   "url": "https://www.hankyung.com/article/2027010256857"
+  },
+  {
+   "id": "4f4de79e88b6",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 美당국자 \"이란 핵시설·화학무기 개발시설도 공격대상\"[NYT]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 09:08",
+   "url": "https://www.hankyung.com/article/2027010256847"
+  },
+  {
+   "id": "e4ac8c414a21",
+   "cat": "IT",
+   "tags": [],
+   "title": "AI가 바꾸는 소비와 노동…기업 생존공식 달라진다",
+   "desc": "[지디넷코리아]온라인 쇼핑몰을 일일이 돌아다니며 가격을 비교하고 할인쿠폰을 챙기는 일을 인공지능(AI)에 맡긴다. 기업에서는 숙련된 직원이 AI의 잘못된 답변을 고칠 때 수정한 이유도 함께 기록한다. 업무 매뉴얼에…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-02 09:06",
+   "url": "https://zdnet.co.kr/view/?no=20270102090616"
+  },
   {
    "id": "c1bcc4534437",
    "cat": "업무",
@@ -35,6 +95,16 @@
    "url": "https://www.etnews.com/20261230000370"
   },
   {
+   "id": "ef0b3946f0a8",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] \"대이란 美·이스라엘 작전 며칠간 이어질 수도\"[로이터]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 08:51",
+   "url": "https://www.hankyung.com/article/2027010256557"
+  },
+  {
    "id": "4972b5da5462",
    "cat": "일반",
    "tags": [],
@@ -43,6 +113,16 @@
    "src": "전자신문",
    "date": "2027-01-02 08:50",
    "url": "https://www.etnews.com/20270102000010"
+  },
+  {
+   "id": "90d6157e7d98",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] \"이스라엘 텔아비브서 수차례 폭발음 들려\" [AFP]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 08:49",
+   "url": "https://www.hankyung.com/article/2027010256527"
   },
   {
    "id": "26c5a40dec10",
@@ -65,6 +145,16 @@
    "url": "https://www.etnews.com/20270102000009"
   },
   {
+   "id": "d5774baa3a56",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] \"美 공습, 이란 최고 지도자 은신처 추정지 겨냥\" [NYT]",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 08:38",
+   "url": "https://www.hankyung.com/article/2027010256447"
+  },
+  {
    "id": "b0785a63d76c",
    "cat": "일반",
    "tags": [],
@@ -75,6 +165,16 @@
    "url": "https://www.etnews.com/20270102000008"
   },
   {
+   "id": "8f79a4c289dc",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이스라엘군 \"이란서 이스라엘 향해 발사된 미사일 식별\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 08:31",
+   "url": "https://www.hankyung.com/article/2027010256347"
+  },
+  {
    "id": "c51962b8fe31",
    "cat": "증권",
    "tags": [],
@@ -83,6 +183,26 @@
    "src": "한국경제 증권",
    "date": "2027-01-02 08:30",
    "url": "https://www.hankyung.com/article/202612313423i"
+  },
+  {
+   "id": "d4da05839900",
+   "cat": "국제",
+   "tags": [],
+   "title": "트럼프 \"현대전 사상 유례 찾기 힘든 규모\"…이란 공습 공식 확인",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 08:25",
+   "url": "https://www.hankyung.com/article/2027010256267"
+  },
+  {
+   "id": "738e22aa79cf",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이스라엘군 \"美와 대이란 연합작전…핵프로그램 저지 목적\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 08:25",
+   "url": "https://www.hankyung.com/article/2027010256257"
   },
   {
    "id": "52a04e4abafd",
@@ -484,6 +604,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-02 06:31",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RckU4bE1KZmc0cVZ6WVNiZy1kNFk4RjZVMFJmSWx6X25wdUo1Z2xDZ2lneTJvaURXb2R3NjYzbHNycnZXenRmdVdMaHBNVW54T1E?oc=5"
+  },
+  {
+   "id": "1d0e4cb4ca65",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미, 캐나다산 자동차에 35% 관세 발표…중국, “적절한 시기에 보복 조치” - KBS 뉴스",
+   "desc": "미, 캐나다산 자동차에 35% 관세 발표…중국, “적절한 시기에 보복 조치” KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 06:13",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EWGlWY0FxUjVhTGtlZTNlYjNORTBEME5QUTVpMm9zSl9lemFyeVBxRnpaR0Rxalo4TldYSGJCeVFXdExxRnIwbHFHOVVpVklLaXNoVmVxOG9tOTQwalFKckg3Ym1fVThMVFhj?oc=5"
   },
   {
    "id": "866ef4daa540",
