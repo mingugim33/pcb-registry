@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 13:00",
+ "updated": "2027-01-02 13:15",
  "count": 4000,
  "items": [
   {
@@ -105,6 +105,18 @@
    "src": "전자신문",
    "date": "2027-01-02 11:36",
    "url": "https://www.etnews.com/20270102000029"
+  },
+  {
+   "id": "e86b86571a6f",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "美, 대중 반도체 수출통제 강화 임박…장비 기술지원도 제한 - 전자신문",
+   "desc": "美, 대중 반도체 수출통제 강화 임박…장비 기술지원도 제한 전자신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 11:36",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vNTJvNHRPOW0yS0ZZRE84Z2FscC11bDVqYzE1Rmk3V1NGeXpVNWNiaDdNcjdOcVJWdTJMempuZEs0Yy1rSG83UE5ScUhXdw?oc=5"
   },
   {
    "id": "52491f8367c0",
@@ -43266,18 +43278,6 @@
    "src": "한국경제 경제",
    "date": "2026-12-28 08:28",
    "url": "https://www.hankyung.com/article/202612284682g"
-  },
-  {
-   "id": "1134a8a76380",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(유가)현대로템 - 단일판매ㆍ공급계약체결",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-28 08:27",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228800027"
   }
  ]
 }
