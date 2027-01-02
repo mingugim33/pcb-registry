@@ -1,7 +1,17 @@
 {
  "month": "2027-01",
- "count": 580,
+ "count": 585,
  "items": [
+  {
+   "id": "7b5c19ef7d32",
+   "cat": "증권",
+   "tags": [],
+   "title": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-02 10:25",
+   "url": "https://www.hankyung.com/article/202612313059i"
+  },
   {
    "id": "69676b107fbb",
    "cat": "국제",
@@ -93,6 +103,36 @@
    "src": "한국경제 국제",
    "date": "2027-01-02 10:04",
    "url": "https://www.hankyung.com/article/202701025750i"
+  },
+  {
+   "id": "2256f2767b74",
+   "cat": "IT",
+   "tags": [],
+   "title": "여의도 5배 우주 데이터센터…8.8만개로 쪼갠 이유 [손주형의 무주에서 우주로]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2027-01-02 10:04",
+   "url": "https://www.hankyung.com/article/202701015419i"
+  },
+  {
+   "id": "2c8ebfe7ddc0",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"인류 구한다는 오만\"…앤트로픽의 사상적 고향서 나온 경고 [김인엽의 AI 프런티어]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2027-01-02 10:00",
+   "url": "https://www.hankyung.com/article/202612312834i"
+  },
+  {
+   "id": "76534e39eb7b",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 ETF 20% 손실…3000만원으로 물타기할까, 빚 갚을까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 10:00",
+   "url": "https://www.hankyung.com/article/202612313141i"
   },
   {
    "id": "a4a4b75afebc",
@@ -1406,6 +1446,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 22:12",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdk1zVndwZkNjZVU4YUtyT0otY05jQ2NieWY0X0x5b2JLTkIxNnFsQi1ta21VbC16V00zZGxzcEhZeERuNnE4ZFAtX09RR3VQVkRiTDdlVGFsMk5CUEJQVThwYWhQMGRTS1dSZFhQNURTXzhhRkxLZThlX3NIM3lTaUtTWGROQU1pb2ZiYQ?oc=5"
+  },
+  {
+   "id": "39aa56a8fd82",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 美 공장 짓는 자동차 업체에 관세 우대…일부 10% - 국제신문",
+   "desc": "트럼프, 美 공장 짓는 자동차 업체에 관세 우대…일부 10% 국제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 22:12",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3luQWFvZ1VsekVPTDA3c1RvTVdFbVpadGFwUWl2OG9sQW1MUE8wbHRKdEVEZmcxaHVGcGo3bU1OT1R4aGlBcEoyLU10LVFaNVVoRThFU29LWWpkdHZsR1hnbmwwSmN1RnRGbDNvakROaF81VTM2U1BIWDBraURjLTRRbGJJZS1WZGNVdnhB?oc=5"
   },
   {
    "id": "eadef45aa1ed",

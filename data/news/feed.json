@@ -1,7 +1,17 @@
 {
- "updated": "2027-01-02 10:45",
+ "updated": "2027-01-02 11:00",
  "count": 4000,
  "items": [
+  {
+   "id": "7b5c19ef7d32",
+   "cat": "증권",
+   "tags": [],
+   "title": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-02 10:25",
+   "url": "https://www.hankyung.com/article/202612313059i"
+  },
   {
    "id": "69676b107fbb",
    "cat": "국제",
@@ -93,6 +103,36 @@
    "src": "한국경제 국제",
    "date": "2027-01-02 10:04",
    "url": "https://www.hankyung.com/article/202701025750i"
+  },
+  {
+   "id": "2256f2767b74",
+   "cat": "IT",
+   "tags": [],
+   "title": "여의도 5배 우주 데이터센터…8.8만개로 쪼갠 이유 [손주형의 무주에서 우주로]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2027-01-02 10:04",
+   "url": "https://www.hankyung.com/article/202701015419i"
+  },
+  {
+   "id": "2c8ebfe7ddc0",
+   "cat": "IT",
+   "tags": [],
+   "title": "\"인류 구한다는 오만\"…앤트로픽의 사상적 고향서 나온 경고 [김인엽의 AI 프런티어]",
+   "desc": "",
+   "src": "한국경제 IT·과학",
+   "date": "2027-01-02 10:00",
+   "url": "https://www.hankyung.com/article/202612312834i"
+  },
+  {
+   "id": "76534e39eb7b",
+   "cat": "업무",
+   "tags": [],
+   "title": "반도체 ETF 20% 손실…3000만원으로 물타기할까, 빚 갚을까",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 10:00",
+   "url": "https://www.hankyung.com/article/202612313141i"
   },
   {
    "id": "a4a4b75afebc",
@@ -1406,6 +1446,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 22:12",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdk1zVndwZkNjZVU4YUtyT0otY05jQ2NieWY0X0x5b2JLTkIxNnFsQi1ta21VbC16V00zZGxzcEhZeERuNnE4ZFAtX09RR3VQVkRiTDdlVGFsMk5CUEJQVThwYWhQMGRTS1dSZFhQNURTXzhhRkxLZThlX3NIM3lTaUtTWGROQU1pb2ZiYQ?oc=5"
+  },
+  {
+   "id": "39aa56a8fd82",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "트럼프, 美 공장 짓는 자동차 업체에 관세 우대…일부 10% - 국제신문",
+   "desc": "트럼프, 美 공장 짓는 자동차 업체에 관세 우대…일부 10% 국제신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 22:12",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3luQWFvZ1VsekVPTDA3c1RvTVdFbVpadGFwUWl2OG9sQW1MUE8wbHRKdEVEZmcxaHVGcGo3bU1OT1R4aGlBcEoyLU10LVFaNVVoRThFU29LWWpkdHZsR1hnbmwwSmN1RnRGbDNvakROaF81VTM2U1BIWDBraURjLTRRbGJJZS1WZGNVdnhB?oc=5"
   },
   {
    "id": "eadef45aa1ed",
@@ -43254,66 +43306,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 07:46",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mclpkakFYb0ZBM2pGcUFtQzNvZVBobjg4ZV93WW1CeEdtZ1ZLWlhMSFR2MEIxWF9CUmFKSE1NWkM3N3lzTEd5WjFWYmx1aVN6MFcwdlprcXZFZ9IBX0FVX3lxTE9FOXlWOUtiTzN3dW9JYXAxTjUxeUVVaER3d0pjdl9CUlFQcm9jeWkxZHVqd2FIVUNSTk5IUm4tV01VejE4UVNRQXVGVWk1TzZIREN5VDFQQl8xalFyUDln?oc=5"
-  },
-  {
-   "id": "3dbd13412a2c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"대중 반도체 수출통제 법안 발효 허용...서명은 하지 않겠다\" - SPN 서울평양뉴스",
-   "desc": "트럼프 \"대중 반도체 수출통제 법안 발효 허용...서명은 하지 않겠다\" SPN 서울평양뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 07:45",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kLWR4cmhDODFudXBuSDJob3NybGxHRDJsSjZLMENCSXVnT2ZjY0pLN3lVd3RyMjdZWjBUU2ZHaHhVUVFMeWZaVWkxWERjSGRSVlRLa05vbm15bVBOajZUVlVoQmxkWGQwcS1z?oc=5"
-  },
-  {
-   "id": "524491b1fddd",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"반도체 수출통제 법안 서명 않고 발효…미중 관계 심각한 피해\" - 뉴스핌",
-   "desc": "트럼프 \"반도체 수출통제 법안 서명 않고 발효…미중 관계 심각한 피해\" 뉴스핌",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 07:42",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wbzVtYmJGZUprRmwyU01Jc2s0eHJXdktCNG54ci1PRUxKLTFXOEozRmdwQVhkWGdMV25PTGpRU1BsTkdjUkswMmZKSlo0WjhrRTNUNVA5TnZuS0pH?oc=5"
-  },
-  {
-   "id": "72b3ee97cb2c",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…거부권 행사는 안할 듯 - 전자신문",
-   "desc": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…거부권 행사는 안할 듯 전자신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 07:39",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mS083dGhGSEN2OE5Kel9fbTJLY0dGelctSk5uNW44eWVGQWhKQm5oSDAtUVZva1ZQUWtYd1dHRGtsOEF2N1FJclJweTFNZw?oc=5"
-  },
-  {
-   "id": "32115dbff0bb",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…거부권 행사는 안할 듯",
-   "desc": "도널드 트럼프 미국 대통령은 27일(현지시간) 대(對)중국 반도체 수출통제 강화법안에 서명하지 않겠다고 밝혔다. 해당 법안 때문에 중국의 대만 공격이 불가피하다는 의견도 공화당 의원들에게 전한 것으로 알려졌다. 트럼…",
-   "src": "전자신문",
-   "date": "2026-12-28 07:39",
-   "url": "https://www.etnews.com/20261228000015"
-  },
-  {
-   "id": "6eb4997e4fac",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"對中 반도체 수출통제법 서명 않고 발효 허용\" - Chosunbiz",
-   "desc": "트럼프 \"對中 반도체 수출통제법 서명 않고 발효 허용\" Chosunbiz",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 07:34",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQWFCelVSdjV0aDBjTHRZb2NreEc3QmlMbmdWVF9YMGp4Uy1zRjJiNmlfZ1Y2QXBZQy1TMF9UTWltMnFhS2tNaVFVb2RObmpfME50MHpIcnp5dDlzNUtmR3FCN0xSRzFXWENSQ01wWDByNmJjcTJWaG9nNUZuNEhLRGtfVzZFU0dRN3dySkJORm1KSXFFNV9QTWdnRWJDZw?oc=5"
   }
  ]
 }
