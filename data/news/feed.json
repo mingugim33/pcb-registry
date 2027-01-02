@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 09:30",
+ "updated": "2027-01-02 09:45",
  "count": 4000,
  "items": [
   {
@@ -93,6 +93,26 @@
    "src": "전자신문",
    "date": "2027-01-02 09:00",
    "url": "https://www.etnews.com/20261230000370"
+  },
+  {
+   "id": "42315b3b66c5",
+   "cat": "사회",
+   "tags": [],
+   "title": "파산 대신 회생을 선택하는 이유는 [이석기의 도산제도 알아보기]",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-02 09:00",
+   "url": "https://www.hankyung.com/article/202612301713i"
+  },
+  {
+   "id": "2bcf488736d2",
+   "cat": "사회",
+   "tags": [],
+   "title": "\"탈모 치료비 200만원 드립니다\"…청년도 지원하는 지자체들",
+   "desc": "",
+   "src": "한국경제 사회",
+   "date": "2027-01-02 08:58",
+   "url": "https://www.hankyung.com/article/2027010256497"
   },
   {
    "id": "ef0b3946f0a8",
@@ -574,7 +594,7 @@
    "id": "a76c23f70fb8",
    "cat": "업무",
    "tags": [],
-   "title": "“인류가 지능을 남길 리 없다”…반도체 고점론에 반기 든 사장님 [이광식의 칩코노미]",
+   "title": "\"인류가 지능을 남길 리 없다\"…반도체 고점론에 반기 든 사장님 [이광식의 칩코노미]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2027-01-02 07:00",
@@ -693,11 +713,11 @@
   },
   {
    "id": "ffde8e115e27",
-   "cat": "사회",
+   "cat": "경제",
    "tags": [],
-   "title": "“사내 연애했으니 4200만원 토해내\"...황당 규정에 '눈물'[곽용희의 인사노무노트]",
+   "title": "“사내 연애했으니 4200만원 토해내\"…황당 규정에 '눈물' [곽용희의 인사노무노트]",
    "desc": "",
-   "src": "한국경제 사회",
+   "src": "한국경제 경제",
    "date": "2027-01-02 06:00",
    "url": "https://www.hankyung.com/article/202612274428i"
   },
@@ -43337,30 +43357,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 07:09",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NV2dSUzhZVHVMRk4tMXpncWpDWFlWRWl5Mmtjakg4WFVnb2UtUEViZXVNT1ltbFRxcHExNU9iMEhlNHRzTGlpNjRIYjJjb2RvdjBB0gFTQVVfeXFMTU1XZ1JTOFlUdUxGTi0xemdxakNYWVZFaXkya2NqSDhYVWdvZS1QRWJldU1PWW1sVHFwcTE1T2IwSGU0dHNMaWk2NEhiMmNvZG92MEE?oc=5"
-  },
-  {
-   "id": "b68f7928992e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제 강화법 \"서명 안 해\"…거부권은 미행사 시사 - 전남일보|진일보",
-   "desc": "트럼프, 대중 반도체 수출통제 강화법 \"서명 안 해\"…거부권은 미행사 시사 전남일보|진일보",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 07:08",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xclNKelVDUmNrVlVnVkFvQ2xDcjlnUmkyUUJzS0xOQ0NtWmpXdUNlamJrMFlzb29JUG0yeXlrTDc1cXYtY0pzWHhYM0hNWEwzUks5LUk3TnNJcmtSSW9NMUhjdWRxbU5QTEZSTVN6Zw?oc=5"
-  },
-  {
-   "id": "e113264ba31a",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부 - 한겨레",
-   "desc": "트럼프 “3차 세계대전 부를 수도”…반도체 수출통제법 서명 거부 한겨레",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 07:05",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3MUhuajdrSWU2dlM5bzlkbllwSVY3dzFWMy1QLTFHc3laME93U3ZmclNaZkh6UW0ydk9CenAzS3RIZkFpVDdPQl93dERKc0stblFiWVQ2WGpDaGNGQ3dLX2prek1lUWJDVDFHNmNnQQ?oc=5"
   }
  ]
 }
