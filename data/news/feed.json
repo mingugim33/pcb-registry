@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 17:30",
+ "updated": "2027-01-02 17:45",
  "count": 4000,
  "items": [
   {
@@ -41,6 +41,16 @@
    "src": "ZDNet Korea",
    "date": "2027-01-02 17:01",
    "url": "https://zdnet.co.kr/view/?no=20270102170158"
+  },
+  {
+   "id": "40aecd6fe8e8",
+   "cat": "경제",
+   "tags": [],
+   "title": "'이럴 거면 고기만 먹자'…삼겹살보다 비싸진 '채소' 뭐길래 [프라이스&]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 17:00",
+   "url": "https://www.hankyung.com/article/202701026021i"
   },
   {
    "id": "1430ec4df9ba",
@@ -43248,18 +43258,6 @@
    "src": "DART 공시",
    "date": "2026-12-28 09:11",
    "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000025"
-  },
-  {
-   "id": "5fb16d5b72d7",
-   "cat": "공시",
-   "tags": [
-    "공시"
-   ],
-   "title": "(기타)한국에이아이컴퓨팅센터 - 특수관계인의유상증자참여",
-   "desc": "",
-   "src": "DART 공시",
-   "date": "2026-12-28 09:11",
-   "url": "https://dart.fss.or.kr/api/link.jsp?rcpNo=20261228000023"
   }
  ]
 }
