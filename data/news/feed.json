@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 23:00",
+ "updated": "2027-01-02 23:15",
  "count": 4000,
  "items": [
   {
@@ -21,6 +21,16 @@
    "src": "전자신문",
    "date": "2027-01-02 22:30",
    "url": "https://www.etnews.com/20270102000042"
+  },
+  {
+   "id": "11038bdda00a",
+   "cat": "업무",
+   "tags": [],
+   "title": "곽노정 SK하이닉스 대표 \"현실 직시하고 긴장의 끈 조여야\"",
+   "desc": "곽노정 SK하이닉스 대표이사 사장이 신년사에서 메모리 기술 경쟁 심화에 철저히 대비할 것을 주문했다.'거안사위(居安思危)'와 '초심불망(初心不忘)'을 언급하며 성공 속에서도 위기를 생각하고 처음 품었던 각오를 잊지…",
+   "src": "디일렉",
+   "date": "2027-01-02 22:16",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67658"
   },
   {
    "id": "141a9b3c45a4",
@@ -2109,6 +2119,16 @@
    "src": "한국경제 증권",
    "date": "2027-01-02 07:29",
    "url": "https://www.hankyung.com/article/202612286822i"
+  },
+  {
+   "id": "1961e87cba32",
+   "cat": "국제",
+   "tags": [],
+   "title": "etaxkorea - 조세금융신문",
+   "desc": "etaxkorea 조세금융신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 07:27",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mTGZOYmpGa2drOUpSS29HLTVkdEdHb3kzZVRhMG5WQ1dBMTE1MWg1QTMyNUJCRU04UkJ3c3ZVR2Y4SVdBclEwT1BfRXlxMWtDd3pGUXlnMkpQRHRtYWdmYg?oc=5"
   },
   {
    "id": "1d94be02fa74",
@@ -43213,26 +43233,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 09:49",
    "url": "https://zdnet.co.kr/view/?no=20261228094651"
-  },
-  {
-   "id": "45dc08799765",
-   "cat": "일반",
-   "tags": [],
-   "title": "[단독] 김영우 비씨카드 사장, 차기 케이뱅크 행장 내정",
-   "desc": "김영우 비씨카드 사장이 케이뱅크 차기 행장으로 내정됐다. 28일 업계에 따르면 김영우 비씨카드 사장이 차기 케이뱅크 행장으로 내정된 것으로 확인됐다. 케이뱅크는 지난 3대 서호성 전 행장부터 외부 금융권 인사를 선임…",
-   "src": "전자신문",
-   "date": "2026-12-28 09:49",
-   "url": "https://www.etnews.com/20261228000076"
-  },
-  {
-   "id": "d439315bf88f",
-   "cat": "IT",
-   "tags": [],
-   "title": "KT, 스마트폰 한 대로 업무·개인용 통신망 나눠 쓴다",
-   "desc": "[지디넷코리아]국내 최초로 5G 단독모드(SA)를 상용화한 KT가 스마트폰 한 대에서 업무용과 개인용 통신 경로를 분리하는 기술로 기업용 무선 서비스 경쟁력을 강화한다.KT는 기업 업무 보안과 임직원 이용 편의성을…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-28 09:46",
-   "url": "https://zdnet.co.kr/view/?no=20261228094131"
   }
  ]
 }
