@@ -1,7 +1,67 @@
 {
- "updated": "2027-01-02 20:15",
+ "updated": "2027-01-02 21:15",
  "count": 4000,
  "items": [
+  {
+   "id": "352c467f4ac0",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] \"이란서 최소 60명 사망\"…美 공습에 인명피해 속출",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 20:46",
+   "url": "https://www.hankyung.com/article/2027010261317"
+  },
+  {
+   "id": "83b71ca36a5e",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이란 \"전 핵협상 대표 사망\"…고위급 2명 숨졌다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 20:33",
+   "url": "https://www.hankyung.com/article/2027010261307"
+  },
+  {
+   "id": "f37f750d5b2d",
+   "cat": "국제",
+   "tags": [],
+   "title": "[속보] 이스라엘군 \"이란 나탄즈 핵시설에 대규모 공습 중\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 20:25",
+   "url": "https://www.hankyung.com/article/2027010261287"
+  },
+  {
+   "id": "32799400564d",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"저녁 한끼에 1690만원\"…외식비 결제액 봤더니 '깜짝'",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 20:24",
+   "url": "https://www.hankyung.com/article/2027010261267"
+  },
+  {
+   "id": "2180a1d5b9af",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"설탕 빼고 단백질 넣고\"…사탕·젤리가 달라졌다 [류은혁의 유통기한]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 20:00",
+   "url": "https://www.hankyung.com/article/202701014840i"
+  },
+  {
+   "id": "453edcc910c8",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"이란 공습 임박한 일 없다\"던 트럼프…'6가지 징후' 있었다",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 20:00",
+   "url": "https://www.hankyung.com/article/202701025638i"
+  },
   {
    "id": "ad9aa0b72683",
    "cat": "업무",
@@ -30,7 +90,7 @@
    "id": "350c9768f4bb",
    "cat": "국제",
    "tags": [],
-   "title": "\"참모들 만류에도 공습\"…또다시 이란 때린 트럼프의 속내",
+   "title": "참모들도 트럼프 고집 못 꺾었다…이란 때린 트럼프의 속내",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2027-01-02 19:46",
@@ -294,7 +354,7 @@
    "tags": [
     "거래량·특징주"
    ],
-   "title": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+   "title": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2027-01-02 16:20",
@@ -326,7 +386,7 @@
    "id": "7880d19f49c1",
    "cat": "국제",
    "tags": [],
-   "title": "[속보] \"이란 최고지도자 사망 가능성\"…이스라엘도 통보",
+   "title": "\"이란 최고지도자 사망 가능성\"…이스라엘도 미국에 통보",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2027-01-02 15:56",
@@ -2750,6 +2810,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-01 21:36",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sTTNuUmd5ck9mS3oyQ29UMmZCU2I4cFpGSVBNeTZOQ0ZCY1BpX1o0SzRMbDYtU1EtSy1JbjlHNTZEc3Z0RDBhQ3JQUDE2bkV1REdGbTU0RGIxNWFudDlySVJQbzlYZS1rWjJJ?oc=5"
+  },
+  {
+   "id": "2ca99ed1cba7",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미, 캐나다산 자동차에 35% 관세 발표…중국 “적절한 시기에 보복 조치” - KBS 뉴스",
+   "desc": "미, 캐나다산 자동차에 35% 관세 발표…중국 “적절한 시기에 보복 조치” KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-01 21:36",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVOE5ydjBpem11YXR3WjdObkdwNUx6SFZRX2VWU2h3bzRhc3Vzc2VpLTQtakd4TVA4d0tJUmhFcGJubERpQXhIdW02QW1aVzZMSEVLMnZ1NGtialE?oc=5"
   },
   {
    "id": "1cb20570e8fa",
@@ -43164,83 +43236,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 09:39",
    "url": "https://zdnet.co.kr/view/?no=20261228093928"
-  },
-  {
-   "id": "93221c2fef81",
-   "cat": "업무",
-   "tags": [],
-   "title": "이원진 사장 \"삼성 TV, 초개인화 경험 창조\"",
-   "desc": "[지디넷코리아]이원진 삼성전자 영상디스플레이(VD)사업부장 사장이 다음주 미국에서 열리는 CES 2027에서 에이전틱 인공지능(AI) 시대 TV 비전을 공개하겠다고 밝혔다. 초개인화 경험 창조와 신뢰가 키워드다. 이…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-28 09:38",
-   "url": "https://zdnet.co.kr/view/?no=20261228083649"
-  },
-  {
-   "id": "8cea785c6120",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "코스피, 장초반 1% 내린 5100...美 반도체 수출 통제 리스크 지속 - 오피니언뉴스",
-   "desc": "코스피, 장초반 1% 내린 5100...美 반도체 수출 통제 리스크 지속 오피니언뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 09:37",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yYW9HeU96aHNNNlR3THkwT0g5QXNGR3VxbHByTmRodlpQTDNhM1dQTnRyVFQtaDZtSDhQMEwtMjlZbFUtR0M0QnNGWERyb0VsUGgzWjZUcXRSenlpZWVEenFTNjhTMnZLVHNkd043U1kyUQ?oc=5"
-  },
-  {
-   "id": "2896816b7bb0",
-   "cat": "IT",
-   "tags": [],
-   "title": "티맵, 우회전 앞두고 횡단보도 신호까지 알려준다",
-   "desc": "[지디넷코리아]티맵에서 우회전을 앞두고 횡단보도 신호가 무슨 색인지, 신호가 바뀌기까지 몇 초 남았는지 미리 볼 수 있게 된다.티맵모빌리티는 우회전 지점에 가까워지면 내비게이션 화면에 횡단보도 신호를 띄우는 ‘보행자…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-28 09:37",
-   "url": "https://zdnet.co.kr/view/?no=20261228093723"
-  },
-  {
-   "id": "42ce58275fcb",
-   "cat": "업무",
-   "tags": [
-    "거래량·특징주",
-    "통상·관세"
-   ],
-   "title": "코스피, 美 대중 반도체 수출통제 우려에 약세…5200선 하회 - 녹색경제신문",
-   "desc": "코스피, 美 대중 반도체 수출통제 우려에 약세…5200선 하회 녹색경제신문",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 09:33",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pekM0YkNwak1tOXFCZEx2bzNnVXBNMFMtbE1iTUl5Z2VyZ0x1UzJEMk1reVhBaC1pRVU0bU5mOFJWR21VXzhiNldmMXgxYWJRUjcxakw3WGVYSWNDaHZhcEdidU5QRDVn?oc=5"
-  },
-  {
-   "id": "20689bf488a3",
-   "cat": "IT",
-   "tags": [],
-   "title": "CJ ENM·메조미디어·DXE, 국내외 광고 시상식 12관왕",
-   "desc": "[지디넷코리아]CJ ENM은 디지털 마케팅 기업 CJ 메조미디어, 디지털 광고대행사 DXE와 올해 국내외 광고 시상식과 광고 플랫폼 파트너 행사에서 모두 12개 상을 받았다고 밝혔다.CJ ENM이 인공지능(AI)으로…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-28 09:33",
-   "url": "https://zdnet.co.kr/view/?no=20261228093354"
-  },
-  {
-   "id": "d2f257220af2",
-   "cat": "IT",
-   "tags": [],
-   "title": "인젠트, 1TB 규모 데이터 분석 성능 검증…모든 시험항목 목표 초과",
-   "desc": "[지디넷코리아]인젠트가 대용량 데이터 분석 플랫폼 처리 성능과 안정성을 전문시험기관을 통해 검증했다.인젠트는 한국정보통신기술협회(TTA)로부터 대규모 병렬 처리(MPP) 기반 데이터 웨어하우스 '엑스퍼DB 웨어하우스…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-28 09:30",
-   "url": "https://zdnet.co.kr/view/?no=20261228092751"
-  },
-  {
-   "id": "4f1d5d5f2c8e",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "미 ‘수출통제 현대화법’ 트럼프 서명시…한국 반도체·장비 업계 ‘명암’ - 논객닷컴",
-   "desc": "미 ‘수출통제 현대화법’ 트럼프 서명시…한국 반도체·장비 업계 ‘명암’ 논객닷컴",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 09:28",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zMUZkZzZDVFBfaWJ2WEMteUZ4bUtsQk5GcW9KTTZKUW1sYnFDWGNqOERwRHl1QkdBMkhwcW5aSkxwanBnck82YUtYeHBfZldHVVBvbVY5cjVuODAtQXAtbmFPdEtfcS1I0gFrQVVfeXFMTklFZFdfM3VCVmhsZnI0VDdHRkVLbk43S2xaUUYyckJSX3RVOFlMUUNBYXlHU2FrYWpYUldoLTFBdFRTYzI2UnFSU2pGVGZjTjlpTDVUbXZqSGdRR2ZWNHlnMkI0Z0hQV2txWlU?oc=5"
   }
  ]
 }
