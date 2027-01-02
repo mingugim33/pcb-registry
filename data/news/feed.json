@@ -1,7 +1,27 @@
 {
- "updated": "2027-01-02 12:01",
+ "updated": "2027-01-02 12:15",
  "count": 4000,
  "items": [
+  {
+   "id": "bd341bb72f03",
+   "cat": "경제",
+   "tags": [],
+   "title": "복권 팔아 미래 유니콘 키운다…中의 달라진 인재 투자법 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 11:42",
+   "url": "https://www.hankyung.com/article/202701025852i"
+  },
+  {
+   "id": "0f48a86ea847",
+   "cat": "업무",
+   "tags": [],
+   "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
+   "desc": "엔비디아 주가가 지난해 30% 가까이 하락하며 부진한 한 해를 보냈지만, 월가의 시선은 여전히 상승 가능성에 맞춰져 있다. AI 반도체 시장에서 확보한 경쟁 우위와 대규모 자사주 매입 여력, 자본 운용 방식의 개선이…",
+   "src": "전자신문",
+   "date": "2027-01-02 11:40",
+   "url": "https://www.etnews.com/20270102000028"
+  },
   {
    "id": "0d10c02a6d4c",
    "cat": "IT",
@@ -43262,28 +43282,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 08:20",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10S3BFelJ6dHNjNUxLQU01dGxoUWo5dUFQa3NFaGc0dXN4NnYzOTVBRG5zbVFEeDRDOFgxRUdkbDVuS0QtcWlFXzI2OTRvdm96MklUbi1Ub2FEUQ?oc=5"
-  },
-  {
-   "id": "659406a2ceb5",
-   "cat": "국제",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"對中 AI칩 수출통제법 서명 안 해\"…거부권 대신 '무서명 발효'",
-   "desc": "",
-   "src": "한국경제 국제",
-   "date": "2026-12-28 08:20",
-   "url": "https://www.hankyung.com/article/202612284718i"
-  },
-  {
-   "id": "a61ade918d09",
-   "cat": "경제",
-   "tags": [],
-   "title": "[밤 사이 해외 뉴스 영상] '분산투자의 배신'…AI에 발목 잡힌 월가 큰손들",
-   "desc": "",
-   "src": "한국경제 경제",
-   "date": "2026-12-28 08:17",
-   "url": "https://www.hankyung.com/article/202612284697i"
   }
  ]
 }
