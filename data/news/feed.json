@@ -1,7 +1,27 @@
 {
- "updated": "2027-01-02 14:00",
+ "updated": "2027-01-02 14:15",
  "count": 4000,
  "items": [
+  {
+   "id": "6fd8385537ce",
+   "cat": "경제",
+   "tags": [],
+   "title": "휘발유 최고가격제 풀자마자 이란 공습…정부 '비상'",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 14:02",
+   "url": "https://www.hankyung.com/article/2027010259177"
+  },
+  {
+   "id": "26865e533706",
+   "cat": "국제",
+   "tags": [],
+   "title": "미국 AI칩 통제·중국차 판매금지 시행…중국은 보복 예고 - 공감신문",
+   "desc": "미국 AI칩 통제·중국차 판매금지 시행…중국은 보복 예고 공감신문",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 14:01",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QN0lwM0pZQ004SkNGUVlQZ2xYSDdFbXRlNE53d2tBVTh4Q09rbnBJdk9aazZXZWNGeVdMNzNRT3NMRnlRRVIya0ozeVE0dG9hVmlvQkJucEhVUDVTczdGQUFWekZULWM?oc=5"
+  },
   {
    "id": "8420a76a7c55",
    "cat": "국제",
@@ -33,6 +53,16 @@
    "src": "한국경제 증권",
    "date": "2027-01-02 13:30",
    "url": "https://www.hankyung.com/article/202612313670i"
+  },
+  {
+   "id": "c9baea5ecbd5",
+   "cat": "경제",
+   "tags": [],
+   "title": "\"선생님 그만두고 싶어요\"…33년 만에 칼 빼든 중국 [차이나 워치]",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 13:27",
+   "url": "https://www.hankyung.com/article/202701025908i"
   },
   {
    "id": "a5b40bcd5677",
@@ -858,7 +888,7 @@
    "id": "367c9b0aa9ec",
    "cat": "경제",
    "tags": [],
-   "title": "30년 터줏대감도 못 버텼다…사라지는 '밤의 랜드마크' [벼랑 끝 자영업②]",
+   "title": "'더 이상은 못 버텨'…밤마다 '부킹'하던 그곳, 불 꺼지더니 [벼랑 끝 자영업②]",
    "desc": "",
    "src": "한국경제 경제",
    "date": "2027-01-02 09:00",
@@ -1148,7 +1178,7 @@
    "id": "9e53ff27dea9",
    "cat": "사회",
    "tags": [],
-   "title": "\"알바보다 못해\"…1인 자영업자 30% \"최저임금도 못벌어\"[사장님 고충백서]",
+   "title": "\"알바보다 못해\"…1인 자영업자 30% \"최저임금도 못벌어\" [사장님 고충백서]",
    "desc": "",
    "src": "한국경제 사회",
    "date": "2027-01-02 08:00",
@@ -43246,38 +43276,6 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2026-12-28 08:42",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDVocTBOYklvQWdkbmwwZ1JOTnhRdHluaUpUYnhHbnN4ZnRkU21RQkpVUmVmTnRuNkFUXzQ3UTJaUjVyc3ZuWTlRQTRDUzV6U0lKYmJVYVVGVUZJTUZBY1JEZjhBc3Vrd0tRZ21QdzhCOVl2anpGNFNPUlh2WVpzNU45azI1NU83V2NSWU9HUjlpRDJ6VEo3UA?oc=5"
-  },
-  {
-   "id": "e91059133753",
-   "cat": "증권",
-   "tags": [],
-   "title": "국민연금 매도 폭탄 터질까 걱정했는데…증권가 '반전 전망'",
-   "desc": "",
-   "src": "한국경제 증권",
-   "date": "2026-12-28 08:41",
-   "url": "https://www.hankyung.com/article/2026122848236"
-  },
-  {
-   "id": "6d3a9e98d475",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 \"서명은 안 해도 막지는 않는다\"…대중 반도체 수출통제법 새해 첫날 발효 - ISSUE ON (이슈온)",
-   "desc": "트럼프 \"서명은 안 해도 막지는 않는다\"…대중 반도체 수출통제법 새해 첫날 발효 ISSUE ON (이슈온)",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 08:40",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13cVQySk1SVk10RkVqM2pTbC1xUlpod1YwSUxHWDVfelR1NkZWd0pkRkJiejBVUDQxdnpNelp1TUt5OFd2OGd0b2xuUUtzcnZtaUY4Sm56ZHJ2Znk5YkJfS0c4TDdlT2tPMjRR?oc=5"
-  },
-  {
-   "id": "61a4b660d1f9",
-   "cat": "IT",
-   "tags": [],
-   "title": "실제 전투훈련과 가상 전장 하나로…육군, 통합훈련체계 개발 성공",
-   "desc": "[지디넷코리아]육군이 실제 병력 기동과 가상 전투 상황을 실시간으로 연결해 전투원부터 지휘관까지 하나의 전장에서 훈련할 수 있게 됐다. 방위사업청은 28일 대전 심네트에서 육군합성전장훈련체계(Build-I) 개발사업…",
-   "src": "ZDNet Korea",
-   "date": "2026-12-28 08:39",
-   "url": "https://zdnet.co.kr/view/?no=20261228083943"
   }
  ]
 }
