@@ -1,7 +1,29 @@
 {
- "updated": "2027-01-02 16:15",
+ "updated": "2027-01-02 16:30",
  "count": 4000,
  "items": [
+  {
+   "id": "efd26a0cb95d",
+   "cat": "IT",
+   "tags": [],
+   "title": "[안광섭 AI 진테제] 수료증 따는 에이전트...새 유행 되나",
+   "desc": "[지디넷코리아]요즘 X(구. 트위터)에서는 수료증 수집 게시물이 자주 보인다. 유엔 기관이 발급한 수료증, 옥스퍼드 이름이 붙은 온라인 과정, 하버드와 구글과 마이크로소프트의 이름이 들어간 자격 과정이 링크와 함께…",
+   "src": "ZDNet Korea",
+   "date": "2027-01-02 16:21",
+   "url": "https://zdnet.co.kr/view/?no=20270102162142"
+  },
+  {
+   "id": "bd86279532ad",
+   "cat": "경제",
+   "tags": [
+    "거래량·특징주"
+   ],
+   "title": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+   "desc": "",
+   "src": "한국경제 경제",
+   "date": "2027-01-02 16:20",
+   "url": "https://www.hankyung.com/article/2027010260127"
+  },
   {
    "id": "961965aa0d67",
    "cat": "업무",
@@ -746,8 +768,8 @@
    "tags": [
     "통상·관세"
    ],
-   "title": "韓 기업 반덤핑 조사 신청 15건 ‘역대 최다’…4년 새 3배 - 서울경제TV",
-   "desc": "韓 기업 반덤핑 조사 신청 15건 ‘역대 최다’…4년 새 3배 서울경제TV",
+   "title": "국내 기업 반덤핑 조사 신청 15건 ‘역대 최다’…4년 새 3배 - 서울경제TV",
+   "desc": "국내 기업 반덤핑 조사 신청 15건 ‘역대 최다’…4년 새 3배 서울경제TV",
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-02 10:14",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yVU1NeHMzSWpteHRrUERXUmFJcW4wYjFRRDJrU29LeFpIdWdVY3FfNTAyNDJPdXhwWlp3QUNuTTdqRkFpOUZhazBVYXZkdURtX1ZjRGpQcFJhYlk3bWRqZkZGUDg?oc=5"
@@ -1738,6 +1760,18 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-02 06:13",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EWGlWY0FxUjVhTGtlZTNlYjNORTBEME5QUTVpMm9zSl9lemFyeVBxRnpaR0Rxalo4TldYSGJCeVFXdExxRnIwbHFHOVVpVklLaXNoVmVxOG9tOTQwalFKckg3Ym1fVThMVFhj?oc=5"
+  },
+  {
+   "id": "62311251da6e",
+   "cat": "업무",
+   "tags": [
+    "통상·관세"
+   ],
+   "title": "미, 캐나다산 자동차에 35% 관세 발표…중국, “적절한 시기에 보복 조치” - KBS 뉴스",
+   "desc": "미, 캐나다산 자동차에 35% 관세 발표…중국, “적절한 시기에 보복 조치” KBS 뉴스",
+   "src": "통상·관세 (구글 뉴스 모음)",
+   "date": "2027-01-02 06:13",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXNGNhVUlhbTYzUG5TSldxZ2xGNXY0Sm1aN2JySlp0YmxSczlNYUZZNTBES1htM2htaWVYTzJJbkNxSEt2TXltQjRhcHpVamNHajVUQlR1a3diams?oc=5"
   },
   {
    "id": "866ef4daa540",
@@ -43234,42 +43268,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 09:01",
    "url": "https://zdnet.co.kr/view/?no=20261228085834"
-  },
-  {
-   "id": "d715ac43d285",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프 “반도체 수출규제가 3차대전 부를 수도”…대만 공격 ‘불가피’ 경고 - 뉴스로드",
-   "desc": "트럼프 “반도체 수출규제가 3차대전 부를 수도”…대만 공격 ‘불가피’ 경고 뉴스로드",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 09:01",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oU0VXU1RNbE43a1FrUmJidU93VmZxWGRlWHQ0X2pUVUwwMFhtUU9nWWh5dy1fMXREenBfQWo2TTlfUkJSVWVWZ21QWlZ3OUQ1WXgybnljYmpFbUZ0cXpPWUlHdUNVUWxRMERJ0gFvQVVfeXFMUDVNMVNfRG5iYXBCVGduaTVCcU90MVpOSWF1S2RXZ1Ftclc1N3ZGcHpCbnFnVy04QU1Ca1p4cVh3R2wxYU5UYmRkSkltdld1QUNEamJ1d0lxWEVmR3FtQlh2bWtKRFF2ay1wTElpbGJR?oc=5"
-  },
-  {
-   "id": "c5be3224e259",
-   "cat": "업무",
-   "tags": [
-    "통상·관세"
-   ],
-   "title": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권 행사 없이 발효 전망 - 더쎈뉴스",
-   "desc": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권 행사 없이 발효 전망 더쎈뉴스",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tNGo4R01QZnMxZEdncF9QVDBkWEdOT0pVVkJqQnhRWjZsbDREOGZrZW5sTmxBN05WMFRkQW5PaXZGaVFzODQzeXFBUVZmOU5LZllvVml5dWw5SXc2eVotNmx3Mm9ENzlB?oc=5"
-  },
-  {
-   "id": "997430122a2e",
-   "cat": "업무",
-   "tags": [
-    "신소재"
-   ],
-   "title": "美 반도체법 발효 임박…中 희토류 반격 채비 - 아주경제",
-   "desc": "美 반도체법 발효 임박…中 희토류 반격 채비 아주경제",
-   "src": "통상·관세 (구글 뉴스 모음)",
-   "date": "2026-12-28 09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90STVVTS03WW5YREIwV2VwdXYyN1Z0X2xMN1ZFZ2x0LU1MY2NUV1YtczF4dlNraTRXWnNlZGdZUTlpd0V0d19panE1Y2JUYVBXRFZwOVV3clB4UQ?oc=5"
   }
  ]
 }
