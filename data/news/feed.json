@@ -1,7 +1,27 @@
 {
- "updated": "2027-01-02 14:45",
+ "updated": "2027-01-02 14:56",
  "count": 4000,
  "items": [
+  {
+   "id": "ca6759b3970f",
+   "cat": "국제",
+   "tags": [],
+   "title": "이란 혁명수비대 \"페르시아만·오만해 유조선 접안 전면 금지\"",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 14:44",
+   "url": "https://www.hankyung.com/article/2027010259507"
+  },
+  {
+   "id": "d553544f53db",
+   "cat": "국제",
+   "tags": [],
+   "title": "\"공습 수개월 걸쳐 준비했다\"…이란 공격 배경 봤더니",
+   "desc": "",
+   "src": "한국경제 국제",
+   "date": "2027-01-02 14:23",
+   "url": "https://www.hankyung.com/article/2027010259307"
+  },
   {
    "id": "27e168a49995",
    "cat": "일반",
@@ -41,6 +61,16 @@
    "src": "통상·관세 (구글 뉴스 모음)",
    "date": "2027-01-02 14:01",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1V0tHak5iYlRGRkFDbmdMNGpadThQaXZlajdJVzJGVFgxOFltMVNRV0xCSkhyVk9qejRpb0FZVVhETExaaTE4QVpsdVo3cEJ6N1NMR2FLbDhhVGs2MmVtZzBxMjA4N1lS?oc=5"
+  },
+  {
+   "id": "d9d03e24f0a5",
+   "cat": "증권",
+   "tags": [],
+   "title": "병오년 개미가 쓸어담은 美 지수·단종레 성적표…'희비교차' [이수의 ETF줌인]",
+   "desc": "",
+   "src": "한국경제 증권",
+   "date": "2027-01-02 14:00",
+   "url": "https://www.hankyung.com/article/2026123131516"
   },
   {
    "id": "887e8c001969",
@@ -86,11 +116,11 @@
   },
   {
    "id": "c9baea5ecbd5",
-   "cat": "경제",
+   "cat": "국제",
    "tags": [],
    "title": "\"선생님 그만두고 싶어요\"…33년 만에 칼 빼든 중국 [차이나 워치]",
    "desc": "",
-   "src": "한국경제 경제",
+   "src": "한국경제 국제",
    "date": "2027-01-02 13:27",
    "url": "https://www.hankyung.com/article/202701025908i"
   },
@@ -200,11 +230,11 @@
   },
   {
    "id": "bd341bb72f03",
-   "cat": "경제",
+   "cat": "국제",
    "tags": [],
    "title": "복권 팔아 미래 유니콘 키운다…中의 달라진 인재 투자법 [차이나 워치]",
    "desc": "",
-   "src": "한국경제 경제",
+   "src": "한국경제 국제",
    "date": "2027-01-02 11:42",
    "url": "https://www.hankyung.com/article/202701025852i"
   },
@@ -398,7 +428,7 @@
    "id": "ead68260fa1c",
    "cat": "국제",
    "tags": [],
-   "title": "'모든 폭탄의 어머니' 쐈다…이란에 10톤급 폭탄 투하",
+   "title": "[속보] 美 '모든 폭탄의 어머니' 쐈다…이란에 10톤급 투하",
    "desc": "",
    "src": "한국경제 국제",
    "date": "2027-01-02 10:53",
@@ -926,11 +956,11 @@
   },
   {
    "id": "2a4ebb084ed0",
-   "cat": "경제",
+   "cat": "국제",
    "tags": [],
    "title": "\"유통기한 단 하루\"…중국 MZ 몰려간 간식 가게의 비밀",
    "desc": "",
-   "src": "한국경제 경제",
+   "src": "한국경제 국제",
    "date": "2027-01-02 09:00",
    "url": "https://www.hankyung.com/article/202610253682i"
   },
@@ -43242,36 +43272,6 @@
    "src": "ZDNet Korea",
    "date": "2026-12-28 08:46",
    "url": "https://zdnet.co.kr/view/?no=20261228080914"
-  },
-  {
-   "id": "067c38fc2208",
-   "cat": "IT",
-   "tags": [],
-   "title": "[해외 통신원 리포트-일본]해외 임상 끌어오고 벤처 키운다… 일본의 신약개발 승부수",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-28 08:45",
-   "url": "https://www.hankyung.com/article/202611309370i"
-  },
-  {
-   "id": "5d648fd93f8e",
-   "cat": "IT",
-   "tags": [],
-   "title": "[해외 통신원 리포트-중국]유행 따라 출렁이는 中 독감 치료제 시장 제네릭에서 단회 투여 신약·항체로 판 바뀐다",
-   "desc": "",
-   "src": "한국경제 IT·과학",
-   "date": "2026-12-28 08:44",
-   "url": "https://www.hankyung.com/article/202611309336i"
-  },
-  {
-   "id": "457bf011e690",
-   "cat": "사회",
-   "tags": [],
-   "title": "차마 관에서 손 떼지 못한 부모…성탄절 떠난 세 남매 발인",
-   "desc": "",
-   "src": "한국경제 사회",
-   "date": "2026-12-28 08:43",
-   "url": "https://www.hankyung.com/article/202612284762H"
   }
  ]
 }
